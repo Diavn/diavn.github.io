@@ -3079,6 +3079,144 @@
       "source": "VN10B 43.25, 43.28–43.29, 43.31, 43.33, PDF pp.90–91; concept mapping",
       "assessment_eligible": false,
       "learning_page": "./topic-phy203-b.html"
+    },
+    {
+      "id": "PHY102-A-V7238-1.1",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "mech",
+      "level": 1,
+      "module": "PHY102-A",
+      "chapter": 1,
+      "stem": {
+        "vi": "Tàu tự hành đi 18 km xuôi dòng rồi về cùng vị trí. Tốc độ với nước 12 km/h, dòng 3 km/h. Tính tổng thời gian, tốc độ trung bình và vận tốc trung bình cả chuyến.",
+        "en": "An autonomous boat travels 18 km downstream then returns. Speed relative to water is 12 km/h, current 3 km/h. Find total time, mean speed and mean velocity."
+      },
+      "solution": {
+        "vi": "t=18/15+18/9=1.2+2=3.2 h. Tốc độ trung bình 36/3.2=11.25 km/h. Vận tốc trung bình bằng 0 vì độ dịch chuyển bằng 0.",
+        "en": "t=18/15+18/9=3.2 h. Mean speed is 36/3.2=11.25 km/h. Mean velocity is zero because net displacement is zero."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "VN10A, items 3.6–4.3, PDF pp.16–20; concept mapping",
+      "assessment_eligible": false,
+      "learning_page": "./topic-phy102-a.html"
+    },
+    {
+      "id": "PHY102-A-V7238-1.2",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "mech",
+      "level": 1,
+      "module": "PHY102-A",
+      "chapter": 1,
+      "stem": {
+        "vi": "Hai đoàn tàu dài 90 m và 150 m đi ngược chiều với tốc độ 12 và 18 m/s. Tính thời gian từ lúc hai đầu tàu gặp nhau đến khi hai đuôi tàu vừa qua nhau. Nếu cùng chiều và tàu dài 150 m nhanh hơn thì sao?",
+        "en": "Trains 90 m and 150 m long move in opposite directions at 12 and 18 m/s. Find time from first front-to-front encounter until both tails just clear. If they travel in the same direction with the longer train faster, find the time from first contact to complete overtaking."
+      },
+      "solution": {
+        "vi": "Cần vượt tổng chiều dài 240 m. Ngược chiều v_rel=30 m/s, t=8 s. Cùng chiều v_rel=6 m/s, t=40 s; giả thiết tốc độ không đổi, không kể khoảng cách an toàn.",
+        "en": "Required relative travel is 240 m. Opposite directions: v_rel=30 m/s, t=8 s. Same direction: v_rel=6 m/s, t=40 s, assuming constant speeds and no safety clearance."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "VN10A, items 3.6–4.3, PDF pp.16–20; concept mapping",
+      "assessment_eligible": false,
+      "learning_page": "./topic-phy102-a.html"
+    },
+    {
+      "id": "PHY203-A-V7238-2.1",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "thermal",
+      "level": 2,
+      "module": "PHY203-A",
+      "chapter": 1,
+      "stem": {
+        "vi": "Khí trong bình 0.020 m³ ở nhiệt độ không đổi có tốc độ trung bình 400 m/s. Lỗ nhỏ diện tích 1.0×10⁻⁸ m² thoát vào chân không; giả sử dòng phân tử. Tìm hằng số thời gian và thời gian để số phân tử còn một nửa.",
+        "en": "Gas in a 0.020 m³ vessel at constant temperature has mean speed 400 m/s. A tiny aperture of area 1.0×10⁻⁸ m² vents to vacuum in the molecular-flow regime. Find time constant and time for molecule count to halve."
+      },
+      "solution": {
+        "vi": "τ=4V/(A v_mean)=0.080/(4.0×10⁻⁶)=20000 s. N/N₀=exp(−t/τ)=1/2 ⇒ t=τ ln2≈13863 s≈3.85 h. Kết quả giả định lỗ luôn ở chế độ phân tử và không có khí quay lại.",
+        "en": "τ=4V/(A v_mean)=20000 s. N/N₀=exp(−t/τ)=1/2 gives t=τ ln2≈13863 s≈3.85 h. Assumes molecular flow throughout and no return flux."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "VN10B, items 40.4–40.17, PDF pp.80–81; concept mapping",
+      "assessment_eligible": false,
+      "learning_page": "./topic-phy203-a.html"
+    },
+    {
+      "id": "PHY203-A-V7238-2.2",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "thermal",
+      "level": 2,
+      "module": "PHY203-A",
+      "chapter": 1,
+      "stem": {
+        "vi": "Hai bình chứa cùng loại khí ở 250 K và 1000 K nối qua lỗ nhỏ. Ở trạng thái không dòng thuần, bình lạnh có p=0.30 Pa. Tìm áp suất bình nóng và tỷ số mật độ số nóng/lạnh.",
+        "en": "Two reservoirs contain the same gas at 250 K and 1000 K, joined by a tiny aperture. With zero net flow, cold pressure is 0.30 Pa. Find hot pressure and hot/cold number density ratio."
+      },
+      "solution": {
+        "vi": "p_hot/p_cold=√(1000/250)=2, nên p_hot=0.60 Pa. n_hot/n_cold=(p_hot/p_cold)(T_cold/T_hot)=2/4=0.50. Cân bằng thông lượng không đòi áp suất bằng nhau.",
+        "en": "p_hot/p_cold=√(1000/250)=2, hence p_hot=0.60 Pa. n_hot/n_cold=2×250/1000=0.50. Equal molecular flux does not require equal pressure."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "VN10B, items 40.4–40.17, PDF pp.80–81; concept mapping",
+      "assessment_eligible": false,
+      "learning_page": "./topic-phy203-a.html"
+    },
+    {
+      "id": "PHY103-A-V7238-3.1",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "thermal",
+      "level": 1,
+      "module": "PHY103-A",
+      "chapter": 1,
+      "stem": {
+        "vi": "Nhiệt lượng kế có nhiệt dung 50 J/K chứa 0.10 kg nước ở 20°C. Thả mẫu kim loại 0.20 kg ở 80°C, cân bằng 25°C. Lấy c_nước=4200 J/(kg K), bỏ qua thất thoát. Tìm c mẫu và kết quả nếu bỏ qua nhiệt dung bình.",
+        "en": "A calorimeter of heat capacity 50 J/K holds 0.10 kg water at 20°C. Add a 0.20 kg metal sample at 80°C; equilibrium is 25°C. Take water c=4200 J/(kg K), neglect losses. Infer sample c and result neglecting vessel capacity."
+      },
+      "solution": {
+        "vi": "Mẫu mất nhiệt 0.20c(80−25)=11c; nước+bình nhận (420+50)(25−20)=2350 J. c=2350/11≈213.6 J/(kg K). Bỏ qua bình: c=2100/11≈190.9 J/(kg K), thấp hơn khoảng 10.6%.",
+        "en": "Sample heat loss 11c equals water+vessel gain 2350 J. c≈213.6 J/(kg K). Neglecting vessel gives 2100/11≈190.9 J/(kg K), about 10.6% lower."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "VN10B, items 41.1–41.11 and 42.1–42.2, PDF pp.81–84; concept mapping",
+      "assessment_eligible": false,
+      "learning_page": "./topic-phy103-a.html"
+    },
+    {
+      "id": "PHY103-A-V7238-3.2",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "thermal",
+      "level": 1,
+      "module": "PHY103-A",
+      "chapter": 1,
+      "stem": {
+        "vi": "Một mẫu hợp kim lý tưởng gồm A có c=900 và B có c=400 J/(kg K). Đo được c_mix=600 J/(kg K). Tìm phần khối lượng A. Nếu sai số đo c_mix là ±25 J/(kg K) và c_A,c_B coi chính xác, tìm khoảng phần khối lượng.",
+        "en": "An ideal alloy contains A with c=900 and B with c=400 J/(kg K). Measured c_mix=600 J/(kg K). Find mass fraction A. If c_mix uncertainty is ±25 J/(kg K) and component values are treated as exact, find fraction interval."
+      },
+      "solution": {
+        "vi": "600=900w+400(1−w) ⇒ w=200/500=0.40. Biên sai số Δw=25/500=0.05, nên w từ 0.35 đến 0.45. Tất cả nằm trong [0,1]; chưa xét sai số mô hình hỗn hợp hay các c thành phần.",
+        "en": "600=900w+400(1−w) gives w=0.40. Uncertainty bound Δw=25/500=0.05, hence 0.35 to 0.45. All lie in [0,1]; mixture-model and component uncertainties are not included."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "VN10B, items 41.1–41.11 and 42.1–42.2, PDF pp.81–84; concept mapping",
+      "assessment_eligible": false,
+      "learning_page": "./topic-phy103-a.html"
     }
   ]
 }
