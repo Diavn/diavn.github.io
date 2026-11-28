@@ -2412,6 +2412,259 @@
       "rights": "original_draft",
       "source": "V-TALENT V7.2.3B",
       "assessment_eligible": false
+    },
+    {
+      "id": "PHY103-A-V7234-1.1",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "thermal",
+      "level": 1,
+      "module": "PHY103-A",
+      "chapter": 1,
+      "stem": {
+        "vi": "Một khung đo dài 0.50 m bằng hợp kim α=16×10⁻⁶ K⁻¹ được nung từ 20°C đến 60°C. Hai cảm biến cố định trên khung cách nhau ban đầu 0.30 m. Tìm độ tăng khoảng cách; nếu hệ thống chỉ cho phép sai lệch 0.05 mm, có đạt không?",
+        "en": "A 0.50 m instrument frame with α=16×10⁻⁶ K⁻¹ warms from 20°C to 60°C. Two sensors initially 0.30 m apart are fixed to it. Find their separation increase and test a 0.05 mm tolerance."
+      },
+      "solution": {
+        "vi": "Δd=0.30×16×10⁻⁶×40=0.000192 m=0.192 mm. Vượt 0.05 mm, không đạt; cần bù nhiệt hoặc giảm α. Chiều dài toàn khung không phải khoảng cách cảm biến.",
+        "en": "Δd=0.30×16×10⁻⁶×40=0.192 mm, above 0.05 mm. Thermal compensation or lower α is needed. Total frame length is not the sensor spacing."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "VN10B §35, PDF pp. 96–98, source items 46.1–46.7 (concept mapping; new exercises)",
+      "assessment_eligible": false,
+      "learning_page": "./topic-phy103-a.html"
+    },
+    {
+      "id": "PHY103-A-V7234-1.2",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "thermal",
+      "level": 1,
+      "module": "PHY103-A",
+      "chapter": 1,
+      "stem": {
+        "vi": "Bình đo 200 mL có hệ số nở thể tích 27×10⁻⁶ K⁻¹, chứa chất lỏng có β=900×10⁻⁶ K⁻¹ ở 20°C vừa đầy. Tăng 15 K. Tìm thể tích tràn và tỉ số khối lượng riêng của chất lỏng tại hai nhiệt độ, bỏ qua bay hơi.",
+        "en": "A 200 mL vessel with volume expansion coefficient 27×10⁻⁶ K⁻¹ is just full at 20°C of liquid with β=900×10⁻⁶ K⁻¹. Warm by 15 K. Find overflow volume and density ratio, neglecting evaporation."
+      },
+      "solution": {
+        "vi": "ΔV=200(900−27)×10⁻⁶×15=2.619 mL. Với cùng một phần chất lỏng, ρ₂/ρ₁=1/(1+900×10⁻⁶×15)=0.98668. Thể tích tràn tính theo nhiệt độ cuối trong mô hình tuyến tính.",
+        "en": "ΔV=200(900−27)×10⁻⁶×15=2.619 mL. For a fixed liquid parcel, ρ₂/ρ₁=1/(1+900×10⁻⁶×15)=0.98668. Overflow volume refers to final temperature in the linear model."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "VN10B §35, PDF pp. 96–98, source items 46.1–46.7 (concept mapping; new exercises)",
+      "assessment_eligible": false,
+      "learning_page": "./topic-phy103-a.html"
+    },
+    {
+      "id": "PHY103-A-V7234-1.3",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "thermal",
+      "level": 1,
+      "module": "PHY103-A",
+      "chapter": 1,
+      "stem": {
+        "vi": "Một lớp vật liệu trong linh kiện được kìm biến dạng dọc hoàn toàn, E=100 GPa, α=8×10⁻⁶ K⁻¹, giới hạn chảy 80 MPa. Ước lượng độ tăng nhiệt cực đại trước khi đạt giới hạn chảy trong mô hình đàn hồi một chiều. Nêu giới hạn của kết quả.",
+        "en": "A device material is fully restrained along one axis, E=100 GPa, α=8×10⁻⁶ K⁻¹, yield stress 80 MPa. Estimate maximum temperature rise before yielding in the 1D elastic model and state limitations."
+      },
+      "solution": {
+        "vi": "|σ|=EαΔT; ΔTmax=80×10⁶/(100×10⁹×8×10⁻⁶)=100 K. Kết quả bỏ qua ứng suất đa trục, phụ thuộc nhiệt độ của E và giới hạn chảy, mất ổn định và trượt liên kết.",
+        "en": "|σ|=EαΔT; ΔTmax=80×10⁶/(100×10⁹×8×10⁻⁶)=100 K. This neglects multiaxial stress, temperature-dependent properties, buckling and interface slip."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "VN10B §35, PDF pp. 96–98, source items 46.1–46.7 (concept mapping; new exercises)",
+      "assessment_eligible": false,
+      "learning_page": "./topic-phy103-a.html"
+    },
+    {
+      "id": "PHY202-F-V7234-1.1",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "fluids",
+      "level": 2,
+      "module": "PHY202-F",
+      "chapter": 1,
+      "stem": {
+        "vi": "Trong thí nghiệm màng xà phòng phẳng, thanh trượt 60 mm cân bằng với lực kéo bổ sung 3.6 mN sau khi trừ ma sát và trọng lượng. Tìm γ. Nếu dịch thanh 25 mm, công tăng diện tích là bao nhiêu?",
+        "en": "In a flat soap film experiment a 60 mm slider balances an additional 3.6 mN pull after friction and weight correction. Find γ and surface work for a 25 mm displacement."
+      },
+      "solution": {
+        "vi": "γ=F/(2ℓ)=0.0036/(2×0.060)=0.030 N/m. W=FΔx=9.0×10⁻⁵ J. Kiểm tra W=γ×2ℓΔx, giả sử γ không đổi.",
+        "en": "γ=F/(2ℓ)=0.0036/(2×0.060)=0.030 N/m. W=FΔx=9.0×10⁻⁵ J. Check W=γ×2ℓΔx for constant γ."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "VN10B §36, PDF pp. 98–99, source items 47.1–47.2 (concept mapping; new exercises)",
+      "assessment_eligible": false,
+      "learning_page": "./topic-phy202-f.html"
+    },
+    {
+      "id": "PHY202-F-V7234-1.2",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "fluids",
+      "level": 2,
+      "module": "PHY202-F",
+      "chapter": 1,
+      "stem": {
+        "vi": "Hai bản phẳng ưa nước cách nhau 0.20 mm, nước γ=0.072 N/m, ρ=1000 kg/m³, cosθ=1, g=9.81. Tìm chiều cao mao dẫn; so sánh với ống tròn đường kính 0.20 mm.",
+        "en": "Two wetting parallel plates are 0.20 mm apart, water γ=0.072 N/m, ρ=1000 kg/m³, cosθ=1, g=9.81. Find capillary rise and compare with a circular tube of 0.20 mm diameter."
+      },
+      "solution": {
+        "vi": "Bản phẳng h=2γ/(ρgd)=0.0734 m. Ống tròn r=0.10 mm cho h=2γ/(ρgr)=0.1468 m. Ống tròn cho chiều cao gấp đôi; bỏ qua kích thước bình và hiệu ứng cạnh.",
+        "en": "Plates give h=2γ/(ρgd)=0.0734 m. Tube r=0.10 mm gives h=2γ/(ρgr)=0.1468 m. Tube rise is twice as high; neglect reservoir and edge effects."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "VN10B §36, PDF pp. 98–99, source items 47.1–47.2 (concept mapping; new exercises)",
+      "assessment_eligible": false,
+      "learning_page": "./topic-phy202-f.html"
+    },
+    {
+      "id": "PHY202-F-V7234-1.3",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "fluids",
+      "level": 2,
+      "module": "PHY202-F",
+      "chapter": 1,
+      "stem": {
+        "vi": "Hai giọt cầu cùng thể tích hợp thành một giọt, không mất chất lỏng, γ không đổi. Nếu mỗi giọt ban đầu có R=0.50 mm, γ=0.050 N/m, tìm năng lượng bề mặt giảm và giải thích vì sao không nhất thiết toàn bộ trở thành động năng.",
+        "en": "Two equal spherical droplets coalesce without liquid loss at constant γ. Each initially has R=0.50 mm, γ=0.050 N/m. Find the surface energy decrease and explain why not all necessarily becomes kinetic energy."
+      },
+      "solution": {
+        "vi": "Bảo toàn thể tích: Rf=2^(1/3)R. ΔEs=4πγR²(2−2^(2/3))≈6.48×10⁻⁸ J. Năng lượng có thể phân bố vào dao động, động năng, nhiệt do nhớt và sóng bề mặt.",
+        "en": "Volume conservation gives Rf=2^(1/3)R. Surface energy released is 4πγR²(2−2^(2/3))≈6.48×10⁻⁸ J. It can feed oscillations, kinetic energy, viscous heating and surface waves."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "VN10B §36, PDF pp. 98–99, source items 47.1–47.2 (concept mapping; new exercises)",
+      "assessment_eligible": false,
+      "learning_page": "./topic-phy202-f.html"
+    },
+    {
+      "id": "PHY202-F-V7233-12.23",
+      "source_type": "adapted_open_source",
+      "format": "constructed_response",
+      "topic": "fluids",
+      "level": 2,
+      "module": "PHY202-F",
+      "chapter": 12,
+      "stem": {
+        "vi": "Nước chảy 40.0 L/s từ ống đường kính 9.00 cm vào vòi 3.00 cm cùng độ cao. Tìm độ giảm áp suất lý tưởng và độ cao tia nước phun thẳng lên, g=9.81, ρ=1000.",
+        "en": "Water flows at 40.0 L/s from a 9.00 cm hose into a 3.00 cm nozzle at equal elevation. Find ideal pressure drop and vertical jet height, g=9.81, ρ=1000."
+      },
+      "solution": {
+        "vi": "Q=0.0400 m³/s. v₁=4Q/(πd₁²)=6.29 m/s, v₂=56.59 m/s. Δp=ρ(v₂²−v₁²)/2≈1.58 MPa. h=v₂²/(2g)≈163 m; tổn thất và lực cản làm giảm độ cao thật.",
+        "en": "Q=0.0400 m³/s; v₁=6.29 m/s and v₂=56.59 m/s. Δp=ρ(v₂²−v₁²)/2≈1.58 MPa. h=v₂²/(2g)≈163 m; losses and drag reduce real height."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "CC BY 4.0; adapted; Download for free at https://openstax.org/details/books/college-physics-ap-courses.",
+      "source": "OpenStax, College Physics for AP Courses (2017), ch.12, PDF p.543, printed p.531. CC BY 4.0. Download for free at https://openstax.org/details/books/college-physics-ap-courses. Exercise 23",
+      "assessment_eligible": false,
+      "learning_page": "./topic-phy202-f.html"
+    },
+    {
+      "id": "PHY202-F-V7233-12.25",
+      "source_type": "adapted_open_source",
+      "format": "constructed_response",
+      "topic": "fluids",
+      "level": 2,
+      "module": "PHY202-F",
+      "chapter": 12,
+      "stem": {
+        "vi": "Nhà máy thủy điện có lưu lượng 650 m³/s và cột nước hữu ích lý tưởng 150 m. Tính công suất thế năng của dòng nước và tỉ số so với công suất điện trung bình 680 MW. Lấy ρ=1000, g=9.81.",
+        "en": "A hydroelectric station has 650 m³/s flow and ideal head 150 m. Find gravitational flow power and its ratio to average electric output 680 MW. Use ρ=1000, g=9.81."
+      },
+      "solution": {
+        "vi": "P=ρQgH=956.5 MW. P/680=1.41. Nếu hai đại lượng ứng với cùng chế độ vận hành, hiệu suất điện ước tính 680/956.5≈71.1%; không coi là hiệu suất đo chính xác nếu lưu lượng và công suất không đồng thời.",
+        "en": "P=ρQgH=956.5 MW; ratio to 680 MW is 1.41. If operating conditions match, implied electric efficiency ≈71.1%; not a measured efficiency if inputs are not simultaneous."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "CC BY 4.0; adapted; Download for free at https://openstax.org/details/books/college-physics-ap-courses.",
+      "source": "OpenStax, College Physics for AP Courses (2017), ch.12, PDF p.543, printed p.531. CC BY 4.0. Download for free at https://openstax.org/details/books/college-physics-ap-courses. Exercise 25",
+      "assessment_eligible": false,
+      "learning_page": "./topic-phy202-f.html"
+    },
+    {
+      "id": "PHY202-F-V7233-12.30",
+      "source_type": "adapted_open_source",
+      "format": "constructed_response",
+      "topic": "fluids",
+      "level": 2,
+      "module": "PHY202-F",
+      "chapter": 12,
+      "stem": {
+        "vi": "Hai bản kính trượt tương đối với tốc độ 1.00 cm/s, diện tích tiếp xúc 8.00 cm², lớp nước 20°C dày 0.500 mm. Lấy η=1.00 mPa·s, tính lực kéo ổn định.",
+        "en": "Two glass slides move relative to one another at 1.00 cm/s with 8.00 cm² contact area and a 0.500 mm water layer at 20°C. Use η=1.00 mPa·s; find steady pull."
+      },
+      "solution": {
+        "vi": "Dòng Couette lý tưởng: F=ηAv/d. Đổi SI: 0.001×0.0008×0.010/0.0005=1.60×10⁻⁵ N. Bỏ qua hiệu ứng cạnh và lực dính.",
+        "en": "Ideal Couette flow: F=ηAv/d=0.001×0.0008×0.010/0.0005=1.60×10⁻⁵ N. Neglect edge and adhesion effects."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "CC BY 4.0; adapted; Download for free at https://openstax.org/details/books/college-physics-ap-courses.",
+      "source": "OpenStax, College Physics for AP Courses (2017), ch.12, PDF p.543, printed p.531. CC BY 4.0. Download for free at https://openstax.org/details/books/college-physics-ap-courses. Exercise 30",
+      "assessment_eligible": false,
+      "learning_page": "./topic-phy202-f.html"
+    },
+    {
+      "id": "PHY202-F-V7233-12.31",
+      "source_type": "adapted_open_source",
+      "format": "constructed_response",
+      "topic": "fluids",
+      "level": 2,
+      "module": "PHY202-F",
+      "chapter": 12,
+      "stem": {
+        "vi": "Dung dịch glucose chảy 4.00 cm³/min trong mô hình Poiseuille. Thay bằng chất lỏng có cùng mật độ nhưng độ nhớt gấp 2.50 lần; các yếu tố khác không đổi. Tính lưu lượng mới.",
+        "en": "A glucose solution flows at 4.00 cm³/min in a Poiseuille model. Replace it by liquid of equal density and 2.50 times the viscosity, holding other factors fixed. Find new flow."
+      },
+      "solution": {
+        "vi": "Q∝1/η ở cùng chênh áp và hình học. Q₂=4.00/2.50=1.60 cm³/min. Giả thiết chất lỏng Newton và dòng tầng phát triển đầy đủ.",
+        "en": "Q∝1/η at fixed pressure difference and geometry. Q₂=4.00/2.50=1.60 cm³/min. Assumes Newtonian fully developed laminar flow."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "CC BY 4.0; adapted; Download for free at https://openstax.org/details/books/college-physics-ap-courses.",
+      "source": "OpenStax, College Physics for AP Courses (2017), ch.12, PDF p.543, printed p.531. CC BY 4.0. Download for free at https://openstax.org/details/books/college-physics-ap-courses. Exercise 31",
+      "assessment_eligible": false,
+      "learning_page": "./topic-phy202-f.html"
+    },
+    {
+      "id": "PHY202-F-V7233-12.32",
+      "source_type": "adapted_open_source",
+      "format": "constructed_response",
+      "topic": "fluids",
+      "level": 2,
+      "module": "PHY202-F",
+      "chapter": 12,
+      "stem": {
+        "vi": "Đoạn động mạch bán kính 10 mm, chênh áp 100 Pa và tốc độ trung bình 15 mm/s. Tính lực do chênh áp và công suất duy trì dòng.",
+        "en": "An artery segment has 10 mm radius, pressure drop 100 Pa and mean speed 15 mm/s. Find net pressure force and power maintaining flow."
+      },
+      "solution": {
+        "vi": "A=π×0.010²=3.142×10⁻⁴ m². F=ΔpA=0.0314 N. Q=Av=4.712×10⁻⁶ m³/s. P=ΔpQ=4.71×10⁻⁴ W; trong dòng ổn định, lực nhớt cân bằng lực áp suất.",
+        "en": "A=3.142×10⁻⁴ m²; F=ΔpA=0.0314 N. Q=Av=4.712×10⁻⁶ m³/s; P=ΔpQ=4.71×10⁻⁴ W. In steady fully developed flow viscous force balances pressure force."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "CC BY 4.0; adapted; Download for free at https://openstax.org/details/books/college-physics-ap-courses.",
+      "source": "OpenStax, College Physics for AP Courses (2017), ch.12, PDF p.543, printed p.531. CC BY 4.0. Download for free at https://openstax.org/details/books/college-physics-ap-courses. Exercise 32",
+      "assessment_eligible": false,
+      "learning_page": "./topic-phy202-f.html"
     }
   ]
 }
