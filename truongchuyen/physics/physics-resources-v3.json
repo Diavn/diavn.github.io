@@ -9856,9 +9856,9 @@
         ],
         "candidate_page": "physics-volume04-v63.html",
         "status": "illustrated_integrated_candidate",
-        "candidate_chapters": 45,
-        "candidate_practice_count": 108,
-        "candidate_figures": 44
+        "candidate_chapters": 46,
+        "candidate_practice_count": 110,
+        "candidate_figures": 45
       },
       {
         "id": "V05",
@@ -9873,9 +9873,9 @@
         ],
         "candidate_page": "physics-volume05-v63.html",
         "status": "illustrated_integrated_candidate",
-        "candidate_chapters": 16,
-        "candidate_practice_count": 32,
-        "candidate_figures": 16
+        "candidate_chapters": 17,
+        "candidate_practice_count": 34,
+        "candidate_figures": 17
       },
       {
         "id": "V06",
@@ -9890,9 +9890,9 @@
         ],
         "candidate_page": "physics-volume06-v63.html",
         "status": "illustrated_integrated_candidate",
-        "candidate_chapters": 16,
-        "candidate_practice_count": 32,
-        "candidate_figures": 16
+        "candidate_chapters": 17,
+        "candidate_practice_count": 34,
+        "candidate_figures": 17
       },
       {
         "id": "V07",
@@ -9906,9 +9906,9 @@
           "PHY205-B"
         ],
         "candidate_page": "physics-volume07-v64.html",
-        "candidate_chapters": 14,
-        "candidate_practice_count": 28,
-        "candidate_figures": 13,
+        "candidate_chapters": 15,
+        "candidate_practice_count": 30,
+        "candidate_figures": 14,
         "status": "illustrated_integrated_candidate"
       },
       {

@@ -2665,6 +2665,190 @@
       "source": "OpenStax, College Physics for AP Courses (2017), ch.12, PDF p.543, printed p.531. CC BY 4.0. Download for free at https://openstax.org/details/books/college-physics-ap-courses. Exercise 32",
       "assessment_eligible": false,
       "learning_page": "./topic-phy202-f.html"
+    },
+    {
+      "id": "PHY203-A-V7235-1.1",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "thermal",
+      "level": 2,
+      "module": "PHY203-A",
+      "chapter": 1,
+      "stem": {
+        "vi": "Phòng kín cứng 30 m³ có ρ_sat=20 g/m³ và độ ẩm tương đối 45%. Làm lạnh đến khi ρ_sat=7 g/m³, không thêm hoặc mất nước. Tìm lượng ngưng tụ và độ ẩm cuối.",
+        "en": "A sealed rigid 30 m³ room has saturation density 20 g/m³ and 45% relative humidity. Cool until saturation density is 7 g/m³, with no water added or lost. Find condensate and final humidity."
+      },
+      "solution": {
+        "vi": "Ban đầu m=30×20×0.45=270 g. Cuối hơi tối đa 30×7=210 g. Ngưng tụ 60 g, độ ẩm 100% ở cân bằng. Bỏ qua thể tích nước lỏng.",
+        "en": "Initial m=270 g; final vapor capacity=210 g. Condensate=60 g; final relative humidity=100% at equilibrium. Neglect liquid volume."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "VN10B §37, items 48.1–48.9, PDF pp.101–103; concept mapping, original problems",
+      "assessment_eligible": false,
+      "learning_page": "./topic-phy203-a.html"
+    },
+    {
+      "id": "PHY203-A-V7235-1.2",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "thermal",
+      "level": 2,
+      "module": "PHY203-A",
+      "chapter": 1,
+      "stem": {
+        "vi": "Không khí ở 300 K có p_sat=3.5 kPa, φ=60%, tổng áp suất 100 kPa. Tìm áp suất riêng phần hơi và khí khô; tính mật độ hơi với M=0.018 kg/mol, R=8.314.",
+        "en": "At 300 K air has p_sat=3.5 kPa, φ=60%, total pressure 100 kPa. Find vapor and dry air partial pressures and vapor density using M=0.018 kg/mol, R=8.314."
+      },
+      "solution": {
+        "vi": "pᵥ=0.6×3.5=2.1 kPa; p_dry=97.9 kPa. ρᵥ=0.018×2100/(8.314×300)=0.01516 kg/m³=15.2 g/m³.",
+        "en": "pᵥ=2.1 kPa; p_dry=97.9 kPa; ρᵥ=0.018×2100/(8.314×300)=0.01516 kg/m³=15.2 g/m³."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "VN10B §37, items 48.1–48.9, PDF pp.101–103; concept mapping, original problems",
+      "assessment_eligible": false,
+      "learning_page": "./topic-phy203-a.html"
+    },
+    {
+      "id": "PHY204-A-V7235-1.1",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "em",
+      "level": 2,
+      "module": "PHY204-A",
+      "chapter": 1,
+      "stem": {
+        "vi": "Hai quả cầu giống nhau có điện tích điểm tương đương, đo được q₁q₂=−45 nC² và sau tiếp xúc mỗi quả có độ lớn điện tích 2 nC. Tìm các cặp điện tích có thể, không biết dấu tổng.",
+        "en": "Identical spheres modeled as point charges have product q₁q₂=−45 nC²; after contact each has charge magnitude 2 nC. Find possible pairs without knowing total sign."
+      },
+      "solution": {
+        "vi": "S=±4 nC. Với S=4, phương trình x²−4x−45=0 cho 9 và −5 nC. Với S=−4, nghiệm 5 và −9 nC. Có thể hoán đổi nhãn. Cần phép đo dấu để phân biệt.",
+        "en": "S=±4 nC. S=4 gives roots 9 and −5 nC; S=−4 gives 5 and −9 nC. Labels may be exchanged. A sign measurement is needed."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "VN11A item 1.1, PDF pp.7–8; VPhO 2001 day 2 item 2.2, PDF p.5; concept mapping, original problems",
+      "assessment_eligible": false,
+      "learning_page": "./topic-phy204-a.html"
+    },
+    {
+      "id": "PHY204-A-V7235-1.2",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "em",
+      "level": 2,
+      "module": "PHY204-A",
+      "chapter": 1,
+      "stem": {
+        "vi": "Hai quả cầu dẫn bán kính 1 cm và 3 cm ở xa nhau nối bằng dây, tổng điện tích 24 nC, không có trường ngoài. Tìm điện tích từng quả ở gần đúng bỏ qua tương tác, rồi giải thích vì sao không chia đều.",
+        "en": "Two well-separated conducting spheres of radii 1 cm and 3 cm are wired together with total charge 24 nC and no external field. Find approximate charges neglecting mutual influence and explain unequal division."
+      },
+      "solution": {
+        "vi": "V₁≈kq₁/R₁=V₂≈kq₂/R₂ nên q₂=3q₁. Bảo toàn tổng cho 6 và 18 nC. Chia đều sẽ cho điện thế khác nhau; gần đúng mất chính xác khi khoảng cách không đủ lớn.",
+        "en": "Equal potential gives q₂=3q₁. Conservation gives 6 and 18 nC. Equal division would produce unequal potentials; the approximation deteriorates at smaller separations."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "VN11A item 1.1, PDF pp.7–8; VPhO 2001 day 2 item 2.2, PDF p.5; concept mapping, original problems",
+      "assessment_eligible": false,
+      "learning_page": "./topic-phy204-a.html"
+    },
+    {
+      "id": "PHY205-A-V7235-1.1",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "optics",
+      "level": 2,
+      "module": "PHY205-A",
+      "chapter": 1,
+      "stem": {
+        "vi": "Vật 0.20 kg treo lò xo có độ dãn cân bằng 5.0 cm, g=9.81. Tìm k, T. Nếu kéo xuống thêm 2 cm rồi thả, tìm tốc độ tại cân bằng.",
+        "en": "A 0.20 kg mass extends a spring by 5.0 cm at equilibrium, g=9.81. Find k and T. Pull down another 2 cm and release; find speed at equilibrium."
+      },
+      "solution": {
+        "vi": "k=mg/x₀=39.24 N/m; ω=√(g/x₀)=14.007 s⁻¹; T=0.4486 s. v_max=ωA=0.280 m/s. A<x₀ nên lò xo vẫn căng trong mô hình.",
+        "en": "k=39.24 N/m; ω=14.007 s⁻¹; T=0.4486 s. v_max=ωA=0.280 m/s. A<x₀ maintains tension."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "VN12A item 1.1, PDF p.8; concept mapping, original problems",
+      "assessment_eligible": false,
+      "learning_page": "./topic-phy205-a.html"
+    },
+    {
+      "id": "PHY205-A-V7235-1.2",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "optics",
+      "level": 2,
+      "module": "PHY205-A",
+      "chapter": 1,
+      "stem": {
+        "vi": "Một lò xo chỉ chịu kéo có x₀=3 cm. Học sinh dự đoán dao động điều hòa với A=5 cm. Kiểm định giả thiết và đề xuất cách sửa mô hình.",
+        "en": "A tension-only spring has equilibrium extension x₀=3 cm. A student predicts SHM with A=5 cm. Test the assumption and propose a model correction."
+      },
+      "solution": {
+        "vi": "Dự báo x_min=3−5=−2 cm, đòi lực đẩy mà lò xo không có. Khi x≤0 lực lò xo bằng 0, vật chuyển động dưới trọng lực; khi x>0 dùng mẍ=mg−kx. Ghép nghiệm với vị trí và vận tốc liên tục tại x=0. Không dùng một hàm cos cho cả chu kỳ.",
+        "en": "Predicted x_min=−2 cm requires a pushing force absent here. For x≤0 spring force vanishes and gravity governs motion; for x>0 use mẍ=mg−kx. Match continuous position and velocity at x=0. One cosine cannot describe the entire cycle."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "VN12A item 1.1, PDF p.8; concept mapping, original problems",
+      "assessment_eligible": false,
+      "learning_page": "./topic-phy205-a.html"
+    },
+    {
+      "id": "PHY204-D-V7235-1.1",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "em",
+      "level": 2,
+      "module": "PHY204-D",
+      "chapter": 1,
+      "stem": {
+        "vi": "Khung 80 vòng, diện tích mỗi vòng 25 cm², quay 30 vòng/s trong từ trường đều 0.15 T. Pháp tuyến ban đầu cùng chiều B. Viết e(t), tính giá trị hiệu dụng.",
+        "en": "An 80-turn coil of 25 cm² per turn rotates at 30 rev/s in a uniform 0.15 T field. Its normal initially aligns with B. Write e(t) and find RMS."
+      },
+      "solution": {
+        "vi": "A=0.0025 m²; ω=60π; E₀=80×0.0025×0.15×60π=1.8π≈5.655 V. e=1.8π sin(60πt) V theo quy ước đã chọn; E_rms=4.00 V.",
+        "en": "A=0.0025 m², ω=60π, E₀=1.8π≈5.655 V. With chosen orientation e=1.8π sin(60πt) V; E_rms=4.00 V."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "VN12B item 1.1, PDF p.8; concept mapping, original problems",
+      "assessment_eligible": false,
+      "learning_page": "./topic-phy204-d.html"
+    },
+    {
+      "id": "PHY204-D-V7235-1.2",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "em",
+      "level": 2,
+      "module": "PHY204-D",
+      "chapter": 1,
+      "stem": {
+        "vi": "Máy phát lý tưởng có E_rms=6 V cấp tải thuần trở 12 Ω, quay ω=100 rad/s. Tính công suất trung bình và moment cản trung bình; nếu tăng ω gấp đôi với B,N,A,R không đổi thì sao?",
+        "en": "An ideal generator gives 6 V RMS to a 12 Ω resistor at ω=100 rad/s. Find mean power and opposing mean torque. What changes if ω doubles with B,N,A,R fixed?"
+      },
+      "solution": {
+        "vi": "P=E_rms²/R=3 W; τ=P/ω=0.03 N·m. E_rms gấp đôi, P gấp bốn=12 W, τ gấp đôi=0.06 N·m. Bỏ qua điện trở trong và tự cảm.",
+        "en": "P=3 W, τ=P/ω=0.03 N·m. Doubling ω doubles E_rms, quadruples P to 12 W and doubles torque to 0.06 N·m. Neglect internal resistance and self-inductance."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "VN12B item 1.1, PDF p.8; concept mapping, original problems",
+      "assessment_eligible": false,
+      "learning_page": "./topic-phy204-d.html"
     }
   ]
 }
