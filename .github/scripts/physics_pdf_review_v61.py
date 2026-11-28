@@ -1,6 +1,9 @@
 from pathlib import Path
 from html.parser import HTMLParser
-import re, subprocess, unicodedata, sys
+import re, subprocess, unicodedata, sys, json, os
+PUBLIC='--public' in sys.argv
+REV=os.environ.get('GITHUB_SHA','local')[:12]
+
 
 ROOT=Path("truongchuyen/physics")
 OUT=Path("/tmp/vtalent-pdf-review")
@@ -26,6 +29,10 @@ SPECS=[
 ("physics-volume10-v65.html","V65",2),
 ("physics-olympiad-compendium-v59.html","V59",6),
 ("physics-volume11-v66.html","V66",2)]
+if PUBLIC:
+    reg=json.loads((ROOT/"physics-resources-v3.json").read_text(encoding="utf-8"))
+    SPECS=[(m["topic_page"],"V723F",2) for m in reg["modules"]]+[(v["candidate_page"],"V723F",2) for v in reg["master_series"]["volumes"]]
+    assert len(SPECS)==55 and len({x[0] for x in SPECS})==55
 class Reader(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
@@ -102,11 +109,24 @@ ID=re.compile(r"\bPHY(?:104|105|(?:101|102|103|201|202|203|204|205|206|207|208|2
 expected={}
 for filename,version,num in SPECS:
     p=Reader()
-    p.feed(prepare_figures((ROOT/filename).read_text(encoding="utf-8"),filename))
+    source=(ROOT/filename).read_text(encoding="utf-8")
+    if PUBLIC and filename.startswith("topic-"):
+        code=filename[6:-5].upper()
+        def article_tag(m):
+            return m[0] if "data-book=" in m[0] else m[0][:-1]+' data-book="'+code+'">'
+        source=re.sub(r"<article\b[^>]*>",article_tag,source)
+        # Existing topic pages put answers in details; preserve their solution status.
+        source=re.sub(r"<details\b[^>]*>\s*<summary>[\s\S]*?</summary>([\s\S]*?)</details>",r'<section class="solutions">\1</section>',source)
+    p.feed(prepare_figures(source,filename))
     assert len(p.books)==num,(filename,len(p.books))
     for (code,lang),parts in p.books.items():
         author="TS. Đặng Minh Tuấn" if lang=="vi" else "Dr. Dang Minh Tuan"
         title=parts[0][1]
+        if PUBLIC and filename.startswith("topic-"):
+            title=next(m["title"][lang] for m in reg["modules"] if m["id"]==code)
+        if PUBLIC:
+            # Move answer blocks to the end; do not silently drop content.
+            parts=[x for x in parts if not x[2]]+[("h3","Lời giải cuối sách" if lang=="vi" else "Full solutions",True)]+[x for x in parts if x[2]]
         question_ids=set(ID.findall(" ".join(v for t,v,s in parts if not s)))
         solution_ids=set(ID.findall(" ".join(v for t,v,s in parts if s)))
         assert question_ids==solution_ids,(code,lang,question_ids-solution_ids,solution_ids-question_ids)
@@ -116,9 +136,9 @@ for filename,version,num in SPECS:
         pre=r"\documentclass[11pt,a4paper,openany]{book}"+"\n"+r"\usepackage[margin=23mm]{geometry}\usepackage{fontspec}\setmainfont{DejaVu Serif}\usepackage{amsmath,amssymb,mathtools,microtype,graphicx,xurl}\usepackage[hidelinks]{hyperref}\urlstyle{same}\raggedright\sloppy\pagestyle{plain}\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\setlength{\emergencystretch}{5em}\setlength{\hfuzz}{0pt}\setcounter{secnumdepth}{0}\setcounter{tocdepth}{1}"
         if lang=="vi":pre+=r"\renewcommand{\chaptername}{Chương}\renewcommand{\contentsname}{Mục lục}"
         pre+=r"\hypersetup{pdfauthor={"+author+r"},pdftitle={V-TALENT Physics "+code+r" "+version+r"}}"
-        if code=="V04":
+        if code=="V04" or (PUBLIC and code in ("PHY202-F","PHY203-B")):
             pre+=r"\usepackage{fancyhdr}\setlength{\footskip}{17mm}\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\scriptsize Download for free at \url{https://openstax.org/details/books/college-physics-ap-courses}.\par\thepage}\renewcommand{\headrulewidth}{0pt}}\pagestyle{plain}"
-        pre+=r"\begin{document}\pagestyle{plain}\title{\Large V-TALENT Physics\par\medskip\large "+fmt(title)+r"}\author{"+author+r"}\date{2026 -- "+version+(" -- Bản thảo kiểm tra" if lang=="vi" else " -- Review candidate")+r"}\maketitle\tableofcontents"
+        pre+=r"\begin{document}\pagestyle{plain}\title{\Large V-TALENT Physics\par\medskip\large "+fmt(title)+r"}\author{"+author+r"}\date{2026 -- "+version+(" / "+REV if PUBLIC else "")+(" -- Bản thảo kiểm tra" if lang=="vi" else " -- Review candidate")+r"}\maketitle\tableofcontents"
         b=[]
         for tag,value,sol in parts[1:]:
             if not value or value==author:continue
@@ -133,9 +153,9 @@ for filename,version,num in SPECS:
                 b.append(r"\subsection{"+fmt(value)+"}")
             else:b.append(fmt(value))
         (OUT/(stem+".tex")).write_text(pre+"\n\n"+"\n\n".join(b)+r"\end{document}",encoding="utf-8")
-assert len(expected)==112
+assert len(expected)==(110 if PUBLIC else 112)
 report=["V-TALENT Physics PDF review: candidate builds, not independently validated textbooks.","Existing published PDFs (page counts and extracted IDs; not proof of correctness):"]
-for code in ["PHY101-A","PHY101-B","PHY102-A","PHY102-B","PHY102-C","PHY102-D"]:
+for code in ([] if PUBLIC else ["PHY101-A","PHY101-B","PHY102-A","PHY102-B","PHY102-C","PHY102-D"]):
     for lang in ["vi","en"]:
         pdf=ROOT/"physics-pdfs"/(code+"-"+lang+".pdf")
         info=subprocess.check_output(["pdfinfo",str(pdf)],text=True)
@@ -178,3 +198,11 @@ report+=["Errors: "+str(errors),"Manual visual inspection and independent soluti
 (OUT/"quality-report.txt").write_text("\n".join(report),encoding="utf-8")
 print("\n".join(report))
 if errors:sys.exit(1)
+if PUBLIC:
+    manifest={}
+    for stem,(author,ids,figures) in expected.items():
+        code,version,lang=stem.rsplit("-",2)
+        pdf=OUT/(stem+".pdf")
+        info=subprocess.check_output(["pdfinfo",str(pdf)],text=True)
+        manifest[code+"-"+lang]={"file":pdf.name,"pages":int(re.search(r"^Pages:\s+(\d+)",info,re.M).group(1)),"ids":len(ids),"figures":figures}
+    (OUT/"public-manifest.json").write_text(json.dumps(manifest),encoding="utf-8")
