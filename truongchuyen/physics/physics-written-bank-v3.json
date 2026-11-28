@@ -1752,6 +1752,270 @@
       "rights": "original_draft",
       "source": "V-TALENT textbook series",
       "assessment_eligible": false
+    },
+    {
+      "id": "PHY102-C-V723-1.1",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "fluids",
+      "level": 1,
+      "module": "PHY102-C",
+      "chapter": 1,
+      "stem": {
+        "vi": "Bình mở chứa dầu ρ=850 kg/m³ cao 0.40 m trên nước ρ=1000 kg/m³ cao 0.25 m. Tìm áp suất dư đáy và lực do áp suất dư trên đáy 0.03 m²; g=10.",
+        "en": "An open tank contains 0.40 m of oil (850 kg/m³) above 0.25 m of water (1000 kg/m³). Find bottom gauge pressure and gauge force on a 0.03 m² base; g=10."
+      },
+      "solution": {
+        "vi": "Cộng độ tăng áp suất từng lớp: p=850×10×0.40+1000×10×0.25=5900 Pa. Áp suất đáy đều, F=pA=177 N.",
+        "en": "Add layer pressure increments: p=850×10×0.40+1000×10×0.25=5900 Pa. Uniform bottom pressure gives F=pA=177 N."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "V-TALENT textbook V7.2.3",
+      "assessment_eligible": false
+    },
+    {
+      "id": "PHY102-C-V723-1.2",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "fluids",
+      "level": 1,
+      "module": "PHY102-C",
+      "chapter": 1,
+      "stem": {
+        "vi": "Khối gỗ 0.008 m³, ρ=650 kg/m³, nổi trong nước. Thêm tải nhỏ không chiếm thể tích nước; tìm tải lớn nhất để phần chìm không quá 90% thể tích.",
+        "en": "A wooden block of volume 0.008 m³ and density 650 kg/m³ floats in water (1000 kg/m³). A small load displaces no water. Find its maximum mass so submerged fraction is at most 90%."
+      },
+      "solution": {
+        "vi": "Khối lượng gỗ 5.2 kg. Tại giới hạn, khối lượng nước bị chiếm chỗ 1000×0.9×0.008=7.2 kg. Cân bằng lực cho tải 2.0 kg; chưa xét ổn định lật.",
+        "en": "Wood mass is 5.2 kg. At the limit displaced mass is 1000×0.9×0.008=7.2 kg. Vertical force balance gives a 2.0 kg load; overturning stability is not assessed."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "V-TALENT textbook V7.2.3",
+      "assessment_eligible": false
+    },
+    {
+      "id": "PHY103-A-V723-1.1",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "thermal",
+      "level": 1,
+      "module": "PHY103-A",
+      "chapter": 1,
+      "stem": {
+        "vi": "Trộn 0.30 kg nước ở 70°C với 0.20 kg nước ở 20°C trong bình nhiệt dung 420 J/K ban đầu 20°C, cách nhiệt; c=4200. Tìm T cuối.",
+        "en": "Mix 0.30 kg water at 70°C with 0.20 kg at 20°C in an insulated vessel of heat capacity 420 J/K initially at 20°C; c=4200. Find final T."
+      },
+      "solution": {
+        "vi": "1260(70−T)=(840+420)(T−20). Hai nhiệt dung bằng nhau nên T=45°C.",
+        "en": "1260(70−T)=(840+420)(T−20). Equal thermal capacities yield T=45°C."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "V-TALENT textbook V7.2.3",
+      "assessment_eligible": false
+    },
+    {
+      "id": "PHY103-A-V723-1.2",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "thermal",
+      "level": 1,
+      "module": "PHY103-A",
+      "chapter": 1,
+      "stem": {
+        "vi": "Thanh dài 0.80 m, α=12×10⁻⁶ K⁻¹, nóng thêm 75 K, nở tự do. Tìm ΔL; giải thích nếu hai đầu bị giữ cứng.",
+        "en": "A 0.80 m rod with α=12×10⁻⁶ K⁻¹ heats by 75 K, expanding freely. Find ΔL and explain what changes if both ends are fixed."
+      },
+      "solution": {
+        "vi": "ΔL=αLΔT=0.00072 m=0.72 mm. Nếu giữ cứng, độ biến dạng tổng bằng 0; trong đàn hồi tuyến tính một chiều ứng suất nén σ=−EαΔT. Không thể tính số nếu thiếu E.",
+        "en": "ΔL=αLΔT=0.00072 m=0.72 mm. If rigidly fixed, total strain is zero; in 1D linear elasticity compressive stress is σ=−EαΔT. A numerical stress requires E."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "V-TALENT textbook V7.2.3",
+      "assessment_eligible": false
+    },
+    {
+      "id": "PHY202-F-V723-1.1",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "fluids",
+      "level": 2,
+      "module": "PHY202-F",
+      "chapter": 1,
+      "stem": {
+        "vi": "Hai ống tròn dài bằng nhau nối song song, cùng η, bán kính R và 2R. Dòng tầng phát triển, cùng Δp. Tìm tỷ số lưu lượng và tỷ phần qua ống lớn.",
+        "en": "Two equal-length circular pipes in parallel have radii R and 2R and the same η. Fully developed laminar flow shares Δp. Find flow ratio and fraction through the larger pipe."
+      },
+      "solution": {
+        "vi": "Q∝R⁴ nên Q₂/Q₁=16, Q₂/(Q₁+Q₂)=16/17≈94.1%. Điều kiện dòng tầng phải được kiểm tra riêng cho cả hai ống.",
+        "en": "Q∝R⁴ gives Q₂/Q₁=16 and Q₂/(Q₁+Q₂)=16/17≈94.1%. Verify laminar conditions in both pipes."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "V-TALENT textbook V7.2.3",
+      "assessment_eligible": false
+    },
+    {
+      "id": "PHY202-F-V723-1.2",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "fluids",
+      "level": 2,
+      "module": "PHY202-F",
+      "chapter": 1,
+      "stem": {
+        "vi": "Giọt nước cầu bán kính 0.10 mm, γ=0.072 N/m. Tìm chênh áp trong–ngoài. Nếu là bọt xà phòng cùng R và γ thì sao?",
+        "en": "A spherical water droplet has radius 0.10 mm, γ=0.072 N/m. Find inside–outside pressure difference. Compare a thin soap bubble of the same R and γ."
+      },
+      "solution": {
+        "vi": "Cân bằng lực nửa cầu ΔpπR²=2πRγ ⇒ Δp=2γ/R=1440 Pa. Bọt hai mặt nhân đôi: 2880 Pa, bỏ qua bề dày màng.",
+        "en": "Hemisphere force balance ΔpπR²=2πRγ gives Δp=2γ/R=1440 Pa. Two interfaces double this to 2880 Pa for a negligibly thin film."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "V-TALENT textbook V7.2.3",
+      "assessment_eligible": false
+    },
+    {
+      "id": "PHY203-A-V723-1.1",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "thermal",
+      "level": 2,
+      "module": "PHY203-A",
+      "chapter": 1,
+      "stem": {
+        "vi": "Bình cứng 8 L chứa 0.4 mol khí lý tưởng ở 320 K. Tìm p tuyệt đối và U nếu khí đơn nguyên tử; R=8.314.",
+        "en": "A rigid 8 L vessel contains 0.4 mol ideal gas at 320 K. Find absolute p and U for monatomic gas; R=8.314."
+      },
+      "solution": {
+        "vi": "p=nRT/V=0.4×8.314×320/0.008=133024 Pa. U=3nRT/2=1596.288 J≈1.60 kJ.",
+        "en": "p=nRT/V=133024 Pa. U=3nRT/2=1596.288 J≈1.60 kJ."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "V-TALENT textbook V7.2.3",
+      "assessment_eligible": false
+    },
+    {
+      "id": "PHY203-A-V723-1.2",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "thermal",
+      "level": 2,
+      "module": "PHY203-A",
+      "chapter": 1,
+      "stem": {
+        "vi": "Khí He ở 600 K và Ar ở 300 K, M lần lượt 4 và 40 g/mol. So tỷ số vrms và năng lượng tịnh tiến trung bình mỗi hạt.",
+        "en": "He at 600 K and Ar at 300 K have M=4 and 40 g/mol. Compare RMS speeds and mean translational energies per particle."
+      },
+      "solution": {
+        "vi": "vrms,He/vrms,Ar=√[(600/4)/(300/40)]=√20≈4.47. Năng lượng mỗi hạt ∝T nên tỷ số 2, không phải 20.",
+        "en": "RMS ratio=√[(600/4)/(300/40)]=√20≈4.47. Mean energy per particle scales with T, giving ratio 2, not 20."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "V-TALENT textbook V7.2.3",
+      "assessment_eligible": false
+    },
+    {
+      "id": "PHY203-B-V723-1.1",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "thermal",
+      "level": 2,
+      "module": "PHY203-B",
+      "chapter": 1,
+      "stem": {
+        "vi": "Khí lý tưởng 2 mol nén đẳng nhiệt thuận nghịch từ 6 L còn 2 L ở 350 K. Tính W, Q theo quy ước trên; R=8.314.",
+        "en": "Two moles of ideal gas are reversibly compressed isothermally from 6 L to 2 L at 350 K. Find W and Q using the above convention; R=8.314."
+      },
+      "solution": {
+        "vi": "ΔU=0. W=2×8.314×350 ln(1/3)≈−6393.7 J. Q=W<0; khí tỏa nhiệt bằng độ lớn công nhận.",
+        "en": "ΔU=0. W=2×8.314×350 ln(1/3)≈−6393.7 J. Q=W<0; heat leaves by the same magnitude as work input."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "V-TALENT textbook V7.2.3",
+      "assessment_eligible": false
+    },
+    {
+      "id": "PHY203-B-V723-1.2",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "thermal",
+      "level": 2,
+      "module": "PHY203-B",
+      "chapter": 1,
+      "stem": {
+        "vi": "Chip 18 W có lớp tiếp xúc R=0.5 K/W nối tiếp tản nhiệt 1.5 K/W; môi trường 25°C. Tìm nhiệt độ chip và nhiệt độ nút giữa hai điện trở.",
+        "en": "An 18 W chip has contact resistance 0.5 K/W in series with a 1.5 K/W heatsink; ambient 25°C. Find chip and intermediate node temperatures."
+      },
+      "solution": {
+        "vi": "Tchip=25+18(0.5+1.5)=61°C. Nút giữa T=25+18×1.5=52°C. Kiểm tra chênh qua tiếp xúc 9 K.",
+        "en": "Tchip=25+18(0.5+1.5)=61°C. Intermediate node T=25+18×1.5=52°C. Contact drop is 9 K."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "V-TALENT textbook V7.2.3",
+      "assessment_eligible": false
+    },
+    {
+      "id": "PHY203-C-V723-1.1",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "thermal",
+      "level": 2,
+      "module": "PHY203-C",
+      "chapter": 1,
+      "stem": {
+        "vi": "Hai nguồn lớn 500 K và 300 K trao đổi trực tiếp 600 J từ nóng sang lạnh. Tính entropy mỗi nguồn và tổng.",
+        "en": "Two large reservoirs at 500 K and 300 K exchange 600 J directly from hot to cold. Find each entropy change and the total."
+      },
+      "solution": {
+        "vi": "ΔSh=−600/500=−1.2 J/K; ΔSc=600/300=2 J/K; tổng 0.8 J/K>0. Đây là quá trình bất thuận nghịch.",
+        "en": "ΔSh=−1.2 J/K; ΔSc=2 J/K; total 0.8 J/K>0. The process is irreversible."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "V-TALENT textbook V7.2.3",
+      "assessment_eligible": false
+    },
+    {
+      "id": "PHY203-C-V723-1.2",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "thermal",
+      "level": 2,
+      "module": "PHY203-C",
+      "chapter": 1,
+      "stem": {
+        "vi": "Hệ hai mức E₀=0, E₁=Δ, g₀=1, g₁=4. Tại Δ=kBT ln8, tìm xác suất mức trên; xét T→∞ với Δ cố định.",
+        "en": "Two levels E₀=0, E₁=Δ have degeneracies g₀=1, g₁=4. At Δ=kBT ln8, find upper-level probability; take T→∞ at fixed Δ."
+      },
+      "solution": {
+        "vi": "Trọng số mức trên 4/8=0.5, Z=1.5, p₁=1/3. Khi T→∞, exp(−Δ/kBT)→1, p₁→4/5 do suy biến.",
+        "en": "Upper weight 4/8=0.5, Z=1.5, p₁=1/3. As T→∞, exponential tends to 1 and p₁→4/5 due to degeneracy."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "V-TALENT textbook V7.2.3",
+      "assessment_eligible": false
     }
   ]
 }
