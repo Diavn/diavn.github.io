@@ -2324,6 +2324,94 @@
       "rights": "CC BY 4.0; adaptation; Download for free at https://openstax.org/details/books/college-physics-ap-courses.",
       "source": "OpenStax AP College Physics 2017, ch.15 exercise 17, PDF p.687, print p.675",
       "assessment_eligible": false
+    },
+    {
+      "id": "PHY203-B-V7232-1.1",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "thermal",
+      "level": 2,
+      "module": "PHY203-B",
+      "chapter": 1,
+      "stem": {
+        "vi": "Động cơ Carnot giữa 800 K và 320 K sinh 1.20 kJ công mỗi chu trình. Tìm Qh, Qc và biến thiên entropy hai nguồn.",
+        "en": "A Carnot engine between 800 K and 320 K produces 1.20 kJ per cycle. Find Qh, Qc and both reservoir entropy changes."
+      },
+      "solution": {
+        "vi": "η=1−320/800=0.60. Qh=W/η=2.00 kJ, Qc=0.80 kJ. ΔSh=−2000/800=−2.50 J/K; ΔSc=800/320=2.50 J/K; tổng bằng 0.",
+        "en": "η=1−320/800=0.60. Qh=W/η=2.00 kJ and Qc=0.80 kJ. ΔSh=−2000/800=−2.50 J/K; ΔSc=800/320=2.50 J/K; total zero."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "V-TALENT V7.2.3B",
+      "assessment_eligible": false
+    },
+    {
+      "id": "PHY203-B-V7232-1.2",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "thermal",
+      "level": 2,
+      "module": "PHY203-B",
+      "chapter": 1,
+      "stem": {
+        "vi": "Chu trình Otto lý tưởng với γ=1.4, tỷ số nén 8.0. Tìm hiệu suất và công khi nhận 600 J nhiệt. Nếu tỷ số nén tăng lên 12, hiệu suất thay đổi thế nào?",
+        "en": "An ideal Otto cycle has γ=1.4 and compression ratio 8.0. Find efficiency and work for 600 J heat input. How does efficiency change at ratio 12?"
+      },
+      "solution": {
+        "vi": "η₈=1−8^(−0.4)=0.5647; W≈339 J. η₁₂=1−12^(−0.4)=0.6299; tăng khoảng 6.5 điểm phần trăm. Đây là hiệu suất chu trình khí lý tưởng.",
+        "en": "η₈=1−8^(−0.4)=0.5647; W≈339 J. η₁₂=1−12^(−0.4)=0.6299; an increase of about 6.5 percentage points. This is ideal gas cycle efficiency."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "V-TALENT V7.2.3B",
+      "assessment_eligible": false
+    },
+    {
+      "id": "PHY203-C-V7232-1.1",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "thermal",
+      "level": 2,
+      "module": "PHY203-C",
+      "chapter": 1,
+      "stem": {
+        "vi": "Trong môi trường một chiều vô hạn, D=4×10⁻¹⁰ m²/s. Tìm thời gian để độ dịch chuyển RMS đạt 0.20 mm. Muốn gấp đôi RMS cần thời gian bao lâu?",
+        "en": "In an infinite 1D medium D=4×10⁻¹⁰ m²/s. Find time for RMS displacement of 0.20 mm. How long to double RMS?"
+      },
+      "solution": {
+        "vi": "t=xrms²/(2D)=(2×10⁻⁴)²/(8×10⁻¹⁰)=50 s. Khi RMS gấp đôi, thời gian gấp bốn: 200 s. Giả thiết D không đổi.",
+        "en": "t=xrms²/(2D)=(2×10⁻⁴)²/(8×10⁻¹⁰)=50 s. Doubling RMS quadruples time to 200 s. Assumes constant D."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "V-TALENT V7.2.3B",
+      "assessment_eligible": false
+    },
+    {
+      "id": "PHY203-C-V7232-1.2",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "thermal",
+      "level": 2,
+      "module": "PHY203-C",
+      "chapter": 1,
+      "stem": {
+        "vi": "Vật nhiệt dung 80 J/K có hA=2.0 W/K, ban đầu 75°C trong phòng 25°C. Giả sử mô hình nhiệt độ đồng đều. Tìm τ và nhiệt độ sau 40 s; nêu một phép kiểm tra mô hình.",
+        "en": "A body of thermal capacity 80 J/K has hA=2.0 W/K and starts at 75°C in a 25°C room. Assuming lumped temperature, find τ and temperature after 40 s; propose a model check."
+      },
+      "solution": {
+        "vi": "τ=80/2=40 s. T=25+50exp(−1)=43.4°C. Đo nhiều thời điểm, vẽ ln[(T−25)/50] theo t; nếu mô hình đúng, độ dốc −1/40 s⁻¹. Kiểm tra Bi và độ đồng đều nhiệt độ.",
+        "en": "τ=80/2=40 s. T=25+50exp(−1)=43.4°C. Measure at multiple times and plot ln[(T−25)/50] versus t; the model predicts slope −1/40 s⁻¹. Check Bi and temperature uniformity."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "V-TALENT V7.2.3B",
+      "assessment_eligible": false
     }
   ]
 }

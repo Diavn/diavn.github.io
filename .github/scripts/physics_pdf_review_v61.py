@@ -71,6 +71,7 @@ SPECIAL.update({"⁺":r"\textsuperscript{+}","⁻":r"\textsuperscript{-}","∝":
 SPECIAL.update({"ₓ":r"\ensuremath{_x}","ₙ":r"\ensuremath{_n}","ₖ":r"\ensuremath{_k}","ₘ":r"\ensuremath{_m}","ₛ":r"\ensuremath{_s}","ᵗ":r"\textsuperscript{t}","′":r"\ensuremath{^\prime}"})
 SPECIAL.update({"≫":r"\ensuremath{\gg}","√":r"\ensuremath{\surd}","∥":r"\ensuremath{\parallel}"})
 SPECIAL.update({"ℓ":r"\ensuremath{\ell}","ₜ":r"\textsubscript{t}","†":r"\ensuremath{\dagger}"})
+SPECIAL.update({"∮":r"\ensuremath{\oint}"})
 def prepare_figures(text, filename):
     counter=0
     def replace(m):
