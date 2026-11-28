@@ -2016,6 +2016,314 @@
       "rights": "original_draft",
       "source": "V-TALENT textbook V7.2.3",
       "assessment_eligible": false
+    },
+    {
+      "id": "PHY202-F-V7231-12.1",
+      "source_type": "adapted_open_source",
+      "format": "constructed_response",
+      "topic": "fluids",
+      "level": 2,
+      "module": "PHY202-F",
+      "chapter": 12,
+      "stem": {
+        "vi": "Xe chạy 100 km/h, tiêu thụ trung bình 1 L xăng mỗi 10.0 km. Tìm lưu lượng xăng đến động cơ theo cm³/s.",
+        "en": "A car travels at 100 km/h and uses 1 L of fuel per 10.0 km. Find the average fuel flow in cm³/s."
+      },
+      "solution": {
+        "vi": "Mỗi giờ dùng 100/10=10 L. Đổi 10 L thành 10000 cm³ và 1 h thành 3600 s: Q=10000/3600=2.78 cm³/s.",
+        "en": "Fuel use is 100/10=10 L/h. Convert to 10000 cm³ per 3600 s: Q=2.78 cm³/s."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "source_read_solution_authored_not_independently_reviewed",
+      "rights": "CC BY 4.0; adaptation; Download for free at https://openstax.org/details/books/college-physics-ap-courses.",
+      "source": "OpenStax AP College Physics 2017, ch.12 exercise 1, PDF p.542, print p.530",
+      "assessment_eligible": false
+    },
+    {
+      "id": "PHY202-F-V7231-12.2",
+      "source_type": "adapted_open_source",
+      "format": "constructed_response",
+      "topic": "fluids",
+      "level": 2,
+      "module": "PHY202-F",
+      "chapter": 12,
+      "stem": {
+        "vi": "Tim người trưởng thành lúc nghỉ bơm 5.00 L/min. Đổi sang cm³/s và m³/s.",
+        "en": "A resting adult's heart pumps 5.00 L/min. Convert to cm³/s and m³/s."
+      },
+      "solution": {
+        "vi": "1 L=1000 cm³=0.001 m³; 1 min=60 s. Q=5000/60=83.3 cm³/s=8.33×10⁻⁵ m³/s.",
+        "en": "Using 1 L=1000 cm³=0.001 m³ and 1 min=60 s gives Q=5000/60=83.3 cm³/s=8.33×10⁻⁵ m³/s."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "source_read_solution_authored_not_independently_reviewed",
+      "rights": "CC BY 4.0; adaptation; Download for free at https://openstax.org/details/books/college-physics-ap-courses.",
+      "source": "OpenStax AP College Physics 2017, ch.12 exercise 2, PDF p.542, print p.530",
+      "assessment_eligible": false
+    },
+    {
+      "id": "PHY202-F-V7231-12.3",
+      "source_type": "adapted_open_source",
+      "format": "constructed_response",
+      "topic": "fluids",
+      "level": 2,
+      "module": "PHY202-F",
+      "chapter": 12,
+      "stem": {
+        "vi": "Máu từ tim đi vào động mạch chủ bán kính 1.0 cm với lưu lượng 5.0 L/min. Tìm tốc độ trung bình.",
+        "en": "Blood enters an aorta of radius 1.0 cm at 5.0 L/min. Find mean blood speed."
+      },
+      "solution": {
+        "vi": "Q=5.0×10⁻³/60 m³/s; A=π(0.010)² m². Từ Q=Av, v=0.265 m/s, làm tròn 0.27 m/s. Đây là vận tốc trung bình qua tiết diện.",
+        "en": "Q=5.0×10⁻³/60 m³/s and A=π(0.010)² m². From Q=Av, v=0.265 m/s, or 0.27 m/s to two significant figures. This is cross-sectional mean speed."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "source_read_solution_authored_not_independently_reviewed",
+      "rights": "CC BY 4.0; adaptation; Download for free at https://openstax.org/details/books/college-physics-ap-courses.",
+      "source": "OpenStax AP College Physics 2017, ch.12 exercise 3, PDF p.542, print p.530",
+      "assessment_eligible": false
+    },
+    {
+      "id": "PHY202-F-V7231-12.4",
+      "source_type": "adapted_open_source",
+      "format": "constructed_response",
+      "topic": "fluids",
+      "level": 2,
+      "module": "PHY202-F",
+      "chapter": 12,
+      "stem": {
+        "vi": "Máu chảy trong động mạch bán kính 2 mm với tốc độ trung bình 40 cm/s. Tìm lưu lượng và thể tích qua tiết diện trong 30 s.",
+        "en": "Blood flows through an artery of radius 2 mm at 40 cm/s mean speed. Find volume flow rate and volume passing in 30 s."
+      },
+      "solution": {
+        "vi": "A=π(0.002)²; v=0.40 m/s. Q=5.03×10⁻⁶ m³/s=5.03 cm³/s. V=Qt=151 cm³, giả sử dòng ổn định.",
+        "en": "A=π(0.002)²; v=0.40 m/s. Q=5.03×10⁻⁶ m³/s=5.03 cm³/s. V=Qt=151 cm³, assuming steady flow."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "source_read_solution_authored_not_independently_reviewed",
+      "rights": "CC BY 4.0; adaptation; Download for free at https://openstax.org/details/books/college-physics-ap-courses.",
+      "source": "OpenStax AP College Physics 2017, ch.12 exercise 4, PDF p.542, print p.530",
+      "assessment_eligible": false
+    },
+    {
+      "id": "PHY202-F-V7231-12.6",
+      "source_type": "adapted_open_source",
+      "format": "constructed_response",
+      "topic": "fluids",
+      "level": 2,
+      "module": "PHY202-F",
+      "chapter": 12,
+      "stem": {
+        "vi": "Động mạch tiết diện 1.00 cm² phân thành 18 nhánh, mỗi nhánh tiết diện trung bình 0.400 cm². Tính hệ số giảm tốc độ trung bình.",
+        "en": "An artery of area 1.00 cm² branches into 18 vessels of mean area 0.400 cm². By what factor is mean speed reduced?"
+      },
+      "solution": {
+        "vi": "Tổng tiết diện nhánh=7.20 cm². Bảo toàn lưu lượng cho tốc độ trung bình có trọng số diện tích v₂/v₁=1/7.20. Tốc độ giảm 7.20 lần; từng nhánh riêng cần phân bố lưu lượng.",
+        "en": "Total branch area is 7.20 cm². Flow conservation gives area-weighted mean v₂/v₁=1/7.20. Speed decreases by a factor of 7.20; individual branch speeds need flow allocation."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "source_read_solution_authored_not_independently_reviewed",
+      "rights": "CC BY 4.0; adaptation; Download for free at https://openstax.org/details/books/college-physics-ap-courses.",
+      "source": "OpenStax AP College Physics 2017, ch.12 exercise 6, PDF p.542, print p.530",
+      "assessment_eligible": false
+    },
+    {
+      "id": "PHY202-F-V7231-12.9",
+      "source_type": "adapted_open_source",
+      "format": "constructed_response",
+      "topic": "fluids",
+      "level": 2,
+      "module": "PHY202-F",
+      "chapter": 12,
+      "stem": {
+        "vi": "Bể bơi 80000 L được cấp nước từ (a) vòi 60 L/min hoặc (b) dòng sông chuyển hướng toàn bộ 5000 m³/s. Tính thời gian đầy bể theo mô hình lưu lượng không đổi.",
+        "en": "An 80000 L pool is filled by (a) a 60 L/min hose or (b) an entire diverted river of 5000 m³/s. Estimate filling times at constant flow."
+      },
+      "solution": {
+        "vi": "(a) t=80000/60=1333 min≈22.2 h. (b) 80000 L=80 m³; t=80/5000=0.016 s. Kết quả (b) chỉ là phép tính lý tưởng, không khả thi với hình học bể thực.",
+        "en": "(a) t=80000/60=1333 min≈22.2 h. (b) V=80 m³; t=80/5000=0.016 s. Part (b) is a formal ideal estimate, not a realistic pool filling scenario."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "source_read_solution_authored_not_independently_reviewed",
+      "rights": "CC BY 4.0; adaptation; Download for free at https://openstax.org/details/books/college-physics-ap-courses.",
+      "source": "OpenStax AP College Physics 2017, ch.12 exercise 9, PDF p.542, print p.530",
+      "assessment_eligible": false
+    },
+    {
+      "id": "PHY202-F-V7231-12.13",
+      "source_type": "adapted_open_source",
+      "format": "constructed_response",
+      "topic": "fluids",
+      "level": 2,
+      "module": "PHY202-F",
+      "chapter": 12,
+      "stem": {
+        "vi": "Nước chảy 2.00 m/s trong ống đường kính trong 1.60 cm. Tìm lưu lượng L/s và đường kính vòi phun nếu tốc độ ở vòi là 15.0 m/s.",
+        "en": "Water moves at 2.00 m/s in a hose of internal diameter 1.60 cm. Find flow in L/s and nozzle diameter for a nozzle speed of 15.0 m/s."
+      },
+      "solution": {
+        "vi": "Q=π(0.008)²×2=4.02×10⁻⁴ m³/s=0.402 L/s. Từ A₁v₁=A₂v₂: d₂=d₁√(v₁/v₂)=1.60√(2/15)=0.584 cm. Bỏ qua thay đổi mật độ và rò rỉ.",
+        "en": "Q=π(0.008)²×2=4.02×10⁻⁴ m³/s=0.402 L/s. Continuity gives d₂=d₁√(v₁/v₂)=1.60√(2/15)=0.584 cm, neglecting density changes and leakage."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "source_read_solution_authored_not_independently_reviewed",
+      "rights": "CC BY 4.0; adaptation; Download for free at https://openstax.org/details/books/college-physics-ap-courses.",
+      "source": "OpenStax AP College Physics 2017, ch.12 exercise 13, PDF p.542, print p.530",
+      "assessment_eligible": false
+    },
+    {
+      "id": "PHY202-F-V7231-12.14",
+      "source_type": "adapted_open_source",
+      "format": "constructed_response",
+      "topic": "fluids",
+      "level": 2,
+      "module": "PHY202-F",
+      "chapter": 12,
+      "stem": {
+        "vi": "Chứng minh tốc độ trung bình của dòng chất lỏng không nén được tăng theo bình phương hệ số thu nhỏ đường kính ống tròn.",
+        "en": "Show that mean speed in an incompressible flow increases as the square of the factor by which circular pipe diameter decreases."
+      },
+      "solution": {
+        "vi": "Q=A₁v₁=A₂v₂. Vì A=πd²/4 nên v₂/v₁=(d₁/d₂)². Nếu đường kính giảm k lần, tốc độ tăng k² lần. Điều này không tự xác định chênh áp.",
+        "en": "Q=A₁v₁=A₂v₂. Since A=πd²/4, v₂/v₁=(d₁/d₂)². A diameter reduction by factor k increases speed by k². This does not determine pressure drop on its own."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "source_read_solution_authored_not_independently_reviewed",
+      "rights": "CC BY 4.0; adaptation; Download for free at https://openstax.org/details/books/college-physics-ap-courses.",
+      "source": "OpenStax AP College Physics 2017, ch.12 exercise 14, PDF p.542, print p.530",
+      "assessment_eligible": false
+    },
+    {
+      "id": "PHY203-B-V7231-15.2",
+      "source_type": "adapted_open_source",
+      "format": "constructed_response",
+      "topic": "thermal",
+      "level": 2,
+      "module": "PHY203-B",
+      "chapter": 15,
+      "stem": {
+        "vi": "Nội năng hệ giảm 150 J trong khi hệ sinh công 30.0 J. Tìm nhiệt lượng truyền ra khỏi hệ.",
+        "en": "A system's internal energy decreases by 150 J while it does 30.0 J of work. Find heat transferred out."
+      },
+      "solution": {
+        "vi": "Theo ΔU=Q−W, Q=ΔU+W=−150+30=−120 J. Hệ tỏa 120 J. Kiểm tra: 120 J nhiệt ra cộng 30 J công ra bằng 150 J nội năng giảm.",
+        "en": "From ΔU=Q−W, Q=ΔU+W=−150+30=−120 J. Heat output is 120 J. Check: 120 J heat plus 30 J work accounts for the 150 J decrease."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "source_read_solution_authored_not_independently_reviewed",
+      "rights": "CC BY 4.0; adaptation; Download for free at https://openstax.org/details/books/college-physics-ap-courses.",
+      "source": "OpenStax AP College Physics 2017, ch.15 exercise 2, PDF p.687, print p.675",
+      "assessment_eligible": false
+    },
+    {
+      "id": "PHY203-B-V7231-15.5",
+      "source_type": "adapted_open_source",
+      "format": "constructed_response",
+      "topic": "thermal",
+      "level": 2,
+      "module": "PHY203-B",
+      "chapter": 15,
+      "stem": {
+        "vi": "Một người sinh công 500 J và truyền 9500 J nhiệt ra môi trường, không có trao đổi năng lượng khác. Tìm độ giảm nội năng và hiệu suất.",
+        "en": "A person does 500 J of work and transfers 9500 J of heat to the surroundings, with no other energy transfers. Find internal-energy decrease and efficiency."
+      },
+      "solution": {
+        "vi": "Q=−9500 J, W=500 J. ΔU=−10000 J. Hiệu suất công hữu ích so với năng lượng tiêu hao là 500/10000=5%.",
+        "en": "Q=−9500 J and W=500 J. ΔU=−10000 J. Useful work divided by energy consumed gives 500/10000=5%."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "source_read_solution_authored_not_independently_reviewed",
+      "rights": "CC BY 4.0; adaptation; Download for free at https://openstax.org/details/books/college-physics-ap-courses.",
+      "source": "OpenStax AP College Physics 2017, ch.15 exercise 5, PDF p.687, print p.675",
+      "assessment_eligible": false
+    },
+    {
+      "id": "PHY203-B-V7231-15.12",
+      "source_type": "adapted_open_source",
+      "format": "constructed_response",
+      "topic": "thermal",
+      "level": 2,
+      "module": "PHY203-B",
+      "chapter": 15,
+      "stem": {
+        "vi": "Hơi nước có áp suất dư không đổi 1.75×10⁶ Pa tác dụng lên piston bán kính 0.200 m, dịch chuyển 0.800 m. Tính công hữu ích bằng pΔV và bằng lực nhân quãng đường.",
+        "en": "Steam at constant gauge pressure 1.75×10⁶ Pa moves a piston of radius 0.200 m through 0.800 m. Calculate net work both by pΔV and by force times displacement."
+      },
+      "solution": {
+        "vi": "A=π(0.200)²=0.12566 m², ΔV=A×0.800=0.10053 m³. W=p dư ΔV=1.76×10⁵ J. Cách 2: F=p dư A≈2.20×10⁵ N; W=Fs=1.76×10⁵ J. Áp suất dư đã trừ công chống khí quyển.",
+        "en": "A=π(0.200)²=0.12566 m², ΔV=A×0.800=0.10053 m³. Net W=p_gauge ΔV=1.76×10⁵ J. Alternatively F=p_gauge A≈2.20×10⁵ N and W=Fs=1.76×10⁵ J. Gauge pressure removes atmospheric work."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "source_read_solution_authored_not_independently_reviewed",
+      "rights": "CC BY 4.0; adaptation; Download for free at https://openstax.org/details/books/college-physics-ap-courses.",
+      "source": "OpenStax AP College Physics 2017, ch.15 exercise 12, PDF p.687, print p.675",
+      "assessment_eligible": false
+    },
+    {
+      "id": "PHY203-B-V7231-15.13",
+      "source_type": "adapted_open_source",
+      "format": "constructed_response",
+      "topic": "thermal",
+      "level": 2,
+      "module": "PHY203-B",
+      "chapter": 15,
+      "stem": {
+        "vi": "Bơm tay có piston đường kính 2.50 cm, hành trình 30.0 cm, áp suất dư trung bình 2.40×10⁵ Pa. Tìm công mỗi hành trình và lực trung bình, bỏ qua ma sát và trọng lực.",
+        "en": "A hand pump has a 2.50 cm piston diameter, 30.0 cm stroke and average gauge pressure 2.40×10⁵ Pa. Find work per stroke and mean force, neglecting friction and gravity."
+      },
+      "solution": {
+        "vi": "A=π(0.0125)²=4.91×10⁻⁴ m². F=p dư A=118 N. W=F×0.300=35.3 J. Công dương theo chiều lực tay, không phải công do khí thực hiện.",
+        "en": "A=π(0.0125)²=4.91×10⁻⁴ m². F=p_gauge A=118 N. W=F×0.300=35.3 J. This is positive work by the hand, not work by the gas."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "source_read_solution_authored_not_independently_reviewed",
+      "rights": "CC BY 4.0; adaptation; Download for free at https://openstax.org/details/books/college-physics-ap-courses.",
+      "source": "OpenStax AP College Physics 2017, ch.15 exercise 13, PDF p.687, print p.675",
+      "assessment_eligible": false
+    },
+    {
+      "id": "PHY203-B-V7231-15.16",
+      "source_type": "adapted_open_source",
+      "format": "constructed_response",
+      "topic": "thermal",
+      "level": 2,
+      "module": "PHY203-B",
+      "chapter": 15,
+      "stem": {
+        "vi": "Một động cơ theo chu trình được cho là nhận 24.0 kJ nhiệt, sinh 4.00 kJ công và thải 16.0 kJ nhiệt. Phát hiện mâu thuẫn.",
+        "en": "A cyclic heat engine allegedly absorbs 24.0 kJ, produces 4.00 kJ of work and rejects 16.0 kJ. Identify the inconsistency."
+      },
+      "solution": {
+        "vi": "Chu trình đòi ΔU=0. Nhưng Qnet=24−16=8 kJ, W=4 kJ nên ΔU=4 kJ. Nếu nhận và thải đúng như đề, công phải là 8 kJ; hoặc với công 4 kJ, nhiệt thải phải 20 kJ.",
+        "en": "A cycle requires ΔU=0. Yet Qnet=24−16=8 kJ and W=4 kJ give ΔU=4 kJ. With stated heat flows work must be 8 kJ; alternatively 4 kJ work requires 20 kJ rejected heat."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "source_read_solution_authored_not_independently_reviewed",
+      "rights": "CC BY 4.0; adaptation; Download for free at https://openstax.org/details/books/college-physics-ap-courses.",
+      "source": "OpenStax AP College Physics 2017, ch.15 exercise 16, PDF p.687, print p.675",
+      "assessment_eligible": false
+    },
+    {
+      "id": "PHY203-B-V7231-15.17",
+      "source_type": "adapted_open_source",
+      "format": "constructed_response",
+      "topic": "thermal",
+      "level": 2,
+      "module": "PHY203-B",
+      "chapter": 15,
+      "stem": {
+        "vi": "Động cơ nhiệt theo chu trình hoạt động giữa 450°C và 150°C, nhận 5.00 MJ và sinh công 4.00 MJ. Tìm nhiệt thải và kiểm tra tính khả thi.",
+        "en": "A cyclic engine operates between 450°C and 150°C, absorbs 5.00 MJ and produces 4.00 MJ work. Find rejected heat and assess feasibility."
+      },
+      "solution": {
+        "vi": "Nguyên lý I: Qc=5−4=1.00 MJ. Hiệu suất 0.800. Đổi sang kelvin: Th=723.15, Tc=423.15; Carnot ηmax=1−423.15/723.15≈0.415. Động cơ vượt giới hạn nên không khả thi giữa hai nguồn đã cho. Nếu Qh và hai nhiệt độ đúng, W≤2.07 MJ; không thể xác định duy nhất dữ kiện sai.",
+        "en": "First law: Qc=5−4=1.00 MJ; efficiency is 0.800. In kelvin Th=723.15, Tc=423.15; Carnot ηmax=1−423.15/723.15≈0.415. The engine is impossible between these reservoirs. If Qh and temperatures are correct, W≤2.07 MJ; the erroneous premise is not uniquely identifiable."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "source_read_solution_authored_not_independently_reviewed",
+      "rights": "CC BY 4.0; adaptation; Download for free at https://openstax.org/details/books/college-physics-ap-courses.",
+      "source": "OpenStax AP College Physics 2017, ch.15 exercise 17, PDF p.687, print p.675",
+      "assessment_eligible": false
     }
   ]
 }

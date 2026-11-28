@@ -115,6 +115,8 @@ for filename,version,num in SPECS:
         pre=r"\documentclass[11pt,a4paper,openany]{book}"+"\n"+r"\usepackage[margin=23mm]{geometry}\usepackage{fontspec}\setmainfont{DejaVu Serif}\usepackage{amsmath,amssymb,mathtools,microtype,graphicx,xurl}\usepackage[hidelinks]{hyperref}\urlstyle{same}\raggedright\sloppy\pagestyle{plain}\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\setlength{\emergencystretch}{5em}\setlength{\hfuzz}{0pt}\setcounter{secnumdepth}{0}\setcounter{tocdepth}{1}"
         if lang=="vi":pre+=r"\renewcommand{\chaptername}{Chương}\renewcommand{\contentsname}{Mục lục}"
         pre+=r"\hypersetup{pdfauthor={"+author+r"},pdftitle={V-TALENT Physics "+code+r" "+version+r"}}"
+        if code=="V04":
+            pre+=r"\usepackage{fancyhdr}\setlength{\footskip}{17mm}\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\scriptsize Download for free at \url{https://openstax.org/details/books/college-physics-ap-courses}.\par\thepage}\renewcommand{\headrulewidth}{0pt}}\pagestyle{plain}"
         pre+=r"\begin{document}\pagestyle{plain}\title{\Large V-TALENT Physics\par\medskip\large "+fmt(title)+r"}\author{"+author+r"}\date{2026 -- "+version+(" -- Bản thảo kiểm tra" if lang=="vi" else " -- Review candidate")+r"}\maketitle\tableofcontents"
         b=[]
         for tag,value,sol in parts[1:]:
