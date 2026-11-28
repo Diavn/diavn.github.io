@@ -2941,6 +2941,144 @@
       "source": "VN11B item 1.1, PDF p.8; concept mapping, original exercises",
       "assessment_eligible": false,
       "learning_page": "./topic-phy103-c.html"
+    },
+    {
+      "id": "PHY102-A-V7237-1.1",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "mech",
+      "level": 1,
+      "module": "PHY102-A",
+      "chapter": 1,
+      "stem": {
+        "vi": "Robot A từ x=0 đi 2 m/s trong 5 s, nghỉ 4 s rồi quay về tốc độ 1 m/s. B từ x=−3 m đi theo chiều dương 1 m/s từ t=0. Tìm mọi lần gặp trong 0≤t≤19 s.",
+        "en": "Robot A starts at x=0 at 2 m/s for 5 s, rests 4 s, then returns at 1 m/s. B starts at x=−3 m at +1 m/s. Find all meetings for 0≤t≤19 s."
+      },
+      "solution": {
+        "vi": "xB=t−3. Đoạn đầu xA=2t cho t=−3, loại. Đoạn nghỉ xA=10 cho t=13 ngoài [5,9], loại. Đoạn về xA=19−t cho t=11 s, x=8 m. Chỉ một lần gặp.",
+        "en": "xB=t−3. First segment xA=2t gives t=−3, rejected. Rest xA=10 gives t=13 outside [5,9]. Return xA=19−t gives t=11 s, x=8 m. Exactly one meeting."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "VN10A 2.3–3.4, PDF pp.10–15; concept mapping",
+      "assessment_eligible": false,
+      "learning_page": "./topic-phy102-a.html"
+    },
+    {
+      "id": "PHY102-A-V7237-1.2",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "mech",
+      "level": 1,
+      "module": "PHY102-A",
+      "chapter": 1,
+      "stem": {
+        "vi": "Xe đưa đón mất 18 phút đi, 26 phút về, nghỉ B 4 phút, nghỉ A tối thiểu 3 phút. Xuất phát A mỗi 7 phút. Tìm số xe tối thiểu và nghỉ thực tế A cho lịch tuần hoàn chung.",
+        "en": "A shuttle takes 18 min outbound, 26 min return, 4 min B layover and at least 3 min A layover. Departures from A every 7 min. Find minimum fleet and actual A layover for a common cyclic schedule."
+      },
+      "solution": {
+        "vi": "Cmin=51 phút. 7 xe chỉ cho 49 phút, không đủ; 8 xe cho 56 phút. Nghỉ A=56−18−26−4=8 phút. Giả thiết không có lịch riêng ở B hay giới hạn sức chứa.",
+        "en": "Cmin=51 min. Seven vehicles provide only 49 min; eight provide 56 min. A layover=56−18−26−4=8 min. Assumes no separate B schedule or capacity limits."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "VN10A 2.3–3.4, PDF pp.10–15; concept mapping",
+      "assessment_eligible": false,
+      "learning_page": "./topic-phy102-a.html"
+    },
+    {
+      "id": "PHY203-B-V7237-2.1",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "thermal",
+      "level": 2,
+      "module": "PHY203-B",
+      "chapter": 1,
+      "stem": {
+        "vi": "Khí đơn nguyên tử theo chu trình chuẩn tĩnh A(V₀,p₀)→B(V₀,2p₀)→C(3V₀,2p₀)→D(3V₀,p₀)→A, mỗi nhánh thẳng trên p–V. Tính công, nhiệt từng đoạn và hiệu suất.",
+        "en": "Monatomic gas follows quasistatic cycle A(V₀,p₀)→B(V₀,2p₀)→C(3V₀,2p₀)→D(3V₀,p₀)→A with straight p–V segments. Find work, heat on each segment and efficiency."
+      },
+      "solution": {
+        "vi": "K=p₀V₀. U/K tại A,B,C,D là 1.5,3,9,4.5. AB: W=0,Q=1.5K; BC: W=4K,Q=10K; CD: W=0,Q=−4.5K; DA: W=−2K,Q=−5K. Wnet=2K=Qnet; Qin=11.5K; η=4/23≈17.39%.",
+        "en": "K=p₀V₀. U/K at A,B,C,D is 1.5,3,9,4.5. AB: W=0,Q=1.5K; BC: W=4K,Q=10K; CD: W=0,Q=−4.5K; DA: W=−2K,Q=−5K. Wnet=2K=Qnet; Qin=11.5K; η=4/23≈17.39%."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "VN10B 43.11, 43.27, 43.32, 44.7–44.8, PDF pp.88–94; concept mapping",
+      "assessment_eligible": false,
+      "learning_page": "./topic-phy203-b.html"
+    },
+    {
+      "id": "PHY203-B-V7237-2.2",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "thermal",
+      "level": 2,
+      "module": "PHY203-B",
+      "chapter": 1,
+      "stem": {
+        "vi": "Một mol khí đơn nguyên tử từ (300 K,V₀) đến (600 K,2V₀) theo đường thẳng V–T chuẩn tĩnh. Tính W, ΔU,Q. So với nung đẳng tích tới 600 K rồi giãn đẳng nhiệt thuận nghịch đến 2V₀. R=8.314.",
+        "en": "One mole monatomic gas moves from (300 K,V₀) to (600 K,2V₀) along a quasistatic straight V–T path. Find W, ΔU,Q. Compare fixed-volume heating to 600 K then reversible isothermal expansion to 2V₀. R=8.314."
+      },
+      "solution": {
+        "vi": "V/T không đổi nên đẳng áp: W₁=300R=2494.2 J, ΔU=450R=3741.3 J, Q₁=6235.5 J. Đường 2: W₂=600R ln2≈3457.7 J, cùng ΔU, Q₂≈7199.0 J. Không dùng diện tích V–T làm công.",
+        "en": "Constant V/T implies isobaric: W₁=300R=2494.2 J, ΔU=450R=3741.3 J, Q₁=6235.5 J. Path 2: W₂=600R ln2≈3457.7 J, same ΔU, Q₂≈7199.0 J. V–T area is not work."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "VN10B 43.11, 43.27, 43.32, 44.7–44.8, PDF pp.88–94; concept mapping",
+      "assessment_eligible": false,
+      "learning_page": "./topic-phy203-b.html"
+    },
+    {
+      "id": "PHY203-B-V7237-3.1",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "thermal",
+      "level": 2,
+      "module": "PHY203-B",
+      "chapter": 1,
+      "stem": {
+        "vi": "Bình cứng cách nhiệt ban đầu chân không nhận khí lý tưởng hai nguyên tử từ nguồn lớn 290 K, γ=1.4 không đổi. Bỏ qua nhiệt dung vỏ, không có dòng ra hay công trục. Tìm nhiệt độ cân bằng cuối. Sau khi đóng van, bình nguội về 290 K; tìm tỷ số áp suất.",
+        "en": "Initially evacuated insulated rigid tank receives ideal diatomic gas from a large 290 K source, constant γ=1.4, negligible wall heat capacity, no outlet or shaft work. Find final temperature. After sealing it cools to 290 K; find pressure ratio."
+      },
+      "solution": {
+        "vi": "mCvTf=mCpT₀ ⇒ Tf=406 K. Khi đóng van m,V cố định, p∝T; tỷ số p_cool/p_fill=290/406=5/7≈0.7143.",
+        "en": "mCvTf=mCpT₀ gives Tf=406 K. After sealing m,V fixed, p∝T; p_cool/p_fill=290/406=5/7≈0.7143."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "VN10B 43.25, 43.28–43.29, 43.31, 43.33, PDF pp.90–91; concept mapping",
+      "assessment_eligible": false,
+      "learning_page": "./topic-phy203-b.html"
+    },
+    {
+      "id": "PHY203-B-V7237-3.2",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "thermal",
+      "level": 2,
+      "module": "PHY203-B",
+      "chapter": 1,
+      "stem": {
+        "vi": "Một mol khí đơn nguyên tử trong bình kín cứng cách nhiệt có bộ gia nhiệt cơ học dùng lò xo. Lò xo k=200 N/m ban đầu nén 0.10 m, sau đó nhả hết, toàn bộ năng lượng đàn hồi tiêu tán vào khí; không trao đổi năng lượng qua biên. Tìm độ tăng nhiệt; R=8.314. Nếu chỉ 60% năng lượng vào khí thì sao?",
+        "en": "One mole monatomic gas in an insulated rigid sealed vessel is heated by a spring-driven mechanical dissipator. Spring k=200 N/m starts compressed by 0.10 m and releases completely; all its energy dissipates in gas with no energy crossing outer boundary. Find temperature rise; R=8.314. What if only 60% heats gas?"
+      },
+      "solution": {
+        "vi": "Năng lượng lò xo giảm kx²/2=1 J. ΔU=1 J=1.5RΔT ⇒ ΔT≈0.0802 K. Nếu chỉ 60% vào khí, ΔT≈0.0481 K; phần còn lại phải được hạch toán trong các thành phần khác của hệ.",
+        "en": "Released spring energy kx²/2=1 J. ΔU=1 J=1.5RΔT gives ΔT≈0.0802 K. If only 60% heats gas, ΔT≈0.0481 K; remaining energy must be accounted for in other system components."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "VN10B 43.25, 43.28–43.29, 43.31, 43.33, PDF pp.90–91; concept mapping",
+      "assessment_eligible": false,
+      "learning_page": "./topic-phy203-b.html"
     }
   ]
 }
