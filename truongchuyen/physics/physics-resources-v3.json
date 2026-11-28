@@ -9817,9 +9817,9 @@
         ],
         "candidate_page": "physics-volume02-v62.html",
         "status": "illustrated_integrated_candidate",
-        "candidate_chapters": 13,
-        "candidate_practice_count": 32,
-        "candidate_figures": 16
+        "candidate_chapters": 14,
+        "candidate_practice_count": 34,
+        "candidate_figures": 17
       },
       {
         "id": "V03",
@@ -9923,9 +9923,9 @@
           "PHY205-D"
         ],
         "candidate_page": "physics-volume08-v64.html",
-        "candidate_chapters": 14,
-        "candidate_practice_count": 28,
-        "candidate_figures": 13,
+        "candidate_chapters": 15,
+        "candidate_practice_count": 30,
+        "candidate_figures": 14,
         "status": "illustrated_integrated_candidate"
       },
       {

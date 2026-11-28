@@ -2849,6 +2849,98 @@
       "source": "VN12B item 1.1, PDF p.8; concept mapping, original problems",
       "assessment_eligible": false,
       "learning_page": "./topic-phy204-d.html"
+    },
+    {
+      "id": "PHY102-A-V7236-1.1",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "mech",
+      "level": 1,
+      "module": "PHY102-A",
+      "chapter": 1,
+      "stem": {
+        "vi": "Robot A rời x=0 lúc t=0 với 1.2 m/s. Robot B đứng tại x=−6 m đến t=5 s rồi chạy cùng chiều với 2.4 m/s. Tìm thời điểm và vị trí gặp nhau.",
+        "en": "Robot A leaves x=0 at t=0 at 1.2 m/s. Robot B waits at x=−6 m until t=5 s then moves in the same direction at 2.4 m/s. Find meeting time and position."
+      },
+      "solution": {
+        "vi": "Trước 5 s, A ở x≥0 nên không gặp B. Sau đó xA=1.2t, xB=−6+2.4(t−5)=2.4t−18. Suy t=15 s, x=18 m. Nghiệm thỏa t≥5 s.",
+        "en": "Before 5 s A cannot meet B. Afterwards xA=1.2t, xB=2.4t−18. Equality gives t=15 s, x=18 m, within the valid interval."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "VN10A items 2.1–2.2, PDF pp.8–9; concept mapping, original exercises",
+      "assessment_eligible": false,
+      "learning_page": "./topic-phy102-a.html"
+    },
+    {
+      "id": "PHY102-A-V7236-1.2",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "mech",
+      "level": 1,
+      "module": "PHY102-A",
+      "chapter": 1,
+      "stem": {
+        "vi": "Hai vật cách nhau 90 m. A đi theo chiều dương từ x=0 với 3 m/s, B đi từ x=90 với −2 m/s. Khi nào chúng cách nhau 10 m lần đầu? Nếu tiếp tục đi không va chạm, lần thứ hai lúc nào?",
+        "en": "Two bodies are 90 m apart. A starts at x=0 with +3 m/s, B at x=90 with −2 m/s. When is their separation first 10 m? If they pass without collision, when is it 10 m again?"
+      },
+      "solution": {
+        "vi": "Khoảng cách |90−5t|=10. Hai nghiệm t=16 s và 20 s; gặp nhau ở t=18 s. Lần hai chỉ có nghĩa nếu chúng tiếp tục theo quỹ đạo đã giả thiết.",
+        "en": "Separation |90−5t|=10 gives t=16 s and 20 s, with meeting at 18 s. The second requires unchanged trajectories after passing."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "VN10A items 2.1–2.2, PDF pp.8–9; concept mapping, original exercises",
+      "assessment_eligible": false,
+      "learning_page": "./topic-phy102-a.html"
+    },
+    {
+      "id": "PHY103-C-V7236-1.1",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "optics",
+      "level": 1,
+      "module": "PHY103-C",
+      "chapter": 1,
+      "stem": {
+        "vi": "Nguồn đĩa bán kính 0.5 cm, đĩa chắn bán kính 1.5 cm cách nguồn 15 cm, màn cách đĩa 45 cm. Tìm đường kính umbra và đường kính ngoài vùng nửa tối.",
+        "en": "A disk source radius 0.5 cm and obstacle radius 1.5 cm are 15 cm apart. Screen is 45 cm beyond obstacle. Find umbra diameter and outer penumbra diameter."
+      },
+      "solution": {
+        "vi": "d/L=3. Rᵤ=1.5×4−0.5×3=4.5 cm, Rₒ=7.5 cm. Hai đường kính là 9 và 15 cm. Bỏ nhiễu xạ.",
+        "en": "d/L=3. Rᵤ=4.5 cm and Rₒ=7.5 cm, giving diameters 9 and 15 cm. Neglect diffraction."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "VN11B item 1.1, PDF p.8; concept mapping, original exercises",
+      "assessment_eligible": false,
+      "learning_page": "./topic-phy103-c.html"
+    },
+    {
+      "id": "PHY103-C-V7236-1.2",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "optics",
+      "level": 1,
+      "module": "PHY103-C",
+      "chapter": 1,
+      "stem": {
+        "vi": "Nguồn có a=3 cm, đĩa chắn b=1 cm, L=24 cm. Tìm khoảng cách d mà umbra vừa biến mất; sau đó giải thích vì sao tâm màn không nhất thiết sáng đầy đủ.",
+        "en": "Source a=3 cm, obstacle b=1 cm and L=24 cm. Find d where umbra just vanishes, and explain why screen center is not necessarily fully lit beyond it."
+      },
+      "solution": {
+        "vi": "Điều kiện b+(b−a)d/L=0 ⇒ d=bL/(a−b)=12 cm. Sau đó vẫn có phần nguồn bị đĩa chắn che: không còn tối hoàn toàn nhưng có antumbra. Cần tính diện tích nguồn thấy được để suy độ sáng.",
+        "en": "b+(b−a)d/L=0 gives d=12 cm. Beyond it part of the source remains blocked: antumbra rather than complete darkness. Visible source area determines brightness."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "VN11B item 1.1, PDF p.8; concept mapping, original exercises",
+      "assessment_eligible": false,
+      "learning_page": "./topic-phy103-c.html"
     }
   ]
 }
