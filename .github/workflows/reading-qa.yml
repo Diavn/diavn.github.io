@@ -10,6 +10,9 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+concurrency:
+  group: vtalent-reading-browser-qa
+  cancel-in-progress: true
 jobs:
   mobile-desktop-reading:
     runs-on: ubuntu-24.04
@@ -24,7 +27,7 @@ jobs:
           python -m pip install --upgrade pip
           python -m pip install playwright==1.57.0
           python -m playwright install --with-deps chromium
-      - name: Test Mathematics G05/G06, Invariants and Physics V04
+      - name: Test Maths G05/G06/Triangle, Invariants and Physics V04
         run: python truongchuyen/tests/reading_smoke.py
       - name: Save desktop/mobile screenshots and browser results
         uses: actions/upload-artifact@v4
