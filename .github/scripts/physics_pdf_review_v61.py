@@ -106,7 +106,12 @@ def fmt(s):
         return "".join(result)
     return "".join(x if i%2 else prose(x) for i,x in enumerate(re.split(r'(\\\(.*?\\\))',s,flags=re.S)))
 
-ID=re.compile(r"\b(?:ENG-MAT0[12]|PHY(?:104|105|(?:101|102|103|201|202|203|204|205|206|207|208|209|210)-[A-F]))-(?:V\d+-)?\d+\.\d+\b")
+ID=re.compile(r"\b(?:ENG-MAT0[12]|PHY(?:104|105|(?:101|102|103|201|202|203|204|205|206|207|208|209|210)-[A-F]))-(?:(?:V\d+[A-Z]?-)?\d+\.\d+|V\d+[A-Z]-\d+)\b")
+# Regression checks for legacy and lettered release IDs.
+assert ID.fullmatch("PHY202-C-V722-1.1")
+assert ID.fullmatch("PHY202-C-V723J-1")
+assert ID.fullmatch("PHY203-B-V723L-1.1")
+assert not ID.fullmatch("PHY203-B-V723L")
 expected={}
 for filename,version,num in SPECS:
     p=Reader()
