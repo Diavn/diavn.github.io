@@ -32,5 +32,5 @@ The listed results were independently recomputed using symbolic/coordinate calcu
 
 ## Remaining quality limitations
 - Algebraic answer checks do **not** constitute independent expert mathematical peer review.
-- Requires final human review of Thai/Vietnamese mathematical notation, coordinate figure scaling, PDF pagination and accessibility before commercial print.
+- Requires final human review of Vietnamese/English mathematical notation, coordinate figure scaling, PDF pagination and accessibility before commercial print.
 - The source material is an author's original AMC 12 preparation book; it does **not** grant rights to republish official MAA contest questions. No official problems are copied here.
