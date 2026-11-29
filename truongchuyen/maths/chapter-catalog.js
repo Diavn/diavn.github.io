@@ -1,0 +1,2547 @@
+/* Chapter register aligned to manuscript TOCs checked 2026-11-29. Page numbers refer to compiled PDF editions (AMC complete 475 pages; Olympic Mathematics six modules 61 pages), NOT official MAA/Gorbachev edition pages. Levels are editorial recommendations, not psychometrically validated placements. */
+window.VTALENT_CHAPTERS={
+  "updated": "2026-11-29",
+  "amcPages": 475,
+  "olympicPages": 61,
+  "chapters": [
+    {
+      "id": "G01",
+      "collection": "OlympicMathematics",
+      "volume": 1,
+      "book": "Olympic Mathematics — Pedagogical Reconstruction",
+      "domain": "Logic",
+      "title": "Story Logic: Assignments and Constraints",
+      "levels": [
+        1,
+        2
+      ],
+      "primary": 1,
+      "pageStart": 7,
+      "pageEnd": 13,
+      "volumeStart": 1,
+      "volumeEnd": 61,
+      "status": "source-verified",
+      "parts": [
+        "Assignments and exclusion tables",
+        "Mathematical matching",
+        "Worked examples",
+        "Graded exercises",
+        "Full solutions"
+      ]
+    },
+    {
+      "id": "G02",
+      "collection": "OlympicMathematics",
+      "volume": 1,
+      "book": "Olympic Mathematics — Pedagogical Reconstruction",
+      "domain": "Logic",
+      "title": "True and False Statements",
+      "levels": [
+        1,
+        2
+      ],
+      "primary": 1,
+      "pageStart": 14,
+      "pageEnd": 20,
+      "volumeStart": 1,
+      "volumeEnd": 61,
+      "status": "source-verified",
+      "parts": [
+        "Propositions and truth tables",
+        "Implication and contradiction",
+        "Truth-tellers and liars",
+        "Worked examples",
+        "Full solutions"
+      ]
+    },
+    {
+      "id": "G03",
+      "collection": "OlympicMathematics",
+      "volume": 1,
+      "book": "Olympic Mathematics — Pedagogical Reconstruction",
+      "domain": "Combinatorics",
+      "title": "Pigeonhole Principle (Dirichlet)",
+      "levels": [
+        1,
+        2,
+        3
+      ],
+      "primary": 1,
+      "pageStart": 21,
+      "pageEnd": 26,
+      "volumeStart": 1,
+      "volumeEnd": 61,
+      "status": "source-verified",
+      "parts": [
+        "Pigeonhole principle and proof",
+        "Strategic construction",
+        "Counting examples",
+        "Graded practice",
+        "Complete solutions"
+      ]
+    },
+    {
+      "id": "G04",
+      "collection": "OlympicMathematics",
+      "volume": 1,
+      "book": "Olympic Mathematics — Pedagogical Reconstruction",
+      "domain": "Graph Theory",
+      "title": "Graph Theory: Networks and Paths",
+      "levels": [
+        2,
+        3
+      ],
+      "primary": 2,
+      "pageStart": 27,
+      "pageEnd": 33,
+      "volumeStart": 1,
+      "volumeEnd": 61,
+      "status": "source-verified",
+      "parts": [
+        "Vertices, edges and degrees",
+        "Handshaking lemma",
+        "Euler trails and cycles",
+        "Graph problems",
+        "Complete solutions"
+      ]
+    },
+    {
+      "id": "G05",
+      "collection": "OlympicMathematics",
+      "volume": 1,
+      "book": "Olympic Mathematics — Pedagogical Reconstruction",
+      "domain": "Algorithms",
+      "title": "Pouring Liquids and State Transitions",
+      "levels": [
+        2,
+        3
+      ],
+      "primary": 2,
+      "pageStart": 34,
+      "pageEnd": 48,
+      "volumeStart": 1,
+      "volumeEnd": 61,
+      "status": "source-verified",
+      "parts": [
+        "States and legal moves",
+        "BFS shortest paths",
+        "Conservation and invariants",
+        "Mixing and repeated transfers",
+        "24 exercises and full solutions"
+      ]
+    },
+    {
+      "id": "G06",
+      "collection": "OlympicMathematics",
+      "volume": 1,
+      "book": "Olympic Mathematics — Pedagogical Reconstruction",
+      "domain": "Logic",
+      "title": "Weighing Puzzles and Decision Trees",
+      "levels": [
+        2,
+        3,
+        4
+      ],
+      "primary": 2,
+      "pageStart": 49,
+      "pageEnd": 60,
+      "volumeStart": 1,
+      "volumeEnd": 61,
+      "status": "source-verified",
+      "parts": [
+        "Balance scales and comparison outcomes",
+        "Ternary information bound",
+        "Adaptive decision trees",
+        "Known/unknown counterfeit mass",
+        "24 exercises and full solutions"
+      ]
+    },
+    {
+      "id": "INV-CH",
+      "collection": "VTalent",
+      "volume": 1,
+      "book": "V-TALENT Mathematics · Invariants",
+      "domain": "Invariants",
+      "title": "Invariants, Parity and Colouring Arguments",
+      "levels": [
+        2,
+        3,
+        4
+      ],
+      "primary": 2,
+      "pageStart": 1,
+      "pageEnd": 8,
+      "status": "full-online",
+      "href": "./invariants.html",
+      "parts": [
+        "Foundations: invariant principle",
+        "Parity and modular arithmetic",
+        "Chessboard colouring and tiling",
+        "Graph degree parity",
+        "Monovariants and optimality",
+        "24 graded exercises",
+        "Complete solutions",
+        "STEM transfer"
+      ]
+    },
+    {
+      "id": "A01-C01",
+      "collection": "AMC12",
+      "volume": 1,
+      "book": "Advanced Geometry I",
+      "domain": "Geometry",
+      "title": "Advanced Triangle Geometry",
+      "levels": [
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 6,
+      "pageEnd": 8,
+      "volumeStart": 1,
+      "volumeEnd": 29,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A01-C02",
+      "collection": "AMC12",
+      "volume": 1,
+      "book": "Advanced Geometry I",
+      "domain": "Geometry",
+      "title": "Circle Geometry and Power of a Point",
+      "levels": [
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 9,
+      "pageEnd": 11,
+      "volumeStart": 1,
+      "volumeEnd": 29,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A01-C03",
+      "collection": "AMC12",
+      "volume": 1,
+      "book": "Advanced Geometry I",
+      "domain": "Geometry",
+      "title": "Similarity, Area, and Transformations",
+      "levels": [
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 12,
+      "pageEnd": 14,
+      "volumeStart": 1,
+      "volumeEnd": 29,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A01-C04",
+      "collection": "AMC12",
+      "volume": 1,
+      "book": "Advanced Geometry I",
+      "domain": "Geometry",
+      "title": "Analytic Geometry, Vectors, and Loci",
+      "levels": [
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 15,
+      "pageEnd": 17,
+      "volumeStart": 1,
+      "volumeEnd": 29,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A01-C05",
+      "collection": "AMC12",
+      "volume": 1,
+      "book": "Advanced Geometry I",
+      "domain": "Geometry",
+      "title": "Integrated Olympiad Challenges",
+      "levels": [
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 18,
+      "pageEnd": 19,
+      "volumeStart": 1,
+      "volumeEnd": 29,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A01-C06",
+      "collection": "AMC12",
+      "volume": 1,
+      "book": "Advanced Geometry I",
+      "domain": "Geometry",
+      "title": "Geometry in STEM: Models and Applications",
+      "levels": [
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 20,
+      "pageEnd": 29,
+      "volumeStart": 1,
+      "volumeEnd": 29,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A02-C01",
+      "collection": "AMC12",
+      "volume": 2,
+      "book": "Advanced Geometry II",
+      "domain": "Geometry",
+      "title": "Trigonometric Geometry and Area Methods",
+      "levels": [
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 35,
+      "pageEnd": 37,
+      "volumeStart": 30,
+      "volumeEnd": 51,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A02-C02",
+      "collection": "AMC12",
+      "volume": 2,
+      "book": "Advanced Geometry II",
+      "domain": "Geometry",
+      "title": "Radical Axes, Intersecting Circles, and Inversion",
+      "levels": [
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 38,
+      "pageEnd": 40,
+      "volumeStart": 30,
+      "volumeEnd": 51,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A02-C03",
+      "collection": "AMC12",
+      "volume": 2,
+      "book": "Advanced Geometry II",
+      "domain": "Geometry",
+      "title": "Rotations, Homotheties, and Spiral Similarity",
+      "levels": [
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 41,
+      "pageEnd": 43,
+      "volumeStart": 30,
+      "volumeEnd": 51,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A02-C04",
+      "collection": "AMC12",
+      "volume": 2,
+      "book": "Advanced Geometry II",
+      "domain": "Geometry",
+      "title": "Spatial Geometry and Polyhedral Reasoning",
+      "levels": [
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 44,
+      "pageEnd": 46,
+      "volumeStart": 30,
+      "volumeEnd": 51,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A02-C05",
+      "collection": "AMC12",
+      "volume": 2,
+      "book": "Advanced Geometry II",
+      "domain": "Geometry",
+      "title": "Integrated Olympiad-Style Geometry",
+      "levels": [
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 47,
+      "pageEnd": 48,
+      "volumeStart": 30,
+      "volumeEnd": 51,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A02-C06",
+      "collection": "AMC12",
+      "volume": 2,
+      "book": "Advanced Geometry II",
+      "domain": "Geometry",
+      "title": "Geometry in Robotics, Imaging, and Engineering",
+      "levels": [
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 49,
+      "pageEnd": 51,
+      "volumeStart": 30,
+      "volumeEnd": 51,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A03-C01",
+      "collection": "AMC12",
+      "volume": 3,
+      "book": "Algebra and Functions I",
+      "domain": "Algebra",
+      "title": "Polynomials, Factorization, and Viète Relations",
+      "levels": [
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 57,
+      "pageEnd": 59,
+      "volumeStart": 52,
+      "volumeEnd": 70,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A03-C02",
+      "collection": "AMC12",
+      "volume": 3,
+      "book": "Algebra and Functions I",
+      "domain": "Algebra",
+      "title": "Equations, Rational Expressions, and Parameters",
+      "levels": [
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 60,
+      "pageEnd": 62,
+      "volumeStart": 52,
+      "volumeEnd": 70,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A03-C03",
+      "collection": "AMC12",
+      "volume": 3,
+      "book": "Algebra and Functions I",
+      "domain": "Algebra",
+      "title": "Sequences, Recurrences, and Telescoping Sums",
+      "levels": [
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 63,
+      "pageEnd": 65,
+      "volumeStart": 52,
+      "volumeEnd": 70,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A03-C04",
+      "collection": "AMC12",
+      "volume": 3,
+      "book": "Algebra and Functions I",
+      "domain": "Algebra",
+      "title": "Optimization, Inequalities, and Functional Structure",
+      "levels": [
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 66,
+      "pageEnd": 68,
+      "volumeStart": 52,
+      "volumeEnd": 70,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A03-C05",
+      "collection": "AMC12",
+      "volume": 3,
+      "book": "Algebra and Functions I",
+      "domain": "Algebra",
+      "title": "Integrated Algebra Challenges and STEM Models",
+      "levels": [
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 69,
+      "pageEnd": 70,
+      "volumeStart": 52,
+      "volumeEnd": 70,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A04-C01",
+      "collection": "AMC12",
+      "volume": 4,
+      "book": "Number Theory I",
+      "domain": "Number Theory",
+      "title": "Divisibility, Prime Factors, and the Euclidean Algorithm",
+      "levels": [
+        2,
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 76,
+      "pageEnd": 78,
+      "volumeStart": 71,
+      "volumeEnd": 89,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A04-C02",
+      "collection": "AMC12",
+      "volume": 4,
+      "book": "Number Theory I",
+      "domain": "Number Theory",
+      "title": "Modular Arithmetic, Cycles, and Congruences",
+      "levels": [
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 79,
+      "pageEnd": 81,
+      "volumeStart": 71,
+      "volumeEnd": 89,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A04-C03",
+      "collection": "AMC12",
+      "volume": 4,
+      "book": "Number Theory I",
+      "domain": "Number Theory",
+      "title": "Diophantine Equations and Integer Constraints",
+      "levels": [
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 82,
+      "pageEnd": 84,
+      "volumeStart": 71,
+      "volumeEnd": 89,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A04-C04",
+      "collection": "AMC12",
+      "volume": 4,
+      "book": "Number Theory I",
+      "domain": "Number Theory",
+      "title": "Digit Patterns, Bases, and Perfect Powers",
+      "levels": [
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 85,
+      "pageEnd": 87,
+      "volumeStart": 71,
+      "volumeEnd": 89,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A04-C05",
+      "collection": "AMC12",
+      "volume": 4,
+      "book": "Number Theory I",
+      "domain": "Number Theory",
+      "title": "Number Theory in Digital Systems and STEM",
+      "levels": [
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 88,
+      "pageEnd": 89,
+      "volumeStart": 71,
+      "volumeEnd": 89,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A05-C01",
+      "collection": "AMC12",
+      "volume": 5,
+      "book": "Combinatorics I",
+      "domain": "Combinatorics",
+      "title": "Counting Principles, Bijections, and Double Counting",
+      "levels": [
+        2,
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 95,
+      "pageEnd": 97,
+      "volumeStart": 90,
+      "volumeEnd": 111,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A05-C02",
+      "collection": "AMC12",
+      "volume": 5,
+      "book": "Combinatorics I",
+      "domain": "Combinatorics",
+      "title": "Restricted Arrangements and Inclusion–Exclusion",
+      "levels": [
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 98,
+      "pageEnd": 100,
+      "volumeStart": 90,
+      "volumeEnd": 111,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A05-C03",
+      "collection": "AMC12",
+      "volume": 5,
+      "book": "Combinatorics I",
+      "domain": "Combinatorics",
+      "title": "Integer Distributions and Generating Functions",
+      "levels": [
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 101,
+      "pageEnd": 103,
+      "volumeStart": 90,
+      "volumeEnd": 111,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A05-C04",
+      "collection": "AMC12",
+      "volume": 5,
+      "book": "Combinatorics I",
+      "domain": "Combinatorics",
+      "title": "Recurrences, Lattice Paths, and Tiling Methods",
+      "levels": [
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 104,
+      "pageEnd": 106,
+      "volumeStart": 90,
+      "volumeEnd": 111,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A05-C05",
+      "collection": "AMC12",
+      "volume": 5,
+      "book": "Combinatorics I",
+      "domain": "Combinatorics",
+      "title": "Invariants, Extremal Arguments, and Graph Counting",
+      "levels": [
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 107,
+      "pageEnd": 108,
+      "volumeStart": 90,
+      "volumeEnd": 111,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A05-C06",
+      "collection": "AMC12",
+      "volume": 5,
+      "book": "Combinatorics I",
+      "domain": "Combinatorics",
+      "title": "Combinatorics in Computer Science and Engineering",
+      "levels": [
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 109,
+      "pageEnd": 111,
+      "volumeStart": 90,
+      "volumeEnd": 111,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A06-C01",
+      "collection": "AMC12",
+      "volume": 6,
+      "book": "Probability I",
+      "domain": "Probability",
+      "title": "Sample Spaces, Symmetry, and Exact Counting",
+      "levels": [
+        2,
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 117,
+      "pageEnd": 119,
+      "volumeStart": 112,
+      "volumeEnd": 132,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A06-C02",
+      "collection": "AMC12",
+      "volume": 6,
+      "book": "Probability I",
+      "domain": "Probability",
+      "title": "Conditional Probability and Bayesian Reasoning",
+      "levels": [
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 120,
+      "pageEnd": 122,
+      "volumeStart": 112,
+      "volumeEnd": 132,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A06-C03",
+      "collection": "AMC12",
+      "volume": 6,
+      "book": "Probability I",
+      "domain": "Probability",
+      "title": "Expected Value, Indicators, and Waiting Times",
+      "levels": [
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 123,
+      "pageEnd": 125,
+      "volumeStart": 112,
+      "volumeEnd": 132,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A06-C04",
+      "collection": "AMC12",
+      "volume": 6,
+      "book": "Probability I",
+      "domain": "Probability",
+      "title": "Random Walks, First-Step Analysis, and Absorption",
+      "levels": [
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 126,
+      "pageEnd": 128,
+      "volumeStart": 112,
+      "volumeEnd": 132,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A06-C05",
+      "collection": "AMC12",
+      "volume": 6,
+      "book": "Probability I",
+      "domain": "Probability",
+      "title": "Geometric Probability and Combinatorial Geometry",
+      "levels": [
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 129,
+      "pageEnd": 130,
+      "volumeStart": 112,
+      "volumeEnd": 132,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A06-C06",
+      "collection": "AMC12",
+      "volume": 6,
+      "book": "Probability I",
+      "domain": "Probability",
+      "title": "Probability in Reliability, Data, and STEM Models",
+      "levels": [
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 131,
+      "pageEnd": 132,
+      "volumeStart": 112,
+      "volumeEnd": 132,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A07-C01",
+      "collection": "AMC12",
+      "volume": 7,
+      "book": "Advanced Precalculus",
+      "domain": "Precalculus",
+      "title": "Trigonometric Identities and Equations",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 138,
+      "pageEnd": 140,
+      "volumeStart": 133,
+      "volumeEnd": 156,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A07-C02",
+      "collection": "AMC12",
+      "volume": 7,
+      "book": "Advanced Precalculus",
+      "domain": "Precalculus",
+      "title": "Triangle Trigonometry and Exact Measurement",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 141,
+      "pageEnd": 143,
+      "volumeStart": 133,
+      "volumeEnd": 156,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A07-C03",
+      "collection": "AMC12",
+      "volume": 7,
+      "book": "Advanced Precalculus",
+      "domain": "Precalculus",
+      "title": "Complex Numbers, Rotations, and Roots of Unity",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 144,
+      "pageEnd": 146,
+      "volumeStart": 133,
+      "volumeEnd": 156,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A07-C04",
+      "collection": "AMC12",
+      "volume": 7,
+      "book": "Advanced Precalculus",
+      "domain": "Precalculus",
+      "title": "Exponential Functions and Logarithmic Reasoning",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 147,
+      "pageEnd": 149,
+      "volumeStart": 133,
+      "volumeEnd": 156,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A07-C05",
+      "collection": "AMC12",
+      "volume": 7,
+      "book": "Advanced Precalculus",
+      "domain": "Precalculus",
+      "title": "Sequences, Series, and Algebraic Patterns",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 150,
+      "pageEnd": 151,
+      "volumeStart": 133,
+      "volumeEnd": 156,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A07-C06",
+      "collection": "AMC12",
+      "volume": 7,
+      "book": "Advanced Precalculus",
+      "domain": "Precalculus",
+      "title": "Integrated Challenge and STEM Applications",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 152,
+      "pageEnd": 156,
+      "volumeStart": 133,
+      "volumeEnd": 156,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A08-C01",
+      "collection": "AMC12",
+      "volume": 8,
+      "book": "Integrated Challenge Tests I",
+      "domain": "Mock Tests",
+      "title": "Exam Strategy and Mathematical Judgment",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 162,
+      "pageEnd": 164,
+      "volumeStart": 157,
+      "volumeEnd": 181,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A08-C02",
+      "collection": "AMC12",
+      "volume": 8,
+      "book": "Integrated Challenge Tests I",
+      "domain": "Mock Tests",
+      "title": "Full-Length Mock Test A",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 165,
+      "pageEnd": 167,
+      "volumeStart": 157,
+      "volumeEnd": 181,
+      "status": "source-verified",
+      "parts": [
+        "Timed problem set",
+        "Answer record",
+        "Teacher solution and diagnosis"
+      ]
+    },
+    {
+      "id": "A08-C03",
+      "collection": "AMC12",
+      "volume": 8,
+      "book": "Integrated Challenge Tests I",
+      "domain": "Mock Tests",
+      "title": "Full-Length Mock Test B",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 168,
+      "pageEnd": 181,
+      "volumeStart": 157,
+      "volumeEnd": 181,
+      "status": "source-verified",
+      "parts": [
+        "Timed problem set",
+        "Answer record",
+        "Teacher solution and diagnosis"
+      ]
+    },
+    {
+      "id": "A09-C01",
+      "collection": "AMC12",
+      "volume": 9,
+      "book": "Integrated Advanced Challenge Tests II",
+      "domain": "Mock Tests",
+      "title": "Using Advanced Mock Examinations",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 187,
+      "pageEnd": 189,
+      "volumeStart": 182,
+      "volumeEnd": 212,
+      "status": "source-verified",
+      "parts": [
+        "Timed problem set",
+        "Answer record",
+        "Teacher solution and diagnosis"
+      ]
+    },
+    {
+      "id": "A09-C02",
+      "collection": "AMC12",
+      "volume": 9,
+      "book": "Integrated Advanced Challenge Tests II",
+      "domain": "Mock Tests",
+      "title": "Mock Examination A",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 190,
+      "pageEnd": 192,
+      "volumeStart": 182,
+      "volumeEnd": 212,
+      "status": "source-verified",
+      "parts": [
+        "Timed problem set",
+        "Answer record",
+        "Teacher solution and diagnosis"
+      ]
+    },
+    {
+      "id": "A09-C03",
+      "collection": "AMC12",
+      "volume": 9,
+      "book": "Integrated Advanced Challenge Tests II",
+      "domain": "Mock Tests",
+      "title": "Mock Examination B",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 193,
+      "pageEnd": 208,
+      "volumeStart": 182,
+      "volumeEnd": 212,
+      "status": "source-verified",
+      "parts": [
+        "Timed problem set",
+        "Answer record",
+        "Teacher solution and diagnosis"
+      ]
+    },
+    {
+      "id": "A09-C04",
+      "collection": "AMC12",
+      "volume": 9,
+      "book": "Integrated Advanced Challenge Tests II",
+      "domain": "Mock Tests",
+      "title": "Method Synthesis and STEM Transfer",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 209,
+      "pageEnd": 212,
+      "volumeStart": 182,
+      "volumeEnd": 212,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A10-C01",
+      "collection": "AMC12",
+      "volume": 10,
+      "book": "Advanced Problem-Solving Strategies",
+      "domain": "Strategies",
+      "title": "Invariants and Monovariants",
+      "levels": [
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 218,
+      "pageEnd": 220,
+      "volumeStart": 213,
+      "volumeEnd": 242,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A10-C02",
+      "collection": "AMC12",
+      "volume": 10,
+      "book": "Advanced Problem-Solving Strategies",
+      "domain": "Strategies",
+      "title": "Extremal Principles and Pigeonhole Arguments",
+      "levels": [
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 221,
+      "pageEnd": 223,
+      "volumeStart": 213,
+      "volumeEnd": 242,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A10-C03",
+      "collection": "AMC12",
+      "volume": 10,
+      "book": "Advanced Problem-Solving Strategies",
+      "domain": "Strategies",
+      "title": "Bijections, Double Counting, and Lattice Paths",
+      "levels": [
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 224,
+      "pageEnd": 226,
+      "volumeStart": 213,
+      "volumeEnd": 242,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A10-C04",
+      "collection": "AMC12",
+      "volume": 10,
+      "book": "Advanced Problem-Solving Strategies",
+      "domain": "Strategies",
+      "title": "Recurrences, State Models, and Discrete Processes",
+      "levels": [
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 227,
+      "pageEnd": 229,
+      "volumeStart": 213,
+      "volumeEnd": 242,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A10-C05",
+      "collection": "AMC12",
+      "volume": 10,
+      "book": "Advanced Problem-Solving Strategies",
+      "domain": "Strategies",
+      "title": "Functional Equations and Structural Substitution",
+      "levels": [
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 230,
+      "pageEnd": 231,
+      "volumeStart": 213,
+      "volumeEnd": 242,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A10-C06",
+      "collection": "AMC12",
+      "volume": 10,
+      "book": "Advanced Problem-Solving Strategies",
+      "domain": "Strategies",
+      "title": "Advanced Geometric Transformations",
+      "levels": [
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 232,
+      "pageEnd": 238,
+      "volumeStart": 213,
+      "volumeEnd": 242,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A10-C07",
+      "collection": "AMC12",
+      "volume": 10,
+      "book": "Advanced Problem-Solving Strategies",
+      "domain": "Strategies",
+      "title": "Strategy Index and Post-Assessment Guide",
+      "levels": [
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 239,
+      "pageEnd": 242,
+      "volumeStart": 213,
+      "volumeEnd": 242,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A11-C01",
+      "collection": "AMC12",
+      "volume": 11,
+      "book": "Mastery and Diagnostic Assessment",
+      "domain": "Assessment",
+      "title": "A Diagnostic Framework for Mathematical Judgment",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 248,
+      "pageEnd": 250,
+      "volumeStart": 243,
+      "volumeEnd": 277,
+      "status": "source-verified",
+      "parts": [
+        "Competency evidence",
+        "Problem-solving processes",
+        "Answer key and feedback"
+      ]
+    },
+    {
+      "id": "A11-C02",
+      "collection": "AMC12",
+      "volume": 11,
+      "book": "Mastery and Diagnostic Assessment",
+      "domain": "Assessment",
+      "title": "Six Domain Clinics",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 251,
+      "pageEnd": 253,
+      "volumeStart": 243,
+      "volumeEnd": 277,
+      "status": "source-verified",
+      "parts": [
+        "Competency evidence",
+        "Problem-solving processes",
+        "Answer key and feedback"
+      ]
+    },
+    {
+      "id": "A11-C03",
+      "collection": "AMC12",
+      "volume": 11,
+      "book": "Mastery and Diagnostic Assessment",
+      "domain": "Assessment",
+      "title": "Form A — Baseline",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 254,
+      "pageEnd": 256,
+      "volumeStart": 243,
+      "volumeEnd": 277,
+      "status": "source-verified",
+      "parts": [
+        "Timed problem set",
+        "Answer record",
+        "Teacher solution and diagnosis"
+      ]
+    },
+    {
+      "id": "A11-C04",
+      "collection": "AMC12",
+      "volume": 11,
+      "book": "Mastery and Diagnostic Assessment",
+      "domain": "Assessment",
+      "title": "Form B — Instructional Follow-Up",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 257,
+      "pageEnd": 277,
+      "volumeStart": 243,
+      "volumeEnd": 277,
+      "status": "source-verified",
+      "parts": [
+        "Timed problem set",
+        "Answer record",
+        "Teacher solution and diagnosis"
+      ]
+    },
+    {
+      "id": "A12-C01",
+      "collection": "AMC12",
+      "volume": 12,
+      "book": "Independent Transfer Assessment",
+      "domain": "Assessment",
+      "title": "I Strategy Foundations",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 281,
+      "pageEnd": 287,
+      "volumeStart": 278,
+      "volumeEnd": 308,
+      "status": "source-verified",
+      "parts": [
+        "Competency evidence",
+        "Problem-solving processes",
+        "Answer key and feedback"
+      ]
+    },
+    {
+      "id": "A12-C02",
+      "collection": "AMC12",
+      "volume": 12,
+      "book": "Independent Transfer Assessment",
+      "domain": "Assessment",
+      "title": "II Independent Transfer Practice",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 288,
+      "pageEnd": 308,
+      "volumeStart": 278,
+      "volumeEnd": 308,
+      "status": "source-verified",
+      "parts": [
+        "Competency evidence",
+        "Problem-solving processes",
+        "Answer key and feedback"
+      ]
+    },
+    {
+      "id": "A13-C01",
+      "collection": "AMC12",
+      "volume": 13,
+      "book": "Geometry and Proof Masterclass",
+      "domain": "Geometry",
+      "title": "Triangle Geometry: Ratios, Cevians, and Proof",
+      "levels": [
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 314,
+      "pageEnd": 316,
+      "volumeStart": 309,
+      "volumeEnd": 337,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A13-C02",
+      "collection": "AMC12",
+      "volume": 13,
+      "book": "Geometry and Proof Masterclass",
+      "domain": "Geometry",
+      "title": "Circle Geometry: Power, Cyclicity, and Radical Axes",
+      "levels": [
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 317,
+      "pageEnd": 319,
+      "volumeStart": 309,
+      "volumeEnd": 337,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A13-C03",
+      "collection": "AMC12",
+      "volume": 13,
+      "book": "Geometry and Proof Masterclass",
+      "domain": "Geometry",
+      "title": "Similarity, Rotations, and Extremal Paths",
+      "levels": [
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 320,
+      "pageEnd": 322,
+      "volumeStart": 309,
+      "volumeEnd": 337,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A13-C04",
+      "collection": "AMC12",
+      "volume": 13,
+      "book": "Geometry and Proof Masterclass",
+      "domain": "Geometry",
+      "title": "Analytic Geometry: Loci and Exact Optimization",
+      "levels": [
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 323,
+      "pageEnd": 325,
+      "volumeStart": 309,
+      "volumeEnd": 337,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A13-C05",
+      "collection": "AMC12",
+      "volume": 13,
+      "book": "Geometry and Proof Masterclass",
+      "domain": "Geometry",
+      "title": "Three-Dimensional Geometry and Cross-Sections",
+      "levels": [
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 326,
+      "pageEnd": 327,
+      "volumeStart": 309,
+      "volumeEnd": 337,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A13-C06",
+      "collection": "AMC12",
+      "volume": 13,
+      "book": "Geometry and Proof Masterclass",
+      "domain": "Geometry",
+      "title": "Olympiad Synthesis, Proof Certificates, and STEM",
+      "levels": [
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 328,
+      "pageEnd": 337,
+      "volumeStart": 309,
+      "volumeEnd": 337,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A14-C01",
+      "collection": "AMC12",
+      "volume": 14,
+      "book": "Elite Algebra and Functional Equations",
+      "domain": "Algebra",
+      "title": "Polynomial Structure, Viète and Remainder Methods",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 343,
+      "pageEnd": 345,
+      "volumeStart": 338,
+      "volumeEnd": 367,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A14-C02",
+      "collection": "AMC12",
+      "volume": 14,
+      "book": "Elite Algebra and Functional Equations",
+      "domain": "Algebra",
+      "title": "Sharp Inequalities and Equality Cases",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 346,
+      "pageEnd": 348,
+      "volumeStart": 338,
+      "volumeEnd": 367,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A14-C03",
+      "collection": "AMC12",
+      "volume": 14,
+      "book": "Elite Algebra and Functional Equations",
+      "domain": "Algebra",
+      "title": "Symmetric Systems and Substitution",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 349,
+      "pageEnd": 351,
+      "volumeStart": 338,
+      "volumeEnd": 367,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A14-C04",
+      "collection": "AMC12",
+      "volume": 14,
+      "book": "Elite Algebra and Functional Equations",
+      "domain": "Algebra",
+      "title": "Functional Equations and Rigorous Uniqueness",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 352,
+      "pageEnd": 354,
+      "volumeStart": 338,
+      "volumeEnd": 367,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A14-C05",
+      "collection": "AMC12",
+      "volume": 14,
+      "book": "Elite Algebra and Functional Equations",
+      "domain": "Algebra",
+      "title": "Rational Functions and Algebraic Recurrences",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 355,
+      "pageEnd": 356,
+      "volumeStart": 338,
+      "volumeEnd": 367,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A14-C06",
+      "collection": "AMC12",
+      "volume": 14,
+      "book": "Elite Algebra and Functional Equations",
+      "domain": "Algebra",
+      "title": "Integrated Algebra, Modelling and STEM Applications",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 357,
+      "pageEnd": 367,
+      "volumeStart": 338,
+      "volumeEnd": 367,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A15-C01",
+      "collection": "AMC12",
+      "volume": 15,
+      "book": "Elite Number Theory and Diophantine Equations",
+      "domain": "Number Theory",
+      "title": "Divisibility and the Euclidean Algorithm",
+      "levels": [
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 373,
+      "pageEnd": 375,
+      "volumeStart": 368,
+      "volumeEnd": 390,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A15-C02",
+      "collection": "AMC12",
+      "volume": 15,
+      "book": "Elite Number Theory and Diophantine Equations",
+      "domain": "Number Theory",
+      "title": "Congruences, Orders, and the Chinese Remainder Theorem",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 376,
+      "pageEnd": 378,
+      "volumeStart": 368,
+      "volumeEnd": 390,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A15-C03",
+      "collection": "AMC12",
+      "volume": 15,
+      "book": "Elite Number Theory and Diophantine Equations",
+      "domain": "Number Theory",
+      "title": "Diophantine Equations and Integer Geometry",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 379,
+      "pageEnd": 381,
+      "volumeStart": 368,
+      "volumeEnd": 390,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A15-C04",
+      "collection": "AMC12",
+      "volume": 15,
+      "book": "Elite Number Theory and Diophantine Equations",
+      "domain": "Number Theory",
+      "title": "Prime Factors, Valuations, and Factorial Divisibility",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 382,
+      "pageEnd": 384,
+      "volumeStart": 368,
+      "volumeEnd": 390,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A15-C05",
+      "collection": "AMC12",
+      "volume": 15,
+      "book": "Elite Number Theory and Diophantine Equations",
+      "domain": "Number Theory",
+      "title": "Digit Patterns, Repeating Blocks, and Modular Cycles",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 385,
+      "pageEnd": 386,
+      "volumeStart": 368,
+      "volumeEnd": 390,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A15-C06",
+      "collection": "AMC12",
+      "volume": 15,
+      "book": "Elite Number Theory and Diophantine Equations",
+      "domain": "Number Theory",
+      "title": "Olympiad Synthesis and STEM: Codes, Cryptography, and Algorithms",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 387,
+      "pageEnd": 390,
+      "volumeStart": 368,
+      "volumeEnd": 390,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A16-C01",
+      "collection": "AMC12",
+      "volume": 16,
+      "book": "Elite Combinatorics and Extremal Counting",
+      "domain": "Combinatorics",
+      "title": "Bijections, Double Counting, and Structural Encoding",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 396,
+      "pageEnd": 398,
+      "volumeStart": 391,
+      "volumeEnd": 418,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A16-C02",
+      "collection": "AMC12",
+      "volume": 16,
+      "book": "Elite Combinatorics and Extremal Counting",
+      "domain": "Combinatorics",
+      "title": "Inclusion–Exclusion, Derangements, and Surjections",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 399,
+      "pageEnd": 401,
+      "volumeStart": 391,
+      "volumeEnd": 418,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A16-C03",
+      "collection": "AMC12",
+      "volume": 16,
+      "book": "Elite Combinatorics and Extremal Counting",
+      "domain": "Combinatorics",
+      "title": "Generating Functions and Constrained Integer Distributions",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 402,
+      "pageEnd": 404,
+      "volumeStart": 391,
+      "volumeEnd": 418,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A16-C04",
+      "collection": "AMC12",
+      "volume": 16,
+      "book": "Elite Combinatorics and Extremal Counting",
+      "domain": "Combinatorics",
+      "title": "Invariants, Pigeonhole, and Extremal Reasoning",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 405,
+      "pageEnd": 407,
+      "volumeStart": 391,
+      "volumeEnd": 418,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A16-C05",
+      "collection": "AMC12",
+      "volume": 16,
+      "book": "Elite Combinatorics and Extremal Counting",
+      "domain": "Combinatorics",
+      "title": "Lattice Paths, Reflection, and Catalan Structure",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 408,
+      "pageEnd": 409,
+      "volumeStart": 391,
+      "volumeEnd": 418,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A16-C06",
+      "collection": "AMC12",
+      "volume": 16,
+      "book": "Elite Combinatorics and Extremal Counting",
+      "domain": "Combinatorics",
+      "title": "Graph Counting, Symmetry, and Computational STEM",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 410,
+      "pageEnd": 418,
+      "volumeStart": 391,
+      "volumeEnd": 418,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A17-C01",
+      "collection": "AMC12",
+      "volume": 17,
+      "book": "Elite Probability and Random Processes",
+      "domain": "Probability",
+      "title": "Exact Probability, Symmetry, and Sample Spaces",
+      "levels": [
+        3,
+        4
+      ],
+      "primary": 4,
+      "pageStart": 424,
+      "pageEnd": 426,
+      "volumeStart": 419,
+      "volumeEnd": 443,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A17-C02",
+      "collection": "AMC12",
+      "volume": 17,
+      "book": "Elite Probability and Random Processes",
+      "domain": "Probability",
+      "title": "Conditional Probability, Dependence, and Bayesian Inference",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 427,
+      "pageEnd": 429,
+      "volumeStart": 419,
+      "volumeEnd": 443,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A17-C03",
+      "collection": "AMC12",
+      "volume": 17,
+      "book": "Elite Probability and Random Processes",
+      "domain": "Probability",
+      "title": "Expected Value, Indicator Variables, and Stopping Times",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 430,
+      "pageEnd": 432,
+      "volumeStart": 419,
+      "volumeEnd": 443,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A17-C04",
+      "collection": "AMC12",
+      "volume": 17,
+      "book": "Elite Probability and Random Processes",
+      "domain": "Probability",
+      "title": "Random Walks, Absorbing States, and First-Step Equations",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 433,
+      "pageEnd": 435,
+      "volumeStart": 419,
+      "volumeEnd": 443,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A17-C05",
+      "collection": "AMC12",
+      "volume": 17,
+      "book": "Elite Probability and Random Processes",
+      "domain": "Probability",
+      "title": "Geometric Probability and Continuous Symmetry",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 436,
+      "pageEnd": 437,
+      "volumeStart": 419,
+      "volumeEnd": 443,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A17-C06",
+      "collection": "AMC12",
+      "volume": 17,
+      "book": "Elite Probability and Random Processes",
+      "domain": "Probability",
+      "title": "Reliability Networks, Decision Models, and STEM Synthesis",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 438,
+      "pageEnd": 443,
+      "volumeStart": 419,
+      "volumeEnd": 443,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A18-C01",
+      "collection": "AMC12",
+      "volume": 18,
+      "book": "Elite Integrated Olympiad Problems",
+      "domain": "Integrated",
+      "title": "Algebra Meets Number Theory",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 449,
+      "pageEnd": 451,
+      "volumeStart": 444,
+      "volumeEnd": 475,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A18-C02",
+      "collection": "AMC12",
+      "volume": 18,
+      "book": "Elite Integrated Olympiad Problems",
+      "domain": "Integrated",
+      "title": "Geometry Meets Algebra and Optimization",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 452,
+      "pageEnd": 454,
+      "volumeStart": 444,
+      "volumeEnd": 475,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A18-C03",
+      "collection": "AMC12",
+      "volume": 18,
+      "book": "Elite Integrated Olympiad Problems",
+      "domain": "Integrated",
+      "title": "Combinatorics Meets Probability and Expectation",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 455,
+      "pageEnd": 457,
+      "volumeStart": 444,
+      "volumeEnd": 475,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A18-C04",
+      "collection": "AMC12",
+      "volume": 18,
+      "book": "Elite Integrated Olympiad Problems",
+      "domain": "Integrated",
+      "title": "Recurrences, Invariants and Discrete Dynamics",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 458,
+      "pageEnd": 460,
+      "volumeStart": 444,
+      "volumeEnd": 475,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A18-C05",
+      "collection": "AMC12",
+      "volume": 18,
+      "book": "Elite Integrated Olympiad Problems",
+      "domain": "Integrated",
+      "title": "Complex Numbers, Roots of Unity and Symmetry",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 461,
+      "pageEnd": 462,
+      "volumeStart": 444,
+      "volumeEnd": 475,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A18-C06",
+      "collection": "AMC12",
+      "volume": 18,
+      "book": "Elite Integrated Olympiad Problems",
+      "domain": "Integrated",
+      "title": "Elite Synthesis and STEM Transfer",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 463,
+      "pageEnd": 465,
+      "volumeStart": 444,
+      "volumeEnd": 475,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    },
+    {
+      "id": "A18-C07",
+      "collection": "AMC12",
+      "volume": 18,
+      "book": "Elite Integrated Olympiad Problems",
+      "domain": "Integrated",
+      "title": "Elite Capstone: Six Multi-Strategy Challenges",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 466,
+      "pageEnd": 475,
+      "volumeStart": 444,
+      "volumeEnd": 475,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ]
+    }
+  ],
+  "note": "Only INV-CH has full HTML reading online. All other entries are manuscript-indexed reading maps; PDFs are not yet hosted by GitHub Pages. Graded exercise and solution provenance are preserved in the offline manuscript source."
+};
