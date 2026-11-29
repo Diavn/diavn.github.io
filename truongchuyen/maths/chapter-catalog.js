@@ -15,7 +15,7 @@ window.VTALENT_CHAPTERS={
         1,
         2
       ],
-      "primary": 1,
+      "primary": 2,
       "pageStart": 7,
       "pageEnd": 13,
       "volumeStart": 1,
@@ -40,7 +40,7 @@ window.VTALENT_CHAPTERS={
         1,
         2
       ],
-      "primary": 1,
+      "primary": 2,
       "pageStart": 14,
       "pageEnd": 20,
       "volumeStart": 1,
@@ -66,7 +66,7 @@ window.VTALENT_CHAPTERS={
         2,
         3
       ],
-      "primary": 1,
+      "primary": 2,
       "pageStart": 21,
       "pageEnd": 26,
       "volumeStart": 1,
@@ -91,7 +91,7 @@ window.VTALENT_CHAPTERS={
         2,
         3
       ],
-      "primary": 2,
+      "primary": 3,
       "pageStart": 27,
       "pageEnd": 33,
       "volumeStart": 1,
@@ -116,7 +116,7 @@ window.VTALENT_CHAPTERS={
         2,
         3
       ],
-      "primary": 2,
+      "primary": 3,
       "pageStart": 34,
       "pageEnd": 48,
       "volumeStart": 1,
@@ -142,7 +142,7 @@ window.VTALENT_CHAPTERS={
         3,
         4
       ],
-      "primary": 2,
+      "primary": 3,
       "pageStart": 49,
       "pageEnd": 60,
       "volumeStart": 1,
@@ -195,7 +195,7 @@ window.VTALENT_CHAPTERS={
         3,
         4
       ],
-      "primary": 4,
+      "primary": 3,
       "pageStart": 6,
       "pageEnd": 8,
       "volumeStart": 1,
@@ -223,7 +223,7 @@ window.VTALENT_CHAPTERS={
         3,
         4
       ],
-      "primary": 4,
+      "primary": 3,
       "pageStart": 9,
       "pageEnd": 11,
       "volumeStart": 1,
@@ -251,7 +251,7 @@ window.VTALENT_CHAPTERS={
         3,
         4
       ],
-      "primary": 4,
+      "primary": 3,
       "pageStart": 12,
       "pageEnd": 14,
       "volumeStart": 1,
@@ -279,7 +279,7 @@ window.VTALENT_CHAPTERS={
         3,
         4
       ],
-      "primary": 4,
+      "primary": 3,
       "pageStart": 15,
       "pageEnd": 17,
       "volumeStart": 1,
@@ -307,7 +307,7 @@ window.VTALENT_CHAPTERS={
         3,
         4
       ],
-      "primary": 4,
+      "primary": 3,
       "pageStart": 18,
       "pageEnd": 19,
       "volumeStart": 1,
@@ -335,7 +335,7 @@ window.VTALENT_CHAPTERS={
         3,
         4
       ],
-      "primary": 4,
+      "primary": 3,
       "pageStart": 20,
       "pageEnd": 22,
       "volumeStart": 1,
@@ -363,7 +363,7 @@ window.VTALENT_CHAPTERS={
         3,
         4
       ],
-      "primary": 4,
+      "primary": 3,
       "pageStart": 34,
       "pageEnd": 35,
       "volumeStart": 30,
@@ -391,7 +391,7 @@ window.VTALENT_CHAPTERS={
         3,
         4
       ],
-      "primary": 4,
+      "primary": 3,
       "pageStart": 36,
       "pageEnd": 38,
       "volumeStart": 30,
@@ -419,7 +419,7 @@ window.VTALENT_CHAPTERS={
         3,
         4
       ],
-      "primary": 4,
+      "primary": 3,
       "pageStart": 39,
       "pageEnd": 40,
       "volumeStart": 30,
@@ -447,7 +447,7 @@ window.VTALENT_CHAPTERS={
         3,
         4
       ],
-      "primary": 4,
+      "primary": 3,
       "pageStart": 41,
       "pageEnd": 42,
       "volumeStart": 30,
@@ -475,7 +475,7 @@ window.VTALENT_CHAPTERS={
         3,
         4
       ],
-      "primary": 4,
+      "primary": 3,
       "pageStart": 43,
       "pageEnd": 44,
       "volumeStart": 30,
@@ -503,7 +503,7 @@ window.VTALENT_CHAPTERS={
         3,
         4
       ],
-      "primary": 4,
+      "primary": 3,
       "pageStart": 45,
       "pageEnd": 46,
       "volumeStart": 30,
@@ -531,7 +531,7 @@ window.VTALENT_CHAPTERS={
         3,
         4
       ],
-      "primary": 4,
+      "primary": 3,
       "pageStart": 56,
       "pageEnd": 57,
       "volumeStart": 52,
@@ -559,7 +559,7 @@ window.VTALENT_CHAPTERS={
         3,
         4
       ],
-      "primary": 4,
+      "primary": 3,
       "pageStart": 58,
       "pageEnd": 59,
       "volumeStart": 52,
@@ -587,7 +587,7 @@ window.VTALENT_CHAPTERS={
         3,
         4
       ],
-      "primary": 4,
+      "primary": 3,
       "pageStart": 60,
       "pageEnd": 61,
       "volumeStart": 52,
@@ -615,7 +615,7 @@ window.VTALENT_CHAPTERS={
         3,
         4
       ],
-      "primary": 4,
+      "primary": 3,
       "pageStart": 62,
       "pageEnd": 63,
       "volumeStart": 52,
@@ -643,7 +643,7 @@ window.VTALENT_CHAPTERS={
         3,
         4
       ],
-      "primary": 4,
+      "primary": 3,
       "pageStart": 64,
       "pageEnd": 65,
       "volumeStart": 52,
@@ -672,7 +672,7 @@ window.VTALENT_CHAPTERS={
         3,
         4
       ],
-      "primary": 4,
+      "primary": 2,
       "pageStart": 75,
       "pageEnd": 76,
       "volumeStart": 71,
@@ -700,7 +700,7 @@ window.VTALENT_CHAPTERS={
         3,
         4
       ],
-      "primary": 4,
+      "primary": 3,
       "pageStart": 77,
       "pageEnd": 78,
       "volumeStart": 71,
@@ -728,7 +728,7 @@ window.VTALENT_CHAPTERS={
         3,
         4
       ],
-      "primary": 4,
+      "primary": 3,
       "pageStart": 79,
       "pageEnd": 80,
       "volumeStart": 71,
@@ -756,7 +756,7 @@ window.VTALENT_CHAPTERS={
         3,
         4
       ],
-      "primary": 4,
+      "primary": 3,
       "pageStart": 81,
       "pageEnd": 82,
       "volumeStart": 71,
@@ -784,7 +784,7 @@ window.VTALENT_CHAPTERS={
         3,
         4
       ],
-      "primary": 4,
+      "primary": 3,
       "pageStart": 83,
       "pageEnd": 84,
       "volumeStart": 71,
@@ -813,7 +813,7 @@ window.VTALENT_CHAPTERS={
         3,
         4
       ],
-      "primary": 4,
+      "primary": 2,
       "pageStart": 94,
       "pageEnd": 95,
       "volumeStart": 90,
@@ -841,7 +841,7 @@ window.VTALENT_CHAPTERS={
         3,
         4
       ],
-      "primary": 4,
+      "primary": 3,
       "pageStart": 96,
       "pageEnd": 97,
       "volumeStart": 90,
@@ -869,7 +869,7 @@ window.VTALENT_CHAPTERS={
         3,
         4
       ],
-      "primary": 4,
+      "primary": 3,
       "pageStart": 98,
       "pageEnd": 99,
       "volumeStart": 90,
@@ -897,7 +897,7 @@ window.VTALENT_CHAPTERS={
         3,
         4
       ],
-      "primary": 4,
+      "primary": 3,
       "pageStart": 100,
       "pageEnd": 101,
       "volumeStart": 90,
@@ -925,7 +925,7 @@ window.VTALENT_CHAPTERS={
         3,
         4
       ],
-      "primary": 4,
+      "primary": 3,
       "pageStart": 102,
       "pageEnd": 103,
       "volumeStart": 90,
@@ -953,7 +953,7 @@ window.VTALENT_CHAPTERS={
         3,
         4
       ],
-      "primary": 4,
+      "primary": 3,
       "pageStart": 104,
       "pageEnd": 105,
       "volumeStart": 90,
@@ -982,7 +982,7 @@ window.VTALENT_CHAPTERS={
         3,
         4
       ],
-      "primary": 4,
+      "primary": 2,
       "pageStart": 116,
       "pageEnd": 117,
       "volumeStart": 112,
@@ -1010,7 +1010,7 @@ window.VTALENT_CHAPTERS={
         3,
         4
       ],
-      "primary": 4,
+      "primary": 3,
       "pageStart": 118,
       "pageEnd": 119,
       "volumeStart": 112,
@@ -1038,7 +1038,7 @@ window.VTALENT_CHAPTERS={
         3,
         4
       ],
-      "primary": 4,
+      "primary": 3,
       "pageStart": 120,
       "pageEnd": 121,
       "volumeStart": 112,
@@ -1066,7 +1066,7 @@ window.VTALENT_CHAPTERS={
         3,
         4
       ],
-      "primary": 4,
+      "primary": 3,
       "pageStart": 122,
       "pageEnd": 123,
       "volumeStart": 112,
@@ -1094,7 +1094,7 @@ window.VTALENT_CHAPTERS={
         3,
         4
       ],
-      "primary": 4,
+      "primary": 3,
       "pageStart": 124,
       "pageEnd": 125,
       "volumeStart": 112,
@@ -1122,7 +1122,7 @@ window.VTALENT_CHAPTERS={
         3,
         4
       ],
-      "primary": 4,
+      "primary": 3,
       "pageStart": 126,
       "pageEnd": 127,
       "volumeStart": 112,
@@ -1491,7 +1491,7 @@ window.VTALENT_CHAPTERS={
         3,
         4
       ],
-      "primary": 4,
+      "primary": 3,
       "pageStart": 218,
       "pageEnd": 220,
       "volumeStart": 213,
