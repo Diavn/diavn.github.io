@@ -26,6 +26,7 @@ PAGES = {
     "knowledge-map": "truongchuyen/maths/knowledge-map.html",
     "geometry-diagrams": "truongchuyen/maths/geometry-diagrams.html",
     "circle": "truongchuyen/maths/foundations-reader.html?id=A01-C02",
+    "circle-assess-1": "truongchuyen/maths/assessments.html?part=A01-C02-S1",
     "similarity": "truongchuyen/maths/foundations-reader.html?id=A01-C03",
     "analytic": "truongchuyen/maths/foundations-reader.html?id=A01-C04",
     "integrated": "truongchuyen/maths/foundations-reader.html?id=A01-C05",
@@ -114,7 +115,7 @@ def run_case(browser, label: str, target: str, device: str, viewport: tuple[int,
             check(page.locator("#mReaderPaper").input_value() == "soft", f"{label}: reset paper failed")
             check(page.locator("#mReaderFocus").get_attribute("aria-pressed") == "false",
                   f"{label}: reset focus failed")
-        elif label.startswith("assess-") or label.startswith("stem-assess-") or label.startswith("triangle-assess-"):
+        elif label.startswith("assess-") or label.startswith("stem-assess-") or label.startswith("triangle-assess-") or label.startswith("circle-assess-"):
             page.locator("#mQuizQuestions fieldset").last.wait_for(timeout=18000)
             check(page.locator("#mQuizQuestions fieldset").count()==20,
                   f"{label}: expected 20 separate assessment questions")
