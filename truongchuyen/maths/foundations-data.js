@@ -1,7 +1,7 @@
-/* Online bilingual teaching chapters; source provenance is declared within each chapter. */
+/* Bilingual author manuscripts and new worked pedagogical examples. */
 window.VTALENT_FOUNDATIONS={
-  "edition": "1.7 · 2026-11-29",
-  "status": "Six original Olympic foundation chapters, author-grounded AMC12 Volume I geometry A01-C01–C05 with complete original book solutions, and Invariants.",
+  "edition": "1.8 · 2026-11-29",
+  "status": "Five complete source-grounded Advanced Geometry I chapters plus STEM Chapter 6 (four S-series problems), the six G foundation series and Invariants; remaining 91 chapter maps pending.",
   "chapters": [
     {
       "id": "G01",
@@ -2256,6 +2256,197 @@ window.VTALENT_FOUNDATIONS={
           "Kéo dài các mặt bên tới đỉnh chung. Gọi H là chiều cao chóp lớn, h là chiều cao chóp nhỏ bị cắt. Đồng dạng cho h/H=4/10=2/5; mặt khác H−h=9, suy ra H=15, h=6. V=⅓·10²·15−⅓·4²·6=500−32=468 đơn vị thể tích.",
           "Extend the lateral faces to the apex of a full square pyramid. With full height H and removed height h, similarity gives h/H=4/10=2/5; H−h=9 yields H=15, h=6. Subtract volumes: V=(10²·15)/3−(4²·6)/3=500−32=468.",
           4
+        ]
+      ]
+    },
+    {
+      "id": "A01-C06",
+      "primary": 3,
+      "levels": [
+        3,
+        4
+      ],
+      "title": "Geometry in STEM: Models and Applications",
+      "titleVi": "Hình học trong STEM: Mô hình và ứng dụng",
+      "source": "Source-grounded adaptation of Dr. Dang Minh Tuan, AMC 12 Preparation: Advanced Geometry I, Chapter 6, chapter-local pp. 15–17, Appendix A.6 solutions pp. 21–22 (A01-C06_L3_L3_L4.pdf in the original author archive). Retains four original author-created exercises S01–S04 with the exact underlying conditions and answers, plus section 6.5 modelling judgment. Distinct added worked examples are explicitly newly authored. Third-party AMC question text is not reproduced; the book refers by link only to 2025 AMC 12B Problem 12.",
+      "outcomes": {
+        "en": [
+          "Build a coordinate model for triangulation and derive a target location with explicit angle and projection assumptions.",
+          "Apply planar rigid-body rotation about a general pivot, checking the pivot–tool distance invariant.",
+          "Derive camera field-of-view footprint and explain how coverage scales with distance.",
+          "Compute an idealized triangular truss member length and separate geometry from structural strength.",
+          "Identify measurement uncertainty, model inadequacy, domain constraints and the limits of an ideal mathematical solution."
+        ],
+        "vi": [
+          "Lập mô hình tọa độ cho bài toán tam giác đo đạc và suy ra vị trí mục tiêu, đồng thời phát biểu rõ giả thiết về góc và hình chiếu.",
+          "Thực hiện phép quay vật rắn trong mặt phẳng quanh một tâm bất kỳ và kiểm chứng bất biến khoảng cách tới tâm.",
+          "Suy ra vùng quan sát của camera từ góc nhìn và giải thích quy luật thay đổi theo khoảng cách.",
+          "Tính chiều dài các thanh giàn mái trong mô hình lý tưởng và phân biệt hình học với khả năng chịu lực thực tế.",
+          "Nhận diện sai số đo lường, giới hạn mô hình, điều kiện miền và sự khác biệt giữa nghiệm toán lý tưởng với quyết định kỹ thuật."
+        ]
+      },
+      "lessons": [
+        {
+          "id": "A01-C06-S1",
+          "levels": [
+            3,
+            4
+          ],
+          "titleEn": "6.1 Surveying and triangulation",
+          "titleVi": "6.1 Trắc địa và phép tam giác đạc",
+          "en": "A measured horizontal baseline AB=L and two interior elevation/bearing angles α at A and β at B determine an inaccessible target T, provided its perpendicular foot H lies between A and B. Set A=(0,0), B=(L,0), T=(x,h). Right triangles give h=x tanα=(L−x)tanβ, so solve for x and h. The measured angles must be interpreted relative to AB and BA respectively. In field use, angle error, baseline uncertainty, curvature and nonplanarity may matter.",
+          "vi": "Hai điểm đo A,B cách nhau L trên một đường chuẩn nằm ngang, với các góc nhìn trong α tại A và β tại B, cho phép xác định mục tiêu T không thể tiếp cận trực tiếp, khi chân đường vuông góc H nằm trong đoạn AB. Đặt A=(0,0), B=(L,0), T=(x,h). Hai tam giác vuông cho h=x tanα=(L−x)tanβ, từ đó giải x và h. Cần hiểu góc tại B được đo từ BA, không phải từ chiều dương AB. Trong thực địa phải xét sai số góc, độ dài, độ cong và địa hình không phẳng.",
+          "math": "\\[\nx=\\frac{L\\tan\\beta}{\\tan\\alpha+\\tan\\beta},\\quad\nh=\\frac{L\\tan\\alpha\\tan\\beta}{\\tan\\alpha+\\tan\\beta}\n\\quad(0<\\alpha,\\beta<90^\\circ).\n\\]"
+        },
+        {
+          "id": "A01-C06-S2",
+          "levels": [
+            3,
+            4
+          ],
+          "titleEn": "6.2 Robotics and rigid-body motion",
+          "titleVi": "6.2 Robot học và chuyển động vật rắn",
+          "en": "For a planar rigid tool, the point P rotates about a fixed pivot C through angle θ: P′=C+Rθ(P−C). First subtract the pivot, apply the 2×2 rotation matrix to the displacement, then add C back. For a 90° counterclockwise rotation, (u,v) maps to (−v,u). A rigid planar rotation preserves distances to the pivot and orientation; the equation does not automatically model translations, deformation, motor backlash or three-dimensional joints.",
+          "vi": "Một công cụ phẳng quay quanh khớp cố định C góc θ có vị trí điểm P sau chuyển động là P′=C+Rθ(P−C). Trừ tọa độ khớp, quay vectơ dịch chuyển bằng ma trận 2×2, sau đó cộng tâm quay trở lại. Với phép quay 90° ngược chiều kim đồng hồ, (u,v) chuyển thành (−v,u). Phép quay cứng giữ nguyên khoảng cách tới tâm và định hướng, nhưng không tự động mô tả tịnh tiến, biến dạng, độ rơ cơ khí hay khớp ba chiều.",
+          "math": "\\[\nP'=C+R_\\theta(P-C),\\quad R_\\theta=\n\\begin{pmatrix}\\cos\\theta&-\\sin\\theta\\\\\\sin\\theta&\\cos\\theta\\end{pmatrix},\n\\quad \\|P'-C\\|=\\|P-C\\|.\n\\]"
+        },
+        {
+          "id": "A01-C06-S3",
+          "levels": [
+            3,
+            4
+          ],
+          "titleEn": "6.3 Optics, cameras and field of view",
+          "titleVi": "6.3 Quang học, camera và góc nhìn",
+          "en": "For a pinhole camera facing a flat wall perpendicularly at distance d, horizontal full field-of-view φ creates a symmetric footprint. The half-width w=d tan(φ/2), hence visible wall width W=2d tan(φ/2). This exact ideal geometry assumes a planar wall normal to the optical axis, rectilinear projection and no optical distortion. A doubling of d doubles W only when φ and orientation are unchanged.",
+          "vi": "Camera lỗ kim hướng vuông góc vào tường phẳng ở khoảng cách d có góc nhìn ngang toàn phần φ, tạo ra vùng quan sát đối xứng. Nửa độ rộng w=d tan(φ/2), nên chiều rộng quan sát được W=2d tan(φ/2). Hệ thức lý tưởng giả thiết tường phẳng vuông góc trục quang học, phép chiếu thẳng và không biến dạng thấu kính. Khi φ và hướng đặt camera không đổi, nhân đôi d mới kéo theo W tăng gấp đôi.",
+          "math": "\\[\nw=d\\tan\\left(\\frac{\\phi}{2}\\right),\\qquad W=2d\\tan\\left(\\frac{\\phi}{2}\\right).\n\\]"
+        },
+        {
+          "id": "A01-C06-S4",
+          "levels": [
+            3,
+            4
+          ],
+          "titleEn": "6.4 Structural geometry and material length",
+          "titleVi": "6.4 Hình học kết cấu và chiều dài vật liệu",
+          "en": "A symmetric triangular roof truss has span L and rise h with its apex above the midpoint of the base. Each diagonal member forms a right triangle with horizontal run L/2 and vertical rise h. Its ideal centreline length is s=√((L/2)²+h²), and the sum of two diagonals is 2s. The result does not determine structural capacity, member cross-section, connections or safety factors; those require a separate engineering design.",
+          "vi": "Giàn mái tam giác đối xứng có khẩu độ L và độ vồng h; đỉnh mái nằm thẳng đứng trên trung điểm đáy. Mỗi thanh chéo tạo thành tam giác vuông có cạnh ngang L/2 và cạnh đứng h. Độ dài hình học lý tưởng của một thanh là s=√((L/2)²+h²), tổng hai thanh là 2s. Kết quả này chưa xác định khả năng chịu tải, tiết diện, liên kết hay hệ số an toàn; những yếu tố ấy thuộc thiết kế kỹ thuật tiếp theo.",
+          "math": "\\[\ns=\\sqrt{\\left(\\frac L2\\right)^2+h^2},\\qquad\nL_{\\text{two diagonals}}=2s.\n\\]"
+        },
+        {
+          "id": "A01-C06-S5",
+          "levels": [
+            4
+          ],
+          "titleEn": "6.5 Geometry and modelling judgment",
+          "titleVi": "6.5 Hình học và phán đoán khi mô hình hóa",
+          "en": "Competition problems usually fix exact assumptions, whereas STEM data are measured. A complete modelling argument names the idealizations, estimates uncertainty, checks the feasibility of the computed answer, and identifies effects deliberately excluded from the model. Distinguish propagated measurement error from structural model bias. An exact numerical result does not imply engineering validity. For fixed viewing angles in triangulation, h is proportional to baseline L; therefore a small baseline perturbation propagates proportionally if angular errors are negligible.",
+          "vi": "Bài toán thi đấu thường cho điều kiện chính xác, trong khi dữ liệu STEM là kết quả đo. Lập luận mô hình hóa đầy đủ cần phát biểu lý tưởng hóa, ước lượng bất định, kiểm tra tính khả thi của nghiệm và nêu các tác động bị loại khỏi mô hình. Phải phân biệt sai số truyền từ phép đo với sai lệch do giả thiết mô hình không phù hợp. Kết quả toán học chính xác không tự động bảo đảm tính đúng đắn kỹ thuật. Với hai góc quan sát cố định trong phép tam giác đạc, độ cao h tỉ lệ với đường chuẩn L; sai số nhỏ của L truyền theo tỉ lệ đó nếu sai số góc không đáng kể.",
+          "math": "\\[\nh(L)=kL,\\quad k=\\frac{\\tan\\alpha\\tan\\beta}{\\tan\\alpha+\\tan\\beta},\n\\qquad\\frac{\\Delta h}{h}=\\frac{\\Delta L}{L}\\quad(\\alpha,\\beta\\text{ fixed}).\n\\]"
+        }
+      ],
+      "theorem": {
+        "nameEn": "Triangulation recovery and feasibility",
+        "nameVi": "Định lý xác định vị trí bằng tam giác đạc và điều kiện khả thi",
+        "en": "For a baseline AB of length L>0 and two acute interior angles α, β at its endpoints, the two sight lines intersect at one point T above the baseline whose perpendicular foot lies within AB. Its height is h=L tanα tanβ/(tanα+tanβ) and the projected distance AH=L tanβ/(tanα+tanβ).",
+        "vi": "Với đoạn chuẩn AB dài L>0 và hai góc nhìn trong α, β đều nhọn tại hai đầu mút, hai tia nhìn cắt nhau tại một điểm T phía trên AB, chân vuông góc H nằm trong đoạn AB. Độ cao h=L tanα tanβ/(tanα+tanβ), còn AH=L tanβ/(tanα+tanβ).",
+        "proofEn": "Choose A=(0,0), B=(L,0), T=(x,h). Then h=x tanα and h=(L−x)tanβ. Equating and solving yields x=L tanβ/(tanα+tanβ), and substitution gives the stated h. Since both tangents are positive, 0<x<L and h>0, so the chosen projection configuration is self-consistent.",
+        "proofVi": "Chọn A=(0,0), B=(L,0), T=(x,h). Từ hai tam giác vuông, h=x tanα và h=(L−x)tanβ. Đặt hai biểu thức bằng nhau được x=L tanβ/(tanα+tanβ), sau đó thế vào để tìm h. Do cả hai tang đều dương, 0<x<L và h>0, nên giả thiết chân H nằm trong đoạn AB được kiểm chứng.",
+        "levels": [
+          3,
+          4
+        ]
+      },
+      "examples": [
+        {
+          "levels": [
+            3
+          ],
+          "nameEn": "Guided example: equal-angle surveying",
+          "nameVi": "Ví dụ hướng dẫn: hai góc đo bằng nhau",
+          "qEn": "Two stations are 80 m apart. Both interior angles to a target above the baseline are 45°. Determine the target's horizontal position and height.",
+          "qVi": "Hai trạm đo cách nhau 80 m. Hai góc nhìn trong tới mục tiêu phía trên đường chuẩn đều bằng 45°. Xác định vị trí hình chiếu và độ cao.",
+          "solEn": "Since the two angles are equal, the right triangles have equal horizontal legs. Thus AH=BH=40 m. At 45°, TH=AH·tan45°=40 m. The computed foot H lies within AB, as required.",
+          "solVi": "Hai góc bằng nhau nên hai tam giác vuông có cạnh nằm ngang bằng nhau. Vì thế AH=BH=40 m. Với góc 45°, TH=AH·tan45°=40 m. Chân H thuộc đoạn AB, phù hợp giả thiết."
+        },
+        {
+          "levels": [
+            3
+          ],
+          "nameEn": "Guided example: rotating a tool point",
+          "nameVi": "Ví dụ hướng dẫn: quay đầu công cụ robot",
+          "qEn": "A point P=(7,4) cm rotates 90° counterclockwise about C=(3,2) cm. Find P′ and check the pivot distance.",
+          "qVi": "Điểm P=(7,4) cm quay 90° ngược chiều kim đồng hồ quanh C=(3,2) cm. Tìm P′ và kiểm chứng khoảng cách tới tâm.",
+          "solEn": "The relative vector is P−C=(4,2). A quarter turn produces (−2,4). Add C to get P′=(1,6). Both relative vectors have length √(4²+2²)=√20=2√5 cm.",
+          "solVi": "Vectơ tương đối P−C=(4,2). Phép quay 90° cho (−2,4). Cộng C suy ra P′=(1,6). Hai vectơ tương đối có cùng độ dài √(4²+2²)=√20=2√5 cm."
+        },
+        {
+          "levels": [
+            3
+          ],
+          "nameEn": "Guided example: a 90° viewing angle",
+          "nameVi": "Ví dụ hướng dẫn: camera có góc nhìn 90°",
+          "qEn": "A camera has horizontal field of view 90° and is 3 m from a perpendicular wall. Find its ideal visible width.",
+          "qVi": "Camera có góc nhìn ngang 90° đặt cách tường vuông góc trục quang học 3 m. Tìm chiều rộng vùng quan sát lý tưởng.",
+          "solEn": "The half field angle is 45°. Thus w=3 tan45°=3 m, so W=2w=6 m. This assumes no lens distortion or wall tilt.",
+          "solVi": "Nửa góc nhìn là 45°. Do đó w=3 tan45°=3 m và W=2w=6 m, dưới giả thiết không biến dạng thấu kính hoặc tường nghiêng."
+        },
+        {
+          "levels": [
+            3
+          ],
+          "nameEn": "Guided example: member lengths in a roof",
+          "nameVi": "Ví dụ hướng dẫn: chiều dài thanh giàn mái",
+          "qEn": "A symmetric roof has horizontal span 12 m and apex rise 4 m. Calculate one diagonal member and both together.",
+          "qVi": "Mái đối xứng có khẩu độ ngang 12 m và độ vồng 4 m. Tính chiều dài một thanh chéo và tổng hai thanh.",
+          "solEn": "Half-span is 6 m. By Pythagoras, each member measures √(6²+4²)=√52=2√13 m. Two members total 4√13 m. This is a geometric centreline estimate, excluding material thickness and joints.",
+          "solVi": "Nửa khẩu độ là 6 m. Mỗi thanh dài √(6²+4²)=√52=2√13 m, hai thanh dài tổng cộng 4√13 m. Đây là chiều dài hình học theo trục thanh, chưa xét tiết diện và mối nối."
+        },
+        {
+          "levels": [
+            4
+          ],
+          "nameEn": "Guided example: scaling measurement uncertainty",
+          "nameVi": "Ví dụ hướng dẫn: lan truyền sai số đường chuẩn",
+          "qEn": "For fixed sight angles, a model predicts a target height of 40 m with a measured baseline of 80 m. If baseline measurement changes by +1%, by what percentage does the predicted height change, assuming the angles are exact?",
+          "qVi": "Với các góc nhìn cố định, mô hình cho độ cao 40 m khi đường chuẩn đo là 80 m. Nếu số đo đường chuẩn tăng 1%, độ cao dự đoán thay đổi bao nhiêu phần trăm khi coi các góc là chính xác?",
+          "solEn": "For fixed angles h=kL. Hence h′=k(1.01L)=1.01h=40.4 m. The predicted height rises by 1%. If angle measurements also change, this simple relation is insufficient.",
+          "solVi": "Khi hai góc không đổi, h=kL. Vậy h′=k(1,01L)=1,01h=40,4 m, tăng 1%. Nếu góc nhìn cũng có sai số, quan hệ tỉ lệ đơn giản chưa đủ."
+        }
+      ],
+      "exercises": [
+        [
+          "Hai điểm đo A và B trên đường chuẩn ngang cách nhau 100 m, góc nhìn trong tại A bằng 45°, tại B bằng 60°. T là mục tiêu cùng phía đường chuẩn, H là hình chiếu vuông góc nằm giữa A, B. Tính AH và TH chính xác và làm tròn một chữ số thập phân.",
+          "Survey stations A and B lie 100 m apart on a level baseline. Their interior target bearings are 45° at A and 60° at B. The target T lies above the line, with perpendicular foot H between A and B. Find AH and TH exactly and to one decimal place.",
+          "AH=TH=50(3−√3) m ≈63.4 m",
+          "Đặt A=(0,0), B=(100,0), T=(x,h). Với tan45°=1, h=x. Tại B, tan60°=√3=h/(100−x), nên x=√3(100−x). Giải x(1+√3)=100√3, suy ra x=100√3/(1+√3)=50(3−√3)≈63,397 m. Vì h=x, AH=TH=50(3−√3)≈63,4 m. Kiểm tra 0<x<100 nên H nằm trong AB.",
+          "Set A=(0,0), B=(100,0), T=(x,h). At A, h=x tan45°=x. At B, h=(100−x)tan60°=√3(100−x). Thus x(1+√3)=100√3, so x=100√3/(1+√3)=50(3−√3)≈63.397 m. Therefore AH=TH=50(3−√3)≈63.4 m. Since 0<x<100, H is indeed between A and B.",
+          3
+        ],
+        [
+          "Đầu công cụ robot ở P=(5,3) cm, quay 90° ngược chiều kim đồng hồ quanh C=(2,1) cm. Tìm P′ và kiểm chứng khoảng cách đến tâm giữ nguyên.",
+          "A robotic tool tip at P=(5,3) cm rotates counterclockwise by 90° about pivot C=(2,1) cm. Find P′ and check preservation of the pivot distance.",
+          "P′=(0,4) cm; distance √13 cm",
+          "Vectơ từ tâm tới đầu công cụ là P−C=(3,2). Quay 90° ngược chiều kim đồng hồ đưa (3,2) thành (−2,3). Cộng lại tâm C được P′=(2,1)+(−2,3)=(0,4) cm. Trước quay |P−C|=√(3²+2²)=√13; sau quay |P′−C|=√((−2)²+3²)=√13 cm. Khoảng cách được bảo toàn.",
+          "The relative vector is P−C=(3,2). A 90° counterclockwise rotation maps (3,2) to (−2,3). Hence P′=C+(−2,3)=(0,4) cm. Initially |P−C|=√(3²+2²)=√13; finally |P′−C|=√((−2)²+3²)=√13 cm, confirming rigidity.",
+          3
+        ],
+        [
+          "Một camera mô hình lỗ kim hướng vuông góc vào tường phẳng cách tâm quang học 5 m, góc nhìn ngang toàn phần 60°. Tính chính xác và làm tròn hai chữ số thập phân chiều rộng vùng quan sát; giải thích vì sao khi khoảng cách tăng gấp đôi thì chiều rộng cũng tăng gấp đôi nếu góc không đổi.",
+          "A pinhole camera faces a perpendicular flat wall 5 m away with horizontal full field of view 60°. Calculate the exact visible width and round to two decimal places; explain why doubling the distance doubles the width if the field angle is fixed.",
+          "W=10/√3 m ≈5.77 m",
+          "Nửa góc nhìn là 30°. Nửa độ rộng w=5tan30°=5/√3 m. Do đó W=2w=10/√3≈5,77 m. Tổng quát W=2d tan(φ/2); khi φ cố định, W tỉ lệ thuận với d nên d nhân đôi kéo theo W nhân đôi. Giả thiết tường vuông góc và camera lý tưởng cần được giữ nguyên.",
+          "The half-field angle is 30°, giving half-width w=5tan30°=5/√3 m. Therefore W=2w=10/√3≈5.77 m. Since W=2d tan(φ/2), with φ and wall orientation fixed the visible width is proportional to distance d; doubling d doubles W. This assumes the ideal perpendicular-wall model.",
+          3
+        ],
+        [
+          "Giàn mái tam giác đối xứng có khẩu độ ngang 20 m, đỉnh cao 7,5 m so với đáy, đỉnh nằm trên trung điểm đáy. Tính chiều dài mỗi thanh chéo và tổng chiều dài hai thanh; nêu một yếu tố kết cấu thực tế không có trong mô hình hình học hai chiều.",
+          "A symmetric triangular roof truss spans 20 m horizontally with its apex 7.5 m above and centred over the base. Find each diagonal member's length and their combined length; name a real structural consideration excluded from this two-dimensional model.",
+          "Each 12.5 m; combined 25 m",
+          "Nửa khẩu độ dài 10 m, độ vồng 7,5 m. Tam giác vuông cho chiều dài mỗi thanh √(10²+7,5²)=√156,25=12,5 m; tổng hai thanh 25 m. Đây là chiều dài lý tưởng; thiết kế thực tế phải xét tải trọng, tiết diện, liên kết, độ võng hoặc hệ số an toàn.",
+          "Half-span equals 10 m and rise 7.5 m. Pythagoras gives one diagonal √(10²+7.5²)=√156.25=12.5 m, so both total 25 m. Real structural design also considers loads, cross-sections, joints, deflection, material behaviour and safety factors.",
+          3
         ]
       ]
     }
