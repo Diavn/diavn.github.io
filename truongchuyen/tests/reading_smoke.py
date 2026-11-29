@@ -19,6 +19,7 @@ PORT = 18734
 PAGES = {
     "g05": "truongchuyen/maths/foundations-reader.html?id=G05",
     "g06": "truongchuyen/maths/foundations-reader.html?id=G06",
+    "triangle": "truongchuyen/maths/foundations-reader.html?id=A01-C01",
     "invariants": "truongchuyen/maths/invariants.html",
     "physics-v04": "truongchuyen/physics/physics-volume04-v63.html",
 }
@@ -43,13 +44,14 @@ def run_case(browser, label: str, target: str, device: str, viewport: tuple[int,
     url = f"http://127.0.0.1:{PORT}/{target}"
     try:
         page.goto(url, wait_until="domcontentloaded", timeout=45000)
-        if label in {"g05", "g06"}:
+        if label in {"g05", "g06", "triangle"}:
             page.locator("#mReaderTools").wait_for(timeout=30000)
             page.locator("#practice .exercise").first.wait_for(timeout=15000)
-            check(page.locator("#practice .exercise").count() == 12,
-                  f"{label}: should display all twelve practice items")
-            check(page.locator("#solutions .solution").count() == 12,
-                  f"{label}: should display all twelve complete solutions")
+            expected = 8 if label == "triangle" else 12
+            check(page.locator("#practice .exercise").count() == expected,
+                  f"{label}: expected {expected} source-grounded practice items")
+            check(page.locator("#solutions .solution").count() == expected,
+                  f"{label}: expected {expected} complete solutions")
             check(page.locator("#theory svg").count() >= 1,
                   f"{label}: expected original explanatory vector diagram")
             check(page.locator('a[href$=".tex"]').count() == 0,
@@ -77,8 +79,8 @@ def run_case(browser, label: str, target: str, device: str, viewport: tuple[int,
                   f"{label}: English switch failed")
             check(page.locator("#mReaderSizeLabel").inner_text() == "Text size",
                   f"{label}: toolbar label not translated")
-            check(page.locator("#practice .exercise").count() == 12 and
-                  page.locator("#solutions .solution").count() == 12,
+            check(page.locator("#practice .exercise").count() == expected and
+                  page.locator("#solutions .solution").count() == expected,
                   f"{label}: missing content after language switch")
             page.locator("#practice").scroll_into_view_if_needed()
             page.screenshot(path=str(OUT / f"{label}-{device}-problems.png"))
