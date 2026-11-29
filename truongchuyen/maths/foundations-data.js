@@ -1,7 +1,7 @@
-/* Bilingual educational online editions: source-derived chapters preserve original problem content and complete answers. */
+/* Source-grounded bilingual online chapters; original author problem IDs retained. */
 window.VTALENT_FOUNDATIONS={
-  "edition": "1.4 · 2026-11-29",
-  "status": "Six original foundation teaching adaptations and two author-manuscript AMC12 Geometry online editions A01-C01/C02, all with paired complete solutions, plus Invariants.",
+  "edition": "1.5 · 2026-11-29",
+  "status": "Six original bilingual Olympic chapters, three author-source AMC 12 Geometry I online adaptations with complete exercises G01–G24, and Invariants.",
   "chapters": [
     {
       "id": "G01",
@@ -1732,6 +1732,180 @@ window.VTALENT_FOUNDATIONS={
           "48π−36√3",
           "Diện tích hình quạt là (120/360)π·12²=48π. Tam giác cân do hai bán kính tạo thành có diện tích (1/2)·12²·sin120°=36√3. Lấy hiệu: 48π−36√3.",
           "The sector area is (120/360)π·12²=48π. The triangle formed by the radii has area (1/2)·12²·sin120°=36√3. Their difference is 48π−36√3.",
+          4
+        ]
+      ]
+    },
+    {
+      "id": "A01-C03",
+      "primary": 3,
+      "levels": [
+        3,
+        4
+      ],
+      "title": "Similarity, Area, and Transformations",
+      "titleVi": "Đồng dạng, diện tích và các phép biến hình",
+      "source": "Dr. Dang Minh Tuan, AMC 12 Preparation Revised Edition, Volume I, Chapter 3, Similarity, Area, and Transformations, chapter pp. 7–9 and Appendix A complete solutions pp. 19–20. Book exercises G17–G24 are preserved in meaning and solutions were checked against source. These are original textbook problems, not verbatim official MAA AMC 12 past-paper statements.",
+      "outcomes": {
+        "en": [
+          "Establish similarity from corresponding angles and compute linear and area ratios correctly.",
+          "Apply homotheties, rotations and translations in both geometric and coordinate models.",
+          "Explain and prove Varignon's midpoint-parallelogram theorem in a convex quadrilateral.",
+          "Use a complete reasoning chain for eight author-source practice problems (G17–G24), from Easy to Hard."
+        ],
+        "vi": [
+          "Chứng minh hai tam giác đồng dạng bằng các góc tương ứng; sử dụng đúng tỉ số độ dài và tỉ số diện tích.",
+          "Thực hiện phép vị tự, phép quay và phép tịnh tiến trong hình học và hệ tọa độ.",
+          "Phát biểu và chứng minh định lý Varignon về hình bình hành nối trung điểm của tứ giác lồi.",
+          "Trình bày lời giải đầy đủ cho tám bài luyện nguồn tác giả G17–G24, từ dễ đến khó."
+        ]
+      },
+      "lessons": [
+        {
+          "id": "A01-C03-S1",
+          "levels": [
+            3
+          ],
+          "titleEn": "Similarity and the geometry of scale",
+          "titleVi": "Đồng dạng và quy luật tỉ lệ",
+          "en": "Triangles are similar when corresponding angles match. A positive similarity factor k multiplies lengths and perimeter by k, but area by k². If D lies on AB, E lies on AC and DE is parallel to BC, triangles ADE and ABC are similar; the scale factor is AD/AB=AE/AC=DE/BC. This formula applies to corresponding sides in the indicated order.",
+          "vi": "Hai tam giác đồng dạng khi các góc tương ứng bằng nhau. Tỉ số đồng dạng k>0 làm độ dài và chu vi nhân với k, còn diện tích nhân với k². Nếu D nằm trên AB, E nằm trên AC và DE song song BC thì hai tam giác ADE và ABC đồng dạng, hệ số tỉ lệ k=AD/AB=AE/AC=DE/BC. Cần xác định đúng các cạnh tương ứng.",
+          "math": "\\[\n\\frac{AD}{AB}=\\frac{AE}{AC}=\\frac{DE}{BC}=k,\\qquad\n\\frac{[ADE]}{[ABC]}=k^2.\n\\]"
+        },
+        {
+          "id": "A01-C03-S2",
+          "levels": [
+            3,
+            4
+          ],
+          "titleEn": "Homothety and rotation",
+          "titleVi": "Phép vị tự và phép quay",
+          "en": "A homothety of signed ratio k centred at O maps the vector OP to OP′=k·OP. Negative k reverses the ray from O, while the area scale remains k². A counterclockwise 90° rotation about the origin takes (x,y) to (−y,x); for a rotation about centre C, translate by −C, rotate, then translate back. Rotations preserve lengths, angles, area and orientation; reflections reverse orientation.",
+          "vi": "Phép vị tự tâm O, tỉ số đại số k, biến vectơ OP thành OP′=k·OP. Khi k âm, tia từ tâm bị đảo hướng, nhưng hệ số diện tích vẫn là k². Phép quay 90° ngược chiều kim đồng hồ quanh gốc biến (x,y) thành (−y,x); để quay quanh tâm C bất kỳ, trừ tọa độ C, quay vectơ hiệu rồi cộng C trở lại. Phép quay bảo toàn độ dài, góc, diện tích và định hướng; phép đối xứng trục đảo định hướng.",
+          "math": "\\[\n\\overrightarrow{OP'}=k\\overrightarrow{OP},\\quad\n(x,y)\\xmapsto{90^\\circ\\ \\mathrm{CCW}}(-y,x),\\quad\n\\begin{pmatrix}x'\\\\y'\\end{pmatrix}\n=\\begin{pmatrix}\\cos\\theta&-\\sin\\theta\\\\\\sin\\theta&\\cos\\theta\\end{pmatrix}\n\\begin{pmatrix}x\\\\y\\end{pmatrix}.\n\\]"
+        },
+        {
+          "id": "A01-C03-S3",
+          "levels": [
+            4
+          ],
+          "titleEn": "Midpoint quadrilaterals and rotated configurations",
+          "titleVi": "Tứ giác trung điểm và cấu hình quay",
+          "en": "The midpoints of consecutive sides of any convex quadrilateral A,B,C,D form the Varignon parallelogram E,F,G,H. Opposite sides of EFGH are equal and parallel because they are half of AC or BD. The midpoint parallelogram occupies half the original quadrilateral's area. In equilateral-triangle configurations, a 120° rotation may reveal equal sides more directly than repeated length calculations.",
+          "vi": "Trung điểm các cạnh liên tiếp của tứ giác lồi ABCD tạo thành hình bình hành Varignon EFGH. Các cặp cạnh đối của EFGH bằng nhau và song song vì mỗi cạnh ứng với một nửa AC hoặc BD. Diện tích hình bình hành nối trung điểm bằng một nửa diện tích tứ giác gốc. Trong cấu hình tam giác đều, phép quay 120° đôi khi giúp nhận ra các cạnh bằng nhau mà không cần tính từng độ dài.",
+          "math": "\\[\nEF\\parallel GH\\parallel AC,\\quad\nFG\\parallel HE\\parallel BD,\\quad [EFGH]=\\tfrac12[ABCD].\n\\]"
+        }
+      ],
+      "theorem": {
+        "nameEn": "Varignon's midpoint theorem",
+        "nameVi": "Định lý Varignon về tứ giác trung điểm",
+        "en": "For a convex quadrilateral ABCD, let E, F, G, H be the midpoints of AB, BC, CD, DA, respectively. Then EFGH is a parallelogram and its area is one-half of the original quadrilateral.",
+        "vi": "Cho tứ giác lồi ABCD. Gọi E, F, G, H lần lượt là trung điểm AB, BC, CD, DA. Khi đó EFGH là hình bình hành và diện tích bằng một nửa diện tích ABCD.",
+        "proofEn": "In triangle ABC, EF is parallel to AC and has half its length; in triangle ADC, GH is also parallel to AC and has half its length. Thus EF and GH are equal and parallel, proving EFGH is a parallelogram. The four corner triangles AHE, EBF, FCG, GDH have areas [ABD]/4, [ABC]/4, [BCD]/4 and [ACD]/4. Since [ABD]+[BCD]=[ABCD] and [ABC]+[ACD]=[ABCD], their total area is [ABCD]/2. The remaining midpoint parallelogram therefore has area [ABCD]/2.",
+        "proofVi": "Trong tam giác ABC, EF song song AC và EF=AC/2. Trong tam giác ADC, GH cũng song song AC và GH=AC/2. Vì vậy EF và GH là hai cạnh đối bằng nhau và song song, suy ra EFGH là hình bình hành. Bốn tam giác ở góc AHE, EBF, FCG, GDH có diện tích lần lượt là [ABD]/4, [ABC]/4, [BCD]/4, [ACD]/4. Do [ABD]+[BCD]=[ABCD] và [ABC]+[ACD]=[ABCD], tổng diện tích bốn tam giác góc bằng [ABCD]/2. Phần còn lại là EFGH, cũng có diện tích bằng [ABCD]/2.",
+        "levels": [
+          3,
+          4
+        ]
+      },
+      "examples": [
+        {
+          "levels": [
+            3
+          ],
+          "nameEn": "Example 7 · Area under similarity",
+          "nameVi": "Ví dụ 7 · Diện tích và đồng dạng",
+          "qEn": "A triangle has area 125. A line parallel to the base cuts off a similar top triangle with linear scale 3/5. Find its area.",
+          "qVi": "Tam giác có diện tích 125. Một đường thẳng song song với đáy cắt ra tam giác nhỏ ở đỉnh, đồng dạng với tỉ số độ dài 3/5. Tìm diện tích tam giác nhỏ.",
+          "solEn": "An area is scaled by the square of the linear factor: 125×(3/5)² =125×9/25=45. Applying 3/5 directly to area would be incorrect.",
+          "solVi": "Diện tích thay đổi theo bình phương hệ số đồng dạng: 125×(3/5)²=125×9/25=45. Không nhân trực tiếp diện tích với 3/5."
+        },
+        {
+          "levels": [
+            3
+          ],
+          "nameEn": "Example 8 · Rotation about an arbitrary centre",
+          "nameVi": "Ví dụ 8 · Phép quay quanh tâm bất kỳ",
+          "qEn": "Rotate P=(5,2) by 90° counterclockwise about C=(1,1).",
+          "qVi": "Quay điểm P=(5,2) góc 90° ngược chiều kim đồng hồ quanh C=(1,1).",
+          "solEn": "First subtract the centre: P−C=(4,1). Rotate the displacement 90° CCW: (4,1)→(−1,4). Add C back: P′=(1,1)+(−1,4)=(0,5).",
+          "solVi": "Lấy hiệu P−C=(4,1). Phép quay 90° ngược chiều kim đồng hồ đưa (4,1) thành (−1,4). Cộng trở lại tâm C: P′=(1,1)+(−1,4)=(0,5)."
+        },
+        {
+          "levels": [
+            4
+          ],
+          "nameEn": "Example 9 · Equilateral rotated configuration",
+          "nameVi": "Ví dụ 9 · Cấu hình quay tam giác đều",
+          "qEn": "In an equilateral triangle ABC of side 12, choose D∈AB, E∈BC, F∈CA such that AD=BE=CF=4. Find [DEF].",
+          "qVi": "Tam giác đều ABC cạnh 12. Lấy D∈AB, E∈BC, F∈CA sao cho AD=BE=CF=4. Tìm diện tích tam giác DEF.",
+          "solEn": "Use A=(0,0), B=(12,0), C=(6,6√3). Then D=(4,0), E=(10,2√3), F=(4,4√3). The three squared distances DE²=EF²=FD²=48; hence DEF is equilateral of side 4√3 and [DEF]=(√3/4)·(4√3)²=12√3.",
+          "solVi": "Đặt A=(0,0), B=(12,0), C=(6,6√3). Khi đó D=(4,0), E=(10,2√3), F=(4,4√3). Tính được DE²=EF²=FD²=48 nên DEF là tam giác đều cạnh 4√3; suy ra [DEF]=(√3/4)·(4√3)²=12√3."
+        }
+      ],
+      "exercises": [
+        [
+          "Hai tam giác đồng dạng có các cạnh tương ứng tỉ lệ 3:5. Tìm tỉ số diện tích của chúng.",
+          "Two similar triangles have corresponding side lengths in the ratio 3:5. Determine their area ratio.",
+          "9:25",
+          "Với tỉ số độ dài 3/5, tỉ số diện tích bằng bình phương: (3/5)²=9/25. Do đó diện tích hai tam giác tỉ lệ 9:25.",
+          "A similarity ratio of 3/5 scales areas by (3/5)²=9/25. The area ratio is 9:25.",
+          3
+        ],
+        [
+          "Trong tam giác ABC, D thuộc AB, E thuộc AC, DE song song BC. Cho AB=18, AD=12, AC=15. Tính AE.",
+          "In triangle ABC, D∈AB, E∈AC and DE∥BC. Given AB=18, AD=12 and AC=15, find AE.",
+          "10",
+          "Từ DE∥BC suy ra ΔADE∼ΔABC, nên AE/AC=AD/AB=12/18=2/3. Suy ra AE=(2/3)·15=10.",
+          "DE∥BC implies triangles ADE and ABC are similar. Hence AE/AC=AD/AB=12/18=2/3 and AE=(2/3)·15=10.",
+          3
+        ],
+        [
+          "Tam giác ABC có diện tích 90. D thuộc AB, E thuộc AC; AD:DB=AE:EC=2:3. Tính [ADE].",
+          "In triangle ABC of area 90, points D∈AB and E∈AC satisfy AD:DB=AE:EC=2:3. Find [ADE].",
+          "72/5",
+          "Ta có AD/AB=AE/AC=2/5. Theo định lý Ta-lét đảo, DE∥BC, nên ΔADE∼ΔABC với tỉ số 2/5. Diện tích [ADE]=90·(2/5)²=90·4/25=72/5.",
+          "The equal division ratios give AD/AB=AE/AC=2/5; by the converse intercept theorem DE∥BC. Thus [ADE]/[ABC]=(2/5)²=4/25, and [ADE]=90·4/25=72/5.",
+          3
+        ],
+        [
+          "Phép vị tự tâm O=(0,0), tỉ số -2 biến điểm (3,-4) thành điểm nào?",
+          "A homothety centred at the origin has scale factor −2. Find the image of (3,−4).",
+          "(-6,8)",
+          "Phép vị tự tâm O nhân cả hai tọa độ với -2: (3,-4)→(-6,8).",
+          "A homothety about the origin multiplies both coordinates by −2, sending (3,−4) to (−6,8).",
+          3
+        ],
+        [
+          "Quay (2,5) góc 90° ngược chiều kim đồng hồ quanh gốc O. Tìm tọa độ ảnh.",
+          "Rotate (2,5) 90° counterclockwise about the origin. Find the image.",
+          "(-5,2)",
+          "Công thức quay 90° ngược chiều kim đồng hồ: (x,y)→(-y,x). Do đó (2,5)→(-5,2).",
+          "The counterclockwise quarter-turn rule is (x,y)→(−y,x), so (2,5) maps to (−5,2).",
+          3
+        ],
+        [
+          "Diện tích hình bình hành nối trung điểm các cạnh tứ giác lồi là 26. Tính diện tích tứ giác gốc.",
+          "The midpoint quadrilateral of a convex quadrilateral has area 26. Find the area of the original quadrilateral.",
+          "52",
+          "Theo định lý Varignon, diện tích hình bình hành trung điểm bằng một nửa tứ giác gốc. Vì vậy [ABCD]=2·26=52.",
+          "By Varignon's theorem, the midpoint parallelogram has half the area of the source quadrilateral. Thus the original area is 2·26=52.",
+          3
+        ],
+        [
+          "Tam giác vuông có hai cạnh góc vuông 12 và 9. Tìm đường cao từ đỉnh góc vuông xuống cạnh huyền.",
+          "A right triangle has legs 12 and 9. Find the altitude from the right-angle vertex to its hypotenuse.",
+          "36/5",
+          "Cạnh huyền c=√(12²+9²)=15. Diện tích tam giác vừa bằng (1/2)·12·9 vừa bằng (1/2)·15·h, suy ra h=(12·9)/15=36/5.",
+          "The hypotenuse is √(12²+9²)=15. Equating the triangle areas (1/2)·12·9 and (1/2)·15·h gives h=108/15=36/5.",
+          4
+        ],
+        [
+          "Trong tam giác đều ABC cạnh 12, lấy D trên AB, E trên BC, F trên CA với AD=BE=CF=4. Tính [DEF] bằng phép quay hoặc tọa độ.",
+          "In equilateral triangle ABC of side 12, points D∈AB, E∈BC and F∈CA satisfy AD=BE=CF=4. Find [DEF] using a rotation or coordinates.",
+          "12√3",
+          "Chọn A=(0,0), B=(12,0), C=(6,6√3), D=(4,0), E=(10,2√3), F=(4,4√3). Khi đó DE²=36+12=48, EF²=36+12=48, FD²=48. Tam giác DEF đều cạnh 4√3; diện tích bằng (√3/4)·48=12√3.",
+          "Set A=(0,0), B=(12,0), C=(6,6√3), D=(4,0), E=(10,2√3), F=(4,4√3). We have DE²=36+12=48, EF²=36+12=48 and FD²=48. Thus DEF is equilateral with side 4√3 and area (√3/4)·48=12√3.",
           4
         ]
       ]
