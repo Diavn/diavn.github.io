@@ -31,5 +31,7 @@ jobs:
           git add truongchuyen/maths/books/*.pdf
           if ! git diff --cached --quiet; then
             git commit -m "docs(maths): publish reproducible PDFs from LaTeX"
-            git push
+            git fetch origin main
+            git rebase origin/main
+            git push origin HEAD:main
           fi
