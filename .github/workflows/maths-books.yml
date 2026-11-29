@@ -7,31 +7,45 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: vtalent-maths-pdf-compiler
+  cancel-in-progress: false
 jobs:
   compile-and-publish:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Install XeLaTeX and typography dependencies
+      - name: Install XeLaTeX dependencies
         run: |
           sudo apt-get update -qq
           sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq texlive-xetex texlive-latex-extra texlive-pictures texlive-fonts-recommended fonts-noto-core
-      - name: Compile all math books
-        working-directory: truongchuyen/maths/books
+      - name: Build latest sources and publish PDFs with retry
+        shell: bash
         run: |
           set -euo pipefail
-          for tex in *.tex; do
-            xelatex -interaction=nonstopmode -halt-on-error "$tex" >/dev/null
-            xelatex -interaction=nonstopmode -halt-on-error "$tex" >/dev/null
-          done
-      - name: Commit PDFs to the website
-        run: |
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git config user.name "github-actions[bot]"
-          git add truongchuyen/maths/books/*.pdf
-          if ! git diff --cached --quiet; then
-            git commit -m "docs(maths): publish reproducible PDFs from LaTeX"
+          for attempt in 1 2 3; do
             git fetch origin main
-            git rebase origin/main
-            git push origin HEAD:main
-          fi
+            git reset --hard origin/main
+            (
+              cd truongchuyen/maths/books
+              for tex in *.tex; do
+                xelatex -interaction=nonstopmode -halt-on-error "$tex" >/dev/null
+                xelatex -interaction=nonstopmode -halt-on-error "$tex" >/dev/null
+              done
+            )
+            git add truongchuyen/maths/books/*.pdf
+            if git diff --cached --quiet; then
+              echo "All PDF files already match the latest branch."
+              exit 0
+            fi
+            git commit -m "docs(maths): publish reproducible PDFs from latest XeLaTeX sources"
+            if git push origin HEAD:main; then
+              echo "PDF publication succeeded."
+              exit 0
+            fi
+            echo "Remote moved; retrying from latest main (attempt $attempt)."
+          done
+          echo "PDF publication failed after 3 attempts."
+          exit 1
