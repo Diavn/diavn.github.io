@@ -1,0 +1,163 @@
+\documentclass[11pt,a4paper]{book}
+\usepackage[margin=24mm]{geometry}
+\usepackage{fontspec}
+\setmainfont{Noto Serif}
+\setsansfont{Noto Sans}
+\usepackage{amsmath,amssymb}
+\usepackage{hyperref}
+\usepackage[most]{tcolorbox}
+\usepackage{enumitem}
+\hypersetup{colorlinks=true,linkcolor=teal}
+\definecolor{teal}{HTML}{087D79}
+\newtcolorbox{learningbox}{breakable,colback=teal!5,colframe=teal!60}
+\begin{document}
+\begin{titlepage}\centering\vspace*{28mm}
+{\sffamily\large V-TALENT MATHEMATICS}\par\vspace{17mm}
+{\Huge\bfseries Story Logic: Assignments and Constraints}\par\vspace{7mm}
+{\Large Logic kể chuyện: phép gán và điều kiện ràng buộc}\par\vspace{21mm}
+{\Large Dr. Dang Minh Tuan}\par
+VNU University of Education\\Vietnam National University, Hanoi
+\vfill November 2026\\ Bilingual original teaching edition\\Level 1--3 differentiated
+\end{titlepage}
+\tableofcontents
+\chapter{Story Logic: Assignments and Constraints}
+\section{Learning outcomes -- Mục tiêu}
+\subsection*{English}
+\begin{itemize}
+\item Translate a narrative into explicit constraints.
+\item Use an exclusion table without unsupported guesses.
+\item Check both feasibility and uniqueness of a proposed assignment.
+\end{itemize}
+\subsection*{Tiếng Việt}
+\begin{itemize}
+\item Dịch một câu chuyện thành các điều kiện rõ ràng.
+\item Loại trừ khả năng bằng bảng và tránh suy đoán chưa có căn cứ.
+\item Kiểm tra một nghiệm có thỏa tất cả điều kiện và có duy nhất không.
+\end{itemize}
+\section{Mathematical foundations -- Kiến thức nền tảng}
+\subsection{From a story to possible choices / Từ câu chuyện đến các lựa chọn}
+\noindent\textbf{Level(s):} L1, L2\par
+\textbf{EN.} When three people receive three distinct tasks, every person receives exactly one task and no task is repeated. Record prohibitions before making deductions.\par
+\textbf{VI.} Nếu ba bạn cùng chọn ba nhiệm vụ khác nhau, mỗi bạn phải nhận đúng một nhiệm vụ và không nhiệm vụ nào được dùng hai lần. Hãy viết các dữ kiện không được phép trước khi suy luận.\par
+\begin{learningbox}\(f:P\to R\) là phép gán; nếu mỗi vai trò xuất hiện đúng một lần thì đây là một song ánh.\end{learningbox}
+\subsection{Three-state exclusion tables / Bảng loại trừ ba trạng thái}
+\noindent\textbf{Level(s):} L1, L2\par
+\textbf{EN.} A cross means proven impossible, a tick means proven forced, and a blank means still possible. A blank cell cannot be turned into a tick merely because a unique answer is expected.\par
+\textbf{VI.} Dấu × nghĩa là đã chứng minh không thể; dấu ✓ nghĩa là đã chứng minh bắt buộc; ô trống nghĩa là còn có thể. Không được biến ô trống thành ✓ chỉ vì mong muốn có một đáp án.\par
+\begin{learningbox}\(\text{possible}\neq\text{proved}\).\end{learningbox}
+\subsection{Feasibility and uniqueness / Khả thi và tính duy nhất}
+\noindent\textbf{Level(s):} L2\par
+\textbf{EN.} A puzzle may have zero, one or multiple solutions. Verify every constraint, then rule out all other assignments before claiming uniqueness.\par
+\textbf{VI.} Bài toán có thể không có nghiệm, có một nghiệm, hoặc nhiều nghiệm. Một lời giải hợp lệ cần kiểm tra tất cả ràng buộc. Muốn chứng minh duy nhất, phải chỉ ra mọi lựa chọn khác đều bị loại.\par
+\begin{learningbox}\(n!\) là số song ánh của \(n\) người sang \(n\) vai trò khi chưa có điều kiện.\end{learningbox}
+\section{Forced-candidate principle / Nguyên tắc ứng viên bắt buộc}
+\noindent\textbf{EN.} In a one-to-one assignment, if a person has only one permitted remaining role, that role is forced. Likewise, if a required role has only one permissible person, that assignment is forced.\par
+\textbf{VI.} Trong một phép gán một-một, nếu một người chỉ còn đúng một nhiệm vụ hợp lệ thì người đó buộc nhận nhiệm vụ ấy. Tương tự nếu một nhiệm vụ chỉ còn một người có thể nhận, việc gán ấy là bắt buộc.\par
+\noindent\textbf{Proof / Chứng minh.} Any alternative would violate an allowed-role constraint or leave a required role unassigned.\par Một lựa chọn khác sẽ vi phạm điều kiện cho phép hoặc khiến nhiệm vụ bắt buộc không được giao.\par
+\section{Worked examples -- Ví dụ có lời giải}
+\subsection*{Example 1: Three students and three subjects}
+\textbf{EN.} An, Binh and Chi choose Mathematics, Physics and Chemistry, one subject each. Binh chooses Physics; An does not choose Mathematics; Chi does not choose Chemistry. Who chooses Mathematics?\par
+\textbf{VI.} An, Bình và Chi chọn Toán, Vật lý, Hóa học, mỗi môn có một bạn. Bình chọn Vật lý; An không chọn Toán; Chi không chọn Hóa. Ai chọn Toán?\par
+\begin{learningbox}\textbf{Solution / Lời giải.} Binh has Physics. An cannot have Mathematics or Physics, hence has Chemistry. Chi therefore has Mathematics. All constraints are satisfied.\par Bình nhận Vật lý. An không thể là Toán và Vật lý nên nhận Hóa. Do đó Chi nhận Toán. Mỗi điều kiện đều được thỏa mãn.\end{learningbox}
+\subsection*{Example 2: A queue with a fixed order}
+\textbf{EN.} Dung is first in a queue of four. An stands before Binh, and Binh before Chi. Determine the order.\par
+\textbf{VI.} Dũng đứng đầu hàng bốn bạn. An đứng trước Bình, Bình đứng trước Chi. Hãy xác định thứ tự.\par
+\begin{learningbox}\textbf{Solution / Lời giải.} Three positions remain after Dung. The constraints An < Binh < Chi force the order Dung–An–Binh–Chi.\par Sau Dũng còn ba vị trí. Quan hệ An < Bình < Chi buộc thứ tự Dũng–An–Bình–Chi; không còn hoán vị nào khác.\end{learningbox}
+\subsection*{Example 3: Counting feasible assignments}
+\textbf{EN.} Three students A, B, C receive distinct red, blue, yellow badges. A cannot receive red. How many assignments remain?\par
+\textbf{VI.} Ba bạn A,B,C nhận ba màu đỏ, xanh, vàng khác nhau. A không nhận đỏ. Không có điều kiện khác. Có bao nhiêu cách?\par
+\begin{learningbox}\textbf{Solution / Lời giải.} A has two choices; after A is assigned, B has two choices and C one. Therefore 2×2×1=4.\par A có 2 lựa chọn màu. Với mỗi lựa chọn của A, B có 2 và C có 1. Tổng cộng 2×2×1=4.\end{learningbox}
+\subsection*{Example 4: A necessary matching condition}
+\textbf{EN.} Three students may each choose only kit X or kit Y; each kit can be allocated to one student. Can all three receive a kit?\par
+\textbf{VI.} Ba bạn đều chỉ được chọn một trong hai bộ dụng cụ X hoặc Y; mỗi dụng cụ chỉ cấp cho một bạn. Có thể cấp đủ cho ba bạn?\par
+\begin{learningbox}\textbf{Solution / Lời giải.} No. There are only two permissible kits for three students; two students must need the same kit, contradicting one-to-one allocation.\par Không. Chỉ có 2 bộ dụng cụ cho 3 bạn. Theo nguyên lý Dirichlet, ít nhất hai bạn sẽ cần chung một bộ, trái yêu cầu.\end{learningbox}
+\chapter{Graded exercises -- Bài tập phân tầng}
+\subsection*{G01-P01 (Level 1)}
+\textbf{English.} Three students A,B,C receive distinct numbers 1,2,3. A has 1; B does not have 2. Which number does C have?\par
+\textbf{Tiếng Việt.} Ba bạn A,B,C chọn ba số 1,2,3 khác nhau. A nhận 1, B không nhận 2. C nhận số nào?\par\medskip
+\subsection*{G01-P02 (Level 1)}
+\textbf{English.} Four students queue: D is first, A before B, B before C. Who is third?\par
+\textbf{Tiếng Việt.} Bốn bạn xếp hàng: D đứng đầu, A trước B, B trước C. Ai đứng thứ ba?\par\medskip
+\subsection*{G01-P03 (Level 1)}
+\textbf{English.} Three people receive three distinct red, blue, yellow hats, one each. How many assignments?\par
+\textbf{Tiếng Việt.} Có ba bạn và ba chiếc mũ đỏ, xanh, vàng phân biệt; mỗi người nhận một chiếc. Có bao nhiêu cách?\par\medskip
+\subsection*{G01-P04 (Level 1)}
+\textbf{English.} A,B,C choose distinct Maths, Physics, Chemistry. A avoids Maths, B takes Physics. Which subject does C take if A has Chemistry?\par
+\textbf{Tiếng Việt.} A,B,C cùng chọn Toán, Lý, Hóa khác nhau. A không chọn Toán, B chọn Lý. C có thể chọn môn gì nếu A chọn Hóa?\par\medskip
+\subsection*{G01-P05 (Level 1)}
+\textbf{English.} A student is allowed only red. Can an empty table cell justify assigning blue? Answer Yes/No.\par
+\textbf{Tiếng Việt.} Một bạn chỉ có thể chọn màu đỏ. Có thể tự ý gán bạn ấy màu xanh chỉ vì bảng còn trống? Trả lời Có/Không.\par\medskip
+\subsection*{G01-P06 (Level 2)}
+\textbf{English.} Four distinct tasks are assigned one-to-one to four people, with no restrictions. How many assignments?\par
+\textbf{Tiếng Việt.} Có bốn nhiệm vụ riêng và bốn người, không điều kiện cấm. Có bao nhiêu cách giao một-một?\par\medskip
+\subsection*{G01-P07 (Level 2)}
+\textbf{English.} Three students can only choose activities A or B, each accepting at most one student. Can all be assigned?\par
+\textbf{Tiếng Việt.} Ba học sinh mỗi bạn có thể chọn chỉ A hoặc B, mỗi hoạt động nhận tối đa một bạn. Có thể xếp cả ba không?\par\medskip
+\subsection*{G01-P08 (Level 2)}
+\textbf{English.} Assign roles R,S,T to A,B,C. A cannot take R; B cannot take T. Count valid bijections.\par
+\textbf{Tiếng Việt.} Ba vai trò R,S,T giao cho ba bạn A,B,C. A không nhận R; B không nhận T. Có bao nhiêu phép gán hợp lệ?\par\medskip
+\subsection*{G01-P09 (Level 2)}
+\textbf{English.} Two different assignments both satisfy every clue. Is the solution unique?\par
+\textbf{Tiếng Việt.} Một bài có hai đáp án cùng thỏa mọi điều kiện. Có thể kết luận nghiệm duy nhất?\par\medskip
+\subsection*{G01-P10 (Level 1)}
+\textbf{English.} A and B receive distinct tasks X,Y. A cannot receive X. Which task does B receive?\par
+\textbf{Tiếng Việt.} A và B được giao hai công việc riêng X,Y. A không được X. Giao nhiệm vụ cho B.\par\medskip
+\subsection*{G01-P11 (Level 2)}
+\textbf{English.} Five people receive five distinct roles. The first person has only two allowed roles, with no constraints on the others. How many assignments?\par
+\textbf{Tiếng Việt.} Trong 5 người và 5 vai trò riêng, người thứ nhất có đúng 2 vai trò cho phép. Nếu không hạn chế người khác, tối đa có bao nhiêu phép gán?\par\medskip
+\subsection*{G01-P12 (Level 2)}
+\textbf{English.} A,B,C need roles 1,2,3. A only permits 1; B only permits 1; C permits 2 or 3. Does a bijection exist?\par
+\textbf{Tiếng Việt.} Ba người A,B,C cần ba vai trò 1,2,3. A chỉ được 1; B chỉ được 1; C được 2 hoặc 3. Có tồn tại phép gán một-một?\par\medskip
+\chapter{Complete solutions -- Lời giải đầy đủ}
+\subsection*{G01-P01 (Level 1)}
+\textbf{Answer / Đáp án:} 2\par
+\textbf{English.} Since A=1, B and C have 2,3. B cannot have 2, so B=3 and C=2.\par
+\textbf{Tiếng Việt.} A nhận 1 nên B và C nhận 2,3. B không nhận 2 nên B=3, C=2.\par\medskip
+\subsection*{G01-P02 (Level 1)}
+\textbf{Answer / Đáp án:} B\par
+\textbf{English.} The unique order is D–A–B–C, so B is third.\par
+\textbf{Tiếng Việt.} Chỉ có thứ tự D–A–B–C nên B đứng thứ ba.\par\medskip
+\subsection*{G01-P03 (Level 1)}
+\textbf{Answer / Đáp án:} 6\par
+\textbf{English.} There are 3×2×1=6 assignments.\par
+\textbf{Tiếng Việt.} Chọn mũ của bạn thứ nhất: 3 cách; thứ hai: 2; thứ ba: 1. Tổng 6.\par\medskip
+\subsection*{G01-P04 (Level 1)}
+\textbf{Answer / Đáp án:} Toán\par
+\textbf{English.} The remaining subject for C is Mathematics.\par
+\textbf{Tiếng Việt.} Môn còn lại duy nhất cho C là Toán.\par\medskip
+\subsection*{G01-P05 (Level 1)}
+\textbf{Answer / Đáp án:} Không\par
+\textbf{English.} A blank cell does not override the red-only rule.\par
+\textbf{Tiếng Việt.} Ô trống không chứng minh hợp lệ; phải tuân thủ điều kiện màu đỏ.\par\medskip
+\subsection*{G01-P06 (Level 2)}
+\textbf{Answer / Đáp án:} 24\par
+\textbf{English.} There are 4!=24 bijections.\par
+\textbf{Tiếng Việt.} Số hoán vị 4!=24.\par\medskip
+\subsection*{G01-P07 (Level 2)}
+\textbf{Answer / Đáp án:} Không\par
+\textbf{English.} Three distinct assignments are needed, but only two slots exist.\par
+\textbf{Tiếng Việt.} Ba người cần ba vị trí khác nhau nhưng chỉ có hai hoạt động hợp lệ.\par\medskip
+\subsection*{G01-P08 (Level 2)}
+\textbf{Answer / Đáp án:} 3\par
+\textbf{English.} Among six bijections, two have A=R, two have B=T and one violates both; 6−2−2+1=3.\par
+\textbf{Tiếng Việt.} Trong 6 hoán vị, A=R có 2; B=T có 2; cả hai điều kiện vi phạm cùng lúc có 1; hợp lệ 6−2−2+1=3.\par\medskip
+\subsection*{G01-P09 (Level 2)}
+\textbf{Answer / Đáp án:} Không\par
+\textbf{English.} Two distinct valid assignments disprove uniqueness.\par
+\textbf{Tiếng Việt.} Có hai nghiệm khác nhau nên không thể duy nhất.\par\medskip
+\subsection*{G01-P10 (Level 1)}
+\textbf{Answer / Đáp án:} X\par
+\textbf{English.} A must receive Y, so B receives X.\par
+\textbf{Tiếng Việt.} A nhận Y, nên B nhận X.\par\medskip
+\subsection*{G01-P11 (Level 2)}
+\textbf{Answer / Đáp án:} 48\par
+\textbf{English.} Two choices for the first person, then 4!=24 bijections for the rest: 48.\par
+\textbf{Tiếng Việt.} 2 lựa chọn cho người đầu; bốn vai trò còn lại phân cho bốn người theo 4!=24 cách, tổng 48.\par\medskip
+\subsection*{G01-P12 (Level 2)}
+\textbf{Answer / Đáp án:} Không\par
+\textbf{English.} A and B both require role 1, violating one-to-one assignment.\par
+\textbf{Tiếng Việt.} A và B cùng buộc nhận vai trò 1, trái điều kiện một-một.\par\medskip
+\chapter*{Provenance / Nguồn tài liệu}
+Pedagogical manuscript G01, 7 pages; informed by the structure of N. V. Gorbachev's Olympiad collection, Vietnamese translation by Nguyễn Hữu Điển. The exercises below are newly authored.\par\medskip
+All exercise and solution texts are original teaching adaptations. This manuscript has received internal checking only and requires independent mathematical review before formal publication.
+\end{document}
