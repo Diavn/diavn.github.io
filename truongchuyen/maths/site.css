@@ -290,3 +290,62 @@
 .maths-site .layout .worked{background:var(--study-solution);border:1px solid #C8DDCE;border-left:4px solid var(--study-solution-edge);border-radius:5px}
 .maths-site .layout .worked strong{color:#385D47}
 @media print{.maths-site .layout #foundation>p,.maths-site .layout #parity>p,.maths-site .layout #colouring>p,.maths-site .layout #graphs>p,.maths-site .layout #monovariant>p,.maths-site .layout .worked{background:white!important}}
+
+
+/* v1.4: same reading controls as V04 Physics, scoped to Mathematics readers. */
+.maths-site.m-reader-page{background:var(--study-page,#F5F4EF);color:var(--study-ink,#21383F)}
+.maths-site.m-reader-page[data-m-reader-paper="warm"]{
+ --study-page:#EEEAE0;--study-theory:#E5EBEB;--study-question:#F1E7D5;--study-solution:#E4EBDD;
+}
+.maths-site .m-reader-tools{
+ position:sticky;top:79px;z-index:49;border-bottom:1px solid #D2DED6;
+ background:rgba(250,249,243,.97);backdrop-filter:blur(12px);box-shadow:0 3px 15px #1B423B10;
+}
+.maths-site .m-reader-tools-inner{
+ max-width:1220px;margin:auto;padding:10px 28px;
+ display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;
+}
+.maths-site .m-reader-tools button,.maths-site .m-reader-tools select{
+ min-height:38px;padding:7px 12px;border:1px solid #B4C6BF;border-radius:6px;
+ background:#FDFCF8;color:#294A48;font:600 13px var(--sans);
+}
+.maths-site .m-reader-tools button[aria-pressed="true"]{
+ background:#285F56;border-color:#285F56;color:#fff;
+}
+.maths-site .m-reader-tools button:hover,.maths-site .m-reader-tools select:hover{border-color:#5F867B}
+.maths-site .m-reader-option{display:flex;align-items:center;gap:8px;font-size:13px;color:#405D58}
+.maths-site .m-reader-option select{max-width:115px;cursor:pointer}
+.maths-site .m-reader-hint{font-size:11px;color:#688079;margin-left:auto;letter-spacing:.015em}
+.maths-site.m-reader-page .layout main{font-size:16px;line-height:1.82;overflow-wrap:break-word}
+.maths-site.m-reader-page .layout main :is(p,li,dd,dt){font-size:inherit;line-height:1.82}
+.maths-site.m-reader-page[data-m-reader-size="large"] .layout main{font-size:18px}
+.maths-site.m-reader-page[data-m-reader-size="xl"] .layout main{font-size:20px}
+.maths-site.m-reader-page .layout main h1{font-size:clamp(31px,4.4vw,49px);overflow-wrap:anywhere;white-space:normal}
+.maths-site.m-reader-page .layout main h2{font-size:clamp(24px,2.7vw,30px);white-space:normal}
+.maths-site.m-reader-page .layout main h3{font-size:clamp(20px,2.2vw,25px);white-space:normal}
+.maths-site.m-reader-page .layout main :is(img,svg,canvas){max-width:100%;height:auto}
+.maths-site.m-reader-page .layout main .math{max-width:100%;overflow-x:auto}
+.maths-site.m-reading-focus .m-header,.maths-site.m-reading-focus .m-footer{display:none!important}
+.maths-site.m-reading-focus .m-reader-tools{top:0}
+.maths-site.m-reading-focus .layout{display:block;max-width:860px;margin:14px auto;padding:18px 24px}
+.maths-site.m-reading-focus .layout aside{display:none!important}
+.maths-site.m-reading-focus .layout main{max-width:790px;margin:auto}
+.maths-site.m-reading-focus main:not(.layout main){max-width:790px;margin:auto}
+@media(max-width:900px){
+ .maths-site .m-reader-tools{top:70px}
+ .maths-site .m-reader-hint{display:none}
+ .maths-site .m-reader-tools-inner{padding:8px 16px;gap:8px}
+ .maths-site.m-reading-focus .m-reader-tools{top:0}
+}
+@media(max-width:560px){
+ .maths-site .m-reader-tools-inner{gap:6px 10px;padding:8px 10px}
+ .maths-site .m-reader-tools button,.maths-site .m-reader-tools select{font-size:12px;min-height:39px;padding:7px 9px}
+ .maths-site .m-reader-option{font-size:12px;gap:4px}
+ .maths-site.m-reading-focus .layout{padding:12px 14px}
+}
+@media print{
+ .maths-site .m-reader-tools{display:none!important}
+ .maths-site.m-reader-page{background:#fff!important}
+ .maths-site.m-reading-focus .m-header,.maths-site.m-reading-focus .m-footer{display:initial}
+ .maths-site.m-reading-focus .layout aside{display:none}
+}
