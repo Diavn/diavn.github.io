@@ -11,7 +11,7 @@
  const params=new URLSearchParams(location.search);
  let lang=params.get("lang")==="en"?"en":"vi";
  const requested=params.get("part");
- let chapterCode=requested?.match(/^A01-C0[56](?=-S)/)?.[0] || "A01-C05";
+ let chapterCode=requested?.match(/^A01-C0[156](?=-S)/)?.[0] || "A01-C05";
  let db=DATA[chapterCode]||DATA["A01-C05"];
  let current=Math.max(0,db.parts.findIndex(p=>p.id===requested));
  let submitted=false;
