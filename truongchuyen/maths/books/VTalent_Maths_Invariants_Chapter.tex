@@ -1,0 +1,212 @@
+\documentclass[11pt,a4paper]{book}
+\usepackage[margin=23mm]{geometry}
+\usepackage{fontspec}
+\setmainfont{Noto Serif}
+\setsansfont{Noto Sans}
+\usepackage{amsmath,amssymb,amsthm,mathtools,hyperref,enumitem}
+\usepackage{tikz}\usetikzlibrary{calc}
+\usepackage[most]{tcolorbox}
+\definecolor{deep}{HTML}{173D4C}
+\definecolor{teal}{HTML}{087D79}
+\hypersetup{colorlinks=true,linkcolor=teal,urlcolor=teal}
+\newtcolorbox{note}{breakable,colback=teal!6,colframe=teal}
+\newtheorem{theorem}{Theorem}[chapter]
+\begin{document}
+\begin{titlepage}\centering\vspace*{30mm}
+{\sffamily\Large V-TALENT MATHEMATICS}\par\vspace{18mm}
+{\Huge\bfseries Invariants, Parity and Colouring Arguments}\par\vspace{6mm}
+{\Large Bilingual Olympiad Problem-Solving Chapter}\par\vspace{22mm}
+{\large Dr. Dang Minh Tuan}\par
+VNU University of Education\\
+Vietnam National University, Hanoi
+\vfill November 2026\\Original Teaching Manuscript -- Site Edition v0.2
+\end{titlepage}
+\tableofcontents
+\chapter{Invariants, Parity and Colouring}
+\section{Learning goals}
+Identify states and legal transformations; prove an invariant; use parity, colouring, graph degree sums and monovariants; distinguish necessary from sufficient conditions.
+\section{The invariant principle}
+\begin{note}
+An invariant is a quantity preserved by every legal move.\\
+\textit{Bất biến là đại lượng hoặc tính chất không đổi sau mọi phép biến đổi hợp lệ.}
+\end{note}
+\begin{theorem}
+If each legal move preserves $I$, and $s_0$ can reach $s_k$, then $I(s_0)=I(s_k)$.
+\end{theorem}
+\noindent\textbf{Proof.} For every move $s_{i-1}\to s_i$, we have $I(s_{i-1})=I(s_i)$. Chaining these equalities gives the result. The converse is not guaranteed.
+\section{Parity and modular arithmetic}
+The residue of an integer modulo $2$ records parity. An even change preserves parity; adding an odd integer changes parity. More generally, addition and multiplication respect congruence modulo $m$.
+\begin{note}\textbf{Example.} If ten lamps begin off and each move toggles two lamps, exactly nine can never be on, because the number on remains even.\end{note}
+\section{Chessboard colouring}
+Use the parity of the sum of the row and column coordinates to colour grid squares. Any horizontal or vertical adjacency joins opposite colours.
+\begin{center}
+\begin{tikzpicture}[scale=0.5]
+\foreach \x in {0,...,7} {\foreach \y in {0,...,7} {
+\pgfmathtruncatemacro{\shade}{mod(\x+\y,2)}
+\ifnum\shade=0\fill[deep] (\x,\y) rectangle +(1,1);\else\fill[teal!13] (\x,\y) rectangle +(1,1);\fi}}
+\draw[step=1,black!40] (0,0) grid (8,8);
+\draw[red,very thick] (0,0) rectangle (1,1);
+\draw[red,very thick] (7,7) rectangle (8,8);
+\end{tikzpicture}
+\end{center}
+Removing opposite corners of an $8\times 8$ board leaves different numbers of the two colours. A $1\times2$ domino covers one square of each colour, so a tiling is impossible.
+\section{Graph degree parity}
+\begin{theorem}[Handshaking lemma]
+For a finite undirected graph, \[\sum_{v\in V}\deg(v)=2|E|.\] Therefore the number of vertices with odd degree is even.
+\end{theorem}
+\noindent\textbf{Proof.} Every edge contributes two to the sum of degrees. An even sum contains an even number of odd summands.
+\section{Monovariants and optimality}
+A monovariant consistently increases or decreases with legal moves. To prove an algorithm terminates, find a lower-bounded integer quantity that strictly decreases each step. To prove minimum steps, give a lower bound and a construction attaining it.
+\begin{note}\textbf{Example.} The shortest orthogonal grid path from $(0,0)$ to $(5,4)$ has nine moves. Manhattan distance gives a lower bound of nine, attained by five right and four up moves.\end{note}
+\section{STEM transfer}
+Parity codes detect odd numbers of bit flips; chessboard parity constrains robot motion; the handshaking lemma constrains network degrees; potential functions support algorithm termination proofs.
+\chapter{Graded Exercises -- Bài tập luyện tập}
+Each problem has an identifier and a full solution in the next chapter. \par
+\subsection*{INV-01 (Foundation)}
+\textbf{EN.} Five odd integers are added. Is the sum even or odd?\par
+\textbf{VI.} Cộng 5 số nguyên lẻ. Tổng chẵn hay lẻ?\par\medskip
+\subsection*{INV-02 (Foundation)}
+\textbf{EN.} Ten switches are off. Each move toggles exactly two. Can exactly nine end on?\par
+\textbf{VI.} Có 10 công tắc tắt. Mỗi lần gạt đúng 2 công tắc. Có thể bật đúng 9?\par\medskip
+\subsection*{INV-03 (Foundation)}
+\textbf{EN.} Can a 7×7 board be tiled by 1×2 dominoes?\par
+\textbf{VI.} Có thể lát bàn 7×7 bằng domino 1×2?\par\medskip
+\subsection*{INV-04 (Foundation)}
+\textbf{EN.} From 0, add or subtract 4 each step. Is 2026 reachable?\par
+\textbf{VI.} Bắt đầu từ 0, mỗi bước ±4. Có đến được 2026?\par\medskip
+\subsection*{INV-05 (Foundation)}
+\textbf{EN.} Can ±1 hops return to 0 in exactly 17 moves?\par
+\textbf{VI.} Châu chấu nhảy ±1 và về 0 sau đúng 17 bước?\par\medskip
+\subsection*{INV-06 (Foundation)}
+\textbf{EN.} Twenty tokens in two pockets; each move transfers one. Total after 50 moves?\par
+\textbf{VI.} Có 20 đồng xu chia trong hai túi. Mỗi bước chuyển 1 xu giữa túi. Sau 50 bước tổng bao nhiêu?\par\medskip
+\subsection*{INV-07 (Intermediate)}
+\textbf{EN.} Can a knight return to its initial square in seven moves?\par
+\textbf{VI.} Quân mã có thể về ô xuất phát sau 7 nước?\par\medskip
+\subsection*{INV-08 (Intermediate)}
+\textbf{EN.} Remove opposite corners of 8×8 chessboard: domino tiling possible?\par
+\textbf{VI.} Bỏ hai góc đối diện bàn cờ 8×8, có lát domino được không?\par\medskip
+\subsection*{INV-09 (Intermediate)}
+\textbf{EN.} A 4×4 lamp grid, flipping a full row each move: exactly one lit possible?\par
+\textbf{VI.} Bảng đèn 4×4 tắt hết, mỗi bước đảo cả một hàng. Có thể bật đúng 1?\par\medskip
+\subsection*{INV-10 (Intermediate)}
+\textbf{EN.} Can a finite undirected graph have nine odd-degree vertices?\par
+\textbf{VI.} Đồ thị có 9 đỉnh bậc lẻ được không?\par\medskip
+\subsection*{INV-11 (Intermediate)}
+\textbf{EN.} Grid moves from (0,0) to (4,3): minimum steps?\par
+\textbf{VI.} Đi lưới từ (0,0) tới (4,3): tối thiểu bao nhiêu bước đơn vị?\par\medskip
+\subsection*{INV-12 (Intermediate)}
+\textbf{EN.} Start (7,9); each move (x,y)→(x+2,y−2). Reach (13,1)?\par
+\textbf{VI.} Trạng thái (7,9), mỗi bước (x,y)→(x+2,y−2). Đến (13,1)?\par\medskip
+\subsection*{INV-13 (Intermediate)}
+\textbf{EN.} Is 1+2+...+2026 even or odd?\par
+\textbf{VI.} Tổng 1+2+...+2026 chẵn hay lẻ?\par\medskip
+\subsection*{INV-14 (Intermediate)}
+\textbf{EN.} Can a bipartite graph contain an odd closed walk?\par
+\textbf{VI.} Đồ thị hai phía có chu trình kín độ dài lẻ không?\par\medskip
+\subsection*{INV-15 (Hard)}
+\textbf{EN.} Remove cells (1,1) and (3,3) from an 8×8 board: tileable?\par
+\textbf{VI.} Bỏ các ô (1,1) và (3,3) của bàn 8×8: có lát domino?\par\medskip
+\subsection*{INV-16 (Hard)}
+\textbf{EN.} Reverse 1,2,3,4,5 with adjacent swaps only: minimum count?\par
+\textbf{VI.} Đảo thứ tự 1,2,3,4,5 bằng hoán đổi hai phần tử kề nhau: tối thiểu?\par\medskip
+\subsection*{INV-17 (Hard)}
+\textbf{EN.} Start with ten zero coordinates; each move changes exactly two by ±1. Can sum reach 17?\par
+\textbf{VI.} Bắt đầu 10 tọa độ 0, mỗi bước thay đổi đúng 2 tọa độ ±1. Có thể tổng bằng 17?\par\medskip
+\subsection*{INV-18 (Hard)}
+\textbf{EN.} Why does any domino tiling cover equally many black and white squares?\par
+\textbf{VI.} Tại sao mọi cách lát bàn cờ bằng domino có số ô hai màu được phủ bằng nhau?\par\medskip
+\subsection*{INV-19 (Hard)}
+\textbf{EN.} From (0,0) to (5,4), prove every grid walk has odd length ≥9.\par
+\textbf{VI.} Từ (0,0) đến (5,4) bằng bước lưới: chứng minh số bước lẻ và ≥9.\par\medskip
+\subsection*{INV-20 (Hard)}
+\textbf{EN.} Score 15, each move subtracts exactly one. Steps to reach 0?\par
+\textbf{VI.} Điểm 15, mỗi bước trừ đúng một điểm. Cần bao nhiêu bước để về 0?\par\medskip
+\subsection*{INV-21 (Olympiad)}
+\textbf{EN.} Prove a finite connected graph with all even degrees has an Euler tour.\par
+\textbf{VI.} Chứng minh đồ thị liên thông có mọi đỉnh bậc chẵn có chu trình Euler.\par\medskip
+\subsection*{INV-22 (Olympiad)}
+\textbf{EN.} Are equal black/white cell counts sufficient for tiling a board with missing cells?\par
+\textbf{VI.} Số ô đen và trắng bằng nhau có đủ để bảo đảm lát domino trên bàn bị khoét?\par\medskip
+\subsection*{INV-23 (Olympiad)}
+\textbf{EN.} Show parity of the adjacent-swap count needed to sort a permutation is fixed.\par
+\textbf{VI.} Chứng minh tính chẵn lẻ số lần đổi kề để sắp xếp hoán vị là bất biến.\par\medskip
+\subsection*{INV-24 (Olympiad)}
+\textbf{EN.} In a bipartite graph, show every walk from u to v has the same parity.\par
+\textbf{VI.} Với đồ thị hai phía, chứng minh mọi đường đi từ u đến v có cùng tính chẵn lẻ độ dài.\par\medskip
+\chapter{Complete Solutions -- Lời giải đầy đủ}
+\subsection*{INV-01}
+\textbf{English.} Odd: 5 ≡ 1 (mod 2).\par
+\textbf{Tiếng Việt.} Lẻ: 5 ≡ 1 (mod 2).\par\medskip
+\subsection*{INV-02}
+\textbf{English.} No. The number on changes by −2, 0 or 2, preserving parity.\par
+\textbf{Tiếng Việt.} Không. Số bật thay đổi −2,0,2 nên tính chẵn lẻ không đổi.\par\medskip
+\subsection*{INV-03}
+\textbf{English.} No: 49 cells is odd and each domino covers two.\par
+\textbf{Tiếng Việt.} Không: 49 ô là số lẻ, mỗi domino chiếm 2 ô.\par\medskip
+\subsection*{INV-04}
+\textbf{English.} No: all states are 0 modulo 4, but 2026 is 2.\par
+\textbf{Tiếng Việt.} Không: các trạng thái luôn ≡0 (mod 4), còn 2026 ≡2.\par\medskip
+\subsection*{INV-05}
+\textbf{English.} No: right and left hops must be equal, giving an even total.\par
+\textbf{Tiếng Việt.} Không: số lần phải và trái phải bằng nhau, tổng số bước chẵn.\par\medskip
+\subsection*{INV-06}
+\textbf{English.} The total remains 20 by conservation.\par
+\textbf{Tiếng Việt.} Tổng luôn là 20 bởi lượng được bảo toàn.\par\medskip
+\subsection*{INV-07}
+\textbf{English.} No. Each move changes colour; odd length ends on opposite colour.\par
+\textbf{Tiếng Việt.} Không. Mỗi nước đổi màu ô, số nước lẻ kết thúc ở màu ngược.\par\medskip
+\subsection*{INV-08}
+\textbf{English.} No: 30 cells of one colour and 32 of the other remain.\par
+\textbf{Tiếng Việt.} Không: còn 30 ô một màu và 32 ô màu kia.\par\medskip
+\subsection*{INV-09}
+\textbf{English.} No: flipping four lamps preserves parity of number lit.\par
+\textbf{Tiếng Việt.} Không: mỗi hàng có 4 bóng, mỗi phép lật giữ tính chẵn lẻ tổng số bật.\par\medskip
+\subsection*{INV-10}
+\textbf{English.} No: degree sum is twice edge count, so odd-degree vertices come in an even number.\par
+\textbf{Tiếng Việt.} Không: tổng bậc bằng 2 lần số cạnh, số đỉnh bậc lẻ phải chẵn.\par\medskip
+\subsection*{INV-11}
+\textbf{English.} At least 4+3=7 by Manhattan distance, attained by four right and three up.\par
+\textbf{Tiếng Việt.} Ít nhất |4|+|3|=7; đi 4 phải và 3 lên đạt được.\par\medskip
+\subsection*{INV-12}
+\textbf{English.} No: x+y stays 16, while target sum is 14.\par
+\textbf{Tiếng Việt.} Không: x+y giữ 16, đích có tổng 14.\par\medskip
+\subsection*{INV-13}
+\textbf{English.} Odd: 1013×2027 is a product of odd integers.\par
+\textbf{Tiếng Việt.} Lẻ: 1013×2027 là tích hai số lẻ.\par\medskip
+\subsection*{INV-14}
+\textbf{English.} No: each step switches sides, so an odd walk cannot close.\par
+\textbf{Tiếng Việt.} Không: qua mỗi cạnh đổi phía, đi lẻ lần không thể về phía ban đầu.\par\medskip
+\subsection*{INV-15}
+\textbf{English.} No, both removed cells share a colour, leaving unequal colour counts.\par
+\textbf{Tiếng Việt.} Không, hai ô cùng màu; số ô hai màu không cân bằng.\par\medskip
+\subsection*{INV-16}
+\textbf{English.} 10. The reverse permutation has 10 inversions; each adjacent swap changes the count by one. Ten swaps suffice.\par
+\textbf{Tiếng Việt.} 10. Có 10 nghịch thế ở hoán vị đảo; mỗi phép hoán đổi kề thay đổi 1 nghịch thế. Có thể đạt 10 bằng đổi kề liên tiếp.\par\medskip
+\subsection*{INV-17}
+\textbf{English.} No: sum changes by −2,0,2 and stays even.\par
+\textbf{Tiếng Việt.} Không: tổng mỗi lần thay −2,0 hoặc 2, luôn chẵn.\par\medskip
+\subsection*{INV-18}
+\textbf{English.} Every domino covers adjacent cells of opposite colours.\par
+\textbf{Tiếng Việt.} Mỗi domino che hai ô kề cạnh khác màu; cộng trên mọi domino.\par\medskip
+\subsection*{INV-19}
+\textbf{English.} Manhattan distance gives ≥9. Parity of x+y toggles every move; the target has odd parity, forcing odd length.\par
+\textbf{Tiếng Việt.} Khoảng cách Manhattan cuối là 9 nên cần ≥9 bước. Tổng x+y đổi chẵn lẻ sau mỗi bước; đích x+y=9 lẻ nên số bước lẻ.\par\medskip
+\subsection*{INV-20}
+\textbf{English.} Exactly 15: after t moves the score is 15−t.\par
+\textbf{Tiếng Việt.} Đúng 15, vì sau t bước còn 15−t.\par\medskip
+\subsection*{INV-21}
+\textbf{English.} Trace unused edges; even degrees prevent stopping except at the start, producing a circuit. If edges remain, connectedness gives a vertex on the circuit incident to unused edges; trace another circuit and splice. Repeat finitely.\par
+\textbf{Tiếng Việt.} Bắt đầu lần theo cạnh chưa sử dụng. Bậc chẵn khiến đường đi quay về điểm đầu. Nếu còn cạnh chưa dùng, tính liên thông cho phép bắt đầu chu trình phụ tại đỉnh của chu trình cũ rồi ghép hai chu trình. Lặp hữu hạn để dùng hết cạnh.\par\medskip
+\subsection*{INV-22}
+\textbf{English.} No. Equal colour counts are necessary but not sufficient: two nonadjacent isolated cells of opposite colours cannot be covered by one domino.\par
+\textbf{Tiếng Việt.} Không. Điều kiện cân bằng màu là cần, không đủ: hai ô cô lập khác màu nhưng không kề nhau không thể ghép domino.\par\medskip
+\subsection*{INV-23}
+\textbf{English.} Every adjacent swap changes inversion count by ±1. The final inversion count is zero, so swap count parity equals initial inversion parity.\par
+\textbf{Tiếng Việt.} Mỗi đổi kề thay đổi số nghịch thế một đơn vị. Khi sắp xếp xong số nghịch thế bằng 0 nên số đổi kề có cùng tính chẵn lẻ với số nghịch thế ban đầu.\par\medskip
+\subsection*{INV-24}
+\textbf{English.} Every edge switches colour class; walks between same-colour vertices are even, between opposite-colour vertices odd.\par
+\textbf{Tiếng Việt.} Mỗi cạnh đổi phía. Nếu u và v cùng phía thì đường đi chẵn, khác phía thì lẻ, bất kể đường đi cụ thể.\par\medskip
+\chapter*{Provenance and Editorial Status}
+The thematic structure is informed by N. V. Gorbachev's Olympiad problem collection, Vietnamese translation by Nguyen Huu Dien (Sections 8--10). All exercises in this chapter are newly written. Mathematical checking is internal; independent peer review is pending. No source problems or figures have been reproduced verbatim.
+\end{document}
