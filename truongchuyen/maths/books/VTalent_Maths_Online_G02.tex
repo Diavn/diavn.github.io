@@ -1,0 +1,194 @@
+\documentclass[11pt,a4paper,openany]{book}
+\usepackage[margin=23mm]{geometry}
+\usepackage{fontspec}
+\setmainfont{Noto Serif}
+\setsansfont{Noto Sans}
+\usepackage{amsmath,amssymb,booktabs,array,hyperref,enumitem}
+\usepackage{tikz}\usetikzlibrary{positioning,arrows.meta,calc}
+\usepackage[most]{tcolorbox}
+\usepackage{fancyhdr}
+\definecolor{navy}{HTML}{112F3A}
+\definecolor{teal}{HTML}{087873}
+\hypersetup{colorlinks=true,linkcolor=teal,urlcolor=teal}
+\newtcolorbox{mathnote}{breakable,colback=teal!4,colframe=teal!60,arc=2mm}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small V-TALENT MATHEMATICS}
+\fancyhead[R]{\small OLYMPIC FOUNDATIONS}\fancyfoot[C]{\thepage}
+\begin{document}
+\begin{titlepage}\centering\vspace*{34mm}
+{\sffamily\large V-TALENT MATHEMATICS}\par\vspace{14mm}
+{\Huge\bfseries True and False Statements: Consistency and Proof}\par\vspace{8mm}
+{\Large Phát biểu đúng–sai: tính nhất quán và chứng minh}\par\vspace{25mm}
+{\Large Dr. Dang Minh Tuan}\par
+VNU University of Education\\Vietnam National University, Hanoi\par
+\vfill Academic English and Vietnamese\\
+Original Teaching Adaptation --- November 2026\par
+\end{titlepage}
+\tableofcontents
+\chapter{True and False Statements: Consistency and Proof}
+\section{Learning outcomes -- Mục tiêu học tập}
+\subsection*{English}
+\begin{itemize}[leftmargin=*]
+\item Distinguish propositions from questions and evaluate truth within a specified model.
+\item Use negation, conjunction, inclusive disjunction and implication correctly.
+\item Model truth-tellers and liars only when the premise explicitly warrants these types.
+\item Test consistency and uniqueness, and produce counterexamples to invalid inferences.
+\end{itemize}
+\subsection*{Tiếng Việt}
+\begin{itemize}[leftmargin=*]
+\item Phân biệt phát biểu và câu hỏi; xác định đúng/sai trong một mô hình đã cho.
+\item Sử dụng phép phủ định, AND, OR và điều kiện nếu–thì đúng quy tắc.
+\item Mô hình hóa người luôn nói thật/người luôn nói dối khi đề bài thực sự cho phép giả thiết ấy.
+\item Kiểm tra tính nhất quán, nghiệm duy nhất và đưa phản ví dụ cho một suy luận sai.
+\end{itemize}
+\section{Foundations -- Kiến thức nền tảng}
+\subsection{Recognising propositions and truth values / Nhận diện phát biểu đúng và sai}
+\textbf{Recommended level(s):} L1\par
+\noindent\textbf{EN.} A proposition is a declarative sentence assigned a truth value in the stated model. A question or command is not automatically a proposition. Negation reverses its truth value.\par
+\noindent\textbf{VI.} Phát biểu là câu khẳng định có thể nhận một giá trị đúng hoặc sai trong mô hình đã nêu. Câu hỏi hoặc mệnh lệnh không tự động là phát biểu. Phủ định của một câu đúng là câu sai và ngược lại.\par
+\begin{mathnote}\(\neg\mathrm{T}=\mathrm{F},\quad \neg\mathrm{F}=\mathrm{T}.\)\end{mathnote}
+\subsection{And, inclusive or, and if–then / Và, hoặc, và mệnh đề nếu–thì}
+\textbf{Recommended level(s):} L1, L2\par
+\noindent\textbf{EN.} P AND Q is true exactly when both hold. Mathematical OR is inclusive: at least one holds. 'If P then Q' is false only when P is true and Q false; implication is not causation.\par
+\noindent\textbf{VI.} P và Q đúng khi cả hai đúng. 'P hoặc Q' theo nghĩa toán học thường là hoặc bao hàm, đúng khi ít nhất một vế đúng. Phát biểu 'Nếu P thì Q' chỉ sai khi P đúng mà Q sai; không đồng nghĩa với quan hệ nguyên nhân.\par
+\begin{mathnote}\(P\Rightarrow Q\ \equiv\ \neg P\lor Q.\)\end{mathnote}
+\subsection{Truth-tellers, liars and models / Người nói thật và người nói dối}
+\textbf{Recommended level(s):} L2\par
+\noindent\textbf{EN.} Only if the puzzle assumes every speaker is always truthful or always lying may we use a binary type. If speaker A says S, model consistency requires A's type to agree with the truth value of S.\par
+\noindent\textbf{VI.} Chỉ khi đề nêu mỗi người luôn nói thật hoặc luôn nói dối, ta mới gán t\_A=1 cho người nói thật và t\_A=0 cho người nói dối. Nếu A nói S thì tính nhất quán yêu cầu t\_A tương đương với S.\par
+\begin{mathnote}\(t_A\leftrightarrow S,\qquad t_A\in\{0,1\}.\)\end{mathnote}
+\subsection{Countermodels, inconsistency and uniqueness / Phản ví dụ, mâu thuẫn và tính duy nhất}
+\textbf{Recommended level(s):} L3\par
+\noindent\textbf{EN.} One countermodel refutes a universal claim. Exhaustive checking distinguishes no solution, a unique solution and multiple solutions. Observing Q cannot establish P merely from P⇒Q.\par
+\noindent\textbf{VI.} Một ví dụ phản bác đủ để bác bỏ khẳng định cho mọi trường hợp. Kiểm tra toàn bộ nghiệm cho phép phân biệt không có nghiệm, đúng một nghiệm, hoặc nhiều nghiệm. Quan sát kết quả Q không cho phép suy ra điều kiện P từ P⇒Q.\par
+\begin{mathnote}\(P\Rightarrow Q\not\equiv Q\Rightarrow P.\)\end{mathnote}
+\subsection*{Truth-table reference / Bảng chân trị}
+\[
+\begin{array}{cc|ccc}
+P&Q& P\land Q&P\lor Q&P\Rightarrow Q\\\hline
+T&T&T&T&T\\
+T&F&F&T&F\\
+F&T&F&T&T\\
+F&F&F&F&T
+\end{array}
+\]
+Inclusive OR is true when at least one side is true. The final column belongs to material implication, not causation.
+\section{Contrapositive equivalence / Định lý phản đảo tương đương}
+\begin{mathnote}\textbf{Theorem (EN).} For any propositions P and Q, 'If P then Q' has exactly the same truth value as 'If not Q then not P'. This is not the converse.\par\medskip
+\textbf{Định lý (VI).} Với hai mệnh đề P và Q, mệnh đề 'Nếu P thì Q' có cùng giá trị chân trị với 'Nếu không Q thì không P'. Không được nhầm phản đảo với mệnh đề đảo.\end{mathnote}
+\noindent\textbf{Proof.} P⇒Q is equivalent to ¬P∨Q. The contrapositive ¬Q⇒¬P is equivalent to Q∨¬P, which is the same by commutativity of inclusive OR.\par
+\noindent\textbf{Chứng minh.} P⇒Q tương đương ¬P∨Q; còn ¬Q⇒¬P tương đương Q∨¬P. Hai biểu thức bằng nhau theo tính giao hoán của OR.\par
+\section{Worked examples -- Ví dụ giải mẫu}
+\subsection*{Example 1: True or false?}
+\textbf{Levels:} L1\par
+\textbf{English.} Evaluate the statement '12 is even AND 12 is divisible by 3.'\par
+\textbf{Tiếng Việt.} Xét phát biểu '12 là số chẵn và 12 chia hết cho 3'. Phát biểu đúng hay sai?\par
+\begin{mathnote}\textbf{Complete solution (EN).} Both component claims are true, so their conjunction is true.\par\medskip
+\textbf{Lời giải đầy đủ (VI).} Cả hai mệnh đề đơn đều đúng nên phép AND đúng.\end{mathnote}
+\subsection*{Example 2: Inclusive OR}
+\textbf{Levels:} L1, L2\par
+\textbf{English.} Evaluate '9 is odd OR 9 is divisible by 3.'\par
+\textbf{Tiếng Việt.} Đánh giá '9 là số lẻ hoặc 9 chia hết cho 3'.\par
+\begin{mathnote}\textbf{Complete solution (EN).} Both statements hold. Inclusive OR remains true when both components are true.\par\medskip
+\textbf{Lời giải đầy đủ (VI).} Hai vế đều đúng; phép OR bao hàm vẫn đúng khi cả hai vế cùng đúng.\end{mathnote}
+\subsection*{Example 3: Why the converse fails}
+\textbf{Levels:} L2\par
+\textbf{English.} If a number is divisible by 4, it is even. Does every even number have to be divisible by 4?\par
+\textbf{Tiếng Việt.} Biết nếu một số chia hết cho 4 thì nó chẵn. Có thể suy ra mọi số chẵn chia hết cho 4 không?\par
+\begin{mathnote}\textbf{Complete solution (EN).} No. The number 6 is even but not divisible by 4. It is a counterexample to the converse.\par\medskip
+\textbf{Lời giải đầy đủ (VI).} Không. Số 6 chẵn nhưng không chia hết cho 4. Đây là phản ví dụ cho mệnh đề đảo.\end{mathnote}
+\subsection*{Example 4: An inconsistent speaker puzzle}
+\textbf{Levels:} L3\par
+\textbf{English.} A and B are each always truthful or always lying. A says 'B is truthful'; B says 'A is lying'. Is any consistent assignment possible?\par
+\textbf{Tiếng Việt.} A và B mỗi người luôn nói thật hoặc luôn nói dối. A nói 'B nói thật'. B nói 'A nói dối'. Có thể gán loại cho A, B không?\par
+\begin{mathnote}\textbf{Complete solution (EN).} A's claim requires t\_A=t\_B, whereas B's claim requires t\_B=1−t\_A. These cannot hold simultaneously; the model is inconsistent.\par\medskip
+\textbf{Lời giải đầy đủ (VI).} Điều A nói cho t\_A=t\_B; điều B nói cho t\_B=1−t\_A. Hai phương trình mâu thuẫn nên không có nghiệm.\end{mathnote}
+\chapter{Graded practice -- Bài tập luyện tập}
+\subsection*{G02-P01 (Level 1)}
+\textbf{English.} Is 10 even? True or false?\par
+\textbf{Tiếng Việt.} 10 là số chẵn: đúng hay sai?\par\medskip
+\subsection*{G02-P02 (Level 1)}
+\textbf{English.} Is '7 is prime AND 7 is even' true or false?\par
+\textbf{Tiếng Việt.} 7 là số nguyên tố và là số chẵn: đúng hay sai?\par\medskip
+\subsection*{G02-P03 (Level 1)}
+\textbf{English.} Is the negation of '5 is greater than 8' true or false?\par
+\textbf{Tiếng Việt.} 5 lớn hơn 8: phủ định của mệnh đề đó là đúng hay sai?\par\medskip
+\subsection*{G02-P04 (Level 1)}
+\textbf{English.} Is '9 is odd OR 9 is divisible by 3' true or false?\par
+\textbf{Tiếng Việt.} 9 là số lẻ hoặc 9 chia hết cho 3: đúng hay sai?\par\medskip
+\subsection*{G02-P05 (Level 1)}
+\textbf{English.} Is 'If 12 is divisible by 4, then 12 is even' true?\par
+\textbf{Tiếng Việt.} Nếu 12 chia hết cho 4 thì 12 chẵn: đúng hay sai?\par\medskip
+\subsection*{G02-P06 (Level 2)}
+\textbf{English.} If P is false and Q true, is P⇒Q true or false?\par
+\textbf{Tiếng Việt.} P sai, Q đúng. Mệnh đề P⇒Q đúng hay sai?\par\medskip
+\subsection*{G02-P07 (Level 2)}
+\textbf{English.} If P is true and Q false, is P⇒Q true or false?\par
+\textbf{Tiếng Việt.} P đúng, Q sai. Mệnh đề P⇒Q đúng hay sai?\par\medskip
+\subsection*{G02-P08 (Level 2)}
+\textbf{English.} For three propositions P,Q,R, how many assignments make exactly one true?\par
+\textbf{Tiếng Việt.} Có 3 mệnh đề P,Q,R. Có bao nhiêu cách gán đúng/sai sao cho đúng một mệnh đề đúng?\par\medskip
+\subsection*{G02-P09 (Level 2)}
+\textbf{English.} Given P OR Q is true and P is false, must Q be true?\par
+\textbf{Tiếng Việt.} Từ P hoặc Q đúng và P sai, có thể kết luận Q đúng không?\par\medskip
+\subsection*{G02-P10 (Level 2)}
+\textbf{English.} A and B are truth-tellers or liars. A says 'B lies'; B says 'A lies'. How many consistent type assignments?\par
+\textbf{Tiếng Việt.} A và B luôn nói thật hoặc nói dối. A nói 'B nói dối'; B nói 'A nói dối'. Có bao nhiêu cách gán loại nhất quán?\par\medskip
+\subsection*{G02-P11 (Level 3)}
+\textbf{English.} A and B are truth-tellers or liars. A says 'We are both liars'; B says 'A is a liar'. Who is truthful?\par
+\textbf{Tiếng Việt.} A và B luôn nói thật hoặc nói dối. A nói 'Chúng tôi đều nói dối'; B nói 'A nói dối'. Ai nói thật?\par\medskip
+\subsection*{G02-P12 (Level 3)}
+\textbf{English.} Every multiple of 4 is even. Does this imply every even number is a multiple of 4?\par
+\textbf{Tiếng Việt.} Mọi bội của 4 đều chẵn. Có thể suy ra mọi số chẵn là bội của 4 không?\par\medskip
+\chapter{Complete solutions -- Lời giải cuối chương}
+\subsection*{G02-P01 (Level 1)}
+\textbf{Answer / Đáp án.} Đúng / True\par
+\textbf{English.} 10=2×5, so the statement is true.\par
+\textbf{Tiếng Việt.} 10=2×5 nên là số chẵn.\par\medskip
+\subsection*{G02-P02 (Level 1)}
+\textbf{Answer / Đáp án.} Sai / False\par
+\textbf{English.} 7 is prime but odd, so the conjunction is false.\par
+\textbf{Tiếng Việt.} 7 nguyên tố nhưng lẻ; một thành phần sai làm AND sai.\par\medskip
+\subsection*{G02-P03 (Level 1)}
+\textbf{Answer / Đáp án.} Đúng / True\par
+\textbf{English.} 5>8 is false, therefore its negation is true.\par
+\textbf{Tiếng Việt.} 5>8 sai nên phủ định của nó đúng.\par\medskip
+\subsection*{G02-P04 (Level 1)}
+\textbf{Answer / Đáp án.} Đúng / True\par
+\textbf{English.} Both disjuncts hold, so inclusive OR is true.\par
+\textbf{Tiếng Việt.} Hai vế đều đúng; OR là phép hoặc bao hàm.\par\medskip
+\subsection*{G02-P05 (Level 1)}
+\textbf{Answer / Đáp án.} Đúng / True\par
+\textbf{English.} Both antecedent and consequent are true.\par
+\textbf{Tiếng Việt.} Tiền đề đúng, kết luận cũng đúng, nên điều kiện đúng.\par\medskip
+\subsection*{G02-P06 (Level 2)}
+\textbf{Answer / Đáp án.} Đúng / True\par
+\textbf{English.} Implication is false only when its antecedent is true and consequent false.\par
+\textbf{Tiếng Việt.} Mệnh đề kéo theo chỉ sai khi tiền đề đúng, kết luận sai.\par\medskip
+\subsection*{G02-P07 (Level 2)}
+\textbf{Answer / Đáp án.} Sai / False\par
+\textbf{English.} This is the unique false row of material implication.\par
+\textbf{Tiếng Việt.} Đây là trường hợp duy nhất làm mệnh đề kéo theo sai.\par\medskip
+\subsection*{G02-P08 (Level 2)}
+\textbf{Answer / Đáp án.} 3\par
+\textbf{English.} Choose which one of the three is true; the other two are false.\par
+\textbf{Tiếng Việt.} Chọn một trong ba mệnh đề để đúng, hai mệnh đề còn lại sai.\par\medskip
+\subsection*{G02-P09 (Level 2)}
+\textbf{Answer / Đáp án.} Có / Yes\par
+\textbf{English.} If Q were also false, the disjunction would be false, contradicting the premise.\par
+\textbf{Tiếng Việt.} Nếu Q sai nữa thì OR sai, trái giả thiết.\par\medskip
+\subsection*{G02-P10 (Level 2)}
+\textbf{Answer / Đáp án.} 2\par
+\textbf{English.} The equations t\_A=¬t\_B and t\_B=¬t\_A admit exactly (1,0) and (0,1).\par
+\textbf{Tiếng Việt.} Hai phương trình t\_A=¬t\_B, t\_B=¬t\_A được thỏa bởi (1,0) và (0,1).\par\medskip
+\subsection*{G02-P11 (Level 3)}
+\textbf{Answer / Đáp án.} B\par
+\textbf{English.} A cannot be truthful because that would imply A lies. Thus A lies and B's statement is true, so B is truthful; A's statement is false since B is truthful.\par
+\textbf{Tiếng Việt.} Nếu A thật thì lời A cho A dối, mâu thuẫn. Vậy A dối; phát biểu của B đúng và B nói thật. Phát biểu của A sai vì B thật.\par\medskip
+\subsection*{G02-P12 (Level 3)}
+\textbf{Answer / Đáp án.} Không / No\par
+\textbf{English.} The number 6 is a counterexample: even, but not divisible by 4.\par
+\textbf{Tiếng Việt.} Số 6 là một phản ví dụ: 6 chẵn nhưng không chia hết cho 4.\par\medskip
+\chapter*{Provenance and editorial controls}
+New bilingual pedagogical adaptation of the previously drafted Gorbachev-inspired Topic 2 (source items 2.1–2.63). Examples and coded exercises G02-P01–P12 are newly authored; not verbatim Gorbachev texts.\par\medskip
+Mathematical verification is internal only; no psychometric level calibration or independent expert review is claimed. This original teaching adaptation does not reproduce source problem statements verbatim.
+\end{document}
