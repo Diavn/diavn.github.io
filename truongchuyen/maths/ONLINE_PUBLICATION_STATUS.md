@@ -4,7 +4,7 @@
 ## Inventory
 - 104 unique **chapter entries** in `chapter-catalog.js`, sourced from indexed PDF extracts.
 - The full archive of 104 source manuscript PDF extracts is **not yet hosted individually** in this repository.
-- 5 entries currently have substantial online teaching texts; 99 entries remain reading maps only.
+- 7 entries currently have substantive online teaching texts; 97 entries remain reading maps only.
 - Level tags are editorial recommendations, not calibrated student ability estimates.
 
 ## Published online reading
@@ -15,19 +15,24 @@
 | G02 | New bilingual True/False adaptation, 4 lessons, 4 examples, 12 graded items, full solutions | `foundations-reader.html?id=G02` | `books/VTalent_Maths_Online_G02.tex`, `.pdf` |
 | G03 | New bilingual Dirichlet adaptation, 3 lessons, 4 examples, 12 graded items, full solutions | `foundations-reader.html?id=G03` | `books/VTalent_Maths_Online_G03.tex`, `.pdf` |
 | G04 | New bilingual Graph Theory adaptation, 4 lessons, 4 examples, 12 graded items, full solutions, diagram | `foundations-reader.html?id=G04` | `books/VTalent_Maths_Online_G04.tex`, `.pdf` |
+| G05 | New bilingual Water-jug & State Transitions adaptation, 5 lessons, 4 examples, 12 graded items, full solutions | `foundations-reader.html?id=G05` | `books/VTalent_Maths_Online_G05.tex`, `.pdf` |
+| G06 | New bilingual Weighing & Decision Trees adaptation, 5 lessons, 4 examples, 12 graded items, full solutions | `foundations-reader.html?id=G06` | `books/VTalent_Maths_Online_G06.tex`, `.pdf` |
 
 All new G01–G04 exercises, teaching explanations and examples are independently authored adaptations informed by the conceptual structure of the existing six-module manuscript. They are **not identical reproductions** of the source Gorbachev problems. The source volume is N. V. Gorbachev's *Tuyển tập các bài toán Olympic*, Vietnamese translation by Nguyễn Hữu Điển. Rights review would be necessary before distributing verbatim source text.
 
 ## Compiled PDF reference
 - `books/VTalent_Maths_Four_Level_Syllabus.pdf` — four-level syllabus; the 16 books and 64 planned chapter headings are **planned**, not completed publications.
-- `.github/workflows/maths-books.yml` serializes XeLaTeX jobs and rebuilds the latest main branch when necessary. G02 and G04 compilation jobs returned successful results on 2026-11-29.
+- `.github/workflows/maths-books.yml` serializes XeLaTeX jobs and rebuilds the latest main branch when necessary. The G01–G06 compiled PDFs were checked as repository files on 2026-11-29.
 - Static files are verified in repository; final pages deployment is separately checked.
 
 ## Quality boundary
-- Each G02/G04 practice item has a distinct ID and paired bilingual solution, without any duplicate ID.
+- Each G02–G06 practice item has a distinct ID and paired bilingual solution, without any duplicate ID.
 - Logic examples have been checked with exhaustive two-type assignments; basic graph counts and parity arguments were inspected.
 - Web scripts passed syntax checks; this is an internal validation, **not independent mathematical peer review**.
 - These exercises and Level recommendations have **not** been psychometrically calibrated.
 
-## Next editorial modules
-G05 — Pouring Liquids and State Transitions; G06 — Weighing Puzzles and Decision Trees, each with explicit Level 2–4 boundary conditions and end-of-chapter complete solutions.
+## Updated site architecture and learning route (2026-11-29)
+The V-TALENT Mathematics landing page now has two explanatory diagrams matching the Physics portal's curricular and scholar-pathway logic. Section order: Curriculum Map → Talent Pathway and University Fields → Four Levels → Published Reading Chapters → Planned Books and Syllabus → Formative Assessment → Teacher Support. Shared navigation across subsidiary pages points back to these sections. The university-field examples are illustrative, not claims of guaranteed future labour-market demand or admission outcomes.
+
+## Next editorial priorities
+Independent mathematical checking and student difficulty calibration remain necessary. For publication, add fully reviewed sections to G05 and G06 before treating their online 12-question adaptations as equivalent to earlier complete 24-question manuscripts. Continue converting the 97 remaining reading maps only when the full learning text and solutions exist.
