@@ -30,7 +30,7 @@ function render(){
  document.getElementById("levelHelp").textContent=tr("Ẩn các bài vượt quá cấp độ được chọn; bản đầy đủ luôn có thể xem bằng All levels.","Only matching subsections are shown. Choose All levels to read the full chapter.");
  const root=document.getElementById("content");
  if(!record){root.innerHTML="<h1>"+tr("Không tìm thấy chương","Chapter not found")+"</h1>";return;}
- const lessons=record.lessons.filter(filter),examples=record.examples.filter(filter);questions=record.exercises.map((x,i)=>({...0})); // replaced below by explicit mapping
+ const lessons=record.lessons.filter(filter),examples=record.examples.filter(filter);
  let html='<p class="eyebrow">OLYMPIC MATHEMATICS · '+escapeHtml(record.id)+' · BILINGUAL READING EDITION</p>';
  html+='<h1>'+escapeHtml(lang==="vi"?record.titleVi:record.title)+'</h1><p class="muted">Dr. Dang Minh Tuan · VNU University of Education · Vietnam National University, Hanoi</p>';
  html+='<div class="actions"><button class="action" type="button" id="printBook">'+tr("In / Lưu thành PDF","Print / Save PDF")+'</button><a class="action alt" href="./library.html">'+tr("Thư viện 104 chương","104-chapter library")+'</a><a class="action alt" href="./classes/index.html?topic='+encodeURIComponent(record.id)+'&lang='+lang+'">'+tr("Hỏi giáo viên","Ask a teacher")+'</a></div>';
