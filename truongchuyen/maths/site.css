@@ -378,3 +378,29 @@
  .maths-site #solutionList .solution{break-inside:avoid}
  .maths-site .m-pdf-choices,.maths-site .m-pdf-links{display:none!important}
 }
+
+
+/* V-TALENT Mathematics lesson assessment centre: low-glare question/solution palette. */
+.maths-site .m-quiz-picker{display:flex;gap:13px;align-items:end;flex-wrap:wrap;margin:24px 0}
+.maths-site .m-quiz-picker label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:700;color:#385C54}
+.maths-site .m-quiz-picker select{font:inherit;font-size:14px;min-height:44px;max-width:min(92vw,500px);border:1px solid #C7D9CD;background:white;padding:9px 12px;border-radius:4px;color:#23483F}
+.maths-site .m-quiz-intro{margin:17px 0 23px}
+.maths-site .m-quiz-intro h2{font:600 clamp(25px,3vw,36px)/1.25 var(--serif);margin:4px 0}
+.maths-site .m-quiz-intro p{font-size:13px;color:#59766B}
+.maths-site .m-quiz-question{background:#F7F0DF;border:1px solid #E7D9BC;border-left:4px solid #9B7846;border-radius:5px;padding:22px 24px;margin:15px 0;color:#21383F;min-width:0}
+.maths-site .m-quiz-question legend{display:contents;font-size:15px;line-height:1.7}
+.maths-site .m-quiz-question legend strong{color:#8A6D3D}
+.maths-site .m-choice-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:16px}
+.maths-site .m-quiz-choice{display:flex;align-items:start;gap:10px;background:#FEFCF5;border:1px solid #DFD3B8;padding:12px;border-radius:4px;cursor:pointer;min-width:0;font-size:13px;line-height:1.55}
+.maths-site .m-quiz-choice:hover{background:#F9F7EE;border-color:#9F875C}
+.maths-site .m-quiz-choice:has(input:checked){border-color:#527D6B;background:#EAF3EA}
+.maths-site .m-quiz-choice input{margin:4px 0 0;flex-shrink:0;accent-color:#285F56}
+.maths-site .m-choice-letter{color:#8E7246;font-weight:800;min-width:14px}
+.maths-site .m-item-feedback{margin-top:16px;padding:15px 18px;background:#E7F0E9;border-left:4px solid #567A62;border-radius:4px;font-size:13px;color:#27483C}
+.maths-site .m-item-feedback.incorrect{background:#F6EAD9;border-left-color:#A67B4D}
+.maths-site .m-item-feedback p{margin:7px 0 0;line-height:1.7}
+.maths-site .m-quiz-summary{background:#E7F0E9;border:1px solid #BFD4C3;border-left:4px solid #567A62;padding:23px;margin:24px 0;border-radius:5px}
+.maths-site .m-quiz-summary strong{font:600 30px var(--serif);color:#285F56}
+.maths-site .m-quiz-summary p{font-size:14px;color:#48675B}
+@media(max-width:650px){.maths-site .m-choice-list{grid-template-columns:1fr}.maths-site .m-quiz-question{padding:16px 13px}.maths-site .m-quiz-picker{align-items:stretch;flex-direction:column}}
+@media print{.maths-site .m-quiz-picker,.maths-site #mQuizForm,.maths-site #mQuizFeedback{display:none!important}}
