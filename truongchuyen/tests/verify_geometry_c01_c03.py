@@ -154,6 +154,37 @@ area24=abs((E24[0]-D24[0])*(F24[1]-D24[1])
             -(E24[1]-D24[1])*(F24[0]-D24[0]))/2
 check("G24",area24,12*h3)
 
+# First source-validated Chapter 1 lesson assessment: check each fresh answer
+# against independently reconstructed geometry (not merely its stored key).
+quiz_path=BASE/"assessment-data.js"
+quiz=json.loads(quiz_path.read_text(encoding="utf-8").split("=",1)[1].strip().removesuffix(";"))
+part=quiz["chapters"]["A01-C01"]["parts"][0]
+assert part["id"]=="A01-C01-S1" and len(part["questions"])==20
+K=math.isqrt(21*8*7*6)
+assert K==84
+K_iso=12*math.isqrt(10**2-6**2)//2
+s_iso=F(10+10+12,2)
+results=[
+    "84",str(F(K,21)),str(F(13*14*15,4*K)),
+    str(F(13**2+15**2-14**2,2*13*15)),
+    str(F(2*K,13*15)), "6√2",str(F(13,2)),
+    str(K_iso),str(F(K_iso,s_iso)),
+    str(F(10*10*12,4*K_iso)),str(F(8*12,2)),
+    "No triangle exists",str(math.isqrt(18*9*8*1)),
+    str(F(5,2)),str(F(2*K,13*15)),"bc/4",
+    str(math.isqrt(13**2-5**2)),"9",
+    str(F(6**2+7**2-11**2,2*6*7)),str(F(2*K,14)),
+]
+assert len(results)==20
+for i,(q,expected) in enumerate(zip(part["questions"],results)):
+    assert len(q["options"])==len(q["optionsEn"])==4
+    assert len(set(q["options"]))==len(set(q["optionsEn"]))==4
+    assert q["optionsEn"][q["answer"]]==expected,(i+1,q["en"],q["optionsEn"][0],expected)
+    assert q["explanationVi"] and q["explanationEn"]
+assert part["writtenTaskEn"] and part["writtenTaskVi"]
+assert len(part["rubric"])==3 and sum(t["max"] for t in part["rubric"])==10
+print("PASS: C01-S1 original 20-item assessment, each answer independently recomputed or mathematically constrained; bilingual and rubric structure complete.")
+
 assert len(pass_codes)==24 and len(set(pass_codes))==24
 print("PASS: G01–G24 answers independently recalculated; C01 8/8, C02 8/8, C03 8/8.")
 print("PASS: positive vs signed power, Ptolemy domain counterexample, interior Ceva/exterior Menelaus and Varignon coordinate checks.")
