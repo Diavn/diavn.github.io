@@ -418,3 +418,14 @@
 .maths-site .m-lesson-assessment a{font-weight:700;text-decoration:none;color:#285F56}
 .maths-site .m-lesson-assessment a:hover{text-decoration:underline}
 .maths-site .m-quiz-picker input[type=search]{font:inherit;font-size:14px;min-height:44px;padding:9px 12px;border:1px solid #C7D9CD;border-radius:4px;background:#fff;width:min(92vw,280px)}
+
+/* Knowledge Map · low-glare bilingual 4-level prerequisite diagrams */
+.maths-site .m-km-scroller{width:100%;overflow-x:auto;overflow-y:auto;max-height:860px;padding:14px;border:1px solid #CFDCD5;border-radius:10px;background:#FAFBF8;scrollbar-color:#829e94 #edf2ed;}
+.maths-site .m-km-scroller:focus{outline:2px solid #487a71;outline-offset:3px}
+.maths-site .m-km-scroller svg{display:block;min-width:440px;height:auto;font-family:system-ui,sans-serif}
+.maths-site .m-km-card .m-km-formula{font:600 14px/1.6 ui-monospace,monospace;color:#795F37;word-break:break-word;background:#F6F0E5;padding:10px 12px;border-left:3px solid #A98B53}
+.maths-site .m-km-card h3{overflow-wrap:break-word}
+.maths-site .m-km-card p{font-size:13px;line-height:1.65}
+.maths-site .m-theory-return{background:#E6F0E8;padding:8px 12px;border-left:3px solid #628773;border-radius:4px}
+.maths-site .m-theory-return a{color:#285e50;font-weight:700}
+@media(max-width:650px){.maths-site .m-km-scroller{max-height:590px}.maths-site .m-km-scroller svg{max-width:none}}
