@@ -42,3 +42,7 @@
 .maths-home-resource-links a{margin:0}
 @media(max-width:1000px){.maths-home-heading{grid-template-columns:53px 1fr}.maths-home-heading .btn{grid-column:2;justify-self:start}.maths-home-levels{grid-template-columns:repeat(2,1fr)}.maths-home-levels a:nth-child(2){border:0}.maths-home-levels a:nth-child(-n+2){border-bottom:1px solid #d7e5d7}}
 @media(max-width:560px){.maths-home-feature{padding:18px}.maths-home-heading{grid-template-columns:1fr;gap:9px}.maths-home-heading .btn{grid-column:1}.maths-home-levels{grid-template-columns:1fr}.maths-home-levels a{padding:13px 3px!important;border-right:0!important;border-bottom:1px solid #d7e5d7}.maths-home-levels a:last-child{border-bottom:0}.maths-home-levels strong{font-size:18px}}
+
+/* Direct programme links from subject cards */
+.subject-card .subject-link{display:inline-block;margin-top:14px;font-size:11px;font-weight:700;color:#2d7464;text-decoration:none}
+.subject-card .subject-link:hover{text-decoration:underline}
