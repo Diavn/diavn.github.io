@@ -1,4 +1,4 @@
-/* Chapter register with source manuscript page references. 'adapted-online' denotes a NEW teaching adaptation, not verbatim transcription. */
+/* Original source-derived topic maps, distinct from complete bilingual teaching adaptations. */
 window.VTALENT_CHAPTERS={
   "updated": "2026-11-29",
   "amcPages": 475,
@@ -211,20 +211,22 @@ window.VTALENT_CHAPTERS={
       "title": "Pouring Liquids and State Transitions",
       "levels": [
         2,
-        3
+        3,
+        4
       ],
       "primary": 3,
       "pageStart": 34,
       "pageEnd": 48,
       "volumeStart": 1,
       "volumeEnd": 61,
-      "status": "source-verified",
+      "status": "adapted-online",
       "parts": [
-        "States and legal moves",
+        "States and maximal pours",
+        "Conservation in closed systems",
+        "Gcd divisibility and reachability",
         "BFS shortest paths",
-        "Conservation and invariants",
-        "Mixing and repeated transfers",
-        "24 exercises and full solutions"
+        "Repeated mixing and recurrence",
+        "Graded practice and full solutions"
       ],
       "partLevels": [
         [
@@ -232,20 +234,29 @@ window.VTALENT_CHAPTERS={
           3
         ],
         [
-          3
-        ],
-        [
           2,
           3
         ],
         [
-          3
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
         ],
         [
           2,
-          3
+          3,
+          4
         ]
-      ]
+      ],
+      "onlineUrl": "./foundations-reader.html?id=G05",
+      "editorialNote": "New bilingual teaching adaptation with 12 original practice questions; source manuscript has a separate 24-exercise edition."
     },
     {
       "id": "G06",
@@ -264,30 +275,33 @@ window.VTALENT_CHAPTERS={
       "pageEnd": 60,
       "volumeStart": 1,
       "volumeEnd": 61,
-      "status": "source-verified",
+      "status": "adapted-online",
       "parts": [
-        "Balance scales and comparison outcomes",
-        "Ternary information bound",
-        "Adaptive decision trees",
-        "Known/unknown counterfeit mass",
-        "24 exercises and full solutions"
+        "Balance outcomes versus digital scales",
+        "Hypothesis counting and decision trees",
+        "Optimal search for a known-lighter coin",
+        "Heavy-or-light unknown cases",
+        "Balanced ternary and digital coding",
+        "Graded practice and full solutions"
       ],
       "partLevels": [
         [
           2,
-          3,
-          4
-        ],
-        [
-          3,
-          4
-        ],
-        [
-          3,
-          4
+          3
         ],
         [
           2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
           3,
           4
         ],
@@ -296,7 +310,9 @@ window.VTALENT_CHAPTERS={
           3,
           4
         ]
-      ]
+      ],
+      "onlineUrl": "./foundations-reader.html?id=G06",
+      "editorialNote": "New bilingual teaching adaptation with 12 original practice questions; source manuscript has a separate 24-exercise edition."
     },
     {
       "id": "INV-CH",
