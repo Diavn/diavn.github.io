@@ -1,33 +1,57 @@
-# V-TALENT Mathematics — School Design Alignment
-**Release date:** 2026-11-29  
-**Repository:** `Diavn/diavn.github.io`  
-**Owner:** Dr. Dang Minh Tuan, VNU University of Education
+# V-TALENT Mathematics — Curriculum Map & Talent Pathway Release
+**Date:** 2026-11-29  
+**Author:** Dr. Dang Minh Tuan (VNU University of Education)  
+**Website:** https://diavn.github.io/truongchuyen/maths/  
+**Reference:** V-TALENT Physics portal `truongchuyen/physics.html`
 
-## Implemented
-1. **School home** (`truongchuyen/index.html`): integrated a four-level Mathematics pathway card into the existing programme section; added links to Maths learning, the 104-entry chapter index, eight formative tests, and teacher inquiries. Mathematics and Physics subject cards also link to their programmes.
-2. **Mathematics home** (`truongchuyen/maths/index.html`): rebuilt the main page using the parent school's serif/sans typography, cream/mist/forest-green palette, gold accents, airy editorial spacing, responsive cards and menus.
-3. **Shared design styles** (`maths/site.css`): directly imports `../style.css` to reuse the genuine V-TALENT school design tokens. A scoped `.maths-site` layer adapts interactive mathematics layouts without changing physics pages.
-4. **Shared mobile navigation** (`maths/site.js`): accessible expanded-state control, Escape-to-close, and outside-click closing.
-5. **Consistent subsidiary screens**: `library.html`, `chapter.html`, `foundations-reader.html`, `invariants.html`, `classes/index.html`, and `classes/thanks.html` use the shared site identity and navigation.
-6. **Critical bug fix**: removed an undeclared assignment in strict-mode code in `foundations-reader.html` that could prevent G01–G04 text from rendering.
+## Homepage information architecture
+The mathematics landing page is organised as a learner journey:
 
-## Content preserved
-- Level 1 **Math Explorers** (Grades 4–5)
-- Level 2 **Math Builders** (Grades 6–7)
-- Level 3 **Math Challengers** (Grades 8–9)
-- Level 4 **Olympiad Scholars** (Grades 10–12)
-- Planned structure: 16 books / 64 future chapters — *not* complete publications.
-- 104 chapter register entries; five have substantive online text and companion TeX/PDF files (INV, G01–G04). The other 99 entries remain reading maps.
-- Eight formative assessments (4 levels × start/end, 20 questions each) remain browser-scored and uncalibrated.
-- The teacher form remains a user-triggered FormSubmit.co inquiry and should not be described as a completed enrollment or appointment.
+1. **Hero** — mission and bilingual access.
+2. **Curriculum map** (`#architecture`) — an accessible linked diagram of six connected mathematical knowledge domains:
+   Number Theory; Algebra; Geometry; Combinatorics; Probability; Logic/Proof. Cross-cutting competencies link the domains, followed by actual library, learning and assessment entry points.
+3. **Mathematical talent pathway** (`#talent-pathway`) — a second diagram:
+   curiosity/foundations → independent reasoning/proof → feedback cycle → complementary Olympiad or research/modelling pathways → university bridge → illustrative degree fields.
+   Not every learner needs Olympiad awards; university admissions and careers are not guaranteed by participation.
+4. **Four learner Levels** (`#levels`) — grade guidance is non-binding.
+5. **Available online chapters** (`#online`) — 7 substantive reading entries; G01–G06 are original bilingual teaching adaptations and INV is a separate chapter.
+6. **Book syllabus** (`#books`) — 16 books/64 planned chapters; publication is not claimed.
+7. **Formative tests** (`#assessment`) — eight 20-item forms, browser-only self-marking, not psychometrically equated.
+8. **Teacher support** (`#support`) — bilingual inquiry form.
 
-## Internal static QA
-- 13 website source files inspected.
-- Zero duplicate HTML IDs in the inspected pages.
-- Inline and external JavaScript parse checks passed.
-- Twelve required assessment controls are retained in the new Maths homepage.
-- Eight diagnostic forms generate 20 numeric-answer items each.
-- Bilingual controls and protected relative navigation paths retained.
-- Responsive CSS breakpoints cover desktop, tablet and narrow phones.
+## Eight illustrative university degree families
+- Mathematics and applied mathematics.
+- Computer science, artificial intelligence and cryptography.
+- Statistics and data science.
+- Engineering, robotics and automation.
+- Econometrics, quantitative finance and actuarial studies.
+- Physics, astronomy and computational science.
+- Bioinformatics and computational biomedical disciplines.
+- Operations research, logistics and decision science.
 
-**Limits:** The GitHub Pages deployment status is checked separately; no visual browser/screenshot regression test or independent validation of the mathematical test bank is claimed. On-device smoke testing is recommended after deployment.
+These are educational directions involving substantial mathematics, **not quantified labour-market forecasts**. Successful progression may require additional physics, computer science, biology, communication skills, languages and university-specific entry qualifications.
+
+## Navigation and deep links
+- School → Curriculum Map → Talent Pathway → Levels → Library → Assessment → Contact.
+- The same menu is present in six Mathematics pages (home, catalogue, reader, chapter map, invariants and contact).
+- The library supports direct query parameters `domain=`, `level=`, `source=`, and `q=` to connect diagram cards with filtered results.
+- `site.js` preserves VI/EN when moving between Mathematics HTML pages.
+
+## Visual design and mobile behaviour
+- Extends the school's existing `style.css` with `maths/site.css` and `maths/site.js`.
+- Diagrams are **HTML/CSS semantic flowcharts**, not fixed raster images: crisp text, live links, accessible figure labels and responsive grid breakpoints.
+- Full-width desktop domain grids become two-column and then single-column on narrower screens.
+- College-degree grid becomes two-column and one-column for narrow mobile.
+- Focus indicators, descriptive link targets, aria headings and alternative bilingual text are included.
+
+## Internal QA (static)
+- 10 core assets checked, 6 HTML pages with synchronised menu and matching section anchors.
+- No duplicate HTML IDs found in inspected pages; inline and external JS passed parse checks.
+- Homepage has exactly seven main sections after the hero in the planned order.
+- Chapter register: 104 entries, 7 online or adapted-online, 97 maps only.
+- Confirm final GitHub Pages deployment after any last commit; no live visual screenshot test was performed here.
+
+## Next content tasks
+- Independent proof/answer review, particularly higher-level G05/G06 paths and information bounds.
+- Continue producing bilingual full lesson content before declaring additional chapter-map entries "published".
+- Validate assessment difficulty empirically before interpreting grade-to-grade growth.
