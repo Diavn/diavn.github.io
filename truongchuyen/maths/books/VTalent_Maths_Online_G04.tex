@@ -1,0 +1,200 @@
+\documentclass[11pt,a4paper,openany]{book}
+\usepackage[margin=23mm]{geometry}
+\usepackage{fontspec}
+\setmainfont{Noto Serif}
+\setsansfont{Noto Sans}
+\usepackage{amsmath,amssymb,booktabs,array,hyperref,enumitem}
+\usepackage{tikz}\usetikzlibrary{positioning,arrows.meta,calc}
+\usepackage[most]{tcolorbox}
+\usepackage{fancyhdr}
+\definecolor{navy}{HTML}{112F3A}
+\definecolor{teal}{HTML}{087873}
+\hypersetup{colorlinks=true,linkcolor=teal,urlcolor=teal}
+\newtcolorbox{mathnote}{breakable,colback=teal!4,colframe=teal!60,arc=2mm}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small V-TALENT MATHEMATICS}
+\fancyhead[R]{\small OLYMPIC FOUNDATIONS}\fancyfoot[C]{\thepage}
+\begin{document}
+\begin{titlepage}\centering\vspace*{34mm}
+{\sffamily\large V-TALENT MATHEMATICS}\par\vspace{14mm}
+{\Huge\bfseries Graph Theory: Networks, Paths and Structure}\par\vspace{8mm}
+{\Large Lý thuyết đồ thị: mạng lưới, đường đi và cấu trúc}\par\vspace{25mm}
+{\Large Dr. Dang Minh Tuan}\par
+VNU University of Education\\Vietnam National University, Hanoi\par
+\vfill Academic English and Vietnamese\\
+Original Teaching Adaptation --- November 2026\par
+\end{titlepage}
+\tableofcontents
+\chapter{Graph Theory: Networks, Paths and Structure}
+\section{Learning outcomes -- Mục tiêu học tập}
+\subsection*{English}
+\begin{itemize}[leftmargin=*]
+\item Represent a network through vertices and edges and count from a diagram.
+\item Define vertex degree and use the handshaking lemma to check a model.
+\item Distinguish paths, cycles, trees and connected graphs.
+\item Use tree structure or parity to establish possibility or impossibility.
+\end{itemize}
+\subsection*{Tiếng Việt}
+\begin{itemize}[leftmargin=*]
+\item Biểu diễn một mạng bằng tập đỉnh và cạnh, đếm số cạnh theo hình.
+\item Định nghĩa bậc của đỉnh; dùng bổ đề bắt tay để kiểm tra một mô hình.
+\item Phân biệt đường đi, chu trình, cây và đồ thị liên thông.
+\item Áp dụng cấu trúc cây hoặc tính chẵn lẻ để chứng minh khả thi hay không thể.
+\end{itemize}
+\section{Foundations -- Kiến thức nền tảng}
+\subsection{Networks, vertices and edges / Mạng, đỉnh và cạnh}
+\textbf{Recommended level(s):} L1\par
+\noindent\textbf{EN.} A vertex represents a place or object; an edge joins two vertices. In a simple undirected graph, each pair of distinct vertices is joined by at most one edge and there are no loops. A path follows successive edges.\par
+\noindent\textbf{VI.} Đỉnh biểu diễn vị trí hoặc đối tượng; cạnh biểu diễn kết nối giữa hai đỉnh. Trong đồ thị vô hướng đơn, hai đỉnh khác nhau có nhiều nhất một cạnh nối và không có khuyên. Một đường đi là chuỗi đỉnh nối tiếp nhau bằng cạnh.\par
+\begin{mathnote}\(G=(V,E),\quad |V|=\text{number of vertices},\ |E|=\text{number of edges}.\)\end{mathnote}
+\subsection{Degrees and double counting / Bậc đỉnh và tổng bậc}
+\textbf{Recommended level(s):} L1, L2\par
+\noindent\textbf{EN.} The degree of a vertex counts the incident edges. Every edge is counted at each endpoint, so the degree sum is twice the edge count. The number of odd-degree vertices is even.\par
+\noindent\textbf{VI.} Bậc của đỉnh là số cạnh kề với đỉnh ấy. Mỗi cạnh được đếm tại đúng hai đầu, vì vậy tổng bậc bằng hai lần số cạnh. Số đỉnh có bậc lẻ phải là số chẵn.\par
+\begin{mathnote}\(\sum_{v\in V}\deg(v)=2|E|.\)\end{mathnote}
+\subsection{Trees and connectedness / Cây và tính liên thông}
+\textbf{Recommended level(s):} L2\par
+\noindent\textbf{EN.} A graph is connected if every pair of vertices is linked by a path. A tree is connected and has no cycle. A finite tree with n vertices has n−1 edges; adding an edge between two previously nonadjacent vertices creates exactly one cycle.\par
+\noindent\textbf{VI.} Đồ thị liên thông nếu giữa mọi cặp đỉnh có đường đi. Cây là đồ thị liên thông không có chu trình. Mọi cây hữu hạn gồm n đỉnh có đúng n−1 cạnh; thêm một cạnh nối hai đỉnh vốn chưa kề nhau tạo một chu trình duy nhất.\par
+\begin{mathnote}\(\text{tree with }n\text{ vertices}\ \Longrightarrow\ |E|=n-1.\)\end{mathnote}
+\subsection{Euler trails and bipartite colouring / Chu trình Euler và đồ thị hai phía}
+\textbf{Recommended level(s):} L3\par
+\noindent\textbf{EN.} A connected undirected graph admits an Euler circuit traversing every edge exactly once and returning to its start precisely when all vertex degrees are even. A bipartite graph has no odd cycle.\par
+\noindent\textbf{VI.} Trong đồ thị vô hướng liên thông, có chu trình Euler (đi qua mỗi cạnh đúng một lần rồi về điểm đầu) khi và chỉ khi mọi đỉnh có bậc chẵn. Đồ thị hai phía không chứa chu trình độ dài lẻ.\par
+\begin{mathnote}\(\#\{v: \deg(v)\text{ odd}\}=0\ \Longrightarrow\ \text{Euler circuit (connected graph)}.\)\end{mathnote}
+\subsection*{Two network representations / Hai đồ thị minh hoạ}
+\begin{center}
+\begin{tikzpicture}[every node/.style={circle,fill=teal!12,draw=teal,minimum size=8mm,inner sep=1pt},line width=0.9pt]
+\node (A) at (0,0) {A};\node (B) at (1.8,0) {B};\node (C) at (3.6,0) {C};\node (D) at (5.4,0) {D};
+\draw (A)--(B)--(C)--(D);
+\end{tikzpicture}
+
+\small A four-vertex path: three edges and degree sequence $(1,2,2,1)$.
+\end{center}
+\begin{center}
+\begin{tikzpicture}[every node/.style={circle,fill=teal!12,draw=teal,minimum size=8mm,inner sep=1pt},line width=0.9pt]
+\node (A) at (0,0) {A};\node (B) at (2,1.8) {B};\node (C) at (4,0) {C};\node (D) at (-1,-1.3) {D};
+\draw (A)--(B)--(C)--(A)--(D);
+\end{tikzpicture}
+
+\small A triangle with one leaf: odd-degree vertices $A,D$; an Euler trail exists, but not an Euler circuit.
+\end{center}
+\section{The handshaking lemma / Bổ đề bắt tay}
+\begin{mathnote}\textbf{Theorem (EN).} For a finite undirected graph, the sum of all vertex degrees equals twice the number of edges. In particular, the number of vertices of odd degree must be even.\par\medskip
+\textbf{Định lý (VI).} Trong đồ thị vô hướng hữu hạn, tổng bậc các đỉnh bằng hai lần số cạnh; do đó số đỉnh bậc lẻ luôn chẵn.\end{mathnote}
+\noindent\textbf{Proof.} Each edge contributes one to the degree of each endpoint, hence two to the sum. That sum is even; an even sum of integers must contain an even number of odd summands.\par
+\noindent\textbf{Chứng minh.} Mỗi cạnh đóng góp một đơn vị bậc tại hai đầu của nó, tức tổng cộng hai. Tổng bậc vì thế chẵn, mà một tổng số nguyên chỉ chẵn khi có số số hạng lẻ chẵn.\par
+\section{Worked examples -- Ví dụ giải mẫu}
+\subsection*{Example 1: A three-stop network}
+\textbf{Levels:} L1\par
+\textbf{English.} A network has locations A,B,C and only links A–B and B–C. How many edges are there, and what is B's degree?\par
+\textbf{Tiếng Việt.} Có ba địa điểm A,B,C và chỉ có các đường nối A–B, B–C. Có bao nhiêu cạnh và bậc của B bằng mấy?\par
+\begin{mathnote}\textbf{Complete solution (EN).} There are two edges. B is incident to both, so deg(B)=2; deg(A)=deg(C)=1.\par\medskip
+\textbf{Lời giải đầy đủ (VI).} Có hai cạnh. B kề cả hai nên bậc B=2; A,C mỗi đỉnh có bậc 1.\end{mathnote}
+\subsection*{Example 2: Counting links from degrees}
+\textbf{Levels:} L1, L2\par
+\textbf{English.} An undirected graph has seven edges. What is the sum of vertex degrees?\par
+\textbf{Tiếng Việt.} Một đồ thị vô hướng có 7 cạnh. Tổng bậc các đỉnh bằng bao nhiêu?\par
+\begin{mathnote}\textbf{Complete solution (EN).} Each edge contributes twice, giving a degree sum of 2×7=14.\par\medskip
+\textbf{Lời giải đầy đủ (VI).} Mỗi cạnh được đếm hai lần: tổng bậc =2×7=14.\end{mathnote}
+\subsection*{Example 3: A tree network}
+\textbf{Levels:} L2\par
+\textbf{English.} A connected acyclic network contains six stations. How many links does it have?\par
+\textbf{Tiếng Việt.} Một mạng liên thông không chu trình gồm sáu trạm. Mạng có bao nhiêu dây nối?\par
+\begin{mathnote}\textbf{Complete solution (EN).} The network is a tree on six vertices, so it contains 6−1=5 edges.\par\medskip
+\textbf{Lời giải đầy đủ (VI).} Mạng là cây với n=6 đỉnh nên có n−1=5 cạnh.\end{mathnote}
+\subsection*{Example 4: An Euler trail without a circuit}
+\textbf{Levels:} L3\par
+\textbf{English.} A graph has edges AB, BC, CA, AD. Does it have a trail using each edge once? Can such a trail end at its starting vertex?\par
+\textbf{Tiếng Việt.} Đồ thị có cạnh AB,BC,CA,AD. Có đường đi qua mọi cạnh đúng một lần không? Có thể quay về điểm bắt đầu không?\par
+\begin{mathnote}\textbf{Complete solution (EN).} Degrees are 3,2,2,1 for A,B,C,D. The trail D–A–B–C–A uses every edge once; no Euler circuit exists because A,D have odd degree.\par\medskip
+\textbf{Lời giải đầy đủ (VI).} Bậc A=3,D=1,B=C=2 nên có hai đỉnh bậc lẻ A,D. Đường D–A–B–C–A đi qua mỗi cạnh đúng một lần; không thể là chu trình khép kín vì có đỉnh bậc lẻ.\end{mathnote}
+\chapter{Graded practice -- Bài tập luyện tập}
+\subsection*{G04-P01 (Level 1)}
+\textbf{English.} Four vertices form a chain A–B–C–D. How many edges?\par
+\textbf{Tiếng Việt.} Bốn đỉnh A,B,C,D tạo thành đường thẳng A–B–C–D. Có bao nhiêu cạnh?\par\medskip
+\subsection*{G04-P02 (Level 1)}
+\textbf{English.} Three vertices A,B,C form a triangle. What is the degree sum?\par
+\textbf{Tiếng Việt.} Tam giác nối ba đỉnh A,B,C bằng cả ba cạnh. Tổng bậc là bao nhiêu?\par\medskip
+\subsection*{G04-P03 (Level 1)}
+\textbf{English.} A square network has its four perimeter links but no diagonals. How many edges?\par
+\textbf{Tiếng Việt.} Một mạng hình vuông có bốn cạnh xung quanh, không có đường chéo. Có bao nhiêu cạnh?\par\medskip
+\subsection*{G04-P04 (Level 1)}
+\textbf{English.} One hub connects separately to four satellite stations, with no satellite links. How many edges?\par
+\textbf{Tiếng Việt.} Một trạm trung tâm nối riêng với bốn trạm vệ tinh, giữa các trạm vệ tinh không có dây. Có bao nhiêu cạnh?\par\medskip
+\subsection*{G04-P05 (Level 1)}
+\textbf{English.} Can a connected graph on three vertices have only one edge?\par
+\textbf{Tiếng Việt.} Một mạng phải liên thông và có ba đỉnh. Có thể chỉ có một cạnh không?\par\medskip
+\subsection*{G04-P06 (Level 2)}
+\textbf{English.} An undirected graph has eight edges. What is the degree sum?\par
+\textbf{Tiếng Việt.} Đồ thị vô hướng có tám cạnh. Tổng bậc bằng bao nhiêu?\par\medskip
+\subsection*{G04-P07 (Level 2)}
+\textbf{English.} Can a simple graph on five vertices have every vertex of degree three?\par
+\textbf{Tiếng Việt.} Đồ thị đơn năm đỉnh có thể có tất cả các đỉnh bậc 3 không?\par\medskip
+\subsection*{G04-P08 (Level 2)}
+\textbf{English.} How many edges does a tree on nine vertices have?\par
+\textbf{Tiếng Việt.} Một cây có chín đỉnh. Có bao nhiêu cạnh?\par\medskip
+\subsection*{G04-P09 (Level 2)}
+\textbf{English.} How many edges does the complete graph K6 have?\par
+\textbf{Tiếng Việt.} Đồ thị đầy đủ K6 có bao nhiêu cạnh?\par\medskip
+\subsection*{G04-P10 (Level 2)}
+\textbf{English.} How many edges does the complete bipartite graph K3,4 contain?\par
+\textbf{Tiếng Việt.} Đồ thị hai phía đầy đủ K3,4 có bao nhiêu cạnh?\par\medskip
+\subsection*{G04-P11 (Level 3)}
+\textbf{English.} Must a connected undirected graph with seven vertices and six edges be a tree?\par
+\textbf{Tiếng Việt.} Đồ thị vô hướng liên thông có bảy đỉnh và sáu cạnh. Nó có bắt buộc là cây không?\par\medskip
+\subsection*{G04-P12 (Level 3)}
+\textbf{English.} Can the seven-cycle C7 be 2-coloured so adjacent vertices always have different colours?\par
+\textbf{Tiếng Việt.} Chu trình bảy đỉnh C7 có thể tô hai màu sao cho hai đầu mọi cạnh khác màu không?\par\medskip
+\chapter{Complete solutions -- Lời giải cuối chương}
+\subsection*{G04-P01 (Level 1)}
+\textbf{Answer / Đáp án.} 3\par
+\textbf{English.} Edges are AB, BC and CD, giving three.\par
+\textbf{Tiếng Việt.} Có các cạnh AB,BC,CD: tổng ba cạnh.\par\medskip
+\subsection*{G04-P02 (Level 1)}
+\textbf{Answer / Đáp án.} 6\par
+\textbf{English.} Each vertex has degree two; the total is six.\par
+\textbf{Tiếng Việt.} Mỗi đỉnh có bậc 2, nên tổng 2+2+2=6.\par\medskip
+\subsection*{G04-P03 (Level 1)}
+\textbf{Answer / Đáp án.} 4\par
+\textbf{English.} The four sides are its only edges.\par
+\textbf{Tiếng Việt.} Bốn cạnh chu vi, không có cạnh bổ sung.\par\medskip
+\subsection*{G04-P04 (Level 1)}
+\textbf{Answer / Đáp án.} 4\par
+\textbf{English.} One hub-to-satellite edge per satellite.\par
+\textbf{Tiếng Việt.} Có một cạnh từ trung tâm tới mỗi trạm vệ tinh.\par\medskip
+\subsection*{G04-P05 (Level 1)}
+\textbf{Answer / Đáp án.} Không / No\par
+\textbf{English.} One edge joins only two vertices; the third is isolated, so the graph is disconnected.\par
+\textbf{Tiếng Việt.} Một cạnh chỉ nối được hai đỉnh, còn đỉnh thứ ba cô lập, nên mạng không liên thông.\par\medskip
+\subsection*{G04-P06 (Level 2)}
+\textbf{Answer / Đáp án.} 16\par
+\textbf{English.} By the handshaking lemma, 2×8=16.\par
+\textbf{Tiếng Việt.} Theo bổ đề bắt tay: 2×8=16.\par\medskip
+\subsection*{G04-P07 (Level 2)}
+\textbf{Answer / Đáp án.} Không / No\par
+\textbf{English.} The sum would be 5×3=15, an odd number, contradicting the handshaking lemma.\par
+\textbf{Tiếng Việt.} Tổng bậc 5×3=15 lẻ, trái với bổ đề bắt tay.\par\medskip
+\subsection*{G04-P08 (Level 2)}
+\textbf{Answer / Đáp án.} 8\par
+\textbf{English.} A tree on nine vertices has 9−1=8 edges.\par
+\textbf{Tiếng Việt.} Cây với n đỉnh có n−1 cạnh, nên 9−1=8.\par\medskip
+\subsection*{G04-P09 (Level 2)}
+\textbf{Answer / Đáp án.} 15\par
+\textbf{English.} Each pair creates one edge: C(6,2)=15.\par
+\textbf{Tiếng Việt.} Mỗi cặp trong sáu đỉnh cho một cạnh: C(6,2)=6×5/2=15.\par\medskip
+\subsection*{G04-P10 (Level 2)}
+\textbf{Answer / Đáp án.} 12\par
+\textbf{English.} Each of three left vertices joins each of four right vertices: 3×4=12.\par
+\textbf{Tiếng Việt.} Mỗi trong ba đỉnh phía thứ nhất kề cả bốn đỉnh phía thứ hai: 3×4=12.\par\medskip
+\subsection*{G04-P11 (Level 3)}
+\textbf{Answer / Đáp án.} Có / Yes\par
+\textbf{English.} A connected graph has a spanning tree with six edges. Since the graph itself has exactly six, it equals that tree and is acyclic.\par
+\textbf{Tiếng Việt.} Đồ thị liên thông có cây bao trùm gồm 7−1=6 cạnh. Vì toàn đồ thị chỉ có sáu cạnh, nó trùng cây bao trùm nên không có chu trình.\par\medskip
+\subsection*{G04-P12 (Level 3)}
+\textbf{Answer / Đáp án.} Không / No\par
+\textbf{English.} Alternating colours around an odd cycle forces the last and first adjacent vertices to share a colour, a contradiction.\par
+\textbf{Tiếng Việt.} Tô xen kẽ dọc chu trình độ dài lẻ buộc đỉnh cuối và đầu cùng màu dù kề nhau; mâu thuẫn.\par\medskip
+\chapter*{Provenance and editorial controls}
+New bilingual pedagogical adaptation based on the existing six-module Graph Theory manuscript (Chapter 4, compiled manuscript pages 27–33). The 12 coded G04 exercises are newly authored; no original Gorbachev problem statements are reproduced.\par\medskip
+Mathematical verification is internal only; no psychometric level calibration or independent expert review is claimed. This original teaching adaptation does not reproduce source problem statements verbatim.
+\end{document}
