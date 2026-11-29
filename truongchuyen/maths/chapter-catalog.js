@@ -1,4 +1,4 @@
-/* Source-grounded Maths catalogue with independent proof-QA state and assessment links. */
+/* Mathematics chapter catalogue and editorial review status. */
 window.VTALENT_CHAPTERS={
   "updated": "2026-11-29",
   "amcPages": 475,
@@ -499,10 +499,14 @@ window.VTALENT_CHAPTERS={
         ]
       ],
       "onlineUrl": "./foundations-reader.html?id=A01-C02",
-      "editorialNote": "Source-grounded bilingual author-manuscript conversion: 3 lessons, 3 worked examples, original G09–G16 practice, 8 complete solutions and a new secant/tangent SVG. Hosted A4 student PDF published through the verified HTML-to-PDF build; source .tex not exposed.",
+      "editorialNote": "Source-grounded bilingual author-manuscript conversion: 3 lessons, 3 worked examples, original G09–G16 practice, 8 complete solutions and a new secant/tangent SVG. Hosted A4 student PDF published through the verified HTML-to-PDF build; source .tex not exposed. Four detailed proof-first bilingual theory units added to section 2.1 with source G09/G10 alignment, explicit cyclic-order/convexity boundary conditions. 20 new answer keys checked separately. Rights: only author source and original examples reproduced.",
       "pdfUrl": "./books/VTalent_Maths_Online_A01-C02.pdf",
       "pdfUrlVie": "./books/VTalent_Maths_Online_A01-C02_VIE.pdf",
-      "pdfUrlEn": "./books/VTalent_Maths_Online_A01-C02_EN.pdf"
+      "pdfUrlEn": "./books/VTalent_Maths_Online_A01-C02_EN.pdf",
+      "assessmentParts": [
+        "A01-C02-S1"
+      ],
+      "assessmentNote": "Section 2.1: twenty newly authored VI/EN formative items on arc/inscribed angles, cyclic quadrilaterals, Ptolemy and special cyclic trapezoid, with full item explanations, proof transfer and 10-point rubric. 2.2–2.3 tests not yet developed. Independent numeric checks in CI, no calibrated difficulty."
     },
     {
       "id": "A01-C03",
