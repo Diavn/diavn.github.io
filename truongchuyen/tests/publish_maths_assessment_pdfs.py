@@ -1,4 +1,4 @@
-"""Publish six separate bilingual assessment PDFs for three A01-C05 lessons.
+"""Publish sixteen bilingual assessment PDFs for eight A01-C05/C06 lessons.
 
 Each assessment PDF contains exactly 20 original questions and an end-of-test
 explanation key. Student website does not offer a Print/Save PDF control.
@@ -15,7 +15,8 @@ from playwright.sync_api import sync_playwright
 ROOT=pathlib.Path(__file__).resolve().parents[2]
 BOOKS=ROOT/"truongchuyen"/"maths"/"books"
 PORT=18749
-PARTS=("A01-C05-S1","A01-C05-S2","A01-C05-S3")
+PARTS=("A01-C05-S1","A01-C05-S2","A01-C05-S3",
+       "A01-C06-S1","A01-C06-S2","A01-C06-S3","A01-C06-S4","A01-C06-S5")
 LANGS=(("vi","VIE"),("en","EN"))
 
 def render(browser,part,lang,suffix):
@@ -30,8 +31,9 @@ def render(browser,part,lang,suffix):
         if page.locator("#mQuizQuestions fieldset").count()!=20:
             raise RuntimeError(f"{part}/{suffix}: expected 20 questions")
         page.evaluate("""(language) => {
-          const p = window.VTALENT_MATH_ASSESSMENTS.chapters["A01-C05"].parts
-            .find(x => x.id === new URLSearchParams(location.search).get('part'));
+          const id = new URLSearchParams(location.search).get("part");
+          const code = id.slice(0,7);
+          const p = window.VTALENT_MATH_ASSESSMENTS.chapters[code]?.parts.find(x => x.id === id);
           if (!p || p.questions.length!==20) throw new Error('Missing authored 20-question set');
           const target = document.createElement('section');
           target.id = "mPDFSolutionKey";
@@ -40,8 +42,8 @@ def render(browser,part,lang,suffix):
           target.appendChild(title);
           p.questions.forEach((q,i)=>{
             const shift=(i*7+3)%4;
-            const letter="ABCD"[(4-shift)%4];
-            const answer=language==='vi'?q.options[q.answer]:q.optionsEn[q.answer];
+            const letter="ABCD"[(q.answer-shift+4)%4];
+            const answer=language==='vi'?q.options[q.answer]:(q.optionsEn||q.options)[q.answer];
             const exp=language==='vi'?q.explanationVi:q.explanationEn;
             const box=document.createElement('div');
             box.className='m-pdf-solution';
@@ -51,6 +53,16 @@ def render(browser,part,lang,suffix):
             detail.textContent=exp;
             box.append(strong,detail);target.appendChild(box);
           });
+          if (p.writtenTaskVi) {
+            const prompt=document.createElement("div");
+            prompt.className="m-pdf-transfer";
+            const t=document.createElement("h3");
+            t.textContent=language==="vi"?"Bài vận dụng tự luận (không chấm tự động)":"Written transfer challenge (not machine graded)";
+            const question=document.createElement("p");
+            question.textContent=language==="vi"?p.writtenTaskVi:p.writtenTaskEn;
+            prompt.append(t,question);
+            target.appendChild(prompt);
+          }
           document.querySelector('#mQuizForm').insertAdjacentElement('afterend',target);
         }""",lang)
         if errors:raise RuntimeError(f"{part}/{suffix}: JS errors {errors[:3]}")
@@ -76,6 +88,7 @@ def render(browser,part,lang,suffix):
           .mPDFSolutionKey h2,#mPDFSolutionKey h2{font-size:21px;page-break-before:always;color:#285f56}
           .m-pdf-solution{break-inside:avoid;padding:9px 0;border-bottom:1px solid #ddd;font-size:12px}
           .m-pdf-solution p{margin:6px 0;line-height:1.55}
+          .m-pdf-transfer{margin-top:20px;page-break-before:always;font-size:12px}
           .shell{max-width:100%!important}
           }
         """)
