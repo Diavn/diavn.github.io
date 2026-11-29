@@ -1,7 +1,7 @@
-/* Verified 4-option VI/EN formative assessments and independent written transfer prompts. */
+/* Original lesson-based bilingual assessment banks with explicit verification limits. */
 window.VTALENT_MATH_ASSESSMENTS={
-  "version": "A01-C05/C06-2026-11-29",
-  "notes": "A01-C05 3x20, A01-C06 5x20 original bilingual formative items; not IRT calibrated or official contest questions.",
+  "version": "A01-C01/C05/C06 2026-11-29",
+  "notes": "New C01-S1 formative set: 20 authored bilingual items (6 easy, 8 intermediate, 6 advanced) with explanations and written proof transfer task. Not IRT-calibrated; source G01–G24 independently checked in CI.",
   "chapters": {
     "A01-C05": {
       "titleEn": "Integrated Olympiad Challenges",
@@ -3258,6 +3258,458 @@ window.VTALENT_MATH_ASSESSMENTS={
               "criterionVi": "Kiểm chứng độc lập và bất định",
               "criterionEn": "Independent validation and uncertainty",
               "max": 4
+            }
+          ]
+        }
+      ]
+    },
+    "A01-C01": {
+      "titleVi": "Hình học tam giác nâng cao",
+      "titleEn": "Advanced Triangle Geometry",
+      "parts": [
+        {
+          "id": "A01-C01-S1",
+          "titleVi": "1.1 Hệ thức lượng và diện tích tam giác",
+          "titleEn": "1.1 Triangle metric relations and area",
+          "questions": [
+            {
+              "vi": "Tam giác có ba cạnh 13, 14, 15. Diện tích bằng bao nhiêu?",
+              "en": "A triangle has sides 13,14,15. What is its area?",
+              "options": [
+                "84",
+                "42",
+                "90",
+                "126"
+              ],
+              "optionsEn": [
+                "84",
+                "42",
+                "90",
+                "126"
+              ],
+              "answer": 0,
+              "explanationVi": "Nửa chu vi s=21; dùng Heron: K=√(21·8·7·6)=84.",
+              "explanationEn": "s=21; K=√[21·(21−13)·(21−14)·(21−15)]=√(21·8·7·6)=84.",
+              "skill": "Heron",
+              "tier": "easy"
+            },
+            {
+              "vi": "Tam giác 13–14–15 có bán kính nội tiếp bằng bao nhiêu?",
+              "en": "For a 13–14–15 triangle, what is its inradius?",
+              "options": [
+                "4",
+                "21",
+                "8",
+                "3"
+              ],
+              "optionsEn": [
+                "4",
+                "21",
+                "8",
+                "3"
+              ],
+              "answer": 0,
+              "explanationVi": "Vì K=84 và s=21, r=K/s=4.",
+              "explanationEn": "Since K=84 and s=21, r=K/s=4.",
+              "skill": "Area–inradius identity",
+              "tier": "easy"
+            },
+            {
+              "vi": "Tam giác 13–14–15 có bán kính ngoại tiếp bằng bao nhiêu?",
+              "en": "For a 13–14–15 triangle, what is its circumradius?",
+              "options": [
+                "65/8",
+                "65/4",
+                "4",
+                "13/2"
+              ],
+              "optionsEn": [
+                "65/8",
+                "65/4",
+                "4",
+                "13/2"
+              ],
+              "answer": 0,
+              "explanationVi": "R=abc/(4K)=13·14·15/(4·84)=65/8.",
+              "explanationEn": "R=abc/(4K)=(13·14·15)/(4·84)=65/8.",
+              "skill": "Area–circumradius identity",
+              "tier": "easy"
+            },
+            {
+              "vi": "Trong tam giác ABC, AB=13, AC=15, BC=14. Tính cos A.",
+              "en": "In triangle ABC, AB=13, AC=15, BC=14. Find cos A.",
+              "options": [
+                "33/65",
+                "56/65",
+                "33/56",
+                "56/33"
+              ],
+              "optionsEn": [
+                "33/65",
+                "56/65",
+                "33/56",
+                "56/33"
+              ],
+              "answer": 0,
+              "explanationVi": "Định lý cosin: cos A=(13²+15²−14²)/(2·13·15)=198/390=33/65.",
+              "explanationEn": "Cosine law: cos A=(13²+15²−14²)/(2·13·15)=198/390=33/65.",
+              "skill": "Law of cosines",
+              "tier": "easy"
+            },
+            {
+              "vi": "Với tam giác 13–14–15, A đối diện cạnh 14. Tính sin A.",
+              "en": "In the same 13–14–15 triangle, find sin A, with A opposite side 14.",
+              "options": [
+                "56/65",
+                "33/65",
+                "33/56",
+                "56/33"
+              ],
+              "optionsEn": [
+                "56/65",
+                "33/65",
+                "33/56",
+                "56/33"
+              ],
+              "answer": 0,
+              "explanationVi": "K=(1/2)·13·15·sin A=84, suy ra sin A=168/195=56/65.",
+              "explanationEn": "K=(1/2)·13·15·sin A=84, so sin A=168/195=56/65.",
+              "skill": "Area from included angle",
+              "tier": "easy"
+            },
+            {
+              "vi": "Trong tam giác ABC, A=30°, B=45°, BC=6. Tính CA.",
+              "en": "In triangle ABC, A=30°, B=45°, and BC=6. Find CA.",
+              "options": [
+                "6√2",
+                "3√2",
+                "12√2",
+                "6"
+              ],
+              "optionsEn": [
+                "6√2",
+                "3√2",
+                "12√2",
+                "6"
+              ],
+              "answer": 0,
+              "explanationVi": "Theo định lý sin, CA=6·sin45°/sin30°=6√2.",
+              "explanationEn": "The sine rule gives CA=BC·sin B/sin A=6(√2/2)/(1/2)=6√2.",
+              "skill": "Law of sines",
+              "tier": "easy"
+            },
+            {
+              "vi": "Tam giác vuông có ba cạnh 5–12–13 có bán kính ngoại tiếp bằng bao nhiêu?",
+              "en": "A 5–12–13 right triangle has circumradius equal to what?",
+              "options": [
+                "13/2",
+                "13",
+                "5/2",
+                "6"
+              ],
+              "optionsEn": [
+                "13/2",
+                "13",
+                "5/2",
+                "6"
+              ],
+              "answer": 0,
+              "explanationVi": "Cạnh huyền là đường kính đường tròn ngoại tiếp nên R=13/2.",
+              "explanationEn": "The hypotenuse is a diameter of the circumcircle, so R=13/2.",
+              "skill": "Right-triangle circumcircle",
+              "tier": "intermediate"
+            },
+            {
+              "vi": "Tam giác cân có các cạnh 10,10,12. Tính diện tích.",
+              "en": "An isosceles triangle has side lengths 10,10,12. Find its area.",
+              "options": [
+                "48",
+                "60",
+                "80",
+                "40"
+              ],
+              "optionsEn": [
+                "48",
+                "60",
+                "80",
+                "40"
+              ],
+              "answer": 0,
+              "explanationVi": "Đường cao xuống đáy 12 chia đáy thành hai đoạn 6; h=√(100−36)=8 và K=12·8/2=48.",
+              "explanationEn": "The altitude to the side 12 bisects it into 6 and 6; h=√(10²−6²)=8, so K=12·8/2=48.",
+              "skill": "Isosceles altitude",
+              "tier": "intermediate"
+            },
+            {
+              "vi": "Tính bán kính nội tiếp tam giác 10–10–12.",
+              "en": "For the 10–10–12 triangle, find its inradius.",
+              "options": [
+                "3",
+                "4",
+                "5",
+                "25/4"
+              ],
+              "optionsEn": [
+                "3",
+                "4",
+                "5",
+                "25/4"
+              ],
+              "answer": 0,
+              "explanationVi": "K=48, s=(10+10+12)/2=16, do đó r=3.",
+              "explanationEn": "With area K=48 and semiperimeter s=16, r=K/s=3.",
+              "skill": "Inradius via Heron",
+              "tier": "intermediate"
+            },
+            {
+              "vi": "Tính bán kính ngoại tiếp tam giác 10–10–12.",
+              "en": "For the 10–10–12 triangle, find its circumradius.",
+              "options": [
+                "25/4",
+                "25/2",
+                "3",
+                "5"
+              ],
+              "optionsEn": [
+                "25/4",
+                "25/2",
+                "3",
+                "5"
+              ],
+              "answer": 0,
+              "explanationVi": "R=10·10·12/(4·48)=25/4.",
+              "explanationEn": "R=abc/(4K)=10·10·12/(4·48)=25/4.",
+              "skill": "Circumradius via area",
+              "tier": "intermediate"
+            },
+            {
+              "vi": "Hai cạnh b=8,c=12 của một tam giác cố định. Diện tích lớn nhất khi góc xen giữa thay đổi là bao nhiêu?",
+              "en": "Two sides of a triangle have lengths b=8,c=12. What is the maximum possible area as the included angle varies?",
+              "options": [
+                "48",
+                "96",
+                "24",
+                "60"
+              ],
+              "optionsEn": [
+                "48",
+                "96",
+                "24",
+                "60"
+              ],
+              "answer": 0,
+              "explanationVi": "K=(1/2)bc sin A≤48; dấu bằng tại A=90°.",
+              "explanationEn": "K=(1/2)bc sin A≤(1/2)·8·12=48; equality requires A=90°.",
+              "skill": "Maximum area and equality",
+              "tier": "intermediate"
+            },
+            {
+              "vi": "Phát biểu nào đúng về ba độ dài dự định làm cạnh tam giác 4,7,12?",
+              "en": "Which statement is correct for purported triangle side lengths 4,7,12?",
+              "options": [
+                "Không tồn tại tam giác",
+                "Tồn tại tam giác nhọn",
+                "Tồn tại tam giác vuông",
+                "Tồn tại tam giác tù"
+              ],
+              "optionsEn": [
+                "No triangle exists",
+                "A valid acute triangle exists",
+                "A valid right triangle exists",
+                "A valid obtuse triangle exists"
+              ],
+              "answer": 0,
+              "explanationVi": "Bất đẳng thức tam giác không thỏa: 4+7=11<12. Không áp dụng Heron cho bộ cạnh không tồn tại.",
+              "explanationEn": "Triangle inequality fails because 4+7=11<12. Do not apply Heron's formula to impossible side lengths.",
+              "skill": "Triangle feasibility",
+              "tier": "intermediate"
+            },
+            {
+              "vi": "Tam giác có ba cạnh 9,10,17. Tính diện tích.",
+              "en": "A triangle has side lengths 9,10,17. Find its area.",
+              "options": [
+                "36",
+                "72",
+                "18",
+                "30"
+              ],
+              "optionsEn": [
+                "36",
+                "72",
+                "18",
+                "30"
+              ],
+              "answer": 0,
+              "explanationVi": "Nửa chu vi s=18; Heron: K=√(18·9·8·1)=36.",
+              "explanationEn": "s=18 and K=√(18·9·8·1)=√1296=36.",
+              "skill": "Heron nonstandard configuration",
+              "tier": "intermediate"
+            },
+            {
+              "vi": "Tam giác vuông 3–4–5 có bán kính ngoại tiếp bằng bao nhiêu?",
+              "en": "A 3–4–5 right triangle has circumradius equal to what?",
+              "options": [
+                "5/2",
+                "5",
+                "1",
+                "2"
+              ],
+              "optionsEn": [
+                "5/2",
+                "5",
+                "1",
+                "2"
+              ],
+              "answer": 0,
+              "explanationVi": "Tam giác vuông có bán kính ngoại tiếp bằng nửa cạnh huyền, R=5/2.",
+              "explanationEn": "For a right triangle the circumradius is half the hypotenuse, R=5/2.",
+              "skill": "Circumcircle reasoning",
+              "tier": "intermediate"
+            },
+            {
+              "vi": "Cho AB=13, AC=15 và [ABC]=84. Tính sin A mà không cần tìm BC trước.",
+              "en": "Given AB=13, AC=15, and [ABC]=84, find sin A without first finding BC.",
+              "options": [
+                "56/65",
+                "33/65",
+                "65/56",
+                "65/33"
+              ],
+              "optionsEn": [
+                "56/65",
+                "33/65",
+                "65/56",
+                "65/33"
+              ],
+              "answer": 0,
+              "explanationVi": "Từ K=(1/2)AB·AC·sin A, suy ra sin A=168/(13·15)=56/65.",
+              "explanationEn": "From K=(1/2)AB·AC·sin A, sin A=2K/(13·15)=168/195=56/65.",
+              "skill": "Choose a direct representation",
+              "tier": "advanced"
+            },
+            {
+              "vi": "Hai cạnh b,c cố định và góc xen giữa A=150°. Diện tích tam giác là bao nhiêu?",
+              "en": "Two fixed sides are b and c, and their included angle is A=150°. What is the triangle area?",
+              "options": [
+                "bc/4",
+                "bc/2",
+                "bc",
+                "bc/8"
+              ],
+              "optionsEn": [
+                "bc/4",
+                "bc/2",
+                "bc",
+                "bc/8"
+              ],
+              "answer": 0,
+              "explanationVi": "K=(1/2)bc sin150°=(1/2)bc·(1/2)=bc/4.",
+              "explanationEn": "K=(1/2)bc sin150°=(1/2)bc·(1/2)=bc/4.",
+              "skill": "Oblique area",
+              "tier": "advanced"
+            },
+            {
+              "vi": "Tam giác cân 13,13,10 có trung tuyến đến cạnh 10 dài bao nhiêu?",
+              "en": "In an isosceles triangle with sides 13,13,10, what is the median to the side of length 10?",
+              "options": [
+                "12",
+                "10",
+                "13",
+                "5"
+              ],
+              "optionsEn": [
+                "12",
+                "10",
+                "13",
+                "5"
+              ],
+              "answer": 0,
+              "explanationVi": "Trung tuyến ứng với đáy cũng là đường cao; m=√(13²−5²)=12.",
+              "explanationEn": "The median is perpendicular to the base: m=√(13²−5²)=12.",
+              "skill": "Median / Stewart",
+              "tier": "advanced"
+            },
+            {
+              "vi": "Nếu nhân tất cả cạnh của một tam giác lên 3 lần, diện tích tăng theo hệ số nào?",
+              "en": "If all sides of a triangle are multiplied by 3, its area is multiplied by what factor?",
+              "options": [
+                "9",
+                "3",
+                "6",
+                "27"
+              ],
+              "optionsEn": [
+                "9",
+                "3",
+                "6",
+                "27"
+              ],
+              "answer": 0,
+              "explanationVi": "Phép đồng dạng tỉ số độ dài 3 làm diện tích nhân 3²=9.",
+              "explanationEn": "A similarity with length factor 3 multiplies area by 3²=9.",
+              "skill": "Dimensional scaling",
+              "tier": "advanced"
+            },
+            {
+              "vi": "Tam giác có các cạnh 6,7,11. Tính cosin góc đối diện cạnh 11.",
+              "en": "In a triangle with sides 6,7,11, find the cosine of the angle opposite side 11.",
+              "options": [
+                "−3/7",
+                "−1/7",
+                "3/7",
+                "−3/14"
+              ],
+              "optionsEn": [
+                "−3/7",
+                "−1/7",
+                "3/7",
+                "−3/14"
+              ],
+              "answer": 0,
+              "explanationVi": "Theo định lý cosin, (6²+7²−11²)/(2·6·7)=−36/84=−3/7. Cosin âm vì góc tù.",
+              "explanationEn": "Cosine law: (6²+7²−11²)/(2·6·7)=(85−121)/84=−36/84=−3/7. The negative sign confirms an obtuse angle.",
+              "skill": "Oblique triangle and angle classification",
+              "tier": "advanced"
+            },
+            {
+              "vi": "Tam giác diện tích 84 có một cạnh dài 14. Tính đường cao tương ứng với cạnh đó.",
+              "en": "A triangle has area 84 and a side of length 14. Find the altitude to that side.",
+              "options": [
+                "12",
+                "6",
+                "7",
+                "14"
+              ],
+              "optionsEn": [
+                "12",
+                "6",
+                "7",
+                "14"
+              ],
+              "answer": 0,
+              "explanationVi": "K=(1/2)·14·h=84, do đó h=12.",
+              "explanationEn": "K=(1/2)·14·h=84, so h=12.",
+              "skill": "Area and altitude",
+              "tier": "advanced"
+            }
+          ],
+          "writtenTaskEn": "Derive R=abc/(4K) using the law of sines and the triangle area formula. For a 13–14–15 triangle, independently calculate K and R; compare the efficiency and assumptions of using Heron's formula and trigonometric information.",
+          "writtenTaskVi": "Chứng minh R=abc/(4K) từ định lý sin và công thức diện tích tam giác. Với tam giác 13–14–15, tính độc lập K và R; so sánh hiệu quả, điều kiện sử dụng của công thức Heron và các hệ thức lượng.",
+          "rubric": [
+            {
+              "criterionEn": "Correct theorem selection and assumptions",
+              "criterionVi": "Chọn định lý và nêu giả thiết đúng",
+              "max": 3
+            },
+            {
+              "criterionEn": "Complete proof and accurate arithmetic",
+              "criterionVi": "Chứng minh đầy đủ và tính toán chính xác",
+              "max": 4
+            },
+            {
+              "criterionEn": "Comparison, checking and transfer",
+              "criterionVi": "So sánh, kiểm chứng và chuyển giao",
+              "max": 3
             }
           ]
         }
