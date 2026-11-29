@@ -21,6 +21,7 @@ PAGES = {
     "g06": "truongchuyen/maths/foundations-reader.html?id=G06",
     "triangle": "truongchuyen/maths/foundations-reader.html?id=A01-C01",
     "circle": "truongchuyen/maths/foundations-reader.html?id=A01-C02",
+    "similarity": "truongchuyen/maths/foundations-reader.html?id=A01-C03",
     "invariants": "truongchuyen/maths/invariants.html",
     "physics-v04": "truongchuyen/physics/physics-volume04-v63.html",
 }
@@ -45,10 +46,10 @@ def run_case(browser, label: str, target: str, device: str, viewport: tuple[int,
     url = f"http://127.0.0.1:{PORT}/{target}"
     try:
         page.goto(url, wait_until="domcontentloaded", timeout=45000)
-        if label in {"g05", "g06", "triangle", "circle"}:
+        if label in {"g05", "g06", "triangle", "circle", "similarity"}:
             page.locator("#mReaderTools").wait_for(timeout=30000)
             page.locator("#practice .exercise").first.wait_for(timeout=15000)
-            expected = 8 if label in {"triangle", "circle"} else 12
+            expected = 8 if label in {"triangle", "circle", "similarity"} else 12
             check(page.locator("#practice .exercise").count() == expected,
                   f"{label}: expected {expected} source-grounded practice items")
             check(page.locator("#solutions .solution").count() == expected,
@@ -57,6 +58,12 @@ def run_case(browser, label: str, target: str, device: str, viewport: tuple[int,
                   f"{label}: expected original explanatory vector diagram")
             check(page.locator('a[href$=".tex"]').count() == 0,
                   f"{label}: public LaTeX link remains")
+            check(page.locator('a[href$="_VIE.pdf"]').count() == 1,
+                  f"{label}: missing separate VIE PDF link")
+            check(page.locator('a[href$="_EN.pdf"]').count() == 1,
+                  f"{label}: missing separate EN PDF link")
+            check(page.locator('#printBook').count() == 0 and page.locator('#print').count() == 0,
+                  f"{label}: legacy Print / Save PDF control remains")
             check(horizontal_overflow(page) <= 4, f"{label}/{device}: overflow at normal text size")
             page.screenshot(path=str(OUT / f"{label}-{device}-top.png"))
             page.locator("#mReaderSize").select_option("xl")
@@ -94,6 +101,13 @@ def run_case(browser, label: str, target: str, device: str, viewport: tuple[int,
             page.locator("#mReaderTools").wait_for(timeout=30000)
             check(page.locator(".problem").count() >= 24,
                   "invariants: exercise corpus unexpectedly missing")
+            check(page.locator("#solutionList .solution").count() == 24,
+                  "invariants: full solutions must be gathered at chapter end")
+            check(page.locator('a[href$="_VIE.pdf"]').count() == 1 and
+                  page.locator('a[href$="_EN.pdf"]').count() == 1,
+                  "invariants: missing VIE/EN PDF pair")
+            check(page.locator('#print').count() == 0,
+                  "invariants: obsolete Print / Save PDF button remains")
             page.locator("#mReaderFocus").click()
             check(page.locator(".layout aside").evaluate("(e) => getComputedStyle(e).display") == "none",
                   "invariants: focus did not hide sidebar")
