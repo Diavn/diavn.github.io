@@ -23,6 +23,11 @@ PAGES = {
     "circle": "truongchuyen/maths/foundations-reader.html?id=A01-C02",
     "similarity": "truongchuyen/maths/foundations-reader.html?id=A01-C03",
     "analytic": "truongchuyen/maths/foundations-reader.html?id=A01-C04",
+    "integrated": "truongchuyen/maths/foundations-reader.html?id=A01-C05",
+    "assess-1": "truongchuyen/maths/assessments.html?part=A01-C05-S1",
+    "assess-2": "truongchuyen/maths/assessments.html?part=A01-C05-S2",
+    "assess-3": "truongchuyen/maths/assessments.html?part=A01-C05-S3",
+    "competitions": "truongchuyen/maths/competitions.html",
     "invariants": "truongchuyen/maths/invariants.html",
     "physics-v04": "truongchuyen/physics/physics-volume04-v63.html",
 }
@@ -47,10 +52,10 @@ def run_case(browser, label: str, target: str, device: str, viewport: tuple[int,
     url = f"http://127.0.0.1:{PORT}/{target}"
     try:
         page.goto(url, wait_until="domcontentloaded", timeout=45000)
-        if label in {"g05", "g06", "triangle", "circle", "similarity", "analytic"}:
+        if label in {"g05", "g06", "triangle", "circle", "similarity", "analytic", "integrated"}:
             page.locator("#mReaderTools").wait_for(timeout=30000)
             page.locator("#practice .exercise").first.wait_for(timeout=15000)
-            expected = 8 if label in {"triangle", "circle", "similarity", "analytic"} else 12
+            expected = 8 if label in {"triangle", "circle", "similarity", "analytic", "integrated"} else 12
             check(page.locator("#practice .exercise").count() == expected,
                   f"{label}: expected {expected} source-grounded practice items")
             check(page.locator("#solutions .solution").count() == expected,
@@ -98,6 +103,37 @@ def run_case(browser, label: str, target: str, device: str, viewport: tuple[int,
             check(page.locator("#mReaderPaper").input_value() == "soft", f"{label}: reset paper failed")
             check(page.locator("#mReaderFocus").get_attribute("aria-pressed") == "false",
                   f"{label}: reset focus failed")
+        elif label.startswith("assess-"):
+            page.locator("#mQuizQuestions fieldset").last.wait_for(timeout=18000)
+            check(page.locator("#mQuizQuestions fieldset").count()==20,
+                  f"{label}: expected 20 separate assessment questions")
+            check(page.locator("#mQuizForm input[type=radio]").count()==80,
+                  f"{label}: four options per assessment item required")
+            check(horizontal_overflow(page)<=4, f"{label}/{device}: horizontal overflow")
+            page.screenshot(path=str(OUT / f"{label}-{device}-questions.png"))
+            page.evaluate("""() => document.querySelectorAll('#mQuizForm input[value="0"]')
+                .forEach(input => input.checked=true)""")
+            page.locator("#mQuizSubmit").click()
+            check("100/100" in page.locator("#mQuizFeedback").inner_text(),
+                  f"{label}: full-score grading failed")
+            check(page.locator(".m-item-feedback.correct").count()==20,
+                  f"{label}: missing complete explanations")
+            page.locator("#en").click()
+            check(page.locator("html").get_attribute("lang")=="en",
+                  f"{label}: failed to switch to English")
+            check(page.locator("#mQuizQuestions fieldset").count()==20,
+                  f"{label}: English selection lost assessment items")
+            page.screenshot(path=str(OUT / f"{label}-{device}-en.png"))
+        elif label == "competitions":
+            page.locator(".m-competition-card").last.wait_for(timeout=18000)
+            check(page.locator(".m-competition-card").count()==10, "expected 10 indexed competitions")
+            page.locator("#compLevel").select_option("3")
+            check(page.locator(".m-competition-card").count()<10, "level filter is not operational")
+            page.locator("#compLevel").select_option("all")
+            page.locator("#compSearch").fill("IMO")
+            check(page.locator(".m-competition-card").count()>=1, "search failed")
+            page.screenshot(path=str(OUT / f"{label}-{device}.png"))
+            check(horizontal_overflow(page)<=4, f"competitions/{device}: overflow")
         elif label == "invariants":
             page.locator("#mReaderTools").wait_for(timeout=30000)
             check(page.locator(".problem").count() >= 24,
