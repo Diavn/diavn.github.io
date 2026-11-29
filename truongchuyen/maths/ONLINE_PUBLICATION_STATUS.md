@@ -4,7 +4,7 @@
 ## Inventory
 - 104 unique **chapter entries** in `chapter-catalog.js`, sourced from indexed PDF extracts.
 - The full archive of 104 source manuscript PDF extracts is **not yet hosted individually** in this repository.
-- 8 entries currently have substantive online teaching texts; 96 entries remain reading maps only.
+- 9 entries currently have substantive online teaching texts; 95 entries remain reading maps only.
 - Level tags are editorial recommendations, not calibrated student ability estimates.
 
 ## Published online reading
@@ -21,6 +21,8 @@
 All new G01–G04 exercises, teaching explanations and examples are independently authored adaptations informed by the conceptual structure of the existing six-module manuscript. They are **not identical reproductions** of the source Gorbachev problems. The source volume is N. V. Gorbachev's *Tuyển tập các bài toán Olympic*, Vietnamese translation by Nguyễn Hữu Điển. Rights review would be necessary before distributing verbatim source text.
 
 | A01-C01 | **Source-grounded AMC 12 Preparation (Volume I, Chapter 1)** Advanced Triangle Geometry; 3 lessons, 3 worked examples, 8 original manuscript problems, all eight complete end solutions and an SVG geometry figure | `foundations-reader.html?id=A01-C01` | Browser Print / Save PDF; no hosted chapter-specific PDF yet |
+
+| A01-C02 | **Source-grounded AMC 12 Preparation (Volume I, Chapter 2)** Circle Geometry & Power of a Point; 3 lessons, 3 worked examples, 8 original manuscript problems G09–G16, complete paired bilingual solutions, and secant/tangent SVG | `foundations-reader.html?id=A01-C02` | Browser Print / Save PDF; no hosted chapter-specific PDF yet |
 
 ## Compiled PDF reference
 - `books/VTalent_Maths_Four_Level_Syllabus.pdf` — four-level syllabus; the 16 books and 64 planned chapter headings are **planned**, not completed publications.
@@ -46,4 +48,4 @@ Theory: cool blue-grey #EAF0F3; problems: warm parchment #F7F0DF; complete solut
 - Mathematics online readers now support Focus Reading (side navigation hidden), A/A+/A++ text sizing, Soft/Warm paper backgrounds and Reset; keyboard Escape exits focus. Controls follow VI/EN and remember preferences locally if storage is available.
 - The Physics reader has compact responsive volume headings and hides duplicated legacy language buttons while preserving its top language controls.
 - Browser smoke tests are in `truongchuyen/tests/reading_smoke.py` and `.github/workflows/reading-qa.yml`; results and screenshots are emitted as GitHub Actions artifacts. A successful workflow must be inspected before treating all browser QA checks as passed.
-- A01-C01 was converted from a verifiable source manuscript PDF in the Library (Advanced Triangle Geometry, 3 content pages and Appendix A solutions). It is an author-created book, **not** the official AMC 12 past paper. Peer-review and learner-level calibration remain outstanding.
+- A01-C01 and A01-C02 were converted from the author's verifiable Volume I source manuscript PDF chapters and Appendix A (original book problems G01–G16). The adapted online display keeps cross-reference codes to the manuscript. It is an author-created book, **not** the official AMC 12 past paper. Peer-review and learner-level calibration remain outstanding.
