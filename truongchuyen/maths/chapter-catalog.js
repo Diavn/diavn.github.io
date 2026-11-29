@@ -376,10 +376,10 @@ window.VTALENT_CHAPTERS={
       "volumeEnd": 29,
       "status": "source-verified",
       "parts": [
-        "Conceptual foundations",
-        "Theorems and proof checks",
-        "Worked examples",
-        "Graded practice",
+        "Metric relations beyond the Pythagorean theorem",
+        "Angle bisectors and cevian lengths",
+        "Concurrency and collinearity",
+        "Graded practice and transfer",
         "Complete solutions (volume appendix)"
       ],
       "solutionsFrom": 23,
@@ -426,10 +426,10 @@ window.VTALENT_CHAPTERS={
       "volumeEnd": 29,
       "status": "source-verified",
       "parts": [
-        "Conceptual foundations",
-        "Theorems and proof checks",
-        "Worked examples",
-        "Graded practice",
+        "Inscribed angles, cyclic quadrilaterals and arcs",
+        "Power of a point",
+        "Tangency, chords and circular segments",
+        "Graded practice and transfer",
         "Complete solutions (volume appendix)"
       ],
       "solutionsFrom": 23,
@@ -476,10 +476,10 @@ window.VTALENT_CHAPTERS={
       "volumeEnd": 29,
       "status": "source-verified",
       "parts": [
-        "Conceptual foundations",
-        "Theorems and proof checks",
-        "Worked examples",
-        "Graded practice",
+        "Similarity and the geometry of scale",
+        "Homothety and rotation",
+        "Triangles, midpoints and rotated configurations",
+        "Graded practice and transfer",
         "Complete solutions (volume appendix)"
       ],
       "solutionsFrom": 23,
@@ -526,10 +526,10 @@ window.VTALENT_CHAPTERS={
       "volumeEnd": 29,
       "status": "source-verified",
       "parts": [
-        "Conceptual foundations",
-        "Theorems and proof checks",
-        "Worked examples",
-        "Graded practice",
+        "Coordinate choices and equations",
+        "Vectors and metric constraints",
+        "Shortest paths and optimization without calculus",
+        "Graded practice and transfer",
         "Complete solutions (volume appendix)"
       ],
       "solutionsFrom": 23,
@@ -576,20 +576,15 @@ window.VTALENT_CHAPTERS={
       "volumeEnd": 29,
       "status": "source-verified",
       "parts": [
-        "Conceptual foundations",
-        "Theorems and proof checks",
-        "Worked examples",
-        "Graded practice",
+        "A systematic plan for difficult problems",
+        "Eight integrated challenge problems",
+        "Graded practice and transfer",
         "Complete solutions (volume appendix)"
       ],
       "solutionsFrom": 23,
       "solutionsTo": 29,
       "pageReference": "rechecked against compiled PDF headings",
       "partLevels": [
-        [
-          3,
-          4
-        ],
         [
           3,
           4
@@ -626,16 +621,21 @@ window.VTALENT_CHAPTERS={
       "volumeEnd": 29,
       "status": "source-verified",
       "parts": [
-        "Conceptual foundations",
-        "Theorems and proof checks",
-        "Worked examples",
-        "Graded practice",
+        "Surveying and triangulation",
+        "Robotics and rigid-body motion",
+        "Optics, cameras and field of view",
+        "Structural geometry and material length",
+        "Graded practice and transfer",
         "Complete solutions (volume appendix)"
       ],
       "solutionsFrom": 23,
       "solutionsTo": 29,
       "pageReference": "rechecked against compiled PDF headings",
       "partLevels": [
+        [
+          3,
+          4
+        ],
         [
           3,
           4
@@ -676,20 +676,15 @@ window.VTALENT_CHAPTERS={
       "volumeEnd": 51,
       "status": "source-verified",
       "parts": [
-        "Conceptual foundations",
-        "Theorems and proof checks",
-        "Worked examples",
-        "Graded practice",
+        "Triangle identities as geometric tools",
+        "Sine area ambiguity",
+        "Graded practice and transfer",
         "Complete solutions (volume appendix)"
       ],
       "solutionsFrom": 47,
       "solutionsTo": 51,
       "pageReference": "rechecked against compiled PDF headings",
       "partLevels": [
-        [
-          3,
-          4
-        ],
         [
           3,
           4
@@ -726,10 +721,9 @@ window.VTALENT_CHAPTERS={
       "volumeEnd": 51,
       "status": "source-verified",
       "parts": [
-        "Conceptual foundations",
-        "Theorems and proof checks",
-        "Worked examples",
-        "Graded practice",
+        "Power, radical axis and common chords",
+        "Inversion: optional Olympiad enrichment",
+        "Graded practice and transfer",
         "Complete solutions (volume appendix)"
       ],
       "solutionsFrom": 47,
@@ -737,15 +731,9 @@ window.VTALENT_CHAPTERS={
       "pageReference": "rechecked against compiled PDF headings",
       "partLevels": [
         [
-          3,
           4
         ],
         [
-          3,
-          4
-        ],
-        [
-          3,
           4
         ],
         [
@@ -776,20 +764,15 @@ window.VTALENT_CHAPTERS={
       "volumeEnd": 51,
       "status": "source-verified",
       "parts": [
-        "Conceptual foundations",
-        "Theorems and proof checks",
-        "Worked examples",
-        "Graded practice",
+        "Rotations and coordinate transformations",
+        "Spiral similarity",
+        "Graded practice and transfer",
         "Complete solutions (volume appendix)"
       ],
       "solutionsFrom": 47,
       "solutionsTo": 51,
       "pageReference": "rechecked against compiled PDF headings",
       "partLevels": [
-        [
-          3,
-          4
-        ],
         [
           3,
           4
@@ -826,20 +809,15 @@ window.VTALENT_CHAPTERS={
       "volumeEnd": 51,
       "status": "source-verified",
       "parts": [
-        "Conceptual foundations",
-        "Theorems and proof checks",
-        "Worked examples",
-        "Graded practice",
+        "Solids, sections and diagonals",
+        "Similarity and truncated solids",
+        "Graded practice and transfer",
         "Complete solutions (volume appendix)"
       ],
       "solutionsFrom": 47,
       "solutionsTo": 51,
       "pageReference": "rechecked against compiled PDF headings",
       "partLevels": [
-        [
-          3,
-          4
-        ],
         [
           3,
           4
@@ -876,24 +854,14 @@ window.VTALENT_CHAPTERS={
       "volumeEnd": 51,
       "status": "source-verified",
       "parts": [
-        "Conceptual foundations",
-        "Theorems and proof checks",
-        "Worked examples",
-        "Graded practice",
+        "Reasoning protocol for difficult configurations",
+        "Graded practice and transfer",
         "Complete solutions (volume appendix)"
       ],
       "solutionsFrom": 47,
       "solutionsTo": 51,
       "pageReference": "rechecked against compiled PDF headings",
       "partLevels": [
-        [
-          3,
-          4
-        ],
-        [
-          3,
-          4
-        ],
         [
           3,
           4
@@ -926,10 +894,8 @@ window.VTALENT_CHAPTERS={
       "volumeEnd": 51,
       "status": "source-verified",
       "parts": [
-        "Conceptual foundations",
-        "Theorems and proof checks",
-        "Worked examples",
-        "Graded practice",
+        "From diagram to measured model",
+        "Graded practice and transfer",
         "Complete solutions (volume appendix)"
       ],
       "solutionsFrom": 47,
@@ -937,15 +903,6 @@ window.VTALENT_CHAPTERS={
       "pageReference": "rechecked against compiled PDF headings",
       "partLevels": [
         [
-          3,
-          4
-        ],
-        [
-          3,
-          4
-        ],
-        [
-          3,
           4
         ],
         [
@@ -976,20 +933,15 @@ window.VTALENT_CHAPTERS={
       "volumeEnd": 70,
       "status": "source-verified",
       "parts": [
-        "Conceptual foundations",
-        "Theorems and proof checks",
-        "Worked examples",
-        "Graded practice",
+        "Structure before expansion",
+        "Symmetry and substitutions",
+        "Graded practice and transfer",
         "Complete solutions (volume appendix)"
       ],
       "solutionsFrom": 66,
       "solutionsTo": 70,
       "pageReference": "rechecked against compiled PDF headings",
       "partLevels": [
-        [
-          3,
-          4
-        ],
         [
           3,
           4
@@ -1026,24 +978,14 @@ window.VTALENT_CHAPTERS={
       "volumeEnd": 70,
       "status": "source-verified",
       "parts": [
-        "Conceptual foundations",
-        "Theorems and proof checks",
-        "Worked examples",
-        "Graded practice",
+        "Equivalent transformations and domain restrictions",
+        "Graded practice and transfer",
         "Complete solutions (volume appendix)"
       ],
       "solutionsFrom": 66,
       "solutionsTo": 70,
       "pageReference": "rechecked against compiled PDF headings",
       "partLevels": [
-        [
-          3,
-          4
-        ],
-        [
-          3,
-          4
-        ],
         [
           3,
           4
@@ -1076,20 +1018,15 @@ window.VTALENT_CHAPTERS={
       "volumeEnd": 70,
       "status": "source-verified",
       "parts": [
-        "Conceptual foundations",
-        "Theorems and proof checks",
-        "Worked examples",
-        "Graded practice",
+        "Closed forms and sums",
+        "Telescoping sums",
+        "Graded practice and transfer",
         "Complete solutions (volume appendix)"
       ],
       "solutionsFrom": 66,
       "solutionsTo": 70,
       "pageReference": "rechecked against compiled PDF headings",
       "partLevels": [
-        [
-          3,
-          4
-        ],
         [
           3,
           4
@@ -1126,24 +1063,14 @@ window.VTALENT_CHAPTERS={
       "volumeEnd": 70,
       "status": "source-verified",
       "parts": [
-        "Conceptual foundations",
-        "Theorems and proof checks",
-        "Worked examples",
-        "Graded practice",
+        "Bounding with AM–GM and completed squares",
+        "Graded practice and transfer",
         "Complete solutions (volume appendix)"
       ],
       "solutionsFrom": 66,
       "solutionsTo": 70,
       "pageReference": "rechecked against compiled PDF headings",
       "partLevels": [
-        [
-          3,
-          4
-        ],
-        [
-          3,
-          4
-        ],
         [
           3,
           4
@@ -1176,10 +1103,8 @@ window.VTALENT_CHAPTERS={
       "volumeEnd": 70,
       "status": "source-verified",
       "parts": [
-        "Conceptual foundations",
-        "Theorems and proof checks",
-        "Worked examples",
-        "Graded practice",
+        "From abstract functions to STEM models",
+        "Graded practice and transfer",
         "Complete solutions (volume appendix)"
       ],
       "solutionsFrom": 66,
@@ -1187,15 +1112,6 @@ window.VTALENT_CHAPTERS={
       "pageReference": "rechecked against compiled PDF headings",
       "partLevels": [
         [
-          3,
-          4
-        ],
-        [
-          3,
-          4
-        ],
-        [
-          3,
           4
         ],
         [
@@ -1227,10 +1143,9 @@ window.VTALENT_CHAPTERS={
       "volumeEnd": 89,
       "status": "source-verified",
       "parts": [
-        "Conceptual foundations",
-        "Theorems and proof checks",
-        "Worked examples",
-        "Graded practice",
+        "Prime decomposition and common divisors",
+        "Factorial divisibility",
+        "Graded practice and transfer",
         "Complete solutions (volume appendix)"
       ],
       "solutionsFrom": 85,
@@ -1244,11 +1159,6 @@ window.VTALENT_CHAPTERS={
           4
         ],
         [
-          3,
-          4
-        ],
-        [
-          2,
           3,
           4
         ],
@@ -1282,20 +1192,15 @@ window.VTALENT_CHAPTERS={
       "volumeEnd": 89,
       "status": "source-verified",
       "parts": [
-        "Conceptual foundations",
-        "Theorems and proof checks",
-        "Worked examples",
-        "Graded practice",
+        "Residues and powers",
+        "Simultaneous remainders",
+        "Graded practice and transfer",
         "Complete solutions (volume appendix)"
       ],
       "solutionsFrom": 85,
       "solutionsTo": 89,
       "pageReference": "rechecked against compiled PDF headings",
       "partLevels": [
-        [
-          3,
-          4
-        ],
         [
           3,
           4
@@ -1332,10 +1237,9 @@ window.VTALENT_CHAPTERS={
       "volumeEnd": 89,
       "status": "source-verified",
       "parts": [
-        "Conceptual foundations",
-        "Theorems and proof checks",
-        "Worked examples",
-        "Graded practice",
+        "Linear and quadratic Diophantine equations",
+        "Perfect squares and factors",
+        "Graded practice and transfer",
         "Complete solutions (volume appendix)"
       ],
       "solutionsFrom": 85,
@@ -1343,11 +1247,6 @@ window.VTALENT_CHAPTERS={
       "pageReference": "rechecked against compiled PDF headings",
       "partLevels": [
         [
-          3,
-          4
-        ],
-        [
-          3,
           4
         ],
         [
@@ -1382,20 +1281,15 @@ window.VTALENT_CHAPTERS={
       "volumeEnd": 89,
       "status": "source-verified",
       "parts": [
-        "Conceptual foundations",
-        "Theorems and proof checks",
-        "Worked examples",
-        "Graded practice",
+        "Recasting a numeral as a polynomial",
+        "Square structure",
+        "Graded practice and transfer",
         "Complete solutions (volume appendix)"
       ],
       "solutionsFrom": 85,
       "solutionsTo": 89,
       "pageReference": "rechecked against compiled PDF headings",
       "partLevels": [
-        [
-          3,
-          4
-        ],
         [
           3,
           4
@@ -1432,24 +1326,14 @@ window.VTALENT_CHAPTERS={
       "volumeEnd": 89,
       "status": "source-verified",
       "parts": [
-        "Conceptual foundations",
-        "Theorems and proof checks",
-        "Worked examples",
-        "Graded practice",
+        "Periodic and digital applications",
+        "Graded practice and transfer",
         "Complete solutions (volume appendix)"
       ],
       "solutionsFrom": 85,
       "solutionsTo": 89,
       "pageReference": "rechecked against compiled PDF headings",
       "partLevels": [
-        [
-          3,
-          4
-        ],
-        [
-          3,
-          4
-        ],
         [
           3,
           4
@@ -1483,10 +1367,9 @@ window.VTALENT_CHAPTERS={
       "volumeEnd": 111,
       "status": "source-verified",
       "parts": [
-        "Conceptual foundations",
-        "Theorems and proof checks",
-        "Worked examples",
-        "Graded practice",
+        "What constitutes an outcome?",
+        "A double-counting identity",
+        "Graded practice and transfer",
         "Complete solutions (volume appendix)"
       ],
       "solutionsFrom": 106,
@@ -1500,11 +1383,6 @@ window.VTALENT_CHAPTERS={
           4
         ],
         [
-          3,
-          4
-        ],
-        [
-          2,
           3,
           4
         ],
@@ -1538,24 +1416,14 @@ window.VTALENT_CHAPTERS={
       "volumeEnd": 111,
       "status": "source-verified",
       "parts": [
-        "Conceptual foundations",
-        "Theorems and proof checks",
-        "Worked examples",
-        "Graded practice",
+        "Arrangements and forbidden events",
+        "Graded practice and transfer",
         "Complete solutions (volume appendix)"
       ],
       "solutionsFrom": 106,
       "solutionsTo": 111,
       "pageReference": "rechecked against compiled PDF headings",
       "partLevels": [
-        [
-          3,
-          4
-        ],
-        [
-          3,
-          4
-        ],
         [
           3,
           4
@@ -1588,20 +1456,15 @@ window.VTALENT_CHAPTERS={
       "volumeEnd": 111,
       "status": "source-verified",
       "parts": [
-        "Conceptual foundations",
-        "Theorems and proof checks",
-        "Worked examples",
-        "Graded practice",
+        "Nonnegative integer solutions",
+        "Coefficients encode finite choices",
+        "Graded practice and transfer",
         "Complete solutions (volume appendix)"
       ],
       "solutionsFrom": 106,
       "solutionsTo": 111,
       "pageReference": "rechecked against compiled PDF headings",
       "partLevels": [
-        [
-          3,
-          4
-        ],
         [
           3,
           4
@@ -1638,20 +1501,15 @@ window.VTALENT_CHAPTERS={
       "volumeEnd": 111,
       "status": "source-verified",
       "parts": [
-        "Conceptual foundations",
-        "Theorems and proof checks",
-        "Worked examples",
-        "Graded practice",
+        "Choose the last step",
+        "Recurrences and lattice paths",
+        "Graded practice and transfer",
         "Complete solutions (volume appendix)"
       ],
       "solutionsFrom": 106,
       "solutionsTo": 111,
       "pageReference": "rechecked against compiled PDF headings",
       "partLevels": [
-        [
-          3,
-          4
-        ],
         [
           3,
           4
@@ -1688,10 +1546,9 @@ window.VTALENT_CHAPTERS={
       "volumeEnd": 111,
       "status": "source-verified",
       "parts": [
-        "Conceptual foundations",
-        "Theorems and proof checks",
-        "Worked examples",
-        "Graded practice",
+        "Parity and colouring invariants",
+        "Extremal and graph arguments",
+        "Graded practice and transfer",
         "Complete solutions (volume appendix)"
       ],
       "solutionsFrom": 106,
@@ -1703,11 +1560,6 @@ window.VTALENT_CHAPTERS={
           4
         ],
         [
-          3,
-          4
-        ],
-        [
-          3,
           4
         ],
         [
@@ -1738,10 +1590,9 @@ window.VTALENT_CHAPTERS={
       "volumeEnd": 111,
       "status": "source-verified",
       "parts": [
-        "Conceptual foundations",
-        "Theorems and proof checks",
-        "Worked examples",
-        "Graded practice",
+        "Finite-state design and coding",
+        "A systems-engineering model",
+        "Graded practice and transfer",
         "Complete solutions (volume appendix)"
       ],
       "solutionsFrom": 106,
@@ -1753,11 +1604,6 @@ window.VTALENT_CHAPTERS={
           4
         ],
         [
-          3,
-          4
-        ],
-        [
-          3,
           4
         ],
         [
@@ -1789,10 +1635,9 @@ window.VTALENT_CHAPTERS={
       "volumeEnd": 132,
       "status": "source-verified",
       "parts": [
-        "Conceptual foundations",
-        "Theorems and proof checks",
-        "Worked examples",
-        "Graded practice",
+        "Probability as counting a sample space",
+        "Symmetry and complements",
+        "Graded practice and transfer",
         "Complete solutions (volume appendix)"
       ],
       "solutionsFrom": 128,
@@ -1806,11 +1651,6 @@ window.VTALENT_CHAPTERS={
           4
         ],
         [
-          3,
-          4
-        ],
-        [
-          2,
           3,
           4
         ],
@@ -1844,24 +1684,14 @@ window.VTALENT_CHAPTERS={
       "volumeEnd": 132,
       "status": "source-verified",
       "parts": [
-        "Conceptual foundations",
-        "Theorems and proof checks",
-        "Worked examples",
-        "Graded practice",
+        "Updating after information arrives",
+        "Graded practice and transfer",
         "Complete solutions (volume appendix)"
       ],
       "solutionsFrom": 128,
       "solutionsTo": 132,
       "pageReference": "rechecked against compiled PDF headings",
       "partLevels": [
-        [
-          3,
-          4
-        ],
-        [
-          3,
-          4
-        ],
         [
           3,
           4
@@ -1894,20 +1724,15 @@ window.VTALENT_CHAPTERS={
       "volumeEnd": 132,
       "status": "source-verified",
       "parts": [
-        "Conceptual foundations",
-        "Theorems and proof checks",
-        "Worked examples",
-        "Graded practice",
+        "Discrete expectation",
+        "Indicator variables",
+        "Graded practice and transfer",
         "Complete solutions (volume appendix)"
       ],
       "solutionsFrom": 128,
       "solutionsTo": 132,
       "pageReference": "rechecked against compiled PDF headings",
       "partLevels": [
-        [
-          3,
-          4
-        ],
         [
           3,
           4
@@ -1944,20 +1769,15 @@ window.VTALENT_CHAPTERS={
       "volumeEnd": 132,
       "status": "source-verified",
       "parts": [
-        "Conceptual foundations",
-        "Theorems and proof checks",
-        "Worked examples",
-        "Graded practice",
+        "First-step equations",
+        "Absorbing states",
+        "Graded practice and transfer",
         "Complete solutions (volume appendix)"
       ],
       "solutionsFrom": 128,
       "solutionsTo": 132,
       "pageReference": "rechecked against compiled PDF headings",
       "partLevels": [
-        [
-          3,
-          4
-        ],
         [
           3,
           4
@@ -1994,24 +1814,14 @@ window.VTALENT_CHAPTERS={
       "volumeEnd": 132,
       "status": "source-verified",
       "parts": [
-        "Conceptual foundations",
-        "Theorems and proof checks",
-        "Worked examples",
-        "Graded practice",
+        "Area-based probability",
+        "Graded practice and transfer",
         "Complete solutions (volume appendix)"
       ],
       "solutionsFrom": 128,
       "solutionsTo": 132,
       "pageReference": "rechecked against compiled PDF headings",
       "partLevels": [
-        [
-          3,
-          4
-        ],
-        [
-          3,
-          4
-        ],
         [
           3,
           4
@@ -2044,24 +1854,14 @@ window.VTALENT_CHAPTERS={
       "volumeEnd": 132,
       "status": "source-verified",
       "parts": [
-        "Conceptual foundations",
-        "Theorems and proof checks",
-        "Worked examples",
-        "Graded practice",
+        "Reliability and false alarms",
+        "Graded practice and transfer",
         "Complete solutions (volume appendix)"
       ],
       "solutionsFrom": 128,
       "solutionsTo": 132,
       "pageReference": "rechecked against compiled PDF headings",
       "partLevels": [
-        [
-          3,
-          4
-        ],
-        [
-          3,
-          4
-        ],
         [
           3,
           4
@@ -2093,19 +1893,15 @@ window.VTALENT_CHAPTERS={
       "volumeEnd": 156,
       "status": "source-verified",
       "parts": [
-        "Conceptual foundations",
-        "Theorems and proof checks",
-        "Worked examples",
-        "Graded practice",
+        "Angles, the unit circle and core identities",
+        "Products of cosines",
+        "Graded practice and transfer",
         "Complete solutions (volume appendix)"
       ],
       "solutionsFrom": 150,
       "solutionsTo": 156,
       "pageReference": "rechecked against compiled PDF headings",
       "partLevels": [
-        [
-          4
-        ],
         [
           4
         ],
@@ -2137,10 +1933,10 @@ window.VTALENT_CHAPTERS={
       "volumeEnd": 156,
       "status": "source-verified",
       "parts": [
-        "Conceptual foundations",
-        "Theorems and proof checks",
-        "Worked examples",
-        "Graded practice",
+        "Sine and cosine rules",
+        "Stewart's theorem",
+        "Surveying without direct access",
+        "Graded practice and transfer",
         "Complete solutions (volume appendix)"
       ],
       "solutionsFrom": 150,
@@ -2181,19 +1977,15 @@ window.VTALENT_CHAPTERS={
       "volumeEnd": 156,
       "status": "source-verified",
       "parts": [
-        "Conceptual foundations",
-        "Theorems and proof checks",
-        "Worked examples",
-        "Graded practice",
+        "Cartesian and polar forms",
+        "Roots of unity and factorization",
+        "Graded practice and transfer",
         "Complete solutions (volume appendix)"
       ],
       "solutionsFrom": 150,
       "solutionsTo": 156,
       "pageReference": "rechecked against compiled PDF headings",
       "partLevels": [
-        [
-          4
-        ],
         [
           4
         ],
@@ -2225,10 +2017,10 @@ window.VTALENT_CHAPTERS={
       "volumeEnd": 156,
       "status": "source-verified",
       "parts": [
-        "Conceptual foundations",
-        "Theorems and proof checks",
-        "Worked examples",
-        "Graded practice",
+        "Functions, inverses and domains",
+        "Monotonicity without calculus",
+        "Modeling caution",
+        "Graded practice and transfer",
         "Complete solutions (volume appendix)"
       ],
       "solutionsFrom": 150,
@@ -2269,10 +2061,10 @@ window.VTALENT_CHAPTERS={
       "volumeEnd": 156,
       "status": "source-verified",
       "parts": [
-        "Conceptual foundations",
-        "Theorems and proof checks",
-        "Worked examples",
-        "Graded practice",
+        "Arithmetic and geometric progressions",
+        "Power sums and binomial symmetry",
+        "Finite differences",
+        "Graded practice and transfer",
         "Complete solutions (volume appendix)"
       ],
       "solutionsFrom": 150,
@@ -2313,10 +2105,10 @@ window.VTALENT_CHAPTERS={
       "volumeEnd": 156,
       "status": "source-verified",
       "parts": [
-        "Conceptual foundations",
-        "Theorems and proof checks",
-        "Worked examples",
-        "Graded practice",
+        "Signals as sums of phase-shifted waves",
+        "Geometric growth and measurement scales",
+        "Finite sampling and root-of-unity cancellation",
+        "Graded practice and transfer",
         "Complete solutions (volume appendix)"
       ],
       "solutionsFrom": 150,
