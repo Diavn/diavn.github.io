@@ -1,4 +1,4 @@
-/* Three separate twenty-item bilingual formative assessments for A01-C05. */
+/* Three bilingual formative section assessments, each exactly 20 questions. */
 window.VTALENT_MATH_ASSESSMENTS={
   "version": "A01-C05-2026-11-29",
   "notes": "Formative original educational tasks, not copied competition papers or psychometrically calibrated",
@@ -23,7 +23,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Heron dùng trực tiếp ba cạnh.",
-              "explanationEn": "Heron uses the three sides directly."
+              "explanationEn": "Heron uses the three sides directly.",
+              "optionsEn": [
+                "Heron",
+                "Ptolemy",
+                "Ceva",
+                "Radical axis"
+              ]
             },
             {
               "vi": "Hai phương trình đường tròn cùng hệ số bậc hai, cần dây chung. Bước đầu?",
@@ -36,7 +42,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Hiệu phương trình cho trục đẳng phương.",
-              "explanationEn": "Subtraction yields the radical axis."
+              "explanationEn": "Subtraction yields the radical axis.",
+              "optionsEn": [
+                "Subtract equations",
+                "Differentiate",
+                "Ptolemy",
+                "Menelaus"
+              ]
             },
             {
               "vi": "Với x²+y² cố định, cần tối đa hóa 2xy. Dùng gì?",
@@ -49,7 +61,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "2xy≤x²+y², dấu bằng x=y.",
-              "explanationEn": "2xy≤x²+y², equality at x=y."
+              "explanationEn": "2xy≤x²+y², equality at x=y.",
+              "optionsEn": [
+                "Inequality (x−y)²≥0",
+                "Ceva",
+                "Ptolemy",
+                "Menelaus"
+              ]
             },
             {
               "vi": "Ba tam giác từ trọng tâm phải chứng minh bằng nhau diện tích. Công cụ?",
@@ -62,7 +80,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Tỉ số diện tích theo trung tuyến và điểm giữa.",
-              "explanationEn": "Use midpoint and shared-altitude area ratios."
+              "explanationEn": "Use midpoint and shared-altitude area ratios.",
+              "optionsEn": [
+                "Shared altitudes and midpoints",
+                "Tangent–secant",
+                "Radical axis",
+                "Inversion"
+              ]
             },
             {
               "vi": "Góc tạo bởi hai cát tuyến từ điểm ngoài đường tròn. Định lý?",
@@ -75,7 +99,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Góc bằng nửa hiệu dương hai cung bị chắn.",
-              "explanationEn": "Half the positive difference of intercepted arcs."
+              "explanationEn": "Half the positive difference of intercepted arcs.",
+              "optionsEn": [
+                "Half the intercepted arc difference",
+                "Half the intercepted arc sum",
+                "Ceva",
+                "Heron"
+              ]
             },
             {
               "vi": "Hai đường tròn bằng nhau có dây chung. Phương pháp?",
@@ -88,7 +118,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Dây chung vuông góc đoạn nối tâm và chia đôi đoạn ấy.",
-              "explanationEn": "Common chord bisects the centre segment perpendicularly."
+              "explanationEn": "Common chord bisects the centre segment perpendicularly.",
+              "optionsEn": [
+                "Perpendicular bisector and Pythagoras",
+                "Menelaus",
+                "Cauchy–Schwarz",
+                "Ptolemy"
+              ]
             },
             {
               "vi": "Thể tích chóp cụt không dùng tích phân. Chọn cách?",
@@ -101,7 +137,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Kéo dài tới đỉnh chung và trừ khối nhỏ.",
-              "explanationEn": "Extend faces to common apex and subtract small pyramid."
+              "explanationEn": "Extend faces to common apex and subtract small pyramid.",
+              "optionsEn": [
+                "Similar pyramids and subtraction",
+                "Ceva",
+                "Trigonometry",
+                "Radical axis"
+              ]
             },
             {
               "vi": "Tứ giác nội tiếp: tích đường chéo liên hệ cạnh. Định lý?",
@@ -114,7 +156,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "AC·BD=AB·CD+AD·BC.",
-              "explanationEn": "Ptolemy gives diagonal product equals opposite-side products sum."
+              "explanationEn": "Ptolemy gives diagonal product equals opposite-side products sum.",
+              "optionsEn": [
+                "Ptolemy",
+                "Stewart",
+                "Menelaus",
+                "BFS"
+              ]
             },
             {
               "vi": "Cực đại ax+by khi x²+y²≤R². Nên dùng?",
@@ -127,7 +175,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Hai vectơ cùng hướng tại biên đạt cận trên.",
-              "explanationEn": "Parallel vectors at the boundary give equality."
+              "explanationEn": "Parallel vectors at the boundary give equality.",
+              "optionsEn": [
+                "Cauchy–Schwarz",
+                "Heron",
+                "Menelaus",
+                "Ptolemy"
+              ]
             },
             {
               "vi": "Quỹ tích PA=PB với A,B cố định. Chọn?",
@@ -140,7 +194,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Bình phương hai khoảng cách thu phương trình trung trực.",
-              "explanationEn": "Equate squared distances to obtain a perpendicular bisector."
+              "explanationEn": "Equate squared distances to obtain a perpendicular bisector.",
+              "optionsEn": [
+                "Perpendicular bisector",
+                "Arbitrary radical axis",
+                "Median",
+                "Circumcircle"
+              ]
             },
             {
               "vi": "Tam giác biết ba cạnh, cần cos góc. Dùng?",
@@ -153,7 +213,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "a²=b²+c²−2bc cos A.",
-              "explanationEn": "Apply the cosine law."
+              "explanationEn": "Apply the cosine law.",
+              "optionsEn": [
+                "Cosine law",
+                "Ptolemy",
+                "Power of a point",
+                "Ceva"
+              ]
             },
             {
               "vi": "Tâm nội tiếp I, cần AI từ r và góc A. Quan hệ?",
@@ -166,7 +232,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Xét tam giác vuông qua chân đường vuông góc.",
-              "explanationEn": "Use the right triangle at the tangency foot."
+              "explanationEn": "Use the right triangle at the tangency foot.",
+              "optionsEn": [
+                "r=AI·sin(A/2)",
+                "r=AI cos A",
+                "r=AI/2",
+                "AI=R"
+              ]
             },
             {
               "vi": "Tiếp tuyến PT và cát tuyến PAB với P ở ngoài. Quan hệ?",
@@ -179,7 +251,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Định lý phương tích điểm ngoài.",
-              "explanationEn": "Exterior point-power identity."
+              "explanationEn": "Exterior point-power identity.",
+              "optionsEn": [
+                "PT²=PA·PB",
+                "PT=PA·PB",
+                "PT=AB",
+                "PT²=PA+PB"
+              ]
             },
             {
               "vi": "Không thể lát hình thiếu hai ô cùng màu bằng domino. Công cụ?",
@@ -192,7 +270,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Domino phủ một ô mỗi màu; màu mất cân bằng.",
-              "explanationEn": "A domino covers one of each colour; remaining counts differ."
+              "explanationEn": "A domino covers one of each colour; remaining counts differ.",
+              "optionsEn": [
+                "Checkerboard colouring",
+                "Ptolemy",
+                "Heron",
+                "Ceva"
+              ]
             },
             {
               "vi": "Một thao tác cộng 2 vào số chẵn. Bất biến?",
@@ -205,7 +289,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Cộng 2 bảo toàn tính chẵn.",
-              "explanationEn": "Adding 2 preserves parity."
+              "explanationEn": "Adding 2 preserves parity.",
+              "optionsEn": [
+                "Parity",
+                "Area",
+                "Radius",
+                "Power of a point"
+              ]
             },
             {
               "vi": "Ba đường cevian đồng quy. Định lý?",
@@ -218,7 +308,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Ceva đặc trưng tích tỉ số các đoạn cạnh.",
-              "explanationEn": "Ceva characterises concurrency by segment ratios."
+              "explanationEn": "Ceva characterises concurrency by segment ratios.",
+              "optionsEn": [
+                "Ceva",
+                "Menelaus",
+                "Heron",
+                "Ptolemy"
+              ]
             },
             {
               "vi": "Ba điểm trên các đường chứa cạnh tam giác thẳng hàng. Định lý?",
@@ -231,7 +327,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Menelaus cho điều kiện thẳng hàng theo tỉ số có hướng.",
-              "explanationEn": "Menelaus tests collinearity via directed ratios."
+              "explanationEn": "Menelaus tests collinearity via directed ratios.",
+              "optionsEn": [
+                "Menelaus",
+                "Ceva",
+                "Stewart",
+                "Heron"
+              ]
             },
             {
               "vi": "Cấu hình gồm nhiều tam giác đều quanh một đỉnh. Công cụ?",
@@ -244,7 +346,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Phép quay bảo toàn cạnh và góc.",
-              "explanationEn": "Rotation preserves lengths and angles."
+              "explanationEn": "Rotation preserves lengths and angles.",
+              "optionsEn": [
+                "Rotate 60°/120°",
+                "Arbitrary similarity",
+                "Differentiation",
+                "Integration"
+              ]
             },
             {
               "vi": "Đường gấp khúc ngắn nhất phải chạm một đường, hai điểm cùng phía. Cách?",
@@ -257,7 +365,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Phản xạ chuyển tổng đoạn thành đường thẳng.",
-              "explanationEn": "Reflection turns the path into a straight-segment inequality."
+              "explanationEn": "Reflection turns the path into a straight-segment inequality.",
+              "optionsEn": [
+                "Reflect one endpoint",
+                "Menelaus",
+                "Ptolemy",
+                "BFS"
+              ]
             },
             {
               "vi": "Lời giải hợp lí theo hình vẽ nhưng chưa chứng minh. Bước tiếp?",
@@ -270,7 +384,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Kiểm tra dấu, hình tồn tại, thứ tự điểm, miền giá trị.",
-              "explanationEn": "Check geometry existence, order, signs and equality conditions."
+              "explanationEn": "Check geometry existence, order, signs and equality conditions.",
+              "optionsEn": [
+                "Check assumptions and equality",
+                "Measure the diagram",
+                "Choose nearest answer",
+                "Ignore units"
+              ]
             }
           ]
         },
@@ -290,7 +410,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "K=5·12/2=30.",
-              "explanationEn": "K=5·12/2=30."
+              "explanationEn": "K=5·12/2=30.",
+              "optionsEn": [
+                "30",
+                "60",
+                "13",
+                "15"
+              ]
             },
             {
               "vi": "Tam giác vuông 5–12–13 có bán kính nội tiếp?",
@@ -303,7 +429,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "s=(5+12+13)/2=15, K=30, r=K/s=2.",
-              "explanationEn": "s=15,K=30, so r=2."
+              "explanationEn": "s=15,K=30, so r=2.",
+              "optionsEn": [
+                "2",
+                "3",
+                "13/2",
+                "5"
+              ]
             },
             {
               "vi": "Tam giác vuông 5–12–13 có bán kính ngoại tiếp?",
@@ -316,7 +448,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Cạnh huyền 13 là đường kính ngoại tiếp, R=13/2.",
-              "explanationEn": "Hypotenuse 13 is a diameter, R=13/2."
+              "explanationEn": "Hypotenuse 13 is a diameter, R=13/2.",
+              "optionsEn": [
+                "13/2",
+                "5/2",
+                "13",
+                "12"
+              ]
             },
             {
               "vi": "Tam giác 13,14,15 có diện tích?",
@@ -329,7 +467,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "s=21, Heron: K=√(21·8·7·6)=84.",
-              "explanationEn": "s=21; Heron's formula gives 84."
+              "explanationEn": "s=21; Heron's formula gives 84.",
+              "optionsEn": [
+                "84",
+                "42",
+                "90",
+                "63"
+              ]
             },
             {
               "vi": "Tam giác 13,14,15 có bán kính nội tiếp?",
@@ -342,7 +486,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "r=K/s=84/21=4.",
-              "explanationEn": "r=84/21=4."
+              "explanationEn": "r=84/21=4.",
+              "optionsEn": [
+                "4",
+                "65/8",
+                "3",
+                "7"
+              ]
             },
             {
               "vi": "Tam giác 13,14,15 có bán kính ngoại tiếp?",
@@ -355,7 +505,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "R=13·14·15/(4·84)=65/8.",
-              "explanationEn": "R=13·14·15/(4·84)=65/8."
+              "explanationEn": "R=13·14·15/(4·84)=65/8.",
+              "optionsEn": [
+                "65/8",
+                "4",
+                "13",
+                "7"
+              ]
             },
             {
               "vi": "Hình chữ nhật trong nửa đường tròn bán kính 3 có diện tích lớn nhất?",
@@ -368,7 +524,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "2xy≤x²+y²=3²=9.",
-              "explanationEn": "2xy≤x²+y²=9."
+              "explanationEn": "2xy≤x²+y²=9.",
+              "optionsEn": [
+                "9",
+                "6",
+                "18",
+                "3π"
+              ]
             },
             {
               "vi": "Nửa đường tròn bán kính 4 chứa hình chữ nhật tối ưu diện tích nào?",
@@ -381,7 +543,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Độ lớn tối đa bằng R²=16 tại x=y.",
-              "explanationEn": "Maximum R²=16 at x=y."
+              "explanationEn": "Maximum R²=16 at x=y.",
+              "optionsEn": [
+                "16",
+                "8",
+                "32",
+                "4π"
+              ]
             },
             {
               "vi": "Tam giác diện tích 90 có trọng tâm G. Diện tích ABG?",
@@ -394,7 +562,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Ba tam giác tạo từ trọng tâm có diện tích bằng nhau.",
-              "explanationEn": "The centroid makes three equal-area vertex-pair triangles."
+              "explanationEn": "The centroid makes three equal-area vertex-pair triangles.",
+              "optionsEn": [
+                "30",
+                "45",
+                "60",
+                "15"
+              ]
             },
             {
               "vi": "Tam giác diện tích 72 có trọng tâm G. Diện tích BCG?",
@@ -407,7 +581,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Mỗi phần bằng 72/3=24.",
-              "explanationEn": "Each of three parts has area 72/3=24."
+              "explanationEn": "Each of three parts has area 72/3=24.",
+              "optionsEn": [
+                "24",
+                "36",
+                "12",
+                "18"
+              ]
             },
             {
               "vi": "Hai cát tuyến từ ngoài chắn cung 160° và 40°. Góc?",
@@ -420,7 +600,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Góc=(160°−40°)/2=60°.",
-              "explanationEn": "Angle equals half positive arc difference =60°."
+              "explanationEn": "Angle equals half positive arc difference =60°.",
+              "optionsEn": [
+                "60°",
+                "100°",
+                "120°",
+                "40°"
+              ]
             },
             {
               "vi": "Hai cát tuyến từ ngoài chắn cung 150° và 50°. Góc?",
@@ -433,7 +619,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "(150°−50°)/2=50°.",
-              "explanationEn": "(150°−50°)/2=50°."
+              "explanationEn": "(150°−50°)/2=50°.",
+              "optionsEn": [
+                "50°",
+                "100°",
+                "75°",
+                "25°"
+              ]
             },
             {
               "vi": "Hai đường tròn bán kính 5 cách tâm 6: dây chung dài?",
@@ -446,7 +638,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Khoảng cách từ tâm đến dây là 3; dây dài 2√(25−9)=8.",
-              "explanationEn": "Half distance 3, chord 2√(25−9)=8."
+              "explanationEn": "Half distance 3, chord 2√(25−9)=8.",
+              "optionsEn": [
+                "8",
+                "6",
+                "10",
+                "4"
+              ]
             },
             {
               "vi": "Hai đường tròn bán kính 10 cách tâm 12: dây chung dài?",
@@ -459,7 +657,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Dây=2√(100−6²)=16.",
-              "explanationEn": "Chord=2√(100−6²)=16."
+              "explanationEn": "Chord=2√(100−6²)=16.",
+              "optionsEn": [
+                "16",
+                "12",
+                "20",
+                "8"
+              ]
             },
             {
               "vi": "Chóp cụt đáy vuông cạnh 6 và 3, cao 3. Thể tích?",
@@ -472,7 +676,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "V=(3/3)(36+9+18)=63.",
-              "explanationEn": "V=3/3(36+9+18)=63."
+              "explanationEn": "V=3/3(36+9+18)=63.",
+              "optionsEn": [
+                "63",
+                "54",
+                "72",
+                "81"
+              ]
             },
             {
               "vi": "Chóp cụt đáy vuông cạnh 8 và 4, cao 6. Thể tích?",
@@ -485,7 +695,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "V=(6/3)(64+16+32)=224.",
-              "explanationEn": "V=2(64+16+32)=224."
+              "explanationEn": "V=2(64+16+32)=224.",
+              "optionsEn": [
+                "224",
+                "192",
+                "256",
+                "160"
+              ]
             },
             {
               "vi": "Hai đường tròn cùng bán kính có tâm (0,0),(6,0). Trục đẳng phương?",
@@ -498,7 +714,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Đường trung trực đoạn nối tâm x=3.",
-              "explanationEn": "The perpendicular bisector of centres is x=3."
+              "explanationEn": "The perpendicular bisector of centres is x=3.",
+              "optionsEn": [
+                "x=3",
+                "x=6",
+                "y=3",
+                "y=0"
+              ]
             },
             {
               "vi": "Hai đường tròn cùng bán kính có tâm (0,0),(8,0). Trục đẳng phương?",
@@ -511,7 +733,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Đường trung trực x=4.",
-              "explanationEn": "The perpendicular bisector is x=4."
+              "explanationEn": "The perpendicular bisector is x=4.",
+              "optionsEn": [
+                "x=4",
+                "x=8",
+                "y=4",
+                "y=0"
+              ]
             },
             {
               "vi": "Hai đường tròn có r1=√10,r2=√15,d=5. Có mấy giao điểm?",
@@ -524,7 +752,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "|√15−√10|<5<√15+√10, nên hai giao điểm.",
-              "explanationEn": "Strict intersection inequalities give two distinct points."
+              "explanationEn": "Strict intersection inequalities give two distinct points.",
+              "optionsEn": [
+                "2",
+                "0",
+                "1",
+                "Infinitely many"
+              ]
             },
             {
               "vi": "Nếu AI=√65, sin(A/2)=4/√65, bán kính nội tiếp bằng bao nhiêu?",
@@ -537,7 +771,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "r=AI sin(A/2)=4.",
-              "explanationEn": "r=AI·sin(A/2)=4."
+              "explanationEn": "r=AI·sin(A/2)=4.",
+              "optionsEn": [
+                "4",
+                "2",
+                "√65",
+                "8"
+              ]
             }
           ]
         },
@@ -557,7 +797,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Cauchy–Schwarz đạt cực đại khi hai vectơ cùng hướng và điểm nằm trên biên.",
-              "explanationEn": "Cauchy–Schwarz equality requires same-direction vectors and boundary contact."
+              "explanationEn": "Cauchy–Schwarz equality requires same-direction vectors and boundary contact.",
+              "optionsEn": [
+                "(x,y) along (a,b) on the circle",
+                "(x,y) perpendicular to (a,b)",
+                "x=y in every case",
+                "(x,y) at centre"
+              ]
             },
             {
               "vi": "Từ thể tích hình chóp cụt có suy ra sức chịu lực?",
@@ -570,7 +816,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Độ bền phụ thuộc cơ học vật liệu, tải và hệ số an toàn.",
-              "explanationEn": "Strength requires mechanics and material assumptions."
+              "explanationEn": "Strength requires mechanics and material assumptions.",
+              "optionsEn": [
+                "No, loads and materials needed",
+                "Yes, volume suffices",
+                "Yes, if base square",
+                "Yes, if pyramid regular"
+              ]
             },
             {
               "vi": "Trừ hai phương trình đường tròn ra đường thẳng. Điều gì chưa chắc đúng?",
@@ -583,7 +835,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Trục đẳng phương tồn tại kể cả khi hai đường tròn rời nhau.",
-              "explanationEn": "The radical axis exists even when no real intersections exist."
+              "explanationEn": "The radical axis exists even when no real intersections exist.",
+              "optionsEn": [
+                "Circles necessarily intersect",
+                "Equal-power locus",
+                "Quadratic terms cancel",
+                "It is a line for nonconcentric circles"
+              ]
             },
             {
               "vi": "Chóp cụt đáy cạnh 10 và 4, cao 9. Chiều cao chóp lớn, chóp bị cắt?",
@@ -596,7 +854,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Tỉ số h/H=4/10, H−h=9 nên H=15,h=6.",
-              "explanationEn": "From h/H=4/10 and H−h=9 follows (15,6)."
+              "explanationEn": "From h/H=4/10 and H−h=9 follows (15,6).",
+              "optionsEn": [
+                "(15,6)",
+                "(9,0)",
+                "(18,9)",
+                "(10,4)"
+              ]
             },
             {
               "vi": "Trong PT²=PA·PB với P ngoài và A gần hơn B, PB là gì?",
@@ -609,7 +873,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "PB phải đo từ cùng P tới giao điểm xa, không phải chiều dài dây.",
-              "explanationEn": "PB is the full distance from exterior P to far intersection B."
+              "explanationEn": "PB is the full distance from exterior P to far intersection B.",
+              "optionsEn": [
+                "Distance from P to far B",
+                "Only segment AB",
+                "Half the chord through P",
+                "Radius"
+              ]
             },
             {
               "vi": "Khi khoảng cách hai tâm bằng tổng bán kính, số giao điểm?",
@@ -622,7 +892,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Đây là trường hợp tiếp xúc ngoài.",
-              "explanationEn": "The circles are externally tangent."
+              "explanationEn": "The circles are externally tangent.",
+              "optionsEn": [
+                "1",
+                "0",
+                "2",
+                "Infinitely many"
+              ]
             },
             {
               "vi": "Nếu khoảng cách hai tâm lớn hơn tổng bán kính, số giao điểm?",
@@ -635,7 +911,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Hai đường tròn ở ngoài nhau, không cắt.",
-              "explanationEn": "They are separated and do not intersect."
+              "explanationEn": "They are separated and do not intersect.",
+              "optionsEn": [
+                "0",
+                "1",
+                "2",
+                "Infinitely many"
+              ]
             },
             {
               "vi": "Tại diện tích lớn nhất của hình chữ nhật nội tiếp nửa đường tròn, nửa rộng x và cao y thỏa?",
@@ -648,7 +930,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Dấu bằng 2xy≤x²+y² yêu cầu x=y.",
-              "explanationEn": "Equality in 2xy≤x²+y² requires x=y."
+              "explanationEn": "Equality in 2xy≤x²+y² requires x=y.",
+              "optionsEn": [
+                "x=y",
+                "x=2y",
+                "x=0",
+                "y=0"
+              ]
             },
             {
               "vi": "Ba tam giác ABG,BCG,CAG bằng diện tích vì?",
@@ -661,7 +949,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Lập luận dựa trên tỉ số đáy và chiều cao qua trung tuyến.",
-              "explanationEn": "Use midpoint base ratios and the centroid's 2:1 division."
+              "explanationEn": "Use midpoint base ratios and the centroid's 2:1 division.",
+              "optionsEn": [
+                "Midpoint bases and 2:1 centroid ratio",
+                "They are always similar",
+                "G is the incenter",
+                "They are equilateral"
+              ]
             },
             {
               "vi": "Hai cát tuyến ngoài: phép tính góc nào sai?",
@@ -674,7 +968,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Góc bên ngoài bằng nửa hiệu, không phải nửa tổng.",
-              "explanationEn": "The exterior angle uses half the difference, not the sum."
+              "explanationEn": "The exterior angle uses half the difference, not the sum.",
+              "optionsEn": [
+                "Half sum of two arcs",
+                "Half positive difference of arcs",
+                "Identify near/far arcs",
+                "Check angle is acute"
+              ]
             },
             {
               "vi": "Khi tìm max bằng bất đẳng thức, cần gì để kết luận chắc chắn?",
@@ -687,7 +987,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Cận trên phải đạt được bởi một cấu hình hợp lệ.",
-              "explanationEn": "An admissible equality case must attain the bound."
+              "explanationEn": "An admissible equality case must attain the bound.",
+              "optionsEn": [
+                "Show equality point is admissible",
+                "Beautiful diagram",
+                "Only name the inequality",
+                "Try a few numbers"
+              ]
             },
             {
               "vi": "Chóp cụt tạo từ hai chóp đồng dạng: tỉ số độ cao bằng?",
@@ -700,7 +1006,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Độ dài là đại lượng tỷ lệ bậc nhất theo đồng dạng.",
-              "explanationEn": "Heights and corresponding side lengths share the linear similarity ratio."
+              "explanationEn": "Heights and corresponding side lengths share the linear similarity ratio.",
+              "optionsEn": [
+                "Corresponding base-side lengths",
+                "Squares of base-side lengths",
+                "Volume",
+                "Lateral surface area"
+              ]
             },
             {
               "vi": "Khối chóp cụt có diện tích đáy 100 và 16, cao 9. Thể tích?",
@@ -713,7 +1025,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "V=9/3(100+16+√1600)=3·156=468.",
-              "explanationEn": "V=9/3(100+16+40)=468."
+              "explanationEn": "V=9/3(100+16+40)=468.",
+              "optionsEn": [
+                "468",
+                "522",
+                "348",
+                "300"
+              ]
             },
             {
               "vi": "Hai đường tròn đồng bán kính r có dây chung dài r. Khoảng cách tâm d?",
@@ -726,7 +1044,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "r=2√(r²−d²/4), suy ra d²=3r².",
-              "explanationEn": "Solve r=2√(r²−d²/4), giving d=√3 r."
+              "explanationEn": "Solve r=2√(r²−d²/4), giving d=√3 r.",
+              "optionsEn": [
+                "√3·r",
+                "r",
+                "2r",
+                "r/2"
+              ]
             },
             {
               "vi": "Tính R=abc/(4K) từ ba cạnh, bước trung gian thường cần?",
@@ -739,7 +1063,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Tính K bằng Heron rồi thay vào công thức bán kính ngoại tiếp.",
-              "explanationEn": "First compute area K using Heron."
+              "explanationEn": "First compute area K using Heron.",
+              "optionsEn": [
+                "Area K from Heron's formula",
+                "Differentiation",
+                "Euler circle",
+                "Radical axis"
+              ]
             },
             {
               "vi": "Hình không theo tỉ lệ: căn cứ kiểm chứng hợp lệ?",
@@ -752,7 +1082,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Chỉ các quan hệ suy luận từ giả thiết mới là bằng chứng.",
-              "explanationEn": "Only relations derived from hypotheses constitute evidence."
+              "explanationEn": "Only relations derived from hypotheses constitute evidence.",
+              "optionsEn": [
+                "Equations derived from hypotheses",
+                "Measure the screenshot",
+                "Choose nearest answer",
+                "Judge segment length from drawing"
+              ]
             },
             {
               "vi": "Từ bài toán thể tích sang thiết kế kết cấu, cần bổ sung?",
@@ -765,7 +1101,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Mô hình hình học không kiểm tra ứng suất hoặc độ bền.",
-              "explanationEn": "A geometric model alone does not determine structural stress or safety."
+              "explanationEn": "A geometric model alone does not determine structural stress or safety.",
+              "optionsEn": [
+                "Loads, stress and materials",
+                "Only change model colour",
+                "Ignore joints",
+                "Only increase height"
+              ]
             },
             {
               "vi": "Quỹ tích điểm có phương tích bằng nhau với hai đường tròn không đồng tâm?",
@@ -778,7 +1120,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Hiệu hai biểu thức phương tích là tuyến tính.",
-              "explanationEn": "The difference of the two power expressions is linear."
+              "explanationEn": "The difference of the two power expressions is linear.",
+              "optionsEn": [
+                "Straight line",
+                "Parabola",
+                "Ellipse",
+                "Circle"
+              ]
             },
             {
               "vi": "Đường thẳng qua hai giao điểm của hai đường tròn tên gì?",
@@ -791,7 +1139,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Hai giao điểm đều có phương tích 0 nên nằm trên trục đẳng phương.",
-              "explanationEn": "Both intersection points have zero and hence equal power."
+              "explanationEn": "Both intersection points have zero and hence equal power.",
+              "optionsEn": [
+                "Radical axis",
+                "Median",
+                "Common diameter",
+                "Common tangent"
+              ]
             },
             {
               "vi": "Mở rộng tự nhiên sau đồng dạng và phương tích cho cấu hình nhiều đường tròn?",
@@ -804,7 +1158,13 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Nghịch đảo và tâm đẳng phương kết nối cấu hình đường tròn, nhưng cần nền tảng chắc.",
-              "explanationEn": "Inversion and radical centres extend circle geometry after fundamentals."
+              "explanationEn": "Inversion and radical centres extend circle geometry after fundamentals.",
+              "optionsEn": [
+                "Inversion or radical centre",
+                "Only averages",
+                "Regression equation",
+                "Only count permutations"
+              ]
             }
           ]
         }
