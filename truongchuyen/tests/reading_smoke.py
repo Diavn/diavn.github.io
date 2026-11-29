@@ -119,8 +119,20 @@ def run_case(browser, label: str, target: str, device: str, viewport: tuple[int,
                   "physics-v04: missing size preference")
             check(page.locator(".pr-settings [data-setting=paper]").count() == 1,
                   "physics-v04: missing paper preference")
-            check(horizontal_overflow(page) <= 4,
-                  f"physics-v04/{device}: page still has horizontal overflow")
+            overflow = horizontal_overflow(page)
+            if overflow > 4:
+                offenders = page.evaluate("""() => [...document.querySelectorAll('body *')]
+                    .map(el => {
+                      const r = el.getBoundingClientRect();
+                      return {tag:el.tagName.toLowerCase(), id:el.id,
+                              cls:String(el.className?.baseVal ?? el.className).slice(0,90),
+                              right:Math.round(r.right), left:Math.round(r.left),
+                              width:Math.round(r.width), scrollWidth:el.scrollWidth,
+                              text:(el.textContent || '').slice(0,70)};
+                    })
+                    .filter(o => o.right > window.innerWidth + 4 && o.width > 0)
+                    .sort((a,b) => b.right - a.right).slice(0,12)""")
+                raise AssertionError(f"physics-v04/{device}: overflow {overflow}px; offenders={offenders}")
             page.screenshot(path=str(OUT / f"{label}-{device}-top.png"))
         check(not errors, f"{label}/{device}: JavaScript page errors: {errors[:3]}")
         RESULTS.append({"page": label, "viewport": device, "status": "pass",
