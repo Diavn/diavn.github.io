@@ -39,7 +39,7 @@ function generate(level,ph){
  add("Có "+(25+v*7)+" viên bi, chia đều vào "+(5+v)+" hộp. Mỗi hộp có bao nhiêu viên?","There are "+(25+v*11)+" marbles shared equally into "+(5+v)+" boxes. How many per box?",v===0?5:6,"Chia đều số viên bi cho số hộp.","Divide marbles by boxes.","Counting");
  // replace malformed Vietnamese count for phase 1
  items[5].vi="Có "+(25+v*11)+" viên bi, chia đều vào "+(5+v)+" hộp. Mỗi hộp có bao nhiêu viên?";
- add("Một số chia 4 dư "+(1+v)+". Trong 10, 11, 12, 13, 14, số nào thỏa mãn?","Which of 10, 11, 12, 13, 14 leaves remainder "+(1+v)+" when divided by 4?",v===0?13:10,"Xét số dư khi chia cho 4.","Check each remainder modulo 4.","Number sense");
+ add("Một số chia 4 dư "+(1+v)+". Trong 10, 11, 12, 13, số nào thỏa mãn?","Which of 10, 11, 12, 13 leaves remainder "+(1+v)+" when divided by 4?",v===0?13:10,"Xét số dư khi chia cho 4.","Check each remainder modulo 4.","Number sense");
  add("Dãy 1, 4, 9, 16, ... có số tiếp theo là?","The next square number after 1, 4, 9, 16 is?",25,"Số chính phương tiếp theo 5².","The next square is 5².","Patterns");
  add("Có bao nhiêu số chẵn từ 1 đến "+(20+v*10)+"?","How many even integers lie between 1 and "+(20+v*10)+" inclusive?",10+5*v,"Cứ hai số có một số chẵn.","Half of the integers are even.","Number sense");
  add("Trong một tam giác, tổng ba góc bằng bao nhiêu độ?","What is the angle sum, in degrees, of a triangle?",180,"Tổng góc tam giác bằng 180°.","Angles sum to 180°.","Geometry");
