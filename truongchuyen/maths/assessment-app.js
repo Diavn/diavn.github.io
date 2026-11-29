@@ -29,7 +29,7 @@
   const previous=select.value;
   select.innerHTML=db.parts.map((p,i)=>'<option value="'+i+'">'+escape((lang==="vi"?p.titleVi:p.titleEn))+'</option>').join("");
   select.value=String(current);
-  intro.innerHTML='<p class="m-overline">A01-C05 · '+tr("PHẦN HỌC","LEARNING PART")+' '+(current+1)+'/3</p><h2>'+escape(lang==="vi"?part().titleVi:part().titleEn)+'</h2><p>'+tr("20 câu · 5 điểm/câu · một đáp án đúng · xem giải thích sau khi nộp","20 questions · 5 points each · one correct option · explanations after submission")+'</p>';
+  intro.innerHTML='<p class="m-overline">A01-C05 · '+tr("PHẦN HỌC","LEARNING PART")+' '+(current+1)+'/3</p><h2>'+escape(lang==="vi"?part().titleVi:part().titleEn)+'</h2><p>'+tr("20 câu · 5 điểm/câu · một đáp án đúng · xem giải thích sau khi nộp","20 questions · 5 points each · one correct option · explanations after submission")+'</p>'+'<div class="m-pdf-links"><a href="./books/VTalent_Maths_Assessment_'+escape(part().id)+'_VIE.pdf" lang="vi">PDF VIE · 20 '+tr('câu','items')+'</a><a href="./books/VTalent_Maths_Assessment_'+escape(part().id)+'_EN.pdf" lang="en">PDF EN · 20 '+tr('câu','items')+'</a></div>';
   const bank=part().questions;
   questions.innerHTML=bank.map((q,i)=>{
    const opts=orderFor(i),texts=lang==="en"?(q.optionsEn||q.options):q.options;
