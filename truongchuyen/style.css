@@ -20,3 +20,25 @@
 @media(max-width:1100px){.nav{gap:12px}.nav a{font-size:10px}.owner-details{padding:35px}}
 @media(max-width:800px){.owner-card{grid-template-columns:minmax(200px,.7fr) minmax(0,1.2fr)}.owner-details{padding:29px 26px}.owner-photo,.owner-photo img{min-height:420px}}
 @media(max-width:600px){.owner-card{grid-template-columns:1fr}.owner-photo{height:390px;min-height:0;display:flex;align-items:center;justify-content:center}.owner-photo img{width:100%;height:100%;min-height:0;object-fit:cover;object-position:center 18%}.owner-details{padding:28px 24px 30px}.owner-details h3{font-size:35px}.owner-role{font-size:13px}.owner-links .btn{font-size:11px}}
+
+
+/* V-TALENT Mathematics pathway, using the school visual system */
+.maths-home-feature{background:#f6f9f4;border:1px solid #dce6d9;padding:25px 29px 20px;margin:0 0 20px}
+.maths-home-heading{display:grid;grid-template-columns:60px minmax(0,1fr) auto;gap:18px;align-items:start}
+.maths-home-symbol{font:italic 40px var(--serif);color:#a58450;background:#edf2eb;width:59px;height:59px;border-radius:50%;display:grid;place-items:center;border:1px solid #d3dfd1}
+.maths-home-heading h3{font:600 24px/1.35 var(--serif);margin:5px 0 10px}
+.maths-home-heading p{font-size:12.5px;line-height:1.82;color:#5a7467;max-width:720px;margin:0 0 13px}
+.maths-home-heading .btn{white-space:nowrap;align-self:start}
+.maths-home-levels{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid #d7e5d7;margin-top:19px}
+.maths-home-levels a{display:flex;flex-direction:column;gap:8px;padding:18px 16px 12px;border-right:1px solid #d7e5d7;transition:background .2s}
+.maths-home-levels a:first-child{padding-left:0}
+.maths-home-levels a:last-child{border:0}
+.maths-home-levels a:hover{background:#e8f2e9}
+.maths-home-levels small{font-size:9px;color:#a38553;letter-spacing:.09em;font-weight:700}
+.maths-home-levels strong{font:600 19px/1.3 var(--serif);color:#244c45}
+.maths-home-levels span{font-size:10.5px;color:#5e7668;line-height:1.5}
+.maths-home-links,.maths-home-resource-links{display:flex;gap:20px;flex-wrap:wrap;margin:12px 0 4px}
+.maths-home-links a{font-size:11px;font-weight:700;color:#286a5d}
+.maths-home-resource-links a{margin:0}
+@media(max-width:1000px){.maths-home-heading{grid-template-columns:53px 1fr}.maths-home-heading .btn{grid-column:2;justify-self:start}.maths-home-levels{grid-template-columns:repeat(2,1fr)}.maths-home-levels a:nth-child(2){border:0}.maths-home-levels a:nth-child(-n+2){border-bottom:1px solid #d7e5d7}}
+@media(max-width:560px){.maths-home-feature{padding:18px}.maths-home-heading{grid-template-columns:1fr;gap:9px}.maths-home-heading .btn{grid-column:1}.maths-home-levels{grid-template-columns:1fr}.maths-home-levels a{padding:13px 3px!important;border-right:0!important;border-bottom:1px solid #d7e5d7}.maths-home-levels a:last-child{border-bottom:0}.maths-home-levels strong{font-size:18px}}
