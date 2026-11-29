@@ -1,4 +1,4 @@
-/* Bilingual, original 20-item mathematics assessments; mathematical review status in registry. */
+/* Original VI/EN source-aligned formative questions with independent proof task. */
 window.VTALENT_MATH_ASSESSMENTS={
   "version": "AMC12 2026-11-29 · A01-C01 S1–S3 completed",
   "notes": "New C01-S1 formative set: 20 authored bilingual items (6 easy, 8 intermediate, 6 advanced) with explanations and written proof transfer task. Not IRT-calibrated; source G01–G24 independently checked in CI.",
@@ -4801,6 +4801,558 @@ window.VTALENT_MATH_ASSESSMENTS={
             {
               "criterionEn": "Boundary cases and cross-check",
               "criterionVi": "Trường hợp biên và kiểm chứng",
+              "max": 3
+            }
+          ]
+        }
+      ]
+    },
+    "A01-C02": {
+      "titleVi": "Hình học đường tròn và phương tích",
+      "titleEn": "Circle Geometry and Power of a Point",
+      "parts": [
+        {
+          "id": "A01-C02-S1",
+          "titleVi": "2.1 Góc nội tiếp, tứ giác nội tiếp và Ptolemy",
+          "titleEn": "2.1 Inscribed Angles, Cyclic Quadrilaterals and Ptolemy",
+          "questions": [
+            {
+              "id": "A01-C02-S1-Q01",
+              "en": "An inscribed angle intercepts a minor arc of 110°. Find its measure.",
+              "vi": "Góc nội tiếp chắn cung nhỏ 110°. Tính số đo góc.",
+              "optionsEn": [
+                "55°",
+                "110°",
+                "220°",
+                "45°"
+              ],
+              "options": [
+                "55°",
+                "110°",
+                "220°",
+                "45°"
+              ],
+              "answer": 0,
+              "explanationEn": "An inscribed angle is half its intercepted arc: 110°/2=55°.",
+              "explanationVi": "Góc nội tiếp bằng nửa cung bị chắn: 110°/2=55°.",
+              "conceptCodes": [
+                "GEO-CIRC-BAS-01"
+              ],
+              "theoryRef": "A01-C02-S1",
+              "tier": "Foundation",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C02-S1-Q02",
+              "en": "An inscribed angle intercepts an arc of 140°. Find the angle.",
+              "vi": "Góc nội tiếp chắn cung 140°. Tính góc.",
+              "optionsEn": [
+                "70°",
+                "140°",
+                "40°",
+                "110°"
+              ],
+              "options": [
+                "70°",
+                "140°",
+                "40°",
+                "110°"
+              ],
+              "answer": 0,
+              "explanationEn": "The measure is 140°/2=70°.",
+              "explanationVi": "Số đo góc là 140°/2=70°.",
+              "conceptCodes": [
+                "GEO-CIRC-BAS-01"
+              ],
+              "theoryRef": "A01-C02-S1",
+              "tier": "Foundation",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C02-S1-Q03",
+              "en": "An inscribed angle of 37° intercepts an arc of what measure?",
+              "vi": "Góc nội tiếp bằng 37° chắn cung có số đo bao nhiêu?",
+              "optionsEn": [
+                "74°",
+                "37°",
+                "143°",
+                "148°"
+              ],
+              "options": [
+                "74°",
+                "37°",
+                "143°",
+                "148°"
+              ],
+              "answer": 0,
+              "explanationEn": "The intercepted arc has twice the inscribed angle: 2·37°=74°.",
+              "explanationVi": "Cung bị chắn bằng hai lần góc nội tiếp: 2·37°=74°.",
+              "conceptCodes": [
+                "GEO-CIRC-BAS-01"
+              ],
+              "theoryRef": "A01-C02-S1",
+              "tier": "Foundation",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C02-S1-Q04",
+              "en": "An inscribed angle is 48°. What central angle intercepts the same arc?",
+              "vi": "Góc nội tiếp 48°. Góc ở tâm chắn cùng cung bằng bao nhiêu?",
+              "optionsEn": [
+                "96°",
+                "48°",
+                "132°",
+                "144°"
+              ],
+              "options": [
+                "96°",
+                "48°",
+                "132°",
+                "144°"
+              ],
+              "answer": 0,
+              "explanationEn": "The central angle subtending the same arc is 2·48°=96°.",
+              "explanationVi": "Góc ở tâm cùng chắn cung gấp đôi góc nội tiếp: 96°.",
+              "conceptCodes": [
+                "GEO-CIRC-BAS-01"
+              ],
+              "theoryRef": "A01-C02-S1",
+              "tier": "Foundation",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C02-S1-Q05",
+              "en": "A triangle is inscribed in a circle with one side a diameter. What is the opposite angle?",
+              "vi": "Tam giác nội tiếp có một cạnh là đường kính. Góc đối diện cạnh đó bằng bao nhiêu?",
+              "optionsEn": [
+                "90°",
+                "45°",
+                "60°",
+                "120°"
+              ],
+              "options": [
+                "90°",
+                "45°",
+                "60°",
+                "120°"
+              ],
+              "answer": 0,
+              "explanationEn": "The angle at the third point subtends a semicircle, so equals half of 180°=90°.",
+              "explanationVi": "Góc đối diện đường kính chắn nửa đường tròn 180°, nên bằng 90°.",
+              "conceptCodes": [
+                "GEO-CIRC-BAS-01"
+              ],
+              "theoryRef": "A01-C02-S1",
+              "tier": "Foundation",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C02-S1-Q06",
+              "en": "In cyclic quadrilateral ABCD, angle A is 73°. Find angle C.",
+              "vi": "Tứ giác ABCD nội tiếp, góc A=73°. Tính góc C.",
+              "optionsEn": [
+                "107°",
+                "73°",
+                "117°",
+                "97°"
+              ],
+              "options": [
+                "107°",
+                "73°",
+                "117°",
+                "97°"
+              ],
+              "answer": 0,
+              "explanationEn": "Opposite angles in a cyclic quadrilateral sum to 180°; C=107°.",
+              "explanationVi": "Hai góc đối trong tứ giác nội tiếp bù nhau nên C=107°.",
+              "conceptCodes": [
+                "GEO-CIRC-BAS-01"
+              ],
+              "theoryRef": "A01-C02-S1",
+              "tier": "Intermediate",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C02-S1-Q07",
+              "en": "In cyclic quadrilateral ABCD, angle A is 120°. Find angle C.",
+              "vi": "Tứ giác ABCD nội tiếp có góc A=120°. Tìm góc C.",
+              "optionsEn": [
+                "60°",
+                "120°",
+                "70°",
+                "90°"
+              ],
+              "options": [
+                "60°",
+                "120°",
+                "70°",
+                "90°"
+              ],
+              "answer": 0,
+              "explanationEn": "C=180°−120°=60°.",
+              "explanationVi": "C=180°−120°=60°.",
+              "conceptCodes": [
+                "GEO-CIRC-BAS-01"
+              ],
+              "theoryRef": "A01-C02-S1",
+              "tier": "Intermediate",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C02-S1-Q08",
+              "en": "A convex quadrilateral has opposite interior angles of 100° and 70°. Can it be cyclic?",
+              "vi": "Tứ giác lồi có hai góc đối 100° và 70°. Tứ giác có nội tiếp không?",
+              "optionsEn": [
+                "No, their sum is 170°",
+                "Yes, every convex quadrilateral is cyclic",
+                "Yes, the sum is 180°",
+                "No, cyclicity requires all angles equal"
+              ],
+              "options": [
+                "Không, tổng góc chỉ 170°",
+                "Có, mọi tứ giác lồi đều nội tiếp",
+                "Có, tổng hai góc là 180°",
+                "Không, vì nội tiếp đòi mọi góc bằng nhau"
+              ],
+              "answer": 0,
+              "explanationEn": "The converse cyclic criterion requires supplementary opposite angles; 100°+70°=170°≠180°.",
+              "explanationVi": "Điều kiện nội tiếp cần hai góc đối bù nhau nhưng 100°+70°=170°, khác 180°.",
+              "conceptCodes": [
+                "GEO-CIRC-BAS-01"
+              ],
+              "theoryRef": "A01-C02-S1",
+              "tier": "Intermediate",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C02-S1-Q09",
+              "en": "A 3×4 rectangle is cyclic. Find the product of its two diagonal lengths.",
+              "vi": "Hình chữ nhật 3×4 nội tiếp đường tròn. Tính tích hai đường chéo.",
+              "optionsEn": [
+                "25",
+                "12",
+                "49",
+                "7"
+              ],
+              "options": [
+                "25",
+                "12",
+                "49",
+                "7"
+              ],
+              "answer": 0,
+              "explanationEn": "Each diagonal is 5, so their product is 5·5=25; Ptolemy also gives 3²+4²=25.",
+              "explanationVi": "Mỗi đường chéo dài 5 nên tích bằng 25; Ptolemy cũng cho 3²+4²=25.",
+              "conceptCodes": [
+                "GEO-CIRC-PTOLEMY-01"
+              ],
+              "theoryRef": "A01-C02-S1",
+              "tier": "Intermediate",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C02-S1-Q10",
+              "en": "A square has side length 5. Find its diagonal length.",
+              "vi": "Hình vuông cạnh 5 có đường chéo bao nhiêu?",
+              "optionsEn": [
+                "5√2",
+                "10",
+                "25",
+                "5"
+              ],
+              "options": [
+                "5√2",
+                "10",
+                "25",
+                "5"
+              ],
+              "answer": 0,
+              "explanationEn": "The diagonal d satisfies d²=5²+5²=50, so d=5√2.",
+              "explanationVi": "d²=5²+5²=50 nên d=5√2.",
+              "conceptCodes": [
+                "GEO-CIRC-PTOLEMY-01"
+              ],
+              "theoryRef": "A01-C02-S1",
+              "tier": "Intermediate",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C02-S1-Q11",
+              "en": "A 5×12 rectangle is cyclic. Find the length of a diagonal.",
+              "vi": "Hình chữ nhật 5×12 nội tiếp. Tính độ dài đường chéo.",
+              "optionsEn": [
+                "13",
+                "17",
+                "12",
+                "60"
+              ],
+              "options": [
+                "13",
+                "17",
+                "12",
+                "60"
+              ],
+              "answer": 0,
+              "explanationEn": "A diagonal is the hypotenuse of a 5–12–13 triangle.",
+              "explanationVi": "Đường chéo là cạnh huyền tam giác vuông 5–12–13 nên bằng 13.",
+              "conceptCodes": [
+                "GEO-CIRC-PTOLEMY-01"
+              ],
+              "theoryRef": "A01-C02-S1",
+              "tier": "Intermediate",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C02-S1-Q12",
+              "en": "A convex isosceles trapezoid has parallel bases 6 and 4, equal legs 5 and is cyclic. Find either diagonal.",
+              "vi": "Hình thang cân nội tiếp có hai đáy 6 và 4, hai cạnh bên 5. Tìm một đường chéo.",
+              "optionsEn": [
+                "7",
+                "6",
+                "5",
+                "√41"
+              ],
+              "options": [
+                "7",
+                "6",
+                "5",
+                "√41"
+              ],
+              "answer": 0,
+              "explanationEn": "The two diagonals are equal, say d. Ptolemy gives d²=6·4+5·5=49; hence d=7. The data are geometrically feasible.",
+              "explanationVi": "Hai đường chéo bằng d. Ptolemy cho d²=6·4+5·5=49 nên d=7. Cấu hình tồn tại vì chiều cao √24>0.",
+              "conceptCodes": [
+                "GEO-CIRC-PTOLEMY-01"
+              ],
+              "theoryRef": "A01-C02-S1",
+              "tier": "Advanced",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C02-S1-Q13",
+              "en": "In a cyclic quadrilateral, an interior angle is 74°. What is the opposite angle?",
+              "vi": "Trong tứ giác nội tiếp, một góc là 74°. Góc đối bằng?",
+              "optionsEn": [
+                "106°",
+                "74°",
+                "116°",
+                "104°"
+              ],
+              "options": [
+                "106°",
+                "74°",
+                "116°",
+                "104°"
+              ],
+              "answer": 0,
+              "explanationEn": "The opposite angle is 180°−74°=106°.",
+              "explanationVi": "Góc đối bằng 180°−74°=106°.",
+              "conceptCodes": [
+                "GEO-CIRC-BAS-01"
+              ],
+              "theoryRef": "A01-C02-S1",
+              "tier": "Intermediate",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C02-S1-Q14",
+              "en": "For a cyclic quadrilateral with angle A=48°, determine the opposite angle C.",
+              "vi": "Tứ giác nội tiếp có góc A=48°. Góc C bằng?",
+              "optionsEn": [
+                "132°",
+                "48°",
+                "142°",
+                "42°"
+              ],
+              "options": [
+                "132°",
+                "48°",
+                "142°",
+                "42°"
+              ],
+              "answer": 0,
+              "explanationEn": "C=180°−48°=132°.",
+              "explanationVi": "C=180°−48°=132°.",
+              "conceptCodes": [
+                "GEO-CIRC-BAS-01"
+              ],
+              "theoryRef": "A01-C02-S1",
+              "tier": "Intermediate",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C02-S1-Q15",
+              "en": "Two inscribed angles intercept the same arc and lie on the same side of its chord. What is their relation?",
+              "vi": "Hai góc nội tiếp cùng chắn một cung, hai đỉnh ở cùng phía dây. Quan hệ?",
+              "optionsEn": [
+                "They are equal",
+                "They are supplementary",
+                "Their sum is 90°",
+                "They are central angles"
+              ],
+              "options": [
+                "Bằng nhau",
+                "Bù nhau",
+                "Tổng 90°",
+                "Là góc ở tâm"
+              ],
+              "answer": 0,
+              "explanationEn": "Each inscribed angle is half the same intercepted arc; therefore the two measures are equal.",
+              "explanationVi": "Cùng bằng nửa cung bị chắn nên hai góc bằng nhau.",
+              "conceptCodes": [
+                "GEO-CIRC-BAS-01"
+              ],
+              "theoryRef": "A01-C02-S1",
+              "tier": "Intermediate",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C02-S1-Q16",
+              "en": "An inscribed angle intercepts an arc of 180°. What is the angle?",
+              "vi": "Góc nội tiếp chắn cung 180° bằng bao nhiêu?",
+              "optionsEn": [
+                "90°",
+                "180°",
+                "60°",
+                "45°"
+              ],
+              "options": [
+                "90°",
+                "180°",
+                "60°",
+                "45°"
+              ],
+              "answer": 0,
+              "explanationEn": "The inscribed angle subtending a semicircle is 180°/2=90°.",
+              "explanationVi": "Góc nội tiếp chắn nửa đường tròn bằng 180°/2=90°.",
+              "conceptCodes": [
+                "GEO-CIRC-BAS-01"
+              ],
+              "theoryRef": "A01-C02-S1",
+              "tier": "Intermediate",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C02-S1-Q17",
+              "en": "For a convex quadrilateral, which condition is sufficient to prove cyclicity?",
+              "vi": "Điều kiện nào đủ chứng minh tứ giác lồi nội tiếp?",
+              "optionsEn": [
+                "A pair of opposite interior angles sum to 180°",
+                "Its adjacent sides are unequal",
+                "Its diagonals are perpendicular",
+                "One angle is acute"
+              ],
+              "options": [
+                "Có một cặp góc đối bù nhau",
+                "Hai cạnh kề khác nhau",
+                "Hai đường chéo vuông góc",
+                "Một góc nhọn"
+              ],
+              "answer": 0,
+              "explanationEn": "The converse cyclic quadrilateral criterion applies to a convex quadrilateral with supplementary opposite angles.",
+              "explanationVi": "Điều kiện đảo: tứ giác lồi có hai góc đối bù nhau thì nội tiếp.",
+              "conceptCodes": [
+                "GEO-CIRC-BAS-01"
+              ],
+              "theoryRef": "A01-C02-S1",
+              "tier": "Advanced",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C02-S1-Q18",
+              "en": "A cyclic rectangle has sides 8 and 15. Determine each diagonal.",
+              "vi": "Hình chữ nhật nội tiếp có cạnh 8,15. Tính đường chéo.",
+              "optionsEn": [
+                "17",
+                "23",
+                "√161",
+                "15"
+              ],
+              "options": [
+                "17",
+                "23",
+                "√161",
+                "15"
+              ],
+              "answer": 0,
+              "explanationEn": "By Pythagoras each diagonal is √(8²+15²)=17; Ptolemy gives the same squared length 64+225=289.",
+              "explanationVi": "Pythagoras cho đường chéo √(8²+15²)=17; Ptolemy xác nhận bình phương bằng 64+225.",
+              "conceptCodes": [
+                "GEO-CIRC-PTOLEMY-01"
+              ],
+              "theoryRef": "A01-C02-S1",
+              "tier": "Intermediate",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C02-S1-Q19",
+              "en": "An inscribed angle intercepts a MAJOR arc of 240°. Find the angle.",
+              "vi": "Góc nội tiếp chắn CUNG LỚN 240°. Tính số đo góc.",
+              "optionsEn": [
+                "120°",
+                "60°",
+                "240°",
+                "90°"
+              ],
+              "options": [
+                "120°",
+                "60°",
+                "240°",
+                "90°"
+              ],
+              "answer": 0,
+              "explanationEn": "It is half the intercepted major arc, 240°/2=120°; the vertex lies on the complementary minor arc.",
+              "explanationVi": "Góc bằng nửa cung lớn bị chắn 240°/2=120°; đỉnh nằm trên cung nhỏ còn lại.",
+              "conceptCodes": [
+                "GEO-CIRC-BAS-01"
+              ],
+              "theoryRef": "A01-C02-S1",
+              "tier": "Advanced",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C02-S1-Q20",
+              "en": "For arbitrary convex quadrilateral ABCD, what is the general Ptolemy relation?",
+              "vi": "Với tứ giác lồi ABCD bất kỳ, quan hệ Ptolemy tổng quát nào đúng?",
+              "optionsEn": [
+                "AC·BD ≤ AB·CD+BC·DA",
+                "AC·BD = AB·CD+BC·DA always",
+                "AC·BD > AB·CD+BC·DA",
+                "AC·BD = 0"
+              ],
+              "options": [
+                "AC·BD ≤ AB·CD+BC·DA",
+                "Luôn có dấu bằng",
+                "AC·BD > AB·CD+BC·DA",
+                "AC·BD = 0"
+              ],
+              "answer": 0,
+              "explanationEn": "Ptolemy's inequality holds for any convex quadrilateral; equality is attained precisely when it is cyclic, in the nondegenerate configuration.",
+              "explanationVi": "Bất đẳng thức Ptolemy đúng với mọi tứ giác lồi; dấu bằng khi và chỉ khi nội tiếp, trong cấu hình không suy biến.",
+              "conceptCodes": [
+                "GEO-CIRC-PTOLEMY-01"
+              ],
+              "theoryRef": "A01-C02-S1",
+              "tier": "Advanced",
+              "origin": "original_teaching"
+            }
+          ],
+          "writtenTaskEn": "Prove Ptolemy's identity for a convex cyclic quadrilateral using a point on a diagonal and two pairs of similar triangles. Check it on a 3×4 rectangle and a 6–4 isosceles trapezoid of legs 5. Explain why cyclicity and the cyclic vertex order are necessary.",
+          "writtenTaskVi": "Chứng minh định lý Ptolemy trong tứ giác lồi nội tiếp bằng cách dựng một điểm trên đường chéo và hai cặp tam giác đồng dạng. Kiểm chứng với hình chữ nhật 3×4 và hình thang cân đáy 6,4, cạnh bên 5. Giải thích vì sao cần chứng minh nội tiếp và nêu đúng thứ tự bốn đỉnh.",
+          "rubric": [
+            {
+              "criterionEn": "Cyclic hypotheses and construction",
+              "criterionVi": "Giả thiết nội tiếp và dựng hình",
+              "max": 3
+            },
+            {
+              "criterionEn": "Complete similarity proof",
+              "criterionVi": "Chứng minh đầy đủ bằng đồng dạng",
+              "max": 4
+            },
+            {
+              "criterionEn": "Independent numerical and noncyclic checks",
+              "criterionVi": "Kiểm chứng số và phản ví dụ",
               "max": 3
             }
           ]
