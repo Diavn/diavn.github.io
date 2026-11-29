@@ -404,3 +404,17 @@
 .maths-site .m-quiz-summary p{font-size:14px;color:#48675B}
 @media(max-width:650px){.maths-site .m-choice-list{grid-template-columns:1fr}.maths-site .m-quiz-question{padding:16px 13px}.maths-site .m-quiz-picker{align-items:stretch;flex-direction:column}}
 @media print{.maths-site .m-quiz-picker,.maths-site #mQuizForm,.maths-site #mQuizFeedback{display:none!important}}
+
+/* Global mathematics contest directory: a source index, not a mirror. */
+.maths-site .m-comp-meta{font-size:12px;font-weight:700;color:#657D72}
+.maths-site .m-comp-tags{display:flex;flex-wrap:wrap;gap:5px}
+.maths-site .m-comp-tags span{font-size:10px;color:#466B5B;padding:4px 7px;border:1px solid #D4E1D7;border-radius:3px;background:#F0F5EF}
+.maths-site .m-comp-status{font-size:11px;color:#6A7168;font-style:italic}
+.maths-site .m-comp-links{margin-top:auto;display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+.maths-site .m-comp-links a{font-size:12px;font-weight:700;color:#286E61;text-decoration:none}
+.maths-site .m-comp-links a:hover{text-decoration:underline}
+.maths-site .m-competition-card{min-height:280px}
+.maths-site .m-lesson-assessment{margin-top:15px;padding:12px 16px;background:#E7F0E9;border-left:4px solid #567A62;border-radius:4px}
+.maths-site .m-lesson-assessment a{font-weight:700;text-decoration:none;color:#285F56}
+.maths-site .m-lesson-assessment a:hover{text-decoration:underline}
+.maths-site .m-quiz-picker input[type=search]{font:inherit;font-size:14px;min-height:44px;padding:9px 12px;border:1px solid #C7D9CD;border-radius:4px;background:#fff;width:min(92vw,280px)}
