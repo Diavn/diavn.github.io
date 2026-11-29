@@ -1,4 +1,4 @@
-/* Chapter catalogue: substantive online status requires full text, original exercises, and complete solutions. */
+/* Chapter catalogue: complete online chapters vs manuscript reading maps. */
 window.VTALENT_CHAPTERS={
   "updated": "2026-11-29",
   "amcPages": 475,
@@ -50,7 +50,9 @@ window.VTALENT_CHAPTERS={
         ]
       ],
       "onlineUrl": "./foundations-reader.html?id=G01",
-      "editorialNote": "Original bilingual teaching adaptation; not a verbatim PDF transcription."
+      "editorialNote": "Original bilingual teaching adaptation; not a verbatim PDF transcription.",
+      "pdfUrlVie": "./books/VTalent_Maths_Online_G01_VIE.pdf",
+      "pdfUrlEn": "./books/VTalent_Maths_Online_G01_EN.pdf"
     },
     {
       "id": "G02",
@@ -98,7 +100,9 @@ window.VTALENT_CHAPTERS={
         ]
       ],
       "onlineUrl": "./foundations-reader.html?id=G02",
-      "editorialNote": "New bilingual pedagogical adaptation; distinguish from manuscript PDF"
+      "editorialNote": "New bilingual pedagogical adaptation; distinguish from manuscript PDF",
+      "pdfUrlVie": "./books/VTalent_Maths_Online_G02_VIE.pdf",
+      "pdfUrlEn": "./books/VTalent_Maths_Online_G02_EN.pdf"
     },
     {
       "id": "G03",
@@ -152,7 +156,9 @@ window.VTALENT_CHAPTERS={
         ]
       ],
       "onlineUrl": "./foundations-reader.html?id=G03",
-      "editorialNote": "Original bilingual teaching adaptation; not a verbatim PDF transcription."
+      "editorialNote": "Original bilingual teaching adaptation; not a verbatim PDF transcription.",
+      "pdfUrlVie": "./books/VTalent_Maths_Online_G03_VIE.pdf",
+      "pdfUrlEn": "./books/VTalent_Maths_Online_G03_EN.pdf"
     },
     {
       "id": "G04",
@@ -200,7 +206,9 @@ window.VTALENT_CHAPTERS={
         ]
       ],
       "onlineUrl": "./foundations-reader.html?id=G04",
-      "editorialNote": "New bilingual pedagogical adaptation; distinguish from manuscript PDF"
+      "editorialNote": "New bilingual pedagogical adaptation; distinguish from manuscript PDF",
+      "pdfUrlVie": "./books/VTalent_Maths_Online_G04_VIE.pdf",
+      "pdfUrlEn": "./books/VTalent_Maths_Online_G04_EN.pdf"
     },
     {
       "id": "G05",
@@ -256,7 +264,9 @@ window.VTALENT_CHAPTERS={
         ]
       ],
       "onlineUrl": "./foundations-reader.html?id=G05",
-      "editorialNote": "New bilingual teaching adaptation with 12 original practice questions; source manuscript has a separate 24-exercise edition."
+      "editorialNote": "New bilingual teaching adaptation with 12 original practice questions; source manuscript has a separate 24-exercise edition.",
+      "pdfUrlVie": "./books/VTalent_Maths_Online_G05_VIE.pdf",
+      "pdfUrlEn": "./books/VTalent_Maths_Online_G05_EN.pdf"
     },
     {
       "id": "G06",
@@ -312,7 +322,9 @@ window.VTALENT_CHAPTERS={
         ]
       ],
       "onlineUrl": "./foundations-reader.html?id=G06",
-      "editorialNote": "New bilingual teaching adaptation with 12 original practice questions; source manuscript has a separate 24-exercise edition."
+      "editorialNote": "New bilingual teaching adaptation with 12 original practice questions; source manuscript has a separate 24-exercise edition.",
+      "pdfUrlVie": "./books/VTalent_Maths_Online_G06_VIE.pdf",
+      "pdfUrlEn": "./books/VTalent_Maths_Online_G06_EN.pdf"
     },
     {
       "id": "INV-CH",
@@ -379,7 +391,9 @@ window.VTALENT_CHAPTERS={
           3,
           4
         ]
-      ]
+      ],
+      "pdfUrlVie": "./books/VTalent_Maths_Online_INV-CH_VIE.pdf",
+      "pdfUrlEn": "./books/VTalent_Maths_Online_INV-CH_EN.pdf"
     },
     {
       "id": "A01-C01",
@@ -429,7 +443,9 @@ window.VTALENT_CHAPTERS={
       ],
       "onlineUrl": "./foundations-reader.html?id=A01-C01",
       "editorialNote": "Source-grounded bilingual online edition from AMC 12 Preparation Volume I Chapter 1: 3 lessons, 3 worked examples, 8 original exercises with complete end solutions and vector geometry figure. A4 PDF from the online edition is now hosted; no LaTeX source download is shown.",
-      "pdfUrl": "./books/VTalent_Maths_Online_A01-C01.pdf"
+      "pdfUrl": "./books/VTalent_Maths_Online_A01-C01.pdf",
+      "pdfUrlVie": "./books/VTalent_Maths_Online_A01-C01_VIE.pdf",
+      "pdfUrlEn": "./books/VTalent_Maths_Online_A01-C01_EN.pdf"
     },
     {
       "id": "A01-C02",
@@ -478,7 +494,9 @@ window.VTALENT_CHAPTERS={
       ],
       "onlineUrl": "./foundations-reader.html?id=A01-C02",
       "editorialNote": "Source-grounded bilingual author-manuscript conversion: 3 lessons, 3 worked examples, original G09–G16 practice, 8 complete solutions and a new secant/tangent SVG. Hosted A4 student PDF published through the verified HTML-to-PDF build; source .tex not exposed.",
-      "pdfUrl": "./books/VTalent_Maths_Online_A01-C02.pdf"
+      "pdfUrl": "./books/VTalent_Maths_Online_A01-C02.pdf",
+      "pdfUrlVie": "./books/VTalent_Maths_Online_A01-C02_VIE.pdf",
+      "pdfUrlEn": "./books/VTalent_Maths_Online_A01-C02_EN.pdf"
     },
     {
       "id": "A01-C03",
@@ -496,39 +514,40 @@ window.VTALENT_CHAPTERS={
       "pageEnd": 14,
       "volumeStart": 1,
       "volumeEnd": 29,
-      "status": "source-verified",
+      "status": "adapted-online",
       "parts": [
-        "Similarity and the geometry of scale",
-        "Homothety and rotation",
-        "Triangles, midpoints and rotated configurations",
-        "Graded practice and transfer",
-        "Complete solutions (volume appendix)"
+        "Similarity, parallel intercepts and area scale",
+        "Homothety, rotation and coordinates",
+        "Varignon theorem and midpoint quadrilateral",
+        "Equilateral rotation configurations",
+        "G17–G24 original practice and complete end-of-chapter solutions"
       ],
       "solutionsFrom": 23,
       "solutionsTo": 29,
       "pageReference": "rechecked against compiled PDF headings",
       "partLevels": [
         [
-          3,
-          4
+          3
         ],
         [
           3,
           4
         ],
         [
-          3,
           4
         ],
         [
-          3,
           4
         ],
         [
           3,
           4
         ]
-      ]
+      ],
+      "onlineUrl": "./foundations-reader.html?id=A01-C03",
+      "pdfUrlVie": "./books/VTalent_Maths_Online_A01-C03_VIE.pdf",
+      "pdfUrlEn": "./books/VTalent_Maths_Online_A01-C03_EN.pdf",
+      "editorialNote": "Source-grounded bilingual online edition adapted from the author's AMC 12 Preparation Volume I, Chapter 3, textbook pages 7–9 and Appendix A solutions pp. 19–20; all G17–G24 exercises and full paired solutions preserved in meaning. Two student PDF editions, VIE and EN. Independent peer review pending."
     },
     {
       "id": "A01-C04",
