@@ -1,0 +1,165 @@
+\documentclass[11pt,a4paper]{book}
+\usepackage[margin=24mm]{geometry}
+\usepackage{fontspec}
+\setmainfont{Noto Serif}
+\setsansfont{Noto Sans}
+\usepackage{amsmath,amssymb}
+\usepackage{hyperref}
+\usepackage[most]{tcolorbox}
+\usepackage{enumitem}
+\hypersetup{colorlinks=true,linkcolor=teal}
+\definecolor{teal}{HTML}{087D79}
+\newtcolorbox{learningbox}{breakable,colback=teal!5,colframe=teal!60}
+\begin{document}
+\begin{titlepage}\centering\vspace*{28mm}
+{\sffamily\large V-TALENT MATHEMATICS}\par\vspace{17mm}
+{\Huge\bfseries Pigeonhole Principle (Dirichlet)}\par\vspace{7mm}
+{\Large Nguyên lý Dirichlet: từ đếm đến chứng minh tồn tại}\par\vspace{21mm}
+{\Large Dr. Dang Minh Tuan}\par
+VNU University of Education\\Vietnam National University, Hanoi
+\vfill November 2026\\ Bilingual original teaching edition\\Level 1--3 differentiated
+\end{titlepage}
+\tableofcontents
+\chapter{Pigeonhole Principle (Dirichlet)}
+\section{Learning outcomes -- Mục tiêu}
+\subsection*{English}
+\begin{itemize}
+\item Identify objects and genuine categories (boxes).
+\item Apply elementary and generalized pigeonhole principles.
+\item Justify the forced existence of a crowded category.
+\item Construct categories using remainders or geometry.
+\end{itemize}
+\subsection*{Tiếng Việt}
+\begin{itemize}
+\item Nhận diện đúng đối tượng và các nhóm (ngăn kéo).
+\item Áp dụng nguyên lý Dirichlet cơ bản và dạng tổng quát.
+\item Giải thích tại sao một nhóm buộc phải chứa nhiều đối tượng.
+\item Tạo nhóm theo số dư và hình học.
+\end{itemize}
+\section{Mathematical foundations -- Kiến thức nền tảng}
+\subsection{Objects and boxes / Đối tượng và ngăn kéo}
+\noindent\textbf{Level(s):} L1\par
+\textbf{EN.} Thirteen people and twelve birth months form a typical example. If every month held at most one person, there would be at most twelve people, a contradiction.\par
+\textbf{VI.} 13 học sinh và 12 tháng sinh là một ví dụ. Nếu mỗi tháng chứa nhiều nhất một người, tổng chỉ có thể là 12; mâu thuẫn. Vậy có một tháng ít nhất hai học sinh.\par
+\begin{learningbox}\(N>k\Longrightarrow\) một ngăn có ít nhất hai đối tượng.\end{learningbox}
+\subsection{Generalized pigeonhole principle / Nguyên lý Dirichlet tổng quát}
+\noindent\textbf{Level(s):} L2\par
+\textbf{EN.} Among N objects in k groups, some group contains at least ⌈N/k⌉ objects. Otherwise, counting the maximum allowed in every group gives a contradiction.\par
+\textbf{VI.} Với N đối tượng chia vào k nhóm, nhóm đông nhất phải có ít nhất ⌈N/k⌉ đối tượng. Chứng minh bằng phản chứng: nếu mỗi nhóm ít hơn số ấy, tổng sẽ quá nhỏ.\par
+\begin{learningbox}\(\max_j n_j\ge\left\lceil\frac Nk\right\rceil\).\end{learningbox}
+\subsection{Residue-class pigeonholes / Tạo ngăn kéo bằng số dư}
+\noindent\textbf{Level(s):} L2, L3\par
+\textbf{EN.} Among n+1 integers, two have the same remainder on division by n. Their difference is divisible by n; grouping by residues turns counting into divisibility.\par
+\textbf{VI.} Với n+1 số nguyên, có hai số cùng số dư khi chia n. Hiệu của chúng chia hết cho n. Đây là cách biến một phép đếm thành mệnh đề chia hết.\par
+\begin{learningbox}\(a\equiv b\pmod n\Longrightarrow n\mid(a-b)\).\end{learningbox}
+\section{Generalized pigeonhole principle / Nguyên lý phân bố tổng quát}
+\noindent\textbf{EN.} When N objects are assigned to k categories (empty categories allowed, k≥1), some category contains at least ⌈N/k⌉ objects.\par
+\textbf{VI.} Với N đối tượng chia vào k nhóm không rỗng hoặc rỗng đều được, có một nhóm chứa ít nhất ⌈N/k⌉ đối tượng, với k≥1.\par
+\noindent\textbf{Proof / Chứng minh.} If each category had at most ⌈N/k⌉−1 objects, the total would be at most k(⌈N/k⌉−1)<N, a contradiction.\par Giả sử mọi nhóm có nhiều nhất ⌈N/k⌉−1 đối tượng. Tổng khi đó không quá k(⌈N/k⌉−1)<N, mâu thuẫn.\par
+\section{Worked examples -- Ví dụ có lời giải}
+\subsection*{Example 1: Shared birth month}
+\textbf{EN.} Prove that among 13 students, at least two were born in the same month.\par
+\textbf{VI.} Trong 13 học sinh, chứng minh có ít nhất hai em sinh cùng một tháng.\par
+\begin{learningbox}\textbf{Solution / Lời giải.} The 12 months are the 12 categories. Since 13>12, at least one month contains two students.\par 12 tháng là 12 nhóm. Vì 13>12, theo Dirichlet có tháng chứa ít nhất hai học sinh.\end{learningbox}
+\subsection*{Example 2: Coloured marbles}
+\textbf{EN.} Seventeen marbles come in four possible colours. Prove at least five share a colour.\par
+\textbf{VI.} Chọn 17 viên bi thuộc bốn màu. Chứng minh có ít nhất năm viên cùng màu.\par
+\begin{learningbox}\textbf{Solution / Lời giải.} If every colour had at most four marbles, there would be at most 16. Thus some colour appears at least five times.\par Nếu mỗi màu có nhiều nhất 4 viên thì tổng không quá 16. Mâu thuẫn với 17.\end{learningbox}
+\subsection*{Example 3: Remainder classes}
+\textbf{EN.} Show that among any 11 integers, two have a difference divisible by 10.\par
+\textbf{VI.} Chứng minh trong 11 số nguyên có hai số có hiệu chia hết cho 10.\par
+\begin{learningbox}\textbf{Solution / Lời giải.} There are ten remainder classes modulo 10. Two of eleven integers share a remainder, so their difference is a multiple of 10.\par Chỉ có 10 số dư khi chia 10. Hai trong 11 số có cùng số dư, nên hiệu chia hết cho 10.\end{learningbox}
+\subsection*{Example 4: Distance in a square}
+\textbf{EN.} Five points lie in a square of side length 2. Prove two are at distance at most √2.\par
+\textbf{VI.} Cho năm điểm trong hình vuông cạnh 2. Chứng minh có hai điểm cách nhau không quá √2.\par
+\begin{learningbox}\textbf{Solution / Lời giải.} Partition into four unit squares, assigning boundary points consistently. Two of the five points share a square, where the maximum distance is its diagonal √2.\par Chia hình vuông thành bốn hình vuông con cạnh 1, quy ước điểm biên thuộc một ô. Hai trong năm điểm cùng ô. Đường chéo ô bằng √2.\end{learningbox}
+\chapter{Graded exercises -- Bài tập phân tầng}
+\subsection*{G03-P01 (Level 1)}
+\textbf{English.} Eight sweets have two possible colours. At least how many share a colour?\par
+\textbf{Tiếng Việt.} Trong 8 viên kẹo có hai màu, ít nhất bao nhiêu viên cùng màu?\par\medskip
+\subsection*{G03-P02 (Level 1)}
+\textbf{English.} Ten individual socks have one of three colours. At least how many share a colour?\par
+\textbf{Tiếng Việt.} Trong 10 đôi tất thuộc 3 màu, nếu chỉ biết màu, ít nhất bao nhiêu chiếc cùng màu?\par\medskip
+\subsection*{G03-P03 (Level 1)}
+\textbf{English.} There are 13 students and 12 birth months. Must two share a month?\par
+\textbf{Tiếng Việt.} Có 13 học sinh và 12 tháng sinh. Có hai học sinh cùng tháng sinh không?\par\medskip
+\subsection*{G03-P04 (Level 1)}
+\textbf{English.} Seven birds are in three cages. At least how many share a cage?\par
+\textbf{Tiếng Việt.} Có 7 con chim trong 3 lồng. Có ít nhất bao nhiêu con chung một lồng?\par\medskip
+\subsection*{G03-P05 (Level 1)}
+\textbf{English.} With two possible colours, how many marbles guarantee at least three of one colour?\par
+\textbf{Tiếng Việt.} Để bảo đảm có ít nhất 3 viên cùng màu khi có hai màu, cần chọn ít nhất bao nhiêu viên?\par\medskip
+\subsection*{G03-P06 (Level 1)}
+\textbf{English.} Ten students choose among four teams. What is the minimum possible size of the largest team?\par
+\textbf{Tiếng Việt.} Có 10 học sinh chọn 4 đội. Số học sinh nhiều nhất ở một đội ít nhất bằng?\par\medskip
+\subsection*{G03-P07 (Level 2)}
+\textbf{English.} Given six integers, must two have a difference divisible by five?\par
+\textbf{Tiếng Việt.} Cho 6 số nguyên bất kỳ. Có hai số có hiệu chia hết cho 5 không?\par\medskip
+\subsection*{G03-P08 (Level 2)}
+\textbf{English.} Among twenty people, how many sharing a birth month can be guaranteed?\par
+\textbf{Tiếng Việt.} Trong 20 người, số người cùng tháng sinh ít nhất có thể bảo đảm là bao nhiêu?\par\medskip
+\subsection*{G03-P09 (Level 2)}
+\textbf{English.} Among 22 integers, at least how many have the same remainder modulo 5?\par
+\textbf{Tiếng Việt.} Có 22 số nguyên, ít nhất bao nhiêu số có cùng số dư khi chia 5?\par\medskip
+\subsection*{G03-P10 (Level 2)}
+\textbf{English.} Thirty-one positive integers are grouped by final digit. How many must share one final digit?\par
+\textbf{Tiếng Việt.} Có 31 số nguyên dương, chia theo chữ số tận cùng. Ít nhất bao nhiêu số có chữ số tận cùng giống nhau?\par\medskip
+\subsection*{G03-P11 (Level 2)}
+\textbf{English.} Choose 11 distinct integers from 1,...,20. Must two be consecutive?\par
+\textbf{Tiếng Việt.} Chọn 11 số nguyên trong tập 1,2,...,20. Có hai số liên tiếp không?\par\medskip
+\subsection*{G03-P12 (Level 3)}
+\textbf{English.} Five points in a square of side 2: prove a pair is at distance ≤√2. How many equal small squares suffice?\par
+\textbf{Tiếng Việt.} Cho 5 điểm trong hình vuông cạnh 2; chứng minh có hai điểm cách nhau không quá √2. Tìm số ô vuông con dùng để chứng minh.\par\medskip
+\chapter{Complete solutions -- Lời giải đầy đủ}
+\subsection*{G03-P01 (Level 1)}
+\textbf{Answer / Đáp án:} 4\par
+\textbf{English.} At least ⌈8/2⌉=4.\par
+\textbf{Tiếng Việt.} Theo Dirichlet, ⌈8/2⌉=4.\par\medskip
+\subsection*{G03-P02 (Level 1)}
+\textbf{Answer / Đáp án:} 4\par
+\textbf{English.} At least ⌈10/3⌉=4.\par
+\textbf{Tiếng Việt.} ⌈10/3⌉=4.\par\medskip
+\subsection*{G03-P03 (Level 1)}
+\textbf{Answer / Đáp án:} Có\par
+\textbf{English.} Yes, because 13>12.\par
+\textbf{Tiếng Việt.} 13>12 nên chắc chắn tồn tại một tháng trùng.\par\medskip
+\subsection*{G03-P04 (Level 1)}
+\textbf{Answer / Đáp án:} 3\par
+\textbf{English.} At least ⌈7/3⌉=3.\par
+\textbf{Tiếng Việt.} ⌈7/3⌉=3.\par\medskip
+\subsection*{G03-P05 (Level 1)}
+\textbf{Answer / Đáp án:} 5\par
+\textbf{English.} Four could be split 2+2, so five are necessary and sufficient.\par
+\textbf{Tiếng Việt.} Có thể chọn 2+2=4 mà chưa có 3 cùng màu, nên cần 5.\par\medskip
+\subsection*{G03-P06 (Level 1)}
+\textbf{Answer / Đáp án:} 3\par
+\textbf{English.} The largest team must have at least ⌈10/4⌉=3.\par
+\textbf{Tiếng Việt.} ⌈10/4⌉=3.\par\medskip
+\subsection*{G03-P07 (Level 2)}
+\textbf{Answer / Đáp án:} Có\par
+\textbf{English.} Five residue classes and six integers imply a matching pair.\par
+\textbf{Tiếng Việt.} Có năm lớp dư modulo 5; sáu số buộc có hai cùng lớp.\par\medskip
+\subsection*{G03-P08 (Level 2)}
+\textbf{Answer / Đáp án:} 2\par
+\textbf{English.} At least ⌈20/12⌉=2.\par
+\textbf{Tiếng Việt.} ⌈20/12⌉=2.\par\medskip
+\subsection*{G03-P09 (Level 2)}
+\textbf{Answer / Đáp án:} 5\par
+\textbf{English.} At least ⌈22/5⌉=5.\par
+\textbf{Tiếng Việt.} ⌈22/5⌉=5.\par\medskip
+\subsection*{G03-P10 (Level 2)}
+\textbf{Answer / Đáp án:} 4\par
+\textbf{English.} There are 10 last-digit classes, giving ⌈31/10⌉=4.\par
+\textbf{Tiếng Việt.} Có 10 chữ số tận cùng; ⌈31/10⌉=4.\par\medskip
+\subsection*{G03-P11 (Level 2)}
+\textbf{Answer / Đáp án:} Có\par
+\textbf{English.} Pair (1,2),(3,4),...,(19,20). Eleven selections force a complete pair, hence consecutive numbers.\par
+\textbf{Tiếng Việt.} Ghép 10 cặp (1,2),(3,4),...,(19,20). Trong 11 số có cặp được chọn đủ, là hai số liên tiếp.\par\medskip
+\subsection*{G03-P12 (Level 3)}
+\textbf{Answer / Đáp án:} 4\par
+\textbf{English.} Four unit squares suffice; two points share one, whose diagonal is √2.\par
+\textbf{Tiếng Việt.} Chia thành bốn ô cạnh 1, hai điểm cùng ô; khoảng cách không lớn hơn đường chéo √2.\par\medskip
+\chapter*{Provenance / Nguồn tài liệu}
+Pedagogical manuscript G03, 6 pages, related to the Gorbachev-inspired Dirichlet module; the new examples and graded exercises here are original.\par\medskip
+All exercise and solution texts are original teaching adaptations. This manuscript has received internal checking only and requires independent mathematical review before formal publication.
+\end{document}
