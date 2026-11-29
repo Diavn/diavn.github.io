@@ -1,4 +1,4 @@
-/* Chapter catalogue: distinguish complete online editions from reading maps. */
+/* Source-grounded Maths catalogue with editorial audit and live assessment status. */
 window.VTALENT_CHAPTERS={
   "updated": "2026-11-29",
   "amcPages": 475,
@@ -442,10 +442,14 @@ window.VTALENT_CHAPTERS={
         ]
       ],
       "onlineUrl": "./foundations-reader.html?id=A01-C01",
-      "editorialNote": "Source-grounded bilingual online edition from AMC 12 Preparation Volume I Chapter 1: 3 lessons, 3 worked examples, 8 original exercises with complete end solutions and vector geometry figure. A4 PDF from the online edition is now hosted; no LaTeX source download is shown.",
+      "editorialNote": "Source-grounded bilingual online edition from AMC 12 Preparation Volume I Chapter 1: 3 lessons, 3 worked examples, 8 original exercises with complete end solutions and vector geometry figure. A4 PDF from the online edition is now hosted; no LaTeX source download is shown. Source-key G01–G08 and Chapter 1 theorem domains checked in 24-problem independent QA G01–G24; C01-S1 authored assessment checked for 20 independently verified correct answers.",
       "pdfUrl": "./books/VTalent_Maths_Online_A01-C01.pdf",
       "pdfUrlVie": "./books/VTalent_Maths_Online_A01-C01_VIE.pdf",
-      "pdfUrlEn": "./books/VTalent_Maths_Online_A01-C01_EN.pdf"
+      "pdfUrlEn": "./books/VTalent_Maths_Online_A01-C01_EN.pdf",
+      "assessmentParts": [
+        "A01-C01-S1"
+      ],
+      "assessmentNote": "One reviewed original 20-question formative set for lesson 1.1 (triangle metric relations, areas and radii), with separate VI/EN PDFs, rational/numeric self-checks, and a 10-point written transfer rubric. Other C01 lessons' 20-item sets remain pending."
     },
     {
       "id": "A01-C02",
