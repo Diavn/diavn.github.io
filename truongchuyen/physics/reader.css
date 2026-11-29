@@ -63,3 +63,15 @@ body.pr-reading main .physics-figure svg{max-width:100%;height:auto}
  body.pr-reading .pr-bar{gap:4px 7px}
  body.pr-reading .pr-settings{gap:6px 10px}
 }
+
+
+/* V04 mobile QA: a long *inline* MathJax equation caused a 40px overflow
+   at a 390px viewport. Keep the equation intact and scrollable locally. */
+@media(max-width:700px){
+  body.pr-reading main mjx-container:not([display="true"]){
+    display:inline-block!important;max-width:100%!important;
+    overflow-x:auto!important;overflow-y:hidden!important;
+    vertical-align:middle;
+  }
+  body.pr-reading main article p{max-width:100%;min-width:0}
+}
