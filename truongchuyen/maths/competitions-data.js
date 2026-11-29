@@ -1,4 +1,4 @@
-/* Verified international mathematics contest year index, no copied contest content. */
+/* Source and rights-aware 2025–2026 competition directory. No official contest problem text copied. */
 window.VTALENT_COMPETITIONS={
   "dateChecked": "2026-11-29",
   "aggregator": "https://olimpicos.net/math/",
@@ -204,6 +204,46 @@ window.VTALENT_COMPETITIONS={
       "status": "Third-party competition index; university level",
       "vi": "Dành cho sinh viên đại học; chỉ dùng làm nội dung mở rộng Level 4, không coi là yêu cầu chuẩn AMC 12.",
       "en": "University-level contest: enrichment only, not a normal AMC 12 curriculum requirement."
+    },
+    {
+      "code": "VMO",
+      "name": "Vietnam National Mathematical Olympiad — HSG quốc gia",
+      "category": "national",
+      "level": [
+        4
+      ],
+      "official": "https://cdn.nhandan.vn/files/fdff11c3511f9f0e661c59ea7de0a9a14d45bb36fea217d69c90b9091e73317e/01toan.pdf",
+      "archive": "https://gioitoan.org/de-thi/vmo",
+      "country": "Vietnam",
+      "topic": [
+        "Geometry",
+        "Algebra",
+        "Number theory",
+        "Combinatorics"
+      ],
+      "status": "2025–2026 official stamped examination and solutions checked in PDF mirrored by Nhân Dân",
+      "vi": "Đề Toán HSG quốc gia 2025–2026 hai ngày; Câu 5 ngày 2 có hình học nâng cao và nhiều đường tròn, là nguồn bài toán đọc liên kết gốc.",
+      "en": "2025–2026 official national paper and marking guidance; Day 2 Problem 5 is advanced circle and transformation geometry. External PDF only."
+    },
+    {
+      "code": "TST",
+      "name": "Vietnam IMO Team Selection Test — TST",
+      "category": "national",
+      "level": [
+        4
+      ],
+      "official": null,
+      "archive": "https://diendantoanhoc.org/topic/197258-%C4%91%E1%BB%81-thi-tst-vi%E1%BB%87t-nam-2026/page-1?cal_id=&langid=2&setlanguage=1",
+      "country": "Vietnam",
+      "topic": [
+        "Geometry",
+        "Number theory",
+        "Combinatorics",
+        "Algebra"
+      ],
+      "status": "MoET officially confirmed 2026 selection competition, but a full primary original problem PDF has not been authenticated; community scans only",
+      "vi": "Nguồn thứ cấp về TST 2026; chưa xác minh đầy đủ bản đề gốc có dấu và quyền sao chép, không ghi các câu chưa kiểm chứng như đề chính thức.",
+      "en": "Third-party TST 2026 problem/solution references; primary original scan and reproduction licence remain unverified."
     }
   ],
   "yearResources": [
@@ -341,7 +381,53 @@ window.VTALENT_COMPETITIONS={
         "Problem solving"
       ],
       "checked": "2026-11-29"
+    },
+    {
+      "id": "VMO-2026-D1",
+      "competition": "VMO",
+      "year": 2026,
+      "paper": "National Mathematics Day 1, 25 Dec 2025 · four problems",
+      "source": "https://cdn.nhandan.vn/files/fdff11c3511f9f0e661c59ea7de0a9a14d45bb36fea217d69c90b9091e73317e/01toan.pdf",
+      "provenance": "Official stamped Vietnam MOET paper mirrored by Nhân Dân; one PDF includes both days and solutions",
+      "release": "Original Day 1 paper and official answer guidance; four questions",
+      "topic": [
+        "Algebra",
+        "Applied geometry",
+        "Number theory",
+        "Combinatorics"
+      ],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "VMO-2026-D2-GEO",
+      "competition": "VMO",
+      "year": 2026,
+      "paper": "National Mathematics Day 2, 26 Dec 2025 · Problem 5 geometry",
+      "source": "https://cdn.nhandan.vn/files/fdff11c3511f9f0e661c59ea7de0a9a14d45bb36fea217d69c90b9091e73317e/01toan.pdf",
+      "provenance": "Official stamped MOET paper and answer guidance, inspected by PDF screenshot",
+      "release": "Triangle reflections, midpoint, spiral similarity, cyclicity and second common circle intersection",
+      "topic": [
+        "Geometry",
+        "Olympiad",
+        "Transformations",
+        "Cyclic quadrilaterals"
+      ],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "TST-2026-INDEX",
+      "competition": "TST",
+      "year": 2026,
+      "paper": "IMO team selection · March 2026",
+      "source": "https://diendantoanhoc.org/topic/197258-%C4%91%E1%BB%81-thi-tst-vi%E1%BB%87t-nam-2026/page-1?cal_id=&langid=2&setlanguage=1",
+      "provenance": "Vietnam MOET confirms the selection event, while this problem scan/solution index is third-party community material",
+      "release": "Reference/geometry-problem index only; authoritative original paper PDF pending",
+      "topic": [
+        "Geometry",
+        "Proof"
+      ],
+      "checked": "2026-11-29"
     }
   ],
-  "version": "2026-11-29 year/source register"
+  "version": "2026-11-29 · VMO/TST rights-aware source integration"
 };
