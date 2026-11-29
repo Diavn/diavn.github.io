@@ -26,7 +26,7 @@ jobs:
           python-version: '3.12'
       - name: Install PDF and headless browser dependencies
         run: |
-          python -m pip install playwright==1.57.0 pymupdf>=1.24.0
+          python -m pip install playwright==1.57.0 'pymupdf>=1.24.0'
           python -m playwright install --with-deps chromium
       - name: Check and render complete language-specific student PDFs
         run: python truongchuyen/tests/publish_maths_language_pdfs.py
