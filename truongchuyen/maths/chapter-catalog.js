@@ -1,4 +1,4 @@
-/* Chapter catalogue: substantive online status requires sourced teaching text and full solutions. */
+/* Indexed chapters; complete online status is limited to verified authored text with solutions. */
 window.VTALENT_CHAPTERS={
   "updated": "2026-11-29",
   "amcPages": 475,
@@ -616,12 +616,13 @@ window.VTALENT_CHAPTERS={
       "pageEnd": 19,
       "volumeStart": 1,
       "volumeEnd": 29,
-      "status": "source-verified",
+      "status": "adapted-online",
       "parts": [
-        "A systematic plan for difficult problems",
-        "Eight integrated challenge problems",
-        "Graded practice and transfer",
-        "Complete solutions (volume appendix)"
+        "5.1 Represent, classify, choose, verify",
+        "5.2 Eight integrated olympiad challenges G33–G40",
+        "5.3 STEM modelling and further geometry extensions",
+        "20-item formative assessment after each of three lessons",
+        "Complete original G33–G40 end-of-chapter solutions"
       ],
       "solutionsFrom": 23,
       "solutionsTo": 29,
@@ -632,7 +633,9 @@ window.VTALENT_CHAPTERS={
           4
         ],
         [
-          3,
+          4
+        ],
+        [
           4
         ],
         [
@@ -640,10 +643,13 @@ window.VTALENT_CHAPTERS={
           4
         ],
         [
-          3,
           4
         ]
-      ]
+      ],
+      "onlineUrl": "./foundations-reader.html?id=A01-C05",
+      "pdfUrlVie": "./books/VTalent_Maths_Online_A01-C05_VIE.pdf",
+      "pdfUrlEn": "./books/VTalent_Maths_Online_A01-C05_EN.pdf",
+      "editorialNote": "Author-source Chapter 5, original G33–G40 mathematical solutions Appendix A.5; three bilingual lessons, three new guided examples, original eight book challenges and complete end solutions. Three lesson-specific formative sets of 20 questions (60 total), independent expert proof review and measurement calibration pending."
     },
     {
       "id": "A01-C06",
