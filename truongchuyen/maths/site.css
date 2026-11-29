@@ -282,3 +282,11 @@
 .maths-site .layout .problem details[open]{background:var(--study-solution);border-left-color:var(--study-solution-edge)}
 .maths-site .layout #foundation .box,.maths-site .layout #parity .box,.maths-site .layout #graphs .box,.maths-site .layout #monovariant .box{background:var(--study-theory)}
 @media print{.maths-site .m-assessment .question,.maths-site .m-assessment .result{background:white!important}}
+
+/* Invariants: clearly distinguish expository text and worked solutions */
+.maths-site .layout #foundation>p,.maths-site .layout #parity>p,.maths-site .layout #colouring>p,.maths-site .layout #graphs>p,.maths-site .layout #monovariant>p{
+ background:var(--study-theory);border-left:4px solid var(--study-theory-edge);padding:15px 20px;border-radius:5px
+}
+.maths-site .layout .worked{background:var(--study-solution);border:1px solid #C8DDCE;border-left:4px solid var(--study-solution-edge);border-radius:5px}
+.maths-site .layout .worked strong{color:#385D47}
+@media print{.maths-site .layout #foundation>p,.maths-site .layout #parity>p,.maths-site .layout #colouring>p,.maths-site .layout #graphs>p,.maths-site .layout #monovariant>p,.maths-site .layout .worked{background:white!important}}
