@@ -1,7 +1,7 @@
-/* V-TALENT bilingual original teaching adaptations. Topic pointers are not source text reproductions. */
+/* Bilingual educational online editions. All full-text records have complete solution pairs. */
 window.VTALENT_FOUNDATIONS={
-  "edition": "1.2 · 2026-11-29",
-  "status": "Six bilingual teaching adaptations G01–G06 with 12 newly authored practice items and paired end-of-chapter solutions each; one separate Invariants chapter. Internal editorial QA only.",
+  "edition": "1.3 · 2026-11-29",
+  "status": "Seven bilingual adapted foundation chapters plus one authored AMC12 Advanced Triangle Geometry chapter and a separate invariants chapter. Only source-grounded chapters count as complete.",
   "chapters": [
     {
       "id": "G01",
@@ -1386,6 +1386,179 @@ window.VTALENT_FOUNDATIONS={
           "9+3−1",
           "Vì 11+1=9+3, đặt vật với quả cân 1 một bên và 9,3 bên kia.",
           "Because 11+1=9+3, place the object and 1 on one pan, and 9 and 3 on the other.",
+          4
+        ]
+      ]
+    },
+    {
+      "id": "A01-C01",
+      "primary": 3,
+      "levels": [
+        3,
+        4
+      ],
+      "title": "Advanced Triangle Geometry",
+      "titleVi": "Hình học tam giác nâng cao",
+      "source": "Based on Dr. Dang Minh Tuan, AMC 12 Preparation Revised Edition, Volume I, Chapter 1, Advanced Triangle Geometry (original manuscript chapter pages 1–3 and Appendix A solution pages 18–19). Eight original author-created exercises G01–G08 and their solutions are adapted from that manuscript into a bilingual web reader. Not a reproduction of official AMC past-paper text.",
+      "outcomes": {
+        "en": [
+          "Use metric identities to connect sides, angles, circumradii, inradii and areas.",
+          "Find angle-bisector and median lengths and explain the assumptions of each formula.",
+          "Apply Ceva's and Menelaus's theorems to concurrent or collinear configurations.",
+          "Construct complete arguments using area ratios, a countercheck and appropriate directed configurations."
+        ],
+        "vi": [
+          "Dùng hệ thức lượng để liên hệ cạnh, góc, bán kính ngoại tiếp, nội tiếp và diện tích.",
+          "Tính độ dài phân giác, trung tuyến và làm rõ giả thiết sử dụng từng công thức.",
+          "Vận dụng định lý Ceva và Menelaus trong cấu hình đồng quy hoặc thẳng hàng.",
+          "Trình bày lập luận hoàn chỉnh bằng tỉ số diện tích, kiểm chứng kết quả và xác định đúng điểm nằm ngoài tam giác."
+        ]
+      },
+      "lessons": [
+        {
+          "id": "A01-C01-S1",
+          "levels": [
+            3
+          ],
+          "titleEn": "Metric relations beyond Pythagoras",
+          "titleVi": "Hệ thức lượng trong tam giác",
+          "en": "Let a=BC, b=CA, c=AB, and let A, B, C be the opposite angles. The laws of cosines and sines convert between side lengths and angles. If K denotes area, s semiperimeter, r inradius and R circumradius, combine Heron's formula with K=rs=abc/(4R). Always match a named angle to its opposite side.",
+          "vi": "Đặt a=BC, b=CA, c=AB và A, B, C lần lượt là các góc đối diện. Định lý cosin và sin giúp chuyển đổi giữa độ dài cạnh và số đo góc. Với K là diện tích, s là nửa chu vi, r là bán kính nội tiếp và R là bán kính ngoại tiếp, ta có thể kết hợp công thức Heron với K=rs=abc/(4R). Phải ghép đúng góc và cạnh đối diện.",
+          "math": "\\[\na^2=b^2+c^2-2bc\\cos A,\\quad \\frac a{\\sin A}=\\frac b{\\sin B}=\\frac c{\\sin C}=2R.\n\\]\n\\[\nK=\\frac12 bc\\sin A=rs=\\frac{abc}{4R},\\qquad\ns=\\frac{a+b+c}{2},\\quad K=\\sqrt{s(s-a)(s-b)(s-c)}.\n\\]"
+        },
+        {
+          "id": "A01-C01-S2",
+          "levels": [
+            3
+          ],
+          "titleEn": "Angle bisectors, medians, and Stewart's theorem",
+          "titleVi": "Phân giác, trung tuyến và định lý Stewart",
+          "en": "When the internal angle bisector AD meets BC at D, the segment ratio equals the adjacent-side ratio. The bisector length follows from Stewart's theorem, while the median has a separate length formula. The formulas do not apply to arbitrary cevians without the required assumptions.",
+          "vi": "Khi phân giác trong AD cắt BC tại D, tỉ số hai đoạn trên BC bằng tỉ số hai cạnh kề góc A. Độ dài phân giác được suy ra từ định lý Stewart, còn trung tuyến có công thức độ dài riêng. Không được áp dụng công thức phân giác cho một đường cevian bất kỳ.",
+          "math": "\\[\n\\frac{BD}{DC}=\\frac{AB}{AC}=\\frac cb,\\quad\nAD^2=bc-BD\\cdot DC,\\quad\nm_a=\\frac12\\sqrt{2b^2+2c^2-a^2}.\n\\]"
+        },
+        {
+          "id": "A01-C01-S3",
+          "levels": [
+            4
+          ],
+          "titleEn": "Ceva, Menelaus, and area-ratio reasoning",
+          "titleVi": "Ceva, Menelaus và lập luận bằng tỉ số diện tích",
+          "en": "For points D on BC, E on CA and F on AB, Ceva identifies concurrency of AD, BE, CF. When F lies beyond B on the line AB and D,E are on the other sides, Menelaus identifies collinearity. Both involve a product of ratios equal to one in the specified configurations. Their geometric meanings differ; the external point must not be overlooked.",
+          "vi": "Với D thuộc BC, E thuộc CA và F thuộc AB, định lý Ceva xác định điều kiện để AD, BE, CF đồng quy. Nếu F nằm ngoài đoạn AB về phía B, còn D và E nằm trên hai cạnh kia, định lý Menelaus xác định điều kiện thẳng hàng. Cả hai có tích các tỉ số bằng một trong những cấu hình đã nêu, nhưng mang ý nghĩa hình học khác nhau. Điểm nằm ngoài tam giác là giả thiết quan trọng.",
+          "math": "\\[\n\\frac{BD}{DC}\\cdot\\frac{CE}{EA}\\cdot\\frac{AF}{FB}=1.\n\\]\n\\(\\text{Ceva: concurrency; Menelaus (specified external configuration): collinearity.}\\)"
+        }
+      ],
+      "theorem": {
+        "nameEn": "Stewart's theorem",
+        "nameVi": "Định lý Stewart",
+        "en": "In triangle ABC, let D be on BC, with BD=m, DC=n and BC=a=m+n. Let AB=c, AC=b and AD=d. Then b²m+c²n=a(d²+mn).",
+        "vi": "Trong tam giác ABC, lấy D trên BC, BD=m, DC=n, BC=a=m+n. Gọi AB=c, AC=b và AD=d. Khi đó b²m+c²n=a(d²+mn).",
+        "proofEn": "Place B=(0,0), C=(a,0), D=(m,0), A=(u,v). Then c²=u²+v², b²=(u−a)²+v² and d²=(u−m)²+v². Expand b²m+c²n−a(d²+mn); all terms cancel using n=a−m. Hence the identity holds.",
+        "proofVi": "Đặt B=(0,0), C=(a,0), D=(m,0), A=(u,v). Ta có c²=u²+v², b²=(u−a)²+v² và d²=(u−m)²+v². Khai triển b²m+c²n−a(d²+mn), mọi hạng tử triệt tiêu do n=a−m; suy ra đẳng thức.",
+        "levels": [
+          3,
+          4
+        ]
+      },
+      "examples": [
+        {
+          "levels": [
+            3
+          ],
+          "nameEn": "Heron's formula and inradius",
+          "nameVi": "Diện tích Heron và bán kính nội tiếp",
+          "qEn": "A triangle has AB=13, AC=15 and BC=14. Determine its area and inradius.",
+          "qVi": "Tam giác có AB=13, AC=15 và BC=14. Tính diện tích và bán kính đường tròn nội tiếp.",
+          "solEn": "The semiperimeter is s=(13+15+14)/2=21. Heron gives K=√(21·8·6·7)=84. Since K=rs, the inradius is r=84/21=4.",
+          "solVi": "Nửa chu vi s=(13+15+14)/2=21. Theo Heron, K=√(21·8·6·7)=84. Vì K=rs nên r=84/21=4."
+        },
+        {
+          "levels": [
+            3
+          ],
+          "nameEn": "Internal angle bisector length",
+          "nameVi": "Độ dài phân giác trong",
+          "qEn": "In triangle ABC, AB=10, AC=14 and BC=12. The internal bisector of A meets BC at D. Find AD.",
+          "qVi": "Trong tam giác ABC, AB=10, AC=14, BC=12. Phân giác trong của góc A cắt BC tại D. Tính AD.",
+          "solEn": "BD:DC=10:14=5:7, and BD+DC=12, so BD=5, DC=7. The bisector identity gives AD²=AB·AC−BD·DC=140−35=105. Thus AD=√105.",
+          "solVi": "Theo định lý phân giác, BD:DC=10:14=5:7; vì BC=12 nên BD=5, DC=7. Công thức độ dài phân giác cho AD²=10·14−5·7=105. Vậy AD=√105."
+        },
+        {
+          "levels": [
+            4
+          ],
+          "nameEn": "Ceva and concurrency",
+          "nameVi": "Định lý Ceva và đồng quy",
+          "qEn": "Three cevians through A, B and C are concurrent. If BD:DC=2:3 and CE:EA=3:4, determine AF:FB.",
+          "qVi": "Ba đường cevian qua A, B, C đồng quy. Biết BD:DC=2:3 và CE:EA=3:4, hãy tìm AF:FB.",
+          "solEn": "Ceva yields (2/3)(3/4)(AF/FB)=1. Therefore AF/FB=2 and AF:FB=2:1.",
+          "solVi": "Theo Ceva, (2/3)(3/4)(AF/FB)=1. Suy ra AF/FB=2, hay AF:FB=2:1."
+        }
+      ],
+      "exercises": [
+        [
+          "Trong tam giác ABC, AB=13, AC=15, BC=14. Tính cos A.",
+          "In triangle ABC, AB=13, AC=15 and BC=14. Compute cos A.",
+          "33/65",
+          "Vì BC đối diện A, định lý cosin cho 14²=13²+15²−2·13·15 cos A. Do đó 390 cos A=169+225−196=198, nên cos A=33/65.",
+          "Since BC is opposite A, the cosine law gives 14²=13²+15²−2·13·15 cos A. Thus 390 cos A=169+225−196=198 and cos A=33/65.",
+          3
+        ],
+        [
+          "Góc A=30°, góc B=45° và BC=6. Tính CA.",
+          "If A=30°, B=45° and BC=6, find CA.",
+          "6√2",
+          "Theo định lý sin, CA/sin45°=BC/sin30°=6/(1/2). Vậy CA=6(√2/2)/(1/2)=6√2.",
+          "By the sine law, CA/sin45°=6/sin30°. Hence CA=6(√2/2)/(1/2)=6√2.",
+          3
+        ],
+        [
+          "Trong tam giác ABC, AB=10, AC=15, BC=20. Phân giác trong góc A cắt BC tại D. Tính BD.",
+          "In triangle ABC, AB=10, AC=15, BC=20. The internal bisector of A meets BC at D. Find BD.",
+          "8",
+          "Định lý phân giác cho BD/DC=10/15=2/3. Tổng BD+DC=20 nên BD=20·2/(2+3)=8.",
+          "The angle-bisector theorem yields BD/DC=10/15=2/3. Since BD+DC=20, BD=20·2/5=8.",
+          3
+        ],
+        [
+          "Tam giác có các cạnh 13,13,10. Tính độ dài trung tuyến đến cạnh 10.",
+          "A triangle has side lengths 13,13,10. Find the median to the side of length 10.",
+          "12",
+          "Trong tam giác cân, trung tuyến đến đáy đồng thời là đường cao. Nửa đáy bằng 5. Áp dụng Pythagoras, trung tuyến dài √(13²−5²)=√144=12.",
+          "In the isosceles triangle, the median to the base is also perpendicular to it. Half the base is 5, so its length is √(13²−5²)=12.",
+          3
+        ],
+        [
+          "Trong tam giác ABC, AB=10, AC=14, BC=12. Tính độ dài phân giác trong từ A.",
+          "In triangle ABC with AB=10, AC=14 and BC=12, determine the length of the internal bisector from A.",
+          "√105",
+          "BD:DC=10:14=5:7, suy ra BD=5 và DC=7. Công thức phân giác: AD²=10·14−5·7=105 nên AD=√105.",
+          "The bisector divides BC in the ratio 5:7, so BD=5, DC=7. Using Stewart's corollary, AD²=10·14−5·7=105, hence AD=√105.",
+          3
+        ],
+        [
+          "Hai trung tuyến AM và BN cắt nhau tại G. Hãy tìm AG:GM và giải thích bằng lập luận chứ không chỉ trích dẫn định lý trọng tâm.",
+          "Medians AM and BN meet at G. Determine AG:GM and justify rather than only quoting the centroid rule.",
+          "2:1",
+          "Với vectơ vị trí a,b,c của A,B,C, trung điểm M của BC có vectơ (b+c)/2. Trọng tâm g=(a+b+c)/3=a+(2/3)(M−a) nằm trên AM và tương tự nằm trên BN. Vì AG=(2/3)AM và GM=(1/3)AM nên AG:GM=2:1.",
+          "Let vertex position vectors be a,b,c and M=(b+c)/2. The point g=(a+b+c)/3=a+(2/3)(M−a) lies on AM and likewise on BN. Hence AG/AM=2/3, GM/AM=1/3, so AG:GM=2:1.",
+          3
+        ],
+        [
+          "Các đường AD, BE, CF đồng quy tại P trong tam giác ABC. Biết BD:DC=2:3 và CE:EA=3:4. Tìm [ABP]:[BCP]:[CAP] và giải thích cách suy ra AF:FB.",
+          "In triangle ABC, cevians AD, BE and CF concur at interior P. Given BD:DC=2:3 and CE:EA=3:4, find [ABP]:[BCP]:[CAP], then determine AF:FB.",
+          "4:3:6; 2:1",
+          "Vì P nằm trên AD, hai tam giác BPD và CPD cùng đường cao xuống BC nên [BPD]:[CPD]=2:3; từ đó [ABP]:[ACP]=2:3. Vì P nằm trên BE, ta có [BCP]:[ABP]=CE:EA=3:4. Đặt [ABP]=4t, suy ra [BCP]=3t, [CAP]=6t. Theo Ceva, AF/FB=(DC/BD)(EA/CE)= (3/2)(4/3)=2; vì vậy tỉ số yêu cầu là 4:3:6 và 2:1.",
+          "Since P lies on AD, triangles BPD and CPD share the altitude to BC, so their areas are in ratio 2:3; subtracting these areas from ABD and ACD gives [ABP]:[ACP]=2:3. Similarly, P on BE gives [BCP]:[ABP]=CE:EA=3:4. Taking [ABP]=4t yields [BCP]=3t and [CAP]=6t. Ceva then gives AF/FB=(DC/BD)(EA/CE)=(3/2)(4/3)=2; the results are 4:3:6 and 2:1.",
+          4
+        ],
+        [
+          "D thuộc BC, E thuộc CA; F nằm ngoài đoạn AB về phía B và D,E,F thẳng hàng. Nếu BD:DC=1:2 và CE:EA=1:3, hãy tìm AF:FB.",
+          "D lies on BC, E on CA and F beyond B on ray AB; D,E,F are collinear. If BD:DC=1:2 and CE:EA=1:3, find AF:FB.",
+          "6:1",
+          "Áp dụng Menelaus với cấu hình có F nằm ngoài cạnh AB: (BD/DC)(CE/EA)(AF/FB)=1. Do (1/2)(1/3)(AF/FB)=1, suy ra AF:FB=6:1. Tỉ số >1 phù hợp với F ngoài B.",
+          "By Menelaus, (BD/DC)(CE/EA)(AF/FB)=1 for the specified external configuration. Thus (1/2)(1/3)(AF/FB)=1, so AF:FB=6:1, consistent with F beyond B.",
           4
         ]
       ]
