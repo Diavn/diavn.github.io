@@ -1,4 +1,4 @@
-/* Chapter register aligned to manuscript TOCs checked 2026-11-29. Page numbers refer to compiled PDF editions (AMC complete 475 pages; Olympic Mathematics six modules 61 pages), NOT official MAA/Gorbachev edition pages. Levels are editorial recommendations, not psychometrically validated placements. */
+/* Chapter register aligned to manuscript TOCs checked 2026-11-29. Online adaptation status is distinct from source PDF transcription. */
 window.VTALENT_CHAPTERS={
   "updated": "2026-11-29",
   "amcPages": 475,
@@ -20,7 +20,7 @@ window.VTALENT_CHAPTERS={
       "pageEnd": 13,
       "volumeStart": 1,
       "volumeEnd": 61,
-      "status": "source-verified",
+      "status": "adapted-online",
       "parts": [
         "Assignments and exclusion tables",
         "Mathematical matching",
@@ -48,7 +48,9 @@ window.VTALENT_CHAPTERS={
         [
           2
         ]
-      ]
+      ],
+      "onlineUrl": "./foundations-reader.html?id=G01",
+      "editorialNote": "Original bilingual teaching adaptation; not a verbatim PDF transcription."
     },
     {
       "id": "G02",
@@ -113,7 +115,7 @@ window.VTALENT_CHAPTERS={
       "pageEnd": 26,
       "volumeStart": 1,
       "volumeEnd": 61,
-      "status": "source-verified",
+      "status": "adapted-online",
       "parts": [
         "Pigeonhole principle and proof",
         "Strategic construction",
@@ -146,7 +148,9 @@ window.VTALENT_CHAPTERS={
           2,
           3
         ]
-      ]
+      ],
+      "onlineUrl": "./foundations-reader.html?id=G03",
+      "editorialNote": "Original bilingual teaching adaptation; not a verbatim PDF transcription."
     },
     {
       "id": "G04",
