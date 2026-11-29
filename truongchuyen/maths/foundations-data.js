@@ -1,4 +1,4 @@
-/* Bilingual author manuscripts and new worked pedagogical examples. */
+/* Bilingual author manuscript study chapters with verified full solutions. */
 window.VTALENT_FOUNDATIONS={
   "edition": "1.8 · 2026-11-29",
   "status": "Five complete source-grounded Advanced Geometry I chapters plus STEM Chapter 6 (four S-series problems), the six G foundation series and Invariants; remaining 91 chapter maps pending.",
@@ -2268,7 +2268,7 @@ window.VTALENT_FOUNDATIONS={
       ],
       "title": "Geometry in STEM: Models and Applications",
       "titleVi": "Hình học trong STEM: Mô hình và ứng dụng",
-      "source": "Source-grounded adaptation of Dr. Dang Minh Tuan, AMC 12 Preparation: Advanced Geometry I, Chapter 6, chapter-local pp. 15–17, Appendix A.6 solutions pp. 21–22 (A01-C06_L3_L3_L4.pdf in the original author archive). Retains four original author-created exercises S01–S04 with the exact underlying conditions and answers, plus section 6.5 modelling judgment. Distinct added worked examples are explicitly newly authored. Third-party AMC question text is not reproduced; the book refers by link only to 2025 AMC 12B Problem 12.",
+      "source": "Source-grounded adaptation of Dr. Dang Minh Tuan, AMC 12 Preparation: Advanced Geometry I, Chapter 6, chapter-local pp. 15–17, Appendix A.6 solutions p. 21 (A01-C06_L3_L3_L4.pdf in the original author archive). Retains four original author-created exercises S01–S04 with the exact underlying conditions and answers, plus section 6.5 modelling judgment. Distinct added worked examples are explicitly newly authored. Third-party AMC question text is not reproduced; the book refers by link only to 2025 AMC 12B Problem 12.",
       "outcomes": {
         "en": [
           "Build a coordinate model for triangulation and derive a target location with explicit angle and projection assumptions.",
