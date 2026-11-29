@@ -1,7 +1,7 @@
-/* Original bilingual formative mathematics lesson assessments. */
+/* Original bilingual formative assessment tasks and source-aligned modelling judgment. */
 window.VTALENT_MATH_ASSESSMENTS={
   "version": "A01-C05/C06-2026-11-29",
-  "notes": "A01-C05: 3x20; A01-C06: 5x20 when completed. Original formative bilingual tasks, no psychometric calibration; not official contest questions.",
+  "notes": "A01-C05 3x20, A01-C06 5x20 original bilingual formative items; not IRT calibrated or official contest questions.",
   "chapters": {
     "A01-C05": {
       "titleEn": "Integrated Olympiad Challenges",
@@ -3145,6 +3145,412 @@ window.VTALENT_MATH_ASSESSMENTS={
               "answer": 0,
               "explanationVi": "Cạnh ngang vuông góc cạnh đứng, dùng Pythagoras.",
               "explanationEn": "The horizontal and vertical legs are perpendicular."
+            }
+          ]
+        },
+        {
+          "id": "A01-C06-S5",
+          "titleVi": "6.5 Phán đoán khi mô hình hóa",
+          "titleEn": "6.5 Modelling judgment and validation",
+          "questions": [
+            {
+              "vi": "Với góc đo cố định, đường chuẩn 80 m cho độ cao 40 m. Khi đường chuẩn thành 80.8 m, dự đoán độ cao mới?",
+              "en": "At fixed survey angles, baseline 80 m predicts height 40 m. With new baseline 80.8 m, what is the new height?",
+              "options": [
+                "40.4 m",
+                "41.4 m",
+                "42.4 m",
+                "39.4 m"
+              ],
+              "optionsEn": [
+                "40.4 m",
+                "41.4 m",
+                "42.4 m",
+                "39.4 m"
+              ],
+              "answer": 0,
+              "explanationVi": "Vì h=kL nên h_mới=40·80.8/80=40.4 m.",
+              "explanationEn": "At fixed angles, h=kL, so new height is 40×80.8/80=40.4 m."
+            },
+            {
+              "vi": "Với góc đo cố định, đường chuẩn 100 m cho độ cao 50 m. Khi đường chuẩn thành 102 m, dự đoán độ cao mới?",
+              "en": "At fixed survey angles, baseline 100 m predicts height 50 m. With new baseline 102 m, what is the new height?",
+              "options": [
+                "51 m",
+                "52 m",
+                "53 m",
+                "50 m"
+              ],
+              "optionsEn": [
+                "51 m",
+                "52 m",
+                "53 m",
+                "50 m"
+              ],
+              "answer": 0,
+              "explanationVi": "Vì h=kL nên h_mới=50·102/100=51 m.",
+              "explanationEn": "At fixed angles, h=kL, so new height is 50×102/100=51 m."
+            },
+            {
+              "vi": "Với góc đo cố định, đường chuẩn 80 m cho độ cao 40 m. Khi đường chuẩn thành 84 m, dự đoán độ cao mới?",
+              "en": "At fixed survey angles, baseline 80 m predicts height 40 m. With new baseline 84 m, what is the new height?",
+              "options": [
+                "42 m",
+                "43 m",
+                "44 m",
+                "41 m"
+              ],
+              "optionsEn": [
+                "42 m",
+                "43 m",
+                "44 m",
+                "41 m"
+              ],
+              "answer": 0,
+              "explanationVi": "Vì h=kL nên h_mới=40·84/80=42 m.",
+              "explanationEn": "At fixed angles, h=kL, so new height is 40×84/80=42 m."
+            },
+            {
+              "vi": "Với góc đo cố định, đường chuẩn 100 m cho độ cao 100 m. Khi đường chuẩn thành 98 m, dự đoán độ cao mới?",
+              "en": "At fixed survey angles, baseline 100 m predicts height 100 m. With new baseline 98 m, what is the new height?",
+              "options": [
+                "98 m",
+                "99 m",
+                "100 m",
+                "97 m"
+              ],
+              "optionsEn": [
+                "98 m",
+                "99 m",
+                "100 m",
+                "97 m"
+              ],
+              "answer": 0,
+              "explanationVi": "Vì h=kL nên h_mới=100·98/100=98 m.",
+              "explanationEn": "At fixed angles, h=kL, so new height is 100×98/100=98 m."
+            },
+            {
+              "vi": "Với góc đo cố định, đường chuẩn 80 m cho độ cao 40 m. Khi đường chuẩn thành 82 m, dự đoán độ cao mới?",
+              "en": "At fixed survey angles, baseline 80 m predicts height 40 m. With new baseline 82 m, what is the new height?",
+              "options": [
+                "41 m",
+                "42 m",
+                "43 m",
+                "40 m"
+              ],
+              "optionsEn": [
+                "41 m",
+                "42 m",
+                "43 m",
+                "40 m"
+              ],
+              "answer": 0,
+              "explanationVi": "Vì h=kL nên h_mới=40·82/80=41 m.",
+              "explanationEn": "At fixed angles, h=kL, so new height is 40×82/80=41 m."
+            },
+            {
+              "vi": "Với góc đo cố định, đường chuẩn 100 m cho độ cao 50 m. Khi đường chuẩn thành 95 m, dự đoán độ cao mới?",
+              "en": "At fixed survey angles, baseline 100 m predicts height 50 m. With new baseline 95 m, what is the new height?",
+              "options": [
+                "47.5 m",
+                "48.5 m",
+                "49.5 m",
+                "46.5 m"
+              ],
+              "optionsEn": [
+                "47.5 m",
+                "48.5 m",
+                "49.5 m",
+                "46.5 m"
+              ],
+              "answer": 0,
+              "explanationVi": "Vì h=kL nên h_mới=50·95/100=47.5 m.",
+              "explanationEn": "At fixed angles, h=kL, so new height is 50×95/100=47.5 m."
+            },
+            {
+              "vi": "Góc camera cố định, tại d=5 m có W=8 m. Tại d=10 m, W bằng?",
+              "en": "Fixed camera angle: W=8 m at d=5 m. At d=10 m, W?",
+              "options": [
+                "16 m",
+                "8 m",
+                "4 m",
+                "20 m"
+              ],
+              "optionsEn": [
+                "16 m",
+                "8 m",
+                "4 m",
+                "20 m"
+              ],
+              "answer": 0,
+              "explanationVi": "W tỉ lệ thuận với d khi φ cố định.",
+              "explanationEn": "At fixed field angle, visible width scales with distance."
+            },
+            {
+              "vi": "Góc camera cố định, W=6 m tại d=3 m. Tại d=4 m, W bằng?",
+              "en": "Fixed camera angle: W=6 m at d=3 m. At d=4 m, W?",
+              "options": [
+                "8 m",
+                "6 m",
+                "12 m",
+                "4 m"
+              ],
+              "optionsEn": [
+                "8 m",
+                "6 m",
+                "12 m",
+                "4 m"
+              ],
+              "answer": 0,
+              "explanationVi": "W=6×4/3=8 m.",
+              "explanationEn": "W=6×4/3=8 m."
+            },
+            {
+              "vi": "Thanh giàn mái có phần ngang 8 m và độ cao 6 m. Chiều dài?",
+              "en": "A roof diagonal has horizontal run 8 m and vertical rise 6 m. Length?",
+              "options": [
+                "10 m",
+                "14 m",
+                "12 m",
+                "8 m"
+              ],
+              "optionsEn": [
+                "10 m",
+                "14 m",
+                "12 m",
+                "8 m"
+              ],
+              "answer": 0,
+              "explanationVi": "√(8²+6²)=10 m.",
+              "explanationEn": "Pythagoras gives √(8²+6²)=10 m."
+            },
+            {
+              "vi": "Vectơ tương đối từ tâm quay dài (3,4) cm. Sau phép quay cứng độ dài?",
+              "en": "Relative pivot vector (3,4) cm undergoes rigid rotation. Its new length?",
+              "options": [
+                "5 cm",
+                "7 cm",
+                "12 cm",
+                "25 cm"
+              ],
+              "optionsEn": [
+                "5 cm",
+                "7 cm",
+                "12 cm",
+                "25 cm"
+              ],
+              "answer": 0,
+              "explanationVi": "Phép quay giữ nguyên √(9+16)=5 cm.",
+              "explanationEn": "Rigid rotation preserves the norm √(9+16)=5 cm."
+            },
+            {
+              "vi": "Sai số góc đo trắc địa có thể ảnh hưởng độ cao như thế nào?",
+              "en": "How can angular measurement errors affect surveyed height?",
+              "options": [
+                "Độ cao sai lệch phi tuyến",
+                "Độ cao luôn không đổi",
+                "Chỉ dịch trạm B",
+                "Không ảnh hưởng vì góc vô thứ nguyên"
+              ],
+              "optionsEn": [
+                "Height can change nonlinearly",
+                "Height is always unchanged",
+                "Only station B shifts",
+                "No effect because angle is dimensionless"
+              ],
+              "answer": 0,
+              "explanationVi": "Hệ số k phụ thuộc tanα,tanβ.",
+              "explanationEn": "The coefficient depends nonlinearly on tangent angles."
+            },
+            {
+              "vi": "Kết quả h=63,4 m trong mô hình chưa chứng minh điều gì?",
+              "en": "What does the model result h=63.4 m NOT prove?",
+              "options": [
+                "Độ chính xác thực địa",
+                "Kết quả toán trong mô hình",
+                "Độ cao dương",
+                "Đơn vị là mét"
+              ],
+              "optionsEn": [
+                "Accuracy in the field",
+                "Arithmetic within the model",
+                "Positive model height",
+                "Metre unit"
+              ],
+              "answer": 0,
+              "explanationVi": "Chưa biết độ bất định đo và sai lệch mô hình.",
+              "explanationEn": "Uncertainty and model bias remain unassessed."
+            },
+            {
+              "vi": "Khi nào mô hình camera pinhole lý tưởng có thể thất bại?",
+              "en": "When can an ideal pinhole camera model fail?",
+              "options": [
+                "Tường nghiêng hoặc thấu kính méo",
+                "Tường vuông góc lý tưởng",
+                "Góc nhìn cố định",
+                "Khoảng cách đo bằng mét"
+              ],
+              "optionsEn": [
+                "Tilted wall or optical distortion",
+                "Ideal perpendicular wall",
+                "Fixed viewing angle",
+                "Distance measured in metres"
+              ],
+              "answer": 0,
+              "explanationVi": "Tường nghiêng và méo ảnh vi phạm giả thiết.",
+              "explanationEn": "Wall tilt and lens distortion violate assumptions."
+            },
+            {
+              "vi": "Chỉ đo chiều dài thanh chéo có chứng minh giàn mái chịu lực an toàn?",
+              "en": "Do calculated diagonal lengths prove a roof is structurally safe?",
+              "options": [
+                "Không, cần tải trọng và vật liệu",
+                "Có vì Pythagoras đủ",
+                "Có nếu đối xứng",
+                "Có nếu đường chéo dương"
+              ],
+              "optionsEn": [
+                "No; loads and materials matter",
+                "Yes; Pythagoras suffices",
+                "Yes if symmetric",
+                "Yes if diagonals positive"
+              ],
+              "answer": 0,
+              "explanationVi": "Độ bền phụ thuộc tải, ứng suất và liên kết.",
+              "explanationEn": "Strength also depends on loads, stress and joints."
+            },
+            {
+              "vi": "Sáu chữ số thập phân có bảo đảm mô hình thực tế đúng đến mức đó?",
+              "en": "Do six decimals guarantee real-world accuracy to that precision?",
+              "options": [
+                "Không, cần xét sai số và độ chệch",
+                "Có vì máy tính chính xác",
+                "Có nếu số dương",
+                "Có nếu công thức đúng"
+              ],
+              "optionsEn": [
+                "No; uncertainty and bias matter",
+                "Yes because software is precise",
+                "Yes if value positive",
+                "Yes if formula correct"
+              ],
+              "answer": 0,
+              "explanationVi": "Độ chính xác số học khác độ đúng thực nghiệm.",
+              "explanationEn": "Numerical precision differs from empirical accuracy."
+            },
+            {
+              "vi": "Điều kiện mô hình 0<x<L nhưng nghiệm tính ra x<0. Cách xử lý?",
+              "en": "Model assumes 0<x<L, yet computed x<0. How to respond?",
+              "options": [
+                "Xem lại giả thiết và dấu",
+                "Chấp nhận x<0",
+                "Lấy trị tuyệt đối không giải thích",
+                "Bỏ điều kiện miền"
+              ],
+              "optionsEn": [
+                "Review assumptions and sign conventions",
+                "Accept x<0",
+                "Take absolute value without argument",
+                "Ignore the domain"
+              ],
+              "answer": 0,
+              "explanationVi": "Nghiệm ngoài miền có thể cho thấy góc bị diễn giải sai.",
+              "explanationEn": "An infeasible solution suggests misinterpreted geometry."
+            },
+            {
+              "vi": "Cách kiểm chứng độc lập vị trí T từ hai trạm?",
+              "en": "How can the two-station target estimate be independently checked?",
+              "options": [
+                "Quan sát thêm từ trạm thứ ba",
+                "Tính lại bằng cùng dữ liệu",
+                "Đổi màu hình",
+                "Lặp lại kết quả"
+              ],
+              "optionsEn": [
+                "Measure from an independent third station",
+                "Recalculate with same data",
+                "Change figure colour",
+                "Repeat the answer"
+              ],
+              "answer": 0,
+              "explanationVi": "Dữ liệu trạm thứ ba là phép kiểm chứng ngoài tập dữ liệu gốc.",
+              "explanationEn": "A third station adds independent observations."
+            },
+            {
+              "vi": "Mái mất đối xứng do đỉnh lệch khỏi trung điểm: bước hình học cần làm?",
+              "en": "Roof apex is off-centre. What geometric revision is needed?",
+              "options": [
+                "Tính riêng hai nhịp ngang",
+                "Dùng nguyên nửa khẩu độ",
+                "Cho chiều cao bằng 0",
+                "Giả định hai thanh luôn bằng"
+              ],
+              "optionsEn": [
+                "Compute unequal horizontal runs separately",
+                "Keep same half-span formula",
+                "Set height to zero",
+                "Assume two equal diagonals"
+              ],
+              "answer": 0,
+              "explanationVi": "Hai thanh có các cạnh ngang khác nhau nên tính riêng.",
+              "explanationEn": "Different horizontal runs require separate member lengths."
+            },
+            {
+              "vi": "Báo cáo kết quả đo độ cao nên kèm thông tin nào?",
+              "en": "A field measurement report should include what besides estimated height?",
+              "options": [
+                "Phương pháp đo và bất định",
+                "Chỉ thêm chữ số",
+                "Tên máy tính",
+                "Hình trang trí"
+              ],
+              "optionsEn": [
+                "Measurement method and uncertainty",
+                "Just more decimals",
+                "Calculator name",
+                "Decorative figure"
+              ],
+              "answer": 0,
+              "explanationVi": "Nguồn và độ bất định là cơ sở đánh giá kết quả.",
+              "explanationEn": "Provenance and uncertainty establish interpretability."
+            },
+            {
+              "vi": "Bằng chứng nào cho năng lực chuyển giao STEM tốt hơn điểm MCQ đơn thuần?",
+              "en": "What best evidences STEM transfer beyond an MCQ score?",
+              "options": [
+                "Mô hình độc lập, biện hộ và kiểm chứng",
+                "Chỉ trình bày đẹp",
+                "Chỉ tự tin",
+                "Chỉ chọn đáp án nhanh"
+              ],
+              "optionsEn": [
+                "Independent model, justification and validation",
+                "Only a polished artifact",
+                "Only self-confidence",
+                "Only answering quickly"
+              ],
+              "answer": 0,
+              "explanationVi": "Cần học sinh tự xây dựng mô hình và xác minh tính phù hợp.",
+              "explanationEn": "Independent modelling and validation evidence transfer."
+            }
+          ],
+          "writtenTaskVi": "Thiết kế kế hoạch kiểm chứng phép tam giác đạc bằng một trạm thứ ba: trình bày ba giả thiết, hai nguồn bất định và một giới hạn áp dụng.",
+          "writtenTaskEn": "Design an independent third-station check of a triangulation model. Give three assumptions, two sources of uncertainty and one boundary of validity.",
+          "rubric": [
+            {
+              "criterionVi": "Mô hình và giả thiết",
+              "criterionEn": "Model and assumptions",
+              "max": 3
+            },
+            {
+              "criterionVi": "Đơn vị, điều kiện và miền giá trị",
+              "criterionEn": "Units, assumptions and feasibility",
+              "max": 3
+            },
+            {
+              "criterionVi": "Kiểm chứng độc lập và bất định",
+              "criterionEn": "Independent validation and uncertainty",
+              "max": 4
             }
           ]
         }
