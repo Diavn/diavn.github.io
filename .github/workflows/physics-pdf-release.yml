@@ -9,6 +9,7 @@ on:
       - '.github/scripts/physics_pdf_review_v61.py'
       - 'truongchuyen/physics/topic-*.html'
       - 'truongchuyen/physics/physics-volume*.html'
+      - 'truongchuyen/physics/physics-interactive-lab-v723g.html'
 permissions:
   contents: write
   pages: write
