@@ -1,6 +1,6 @@
-/* Original VI/EN formative geometry questions; G01–G08 source exercises remain in foundations-data.js. */
+/* Bilingual, original 20-item mathematics assessments; mathematical review status in registry. */
 window.VTALENT_MATH_ASSESSMENTS={
-  "version": "AMC12 2026-11-29 · A01-C01 S2 authored",
+  "version": "AMC12 2026-11-29 · A01-C01 S1–S3 completed",
   "notes": "New C01-S1 formative set: 20 authored bilingual items (6 easy, 8 intermediate, 6 advanced) with explanations and written proof transfer task. Not IRT-calibrated; source G01–G24 independently checked in CI.",
   "chapters": {
     "A01-C05": {
@@ -4255,6 +4255,552 @@ window.VTALENT_MATH_ASSESSMENTS={
             {
               "criterionEn": "Counterexample and validation",
               "criterionVi": "Phản ví dụ và kiểm chứng",
+              "max": 3
+            }
+          ]
+        },
+        {
+          "id": "A01-C01-S3",
+          "titleEn": "1.3 Ceva, Menelaus and Area-Ratio Reasoning",
+          "titleVi": "1.3 Ceva, Menelaus và tỉ số diện tích",
+          "questions": [
+            {
+              "id": "A01-C01-S3-Q01",
+              "en": "Interior cevians AD, BE, CF concur. If BD:DC=2:3 and CE:EA=3:4, find AF:FB.",
+              "vi": "Ba đường cevian AD, BE, CF đồng quy. BD:DC=2:3 và CE:EA=3:4. Tìm AF:FB.",
+              "optionsEn": [
+                "2:1",
+                "1:2",
+                "3:2",
+                "4:3"
+              ],
+              "options": [
+                "2:1",
+                "1:2",
+                "3:2",
+                "4:3"
+              ],
+              "answer": 0,
+              "explanationEn": "Ceva: (2/3)(3/4)(AF/FB)=1, hence AF/FB=2.",
+              "explanationVi": "Ceva: (2/3)(3/4)(AF/FB)=1 nên AF/FB=2.",
+              "conceptCodes": [
+                "GEO-TRI-CEVA-01"
+              ],
+              "theoryRef": "A01-C01-S3",
+              "tier": "Foundation",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C01-S3-Q02",
+              "en": "Three interior cevians concur with BD:DC=1:2 and CE:EA=2:3. Find AF:FB.",
+              "vi": "Ba cevian trong đồng quy, BD:DC=1:2 và CE:EA=2:3. Tìm AF:FB.",
+              "optionsEn": [
+                "3:1",
+                "1:3",
+                "3:2",
+                "2:3"
+              ],
+              "options": [
+                "3:1",
+                "1:3",
+                "3:2",
+                "2:3"
+              ],
+              "answer": 0,
+              "explanationEn": "Ceva gives AF/FB=1/[(1/2)(2/3)]=3.",
+              "explanationVi": "Theo Ceva, AF/FB=1/[(1/2)(2/3)]=3.",
+              "conceptCodes": [
+                "GEO-TRI-CEVA-01"
+              ],
+              "theoryRef": "A01-C01-S3",
+              "tier": "Foundation",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C01-S3-Q03",
+              "en": "Concurrent interior cevians have BD:DC=3:4 and CE:EA=4:5. Find AF:FB.",
+              "vi": "Cevian trong đồng quy: BD:DC=3:4 và CE:EA=4:5. Tính AF:FB.",
+              "optionsEn": [
+                "5:3",
+                "3:5",
+                "4:5",
+                "5:4"
+              ],
+              "options": [
+                "5:3",
+                "3:5",
+                "4:5",
+                "5:4"
+              ],
+              "answer": 0,
+              "explanationEn": "Ceva gives AF/FB=(4/3)(5/4)=5/3.",
+              "explanationVi": "Theo Ceva, AF/FB=(4/3)(5/4)=5/3.",
+              "conceptCodes": [
+                "GEO-TRI-CEVA-01"
+              ],
+              "theoryRef": "A01-C01-S3",
+              "tier": "Intermediate",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C01-S3-Q04",
+              "en": "Concurrent interior cevians have BD:DC=4:5 and CE:EA=5:6. Find AF:FB.",
+              "vi": "Cevian trong đồng quy: BD:DC=4:5, CE:EA=5:6. Tìm AF:FB.",
+              "optionsEn": [
+                "3:2",
+                "2:3",
+                "5:4",
+                "6:5"
+              ],
+              "options": [
+                "3:2",
+                "2:3",
+                "5:4",
+                "6:5"
+              ],
+              "answer": 0,
+              "explanationEn": "Ceva gives AF/FB=1/[(4/5)(5/6)]=6/4=3/2.",
+              "explanationVi": "Theo Ceva AF/FB=6/4=3/2.",
+              "conceptCodes": [
+                "GEO-TRI-CEVA-01"
+              ],
+              "theoryRef": "A01-C01-S3",
+              "tier": "Intermediate",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C01-S3-Q05",
+              "en": "Concurrent interior cevians have BD:DC=5:7 and CE:EA=7:9. Find AF:FB.",
+              "vi": "Cevian trong đồng quy: BD:DC=5:7, CE:EA=7:9. Tính AF:FB.",
+              "optionsEn": [
+                "9:5",
+                "5:9",
+                "7:5",
+                "9:7"
+              ],
+              "options": [
+                "9:5",
+                "5:9",
+                "7:5",
+                "9:7"
+              ],
+              "answer": 0,
+              "explanationEn": "By Ceva, AF/FB=1/[(5/7)(7/9)]=9/5.",
+              "explanationVi": "Theo Ceva, AF/FB=9/5.",
+              "conceptCodes": [
+                "GEO-TRI-CEVA-01"
+              ],
+              "theoryRef": "A01-C01-S3",
+              "tier": "Intermediate",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C01-S3-Q06",
+              "en": "Concurrent interior cevians satisfy BD:DC=2:1 and CE:EA=1:3. Find AF:FB.",
+              "vi": "Cevian trong đồng quy: BD:DC=2:1, CE:EA=1:3. Tìm AF:FB.",
+              "optionsEn": [
+                "3:2",
+                "2:3",
+                "6:1",
+                "1:6"
+              ],
+              "options": [
+                "3:2",
+                "2:3",
+                "6:1",
+                "1:6"
+              ],
+              "answer": 0,
+              "explanationEn": "The first two factors multiply to 2/3, so AF/FB=3/2.",
+              "explanationVi": "Hai thừa số đầu nhân nhau bằng 2/3, nên AF/FB=3/2.",
+              "conceptCodes": [
+                "GEO-TRI-CEVA-01"
+              ],
+              "theoryRef": "A01-C01-S3",
+              "tier": "Intermediate",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C01-S3-Q07",
+              "en": "For P on cevian AD with D∈BC, BD:DC=2:3. What is [ABP]:[ACP]?",
+              "vi": "Với P nằm trên cevian AD, D∈BC có BD:DC=2:3. [ABP]:[ACP] bằng?",
+              "optionsEn": [
+                "2:3",
+                "3:2",
+                "1:1",
+                "2:5"
+              ],
+              "options": [
+                "2:3",
+                "3:2",
+                "1:1",
+                "2:5"
+              ],
+              "answer": 0,
+              "explanationEn": "The triangles ABP and ACP have bases BD and DC relative to the line AP through D, so their area ratio equals BD:DC=2:3.",
+              "explanationVi": "Hai tam giác ABP và ACP có tỉ số diện tích bằng BD:DC=2:3 khi P∈AD.",
+              "conceptCodes": [
+                "GEO-TRI-AREA-01"
+              ],
+              "theoryRef": "A01-C01-S3",
+              "tier": "Foundation",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C01-S3-Q08",
+              "en": "A triangle has an interior point P with [ABP]:[BCP]:[CAP]=4:3:6. Find BD:DC for D=AP∩BC.",
+              "vi": "Điểm P nằm trong tam giác với [ABP]:[BCP]:[CAP]=4:3:6. Tìm BD:DC khi D=AP∩BC.",
+              "optionsEn": [
+                "2:3",
+                "3:2",
+                "4:3",
+                "3:4"
+              ],
+              "options": [
+                "2:3",
+                "3:2",
+                "4:3",
+                "3:4"
+              ],
+              "answer": 0,
+              "explanationEn": "BD/DC=[ABP]/[CAP]=4/6=2/3.",
+              "explanationVi": "BD/DC=[ABP]/[CAP]=4/6=2/3.",
+              "conceptCodes": [
+                "GEO-TRI-AREA-01"
+              ],
+              "theoryRef": "A01-C01-S3",
+              "tier": "Intermediate",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C01-S3-Q09",
+              "en": "The interior area profile is [ABP]:[BCP]:[CAP]=4:3:6. Find CE:EA for E=BP∩CA.",
+              "vi": "Tỉ số diện tích [ABP]:[BCP]:[CAP]=4:3:6. Tìm CE:EA với E=BP∩CA.",
+              "optionsEn": [
+                "3:4",
+                "4:3",
+                "3:6",
+                "4:6"
+              ],
+              "options": [
+                "3:4",
+                "4:3",
+                "3:6",
+                "4:6"
+              ],
+              "answer": 0,
+              "explanationEn": "CE/EA=[BCP]/[ABP]=3/4.",
+              "explanationVi": "CE/EA=[BCP]/[ABP]=3/4.",
+              "conceptCodes": [
+                "GEO-TRI-AREA-01"
+              ],
+              "theoryRef": "A01-C01-S3",
+              "tier": "Intermediate",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C01-S3-Q10",
+              "en": "The interior area profile is [ABP]:[BCP]:[CAP]=4:3:6. Find AF:FB for F=CP∩AB.",
+              "vi": "Tỉ số diện tích [ABP]:[BCP]:[CAP]=4:3:6. Tìm AF:FB với F=CP∩AB.",
+              "optionsEn": [
+                "2:1",
+                "1:2",
+                "4:3",
+                "3:4"
+              ],
+              "options": [
+                "2:1",
+                "1:2",
+                "4:3",
+                "3:4"
+              ],
+              "answer": 0,
+              "explanationEn": "AF/FB=[CAP]/[BCP]=6/3=2.",
+              "explanationVi": "AF/FB=[CAP]/[BCP]=6/3=2.",
+              "conceptCodes": [
+                "GEO-TRI-AREA-01"
+              ],
+              "theoryRef": "A01-C01-S3",
+              "tier": "Intermediate",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C01-S3-Q11",
+              "en": "If the three areas [ABP]:[BCP]:[CAP]=5:4:6, find BD:DC.",
+              "vi": "Nếu [ABP]:[BCP]:[CAP]=5:4:6, tính BD:DC.",
+              "optionsEn": [
+                "5:6",
+                "6:5",
+                "5:4",
+                "4:5"
+              ],
+              "options": [
+                "5:6",
+                "6:5",
+                "5:4",
+                "4:5"
+              ],
+              "answer": 0,
+              "explanationEn": "BD/DC=[ABP]/[CAP]=5/6.",
+              "explanationVi": "BD/DC=[ABP]/[CAP]=5/6.",
+              "conceptCodes": [
+                "GEO-TRI-AREA-01"
+              ],
+              "theoryRef": "A01-C01-S3",
+              "tier": "Intermediate",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C01-S3-Q12",
+              "en": "If [ABP]:[BCP]:[CAP]=2:3:4, find AF:FB.",
+              "vi": "Nếu [ABP]:[BCP]:[CAP]=2:3:4, tính AF:FB.",
+              "optionsEn": [
+                "4:3",
+                "3:4",
+                "2:3",
+                "4:2"
+              ],
+              "options": [
+                "4:3",
+                "3:4",
+                "2:3",
+                "4:2"
+              ],
+              "answer": 0,
+              "explanationEn": "AF/FB=[CAP]/[BCP]=4/3.",
+              "explanationVi": "AF/FB=[CAP]/[BCP]=4/3.",
+              "conceptCodes": [
+                "GEO-TRI-AREA-01"
+              ],
+              "theoryRef": "A01-C01-S3",
+              "tier": "Intermediate",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C01-S3-Q13",
+              "en": "D∈BC, E∈CA, F beyond B on ray AB; D,E,F are collinear. If BD:DC=1:2 and CE:EA=1:3, find AF:FB.",
+              "vi": "D∈BC, E∈CA, F nằm ngoài B trên tia AB; D,E,F thẳng hàng. BD:DC=1:2 và CE:EA=1:3. Tính AF:FB.",
+              "optionsEn": [
+                "6:1",
+                "1:6",
+                "3:2",
+                "2:3"
+              ],
+              "options": [
+                "6:1",
+                "1:6",
+                "3:2",
+                "2:3"
+              ],
+              "answer": 0,
+              "explanationEn": "External Menelaus with positive lengths: (1/2)(1/3)(AF/FB)=1, so AF/FB=6.",
+              "explanationVi": "Menelaus cấu hình ngoài: (1/2)(1/3)(AF/FB)=1, nên AF/FB=6.",
+              "conceptCodes": [
+                "GEO-TRI-MEN-01"
+              ],
+              "theoryRef": "A01-C01-S3",
+              "tier": "Intermediate",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C01-S3-Q14",
+              "en": "With the same external Menelaus configuration, BD:DC=2:3 and CE:EA=3:5. Find AF:FB.",
+              "vi": "Vẫn cấu hình Menelaus với F ngoài B, BD:DC=2:3 và CE:EA=3:5. Tìm AF:FB.",
+              "optionsEn": [
+                "5:2",
+                "2:5",
+                "5:3",
+                "3:2"
+              ],
+              "options": [
+                "5:2",
+                "2:5",
+                "5:3",
+                "3:2"
+              ],
+              "answer": 0,
+              "explanationEn": "Menelaus gives AF/FB=1/[(2/3)(3/5)]=5/2 >1, consistent with F beyond B.",
+              "explanationVi": "Theo Menelaus, AF/FB=5/2>1, đúng với F ở ngoài B.",
+              "conceptCodes": [
+                "GEO-TRI-MEN-01"
+              ],
+              "theoryRef": "A01-C01-S3",
+              "tier": "Intermediate",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C01-S3-Q15",
+              "en": "In the external Menelaus configuration, BD:DC=1:3 and CE:EA=2:3. Find AF:FB.",
+              "vi": "Cấu hình Menelaus ngoài: BD:DC=1:3, CE:EA=2:3. Tính AF:FB.",
+              "optionsEn": [
+                "9:2",
+                "2:9",
+                "3:2",
+                "2:3"
+              ],
+              "options": [
+                "9:2",
+                "2:9",
+                "3:2",
+                "2:3"
+              ],
+              "answer": 0,
+              "explanationEn": "Menelaus yields AF/FB=1/[(1/3)(2/3)]=9/2.",
+              "explanationVi": "Menelaus cho AF/FB=9/2.",
+              "conceptCodes": [
+                "GEO-TRI-MEN-01"
+              ],
+              "theoryRef": "A01-C01-S3",
+              "tier": "Advanced",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C01-S3-Q16",
+              "en": "Which theorem directly tests concurrency of AD, BE, CF when D,E,F are internal side points?",
+              "vi": "Định lý nào kiểm tra trực tiếp tính đồng quy của AD, BE, CF khi D,E,F nằm trong các cạnh?",
+              "optionsEn": [
+                "Ceva",
+                "Menelaus",
+                "Heron",
+                "Ptolemy"
+              ],
+              "options": [
+                "Ceva",
+                "Menelaus",
+                "Heron",
+                "Ptolemy"
+              ],
+              "answer": 0,
+              "explanationEn": "Ceva gives the necessary and sufficient product criterion for three cevians.",
+              "explanationVi": "Ceva cho điều kiện tích các tỉ số bằng 1 tương đương ba cevian đồng quy.",
+              "conceptCodes": [
+                "GEO-TRI-CEVA-01"
+              ],
+              "theoryRef": "A01-C01-S3",
+              "tier": "Foundation",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C01-S3-Q17",
+              "en": "For D,E,F on the three side-lines and collinear, with one point external, which theorem applies?",
+              "vi": "Với D,E,F nằm trên các đường chứa cạnh tam giác, thẳng hàng và có một điểm nằm ngoài, dùng định lý nào?",
+              "optionsEn": [
+                "Menelaus",
+                "Ceva",
+                "Heron",
+                "Euler's identity"
+              ],
+              "options": [
+                "Menelaus",
+                "Ceva",
+                "Heron",
+                "Euler's identity"
+              ],
+              "answer": 0,
+              "explanationEn": "Menelaus is the collinearity criterion; segment signs must match the chosen configuration.",
+              "explanationVi": "Menelaus là tiêu chuẩn thẳng hàng; dấu tỉ số phải đúng cấu hình.",
+              "conceptCodes": [
+                "GEO-TRI-MEN-01"
+              ],
+              "theoryRef": "A01-C01-S3",
+              "tier": "Foundation",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C01-S3-Q18",
+              "en": "All three internal cevians are medians. What is BD/DC · CE/EA · AF/FB?",
+              "vi": "Ba cevian trong đều là trung tuyến. Tích BD/DC · CE/EA · AF/FB bằng bao nhiêu?",
+              "optionsEn": [
+                "1",
+                "2",
+                "0",
+                "3"
+              ],
+              "options": [
+                "1",
+                "2",
+                "0",
+                "3"
+              ],
+              "answer": 0,
+              "explanationEn": "Each point is a midpoint, so each ratio is 1 and the product equals 1.",
+              "explanationVi": "Mỗi điểm là trung điểm nên từng tỉ số bằng 1; tích bằng 1.",
+              "conceptCodes": [
+                "GEO-TRI-CEVA-01"
+              ],
+              "theoryRef": "A01-C01-S3",
+              "tier": "Foundation",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C01-S3-Q19",
+              "en": "If [ABC]=65 and [ABP]:[BCP]:[CAP]=4:3:6, find [BCP].",
+              "vi": "Nếu [ABC]=65 và [ABP]:[BCP]:[CAP]=4:3:6, hãy tìm [BCP].",
+              "optionsEn": [
+                "15",
+                "20",
+                "30",
+                "10"
+              ],
+              "options": [
+                "15",
+                "20",
+                "30",
+                "10"
+              ],
+              "answer": 0,
+              "explanationEn": "The 13 area parts total 65, hence one unit is 5 and [BCP]=3·5=15.",
+              "explanationVi": "13 phần ứng với diện tích 65 nên một phần là 5, [BCP]=3·5=15.",
+              "conceptCodes": [
+                "GEO-TRI-AREA-01"
+              ],
+              "theoryRef": "A01-C01-S3",
+              "tier": "Intermediate",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C01-S3-Q20",
+              "en": "Given three interior cevians with BD:DC=2:3, CE:EA=3:4, AF:FB=1:1, can they concur?",
+              "vi": "Ba cevian trong có BD:DC=2:3, CE:EA=3:4, AF:FB=1:1. Có đồng quy không?",
+              "optionsEn": [
+                "No; the Ceva product is 1/2",
+                "Yes; any three cevians concur",
+                "Yes; the product is 1",
+                "The test cannot apply to interior points"
+              ],
+              "options": [
+                "Không; tích Ceva bằng 1/2",
+                "Có; ba cevian luôn đồng quy",
+                "Có; tích bằng 1",
+                "Không dùng được với điểm trong"
+              ],
+              "answer": 0,
+              "explanationEn": "Their Ceva product is (2/3)(3/4)(1)=1/2≠1, so no concurrency.",
+              "explanationVi": "Tích Ceva=(2/3)(3/4)(1)=1/2 khác 1 nên không đồng quy.",
+              "conceptCodes": [
+                "GEO-TRI-CEVA-01"
+              ],
+              "theoryRef": "A01-C01-S3",
+              "tier": "Advanced",
+              "origin": "original_teaching"
+            }
+          ],
+          "writtenTaskEn": "Construct an interior point P of a triangle with [ABP]:[BCP]:[CAP]=4:3:6. Use area ratios to derive BD:DC, CE:EA and AF:FB for D=AP∩BC, E=BP∩CA, F=CP∩AB. Prove the Ceva relation. Then construct an exterior Menelaus configuration with BD:DC=1:2 and CE:EA=1:3, determine AF:FB, and explain why the two theorems are not interchangeable.",
+          "writtenTaskVi": "Dựng điểm P trong tam giác có [ABP]:[BCP]:[CAP]=4:3:6. Từ tỉ số diện tích suy ra BD:DC, CE:EA, AF:FB với D=AP∩BC, E=BP∩CA, F=CP∩AB; chứng minh tích Ceva. Sau đó dựng cấu hình Menelaus có F nằm ngoài B, BD:DC=1:2 và CE:EA=1:3, tính AF:FB và giải thích vì sao không thể hoán đổi hai định lý.",
+          "rubric": [
+            {
+              "criterionEn": "Correct geometry and point order",
+              "criterionVi": "Cấu hình, thứ tự điểm đúng",
+              "max": 3
+            },
+            {
+              "criterionEn": "Proof with directed ratios and areas",
+              "criterionVi": "Chứng minh bằng tỉ số có hướng/diện tích",
+              "max": 4
+            },
+            {
+              "criterionEn": "Boundary cases and cross-check",
+              "criterionVi": "Trường hợp biên và kiểm chứng",
               "max": 3
             }
           ]
