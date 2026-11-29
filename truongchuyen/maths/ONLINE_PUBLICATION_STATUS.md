@@ -1,54 +1,46 @@
-# V-TALENT Mathematics — Chapter Publication Register
-*Updated: 2026-11-29 · Author: Dr. Dang Minh Tuan · VNU University of Education*
+# V-TALENT Mathematics — Online Chapter and PDF Publication Register
+**Updated:** 2026-11-29  |  **Author:** TS. Đặng Minh Tuấn / Dr. Dang Minh Tuan  |  **Affiliation:** VNU University of Education, Vietnam National University, Hanoi
 
-## Inventory
-- 104 unique **chapter entries** in `chapter-catalog.js`, sourced from indexed PDF extracts.
-- The full archive of 104 source manuscript PDF extracts is **not yet hosted individually** in this repository.
-- 9 entries currently have substantive online teaching texts; 95 entries remain reading maps only.
-- Level tags are editorial recommendations, not calibrated student ability estimates.
+## Inventory and publication status
+- **104** catalogue entries are indexed. This does not mean all are fully published.
+- **10** chapters contain substantive complete online reading and paired student PDF editions: G01–G06, INV-CH, A01-C01, A01-C02 and A01-C03.
+- **94** remaining entries are chapter-level reading maps and cannot yet be described as full online textbooks.
+- Each completed chapter has **two separately rendered downloadable PDFs**: `_VIE.pdf` in Vietnamese and `_EN.pdf` in English. Total: **20 PDFs**.
+- Neither the student-facing HTML pages nor the library expose Print / Save as PDF or download links for `.tex` files.
+- The original 104-PDF author manuscript archive is not individually published in the online repository.
 
-## Published online reading
-| Code | Scope and editorial status | Online HTML | Public PDF |
-|---|---|---|---|
-| INV-CH | Original Invariants, Parity and Colouring chapter, 24 exercises | `invariants.html` | `books/VTalent_Maths_Invariants_Chapter.pdf` |
-| G01 | New bilingual Story Logic adaptation, 3 lessons, 4 examples, 12 graded items, full solutions | `foundations-reader.html?id=G01` | `books/VTalent_Maths_Online_G01.pdf` |
-| G02 | New bilingual True/False adaptation, 4 lessons, 4 examples, 12 graded items, full solutions | `foundations-reader.html?id=G02` | `books/VTalent_Maths_Online_G02.pdf` |
-| G03 | New bilingual Dirichlet adaptation, 3 lessons, 4 examples, 12 graded items, full solutions | `foundations-reader.html?id=G03` | `books/VTalent_Maths_Online_G03.pdf` |
-| G04 | New bilingual Graph Theory adaptation, 4 lessons, 4 examples, 12 graded items, full solutions, diagram | `foundations-reader.html?id=G04` | `books/VTalent_Maths_Online_G04.pdf` |
-| G05 | New bilingual Water-jug & State Transitions adaptation, 5 lessons, 4 examples, 12 graded items, full solutions | `foundations-reader.html?id=G05` | `books/VTalent_Maths_Online_G05.pdf` |
-| G06 | New bilingual Weighing & Decision Trees adaptation, 5 lessons, 4 examples, 12 graded items, full solutions | `foundations-reader.html?id=G06` | `books/VTalent_Maths_Online_G06.pdf` |
+## Published learning chapters
+| Code | Contents | Online chapter | PDF VIE | PDF EN |
+|---|---|---|---|---|
+| G01 | Story Logic · 12 complete exercises | `foundations-reader.html?id=G01` | `books/VTalent_Maths_Online_G01_VIE.pdf` | `books/VTalent_Maths_Online_G01_EN.pdf` |
+| G02 | True/False Statements · 12 complete exercises | `foundations-reader.html?id=G02` | `books/VTalent_Maths_Online_G02_VIE.pdf` | `books/VTalent_Maths_Online_G02_EN.pdf` |
+| G03 | Pigeonhole Principle · 12 complete exercises | `foundations-reader.html?id=G03` | `books/VTalent_Maths_Online_G03_VIE.pdf` | `books/VTalent_Maths_Online_G03_EN.pdf` |
+| G04 | Graph Theory · 12 complete exercises | `foundations-reader.html?id=G04` | `books/VTalent_Maths_Online_G04_VIE.pdf` | `books/VTalent_Maths_Online_G04_EN.pdf` |
+| G05 | Pouring Liquids and State Transitions · 12 complete exercises | `foundations-reader.html?id=G05` | `books/VTalent_Maths_Online_G05_VIE.pdf` | `books/VTalent_Maths_Online_G05_EN.pdf` |
+| G06 | Weighing Puzzles and Decision Trees · 12 complete exercises | `foundations-reader.html?id=G06` | `books/VTalent_Maths_Online_G06_VIE.pdf` | `books/VTalent_Maths_Online_G06_EN.pdf` |
+| INV-CH | Invariants, Parity & Colouring · 24 complete exercises | `invariants.html` | `books/VTalent_Maths_Online_INV-CH_VIE.pdf` | `books/VTalent_Maths_Online_INV-CH_EN.pdf` |
+| A01-C01 | Advanced Triangle Geometry · original textbook items G01–G08 and complete solutions | `foundations-reader.html?id=A01-C01` | `books/VTalent_Maths_Online_A01-C01_VIE.pdf` | `books/VTalent_Maths_Online_A01-C01_EN.pdf` |
+| A01-C02 | Circle Geometry & Power of a Point · original textbook items G09–G16 and complete solutions | `foundations-reader.html?id=A01-C02` | `books/VTalent_Maths_Online_A01-C02_VIE.pdf` | `books/VTalent_Maths_Online_A01-C02_EN.pdf` |
+| A01-C03 | Similarity, Area, and Transformations · original textbook items G17–G24 and complete solutions | `foundations-reader.html?id=A01-C03` | `books/VTalent_Maths_Online_A01-C03_VIE.pdf` | `books/VTalent_Maths_Online_A01-C03_EN.pdf` |
 
-All new G01–G04 exercises, teaching explanations and examples are independently authored adaptations informed by the conceptual structure of the existing six-module manuscript. They are **not identical reproductions** of the source Gorbachev problems. The source volume is N. V. Gorbachev's *Tuyển tập các bài toán Olympic*, Vietnamese translation by Nguyễn Hữu Điển. Rights review would be necessary before distributing verbatim source text.
+## Academic source provenance and editorial review
+- A01-C01 is extracted and reauthored bilingually from the author's *AMC 12 Preparation*, Volume I, Chapter 1, with original problems G01–G08 and Appendix A solutions.
+- A01-C02 follows Volume I, Chapter 2, with original problems G09–G16 and Appendix A solutions.
+- **A01-C03** follows Volume I, Chapter 3, *Similarity, Area, and Transformations*, manuscript content pp. 7–9 and original complete solutions pp. 19–20. Exercises G17–G24 retain their original problem meaning, numbers and solutions; each has an English and Vietnamese version. Author-source PDF used for conversion: `A01-C03_L3_L3_L4.pdf` in the original 104-chapter archive.
+- The foundation series G01–G06 are newly authored teaching adaptations informed by a separate Olympic Mathematics six-module text. They must not be represented as verbatim reproductions of that source or official AMC competition papers.
+- Invariants contains 24 exercises; online convenience explanations and end-of-chapter full solutions are both available. Its PDF print rendering places full solutions at the end.
+- The new A01-C03 Varignon proof explicitly uses midpoint triangle area decomposition rather than relying on an unsupported diagram assertion.
+- Formula renderings, page generation and exercise counts are verified automatically. **Independent mathematical peer review, item difficulty calibration and classroom evaluation remain outstanding.**
 
-| A01-C01 | **Source-grounded AMC 12 Preparation (Volume I, Chapter 1)** Advanced Triangle Geometry; 3 lessons, 3 worked examples, 8 original manuscript problems, all eight complete end solutions and an SVG geometry figure | `foundations-reader.html?id=A01-C01` | `books/VTalent_Maths_Online_A01-C01.pdf` |
+## Design and publishing policy
+- Shared calm reading palette: theory `#EAF0F3`, problems `#F7F0DF`, solutions `#E7F0E9`, background `#F5F4EF`, text `#21383F`.
+- Reading UI offers Focus, text-size A/A+/A++, Soft/Warm paper and VI/EN. Online reading has no Print / Save PDF button; students choose the official language-specific downloadable PDFs.
+- PDF builder `truongchuyen/tests/publish_maths_language_pdfs.py`, workflow `.github/workflows/publish-maths-languages.yml` using Playwright with MathJax. Every online chapter's practice/solution count is checked before rendering the two A4 PDFs. Generated PDFs, not TeX source, are committed by this workflow.
+- Screen QA: `truongchuyen/tests/reading_smoke.py` on 1440×900 desktop and 390×844 mobile.
+- **Security boundary:** older `.tex` build-source files may still be directly accessible in the public GitHub repository even without website download links. Truly private LaTeX requires a private source repository and a separate public-output pipeline.
 
-| A01-C02 | **Source-grounded AMC 12 Preparation (Volume I, Chapter 2)** Circle Geometry & Power of a Point; 3 lessons, 3 worked examples, 8 original manuscript problems G09–G16, complete paired bilingual solutions, and secant/tangent SVG | `foundations-reader.html?id=A01-C02` | `books/VTalent_Maths_Online_A01-C02.pdf` |
-
-## Compiled PDF reference
-- `books/VTalent_Maths_Four_Level_Syllabus.pdf` — four-level syllabus; the 16 books and 64 planned chapter headings are **planned**, not completed publications.
-- `.github/workflows/maths-books.yml` serializes XeLaTeX jobs and rebuilds the latest main branch when necessary. The G01–G06 compiled PDFs were checked as repository files on 2026-11-29. The learner-facing website links to PDF and online readings only; no LaTeX source-download buttons are displayed.
-- Static files are verified in repository; final pages deployment is separately checked.
-
-## Quality boundary
-- Each G02–G06 practice item has a distinct ID and paired bilingual solution, without any duplicate ID.
-- Logic examples have been checked with exhaustive two-type assignments; basic graph counts and parity arguments were inspected.
-- Web scripts passed syntax checks; this is an internal validation, **not independent mathematical peer review**.
-- These exercises and Level recommendations have **not** been psychometrically calibrated.
-
-## Updated site architecture and learning route (2026-11-29)
-The V-TALENT Mathematics landing page now has two explanatory diagrams matching the Physics portal's curricular and scholar-pathway logic. Section order: Curriculum Map → Talent Pathway and University Fields → Four Levels → Published Reading Chapters → Planned Books and Syllabus → Formative Assessment → Teacher Support. Shared navigation across subsidiary pages points back to these sections. The university-field examples are illustrative, not claims of guaranteed future labour-market demand or admission outcomes.
-
-## Next editorial priorities
-Independent mathematical checking and student difficulty calibration remain necessary. For publication, add fully reviewed sections to G05 and G06 before treating their online 12-question adaptations as equivalent to earlier complete 24-question manuscripts. Continue converting the 97 remaining reading maps only when the full learning text and solutions exist.
-
-## Reading colours and public link policy (2026-11-29)
-Theory: cool blue-grey #EAF0F3; problems: warm parchment #F7F0DF; complete solutions: sage #E7F0E9; reading paper #F5F4EF, text #21383F. Labels and coloured left rules reinforce distinction. PDF and interactive HTML are learner-facing. Public LaTeX download links have been removed from the Mathematics pages. **The existing .tex files remain in the public GitHub repository as build sources and are not confidential.** Changing that requires a private source repository with a protected build pipeline.
-
-## Reading controls / visual QA (2026-11-29)
-- Mathematics online readers now support Focus Reading (side navigation hidden), A/A+/A++ text sizing, Soft/Warm paper backgrounds and Reset; keyboard Escape exits focus. Controls follow VI/EN and remember preferences locally if storage is available.
-- The Physics reader has compact responsive volume headings and hides duplicated legacy language buttons while preserving its top language controls.
-- Browser smoke tests are in `truongchuyen/tests/reading_smoke.py` and `.github/workflows/reading-qa.yml`; results and screenshots are emitted as GitHub Actions artifacts. A successful workflow must be inspected before treating all browser QA checks as passed.
-- A01-C01 and A01-C02 were converted from the author's verifiable Volume I source manuscript PDF chapters and Appendix A (original book problems G01–G16). The adapted online display keeps cross-reference codes to the manuscript. It is an author-created book, **not** the official AMC 12 past paper. Peer-review and learner-level calibration remain outstanding.
-
-## PDF-only student publication of source-grounded Geometry I
-The workflow `.github/workflows/publish-geometry-pdfs.yml` successfully generated and committed `VTalent_Maths_Online_A01-C01.pdf` (317,699 bytes) and `VTalent_Maths_Online_A01-C02.pdf` (312,476 bytes) from the bilingual HTML reader with English print text and MathJax typesetting. Each PDF includes the eight original manuscript problems and their paired complete solutions. Learner-facing sites show HTML/PDF only; no new geometry LaTeX source files were committed. PDF reproduction is automated from HTML; confirm fresh workflow runs when the HTML changes.
+## Editorial priorities
+1. Complete independent mathematical proof checks for A01-C01 through A01-C03 and review diagrams at high magnification.
+2. Convert A01-C04 *Analytic Geometry, Vectors, and Loci* using the same source-page, problem-code and complete-solution audit.
+3. Audit learner-level tags and rubric alignment before treating question levels as empirically calibrated.
+4. Retain separate VIE/EN PDFs for all future published chapters; do not advertise PDFs for reading-map entries that lack full text.
