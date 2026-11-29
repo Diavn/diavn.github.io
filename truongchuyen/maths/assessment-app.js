@@ -71,7 +71,8 @@
      result.hidden=false;result.className="m-item-feedback "+(right?"correct":"incorrect");
      result.innerHTML='<strong>'+tr(right?"Đúng":"Cần xem lại",right?"Correct":"Review needed")+'</strong>'
        +'<p>'+tr("Đáp án: ","Correct answer: ")+escape(texts[q.answer])+'</p>'
-       +'<p>'+escape(lang==="vi"?q.explanationVi:q.explanationEn)+'</p>';
+       +'<p>'+escape(lang==="vi"?q.explanationVi:q.explanationEn)+'</p>'
+       +(q.theoryRef?'<p class="m-theory-return"><a href="./foundations-reader.html?id='+escape(q.theoryRef.slice(0,7))+'#'+escape(q.theoryRef)+'">'+tr("Đọc lại lý thuyết gốc · ","Review prerequisite lesson · ")+escape((q.conceptCodes||[]).join(", "))+' ↗</a></p>':"");
      field.querySelectorAll("input").forEach(x=>x.disabled=true);
    }
    const points=correct*5;
