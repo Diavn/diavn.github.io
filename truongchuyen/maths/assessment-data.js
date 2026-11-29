@@ -1,4 +1,4 @@
-/* Bilingual 20-item formative assessments, indexed by source-grounded lessons. */
+/* Original bilingual formative mathematics lesson assessments. */
 window.VTALENT_MATH_ASSESSMENTS={
   "version": "A01-C05/C06-2026-11-29",
   "notes": "A01-C05: 3x20; A01-C06: 5x20 when completed. Original formative bilingual tasks, no psychometric calibration; not official contest questions.",
@@ -2758,6 +2758,393 @@ window.VTALENT_MATH_ASSESSMENTS={
               "answer": 0,
               "explanationVi": "W phụ thuộc d; còn tỉ số W/d chỉ phụ thuộc φ.",
               "explanationEn": "W depends on d; the ratio W/d depends only on φ."
+            }
+          ]
+        },
+        {
+          "id": "A01-C06-S4",
+          "titleVi": "6.4 Hình học kết cấu và vật liệu",
+          "titleEn": "6.4 Structural geometry and member length",
+          "questions": [
+            {
+              "vi": "Giàn mái tam giác đối xứng có khẩu độ 12 m, độ vồng 8 m. Một thanh chéo dài?",
+              "en": "Symmetric triangular roof truss: span 12 m, rise 8 m. One diagonal length?",
+              "options": [
+                "10 m",
+                "12 m",
+                "8 m",
+                "6 m"
+              ],
+              "optionsEn": [
+                "10 m",
+                "12 m",
+                "8 m",
+                "6 m"
+              ],
+              "answer": 0,
+              "explanationVi": "Nửa khẩu độ 6 m. s=√((12/2)²+8²)=10 m.",
+              "explanationEn": "Half-span 6 m. Pythagoras gives s=√((12/2)²+8²)=10 m."
+            },
+            {
+              "vi": "Giàn mái tam giác đối xứng có khẩu độ 16 m, độ vồng 6 m. Một thanh chéo dài?",
+              "en": "Symmetric triangular roof truss: span 16 m, rise 6 m. One diagonal length?",
+              "options": [
+                "10 m",
+                "16 m",
+                "6 m",
+                "8 m"
+              ],
+              "optionsEn": [
+                "10 m",
+                "16 m",
+                "6 m",
+                "8 m"
+              ],
+              "answer": 0,
+              "explanationVi": "Nửa khẩu độ 8 m. s=√((16/2)²+6²)=10 m.",
+              "explanationEn": "Half-span 8 m. Pythagoras gives s=√((16/2)²+6²)=10 m."
+            },
+            {
+              "vi": "Giàn mái tam giác đối xứng có khẩu độ 24 m, độ vồng 5 m. Một thanh chéo dài?",
+              "en": "Symmetric triangular roof truss: span 24 m, rise 5 m. One diagonal length?",
+              "options": [
+                "13 m",
+                "24 m",
+                "5 m",
+                "12 m"
+              ],
+              "optionsEn": [
+                "13 m",
+                "24 m",
+                "5 m",
+                "12 m"
+              ],
+              "answer": 0,
+              "explanationVi": "Nửa khẩu độ 12 m. s=√((24/2)²+5²)=13 m.",
+              "explanationEn": "Half-span 12 m. Pythagoras gives s=√((24/2)²+5²)=13 m."
+            },
+            {
+              "vi": "Giàn mái tam giác đối xứng có khẩu độ 20 m, độ vồng 7.5 m. Một thanh chéo dài?",
+              "en": "Symmetric triangular roof truss: span 20 m, rise 7.5 m. One diagonal length?",
+              "options": [
+                "12.5 m",
+                "20 m",
+                "7.5 m",
+                "10 m"
+              ],
+              "optionsEn": [
+                "12.5 m",
+                "20 m",
+                "7.5 m",
+                "10 m"
+              ],
+              "answer": 0,
+              "explanationVi": "Nửa khẩu độ 10 m. s=√((20/2)²+7.5²)=12.5 m.",
+              "explanationEn": "Half-span 10 m. Pythagoras gives s=√((20/2)²+7.5²)=12.5 m."
+            },
+            {
+              "vi": "Giàn mái tam giác đối xứng có khẩu độ 30 m, độ vồng 20 m. Một thanh chéo dài?",
+              "en": "Symmetric triangular roof truss: span 30 m, rise 20 m. One diagonal length?",
+              "options": [
+                "25 m",
+                "30 m",
+                "20 m",
+                "15 m"
+              ],
+              "optionsEn": [
+                "25 m",
+                "30 m",
+                "20 m",
+                "15 m"
+              ],
+              "answer": 0,
+              "explanationVi": "Nửa khẩu độ 15 m. s=√((30/2)²+20²)=25 m.",
+              "explanationEn": "Half-span 15 m. Pythagoras gives s=√((30/2)²+20²)=25 m."
+            },
+            {
+              "vi": "Giàn mái tam giác đối xứng có khẩu độ 24 m, độ vồng 9 m. Một thanh chéo dài?",
+              "en": "Symmetric triangular roof truss: span 24 m, rise 9 m. One diagonal length?",
+              "options": [
+                "15 m",
+                "24 m",
+                "9 m",
+                "12 m"
+              ],
+              "optionsEn": [
+                "15 m",
+                "24 m",
+                "9 m",
+                "12 m"
+              ],
+              "answer": 0,
+              "explanationVi": "Nửa khẩu độ 12 m. s=√((24/2)²+9²)=15 m.",
+              "explanationEn": "Half-span 12 m. Pythagoras gives s=√((24/2)²+9²)=15 m."
+            },
+            {
+              "vi": "Giàn mái tam giác đối xứng có khẩu độ 40 m, độ vồng 15 m. Một thanh chéo dài?",
+              "en": "Symmetric triangular roof truss: span 40 m, rise 15 m. One diagonal length?",
+              "options": [
+                "25 m",
+                "40 m",
+                "15 m",
+                "20 m"
+              ],
+              "optionsEn": [
+                "25 m",
+                "40 m",
+                "15 m",
+                "20 m"
+              ],
+              "answer": 0,
+              "explanationVi": "Nửa khẩu độ 20 m. s=√((40/2)²+15²)=25 m.",
+              "explanationEn": "Half-span 20 m. Pythagoras gives s=√((40/2)²+15²)=25 m."
+            },
+            {
+              "vi": "Giàn mái tam giác đối xứng có khẩu độ 6 m, độ vồng 4 m. Một thanh chéo dài?",
+              "en": "Symmetric triangular roof truss: span 6 m, rise 4 m. One diagonal length?",
+              "options": [
+                "5 m",
+                "6 m",
+                "4 m",
+                "3 m"
+              ],
+              "optionsEn": [
+                "5 m",
+                "6 m",
+                "4 m",
+                "3 m"
+              ],
+              "answer": 0,
+              "explanationVi": "Nửa khẩu độ 3 m. s=√((6/2)²+4²)=5 m.",
+              "explanationEn": "Half-span 3 m. Pythagoras gives s=√((6/2)²+4²)=5 m."
+            },
+            {
+              "vi": "Khẩu độ 12 m, độ vồng 8 m. Tổng hai thanh chéo là?",
+              "en": "Span 12 m and rise 8 m. Total length of two diagonal members?",
+              "options": [
+                "20 m",
+                "10 m",
+                "12 m",
+                "28 m"
+              ],
+              "optionsEn": [
+                "20 m",
+                "10 m",
+                "12 m",
+                "28 m"
+              ],
+              "answer": 0,
+              "explanationVi": "2√((12/2)²+8²)=20 m.",
+              "explanationEn": "Twice the member length gives 20 m."
+            },
+            {
+              "vi": "Khẩu độ 24 m, độ vồng 5 m. Tổng hai thanh chéo là?",
+              "en": "Span 24 m and rise 5 m. Total length of two diagonal members?",
+              "options": [
+                "26 m",
+                "13 m",
+                "24 m",
+                "34 m"
+              ],
+              "optionsEn": [
+                "26 m",
+                "13 m",
+                "24 m",
+                "34 m"
+              ],
+              "answer": 0,
+              "explanationVi": "2√((24/2)²+5²)=26 m.",
+              "explanationEn": "Twice the member length gives 26 m."
+            },
+            {
+              "vi": "Khẩu độ 20 m, độ vồng 7.5 m. Tổng hai thanh chéo là?",
+              "en": "Span 20 m and rise 7.5 m. Total length of two diagonal members?",
+              "options": [
+                "25 m",
+                "12.5 m",
+                "20 m",
+                "35 m"
+              ],
+              "optionsEn": [
+                "25 m",
+                "12.5 m",
+                "20 m",
+                "35 m"
+              ],
+              "answer": 0,
+              "explanationVi": "2√((20/2)²+7.5²)=25 m.",
+              "explanationEn": "Twice the member length gives 25 m."
+            },
+            {
+              "vi": "Khẩu độ 16 m, độ vồng 6 m. Tổng hai thanh chéo là?",
+              "en": "Span 16 m and rise 6 m. Total length of two diagonal members?",
+              "options": [
+                "20 m",
+                "10 m",
+                "16 m",
+                "28 m"
+              ],
+              "optionsEn": [
+                "20 m",
+                "10 m",
+                "16 m",
+                "28 m"
+              ],
+              "answer": 0,
+              "explanationVi": "2√((16/2)²+6²)=20 m.",
+              "explanationEn": "Twice the member length gives 20 m."
+            },
+            {
+              "vi": "Khẩu độ 12 m, một thanh dài 10 m. Độ vồng h?",
+              "en": "Span 12 m, one diagonal length 10 m. Find rise h.",
+              "options": [
+                "8 m",
+                "6 m",
+                "12 m",
+                "10 m"
+              ],
+              "optionsEn": [
+                "8 m",
+                "6 m",
+                "12 m",
+                "10 m"
+              ],
+              "answer": 0,
+              "explanationVi": "h=√(10²−6²)=8 m.",
+              "explanationEn": "h=√(10²−6²)=8 m."
+            },
+            {
+              "vi": "Độ vồng 8 m, mỗi thanh chéo 10 m. Khẩu độ toàn phần?",
+              "en": "Rise 8 m, diagonal 10 m. Full span?",
+              "options": [
+                "12 m",
+                "6 m",
+                "10 m",
+                "20 m"
+              ],
+              "optionsEn": [
+                "12 m",
+                "6 m",
+                "10 m",
+                "20 m"
+              ],
+              "answer": 0,
+              "explanationVi": "Nửa khẩu độ √(10²−8²)=6 m, nên khẩu độ 12 m.",
+              "explanationEn": "Half-span √(10²−8²)=6 m, so total span 12 m."
+            },
+            {
+              "vi": "Giữ nhịp L, tăng h>0 thì chiều dài thanh chéo?",
+              "en": "With fixed span L, raising positive rise h makes the member length?",
+              "options": [
+                "Tăng",
+                "Giảm",
+                "Không đổi",
+                "Luôn bằng L"
+              ],
+              "optionsEn": [
+                "Increases",
+                "Decreases",
+                "Unchanged",
+                "Always equals L"
+              ],
+              "answer": 0,
+              "explanationVi": "s=√((L/2)²+h²) tăng với h>0.",
+              "explanationEn": "The hypotenuse increases with positive rise."
+            },
+            {
+              "vi": "Giữ h, tăng L>0 thì chiều dài thanh chéo?",
+              "en": "With fixed rise h, increasing positive span L makes the member length?",
+              "options": [
+                "Tăng",
+                "Giảm",
+                "Không đổi",
+                "Luôn bằng h"
+              ],
+              "optionsEn": [
+                "Increases",
+                "Decreases",
+                "Unchanged",
+                "Always equals h"
+              ],
+              "answer": 0,
+              "explanationVi": "Nửa nhịp tăng nên cạnh huyền tăng.",
+              "explanationEn": "The horizontal half-span increases the hypotenuse."
+            },
+            {
+              "vi": "Giả thiết thiết yếu của mô hình hai tam giác vuông đối xứng?",
+              "en": "Essential assumption of two symmetric right triangles?",
+              "options": [
+                "Đỉnh trên trung điểm đáy",
+                "Mái bất đối xứng tùy ý",
+                "Thanh chéo cong",
+                "Nhịp bằng 0"
+              ],
+              "optionsEn": [
+                "Apex above midpoint",
+                "Arbitrary asymmetric roof",
+                "Curved diagonals",
+                "Zero span"
+              ],
+              "answer": 0,
+              "explanationVi": "Đỉnh nằm thẳng trên trung điểm tạo hai cạnh ngang L/2.",
+              "explanationEn": "The apex vertically above the midpoint makes equal half-spans."
+            },
+            {
+              "vi": "Chỉ biết chiều dài thanh chéo đủ để chứng minh giàn mái chịu tải an toàn?",
+              "en": "Are diagonal lengths alone enough to prove load-bearing safety?",
+              "options": [
+                "Không, cần vật liệu và tải trọng",
+                "Có, Pythagoras đủ",
+                "Có nếu h>0",
+                "Có nếu đối xứng"
+              ],
+              "optionsEn": [
+                "No, loads and materials are needed",
+                "Yes, Pythagoras suffices",
+                "Yes if h>0",
+                "Yes if symmetric"
+              ],
+              "answer": 0,
+              "explanationVi": "Bài toán chiều dài bỏ qua tải trọng, ứng suất, mối nối.",
+              "explanationEn": "Member length omits material, loads, stress and joints."
+            },
+            {
+              "vi": "Vì sao chiều dài cắt vật liệu có thể khác chiều dài trục thanh?",
+              "en": "Why may fabrication cut length differ from the ideal member centreline length?",
+              "options": [
+                "Chồng nối, tiết diện và dung sai",
+                "Vì Pythagoras sai",
+                "Vì đo bằng mét",
+                "Vì hai thanh không bao giờ bằng nhau"
+              ],
+              "optionsEn": [
+                "Joint details, cross-sections and tolerances",
+                "Pythagoras is wrong",
+                "Because units are metres",
+                "Members can never be equal"
+              ],
+              "answer": 0,
+              "explanationVi": "Chi tiết mối nối và dung sai ảnh hưởng chiều dài gia công.",
+              "explanationEn": "Joints, offsets and tolerances alter actual cut lengths."
+            },
+            {
+              "vi": "Nửa nhịp L/2, độ vồng h và thanh chéo tạo thành tam giác gì?",
+              "en": "Half-span L/2, rise h and diagonal form which triangle?",
+              "options": [
+                "Tam giác vuông",
+                "Tam giác đều",
+                "Tam giác tù bất kỳ",
+                "Không tạo tam giác"
+              ],
+              "optionsEn": [
+                "Right triangle",
+                "Equilateral triangle",
+                "Arbitrary obtuse triangle",
+                "No triangle"
+              ],
+              "answer": 0,
+              "explanationVi": "Cạnh ngang vuông góc cạnh đứng, dùng Pythagoras.",
+              "explanationEn": "The horizontal and vertical legs are perpendicular."
             }
           ]
         }
