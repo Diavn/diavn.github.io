@@ -1,4 +1,4 @@
-/* Formative 20-question assessments for each authored lesson section. */
+/* Bilingual chapter assessments; original teaching questions; not calibrated. */
 window.VTALENT_MATH_ASSESSMENTS={
   "version": "A01-C05-2026-11-29",
   "notes": "Formative original educational tasks, not copied competition papers or psychometrically calibrated",
@@ -271,6 +271,273 @@ window.VTALENT_MATH_ASSESSMENTS={
               "answer": 0,
               "explanationVi": "Kiểm tra dấu, hình tồn tại, thứ tự điểm, miền giá trị.",
               "explanationEn": "Check geometry existence, order, signs and equality conditions."
+            }
+          ]
+        },
+        {
+          "id": "A01-C05-S2",
+          "titleEn": "5.2 Integrated geometry problem solving",
+          "titleVi": "5.2 Luyện giải hình học tích hợp",
+          "questions": [
+            {
+              "vi": "Tam giác vuông 5–12–13 có diện tích?",
+              "en": "Area of right triangle with legs 5 and 12?",
+              "options": [
+                "30",
+                "60",
+                "13",
+                "15"
+              ],
+              "answer": 0,
+              "explanationVi": "K=5·12/2=30.",
+              "explanationEn": "K=5·12/2=30."
+            },
+            {
+              "vi": "Tam giác vuông 5–12–13 có bán kính nội tiếp?",
+              "en": "Inradius of right triangle with legs 5,12?",
+              "options": [
+                "2",
+                "3",
+                "13/2",
+                "5"
+              ],
+              "answer": 0,
+              "explanationVi": "s=(5+12+13)/2=15, K=30, r=K/s=2.",
+              "explanationEn": "s=15,K=30, so r=2."
+            },
+            {
+              "vi": "Tam giác vuông 5–12–13 có bán kính ngoại tiếp?",
+              "en": "Circumradius of right triangle with legs 5,12?",
+              "options": [
+                "13/2",
+                "5/2",
+                "13",
+                "12"
+              ],
+              "answer": 0,
+              "explanationVi": "Cạnh huyền 13 là đường kính ngoại tiếp, R=13/2.",
+              "explanationEn": "Hypotenuse 13 is a diameter, R=13/2."
+            },
+            {
+              "vi": "Tam giác 13,14,15 có diện tích?",
+              "en": "Area of a triangle of sides 13,14,15?",
+              "options": [
+                "84",
+                "42",
+                "90",
+                "63"
+              ],
+              "answer": 0,
+              "explanationVi": "s=21, Heron: K=√(21·8·7·6)=84.",
+              "explanationEn": "s=21; Heron's formula gives 84."
+            },
+            {
+              "vi": "Tam giác 13,14,15 có bán kính nội tiếp?",
+              "en": "Inradius of triangle 13,14,15?",
+              "options": [
+                "4",
+                "65/8",
+                "3",
+                "7"
+              ],
+              "answer": 0,
+              "explanationVi": "r=K/s=84/21=4.",
+              "explanationEn": "r=84/21=4."
+            },
+            {
+              "vi": "Tam giác 13,14,15 có bán kính ngoại tiếp?",
+              "en": "Circumradius of triangle 13,14,15?",
+              "options": [
+                "65/8",
+                "4",
+                "13",
+                "7"
+              ],
+              "answer": 0,
+              "explanationVi": "R=13·14·15/(4·84)=65/8.",
+              "explanationEn": "R=13·14·15/(4·84)=65/8."
+            },
+            {
+              "vi": "Hình chữ nhật trong nửa đường tròn bán kính 3 có diện tích lớn nhất?",
+              "en": "Maximal area of rectangle inscribed in radius-3 semicircle?",
+              "options": [
+                "9",
+                "6",
+                "18",
+                "3π"
+              ],
+              "answer": 0,
+              "explanationVi": "2xy≤x²+y²=3²=9.",
+              "explanationEn": "2xy≤x²+y²=9."
+            },
+            {
+              "vi": "Nửa đường tròn bán kính 4 chứa hình chữ nhật tối ưu diện tích nào?",
+              "en": "Semicircle radius 4: largest inscribed rectangle area?",
+              "options": [
+                "16",
+                "8",
+                "32",
+                "4π"
+              ],
+              "answer": 0,
+              "explanationVi": "Độ lớn tối đa bằng R²=16 tại x=y.",
+              "explanationEn": "Maximum R²=16 at x=y."
+            },
+            {
+              "vi": "Tam giác diện tích 90 có trọng tâm G. Diện tích ABG?",
+              "en": "Triangle of area 90 has centroid G. Area ABG?",
+              "options": [
+                "30",
+                "45",
+                "60",
+                "15"
+              ],
+              "answer": 0,
+              "explanationVi": "Ba tam giác tạo từ trọng tâm có diện tích bằng nhau.",
+              "explanationEn": "The centroid makes three equal-area vertex-pair triangles."
+            },
+            {
+              "vi": "Tam giác diện tích 72 có trọng tâm G. Diện tích BCG?",
+              "en": "Triangle area 72, centroid G. Area BCG?",
+              "options": [
+                "24",
+                "36",
+                "12",
+                "18"
+              ],
+              "answer": 0,
+              "explanationVi": "Mỗi phần bằng 72/3=24.",
+              "explanationEn": "Each of three parts has area 72/3=24."
+            },
+            {
+              "vi": "Hai cát tuyến từ ngoài chắn cung 160° và 40°. Góc?",
+              "en": "Exterior secants intercept arcs 160° and 40°. Angle?",
+              "options": [
+                "60°",
+                "100°",
+                "120°",
+                "40°"
+              ],
+              "answer": 0,
+              "explanationVi": "Góc=(160°−40°)/2=60°.",
+              "explanationEn": "Angle equals half positive arc difference =60°."
+            },
+            {
+              "vi": "Hai cát tuyến từ ngoài chắn cung 150° và 50°. Góc?",
+              "en": "Exterior secants intercept arcs 150° and 50°. Angle?",
+              "options": [
+                "50°",
+                "100°",
+                "75°",
+                "25°"
+              ],
+              "answer": 0,
+              "explanationVi": "(150°−50°)/2=50°.",
+              "explanationEn": "(150°−50°)/2=50°."
+            },
+            {
+              "vi": "Hai đường tròn bán kính 5 cách tâm 6: dây chung dài?",
+              "en": "Equal circles radius 5, centre distance 6. Chord length?",
+              "options": [
+                "8",
+                "6",
+                "10",
+                "4"
+              ],
+              "answer": 0,
+              "explanationVi": "Khoảng cách từ tâm đến dây là 3; dây dài 2√(25−9)=8.",
+              "explanationEn": "Half distance 3, chord 2√(25−9)=8."
+            },
+            {
+              "vi": "Hai đường tròn bán kính 10 cách tâm 12: dây chung dài?",
+              "en": "Equal circles radius 10, centre distance 12. Chord length?",
+              "options": [
+                "16",
+                "12",
+                "20",
+                "8"
+              ],
+              "answer": 0,
+              "explanationVi": "Dây=2√(100−6²)=16.",
+              "explanationEn": "Chord=2√(100−6²)=16."
+            },
+            {
+              "vi": "Chóp cụt đáy vuông cạnh 6 và 3, cao 3. Thể tích?",
+              "en": "Square frustum side lengths 6,3 and height 3. Volume?",
+              "options": [
+                "63",
+                "54",
+                "72",
+                "81"
+              ],
+              "answer": 0,
+              "explanationVi": "V=(3/3)(36+9+18)=63.",
+              "explanationEn": "V=3/3(36+9+18)=63."
+            },
+            {
+              "vi": "Chóp cụt đáy vuông cạnh 8 và 4, cao 6. Thể tích?",
+              "en": "Square frustum side lengths 8,4 and height 6. Volume?",
+              "options": [
+                "224",
+                "192",
+                "256",
+                "160"
+              ],
+              "answer": 0,
+              "explanationVi": "V=(6/3)(64+16+32)=224.",
+              "explanationEn": "V=2(64+16+32)=224."
+            },
+            {
+              "vi": "Hai đường tròn cùng bán kính có tâm (0,0),(6,0). Trục đẳng phương?",
+              "en": "Equal-radius circles centres (0,0),(6,0). Radical axis?",
+              "options": [
+                "x=3",
+                "x=6",
+                "y=3",
+                "y=0"
+              ],
+              "answer": 0,
+              "explanationVi": "Đường trung trực đoạn nối tâm x=3.",
+              "explanationEn": "The perpendicular bisector of centres is x=3."
+            },
+            {
+              "vi": "Hai đường tròn cùng bán kính có tâm (0,0),(8,0). Trục đẳng phương?",
+              "en": "Equal-radius circles centres (0,0),(8,0). Radical axis?",
+              "options": [
+                "x=4",
+                "x=8",
+                "y=4",
+                "y=0"
+              ],
+              "answer": 0,
+              "explanationVi": "Đường trung trực x=4.",
+              "explanationEn": "The perpendicular bisector is x=4."
+            },
+            {
+              "vi": "Hai đường tròn có r1=√10,r2=√15,d=5. Có mấy giao điểm?",
+              "en": "Circles radii √10 and √15, centres distance 5. How many intersections?",
+              "options": [
+                "2",
+                "0",
+                "1",
+                "Vô hạn / infinitely many"
+              ],
+              "answer": 0,
+              "explanationVi": "|√15−√10|<5<√15+√10, nên hai giao điểm.",
+              "explanationEn": "Strict intersection inequalities give two distinct points."
+            },
+            {
+              "vi": "Nếu AI=√65, sin(A/2)=4/√65, bán kính nội tiếp bằng bao nhiêu?",
+              "en": "If AI=√65 and sin(A/2)=4/√65, what is inradius?",
+              "options": [
+                "4",
+                "2",
+                "√65",
+                "8"
+              ],
+              "answer": 0,
+              "explanationVi": "r=AI sin(A/2)=4.",
+              "explanationEn": "r=AI·sin(A/2)=4."
             }
           ]
         }
