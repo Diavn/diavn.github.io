@@ -99,7 +99,10 @@ def run_case(browser, label: str, target: str, device: str, viewport: tuple[int,
             check(horizontal_overflow(page) <= 4, f"invariants/{device}: horizontal overflow")
             page.screenshot(path=str(OUT / f"{label}-{device}-focus.png"))
         elif label == "physics-v04":
-            page.locator(".pr-reading .pr-settings").wait_for(timeout=30000)
+            page.locator(".pr-reading .pr-settings").wait_for(state="attached", timeout=30000)
+            if device == "mobile":
+                page.locator(".pr-mobile-menu > summary").click()
+            page.locator(".pr-settings").wait_for(state="visible", timeout=10000)
             h = page.locator("main > h1")
             box = h.bounding_box()
             check(bool(box), "physics-v04: main heading not visible")
