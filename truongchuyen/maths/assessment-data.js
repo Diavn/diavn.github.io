@@ -1,6 +1,6 @@
-/* Original lesson-based bilingual assessment banks with explicit verification limits. */
+/* Original VI/EN formative geometry questions; G01–G08 source exercises remain in foundations-data.js. */
 window.VTALENT_MATH_ASSESSMENTS={
-  "version": "A01-C01/C05/C06 2026-11-29",
+  "version": "AMC12 2026-11-29 · A01-C01 S2 authored",
   "notes": "New C01-S1 formative set: 20 authored bilingual items (6 easy, 8 intermediate, 6 advanced) with explanations and written proof transfer task. Not IRT-calibrated; source G01–G24 independently checked in CI.",
   "chapters": {
     "A01-C05": {
@@ -3709,6 +3709,552 @@ window.VTALENT_MATH_ASSESSMENTS={
             {
               "criterionEn": "Comparison, checking and transfer",
               "criterionVi": "So sánh, kiểm chứng và chuyển giao",
+              "max": 3
+            }
+          ]
+        },
+        {
+          "id": "A01-C01-S2",
+          "titleEn": "1.2 Angle Bisectors, Medians and Stewart's Theorem",
+          "titleVi": "1.2 Phân giác, trung tuyến và định lý Stewart",
+          "questions": [
+            {
+              "id": "A01-C01-S2-Q01",
+              "en": "In triangle ABC, AB=10, AC=14; the internal bisector from A meets BC at D. Find BD:DC.",
+              "vi": "Trong tam giác ABC có AB=10, AC=14; phân giác trong tại A cắt BC tại D. Tìm BD:DC.",
+              "optionsEn": [
+                "5:7",
+                "7:5",
+                "2:7",
+                "1:1"
+              ],
+              "options": [
+                "5:7",
+                "7:5",
+                "2:7",
+                "1:1"
+              ],
+              "answer": 0,
+              "explanationEn": "The internal-bisector theorem gives BD/DC=AB/AC=10/14=5/7.",
+              "explanationVi": "Theo định lý phân giác trong, BD/DC=AB/AC=10/14=5/7.",
+              "conceptCodes": [
+                "GEO-TRI-BIS-01"
+              ],
+              "theoryRef": "A01-C01-S2",
+              "tier": "Foundation",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C01-S2-Q02",
+              "en": "With AB=10, AC=14, BC=12 and internal bisector AD, find BD.",
+              "vi": "Cho AB=10, AC=14, BC=12, AD là phân giác trong. Tính BD.",
+              "optionsEn": [
+                "5",
+                "7",
+                "6",
+                "4"
+              ],
+              "options": [
+                "5",
+                "7",
+                "6",
+                "4"
+              ],
+              "answer": 0,
+              "explanationEn": "BD=12·10/(10+14)=5.",
+              "explanationVi": "BD=12·10/(10+14)=5.",
+              "conceptCodes": [
+                "GEO-TRI-BIS-01"
+              ],
+              "theoryRef": "A01-C01-S2",
+              "tier": "Foundation",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C01-S2-Q03",
+              "en": "In the preceding triangle, find DC.",
+              "vi": "Trong tam giác trên, tính DC.",
+              "optionsEn": [
+                "7",
+                "5",
+                "6",
+                "9"
+              ],
+              "options": [
+                "7",
+                "5",
+                "6",
+                "9"
+              ],
+              "answer": 0,
+              "explanationEn": "DC=12·14/(10+14)=7.",
+              "explanationVi": "DC=12·14/(10+14)=7.",
+              "conceptCodes": [
+                "GEO-TRI-BIS-01"
+              ],
+              "theoryRef": "A01-C01-S2",
+              "tier": "Foundation",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C01-S2-Q04",
+              "en": "In triangle AB=10, AC=14, BC=12, internal angle bisector AD has what exact length?",
+              "vi": "Tam giác có AB=10, AC=14, BC=12. Độ dài phân giác trong AD là bao nhiêu?",
+              "optionsEn": [
+                "√105",
+                "√97",
+                "4√7",
+                "10"
+              ],
+              "options": [
+                "√105",
+                "√97",
+                "4√7",
+                "10"
+              ],
+              "answer": 0,
+              "explanationEn": "BD=5 and DC=7. From Stewart plus the angle-bisector condition, AD²=10·14−5·7=105.",
+              "explanationVi": "BD=5, DC=7. Áp dụng Stewart cùng hệ thức phân giác: AD²=10·14−5·7=105.",
+              "conceptCodes": [
+                "GEO-TRI-STEW-01"
+              ],
+              "theoryRef": "A01-C01-S2",
+              "tier": "Intermediate",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C01-S2-Q05",
+              "en": "If AB=9, AC=15, BC=16 and AD bisects ∠A internally, find BD.",
+              "vi": "Nếu AB=9, AC=15, BC=16 và AD là phân giác trong góc A, tính BD.",
+              "optionsEn": [
+                "6",
+                "10",
+                "9",
+                "4"
+              ],
+              "options": [
+                "6",
+                "10",
+                "9",
+                "4"
+              ],
+              "answer": 0,
+              "explanationEn": "BD=BC·AB/(AB+AC)=16·9/24=6.",
+              "explanationVi": "BD=16·9/(9+15)=6.",
+              "conceptCodes": [
+                "GEO-TRI-BIS-01"
+              ],
+              "theoryRef": "A01-C01-S2",
+              "tier": "Intermediate",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C01-S2-Q06",
+              "en": "If AB=6, AC=8, BC=7 and AD bisects ∠A, find BD.",
+              "vi": "Nếu AB=6, AC=8, BC=7 và AD phân giác trong, tìm BD.",
+              "optionsEn": [
+                "3",
+                "4",
+                "7/2",
+                "2"
+              ],
+              "options": [
+                "3",
+                "4",
+                "7/2",
+                "2"
+              ],
+              "answer": 0,
+              "explanationEn": "BD=7·6/(6+8)=3 and DC=4.",
+              "explanationVi": "BD=7·6/14=3, DC=4.",
+              "conceptCodes": [
+                "GEO-TRI-BIS-01"
+              ],
+              "theoryRef": "A01-C01-S2",
+              "tier": "Intermediate",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C01-S2-Q07",
+              "en": "For the same 6–8–7 triangle, find the internal-bisector length AD.",
+              "vi": "Với tam giác 6–8–7 phía trên, tính độ dài AD.",
+              "optionsEn": [
+                "6",
+                "√35",
+                "7",
+                "3√2"
+              ],
+              "options": [
+                "6",
+                "√35",
+                "7",
+                "3√2"
+              ],
+              "answer": 0,
+              "explanationEn": "AD²=6·8−3·4=36, so AD=6.",
+              "explanationVi": "AD²=6·8−3·4=36 nên AD=6.",
+              "conceptCodes": [
+                "GEO-TRI-STEW-01"
+              ],
+              "theoryRef": "A01-C01-S2",
+              "tier": "Intermediate",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C01-S2-Q08",
+              "en": "In a triangle of sides 13,13,10, the median to the side of length 10 is?",
+              "vi": "Tam giác có các cạnh 13,13,10; trung tuyến tới cạnh dài 10 là?",
+              "optionsEn": [
+                "12",
+                "13",
+                "10",
+                "5"
+              ],
+              "options": [
+                "12",
+                "13",
+                "10",
+                "5"
+              ],
+              "answer": 0,
+              "explanationEn": "It bisects the base into two parts of length 5; the isosceles median is perpendicular, so m=√(13²−5²)=12.",
+              "explanationVi": "Trung tuyến chia đáy thành hai đoạn 5 và vuông góc đáy, m=√(13²−5²)=12.",
+              "conceptCodes": [
+                "GEO-TRI-MED-01"
+              ],
+              "theoryRef": "A01-C01-S2",
+              "tier": "Intermediate",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C01-S2-Q09",
+              "en": "For BC=a=12, AC=b=14, AB=c=10, what is the median length mₐ from A?",
+              "vi": "Với BC=a=12, AC=b=14, AB=c=10, trung tuyến mₐ từ A bằng bao nhiêu?",
+              "optionsEn": [
+                "4√7",
+                "√105",
+                "2√7",
+                "12"
+              ],
+              "options": [
+                "4√7",
+                "√105",
+                "2√7",
+                "12"
+              ],
+              "answer": 0,
+              "explanationEn": "mₐ=½√(2b²+2c²−a²)=½√(392+200−144)=½√448=4√7.",
+              "explanationVi": "mₐ=½√(2b²+2c²−a²)=½√448=4√7.",
+              "conceptCodes": [
+                "GEO-TRI-MED-01"
+              ],
+              "theoryRef": "A01-C01-S2",
+              "tier": "Intermediate",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C01-S2-Q10",
+              "en": "If AB=7, AC=9, BC=8, the internal bisector meets BC at D. Find BD.",
+              "vi": "Cho AB=7, AC=9, BC=8; phân giác trong cắt BC ở D. Tính BD.",
+              "optionsEn": [
+                "7/2",
+                "9/2",
+                "7/4",
+                "4"
+              ],
+              "options": [
+                "7/2",
+                "9/2",
+                "7/4",
+                "4"
+              ],
+              "answer": 0,
+              "explanationEn": "BD=BC·AB/(AB+AC)=8·7/16=7/2.",
+              "explanationVi": "BD=8·7/(7+9)=7/2.",
+              "conceptCodes": [
+                "GEO-TRI-BIS-01"
+              ],
+              "theoryRef": "A01-C01-S2",
+              "tier": "Intermediate",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C01-S2-Q11",
+              "en": "For AB=7, AC=9, BC=8, find the square of the internal bisector AD.",
+              "vi": "Cho AB=7, AC=9, BC=8. Tính bình phương độ dài phân giác trong AD.",
+              "optionsEn": [
+                "189/4",
+                "63",
+                "49/4",
+                "81/4"
+              ],
+              "options": [
+                "189/4",
+                "63",
+                "49/4",
+                "81/4"
+              ],
+              "answer": 0,
+              "explanationEn": "BD=7/2, DC=9/2, so AD²=7·9−(7/2)(9/2)=63−63/4=189/4.",
+              "explanationVi": "BD=7/2, DC=9/2, AD²=63−63/4=189/4.",
+              "conceptCodes": [
+                "GEO-TRI-STEW-01"
+              ],
+              "theoryRef": "A01-C01-S2",
+              "tier": "Intermediate",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C01-S2-Q12",
+              "en": "In a triangle with AB=AC=13, BC=10, and D on BC with BD=4, DC=6, find AD².",
+              "vi": "Tam giác có AB=AC=13, BC=10; điểm D trên BC có BD=4, DC=6. Tính AD².",
+              "optionsEn": [
+                "145",
+                "144",
+                "169",
+                "125"
+              ],
+              "options": [
+                "145",
+                "144",
+                "169",
+                "125"
+              ],
+              "answer": 0,
+              "explanationEn": "Stewart: (13²·4+13²·6)=10(AD²+4·6), hence AD²=169−24=145.",
+              "explanationVi": "Stewart: 13²·(4+6)=10(AD²+24) nên AD²=145.",
+              "conceptCodes": [
+                "GEO-TRI-STEW-01"
+              ],
+              "theoryRef": "A01-C01-S2",
+              "tier": "Advanced",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C01-S2-Q13",
+              "en": "If AB=10, AC=14, BC=12, and D∈BC has BD=3, DC=9, find AD².",
+              "vi": "Cho AB=10, AC=14, BC=12; D∈BC có BD=3, DC=9. Tính AD².",
+              "optionsEn": [
+                "97",
+                "105",
+                "124",
+                "121"
+              ],
+              "options": [
+                "97",
+                "105",
+                "124",
+                "121"
+              ],
+              "answer": 0,
+              "explanationEn": "Stewart gives AD²=[14²·3+10²·9]/12−3·9=124−27=97. D is not the angle-bisector point.",
+              "explanationVi": "Stewart cho AD²=(14²·3+10²·9)/12−27=97. D không phải giao điểm của phân giác.",
+              "conceptCodes": [
+                "GEO-TRI-STEW-01"
+              ],
+              "theoryRef": "A01-C01-S2",
+              "tier": "Advanced",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C01-S2-Q14",
+              "en": "Two medians meet at centroid G. What is AG:GM on median AM?",
+              "vi": "Hai trung tuyến cắt nhau tại trọng tâm G. Trên trung tuyến AM, AG:GM bằng?",
+              "optionsEn": [
+                "2:1",
+                "1:2",
+                "1:1",
+                "3:1"
+              ],
+              "options": [
+                "2:1",
+                "1:2",
+                "1:1",
+                "3:1"
+              ],
+              "answer": 0,
+              "explanationEn": "The centroid partitions a median in the ratio 2:1 from the vertex; justify by coordinates or equal-area triangles.",
+              "explanationVi": "Trọng tâm chia trung tuyến theo tỉ số 2:1 kể từ đỉnh; có thể chứng minh bằng tọa độ hoặc tỉ số diện tích.",
+              "conceptCodes": [
+                "GEO-TRI-CENT-01"
+              ],
+              "theoryRef": "A01-C01-S2",
+              "tier": "Foundation",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C01-S2-Q15",
+              "en": "Median AM has length 15 and G is centroid. Find AG.",
+              "vi": "Trung tuyến AM dài 15 và G là trọng tâm. Tính AG.",
+              "optionsEn": [
+                "10",
+                "5",
+                "7.5",
+                "12"
+              ],
+              "options": [
+                "10",
+                "5",
+                "7.5",
+                "12"
+              ],
+              "answer": 0,
+              "explanationEn": "AG=(2/3)AM=(2/3)·15=10.",
+              "explanationVi": "AG=(2/3)·15=10.",
+              "conceptCodes": [
+                "GEO-TRI-CENT-01"
+              ],
+              "theoryRef": "A01-C01-S2",
+              "tier": "Foundation",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C01-S2-Q16",
+              "en": "Centroid G lies on median AM with AG=8. What is AM?",
+              "vi": "G là trọng tâm, AG=8 trên trung tuyến AM. Tính AM.",
+              "optionsEn": [
+                "12",
+                "16",
+                "4",
+                "8/3"
+              ],
+              "options": [
+                "12",
+                "16",
+                "4",
+                "8/3"
+              ],
+              "answer": 0,
+              "explanationEn": "AG=(2/3)AM, therefore AM=(3/2)·8=12.",
+              "explanationVi": "AG=(2/3)AM nên AM=12.",
+              "conceptCodes": [
+                "GEO-TRI-CENT-01"
+              ],
+              "theoryRef": "A01-C01-S2",
+              "tier": "Intermediate",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C01-S2-Q17",
+              "en": "A triangle of area 90 has centroid G. Find area [ABG].",
+              "vi": "Tam giác có diện tích 90 và G là trọng tâm. Tính [ABG].",
+              "optionsEn": [
+                "30",
+                "45",
+                "15",
+                "60"
+              ],
+              "options": [
+                "30",
+                "45",
+                "15",
+                "60"
+              ],
+              "answer": 0,
+              "explanationEn": "The centroid partitions ABC into three equal-area triangles ABG, BCG and CAG, so each has area 90/3=30.",
+              "explanationVi": "Trọng tâm chia tam giác ABC thành ba tam giác ABG, BCG, CAG có diện tích bằng nhau, mỗi phần 30.",
+              "conceptCodes": [
+                "GEO-TRI-AREA-01"
+              ],
+              "theoryRef": "A01-C01-S2",
+              "tier": "Intermediate",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C01-S2-Q18",
+              "en": "In triangle AB=10, AC=14, BC=12, the median from A and internal bisector from A have what relationship?",
+              "vi": "Với AB=10, AC=14, BC=12, so sánh trung tuyến và phân giác trong từ A.",
+              "optionsEn": [
+                "They are distinct cevians",
+                "They coincide",
+                "The bisector is a side",
+                "The median lies outside the triangle"
+              ],
+              "options": [
+                "Là hai đường cevian khác nhau",
+                "Trùng nhau",
+                "Phân giác là cạnh tam giác",
+                "Trung tuyến nằm ngoài tam giác"
+              ],
+              "answer": 0,
+              "explanationEn": "Median reaches BC midpoint BD=DC=6, but the bisector divides it 5:7; hence the two lines are distinct.",
+              "explanationVi": "Trung tuyến đến trung điểm (6:6), còn phân giác chia BC theo 5:7; hai đường khác nhau.",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
+              ],
+              "theoryRef": "A01-C01-S2",
+              "tier": "Advanced",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C01-S2-Q19",
+              "en": "Which statement correctly limits the formula AD²=AB·AC−BD·DC?",
+              "vi": "Điều kiện nào đúng để dùng AD²=AB·AC−BD·DC?",
+              "optionsEn": [
+                "AD must be the internal angle bisector",
+                "Any point D∈BC works",
+                "D must lie outside BC",
+                "ABC must be right-angled"
+              ],
+              "options": [
+                "AD phải là phân giác trong",
+                "Mọi D trên BC đều dùng được",
+                "D phải nằm ngoài BC",
+                "ABC phải vuông"
+              ],
+              "answer": 0,
+              "explanationEn": "The shortened identity is derived from Stewart using the internal-bisector segment ratio; for arbitrary D, use the full Stewart identity.",
+              "explanationVi": "Hệ thức rút gọn xuất phát từ Stewart khi AD là phân giác trong; với D tùy ý phải dùng Stewart tổng quát.",
+              "conceptCodes": [
+                "GEO-TRI-STEW-01"
+              ],
+              "theoryRef": "A01-C01-S2",
+              "tier": "Advanced",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C01-S2-Q20",
+              "en": "What changes when D is the external angle-bisector intersection on the line BC?",
+              "vi": "Nếu D là giao điểm phân giác ngoài với đường thẳng BC, cần lưu ý gì?",
+              "optionsEn": [
+                "Directed/exterior ratios are required",
+                "The positive internal-bisector identity applies unchanged",
+                "BD=DC for every triangle",
+                "Stewart for interior D applies without change"
+              ],
+              "options": [
+                "Cần tỉ số có hướng/đoạn ngoài",
+                "Dùng nguyên hệ thức phân giác trong",
+                "Luôn có BD=DC",
+                "Áp Stewart dành cho D trong BC không đổi"
+              ],
+              "answer": 0,
+              "explanationEn": "The exterior angle bisector meets an extension of BC (unless degenerate); a directed-segment formulation and appropriate geometry are required.",
+              "explanationVi": "Phân giác ngoài cắt phần kéo dài BC (trừ trường hợp suy biến), phải dùng tỉ số có hướng và cấu hình phù hợp.",
+              "conceptCodes": [
+                "GEO-TRI-EXTBIS-01"
+              ],
+              "theoryRef": "A01-C01-S2",
+              "tier": "Advanced",
+              "origin": "original_teaching"
+            }
+          ],
+          "writtenTaskEn": "Prove Stewart's theorem for a point D strictly between B and C, then derive the internal-bisector identity AD²=AB·AC−BD·DC. Apply both to AB=10, AC=14, BC=12; explain why applying the bisector identity to a median would be unjustified.",
+          "writtenTaskVi": "Chứng minh định lý Stewart khi D nằm trong BC, rồi suy ra AD²=AB·AC−BD·DC đối với phân giác trong. Áp dụng với AB=10, AC=14, BC=12; giải thích tại sao không thể tùy tiện áp dụng hệ thức phân giác cho trung tuyến.",
+          "rubric": [
+            {
+              "criterionEn": "Assumptions and labelled geometry",
+              "criterionVi": "Giả thiết và ký hiệu hình học",
+              "max": 3
+            },
+            {
+              "criterionEn": "Proof and correct application",
+              "criterionVi": "Chứng minh và vận dụng đúng",
+              "max": 4
+            },
+            {
+              "criterionEn": "Counterexample and validation",
+              "criterionVi": "Phản ví dụ và kiểm chứng",
               "max": 3
             }
           ]
