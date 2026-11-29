@@ -1,4 +1,4 @@
-/* Source-grounded Maths catalogue with editorial audit and live assessment status. */
+/* Source-grounded Maths catalogue with independent proof-QA state and assessment links. */
 window.VTALENT_CHAPTERS={
   "updated": "2026-11-29",
   "amcPages": 475,
@@ -413,11 +413,11 @@ window.VTALENT_CHAPTERS={
       "volumeEnd": 29,
       "status": "adapted-online",
       "parts": [
-        "Metric relations and triangle centres",
-        "Angle bisectors and Stewart's theorem",
-        "Ceva and Menelaus",
-        "Worked examples and eight graded exercises",
-        "Complete original-manuscript solutions"
+        "1.1 Triangle metric relations, areas and radii → 20-item assessment",
+        "1.2 Internal bisectors, medians, Stewart, external caveats → 20-item assessment",
+        "1.3 Ceva, Menelaus, area ratios and barycentrics → 20-item assessment",
+        "Three original chapter worked examples and source problems G01–G08",
+        "Complete G01–G08 source solutions plus concept-to-theory links"
       ],
       "solutionsFrom": 23,
       "solutionsTo": 29,
@@ -442,14 +442,16 @@ window.VTALENT_CHAPTERS={
         ]
       ],
       "onlineUrl": "./foundations-reader.html?id=A01-C01",
-      "editorialNote": "Source-grounded bilingual online edition from AMC 12 Preparation Volume I Chapter 1: 3 lessons, 3 worked examples, 8 original exercises with complete end solutions and vector geometry figure. A4 PDF from the online edition is now hosted; no LaTeX source download is shown. Source-key G01–G08 and Chapter 1 theorem domains checked in 24-problem independent QA G01–G24; C01-S1 authored assessment checked for 20 independently verified correct answers.",
+      "editorialNote": "Source-grounded bilingual online edition from AMC 12 Preparation Volume I Chapter 1: 3 lessons, 3 worked examples, 8 original exercises with complete end solutions and vector geometry figure. A4 PDF from the online edition is now hosted; no LaTeX source download is shown. Source-key G01–G08 and Chapter 1 theorem domains checked in 24-problem independent QA G01–G24; Three S1–S3 assessment sets (60 original questions) checked with independent numerical/formula recomputations. Ten new bilingual proof-first theory units in S2/S3 and original Stewart/Ceva/Menelaus geometry diagrams; expert blind proof review pending.",
       "pdfUrl": "./books/VTalent_Maths_Online_A01-C01.pdf",
       "pdfUrlVie": "./books/VTalent_Maths_Online_A01-C01_VIE.pdf",
       "pdfUrlEn": "./books/VTalent_Maths_Online_A01-C01_EN.pdf",
       "assessmentParts": [
-        "A01-C01-S1"
+        "A01-C01-S1",
+        "A01-C01-S2",
+        "A01-C01-S3"
       ],
-      "assessmentNote": "One reviewed original 20-question formative set for lesson 1.1 (triangle metric relations, areas and radii), with separate VI/EN PDFs, rational/numeric self-checks, and a 10-point written transfer rubric. Other C01 lessons' 20-item sets remain pending."
+      "assessmentNote": "Three original formative VI/EN sets of 20 items each, all with end-answer explanations, one proof-transfer task and a 10-point rubric. S2: internal bisector / medians / Stewart; S3: concurrent cevians, exterior Menelaus, barycentric-area. Forty new S2/S3 answers independently recalculated by code; 20 S1 likewise. No empirical item calibration or independent human peer review yet."
     },
     {
       "id": "A01-C02",
