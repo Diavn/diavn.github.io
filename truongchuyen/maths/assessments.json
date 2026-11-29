@@ -1,11 +1,11 @@
 {
   "metadata": {
     "name": "V-TALENT Mathematics Formative Assessment Bank",
-    "version": "0.1",
+    "version": "0.2",
     "published": "2026-11-29",
     "assessment_status": "uncalibrated formative",
     "privacy": "self-marked in client browser; not transmitted to server",
-    "notes": "Baseline and endline forms share some solution structures and should not be treated as psychometrically equivalent."
+    "notes": "Revised 23 question templates towards multistep reasoning. Start/end forms are formative and still share some mathematical structures; no IRT equating."
   },
   "forms": {
     "L1-start": [
@@ -19,12 +19,12 @@
         "id": "L1-S-01"
       },
       {
-        "vi": "Số hạng tiếp theo của dãy 2, 5, 8, 11, ... là?",
-        "en": "Find the next term: 2, 5, 8, 11, ...",
+        "vi": "Đếm tất cả hình vuông trong lưới 3×3.",
+        "en": "Count every axis-aligned square in a 3×3 grid.",
         "answer": 14,
-        "exvi": "Mỗi bước thêm 3.",
-        "exen": "The difference is 3.",
-        "topic": "Patterns",
+        "exvi": "Cộng 1²+2²+...+n².",
+        "exen": "Sum squares of every possible side length.",
+        "topic": "Visual counting",
         "id": "L1-S-02"
       },
       {
@@ -100,30 +100,30 @@
         "id": "L1-S-10"
       },
       {
-        "vi": "Tính 100 − 37.",
-        "en": "Compute 100 − 37.",
-        "answer": 63,
-        "exvi": "Thực hiện phép trừ.",
-        "exen": "Subtract.",
-        "topic": "Arithmetic",
+        "vi": "Tổng của năm số nguyên liên tiếp là 135. Số ở giữa là?",
+        "en": "Five consecutive integers have total 135. Find their middle number.",
+        "answer": 27,
+        "exvi": "Số ở giữa bằng tổng chia 5.",
+        "exen": "The middle integer equals the mean.",
+        "topic": "Patterns",
         "id": "L1-S-11"
       },
       {
-        "vi": "Có 4 bạn, mỗi cặp bắt tay một lần. Có bao nhiêu cái bắt tay?",
-        "en": "Four friends shake hands once per pair. How many handshakes?",
+        "vi": "Có 4 bạn, mỗi cặp bắt tay một lần. Bao nhiêu cái bắt tay?",
+        "en": "With 4 friends shaking hands once per pair, how many handshakes?",
         "answer": 6,
-        "exvi": "Chọn 2 trong 4: 4×3/2.",
-        "exen": "Choose 2 from 4.",
+        "exvi": "Chọn 2 người: n(n−1)/2.",
+        "exen": "Choose two among n friends.",
         "topic": "Counting",
         "id": "L1-S-12"
       },
       {
-        "vi": "Hình lập phương có bao nhiêu cạnh?",
-        "en": "How many edges does a cube have?",
-        "answer": 12,
-        "exvi": "Hình lập phương có 12 cạnh.",
-        "exen": "A cube has 12 edges.",
-        "topic": "Spatial",
+        "vi": "Có bao nhiêu cách lát bảng 2×3 bằng domino 1×2?",
+        "en": "In how many ways can a 2×3 board be tiled using 1×2 dominoes?",
+        "answer": 3,
+        "exvi": "Chia trường hợp cột đầu: domino dọc hoặc hai domino ngang; truy hồi F(n)=F(n−1)+F(n−2).",
+        "exen": "Split by the first column: one vertical or two horizontal; Fibonacci recurrence.",
+        "topic": "Tiling",
         "id": "L1-S-13"
       },
       {
@@ -145,11 +145,11 @@
         "id": "L1-S-15"
       },
       {
-        "vi": "Đặt 3 đồng xu khác nhau có thể ngửa hoặc sấp. Có bao nhiêu kết quả?",
-        "en": "Three distinct coins are each heads or tails. How many outcomes?",
-        "answer": 8,
-        "exvi": "2×2×2=8.",
-        "exen": "Two choices per coin.",
+        "vi": "Lập số có 3 chữ số bằng các chữ số 1 đến 3, mỗi chữ số dùng đúng một lần. Có bao nhiêu số?",
+        "en": "How many 3-digit numbers use each digit 1 through 3 exactly once?",
+        "answer": 6,
+        "exvi": "Số hoán vị n!",
+        "exen": "Permute n distinct digits.",
         "topic": "Counting",
         "id": "L1-S-16"
       },
@@ -172,12 +172,12 @@
         "id": "L1-S-18"
       },
       {
-        "vi": "Số hạng tiếp theo: 3, 6, 12, 24, ...?",
-        "en": "Next term: 3, 6, 12, 24, ...?",
-        "answer": 48,
-        "exvi": "Mỗi số gấp đôi.",
-        "exen": "Each term doubles.",
-        "topic": "Patterns",
+        "vi": "Dãy 2,3,5,8,13,... có số tiếp theo?",
+        "en": "Find the next term 2,3,5,8,13,...",
+        "answer": 21,
+        "exvi": "Số sau bằng tổng hai số trước.",
+        "exen": "Each term equals the sum of the previous two.",
+        "topic": "Sequences",
         "id": "L1-S-19"
       },
       {
@@ -201,12 +201,12 @@
         "id": "L1-E-01"
       },
       {
-        "vi": "Số hạng tiếp theo của dãy 2, 5, 8, 11, ... là?",
-        "en": "Find the next term: 2, 5, 8, 11, ...",
-        "answer": 14,
-        "exvi": "Mỗi bước thêm 3.",
-        "exen": "The difference is 3.",
-        "topic": "Patterns",
+        "vi": "Đếm tất cả hình vuông trong lưới 4×4.",
+        "en": "Count every axis-aligned square in a 4×4 grid.",
+        "answer": 30,
+        "exvi": "Cộng 1²+2²+...+n².",
+        "exen": "Sum squares of every possible side length.",
+        "topic": "Visual counting",
         "id": "L1-E-02"
       },
       {
@@ -282,30 +282,30 @@
         "id": "L1-E-10"
       },
       {
-        "vi": "Tính 100 − 46.",
-        "en": "Compute 100 − 46.",
-        "answer": 54,
-        "exvi": "Thực hiện phép trừ.",
-        "exen": "Subtract.",
-        "topic": "Arithmetic",
+        "vi": "Tổng của năm số nguyên liên tiếp là 165. Số ở giữa là?",
+        "en": "Five consecutive integers have total 165. Find their middle number.",
+        "answer": 33,
+        "exvi": "Số ở giữa bằng tổng chia 5.",
+        "exen": "The middle integer equals the mean.",
+        "topic": "Patterns",
         "id": "L1-E-11"
       },
       {
-        "vi": "Có 4 bạn, mỗi cặp bắt tay một lần. Có bao nhiêu cái bắt tay?",
-        "en": "Four friends shake hands once per pair. How many handshakes?",
-        "answer": 6,
-        "exvi": "Chọn 2 trong 4: 4×3/2.",
-        "exen": "Choose 2 from 4.",
+        "vi": "Có 5 bạn, mỗi cặp bắt tay một lần. Bao nhiêu cái bắt tay?",
+        "en": "With 5 friends shaking hands once per pair, how many handshakes?",
+        "answer": 10,
+        "exvi": "Chọn 2 người: n(n−1)/2.",
+        "exen": "Choose two among n friends.",
         "topic": "Counting",
         "id": "L1-E-12"
       },
       {
-        "vi": "Hình lập phương có bao nhiêu cạnh?",
-        "en": "How many edges does a cube have?",
-        "answer": 12,
-        "exvi": "Hình lập phương có 12 cạnh.",
-        "exen": "A cube has 12 edges.",
-        "topic": "Spatial",
+        "vi": "Có bao nhiêu cách lát bảng 2×4 bằng domino 1×2?",
+        "en": "In how many ways can a 2×4 board be tiled using 1×2 dominoes?",
+        "answer": 5,
+        "exvi": "Chia trường hợp cột đầu: domino dọc hoặc hai domino ngang; truy hồi F(n)=F(n−1)+F(n−2).",
+        "exen": "Split by the first column: one vertical or two horizontal; Fibonacci recurrence.",
+        "topic": "Tiling",
         "id": "L1-E-13"
       },
       {
@@ -327,11 +327,11 @@
         "id": "L1-E-15"
       },
       {
-        "vi": "Đặt 3 đồng xu khác nhau có thể ngửa hoặc sấp. Có bao nhiêu kết quả?",
-        "en": "Three distinct coins are each heads or tails. How many outcomes?",
-        "answer": 8,
-        "exvi": "2×2×2=8.",
-        "exen": "Two choices per coin.",
+        "vi": "Lập số có 4 chữ số bằng các chữ số 1 đến 4, mỗi chữ số dùng đúng một lần. Có bao nhiêu số?",
+        "en": "How many 4-digit numbers use each digit 1 through 4 exactly once?",
+        "answer": 24,
+        "exvi": "Số hoán vị n!",
+        "exen": "Permute n distinct digits.",
         "topic": "Counting",
         "id": "L1-E-16"
       },
@@ -354,12 +354,12 @@
         "id": "L1-E-18"
       },
       {
-        "vi": "Số hạng tiếp theo: 3, 6, 12, 24, ...?",
-        "en": "Next term: 3, 6, 12, 24, ...?",
-        "answer": 48,
-        "exvi": "Mỗi số gấp đôi.",
-        "exen": "Each term doubles.",
-        "topic": "Patterns",
+        "vi": "Dãy 3,4,7,11,18,... có số tiếp theo?",
+        "en": "Find the next term 3,4,7,11,18,...",
+        "answer": 29,
+        "exvi": "Số sau bằng tổng hai số trước.",
+        "exen": "Each term equals the sum of the previous two.",
+        "topic": "Sequences",
         "id": "L1-E-19"
       },
       {
@@ -392,12 +392,12 @@
         "id": "L2-S-02"
       },
       {
-        "vi": "Tính 2³.",
-        "en": "Compute 2³.",
-        "answer": 8,
-        "exvi": "Lũy thừa bậc ba.",
-        "exen": "Cube the integer.",
-        "topic": "Arithmetic",
+        "vi": "Có bao nhiêu cặp số nguyên dương có thứ tự (x,y) với x+y=8?",
+        "en": "How many ordered positive-integer pairs (x,y) satisfy x+y=8?",
+        "answer": 7,
+        "exvi": "Chọn x từ 1 đến n−1; y được xác định.",
+        "exen": "Choose x from 1 to n−1.",
+        "topic": "Counting",
         "id": "L2-S-03"
       },
       {
@@ -428,11 +428,11 @@
         "id": "L2-S-06"
       },
       {
-        "vi": "Giải 3x = 21.",
-        "en": "Solve 3x = 21.",
-        "answer": 7,
-        "exvi": "Chia 3.",
-        "exen": "Divide by 3.",
+        "vi": "Cho x+y=9 và x−y=3. Tìm x.",
+        "en": "Given x+y=9 and x−y=3, find x.",
+        "answer": 6,
+        "exvi": "Cộng hai phương trình.",
+        "exen": "Add the two equations.",
         "topic": "Algebra",
         "id": "L2-S-07"
       },
@@ -482,11 +482,11 @@
         "id": "L2-S-12"
       },
       {
-        "vi": "Hai đường thẳng song song bị cắt bởi cát tuyến. Một góc đồng vị 68°. Góc còn lại bằng?",
-        "en": "Parallel lines: one corresponding angle is 68°. Find the other.",
-        "answer": 68,
-        "exvi": "Góc đồng vị bằng nhau.",
-        "exen": "Corresponding angles are equal.",
+        "vi": "Tam giác cân có góc đỉnh 40°. Tính một góc đáy.",
+        "en": "An isosceles triangle has apex angle 40°. Find a base angle.",
+        "answer": 70,
+        "exvi": "Hai góc đáy bằng nhau, tổng 180°.",
+        "exen": "Equal base angles sum with apex to 180°.",
         "topic": "Geometry",
         "id": "L2-S-13"
       },
@@ -536,12 +536,12 @@
         "id": "L2-S-18"
       },
       {
-        "vi": "Ba lần liên tiếp tung đồng xu, số kết quả bằng?",
-        "en": "Three coin tosses: number of ordered outcomes?",
-        "answer": 8,
-        "exvi": "2³=8.",
-        "exen": "Two outcomes per toss.",
-        "topic": "Counting",
+        "vi": "Từ (0,0), chỉ đi lên hoặc sang phải tới (2,2). Có bao nhiêu đường ngắn nhất?",
+        "en": "From (0,0), only right and up steps to (2,2). Count shortest routes.",
+        "answer": 6,
+        "exvi": "Chọn vị trí cho hai bước sang phải trong 4 hoặc 5 bước.",
+        "exen": "Choose positions of two right steps.",
+        "topic": "Lattice paths",
         "id": "L2-S-19"
       },
       {
@@ -574,12 +574,12 @@
         "id": "L2-E-02"
       },
       {
-        "vi": "Tính 3³.",
-        "en": "Compute 3³.",
-        "answer": 27,
-        "exvi": "Lũy thừa bậc ba.",
-        "exen": "Cube the integer.",
-        "topic": "Arithmetic",
+        "vi": "Có bao nhiêu cặp số nguyên dương có thứ tự (x,y) với x+y=10?",
+        "en": "How many ordered positive-integer pairs (x,y) satisfy x+y=10?",
+        "answer": 9,
+        "exvi": "Chọn x từ 1 đến n−1; y được xác định.",
+        "exen": "Choose x from 1 to n−1.",
+        "topic": "Counting",
         "id": "L2-E-03"
       },
       {
@@ -610,11 +610,11 @@
         "id": "L2-E-06"
       },
       {
-        "vi": "Giải 3x = 27.",
-        "en": "Solve 3x = 27.",
-        "answer": 9,
-        "exvi": "Chia 3.",
-        "exen": "Divide by 3.",
+        "vi": "Cho x+y=11 và x−y=3. Tìm x.",
+        "en": "Given x+y=11 and x−y=3, find x.",
+        "answer": 7,
+        "exvi": "Cộng hai phương trình.",
+        "exen": "Add the two equations.",
         "topic": "Algebra",
         "id": "L2-E-07"
       },
@@ -664,11 +664,11 @@
         "id": "L2-E-12"
       },
       {
-        "vi": "Hai đường thẳng song song bị cắt bởi cát tuyến. Một góc đồng vị 68°. Góc còn lại bằng?",
-        "en": "Parallel lines: one corresponding angle is 68°. Find the other.",
-        "answer": 68,
-        "exvi": "Góc đồng vị bằng nhau.",
-        "exen": "Corresponding angles are equal.",
+        "vi": "Tam giác cân có góc đỉnh 50°. Tính một góc đáy.",
+        "en": "An isosceles triangle has apex angle 50°. Find a base angle.",
+        "answer": 65,
+        "exvi": "Hai góc đáy bằng nhau, tổng 180°.",
+        "exen": "Equal base angles sum with apex to 180°.",
         "topic": "Geometry",
         "id": "L2-E-13"
       },
@@ -718,12 +718,12 @@
         "id": "L2-E-18"
       },
       {
-        "vi": "Ba lần liên tiếp tung đồng xu, số kết quả bằng?",
-        "en": "Three coin tosses: number of ordered outcomes?",
-        "answer": 8,
-        "exvi": "2³=8.",
-        "exen": "Two outcomes per toss.",
-        "topic": "Counting",
+        "vi": "Từ (0,0), chỉ đi lên hoặc sang phải tới (2,3). Có bao nhiêu đường ngắn nhất?",
+        "en": "From (0,0), only right and up steps to (2,3). Count shortest routes.",
+        "answer": 10,
+        "exvi": "Chọn vị trí cho hai bước sang phải trong 4 hoặc 5 bước.",
+        "exen": "Choose positions of two right steps.",
+        "topic": "Lattice paths",
         "id": "L2-E-19"
       },
       {
@@ -756,12 +756,12 @@
         "id": "L3-S-02"
       },
       {
-        "vi": "Giải 3x−7=11.",
-        "en": "Solve 3x−7=11.",
-        "answer": 6,
-        "exvi": "Chuyển vế rồi chia.",
-        "exen": "Rearrange.",
-        "topic": "Algebra",
+        "vi": "Có bao nhiêu cặp số nguyên dương x>y thỏa x²−y²=15?",
+        "en": "Count positive integer pairs x>y with x²−y²=15.",
+        "answer": 2,
+        "exvi": "Phân tích (x−y)(x+y)=N, xét các cặp ước cùng tính chẵn lẻ.",
+        "exen": "Factor (x−y)(x+y) and count factor pairs.",
+        "topic": "Diophantine",
         "id": "L3-S-03"
       },
       {
@@ -792,12 +792,12 @@
         "id": "L3-S-06"
       },
       {
-        "vi": "Phương trình x²−9=0 có mấy nghiệm thực?",
-        "en": "How many real solutions does x²−9=0 have?",
-        "answer": 2,
-        "exvi": "x=±3.",
-        "exen": "Solutions ±3.",
-        "topic": "Algebra",
+        "vi": "Cho a+b=6, ab=5. Tính a³+b³.",
+        "en": "Given a+b=6 and ab=5, find a³+b³.",
+        "answer": 126,
+        "exvi": "(a+b)³−3ab(a+b).",
+        "exen": "Use the sum-of-cubes identity.",
+        "topic": "Algebraic identities",
         "id": "L3-S-07"
       },
       {
@@ -837,12 +837,12 @@
         "id": "L3-S-11"
       },
       {
-        "vi": "Giải 2^x = 32.",
-        "en": "Solve 2^x = 32.",
-        "answer": 5,
-        "exvi": "Nhận dạng lũy thừa 2.",
-        "exen": "Powers of two.",
-        "topic": "Algebra",
+        "vi": "Tính biệt thức Δ của x²−5x+6=0.",
+        "en": "Find the discriminant of x²−5x+6=0.",
+        "answer": 1,
+        "exvi": "Δ=b²−4ac.",
+        "exen": "Compute b²−4ac.",
+        "topic": "Quadratics",
         "id": "L3-S-12"
       },
       {
@@ -891,12 +891,12 @@
         "id": "L3-S-17"
       },
       {
-        "vi": "Một đa thức bậc 2 có nhiều nhất bao nhiêu nghiệm thực phân biệt?",
-        "en": "Maximum distinct real roots of a quadratic polynomial?",
-        "answer": 2,
-        "exvi": "Bậc đa thức giới hạn nghiệm.",
-        "exen": "Degree bounds roots.",
-        "topic": "Algebra",
+        "vi": "Đường cao xuống cạnh huyền của tam giác vuông chia cạnh huyền thành 4 và 9. Đường cao bằng?",
+        "en": "An altitude to the hypotenuse divides it into lengths 4 and 9. Find the altitude.",
+        "answer": 6,
+        "exvi": "Định lý hình học h²=pq.",
+        "exen": "Use h²=pq.",
+        "topic": "Geometry",
         "id": "L3-S-18"
       },
       {
@@ -938,12 +938,12 @@
         "id": "L3-E-02"
       },
       {
-        "vi": "Giải 3x−7=17.",
-        "en": "Solve 3x−7=17.",
-        "answer": 8,
-        "exvi": "Chuyển vế rồi chia.",
-        "exen": "Rearrange.",
-        "topic": "Algebra",
+        "vi": "Có bao nhiêu cặp số nguyên dương x>y thỏa x²−y²=45?",
+        "en": "Count positive integer pairs x>y with x²−y²=45.",
+        "answer": 3,
+        "exvi": "Phân tích (x−y)(x+y)=N, xét các cặp ước cùng tính chẵn lẻ.",
+        "exen": "Factor (x−y)(x+y) and count factor pairs.",
+        "topic": "Diophantine",
         "id": "L3-E-03"
       },
       {
@@ -974,12 +974,12 @@
         "id": "L3-E-06"
       },
       {
-        "vi": "Phương trình x²−9=0 có mấy nghiệm thực?",
-        "en": "How many real solutions does x²−9=0 have?",
-        "answer": 2,
-        "exvi": "x=±3.",
-        "exen": "Solutions ±3.",
-        "topic": "Algebra",
+        "vi": "Cho a+b=8, ab=12. Tính a³+b³.",
+        "en": "Given a+b=8 and ab=12, find a³+b³.",
+        "answer": 224,
+        "exvi": "(a+b)³−3ab(a+b).",
+        "exen": "Use the sum-of-cubes identity.",
+        "topic": "Algebraic identities",
         "id": "L3-E-07"
       },
       {
@@ -1019,12 +1019,12 @@
         "id": "L3-E-11"
       },
       {
-        "vi": "Giải 2^x = 64.",
-        "en": "Solve 2^x = 64.",
-        "answer": 6,
-        "exvi": "Nhận dạng lũy thừa 2.",
-        "exen": "Powers of two.",
-        "topic": "Algebra",
+        "vi": "Tính biệt thức Δ của x²−6x+8=0.",
+        "en": "Find the discriminant of x²−6x+8=0.",
+        "answer": 4,
+        "exvi": "Δ=b²−4ac.",
+        "exen": "Compute b²−4ac.",
+        "topic": "Quadratics",
         "id": "L3-E-12"
       },
       {
@@ -1073,12 +1073,12 @@
         "id": "L3-E-17"
       },
       {
-        "vi": "Một đa thức bậc 2 có nhiều nhất bao nhiêu nghiệm thực phân biệt?",
-        "en": "Maximum distinct real roots of a quadratic polynomial?",
-        "answer": 2,
-        "exvi": "Bậc đa thức giới hạn nghiệm.",
-        "exen": "Degree bounds roots.",
-        "topic": "Algebra",
+        "vi": "Đường cao xuống cạnh huyền của tam giác vuông chia cạnh huyền thành 9 và 16. Đường cao bằng?",
+        "en": "An altitude to the hypotenuse divides it into lengths 9 and 16. Find the altitude.",
+        "answer": 12,
+        "exvi": "Định lý hình học h²=pq.",
+        "exen": "Use h²=pq.",
+        "topic": "Geometry",
         "id": "L3-E-18"
       },
       {
@@ -1138,12 +1138,12 @@
         "id": "L4-S-04"
       },
       {
-        "vi": "Có bao nhiêu hàm toàn ánh từ tập 3 phần tử vào tập 2 phần tử?",
-        "en": "Surjections from 3-element set onto 2-element set?",
-        "answer": 6,
-        "exvi": "2³−2.",
-        "exen": "Exclude constant maps.",
-        "topic": "Counting",
+        "vi": "Có bao nhiêu toàn ánh từ tập 4 phần tử lên tập 2 phần tử?",
+        "en": "Count surjections from a 4-element set onto a 2-element set.",
+        "answer": 14,
+        "exvi": "2^n−2, loại hai hàm hằng.",
+        "exen": "All binary functions except two constant maps.",
+        "topic": "Inclusion–exclusion",
         "id": "L4-S-05"
       },
       {
@@ -1183,38 +1183,38 @@
         "id": "L4-S-09"
       },
       {
-        "vi": "Có bao nhiêu cách chọn 3 trong 8 phần tử?",
-        "en": "Choose 3 from 8 elements.",
-        "answer": 56,
-        "exvi": "C(8,3).",
-        "exen": "Combination.",
-        "topic": "Counting",
+        "vi": "Có bao nhiêu hoán vị không điểm cố định của 4 phần tử?",
+        "en": "Count derangements of 4 objects.",
+        "answer": 9,
+        "exvi": "Dùng nguyên lý bù trừ hoặc truy hồi Dₙ=(n−1)(Dₙ₋₁+Dₙ₋₂).",
+        "exen": "Use inclusion–exclusion or derangement recurrence.",
+        "topic": "Combinatorics",
         "id": "L4-S-10"
       },
       {
-        "vi": "Đồ thị K₅ có bao nhiêu cạnh?",
-        "en": "How many edges does complete graph K5 have?",
-        "answer": 10,
-        "exvi": "C(5,2).",
-        "exen": "Complete graph.",
-        "topic": "Graph",
+        "vi": "Đồ thị đầy đủ K4 có bao nhiêu cây bao trùm?",
+        "en": "How many spanning trees does complete graph K4 have?",
+        "answer": 16,
+        "exvi": "Công thức Cayley: n^(n−2).",
+        "exen": "Cayley's formula n^(n−2).",
+        "topic": "Graph theory",
         "id": "L4-S-11"
       },
       {
-        "vi": "Một tam giác có diện tích 48, đáy 12. Chiều cao tương ứng là?",
-        "en": "Triangle area 48, base 12. Corresponding height?",
-        "answer": 8,
-        "exvi": "2S/b.",
-        "exen": "Twice area divided by base.",
+        "vi": "Tam giác có cạnh 13,14,15. Bán kính nội tiếp bằng?",
+        "en": "Triangle sides 13,14,15: find inradius.",
+        "answer": 4,
+        "exvi": "Diện tích S=rs; dùng Heron hoặc tam giác vuông.",
+        "exen": "Use area = inradius × semiperimeter.",
         "topic": "Geometry",
         "id": "L4-S-12"
       },
       {
-        "vi": "Tổng 1+2+...+20 bằng?",
-        "en": "Sum 1+2+...+20.",
-        "answer": 210,
-        "exvi": "20×21/2.",
-        "exen": "Arithmetic series.",
+        "vi": "Tính tổng k(k+1) khi k chạy từ 1 đến 10.",
+        "en": "Evaluate the sum of k(k+1) for k=1 to 10.",
+        "answer": 440,
+        "exvi": "Tách tổng k² và tổng k.",
+        "exen": "Sum squares and natural numbers.",
         "topic": "Sequences",
         "id": "L4-S-13"
       },
@@ -1237,30 +1237,30 @@
         "id": "L4-S-15"
       },
       {
-        "vi": "Một số có 6 chữ số nhị phân. Có bao nhiêu chuỗi?",
-        "en": "How many binary strings have length 6?",
-        "answer": 64,
-        "exvi": "2⁶.",
-        "exen": "Two choices per bit.",
-        "topic": "Counting",
+        "vi": "Có bao nhiêu chuỗi nhị phân độ dài 6 không chứa hai số 1 kề nhau?",
+        "en": "Count binary strings of length 6 with no adjacent 1s.",
+        "answer": 21,
+        "exvi": "Truy hồi Fₙ=Fₙ₋₁+Fₙ₋₂ với F₁=2, F₂=3.",
+        "exen": "Fibonacci recurrence.",
+        "topic": "Recurrence",
         "id": "L4-S-16"
       },
       {
-        "vi": "Tìm tổng các nghiệm của x³−6x²+11x−6=0.",
-        "en": "Sum of roots of x³−6x²+11x−6=0.",
-        "answer": 6,
-        "exvi": "Viète.",
-        "exen": "Viète.",
-        "topic": "Algebra",
+        "vi": "Cho a+b+c=6, ab+bc+ca=11. Tính a²+b²+c².",
+        "en": "Given a+b+c=6, ab+bc+ca=11, find a²+b²+c².",
+        "answer": 14,
+        "exvi": "(a+b+c)²−2(ab+bc+ca).",
+        "exen": "Use symmetric sums.",
+        "topic": "Algebraic identities",
         "id": "L4-S-17"
       },
       {
-        "vi": "Hình chóp có đáy diện tích 12 và chiều cao 9. Thể tích bằng?",
-        "en": "A pyramid has base area 12 and height 9. Find its volume.",
-        "answer": 36,
-        "exvi": "V=Sh/3.",
-        "exen": "Volume formula.",
-        "topic": "Geometry",
+        "vi": "Tính khoảng cách giữa A(1,2,3) và B(4,6,15).",
+        "en": "Find the distance between A(1,2,3) and B(4,6,15).",
+        "answer": 13,
+        "exvi": "Căn bậc hai của tổng bình phương hiệu tọa độ.",
+        "exen": "Three-dimensional distance formula.",
+        "topic": "Coordinate geometry",
         "id": "L4-S-18"
       },
       {
@@ -1273,12 +1273,12 @@
         "id": "L4-S-19"
       },
       {
-        "vi": "Số đồ thị đơn không hướng trên 3 đỉnh được đánh nhãn bằng?",
-        "en": "How many undirected simple graphs on 3 labelled vertices?",
-        "answer": 8,
-        "exvi": "3 cạnh có/không: 2³.",
-        "exen": "Three optional edges.",
-        "topic": "Graph",
+        "vi": "Đếm đường đi lưới từ (0,0) đến (4,4) chỉ đi phải/lên và không vượt lên trên đường y=x.",
+        "en": "Count up/right lattice paths from (0,0) to (4,4) staying at or below y=x.",
+        "answer": 14,
+        "exvi": "Số Catalan Cₙ=binom(2n,n)/(n+1).",
+        "exen": "Catalan paths via reflection principle.",
+        "topic": "Catalan",
         "id": "L4-S-20"
       }
     ],
@@ -1320,12 +1320,12 @@
         "id": "L4-E-04"
       },
       {
-        "vi": "Có bao nhiêu hàm toàn ánh từ tập 3 phần tử vào tập 2 phần tử?",
-        "en": "Surjections from 3-element set onto 2-element set?",
-        "answer": 6,
-        "exvi": "2³−2.",
-        "exen": "Exclude constant maps.",
-        "topic": "Counting",
+        "vi": "Có bao nhiêu toàn ánh từ tập 5 phần tử lên tập 2 phần tử?",
+        "en": "Count surjections from a 5-element set onto a 2-element set.",
+        "answer": 30,
+        "exvi": "2^n−2, loại hai hàm hằng.",
+        "exen": "All binary functions except two constant maps.",
+        "topic": "Inclusion–exclusion",
         "id": "L4-E-05"
       },
       {
@@ -1365,38 +1365,38 @@
         "id": "L4-E-09"
       },
       {
-        "vi": "Có bao nhiêu cách chọn 3 trong 8 phần tử?",
-        "en": "Choose 3 from 8 elements.",
-        "answer": 56,
-        "exvi": "C(8,3).",
-        "exen": "Combination.",
-        "topic": "Counting",
+        "vi": "Có bao nhiêu hoán vị không điểm cố định của 5 phần tử?",
+        "en": "Count derangements of 5 objects.",
+        "answer": 44,
+        "exvi": "Dùng nguyên lý bù trừ hoặc truy hồi Dₙ=(n−1)(Dₙ₋₁+Dₙ₋₂).",
+        "exen": "Use inclusion–exclusion or derangement recurrence.",
+        "topic": "Combinatorics",
         "id": "L4-E-10"
       },
       {
-        "vi": "Đồ thị K₅ có bao nhiêu cạnh?",
-        "en": "How many edges does complete graph K5 have?",
-        "answer": 10,
-        "exvi": "C(5,2).",
-        "exen": "Complete graph.",
-        "topic": "Graph",
+        "vi": "Đồ thị đầy đủ K5 có bao nhiêu cây bao trùm?",
+        "en": "How many spanning trees does complete graph K5 have?",
+        "answer": 125,
+        "exvi": "Công thức Cayley: n^(n−2).",
+        "exen": "Cayley's formula n^(n−2).",
+        "topic": "Graph theory",
         "id": "L4-E-11"
       },
       {
-        "vi": "Một tam giác có diện tích 48, đáy 12. Chiều cao tương ứng là?",
-        "en": "Triangle area 48, base 12. Corresponding height?",
-        "answer": 8,
-        "exvi": "2S/b.",
-        "exen": "Twice area divided by base.",
+        "vi": "Tam giác có cạnh 5,12,13. Bán kính nội tiếp bằng?",
+        "en": "Triangle sides 5,12,13: find inradius.",
+        "answer": 2,
+        "exvi": "Diện tích S=rs; dùng Heron hoặc tam giác vuông.",
+        "exen": "Use area = inradius × semiperimeter.",
         "topic": "Geometry",
         "id": "L4-E-12"
       },
       {
-        "vi": "Tổng 1+2+...+20 bằng?",
-        "en": "Sum 1+2+...+20.",
-        "answer": 210,
-        "exvi": "20×21/2.",
-        "exen": "Arithmetic series.",
+        "vi": "Tính tổng k(k+1) khi k chạy từ 1 đến 12.",
+        "en": "Evaluate the sum of k(k+1) for k=1 to 12.",
+        "answer": 728,
+        "exvi": "Tách tổng k² và tổng k.",
+        "exen": "Sum squares and natural numbers.",
         "topic": "Sequences",
         "id": "L4-E-13"
       },
@@ -1419,30 +1419,30 @@
         "id": "L4-E-15"
       },
       {
-        "vi": "Một số có 6 chữ số nhị phân. Có bao nhiêu chuỗi?",
-        "en": "How many binary strings have length 6?",
-        "answer": 64,
-        "exvi": "2⁶.",
-        "exen": "Two choices per bit.",
-        "topic": "Counting",
+        "vi": "Có bao nhiêu chuỗi nhị phân độ dài 7 không chứa hai số 1 kề nhau?",
+        "en": "Count binary strings of length 7 with no adjacent 1s.",
+        "answer": 34,
+        "exvi": "Truy hồi Fₙ=Fₙ₋₁+Fₙ₋₂ với F₁=2, F₂=3.",
+        "exen": "Fibonacci recurrence.",
+        "topic": "Recurrence",
         "id": "L4-E-16"
       },
       {
-        "vi": "Tìm tổng các nghiệm của x³−6x²+11x−6=0.",
-        "en": "Sum of roots of x³−6x²+11x−6=0.",
-        "answer": 6,
-        "exvi": "Viète.",
-        "exen": "Viète.",
-        "topic": "Algebra",
+        "vi": "Cho a+b+c=7, ab+bc+ca=12. Tính a²+b²+c².",
+        "en": "Given a+b+c=7, ab+bc+ca=12, find a²+b²+c².",
+        "answer": 25,
+        "exvi": "(a+b+c)²−2(ab+bc+ca).",
+        "exen": "Use symmetric sums.",
+        "topic": "Algebraic identities",
         "id": "L4-E-17"
       },
       {
-        "vi": "Hình chóp có đáy diện tích 12 và chiều cao 9. Thể tích bằng?",
-        "en": "A pyramid has base area 12 and height 9. Find its volume.",
-        "answer": 36,
-        "exvi": "V=Sh/3.",
-        "exen": "Volume formula.",
-        "topic": "Geometry",
+        "vi": "Tính khoảng cách giữa A(1,2,3) và B(5,8,15).",
+        "en": "Find the distance between A(1,2,3) and B(5,8,15).",
+        "answer": 14,
+        "exvi": "Căn bậc hai của tổng bình phương hiệu tọa độ.",
+        "exen": "Three-dimensional distance formula.",
+        "topic": "Coordinate geometry",
         "id": "L4-E-18"
       },
       {
@@ -1455,12 +1455,12 @@
         "id": "L4-E-19"
       },
       {
-        "vi": "Số đồ thị đơn không hướng trên 3 đỉnh được đánh nhãn bằng?",
-        "en": "How many undirected simple graphs on 3 labelled vertices?",
-        "answer": 8,
-        "exvi": "3 cạnh có/không: 2³.",
-        "exen": "Three optional edges.",
-        "topic": "Graph",
+        "vi": "Đếm đường đi lưới từ (0,0) đến (5,5) chỉ đi phải/lên và không vượt lên trên đường y=x.",
+        "en": "Count up/right lattice paths from (0,0) to (5,5) staying at or below y=x.",
+        "answer": 42,
+        "exvi": "Số Catalan Cₙ=binom(2n,n)/(n+1).",
+        "exen": "Catalan paths via reflection principle.",
+        "topic": "Catalan",
         "id": "L4-E-20"
       }
     ]
