@@ -40,5 +40,18 @@ rev=os.environ["GITHUB_SHA"][:12]
 page,n=re.subn(r'<p\b[^>]*\bid="pdf-note"[^>]*>[\s\S]*?</p>',lambda m:f'<p id="pdf-note" data-pdf-state="built">114 PDF bản thảo đã vượt kiểm tra tự động từ mã nguồn {rev}. Chưa thẩm định độc lập. / 114 automatically checked review PDFs from {rev}. Independent review pending.</p>',page,count=1)
 assert n==1
 page=page.replace('data-pdf-state="pending"','data-pdf-state="built"')
+split=json.loads((out/"supplement-manifest.json").read_text())
+assert set(split)=={f"V03-{kind}-supplement-{l}" for kind in ("theory","workbook") for l in ("vi","en")}
+links=[]
+for key,v in split.items():
+    src=out/v["file"]
+    assert src.is_file() and src.stat().st_size>1024
+    shutil.copy2(src,dest/(key+".pdf"))
+    links.append(f'<a href="./physics-pdfs/{key}.pdf">{html.escape(key)} ({v["pages"]} p.)</a>')
+insert='<p id="v03-supplement-pdfs">V03 · 4 PDF bổ sung / supplement PDFs · '+' · '.join(links)+'</p>'
+if 'id="v03-supplement-pdfs"' in page:
+    page=re.sub(r'<p id="v03-supplement-pdfs">[\s\S]*?</p>',lambda m:insert,page,count=1)
+else:
+    page=page.replace('</main>',insert+'</main>',1)
 catalog.write_text(page,encoding="utf-8")
 print("Prepared 114 updated PDFs",rev)
