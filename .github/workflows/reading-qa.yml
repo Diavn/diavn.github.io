@@ -1,0 +1,36 @@
+name: V-TALENT Reader Visual QA
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'truongchuyen/maths/**'
+      - 'truongchuyen/physics/**'
+      - 'truongchuyen/tests/**'
+      - '.github/workflows/reading-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  mobile-desktop-reading:
+    runs-on: ubuntu-latest
+    timeout-minutes: 16
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install browser test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install playwright==1.57.0
+          python -m playwright install --with-deps chromium
+      - name: Test Mathematics G05/G06, Invariants and Physics V04
+        run: python truongchuyen/tests/reading_smoke.py
+      - name: Save desktop/mobile screenshots and browser results
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: vtalent-reading-qa
+          path: reading-qa-artifacts/
+          if-no-files-found: warn
+          retention-days: 14
