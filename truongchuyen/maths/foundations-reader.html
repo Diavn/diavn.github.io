@@ -34,6 +34,7 @@ function render(){
  let html='<p class="eyebrow">OLYMPIC MATHEMATICS · '+escapeHtml(record.id)+' · BILINGUAL READING EDITION</p>';
  html+='<h1>'+escapeHtml(lang==="vi"?record.titleVi:record.title)+'</h1><p class="muted">Dr. Dang Minh Tuan · VNU University of Education · Vietnam National University, Hanoi</p>';
  html+='<div class="actions"><button class="action" type="button" id="printBook">'+tr("In / Lưu thành PDF","Print / Save PDF")+'</button><a class="action alt" href="./library.html">'+tr("Thư viện 104 chương","104-chapter library")+'</a><a class="action alt" href="./classes/index.html?topic='+encodeURIComponent(record.id)+'&lang='+lang+'">'+tr("Hỏi giáo viên","Ask a teacher")+'</a></div>';
+ html+='<div class="actions"><a class="action" href="./books/VTalent_Maths_Online_'+encodeURIComponent(record.id)+'.pdf">'+tr("Tải PDF đã biên dịch","Download compiled PDF")+'</a><a class="action alt" href="./books/VTalent_Maths_Online_'+encodeURIComponent(record.id)+'.tex">LaTeX source (.tex)</a></div>';
  html+='<section id="goals"><h2>'+tr("Mục tiêu học tập","Learning outcomes")+'</h2><ul class="summarylist">'+record.outcomes[lang].map(x=>"<li>"+escapeHtml(x)+"</li>").join("")+'</ul></section>';
  html+='<section id="theory"><h2>'+tr("Kiến thức nền tảng","Mathematical foundations")+'</h2>';
  if(!lessons.length)html+='<p class="empty">'+tr("Không có mục học ở Level này.","No subsections at this level.")+'</p>';
