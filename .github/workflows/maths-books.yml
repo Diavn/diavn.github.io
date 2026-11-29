@@ -1,0 +1,35 @@
+name: Publish V-TALENT Mathematics PDF books
+on:
+  push:
+    paths:
+      - 'truongchuyen/maths/books/*.tex'
+      - '.github/workflows/maths-books.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  compile-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install XeLaTeX and typography dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq texlive-xetex texlive-latex-extra texlive-pictures texlive-fonts-recommended fonts-noto-core
+      - name: Compile all math books
+        working-directory: truongchuyen/maths/books
+        run: |
+          set -euo pipefail
+          for tex in *.tex; do
+            xelatex -interaction=nonstopmode -halt-on-error "$tex" >/dev/null
+            xelatex -interaction=nonstopmode -halt-on-error "$tex" >/dev/null
+          done
+      - name: Commit PDFs to the website
+        run: |
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "github-actions[bot]"
+          git add truongchuyen/maths/books/*.pdf
+          if ! git diff --cached --quiet; then
+            git commit -m "docs(maths): publish reproducible PDFs from LaTeX"
+            git push
+          fi
