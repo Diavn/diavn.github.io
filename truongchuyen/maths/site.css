@@ -142,3 +142,93 @@
 @media print{.maths-site .header,.maths-site .m-footer,.maths-site .m-menu-toggle,.maths-site .m-actions{display:none!important}}
 
 @media(max-width:520px){.maths-site .header .brand-type small{display:none}.maths-site .header .brand-type strong{font-size:16px}.maths-site .header .brand-mark{width:34px;height:34px;flex-basis:34px}.maths-site .header .nav-shell{gap:7px}.maths-site .m-menu-toggle{padding:7px}.maths-site .m-language{gap:2px}}
+
+
+/* 2026-11-29: Two pedagogical diagrams, aligned with Physics portal and School visual language. */
+.maths-site .m-diagram{position:relative;background:#fffefa;border:1px solid #dce8dd;padding:clamp(16px,2.4vw,34px);margin:0;box-shadow:0 9px 28px rgba(27,70,54,.035)}
+.maths-site .m-diagram figcaption{padding:21px 7px 0;margin-top:22px;border-top:1px solid #dfe8de;font-size:12px;color:#668071;line-height:1.75}
+.maths-site .m-node-kicker{font-size:10px;letter-spacing:.18em;text-transform:uppercase;font-weight:800;color:#a17d4a}
+.maths-site .m-map-root{margin:0 auto;max-width:690px;text-align:center;border:1px solid #205047;background:linear-gradient(120deg,#183b36,#2f6a5f);padding:25px 24px;color:#fff}
+.maths-site .m-map-root .m-node-kicker{color:#e6c994}
+.maths-site .m-map-root strong{display:block;font:600 clamp(20px,2.2vw,29px)/1.35 var(--serif);margin:6px 0 8px;color:#fff}
+.maths-site .m-map-root small{font-size:12px;color:#dfebe4}
+.maths-site .m-map-connector{height:39px;display:grid;place-items:center;position:relative;font:24px/1 var(--serif);color:#ad8652}
+.maths-site .m-map-connector:before{content:"";position:absolute;height:28px;width:1px;background:#c4d5c8;top:0;left:50%;z-index:0}
+.maths-site .m-map-connector span{z-index:1;background:#fffefa;padding:0 8px;color:#a9814b}
+.maths-site .m-domain-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px;position:relative}
+.maths-site .m-domain{display:flex;min-height:156px;flex-direction:column;padding:21px;background:#f6f8f3;border:1px solid #d6e4d7;text-decoration:none;transition:background .15s,transform .15s}
+.maths-site .m-domain:hover{background:#eaf2e9;transform:translateY(-2px);border-color:#9cbdae}
+.maths-site .m-domain strong{font:600 20px/1.32 var(--serif);color:#244d44;margin:9px 0}
+.maths-site .m-domain small{font-size:12px;color:#526f61;line-height:1.6;flex:1}
+.maths-site .m-domain-mark{display:inline-block;font:italic 20px/1 var(--serif);color:#b58c55}
+.maths-site .m-map-link{display:block;margin-top:10px;font-size:11px;font-weight:750;color:#2e7366}
+.maths-site .m-map-transfer{text-align:center;background:#f6f2e7;border:1px solid #e3d6bd;padding:20px 18px}
+.maths-site .m-map-transfer .m-node-kicker{margin-bottom:11px}
+.maths-site .m-map-chips{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
+.maths-site .m-map-chips>span{border:1px solid #d7c7aa;background:#fffefa;padding:7px 12px;color:#466558;font-size:11px;font-weight:650}
+.maths-site .m-map-services{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
+.maths-site .m-map-services>a{display:flex;flex-direction:column;background:#f1f7f0;border:1px solid #d5e5d7;padding:15px 12px;color:#214d45;text-decoration:none}
+.maths-site .m-map-services>a:hover{background:#e5efe4}
+.maths-site .m-map-services b{font:italic 18px var(--serif);color:#aa8250}
+.maths-site .m-map-services strong{font:600 16px/1.3 var(--serif);margin:4px 0;color:#214d45}
+.maths-site .m-map-services small{font-size:11px;color:#677e70}
+.maths-site .m-talent-map{max-width:1100px;margin:0 auto}
+.maths-site .m-path-row{display:grid;grid-template-columns:58px 1fr;align-items:start;gap:15px;margin:0 auto;background:#f8faf6;border:1px solid #dce8da;max-width:790px;padding:18px 23px}
+.maths-site .m-path-start{background:#f0f6ed}
+.maths-site .m-path-bridge{background:#edf4ee}
+.maths-site .m-path-number{width:48px;height:48px;display:grid;place-items:center;background:#285f56;color:#fff;font:500 21px var(--serif);border-radius:50%}
+.maths-site .m-path-row strong{font:600 clamp(20px,2.1vw,25px)/1.35 var(--serif);color:#1d4b41}
+.maths-site .m-path-row p{font-size:13px;line-height:1.78;margin:6px 0;color:#526e62}
+.maths-site .m-path-row small{font-size:11px;color:#8f7348;line-height:1.55}
+.maths-site .m-path-row a,.maths-site .m-path-branches a .m-map-link{color:#2b7765;font-weight:700}
+.maths-site .m-path-note{border:1px dashed #baad88;max-width:850px;margin:auto;background:#fdfaf1;padding:14px 16px;text-align:center}
+.maths-site .m-path-note>strong{font:600 16px var(--serif);color:#785f39}
+.maths-site .m-study-cycle{display:flex;gap:6px;align-items:center;justify-content:center;flex-wrap:wrap;margin:10px 0 2px}
+.maths-site .m-study-cycle span{font-size:11px;font-weight:650;padding:6px 10px;background:#fff;border:1px solid #e0d7c3;color:#516955}
+.maths-site .m-study-cycle i{font-style:normal;color:#a78956}
+.maths-site .m-path-branches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;max-width:940px;margin:auto}
+.maths-site .m-path-branches>a{display:flex;flex-direction:column;padding:20px 21px;background:#f4f8f1;border:1px solid #b9d5c8;text-decoration:none;min-height:174px}
+.maths-site .m-path-branches>a:nth-child(2){background:#f7f3e8;border-color:#deceaa}
+.maths-site .m-path-branches>a:hover{filter:brightness(.975)}
+.maths-site .m-path-branches strong{font:600 21px/1.35 var(--serif);color:#1e5448;margin:8px 0}
+.maths-site .m-path-branches small{font-size:12px;line-height:1.7;color:#567163;flex:1}
+.maths-site .m-branch-code{font-size:10px;letter-spacing:.1em;font-weight:700;color:#9a7948}
+.maths-site .m-uni-heading{text-align:center;margin:0 auto 15px;max-width:850px}
+.maths-site .m-uni-heading strong{font:600 clamp(21px,2.5vw,28px)/1.3 var(--serif);color:#245a4d}
+.maths-site .m-uni-heading p{font-size:12px;color:#697d70;margin:9px 0 0}
+.maths-site .m-major-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
+.maths-site .m-major-grid>div{padding:17px 15px;background:#f4f7f1;border:1px solid #dce6d7;min-height:122px;display:flex;flex-direction:column;gap:7px}
+.maths-site .m-major-grid b{font:italic 18px/1 var(--serif);color:#ab8552}
+.maths-site .m-major-grid strong{font:600 16px/1.32 var(--serif);color:#235247}
+.maths-site .m-major-grid small{font-size:11px;line-height:1.6;color:#64796c}
+.maths-site #architecture,.maths-site #talent-pathway,.maths-site #levels,.maths-site #books,.maths-site #online,.maths-site #assessment,.maths-site #support{scroll-margin-top:96px}
+.maths-site .m-diagram [data-vi][hidden],.maths-site .m-diagram [data-en][hidden]{display:none!important}
+@media(max-width:1100px){
+.maths-site .m-domain-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.maths-site .m-major-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:650px){
+.maths-site .m-diagram{padding:13px 12px}
+.maths-site .m-domain-grid{grid-template-columns:1fr;gap:7px}
+.maths-site .m-domain{min-height:0;padding:14px 16px}
+.maths-site .m-domain strong{font-size:18px;margin:6px 0}
+.maths-site .m-map-services{grid-template-columns:repeat(2,minmax(0,1fr))}
+.maths-site .m-path-branches{grid-template-columns:1fr}
+.maths-site .m-path-row{grid-template-columns:43px 1fr;padding:14px 12px;gap:9px}
+.maths-site .m-path-number{width:38px;height:38px;font-size:18px}
+.maths-site .m-path-row strong{font-size:18px}
+.maths-site .m-study-cycle i{font-size:10px}
+.maths-site .m-major-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.maths-site .m-major-grid>div{padding:12px 10px;min-height:130px}
+.maths-site .m-major-grid strong{font-size:15px}
+}
+@media(max-width:390px){
+.maths-site .m-major-grid{grid-template-columns:1fr}
+.maths-site .m-map-services{grid-template-columns:1fr}
+}
+@media print{
+.maths-site .m-diagram{break-inside:avoid-page}
+.maths-site .m-domain-grid,.maths-site .m-major-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.maths-site .m-map-services{grid-template-columns:repeat(4,minmax(0,1fr))}
+.maths-site .m-map-connector{height:23px}
+}
