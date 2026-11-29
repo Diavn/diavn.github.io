@@ -1,7 +1,7 @@
-/* Authored online chapters, bilingual; no verbatim reproduction of third-party problem statements. */
+/* Bilingual original teaching adaptations; topic connections to source indicated without reproducing source statements. */
 window.VTALENT_FOUNDATIONS={
-  "edition": "1.0 · 2026-11-29",
-  "status": "Original bilingual teaching adaptations; internal review only, not external mathematical peer review.",
+  "edition": "1.1 · 2026-11-29",
+  "status": "Four online bilingual original teaching adaptations: G01, G02, G03, G04. Internal mathematics review only; no reproduction of source problem text.",
   "chapters": [
     {
       "id": "G01",
@@ -427,6 +427,467 @@ window.VTALENT_FOUNDATIONS={
           "4",
           "Chia thành bốn ô cạnh 1, hai điểm cùng ô; khoảng cách không lớn hơn đường chéo √2.",
           "Four unit squares suffice; two points share one, whose diagonal is √2.",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "G02",
+      "primary": 2,
+      "levels": [
+        1,
+        2,
+        3
+      ],
+      "title": "True and False Statements: Consistency and Proof",
+      "titleVi": "Phát biểu đúng–sai: tính nhất quán và chứng minh",
+      "source": "New bilingual pedagogical adaptation of the previously drafted Gorbachev-inspired Topic 2 (source items 2.1–2.63). Examples and coded exercises G02-P01–P12 are newly authored; not verbatim Gorbachev texts.",
+      "outcomes": {
+        "vi": [
+          "Phân biệt phát biểu và câu hỏi; xác định đúng/sai trong một mô hình đã cho.",
+          "Sử dụng phép phủ định, AND, OR và điều kiện nếu–thì đúng quy tắc.",
+          "Mô hình hóa người luôn nói thật/người luôn nói dối khi đề bài thực sự cho phép giả thiết ấy.",
+          "Kiểm tra tính nhất quán, nghiệm duy nhất và đưa phản ví dụ cho một suy luận sai."
+        ],
+        "en": [
+          "Distinguish propositions from questions and evaluate truth within a specified model.",
+          "Use negation, conjunction, inclusive disjunction and implication correctly.",
+          "Model truth-tellers and liars only when the premise explicitly warrants these types.",
+          "Test consistency and uniqueness, and produce counterexamples to invalid inferences."
+        ]
+      },
+      "lessons": [
+        {
+          "id": "G02-S1",
+          "levels": [
+            1
+          ],
+          "titleVi": "Nhận diện phát biểu đúng và sai",
+          "titleEn": "Recognising propositions and truth values",
+          "vi": "Phát biểu là câu khẳng định có thể nhận một giá trị đúng hoặc sai trong mô hình đã nêu. Câu hỏi hoặc mệnh lệnh không tự động là phát biểu. Phủ định của một câu đúng là câu sai và ngược lại.",
+          "en": "A proposition is a declarative sentence assigned a truth value in the stated model. A question or command is not automatically a proposition. Negation reverses its truth value.",
+          "math": "\\(\\neg\\mathrm{T}=\\mathrm{F},\\quad \\neg\\mathrm{F}=\\mathrm{T}.\\)"
+        },
+        {
+          "id": "G02-S2",
+          "levels": [
+            1,
+            2
+          ],
+          "titleVi": "Và, hoặc, và mệnh đề nếu–thì",
+          "titleEn": "And, inclusive or, and if–then",
+          "vi": "P và Q đúng khi cả hai đúng. 'P hoặc Q' theo nghĩa toán học thường là hoặc bao hàm, đúng khi ít nhất một vế đúng. Phát biểu 'Nếu P thì Q' chỉ sai khi P đúng mà Q sai; không đồng nghĩa với quan hệ nguyên nhân.",
+          "en": "P AND Q is true exactly when both hold. Mathematical OR is inclusive: at least one holds. 'If P then Q' is false only when P is true and Q false; implication is not causation.",
+          "math": "\\(P\\Rightarrow Q\\ \\equiv\\ \\neg P\\lor Q.\\)"
+        },
+        {
+          "id": "G02-S3",
+          "levels": [
+            2
+          ],
+          "titleVi": "Người nói thật và người nói dối",
+          "titleEn": "Truth-tellers, liars and models",
+          "vi": "Chỉ khi đề nêu mỗi người luôn nói thật hoặc luôn nói dối, ta mới gán t_A=1 cho người nói thật và t_A=0 cho người nói dối. Nếu A nói S thì tính nhất quán yêu cầu t_A tương đương với S.",
+          "en": "Only if the puzzle assumes every speaker is always truthful or always lying may we use a binary type. If speaker A says S, model consistency requires A's type to agree with the truth value of S.",
+          "math": "\\(t_A\\leftrightarrow S,\\qquad t_A\\in\\{0,1\\}.\\)"
+        },
+        {
+          "id": "G02-S4",
+          "levels": [
+            3
+          ],
+          "titleVi": "Phản ví dụ, mâu thuẫn và tính duy nhất",
+          "titleEn": "Countermodels, inconsistency and uniqueness",
+          "vi": "Một ví dụ phản bác đủ để bác bỏ khẳng định cho mọi trường hợp. Kiểm tra toàn bộ nghiệm cho phép phân biệt không có nghiệm, đúng một nghiệm, hoặc nhiều nghiệm. Quan sát kết quả Q không cho phép suy ra điều kiện P từ P⇒Q.",
+          "en": "One countermodel refutes a universal claim. Exhaustive checking distinguishes no solution, a unique solution and multiple solutions. Observing Q cannot establish P merely from P⇒Q.",
+          "math": "\\(P\\Rightarrow Q\\not\\equiv Q\\Rightarrow P.\\)"
+        }
+      ],
+      "theorem": {
+        "nameVi": "Định lý phản đảo tương đương",
+        "nameEn": "Contrapositive equivalence",
+        "vi": "Với hai mệnh đề P và Q, mệnh đề 'Nếu P thì Q' có cùng giá trị chân trị với 'Nếu không Q thì không P'. Không được nhầm phản đảo với mệnh đề đảo.",
+        "en": "For any propositions P and Q, 'If P then Q' has exactly the same truth value as 'If not Q then not P'. This is not the converse.",
+        "proofVi": "P⇒Q tương đương ¬P∨Q; còn ¬Q⇒¬P tương đương Q∨¬P. Hai biểu thức bằng nhau theo tính giao hoán của OR.",
+        "proofEn": "P⇒Q is equivalent to ¬P∨Q. The contrapositive ¬Q⇒¬P is equivalent to Q∨¬P, which is the same by commutativity of inclusive OR.",
+        "levels": [
+          2,
+          3
+        ]
+      },
+      "examples": [
+        {
+          "levels": [
+            1
+          ],
+          "nameVi": "Đúng hay sai?",
+          "nameEn": "True or false?",
+          "qVi": "Xét phát biểu '12 là số chẵn và 12 chia hết cho 3'. Phát biểu đúng hay sai?",
+          "qEn": "Evaluate the statement '12 is even AND 12 is divisible by 3.'",
+          "solVi": "Cả hai mệnh đề đơn đều đúng nên phép AND đúng.",
+          "solEn": "Both component claims are true, so their conjunction is true."
+        },
+        {
+          "levels": [
+            1,
+            2
+          ],
+          "nameVi": "Hoặc theo nghĩa bao hàm",
+          "nameEn": "Inclusive OR",
+          "qVi": "Đánh giá '9 là số lẻ hoặc 9 chia hết cho 3'.",
+          "qEn": "Evaluate '9 is odd OR 9 is divisible by 3.'",
+          "solVi": "Hai vế đều đúng; phép OR bao hàm vẫn đúng khi cả hai vế cùng đúng.",
+          "solEn": "Both statements hold. Inclusive OR remains true when both components are true."
+        },
+        {
+          "levels": [
+            2
+          ],
+          "nameVi": "Không được suy từ hậu quả về nguyên nhân",
+          "nameEn": "Why the converse fails",
+          "qVi": "Biết nếu một số chia hết cho 4 thì nó chẵn. Có thể suy ra mọi số chẵn chia hết cho 4 không?",
+          "qEn": "If a number is divisible by 4, it is even. Does every even number have to be divisible by 4?",
+          "solVi": "Không. Số 6 chẵn nhưng không chia hết cho 4. Đây là phản ví dụ cho mệnh đề đảo.",
+          "solEn": "No. The number 6 is even but not divisible by 4. It is a counterexample to the converse."
+        },
+        {
+          "levels": [
+            3
+          ],
+          "nameVi": "Bài toán không nhất quán",
+          "nameEn": "An inconsistent speaker puzzle",
+          "qVi": "A và B mỗi người luôn nói thật hoặc luôn nói dối. A nói 'B nói thật'. B nói 'A nói dối'. Có thể gán loại cho A, B không?",
+          "qEn": "A and B are each always truthful or always lying. A says 'B is truthful'; B says 'A is lying'. Is any consistent assignment possible?",
+          "solVi": "Điều A nói cho t_A=t_B; điều B nói cho t_B=1−t_A. Hai phương trình mâu thuẫn nên không có nghiệm.",
+          "solEn": "A's claim requires t_A=t_B, whereas B's claim requires t_B=1−t_A. These cannot hold simultaneously; the model is inconsistent."
+        }
+      ],
+      "exercises": [
+        [
+          "10 là số chẵn: đúng hay sai?",
+          "Is 10 even? True or false?",
+          "Đúng / True",
+          "10=2×5 nên là số chẵn.",
+          "10=2×5, so the statement is true.",
+          1
+        ],
+        [
+          "7 là số nguyên tố và là số chẵn: đúng hay sai?",
+          "Is '7 is prime AND 7 is even' true or false?",
+          "Sai / False",
+          "7 nguyên tố nhưng lẻ; một thành phần sai làm AND sai.",
+          "7 is prime but odd, so the conjunction is false.",
+          1
+        ],
+        [
+          "5 lớn hơn 8: phủ định của mệnh đề đó là đúng hay sai?",
+          "Is the negation of '5 is greater than 8' true or false?",
+          "Đúng / True",
+          "5>8 sai nên phủ định của nó đúng.",
+          "5>8 is false, therefore its negation is true.",
+          1
+        ],
+        [
+          "9 là số lẻ hoặc 9 chia hết cho 3: đúng hay sai?",
+          "Is '9 is odd OR 9 is divisible by 3' true or false?",
+          "Đúng / True",
+          "Hai vế đều đúng; OR là phép hoặc bao hàm.",
+          "Both disjuncts hold, so inclusive OR is true.",
+          1
+        ],
+        [
+          "Nếu 12 chia hết cho 4 thì 12 chẵn: đúng hay sai?",
+          "Is 'If 12 is divisible by 4, then 12 is even' true?",
+          "Đúng / True",
+          "Tiền đề đúng, kết luận cũng đúng, nên điều kiện đúng.",
+          "Both antecedent and consequent are true.",
+          1
+        ],
+        [
+          "P sai, Q đúng. Mệnh đề P⇒Q đúng hay sai?",
+          "If P is false and Q true, is P⇒Q true or false?",
+          "Đúng / True",
+          "Mệnh đề kéo theo chỉ sai khi tiền đề đúng, kết luận sai.",
+          "Implication is false only when its antecedent is true and consequent false.",
+          2
+        ],
+        [
+          "P đúng, Q sai. Mệnh đề P⇒Q đúng hay sai?",
+          "If P is true and Q false, is P⇒Q true or false?",
+          "Sai / False",
+          "Đây là trường hợp duy nhất làm mệnh đề kéo theo sai.",
+          "This is the unique false row of material implication.",
+          2
+        ],
+        [
+          "Có 3 mệnh đề P,Q,R. Có bao nhiêu cách gán đúng/sai sao cho đúng một mệnh đề đúng?",
+          "For three propositions P,Q,R, how many assignments make exactly one true?",
+          "3",
+          "Chọn một trong ba mệnh đề để đúng, hai mệnh đề còn lại sai.",
+          "Choose which one of the three is true; the other two are false.",
+          2
+        ],
+        [
+          "Từ P hoặc Q đúng và P sai, có thể kết luận Q đúng không?",
+          "Given P OR Q is true and P is false, must Q be true?",
+          "Có / Yes",
+          "Nếu Q sai nữa thì OR sai, trái giả thiết.",
+          "If Q were also false, the disjunction would be false, contradicting the premise.",
+          2
+        ],
+        [
+          "A và B luôn nói thật hoặc nói dối. A nói 'B nói dối'; B nói 'A nói dối'. Có bao nhiêu cách gán loại nhất quán?",
+          "A and B are truth-tellers or liars. A says 'B lies'; B says 'A lies'. How many consistent type assignments?",
+          "2",
+          "Hai phương trình t_A=¬t_B, t_B=¬t_A được thỏa bởi (1,0) và (0,1).",
+          "The equations t_A=¬t_B and t_B=¬t_A admit exactly (1,0) and (0,1).",
+          2
+        ],
+        [
+          "A và B luôn nói thật hoặc nói dối. A nói 'Chúng tôi đều nói dối'; B nói 'A nói dối'. Ai nói thật?",
+          "A and B are truth-tellers or liars. A says 'We are both liars'; B says 'A is a liar'. Who is truthful?",
+          "B",
+          "Nếu A thật thì lời A cho A dối, mâu thuẫn. Vậy A dối; phát biểu của B đúng và B nói thật. Phát biểu của A sai vì B thật.",
+          "A cannot be truthful because that would imply A lies. Thus A lies and B's statement is true, so B is truthful; A's statement is false since B is truthful.",
+          3
+        ],
+        [
+          "Mọi bội của 4 đều chẵn. Có thể suy ra mọi số chẵn là bội của 4 không?",
+          "Every multiple of 4 is even. Does this imply every even number is a multiple of 4?",
+          "Không / No",
+          "Số 6 là một phản ví dụ: 6 chẵn nhưng không chia hết cho 4.",
+          "The number 6 is a counterexample: even, but not divisible by 4.",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "G04",
+      "primary": 2,
+      "levels": [
+        1,
+        2,
+        3
+      ],
+      "title": "Graph Theory: Networks, Paths and Structure",
+      "titleVi": "Lý thuyết đồ thị: mạng lưới, đường đi và cấu trúc",
+      "source": "New bilingual pedagogical adaptation based on the existing six-module Graph Theory manuscript (Chapter 4, compiled manuscript pages 27–33). The 12 coded G04 exercises are newly authored; no original Gorbachev problem statements are reproduced.",
+      "outcomes": {
+        "vi": [
+          "Biểu diễn một mạng bằng tập đỉnh và cạnh, đếm số cạnh theo hình.",
+          "Định nghĩa bậc của đỉnh; dùng bổ đề bắt tay để kiểm tra một mô hình.",
+          "Phân biệt đường đi, chu trình, cây và đồ thị liên thông.",
+          "Áp dụng cấu trúc cây hoặc tính chẵn lẻ để chứng minh khả thi hay không thể."
+        ],
+        "en": [
+          "Represent a network through vertices and edges and count from a diagram.",
+          "Define vertex degree and use the handshaking lemma to check a model.",
+          "Distinguish paths, cycles, trees and connected graphs.",
+          "Use tree structure or parity to establish possibility or impossibility."
+        ]
+      },
+      "lessons": [
+        {
+          "id": "G04-S1",
+          "levels": [
+            1
+          ],
+          "titleVi": "Mạng, đỉnh và cạnh",
+          "titleEn": "Networks, vertices and edges",
+          "vi": "Đỉnh biểu diễn vị trí hoặc đối tượng; cạnh biểu diễn kết nối giữa hai đỉnh. Trong đồ thị vô hướng đơn, hai đỉnh khác nhau có nhiều nhất một cạnh nối và không có khuyên. Một đường đi là chuỗi đỉnh nối tiếp nhau bằng cạnh.",
+          "en": "A vertex represents a place or object; an edge joins two vertices. In a simple undirected graph, each pair of distinct vertices is joined by at most one edge and there are no loops. A path follows successive edges.",
+          "math": "\\(G=(V,E),\\quad |V|=\\text{number of vertices},\\ |E|=\\text{number of edges}.\\)"
+        },
+        {
+          "id": "G04-S2",
+          "levels": [
+            1,
+            2
+          ],
+          "titleVi": "Bậc đỉnh và tổng bậc",
+          "titleEn": "Degrees and double counting",
+          "vi": "Bậc của đỉnh là số cạnh kề với đỉnh ấy. Mỗi cạnh được đếm tại đúng hai đầu, vì vậy tổng bậc bằng hai lần số cạnh. Số đỉnh có bậc lẻ phải là số chẵn.",
+          "en": "The degree of a vertex counts the incident edges. Every edge is counted at each endpoint, so the degree sum is twice the edge count. The number of odd-degree vertices is even.",
+          "math": "\\(\\sum_{v\\in V}\\deg(v)=2|E|.\\)"
+        },
+        {
+          "id": "G04-S3",
+          "levels": [
+            2
+          ],
+          "titleVi": "Cây và tính liên thông",
+          "titleEn": "Trees and connectedness",
+          "vi": "Đồ thị liên thông nếu giữa mọi cặp đỉnh có đường đi. Cây là đồ thị liên thông không có chu trình. Mọi cây hữu hạn gồm n đỉnh có đúng n−1 cạnh; thêm một cạnh nối hai đỉnh vốn chưa kề nhau tạo một chu trình duy nhất.",
+          "en": "A graph is connected if every pair of vertices is linked by a path. A tree is connected and has no cycle. A finite tree with n vertices has n−1 edges; adding an edge between two previously nonadjacent vertices creates exactly one cycle.",
+          "math": "\\(\\text{tree with }n\\text{ vertices}\\ \\Longrightarrow\\ |E|=n-1.\\)"
+        },
+        {
+          "id": "G04-S4",
+          "levels": [
+            3
+          ],
+          "titleVi": "Chu trình Euler và đồ thị hai phía",
+          "titleEn": "Euler trails and bipartite colouring",
+          "vi": "Trong đồ thị vô hướng liên thông, có chu trình Euler (đi qua mỗi cạnh đúng một lần rồi về điểm đầu) khi và chỉ khi mọi đỉnh có bậc chẵn. Đồ thị hai phía không chứa chu trình độ dài lẻ.",
+          "en": "A connected undirected graph admits an Euler circuit traversing every edge exactly once and returning to its start precisely when all vertex degrees are even. A bipartite graph has no odd cycle.",
+          "math": "\\(\\#\\{v: \\deg(v)\\text{ odd}\\}=0\\ \\Longrightarrow\\ \\text{Euler circuit (connected graph)}.\\)"
+        }
+      ],
+      "theorem": {
+        "nameVi": "Bổ đề bắt tay",
+        "nameEn": "The handshaking lemma",
+        "vi": "Trong đồ thị vô hướng hữu hạn, tổng bậc các đỉnh bằng hai lần số cạnh; do đó số đỉnh bậc lẻ luôn chẵn.",
+        "en": "For a finite undirected graph, the sum of all vertex degrees equals twice the number of edges. In particular, the number of vertices of odd degree must be even.",
+        "proofVi": "Mỗi cạnh đóng góp một đơn vị bậc tại hai đầu của nó, tức tổng cộng hai. Tổng bậc vì thế chẵn, mà một tổng số nguyên chỉ chẵn khi có số số hạng lẻ chẵn.",
+        "proofEn": "Each edge contributes one to the degree of each endpoint, hence two to the sum. That sum is even; an even sum of integers must contain an even number of odd summands.",
+        "levels": [
+          1,
+          2,
+          3
+        ]
+      },
+      "examples": [
+        {
+          "levels": [
+            1
+          ],
+          "nameVi": "Mạng kết nối ba địa điểm",
+          "nameEn": "A three-stop network",
+          "qVi": "Có ba địa điểm A,B,C và chỉ có các đường nối A–B, B–C. Có bao nhiêu cạnh và bậc của B bằng mấy?",
+          "qEn": "A network has locations A,B,C and only links A–B and B–C. How many edges are there, and what is B's degree?",
+          "solVi": "Có hai cạnh. B kề cả hai nên bậc B=2; A,C mỗi đỉnh có bậc 1.",
+          "solEn": "There are two edges. B is incident to both, so deg(B)=2; deg(A)=deg(C)=1."
+        },
+        {
+          "levels": [
+            1,
+            2
+          ],
+          "nameVi": "Kiểm tra số kết nối bằng tổng bậc",
+          "nameEn": "Counting links from degrees",
+          "qVi": "Một đồ thị vô hướng có 7 cạnh. Tổng bậc các đỉnh bằng bao nhiêu?",
+          "qEn": "An undirected graph has seven edges. What is the sum of vertex degrees?",
+          "solVi": "Mỗi cạnh được đếm hai lần: tổng bậc =2×7=14.",
+          "solEn": "Each edge contributes twice, giving a degree sum of 2×7=14."
+        },
+        {
+          "levels": [
+            2
+          ],
+          "nameVi": "Mạng hình cây",
+          "nameEn": "A tree network",
+          "qVi": "Một mạng liên thông không chu trình gồm sáu trạm. Mạng có bao nhiêu dây nối?",
+          "qEn": "A connected acyclic network contains six stations. How many links does it have?",
+          "solVi": "Mạng là cây với n=6 đỉnh nên có n−1=5 cạnh.",
+          "solEn": "The network is a tree on six vertices, so it contains 6−1=5 edges."
+        },
+        {
+          "levels": [
+            3
+          ],
+          "nameVi": "Tuyến Euler nhưng không phải chu trình Euler",
+          "nameEn": "An Euler trail without a circuit",
+          "qVi": "Đồ thị có cạnh AB,BC,CA,AD. Có đường đi qua mọi cạnh đúng một lần không? Có thể quay về điểm bắt đầu không?",
+          "qEn": "A graph has edges AB, BC, CA, AD. Does it have a trail using each edge once? Can such a trail end at its starting vertex?",
+          "solVi": "Bậc A=3,D=1,B=C=2 nên có hai đỉnh bậc lẻ A,D. Đường D–A–B–C–A đi qua mỗi cạnh đúng một lần; không thể là chu trình khép kín vì có đỉnh bậc lẻ.",
+          "solEn": "Degrees are 3,2,2,1 for A,B,C,D. The trail D–A–B–C–A uses every edge once; no Euler circuit exists because A,D have odd degree."
+        }
+      ],
+      "exercises": [
+        [
+          "Bốn đỉnh A,B,C,D tạo thành đường thẳng A–B–C–D. Có bao nhiêu cạnh?",
+          "Four vertices form a chain A–B–C–D. How many edges?",
+          "3",
+          "Có các cạnh AB,BC,CD: tổng ba cạnh.",
+          "Edges are AB, BC and CD, giving three.",
+          1
+        ],
+        [
+          "Tam giác nối ba đỉnh A,B,C bằng cả ba cạnh. Tổng bậc là bao nhiêu?",
+          "Three vertices A,B,C form a triangle. What is the degree sum?",
+          "6",
+          "Mỗi đỉnh có bậc 2, nên tổng 2+2+2=6.",
+          "Each vertex has degree two; the total is six.",
+          1
+        ],
+        [
+          "Một mạng hình vuông có bốn cạnh xung quanh, không có đường chéo. Có bao nhiêu cạnh?",
+          "A square network has its four perimeter links but no diagonals. How many edges?",
+          "4",
+          "Bốn cạnh chu vi, không có cạnh bổ sung.",
+          "The four sides are its only edges.",
+          1
+        ],
+        [
+          "Một trạm trung tâm nối riêng với bốn trạm vệ tinh, giữa các trạm vệ tinh không có dây. Có bao nhiêu cạnh?",
+          "One hub connects separately to four satellite stations, with no satellite links. How many edges?",
+          "4",
+          "Có một cạnh từ trung tâm tới mỗi trạm vệ tinh.",
+          "One hub-to-satellite edge per satellite.",
+          1
+        ],
+        [
+          "Một mạng phải liên thông và có ba đỉnh. Có thể chỉ có một cạnh không?",
+          "Can a connected graph on three vertices have only one edge?",
+          "Không / No",
+          "Một cạnh chỉ nối được hai đỉnh, còn đỉnh thứ ba cô lập, nên mạng không liên thông.",
+          "One edge joins only two vertices; the third is isolated, so the graph is disconnected.",
+          1
+        ],
+        [
+          "Đồ thị vô hướng có tám cạnh. Tổng bậc bằng bao nhiêu?",
+          "An undirected graph has eight edges. What is the degree sum?",
+          "16",
+          "Theo bổ đề bắt tay: 2×8=16.",
+          "By the handshaking lemma, 2×8=16.",
+          2
+        ],
+        [
+          "Đồ thị đơn năm đỉnh có thể có tất cả các đỉnh bậc 3 không?",
+          "Can a simple graph on five vertices have every vertex of degree three?",
+          "Không / No",
+          "Tổng bậc 5×3=15 lẻ, trái với bổ đề bắt tay.",
+          "The sum would be 5×3=15, an odd number, contradicting the handshaking lemma.",
+          2
+        ],
+        [
+          "Một cây có chín đỉnh. Có bao nhiêu cạnh?",
+          "How many edges does a tree on nine vertices have?",
+          "8",
+          "Cây với n đỉnh có n−1 cạnh, nên 9−1=8.",
+          "A tree on nine vertices has 9−1=8 edges.",
+          2
+        ],
+        [
+          "Đồ thị đầy đủ K6 có bao nhiêu cạnh?",
+          "How many edges does the complete graph K6 have?",
+          "15",
+          "Mỗi cặp trong sáu đỉnh cho một cạnh: C(6,2)=6×5/2=15.",
+          "Each pair creates one edge: C(6,2)=15.",
+          2
+        ],
+        [
+          "Đồ thị hai phía đầy đủ K3,4 có bao nhiêu cạnh?",
+          "How many edges does the complete bipartite graph K3,4 contain?",
+          "12",
+          "Mỗi trong ba đỉnh phía thứ nhất kề cả bốn đỉnh phía thứ hai: 3×4=12.",
+          "Each of three left vertices joins each of four right vertices: 3×4=12.",
+          2
+        ],
+        [
+          "Đồ thị vô hướng liên thông có bảy đỉnh và sáu cạnh. Nó có bắt buộc là cây không?",
+          "Must a connected undirected graph with seven vertices and six edges be a tree?",
+          "Có / Yes",
+          "Đồ thị liên thông có cây bao trùm gồm 7−1=6 cạnh. Vì toàn đồ thị chỉ có sáu cạnh, nó trùng cây bao trùm nên không có chu trình.",
+          "A connected graph has a spanning tree with six edges. Since the graph itself has exactly six, it equals that tree and is acyclic.",
+          3
+        ],
+        [
+          "Chu trình bảy đỉnh C7 có thể tô hai màu sao cho hai đầu mọi cạnh khác màu không?",
+          "Can the seven-cycle C7 be 2-coloured so adjacent vertices always have different colours?",
+          "Không / No",
+          "Tô xen kẽ dọc chu trình độ dài lẻ buộc đỉnh cuối và đầu cùng màu dù kề nhau; mâu thuẫn.",
+          "Alternating colours around an odd cycle forces the last and first adjacent vertices to share a colour, a contradiction.",
           3
         ]
       ]
