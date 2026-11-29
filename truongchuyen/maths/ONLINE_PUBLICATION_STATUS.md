@@ -3,9 +3,9 @@
 
 ## Inventory and publication status
 - **104** catalogue entries are indexed. This does not mean all are fully published.
-- **12** chapters contain substantive complete online reading and paired student PDF editions: G01–G06, INV-CH, A01-C01, A01-C02, A01-C03, A01-C04 and A01-C05.
-- **92** remaining entries are chapter-level reading maps and cannot yet be described as full online textbooks.
-- Each completed chapter has **two separately rendered downloadable PDFs**: `_VIE.pdf` in Vietnamese and `_EN.pdf` in English. Total: **24 PDFs**.
+- **13** chapters contain substantive complete online reading and paired student PDF editions: G01–G06, INV-CH, A01-C01, A01-C02, A01-C03, A01-C04, A01-C05 and A01-C06.
+- **91** remaining entries are chapter-level reading maps and cannot yet be described as full online textbooks.
+- Each completed chapter has **two separately rendered downloadable PDFs**: `_VIE.pdf` in Vietnamese and `_EN.pdf` in English. Total: **26 PDFs**.
 - Neither the student-facing HTML pages nor the library expose Print / Save as PDF or download links for `.tex` files.
 - The original 104-PDF author manuscript archive is not individually published in the online repository.
 
@@ -29,6 +29,8 @@
 
 - **A01-C05** follows Volume I Chapter 5, pp. 13–14, and Appendix A.5 solutions pp. 20–21, verified against `A01-C05_L3_L3_L4.pdf`. The full online edition preserves G33–G40, introduces three new bilingual guided examples, and offers **three distinct original 20-question formative assessments** aligned with lessons 5.1, 5.2 and 5.3. Assessment instruments are not IRT-calibrated and do not replace written proof grading.
 
+| A01-C06 | Geometry in STEM · five lessons 6.1–6.5, original source exercises S01–S04 and complete source solutions, five new worked examples and five distinct original 20-item section tests | `foundations-reader.html?id=A01-C06` | `books/VTalent_Maths_Online_A01-C06_VIE.pdf` | `books/VTalent_Maths_Online_A01-C06_EN.pdf` |
+
 ## Academic source provenance and editorial review
 - A01-C01 is extracted and reauthored bilingually from the author's *AMC 12 Preparation*, Volume I, Chapter 1, with original problems G01–G08 and Appendix A solutions.
 - A01-C02 follows Volume I, Chapter 2, with original problems G09–G16 and Appendix A solutions.
@@ -38,6 +40,8 @@
 - The new A01-C03 Varignon proof explicitly uses midpoint triangle area decomposition rather than relying on an unsupported diagram assertion.
 - Formula renderings, page generation and exercise counts are verified automatically. **Independent mathematical peer review, item difficulty calibration and classroom evaluation remain outstanding.**
 
+- **A01-C06** original manuscript Chapter 6 pp. 15–17, Appendix A.6 p. 21, independently checked against the exact `A01-C06_L3_L3_L4.pdf` source extract. Source questions S01–S04 are preserved with four complete solutions; added examples and five 20-item assessments are newly authored. Trigonometric, rigid-motion, camera-geometry and truss arithmetic checked independently; no third-party AMC question text copied.
+
 ## Design and publishing policy
 - Shared calm reading palette: theory `#EAF0F3`, problems `#F7F0DF`, solutions `#E7F0E9`, background `#F5F4EF`, text `#21383F`.
 - Reading UI offers Focus, text-size A/A+/A++, Soft/Warm paper and VI/EN. Online reading has no Print / Save PDF button; students choose the official language-specific downloadable PDFs.
@@ -46,13 +50,20 @@
 - **Security boundary:** older `.tex` build-source files may still be directly accessible in the public GitHub repository even without website download links. Truly private LaTeX requires a private source repository and a separate public-output pipeline.
 
 ## Editorial priorities
-1. Complete independent mathematical proof checks for A01-C01 through A01-C04 and review diagrams at high magnification.
-2. Convert A01-C04 *Analytic Geometry, Vectors, and Loci* using the same source-page, problem-code and complete-solution audit.
-3. Audit learner-level tags and rubric alignment before treating question levels as empirically calibrated.
-4. Retain separate VIE/EN PDFs for all future published chapters; do not advertise PDFs for reading-map entries that lack full text.
+1. Independent mathematical proof and diagram review of A01-C01–C06.
+2. Pilot written transfer rubrics and assess measurement properties before using quiz scores for learner placement.
+3. Extend 20-item section assessments to other released chapters in publication order.
+4. Keep source rights, language-specific PDFs and external competition provenance auditable.
 
 ## International mathematics competition resource indexing
 - Added `competitions.html` and `competitions-data.js`, verified on 2026-11-29 against `https://olimpicos.net/math/` and organizer links for IMO, EGMO, APMO, OIM, Baltic Way, BMO, OPM and the MAA AMC programme.
 - 10 competition entries, eight with verified organizer links; Cone Sul and Putnam are listed with aggregator-only links pending an independently verified organizer archive.
 - Metadata, skill maps and external links only. No third-party Olympiad questions, diagrams or PDF bytes were copied onto the website.
-- `assessments.html` supports three authored 20-question sections, bilingual solutions and browser-only grading. Other chapters have not yet received 20-item lesson-by-lesson assessments; their existing start/end Level diagnostics remain separate.
+- `assessments.html` supports eight authored 20-question sections (three A01-C05, five A01-C06), bilingual solutions and browser-only grading. Other chapters have not yet received complete 20-item lesson-by-lesson assessments; their existing start/end Level diagnostics remain separate.
+
+## 2026-11-29 STEM lesson assessment and global contest-year extension
+- Assessment inventory: A01-C05 has **3×20 = 60** original bilingual questions; A01-C06 has **5×20 = 100**; total **8 lesson tests and 160 questions**. Eight written independent transfer tasks and three-criterion 10-point rubrics are separate from machine-scored MCQs.
+- A01-C06 five test PDF pairs: `books/VTalent_Maths_Assessment_A01-C06-S[1-5]_{VIE|EN}.pdf` (10 PDFs), supplementing 6 existing A01-C05 test PDFs. At complete build this makes **26 chapter PDFs + 16 assessment PDFs = 42**, all VIE/EN separately.
+- Year-level source index adds **9 external links for 2025–2026** to AMC12, IMO, EGMO and APMO. Organizer versus permitted third-party-archive provenance is flagged. Some official pages require selecting a year; these are not direct year PDF downloads.
+- Mathematical unit tests: `tests/verify_stem_math.py` checks source answers, maths and bilingual question structure; browser smoke tests cover desktop/mobile and 20/20 grading, quiz alternatives and international year filters. Pass status must be checked from latest GitHub Actions run before publication is marked validated.
+- Not completed: independent peer review of the entire mathematical corpus; empirical assessment calibration; 20-question lesson sets for the other online mathematics chapters; full year-by-year verification for all indexed competitions; private LaTeX repository/workflow.
