@@ -1,0 +1,55 @@
+name: Publish V-TALENT Maths PDF VIE + EN
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'truongchuyen/maths/foundations-data.js'
+      - 'truongchuyen/maths/foundations-reader.html'
+      - 'truongchuyen/maths/invariants.html'
+      - 'truongchuyen/maths/site.css'
+      - 'truongchuyen/tests/publish_maths_language_pdfs.py'
+      - '.github/workflows/publish-maths-languages.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: vtalent-maths-bilingual-pdf
+  cancel-in-progress: true
+jobs:
+  publish-vi-en:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 24
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install PDF and headless browser dependencies
+        run: |
+          python -m pip install playwright==1.57.0 pymupdf>=1.24.0
+          python -m playwright install --with-deps chromium
+      - name: Check and render complete language-specific student PDFs
+        run: python truongchuyen/tests/publish_maths_language_pdfs.py
+      - name: Commit and push generated PDFs only
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add truongchuyen/maths/books/VTalent_Maths_Online_*_VIE.pdf truongchuyen/maths/books/VTalent_Maths_Online_*_EN.pdf
+          if git diff --cached --quiet; then
+            echo "20 language-specific student PDFs are already up to date."
+            exit 0
+          fi
+          git commit -m "docs(maths): publish ten chapter pairs, VIE and EN student PDFs"
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git rebase origin/main
+            if git push origin HEAD:main; then
+              echo "Published all 20 language-specific student PDFs."
+              exit 0
+            fi
+            echo "Retrying push after repository updates ($attempt)."
+          done
+          echo "Failed to publish after retries." >&2
+          exit 1
