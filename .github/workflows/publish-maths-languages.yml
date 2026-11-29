@@ -34,7 +34,7 @@ jobs:
           python -m playwright install --with-deps chromium
       - name: Check and render complete language-specific student PDFs
         run: python truongchuyen/tests/publish_maths_language_pdfs.py
-      - name: Render twenty-two independent section-assessment PDFs with end solutions
+      - name: Render twenty-four independent section-assessment PDFs with end solutions
         run: python truongchuyen/tests/publish_maths_assessment_pdfs.py
       - name: Commit and push generated PDFs only
         shell: bash
@@ -45,10 +45,10 @@ jobs:
           git add truongchuyen/maths/books/VTalent_Maths_Online_*_VIE.pdf truongchuyen/maths/books/VTalent_Maths_Online_*_EN.pdf
           git add truongchuyen/maths/books/VTalent_Maths_Assessment_*_VIE.pdf truongchuyen/maths/books/VTalent_Maths_Assessment_*_EN.pdf
           if git diff --cached --quiet; then
-            echo "26 chapter PDFs and 22 assessment PDFs are already up to date."
+            echo "26 chapter PDFs and 24 assessment PDFs are already up to date."
             exit 0
           fi
-          git commit -m "docs(maths): publish thirteen chapter pairs plus twenty-two lesson-assessment PDFs"
+          git commit -m "docs(maths): publish thirteen chapter pairs plus twenty-four lesson-assessment PDFs"
           for attempt in 1 2 3 4 5; do
             git fetch origin main
             git rebase origin/main
