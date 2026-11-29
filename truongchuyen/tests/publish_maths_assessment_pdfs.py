@@ -60,7 +60,7 @@ def render(browser,part,lang,suffix):
           @media print{
           .header,.m-footer,.m-quiz-picker,.m-actions,.m-compact-hero .m-stats,
           .m-link-row,#mQuizSubmit,#mQuizReset,#mQuizFeedback{display:none!important}
-          #mQuizForm{display:block!important}
+          body.maths-site #mQuizForm{display:block!important}
           #mQuizQuestions{display:block!important}
           .m-quiz-question{display:block!important;background:#fffdf7!important;
             border:1px solid #c3b99d!important;border-left:3px solid #9b7846!important;
