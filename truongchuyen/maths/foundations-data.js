@@ -1,7 +1,7 @@
-/* Source-grounded bilingual online chapters; original author problem IDs retained. */
+/* Verified source-based original mathematics teaching data: each chapter has full solutions. */
 window.VTALENT_FOUNDATIONS={
-  "edition": "1.5 · 2026-11-29",
-  "status": "Six original bilingual Olympic chapters, three author-source AMC 12 Geometry I online adaptations with complete exercises G01–G24, and Invariants.",
+  "edition": "1.6 · 2026-11-29",
+  "status": "Original bilingual Olympic foundation chapters, AMC12 Advanced Geometry I author-source online adaptations A01-C01 to C04 with full G01–G32 solutions, and Invariants.",
   "chapters": [
     {
       "id": "G01",
@@ -1906,6 +1906,179 @@ window.VTALENT_FOUNDATIONS={
           "12√3",
           "Chọn A=(0,0), B=(12,0), C=(6,6√3), D=(4,0), E=(10,2√3), F=(4,4√3). Khi đó DE²=36+12=48, EF²=36+12=48, FD²=48. Tam giác DEF đều cạnh 4√3; diện tích bằng (√3/4)·48=12√3.",
           "Set A=(0,0), B=(12,0), C=(6,6√3), D=(4,0), E=(10,2√3), F=(4,4√3). We have DE²=36+12=48, EF²=36+12=48 and FD²=48. Thus DEF is equilateral with side 4√3 and area (√3/4)·48=12√3.",
+          4
+        ]
+      ]
+    },
+    {
+      "id": "A01-C04",
+      "primary": 3,
+      "levels": [
+        3,
+        4
+      ],
+      "title": "Analytic Geometry, Vectors, and Loci",
+      "titleVi": "Hình học giải tích, vectơ và quỹ tích",
+      "source": "Original author manuscript: Dr. Dang Minh Tuan, AMC 12 Preparation, Volume I: Advanced Geometry, Chapter 4 (chapter-local pages 10–12; three lessons 4.1–4.3, Examples 10–12, practice G25–G32); complete original solutions, Appendix A.4 (page 20). The supplied 104-chapter archive contains this in A01-C04_L3_L3_L4.pdf, extracted and inspected on 2026-11-29. Problems and full solutions reproduce the author's mathematical content in bilingual teaching form, not official MAA AMC 12 questions. An independent mathematical peer review is not yet recorded.",
+      "outcomes": {
+        "en": [
+          "Choose a coordinate system and derive equations of circles, lines and distances without losing geometric constraints.",
+          "Use dot products and squared distances to identify perpendicularity and perpendicular-bisector loci.",
+          "Prove shortest broken-path results by reflection and the triangle inequality without calculus.",
+          "Solve the eight original textbook problems G25–G32 with complete reasoning, including a constrained maximum."
+        ],
+        "vi": [
+          "Chọn hệ tọa độ hợp lý và thiết lập phương trình đường tròn, đường thẳng, công thức khoảng cách mà không bỏ sót điều kiện hình học.",
+          "Dùng tích vô hướng và bình phương khoảng cách để nhận biết tính vuông góc và quỹ tích đường trung trực.",
+          "Chứng minh đường gấp khúc ngắn nhất bằng phép phản xạ và bất đẳng thức tam giác, không dùng đạo hàm.",
+          "Giải tám bài nguồn G25–G32 với lập luận đầy đủ, gồm cả bài toán cực đại có điều kiện."
+        ]
+      },
+      "lessons": [
+        {
+          "id": "A01-C04-S1",
+          "levels": [
+            3
+          ],
+          "titleEn": "4.1 Coordinate choices and equations",
+          "titleVi": "4.1 Lựa chọn tọa độ và phương trình",
+          "en": "Coordinate geometry converts geometric conditions into algebraic identities. For two points P=(x₁,y₁), Q=(x₂,y₂), use the distance formula; for a circle of centre (h,k) and radius R, use its standard equation. The point-to-line distance is the absolute value of the substituted line equation divided by the norm of its normal vector. Before expanding expressions, put a natural vertex at the origin or align a major side with an axis.",
+          "vi": "Hình học giải tích chuyển điều kiện hình học thành hệ thức đại số. Với P=(x₁,y₁), Q=(x₂,y₂), sử dụng công thức khoảng cách; đường tròn tâm (h,k), bán kính R có phương trình chuẩn. Khoảng cách từ điểm đến đường thẳng bằng trị tuyệt đối của biểu thức phương trình đường thẳng tại điểm đó, chia cho độ dài vectơ pháp tuyến. Trước khi khai triển, nên đưa một đỉnh quan trọng về gốc hoặc đặt cạnh nổi bật trên trục tọa độ.",
+          "math": "\\[\nPQ=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2},\\quad\n(x-h)^2+(y-k)^2=R^2,\\quad\nd((x_0,y_0),ax+by+c=0)=\\frac{|ax_0+by_0+c|}{\\sqrt{a^2+b^2}}.\n\\]"
+        },
+        {
+          "id": "A01-C04-S2",
+          "levels": [
+            3
+          ],
+          "titleEn": "4.2 Vectors and metric constraints",
+          "titleVi": "4.2 Vectơ và các điều kiện độ dài",
+          "en": "For u=(u₁,u₂) and v=(v₁,v₂), their dot product is u₁v₁+u₂v₂. It equals |u||v|cosθ and vanishes when nonzero vectors are perpendicular. The squared-distance relation is the cosine law in vector form. The locus PA=PB is the perpendicular bisector of segment AB; equating squared distances usually removes quadratic terms and produces a linear equation.",
+          "vi": "Với u=(u₁,u₂), v=(v₁,v₂), tích vô hướng là u₁v₁+u₂v₂, đồng thời bằng |u||v|cosθ; tích bằng 0 nếu hai vectơ khác 0 vuông góc. Hệ thức bình phương độ dài là dạng vectơ của định lý cosin. Quỹ tích PA=PB là đường trung trực của đoạn AB; khi bình phương hai khoảng cách rồi đặt bằng nhau, các số hạng bậc hai thường triệt tiêu, để lại phương trình bậc nhất.",
+          "math": "\\[\n\\mathbf u\\cdot\\mathbf v=u_1v_1+u_2v_2\n=\\|\\mathbf u\\|\\|\\mathbf v\\|\\cos\\theta,\\qquad\n\\|\\mathbf u-\\mathbf v\\|^2=\\|\\mathbf u\\|^2+\\|\\mathbf v\\|^2-2\\mathbf u\\cdot\\mathbf v.\n\\]"
+        },
+        {
+          "id": "A01-C04-S3",
+          "levels": [
+            4
+          ],
+          "titleEn": "4.3 Shortest paths and optimization without calculus",
+          "titleVi": "4.3 Đường đi ngắn nhất và tối ưu không dùng đạo hàm",
+          "en": "When a broken path from P to Q must touch a line ℓ, and both endpoints lie on the same side of ℓ, reflect P across ℓ to P′. For X on ℓ, reflection gives PX=P′X, and the triangle inequality gives PX+XQ≥P′Q. The unique minimizer is the intersection of segment P′Q with ℓ (for distinct endpoints). When maximizing a linear form over a disk, Cauchy–Schwarz relates the coefficient vector and the position vector. Always check equality cases and constraints after squaring or optimizing.",
+          "vi": "Khi đường gấp khúc từ P đến Q phải chạm một đường thẳng ℓ, với P,Q cùng phía, phản xạ P qua ℓ thành P′. Với mọi X trên ℓ, PX=P′X, rồi theo bất đẳng thức tam giác PX+XQ≥P′Q. Điểm đạt cực tiểu là giao của đoạn P′Q với ℓ (với hai đầu mút phân biệt). Để tìm cực đại biểu thức tuyến tính trên đĩa tròn, dùng Cauchy–Schwarz cho vectơ hệ số và vectơ vị trí. Sau khi bình phương hoặc tối ưu, cần xét điều kiện đạt dấu bằng và miền giá trị.",
+          "math": "\\[\nPX+XQ=P'X+XQ\\ge P'Q,\\qquad\nax+by\\le\\sqrt{a^2+b^2}\\sqrt{x^2+y^2}.\n\\]"
+        }
+      ],
+      "theorem": {
+        "nameEn": "The reflection principle for a shortest broken path",
+        "nameVi": "Nguyên lý phản xạ cho đường gấp khúc ngắn nhất",
+        "en": "Let P and Q be in the same open half-plane bounded by a line ℓ. For all X on ℓ, PX+XQ≥P′Q, where P′ is the reflection of P across ℓ. The minimum is attained at the intersection X of the straight segment P′Q with ℓ.",
+        "vi": "Cho P và Q cùng thuộc một nửa mặt phẳng mở có bờ là đường thẳng ℓ. Với mọi X trên ℓ, ta có PX+XQ≥P′Q, trong đó P′ là ảnh phản xạ của P qua ℓ. Dấu bằng xảy ra tại giao điểm X của đoạn thẳng P′Q với ℓ.",
+        "proofEn": "Because reflection is an isometry and X lies on the reflecting line, PX=P′X. The triangle inequality in triangle P′XQ yields P′X+XQ≥P′Q. Equality holds exactly when P′, X, Q are collinear in that order. Since P′ and Q lie on opposite sides of ℓ, their segment intersects ℓ, so such X exists and realizes the bound.",
+        "proofVi": "Do phép đối xứng trục bảo toàn khoảng cách và X nằm trên trục phản xạ, PX=P′X. Áp dụng bất đẳng thức tam giác cho P′,X,Q: P′X+XQ≥P′Q. Dấu bằng khi P′, X, Q thẳng hàng theo đúng thứ tự. Vì P′ và Q nằm khác phía đối với ℓ, đoạn P′Q cắt ℓ, nên tồn tại X đạt cận dưới.",
+        "levels": [
+          3,
+          4
+        ]
+      },
+      "examples": [
+        {
+          "levels": [
+            3
+          ],
+          "nameEn": "Example 10 — Intersection of two circles",
+          "nameVi": "Ví dụ 10 — Giao điểm của hai đường tròn",
+          "qEn": "Find all intersections of the circles x²+y²=25 and (x−6)²+y²=25.",
+          "qVi": "Tìm các giao điểm của hai đường tròn x²+y²=25 và (x−6)²+y²=25.",
+          "solEn": "Subtract the second circle equation from the first: x²−(x−6)²=0, so 12x−36=0 and x=3. Substituting into x²+y²=25 gives y²=16, hence y=±4. The two intersections are (3,4) and (3,−4). The common chord lies on x=3, the perpendicular bisector of the line joining the centres.",
+          "solVi": "Lấy phương trình đường tròn thứ nhất trừ phương trình thứ hai: x²−(x−6)²=0, suy ra 12x−36=0, hay x=3. Thay vào x²+y²=25 được y²=16, nên y=±4. Hai giao điểm là (3,4) và (3,−4). Dây chung thuộc đường x=3, tức đường trung trực của đoạn nối hai tâm."
+        },
+        {
+          "levels": [
+            3
+          ],
+          "nameEn": "Example 11 — The perpendicular-bisector locus",
+          "nameVi": "Ví dụ 11 — Quỹ tích đường trung trực",
+          "qEn": "Let A=(0,0), B=(6,0) and P=(x,y). Determine the locus of P when PA=PB.",
+          "qVi": "Cho A=(0,0), B=(6,0), P=(x,y). Xác định quỹ tích của P khi PA=PB.",
+          "solEn": "Equating squared distances, x²+y²=(x−6)²+y². Expanding and cancelling gives x²=x²−12x+36, hence x=3. Every point on x=3 is equally distant from A and B, so the full locus is the perpendicular bisector x=3.",
+          "solVi": "Cho bình phương hai khoảng cách bằng nhau: x²+y²=(x−6)²+y². Khai triển, triệt tiêu x² và y², thu được 12x=36, tức x=3. Ngược lại, mọi điểm trên x=3 đều cách đều A,B, nên đây chính là toàn bộ đường trung trực."
+        },
+        {
+          "levels": [
+            4
+          ],
+          "nameEn": "Example 12 — Reflection and minimum distance",
+          "nameVi": "Ví dụ 12 — Phản xạ và độ dài nhỏ nhất",
+          "qEn": "From P=(1,3) to Q=(7,5), a broken path must touch the x-axis once. Find its minimum length and the optimal contact point.",
+          "qVi": "Từ P=(1,3) đến Q=(7,5), một đường gấp khúc phải chạm trục Ox đúng một lần. Tìm độ dài nhỏ nhất và điểm chạm tối ưu.",
+          "solEn": "Reflect P=(1,3) across y=0 to P′=(1,−3). By the reflection principle, min(PX+XQ)=P′Q=√(6²+8²)=10. Parameterize the segment P′Q as (1+6t,−3+8t), 0≤t≤1. Setting y=0 gives t=3/8 and x=1+6·3/8=13/4. Thus X=(13/4,0), and the minimum length is 10.",
+          "solVi": "Phản xạ P=(1,3) qua trục Ox thành P′=(1,−3). Theo nguyên lý phản xạ, min(PX+XQ)=P′Q=√(6²+8²)=10. Viết điểm trên đoạn P′Q dưới dạng (1+6t,−3+8t), 0≤t≤1. Đặt tung độ bằng 0 được t=3/8; hoành độ x=1+6·3/8=13/4. Do đó X=(13/4,0), độ dài nhỏ nhất bằng 10."
+        }
+      ],
+      "exercises": [
+        [
+          "Tính khoảng cách giữa (1,2) và (7,10).",
+          "Find the distance between (1,2) and (7,10).",
+          "10",
+          "Theo công thức khoảng cách, d=√((7−1)²+(10−2)²)=√(36+64)=√100=10.",
+          "Use the distance formula: d=√((7−1)²+(10−2)²)=√(36+64)=√100=10.",
+          3
+        ],
+        [
+          "Viết phương trình đường thẳng đi qua (1,1) và (5,9).",
+          "Find the equation of the line passing through (1,1) and (5,9).",
+          "y=2x−1",
+          "Hệ số góc m=(9−1)/(5−1)=8/4=2. Phương trình qua (1,1) là y−1=2(x−1), hay y=2x−1. Thay hai điểm vào để kiểm tra đúng.",
+          "The slope is (9−1)/(5−1)=2. The point-slope equation through (1,1) is y−1=2(x−1), so y=2x−1. Both given points satisfy it.",
+          3
+        ],
+        [
+          "Tính khoảng cách vuông góc từ (3,4) đến đường thẳng 3x+4y−10=0.",
+          "Find the perpendicular distance from (3,4) to the line 3x+4y−10=0.",
+          "3",
+          "Công thức điểm–đường thẳng: d=|3·3+4·4−10|/√(3²+4²)=|9+16−10|/5=15/5=3.",
+          "The point-to-line distance is d=|3·3+4·4−10|/√(3²+4²)=15/5=3.",
+          3
+        ],
+        [
+          "Viết phương trình đường tròn tâm (2,−1), bán kính 5.",
+          "Write the equation of the circle centred at (2,−1) with radius 5.",
+          "(x−2)²+(y+1)²=25",
+          "Phương trình chuẩn đường tròn tâm (h,k), bán kính R: (x−h)²+(y−k)²=R². Với (h,k)=(2,−1), R=5, ta có (x−2)²+(y+1)²=25.",
+          "Use (x−h)²+(y−k)²=R² with (h,k)=(2,−1) and R=5, giving (x−2)²+(y+1)²=25.",
+          3
+        ],
+        [
+          "Tìm cả hai giao điểm của x²+y²=25 và (x−6)²+y²=25.",
+          "Find both points of intersection of x²+y²=25 and (x−6)²+y²=25.",
+          "(3,4); (3,−4)",
+          "Trừ hai phương trình được 12x−36=0, nên x=3. Thay vào phương trình đầu: 9+y²=25, suy ra y=±4. Hai điểm là (3,4), (3,−4), thỏa mãn cả hai đường tròn.",
+          "Subtracting the two circle equations gives 12x−36=0, hence x=3. Substitution yields y²=16, so y=±4. Both (3,4) and (3,−4) satisfy both equations.",
+          3
+        ],
+        [
+          "Xác định quỹ tích các điểm cách đều (0,0) và (6,0).",
+          "Find the locus of all points equidistant from (0,0) and (6,0).",
+          "x=3",
+          "Đặt P=(x,y). Điều kiện PA=PB cho x²+y²=(x−6)²+y². Rút gọn được 12x=36 hay x=3. Chiều ngược lại cũng đúng nên quỹ tích là toàn bộ đường thẳng x=3.",
+          "Let P=(x,y). Equating squared distances gives x²+y²=(x−6)²+y², so 12x=36 and x=3. Conversely, each point on this line is equidistant; hence the locus is the entire line x=3.",
+          3
+        ],
+        [
+          "Đường gấp khúc từ P=(1,3) đến Q=(7,5) phải chạm trục Ox tại X. Tìm chính xác X tối ưu và độ dài nhỏ nhất.",
+          "A broken path from P=(1,3) to Q=(7,5) must touch the x-axis at one point X. Find the exact optimal X and minimum total length.",
+          "X=(13/4,0); minimum=10",
+          "Phản xạ P qua trục Ox thành P′=(1,−3). Với X∈Ox, PX+XQ=P′X+XQ≥P′Q=√(6²+8²)=10. Gọi X trên đoạn P′Q là (1+6t,−3+8t). Điều kiện y=0 cho t=3/8, x=1+18/8=13/4. Vậy X=(13/4,0) là điểm duy nhất đạt min 10.",
+          "Reflect P to P′=(1,−3). Since X lies on the x-axis, PX+XQ=P′X+XQ≥P′Q=√(6²+8²)=10. On P′Q write X=(1+6t,−3+8t). The condition y=0 gives t=3/8 and x=13/4, so X=(13/4,0) achieves the unique minimum of 10.",
+          4
+        ],
+        [
+          "Với x,y thực thỏa mãn x²+y²≤25 và y≥0, tìm giá trị lớn nhất của 3x+4y cùng mọi điểm đạt cực đại, không dùng đạo hàm.",
+          "For real x,y satisfying x²+y²≤25 and y≥0, find the maximum of 3x+4y and all maximizing points. Do not use calculus.",
+          "Maximum 25 at (3,4) only",
+          "Bất đẳng thức Cauchy–Schwarz: 3x+4y≤√(3²+4²)√(x²+y²)≤5·5=25. Dấu bằng đồng thời đòi hỏi (x,y) là bội không âm của (3,4) và x²+y²=25, nên (x,y)=(3,4). Điểm này có y=4≥0, vì vậy max=25 và chỉ đạt tại (3,4).",
+          "Cauchy–Schwarz gives 3x+4y≤√(3²+4²)√(x²+y²)≤5·5=25. Both equalities hold only when (x,y) is a nonnegative multiple of (3,4) of length 5. This forces (x,y)=(3,4), which satisfies y≥0. Thus the unique maximum is 25 at (3,4).",
           4
         ]
       ]
