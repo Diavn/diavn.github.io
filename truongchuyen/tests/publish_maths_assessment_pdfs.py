@@ -15,7 +15,7 @@ from playwright.sync_api import sync_playwright
 ROOT=pathlib.Path(__file__).resolve().parents[2]
 BOOKS=ROOT/"truongchuyen"/"maths"/"books"
 PORT=18749
-PARTS=("A01-C05-S1","A01-C05-S2","A01-C05-S3",
+PARTS=("A01-C01-S1","A01-C05-S1","A01-C05-S2","A01-C05-S3",
        "A01-C06-S1","A01-C06-S2","A01-C06-S3","A01-C06-S4","A01-C06-S5")
 LANGS=(("vi","VIE"),("en","EN"))
 
