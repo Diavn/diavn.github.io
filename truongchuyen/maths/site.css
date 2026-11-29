@@ -274,3 +274,11 @@
 .maths-site .layout mjx-container[display="true"]{max-width:100%;overflow-x:auto;overflow-y:hidden;padding:5px 0}
 @media(max-width:780px){.maths-site .layout{padding:12px 14px}.maths-site .layout .example{padding:15px}}
 @media print{.maths-site .layout{background:#fff!important}.maths-site .layout #theory .box,.maths-site .layout #theorem .box,.maths-site .layout #practice .exercise,.maths-site .layout #solutions .solution{background:#fff!important;border-color:#aaa!important}.maths-site .study-key{display:none}}
+
+/* Formative test and review aligned to semantic reading system */
+.maths-site .m-assessment .question{background:var(--study-question);border:1px solid #E7D9BC;border-left:4px solid var(--study-question-edge);border-radius:5px;padding:17px 19px;margin:12px 0}
+.maths-site .m-assessment .result{background:var(--study-solution);border:1px solid #C8DDCE;border-left:4px solid var(--study-solution-edge);padding:20px 23px}
+.maths-site .layout .problem details[open] summary{margin-bottom:11px}
+.maths-site .layout .problem details[open]{background:var(--study-solution);border-left-color:var(--study-solution-edge)}
+.maths-site .layout #foundation .box,.maths-site .layout #parity .box,.maths-site .layout #graphs .box,.maths-site .layout #monovariant .box{background:var(--study-theory)}
+@media print{.maths-site .m-assessment .question,.maths-site .m-assessment .result{background:white!important}}
