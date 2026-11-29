@@ -2,3 +2,6 @@
 .px-chapter-result{display:block;margin:-3px 0 10px 16px;font-size:13px;color:#176d69;text-decoration:underline}.px-chapter-result:before{content:'↳ ';color:#52636a}
 /* V-TALENT 2045 shared visual identity */
 :root{--ink:#102a35;--accent:#235b55;--bg:#f6f7f4;--line:#d8e1dc}.px-mark{background:#102a35;color:#e8ce8f}.px-header{border-bottom:2px solid #d3a568}.px-hero:not(.px-homehero){background:linear-gradient(115deg,#102a35,#235b55);color:white}.px-hero:not(.px-homehero) p,.px-hero:not(.px-homehero) .px-kicker{color:#f0dfb8}.px-card{border-top:3px solid #d3a568}.px-brand small{letter-spacing:.09em}
+
+/* Compact portal typography and header */
+@media(max-width:700px){.px-hero{padding:24px 0}.px-hero h1{font-size:clamp(26px,6vw,34px);line-height:1.18;margin:8px 0 12px}.px-hero p{font-size:15px;margin-bottom:14px}.px-section h2{font-size:23px;line-height:1.25}.px-nav{min-height:52px;gap:6px;padding:5px 10px}.px-brand{font-size:13px;min-width:0;flex-shrink:1}.px-brand small{font-size:9px;letter-spacing:.03em}.px-mark{width:30px;height:30px;font-size:19px;flex-shrink:0}.px-lang button{padding:4px 7px;min-height:34px}.px-menu{min-height:36px;padding:4px 9px}.px-header:has(.px-brand){scroll-margin-top:54px}.px-card h3{font-size:17px}.px-section{padding-top:24px}.px-wrap{padding-inline:14px}}
