@@ -22,6 +22,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Independently cross-check all 24 advanced geometry source questions (G01–G24)
+        run: python truongchuyen/tests/verify_geometry_c01_c03.py
       - name: Independently check STEM source arithmetic and 160 assessment entries
         run: python truongchuyen/tests/verify_stem_math.py
       - name: Install browser test dependencies
