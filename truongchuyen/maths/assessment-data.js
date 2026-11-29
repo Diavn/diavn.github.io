@@ -1,7 +1,7 @@
-/* Three bilingual formative section assessments, each exactly 20 questions. */
+/* Bilingual original formative assessments. */
 window.VTALENT_MATH_ASSESSMENTS={
-  "version": "A01-C05-2026-11-29",
-  "notes": "Formative original educational tasks, not copied competition papers or psychometrically calibrated",
+  "version": "A01-C05/C06-2026-11-29",
+  "notes": "A01-C05: 3x20; A01-C06: 5x20 when completed. Original formative bilingual tasks, no psychometric calibration; not official contest questions.",
   "chapters": {
     "A01-C05": {
       "titleEn": "Integrated Olympiad Challenges",
@@ -1165,6 +1165,1207 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "Regression equation",
                 "Only count permutations"
               ]
+            }
+          ]
+        }
+      ]
+    },
+    "A01-C06": {
+      "titleVi": "Hình học trong STEM: Mô hình và ứng dụng",
+      "titleEn": "Geometry in STEM: Models and Applications",
+      "parts": [
+        {
+          "id": "A01-C06-S1",
+          "titleVi": "6.1 Trắc địa và tam giác đạc",
+          "titleEn": "6.1 Surveying and triangulation",
+          "questions": [
+            {
+              "vi": "Hai góc nhìn cùng 45° và AB=60 m. AH bằng bao nhiêu?",
+              "en": "Both sight angles are 45°, AB=60 m. Find AH.",
+              "options": [
+                "30 m",
+                "60 m",
+                "45 m",
+                "15 m"
+              ],
+              "optionsEn": [
+                "30 m",
+                "60 m",
+                "45 m",
+                "15 m"
+              ],
+              "answer": 0,
+              "explanationVi": "Hai tam giác đối xứng, H là trung điểm AB; AH=30 m.",
+              "explanationEn": "Equal angles make the target projection the midpoint; AH=30 m."
+            },
+            {
+              "vi": "Hai góc nhìn 45° và AB=90 m. TH bằng bao nhiêu?",
+              "en": "Both sight angles are 45° and AB=90 m. Find TH.",
+              "options": [
+                "45 m",
+                "90 m",
+                "30 m",
+                "60 m"
+              ],
+              "optionsEn": [
+                "45 m",
+                "90 m",
+                "30 m",
+                "60 m"
+              ],
+              "answer": 0,
+              "explanationVi": "AH=45 m; TH=AH tan45°=45 m.",
+              "explanationEn": "AH=45 m and tan45°=1, so TH=45 m."
+            },
+            {
+              "vi": "AB=80 m, α=30°, β=60°. Tìm AH.",
+              "en": "AB=80 m, α=30°, β=60°. Find AH.",
+              "options": [
+                "60 m",
+                "20 m",
+                "40 m",
+                "80 m"
+              ],
+              "optionsEn": [
+                "60 m",
+                "20 m",
+                "40 m",
+                "80 m"
+              ],
+              "answer": 0,
+              "explanationVi": "AH=80tan60°/(tan30°+tan60°)=80·3/4=60.",
+              "explanationEn": "AH=80 tan60°/(tan30°+tan60°)=60."
+            },
+            {
+              "vi": "AB=80 m, α=30°, β=60°. Tìm TH.",
+              "en": "AB=80 m, α=30°, β=60°. Find TH.",
+              "options": [
+                "20√3 m",
+                "60√3 m",
+                "80 m",
+                "20 m"
+              ],
+              "optionsEn": [
+                "20√3 m",
+                "60√3 m",
+                "80 m",
+                "20 m"
+              ],
+              "answer": 0,
+              "explanationVi": "TH=AHtan30°=60/√3=20√3 m.",
+              "explanationEn": "TH=AH tan30°=60/√3=20√3 m."
+            },
+            {
+              "vi": "AB=80 m, α=60°, β=30°. Tìm AH.",
+              "en": "AB=80 m, α=60°, β=30°. Find AH.",
+              "options": [
+                "20 m",
+                "60 m",
+                "40 m",
+                "80 m"
+              ],
+              "optionsEn": [
+                "20 m",
+                "60 m",
+                "40 m",
+                "80 m"
+              ],
+              "answer": 0,
+              "explanationVi": "AH=80tan30°/(tan60°+tan30°)=20 m.",
+              "explanationEn": "AH=80 tan30°/(tan60°+tan30°)=20 m."
+            },
+            {
+              "vi": "AB=80 m, α=60°, β=30°. Tìm TH.",
+              "en": "AB=80 m, α=60°, β=30°. Find TH.",
+              "options": [
+                "20√3 m",
+                "20 m",
+                "60 m",
+                "80√3 m"
+              ],
+              "optionsEn": [
+                "20√3 m",
+                "20 m",
+                "60 m",
+                "80√3 m"
+              ],
+              "answer": 0,
+              "explanationVi": "TH=AHtan60°=20√3 m.",
+              "explanationEn": "TH=20tan60°=20√3 m."
+            },
+            {
+              "vi": "AB=100 m, α=45°, β=60°. Biểu thức đúng cho AH?",
+              "en": "AB=100 m, α=45°, β=60°. Correct exact AH?",
+              "options": [
+                "50(3−√3) m",
+                "50(3+√3) m",
+                "100/√3 m",
+                "50√3 m"
+              ],
+              "optionsEn": [
+                "50(3−√3) m",
+                "50(3+√3) m",
+                "100/√3 m",
+                "50√3 m"
+              ],
+              "answer": 0,
+              "explanationVi": "Giải x=√3(100−x), suy ra x=50(3−√3).",
+              "explanationEn": "Solve x=√3(100−x), obtaining x=50(3−√3)."
+            },
+            {
+              "vi": "AB=80 m, α=45°, β=60°. Biểu thức đúng cho TH?",
+              "en": "AB=80 m, α=45°, β=60°. Correct exact TH?",
+              "options": [
+                "40(3−√3) m",
+                "40(3+√3) m",
+                "80√3 m",
+                "40 m"
+              ],
+              "optionsEn": [
+                "40(3−√3) m",
+                "40(3+√3) m",
+                "80√3 m",
+                "40 m"
+              ],
+              "answer": 0,
+              "explanationVi": "Theo tỉ lệ từ AB=100: TH=80/100·50(3−√3)=40(3−√3).",
+              "explanationEn": "Scaling baseline by 0.8 gives TH=40(3−√3)."
+            },
+            {
+              "vi": "AB=100 m, α=β=45°. Tọa độ T khi A=(0,0), B=(100,0)?",
+              "en": "AB=100 m and α=β=45°. Coordinates of T?",
+              "options": [
+                "(50,50)",
+                "(50,100)",
+                "(100,50)",
+                "(25,50)"
+              ],
+              "optionsEn": [
+                "(50,50)",
+                "(50,100)",
+                "(100,50)",
+                "(25,50)"
+              ],
+              "answer": 0,
+              "explanationVi": "H tại x=50 và h=50 theo tan45°=1.",
+              "explanationEn": "The foot is at x=50 and the height is 50."
+            },
+            {
+              "vi": "AB=60 m, α=β=45°. Nếu AB tăng gấp đôi và góc không đổi, TH biến đổi thế nào?",
+              "en": "AB=60 m, α=β=45°. Double AB while keeping angles. How does TH change?",
+              "options": [
+                "Gấp đôi / doubles",
+                "Không đổi / unchanged",
+                "Giảm một nửa / halves",
+                "Gấp bốn / quadruples"
+              ],
+              "optionsEn": [
+                "Gấp đôi / doubles",
+                "Doubles",
+                "Unchanged",
+                "Halves",
+                "Quadruples"
+              ],
+              "answer": 0,
+              "explanationVi": "TH=kL; k không đổi khi hai góc cố định.",
+              "explanationEn": "TH=kL with fixed angle-dependent k."
+            },
+            {
+              "vi": "Trong mô hình A=(0,0), B=(L,0), T=(x,h), điều kiện chân H nằm giữa A,B là?",
+              "en": "For A=(0,0), B=(L,0), T=(x,h), H lies between A,B when?",
+              "options": [
+                "0<x<L",
+                "x<0",
+                "x>L",
+                "h=0"
+              ],
+              "optionsEn": [
+                "0<x<L",
+                "x<0",
+                "x>L",
+                "h=0"
+              ],
+              "answer": 0,
+              "explanationVi": "H=(x,0); nằm trong đoạn AB khi 0<x<L.",
+              "explanationEn": "H=(x,0) lies in the segment interior precisely when 0<x<L."
+            },
+            {
+              "vi": "Ở B, góc β là góc nhìn trong so với hướng nào?",
+              "en": "At B, the interior sight angle β is measured from which direction?",
+              "options": [
+                "BA",
+                "AB",
+                "Trục Oy / positive y-axis",
+                "TH"
+              ],
+              "optionsEn": [
+                "BA",
+                "BA",
+                "AB",
+                "Positive y-axis",
+                "TH"
+              ],
+              "answer": 0,
+              "explanationVi": "Góc trong tại B tạo bởi BA và BT.",
+              "explanationEn": "The interior angle at B is between BA and BT."
+            },
+            {
+              "vi": "Công thức nào cho h khi H nằm trong AB?",
+              "en": "Which formula gives h if H lies between the stations?",
+              "options": [
+                "Ltanαtanβ/(tanα+tanβ)",
+                "L(tanα+tanβ)",
+                "L/tanαtanβ",
+                "Ltanα/tanβ"
+              ],
+              "optionsEn": [
+                "Ltanαtanβ/(tanα+tanβ)",
+                "L(tanα+tanβ)",
+                "L/tanαtanβ",
+                "Ltanα/tanβ"
+              ],
+              "answer": 0,
+              "explanationVi": "Từ h=x tanα=(L−x)tanβ, khử x.",
+              "explanationEn": "Eliminate x from h=x tanα=(L−x)tanβ."
+            },
+            {
+              "vi": "Tại sao đo hai góc và một đường chuẩn cho phép xác định T?",
+              "en": "Why can two angles and a baseline locate T?",
+              "options": [
+                "Hai tia nhìn cắt nhau / intersection of two rays",
+                "Chỉ nhờ diện tích / area alone",
+                "Chỉ nhờ chiều cao / height alone",
+                "Không cần vị trí trạm / station coordinates irrelevant"
+              ],
+              "optionsEn": [
+                "Hai tia nhìn cắt nhau / intersection of two rays",
+                "Intersection of two sight rays",
+                "Area alone",
+                "Height alone",
+                "Stations need no positions"
+              ],
+              "answer": 0,
+              "explanationVi": "Hai tia nhìn xác định giao điểm T trong mô hình phẳng.",
+              "explanationEn": "Two rays from known stations intersect at the target."
+            },
+            {
+              "vi": "Nếu đường chuẩn có sai số +1% và các góc giữ nguyên, sai số tương đối của TH là?",
+              "en": "If the baseline has +1% relative error and angles are fixed, what is TH's relative change?",
+              "options": [
+                "+1%",
+                "−1%",
+                "+2%",
+                "0%"
+              ],
+              "optionsEn": [
+                "+1%",
+                "−1%",
+                "+2%",
+                "0%"
+              ],
+              "answer": 0,
+              "explanationVi": "TH tỉ lệ với L khi góc cố định.",
+              "explanationEn": "TH is proportional to L when angles are fixed."
+            },
+            {
+              "vi": "Với α=β=45°, AB=80 m thì TH=40 m. Nếu AB đo lại thành 82 m, TH dự đoán?",
+              "en": "For α=β=45°, AB=80 m predicts TH=40 m. New AB=82 m; predicted TH?",
+              "options": [
+                "41 m",
+                "40 m",
+                "42 m",
+                "82 m"
+              ],
+              "optionsEn": [
+                "41 m",
+                "40 m",
+                "42 m",
+                "82 m"
+              ],
+              "answer": 0,
+              "explanationVi": "H là trung điểm và TH=AB/2=41 m.",
+              "explanationEn": "H is the midpoint and TH=AB/2=41 m."
+            },
+            {
+              "vi": "Nếu chân H thực nằm ngoài đoạn AB, điều nào cần làm?",
+              "en": "If the real projection H lies outside AB, what should be done?",
+              "options": [
+                "Điều chỉnh mô hình góc và dấu / revise angle-sign geometry",
+                "Cứ dùng công thức cũ / reuse formula unchanged",
+                "Đặt h=0",
+                "Bỏ góc B"
+              ],
+              "optionsEn": [
+                "Điều chỉnh mô hình góc và dấu / revise angle-sign geometry",
+                "Revise angle and sign configuration",
+                "Reuse the old formula unchanged",
+                "Set h=0",
+                "Ignore angle at B"
+              ],
+              "answer": 0,
+              "explanationVi": "Phải xét góc nhìn ngoài và dấu của x hoặc L−x.",
+              "explanationEn": "Use the correct exterior bearing configuration and sign conventions."
+            },
+            {
+              "vi": "Vì sao kết quả trắc địa tính theo mét?",
+              "en": "Why is the recovered surveying height expressed in metres?",
+              "options": [
+                "tan góc vô thứ nguyên; h tỉ lệ L",
+                "t",
+                "a",
+                "n",
+                " ",
+                "g",
+                "ó",
+                "c",
+                " ",
+                "c",
+                "ó",
+                " ",
+                "đ",
+                "ơ",
+                "n",
+                " ",
+                "v",
+                "ị",
+                " ",
+                "m",
+                "é",
+                "t"
+              ],
+              "optionsEn": [
+                "tan góc vô thứ nguyên; h tỉ lệ L",
+                "T",
+                "a",
+                "n",
+                "g",
+                " ",
+                "c",
+                "ủ",
+                "a",
+                " ",
+                "g",
+                "ó",
+                "c",
+                " ",
+                "k",
+                "h",
+                "ô",
+                "n",
+                "g",
+                " ",
+                "c",
+                "ó",
+                " ",
+                "đ",
+                "ơ",
+                "n",
+                " ",
+                "v",
+                "ị",
+                ";",
+                " ",
+                "n",
+                "h",
+                "â",
+                "n",
+                " ",
+                "v",
+                "ớ",
+                "i",
+                " ",
+                "đ",
+                "ộ",
+                " ",
+                "d",
+                "à",
+                "i",
+                " ",
+                "c",
+                "h",
+                "o",
+                " ",
+                "đ",
+                "ộ",
+                " ",
+                "d",
+                "à",
+                "i",
+                "."
+              ],
+              "answer": 0,
+              "explanationVi": "Góc tự mang đơn vị mét",
+              "explanationEn": "Tọa độ bắt buộc là centimet"
+            },
+            {
+              "vi": "Công thức đường chuẩn phẳng chưa mô tả tác động nào?",
+              "en": "Which effect is omitted by the planar baseline model?",
+              "options": [
+                "Độ cong địa hình / curvature",
+                "Hai góc α,β / the two angles",
+                "Độ dài AB / baseline",
+                "Chiều cao h / height"
+              ],
+              "optionsEn": [
+                "Độ cong địa hình / curvature",
+                "Terrain curvature",
+                "Angles α and β",
+                "Baseline length",
+                "Target height"
+              ],
+              "answer": 0,
+              "explanationVi": "Địa hình cong có thể làm mô hình phẳng thiếu chính xác.",
+              "explanationEn": "Curved terrain may violate the planar assumption."
+            },
+            {
+              "vi": "Từ α,β cố định và L>0, tính chất nào đúng cho x?",
+              "en": "For fixed acute α,β and L>0, which must hold for x?",
+              "options": [
+                "0<x<L",
+                "x<0",
+                "x=L",
+                "x>2L"
+              ],
+              "optionsEn": [
+                "0<x<L",
+                "x<0",
+                "x=L",
+                "x>2L"
+              ],
+              "answer": 0,
+              "explanationVi": "Hai giá trị tan dương nên x/L=tanβ/(tanα+tanβ) nằm giữa 0 và 1.",
+              "explanationEn": "Positive tangents imply 0<x/L<1."
+            }
+          ]
+        },
+        {
+          "id": "A01-C06-S2",
+          "titleVi": "6.2 Robot học và chuyển động vật rắn",
+          "titleEn": "6.2 Robotics and rigid-body motion",
+          "questions": [
+            {
+              "vi": "Điểm P=(5,3) quay 90° ngược chiều kim đồng hồ quanh C=(2,1). Tìm P′.",
+              "en": "Rotate P=(5,3) by 90° counterclockwise about C=(2,1). Find P′.",
+              "options": [
+                "(0,4)",
+                "(5,-1)",
+                "(4,4)",
+                "(3,2)"
+              ],
+              "optionsEn": [
+                "(0,4)",
+                "(5,-1)",
+                "(4,4)",
+                "(3,2)"
+              ],
+              "answer": 0,
+              "explanationVi": "P−C=(3,2), quay bằng (u,v)→(−v,u), sau đó cộng C; P′=(0,4).",
+              "explanationEn": "Subtract pivot C to get (3,2), use (u,v)→(−v,u), then add C to obtain P′=(0,4)."
+            },
+            {
+              "vi": "Điểm P=(7,4) quay 90° ngược chiều kim đồng hồ quanh C=(3,2). Tìm P′.",
+              "en": "Rotate P=(7,4) by 90° counterclockwise about C=(3,2). Find P′.",
+              "options": [
+                "(1,6)",
+                "(7,0)",
+                "(5,6)",
+                "(4,2)"
+              ],
+              "optionsEn": [
+                "(1,6)",
+                "(7,0)",
+                "(5,6)",
+                "(4,2)"
+              ],
+              "answer": 0,
+              "explanationVi": "P−C=(4,2), quay bằng (u,v)→(−v,u), sau đó cộng C; P′=(1,6).",
+              "explanationEn": "Subtract pivot C to get (4,2), use (u,v)→(−v,u), then add C to obtain P′=(1,6)."
+            },
+            {
+              "vi": "Điểm P=(6,2) quay 180° ngược chiều kim đồng hồ quanh C=(2,2). Tìm P′.",
+              "en": "Rotate P=(6,2) by 180° counterclockwise about C=(2,2). Find P′.",
+              "options": [
+                "(-2,2)",
+                "(6,2)",
+                "(2,6)",
+                "(4,0)"
+              ],
+              "optionsEn": [
+                "(-2,2)",
+                "(6,2)",
+                "(2,6)",
+                "(4,0)"
+              ],
+              "answer": 0,
+              "explanationVi": "P−C=(4,0), quay bằng (u,v)→(−u,−v), sau đó cộng C; P′=(-2,2).",
+              "explanationEn": "Subtract pivot C to get (4,0), use (u,v)→(−u,−v), then add C to obtain P′=(-2,2)."
+            },
+            {
+              "vi": "Điểm P=(6,1) quay 90° theo chiều kim đồng hồ quanh C=(2,1). Tìm P′.",
+              "en": "Rotate P=(6,1) by 90° clockwise about C=(2,1). Find P′.",
+              "options": [
+                "(2,-3)",
+                "(6,1)",
+                "(2,5)",
+                "(4,0)"
+              ],
+              "optionsEn": [
+                "(2,-3)",
+                "(6,1)",
+                "(2,5)",
+                "(4,0)"
+              ],
+              "answer": 0,
+              "explanationVi": "P−C=(4,0), quay bằng (u,v)→(v,−u), sau đó cộng C; P′=(2,-3).",
+              "explanationEn": "Subtract pivot C to get (4,0), use (u,v)→(v,−u), then add C to obtain P′=(2,-3)."
+            },
+            {
+              "vi": "Điểm P=(3,5) quay 90° ngược chiều kim đồng hồ quanh C=(1,1). Tìm P′.",
+              "en": "Rotate P=(3,5) by 90° counterclockwise about C=(1,1). Find P′.",
+              "options": [
+                "(-3,3)",
+                "(3,-3)",
+                "(5,3)",
+                "(2,4)"
+              ],
+              "optionsEn": [
+                "(-3,3)",
+                "(3,-3)",
+                "(5,3)",
+                "(2,4)"
+              ],
+              "answer": 0,
+              "explanationVi": "P−C=(2,4), quay bằng (u,v)→(−v,u), sau đó cộng C; P′=(-3,3).",
+              "explanationEn": "Subtract pivot C to get (2,4), use (u,v)→(−v,u), then add C to obtain P′=(-3,3)."
+            },
+            {
+              "vi": "Điểm P=(8,5) quay 180° ngược chiều kim đồng hồ quanh C=(4,2). Tìm P′.",
+              "en": "Rotate P=(8,5) by 180° counterclockwise about C=(4,2). Find P′.",
+              "options": [
+                "(0,-1)",
+                "(8,-1)",
+                "(7,6)",
+                "(4,3)"
+              ],
+              "optionsEn": [
+                "(0,-1)",
+                "(8,-1)",
+                "(7,6)",
+                "(4,3)"
+              ],
+              "answer": 0,
+              "explanationVi": "P−C=(4,3), quay bằng (u,v)→(−u,−v), sau đó cộng C; P′=(0,-1).",
+              "explanationEn": "Subtract pivot C to get (4,3), use (u,v)→(−u,−v), then add C to obtain P′=(0,-1)."
+            },
+            {
+              "vi": "Điểm P=(4,7) quay 90° theo chiều kim đồng hồ quanh C=(1,3). Tìm P′.",
+              "en": "Rotate P=(4,7) by 90° clockwise about C=(1,3). Find P′.",
+              "options": [
+                "(5,0)",
+                "(4,-1)",
+                "(5,6)",
+                "(3,4)"
+              ],
+              "optionsEn": [
+                "(5,0)",
+                "(4,-1)",
+                "(5,6)",
+                "(3,4)"
+              ],
+              "answer": 0,
+              "explanationVi": "P−C=(3,4), quay bằng (u,v)→(v,−u), sau đó cộng C; P′=(5,0).",
+              "explanationEn": "Subtract pivot C to get (3,4), use (u,v)→(v,−u), then add C to obtain P′=(5,0)."
+            },
+            {
+              "vi": "Điểm P=(3,4) quay 90° ngược chiều kim đồng hồ quanh C=(0,0). Tìm P′.",
+              "en": "Rotate P=(3,4) by 90° counterclockwise about C=(0,0). Find P′.",
+              "options": [
+                "(-4,3)",
+                "(3,-4)",
+                "(4,3)",
+                "(3,4)"
+              ],
+              "optionsEn": [
+                "(-4,3)",
+                "(3,-4)",
+                "(4,3)",
+                "(3,4)"
+              ],
+              "answer": 0,
+              "explanationVi": "P−C=(3,4), quay bằng (u,v)→(−v,u), sau đó cộng C; P′=(-4,3).",
+              "explanationEn": "Subtract pivot C to get (3,4), use (u,v)→(−v,u), then add C to obtain P′=(-4,3)."
+            },
+            {
+              "vi": "Điểm P=(7,2) quay 90° ngược chiều kim đồng hồ quanh C=(3,2). Tìm P′.",
+              "en": "Rotate P=(7,2) by 90° counterclockwise about C=(3,2). Find P′.",
+              "options": [
+                "(3,6)",
+                "(5,7)",
+                "(1,5)",
+                "(6,4)"
+              ],
+              "optionsEn": [
+                "(3,6)",
+                "(5,7)",
+                "(1,5)",
+                "(6,4)"
+              ],
+              "answer": 0,
+              "explanationVi": "P−C=(4,0), quay bằng (u,v)→(−v,u), sau đó cộng C; P′=(3,6).",
+              "explanationEn": "Subtract pivot C to get (4,0), use (u,v)→(−v,u), then add C to obtain P′=(3,6)."
+            },
+            {
+              "vi": "Điểm P=(4,9) quay 180° ngược chiều kim đồng hồ quanh C=(4,5). Tìm P′.",
+              "en": "Rotate P=(4,9) by 180° counterclockwise about C=(4,5). Find P′.",
+              "options": [
+                "(4,1)",
+                "(6,2)",
+                "(2,0)",
+                "(7,-1)"
+              ],
+              "optionsEn": [
+                "(4,1)",
+                "(6,2)",
+                "(2,0)",
+                "(7,-1)"
+              ],
+              "answer": 0,
+              "explanationVi": "P−C=(0,4), quay bằng (u,v)→(−u,−v), sau đó cộng C; P′=(4,1).",
+              "explanationEn": "Subtract pivot C to get (0,4), use (u,v)→(−u,−v), then add C to obtain P′=(4,1)."
+            },
+            {
+              "vi": "Phép quay vật rắn giữ nguyên đại lượng nào?",
+              "en": "Which quantity is invariant under a rigid rotation?",
+              "options": [
+                "Khoảng cách tới tâm",
+                "G",
+                "ó",
+                "c",
+                " ",
+                "q",
+                "u",
+                "a",
+                "y",
+                " ",
+                "l",
+                "u",
+                "ô",
+                "n",
+                " ",
+                "b",
+                "ằ",
+                "n",
+                "g",
+                " ",
+                "0"
+              ],
+              "optionsEn": [
+                "Khoảng cách tới tâm",
+                "P",
+                "h",
+                "é",
+                "p",
+                " ",
+                "q",
+                "u",
+                "a",
+                "y",
+                " ",
+                "l",
+                "à",
+                " ",
+                "đ",
+                "ẳ",
+                "n",
+                "g",
+                " ",
+                "c",
+                "ự",
+                ",",
+                " ",
+                "b",
+                "ả",
+                "o",
+                " ",
+                "t",
+                "o",
+                "à",
+                "n",
+                " ",
+                "c",
+                "h",
+                "u",
+                "ẩ",
+                "n",
+                " ",
+                "v",
+                "e",
+                "c",
+                "t",
+                "ơ",
+                " ",
+                "P",
+                "−",
+                "C",
+                "."
+              ],
+              "answer": 0,
+              "explanationVi": "Tọa độ x của mọi điểm",
+              "explanationEn": "Diện tích luôn bằng 0"
+            },
+            {
+              "vi": "Vì sao phải lấy P−C trước khi dùng Rθ?",
+              "en": "Why subtract C before applying the rotation matrix?",
+              "options": [
+                "Quay vectơ tương đối so với tâm",
+                "Đ",
+                "ể",
+                " ",
+                "t",
+                "h",
+                "a",
+                "y",
+                " ",
+                "đ",
+                "ổ",
+                "i",
+                " ",
+                "t",
+                "â",
+                "m",
+                " ",
+                "q",
+                "u",
+                "a",
+                "y",
+                " ",
+                "t",
+                "h",
+                "à",
+                "n",
+                "h",
+                " ",
+                "v",
+                "ô",
+                " ",
+                "c",
+                "ự",
+                "c"
+              ],
+              "optionsEn": [
+                "Quay vectơ tương đối so với tâm",
+                "R",
+                "θ",
+                " ",
+                "t",
+                "r",
+                "o",
+                "n",
+                "g",
+                " ",
+                "c",
+                "ô",
+                "n",
+                "g",
+                " ",
+                "t",
+                "h",
+                "ứ",
+                "c",
+                " ",
+                "t",
+                "á",
+                "c",
+                " ",
+                "d",
+                "ụ",
+                "n",
+                "g",
+                " ",
+                "t",
+                "r",
+                "ê",
+                "n",
+                " ",
+                "t",
+                "ọ",
+                "a",
+                " ",
+                "đ",
+                "ộ",
+                " ",
+                "t",
+                "ư",
+                "ơ",
+                "n",
+                "g",
+                " ",
+                "đ",
+                "ố",
+                "i",
+                " ",
+                "v",
+                "ớ",
+                "i",
+                " ",
+                "t",
+                "â",
+                "m",
+                "."
+              ],
+              "answer": 0,
+              "explanationVi": "Để loại bỏ đơn vị đo",
+              "explanationEn": "Để giảm độ dài của mọi vectơ"
+            },
+            {
+              "vi": "Nếu θ=0°, phép quay quanh C cho kết quả nào?",
+              "en": "If θ=0°, what is the rotated point?",
+              "options": [
+                "P′=P",
+                "P′=C",
+                "P′=−P",
+                "P′=(−y,x)"
+              ],
+              "optionsEn": [
+                "P′=P",
+                "P′=C",
+                "P′=−P",
+                "P′=(−y,x)"
+              ],
+              "answer": 0,
+              "explanationVi": "Ma trận R0 là ma trận đơn vị.",
+              "explanationEn": "R0 is the identity matrix."
+            },
+            {
+              "vi": "Hai phép quay 90° cùng chiều quanh một tâm tương đương phép quay nào?",
+              "en": "Two consecutive 90° rotations about the same pivot are equivalent to?",
+              "options": [
+                "180°",
+                "90°",
+                "270°",
+                "360°"
+              ],
+              "optionsEn": [
+                "180°",
+                "90°",
+                "270°",
+                "360°"
+              ],
+              "answer": 0,
+              "explanationVi": "Tổng góc quay 90°+90°=180°.",
+              "explanationEn": "Angles add: 90°+90°=180°."
+            },
+            {
+              "vi": "Một phép quay 360° quanh C có tác dụng gì?",
+              "en": "What does a 360° rotation about C do?",
+              "options": [
+                "Trở lại P",
+                "Đ",
+                "ổ",
+                "i",
+                " ",
+                "P",
+                " ",
+                "t",
+                "h",
+                "à",
+                "n",
+                "h",
+                " ",
+                "C"
+              ],
+              "optionsEn": [
+                "Trở lại P",
+                "3",
+                "6",
+                "0",
+                "°",
+                " ",
+                "t",
+                "ư",
+                "ơ",
+                "n",
+                "g",
+                " ",
+                "đ",
+                "ư",
+                "ơ",
+                "n",
+                "g",
+                " ",
+                "g",
+                "ó",
+                "c",
+                " ",
+                "0",
+                "°",
+                " ",
+                "m",
+                "o",
+                "d",
+                "u",
+                "l",
+                "o",
+                " ",
+                "3",
+                "6",
+                "0",
+                "°",
+                "."
+              ],
+              "answer": 0,
+              "explanationVi": "Đối xứng P qua trục Ox",
+              "explanationEn": "Phóng đại độ dài gấp 2"
+            },
+            {
+              "vi": "Từ vectơ P−C=(3,4) cm, khoảng cách tới tâm là?",
+              "en": "Given displacement P−C=(3,4) cm, pivot distance?",
+              "options": [
+                "5 cm",
+                "7 cm",
+                "12 cm",
+                "25 cm"
+              ],
+              "optionsEn": [
+                "5 cm",
+                "7 cm",
+                "12 cm",
+                "25 cm"
+              ],
+              "answer": 0,
+              "explanationVi": "√(3²+4²)=5 cm.",
+              "explanationEn": "Norm √(3²+4²)=5 cm."
+            },
+            {
+              "vi": "Nếu sau quay, khoảng cách tới tâm thay đổi từ 5 cm lên 6 cm, kết luận nào hợp lý?",
+              "en": "If a computed rigid rotation changes pivot distance from 5 to 6 cm, what follows?",
+              "options": [
+                "Tính toán hoặc mô hình có lỗi",
+                "Đ",
+                "ó",
+                " ",
+                "l",
+                "à",
+                " ",
+                "t",
+                "í",
+                "n",
+                "h",
+                " ",
+                "c",
+                "h",
+                "ấ",
+                "t",
+                " ",
+                "b",
+                "ắ",
+                "t",
+                " ",
+                "b",
+                "u",
+                "ộ",
+                "c",
+                " ",
+                "c",
+                "ủ",
+                "a",
+                " ",
+                "q",
+                "u",
+                "a",
+                "y"
+              ],
+              "optionsEn": [
+                "Tính toán hoặc mô hình có lỗi",
+                "P",
+                "h",
+                "é",
+                "p",
+                " ",
+                "q",
+                "u",
+                "a",
+                "y",
+                " ",
+                "c",
+                "ứ",
+                "n",
+                "g",
+                " ",
+                "l",
+                "u",
+                "ô",
+                "n",
+                " ",
+                "b",
+                "ả",
+                "o",
+                " ",
+                "t",
+                "o",
+                "à",
+                "n",
+                " ",
+                "k",
+                "h",
+                "o",
+                "ả",
+                "n",
+                "g",
+                " ",
+                "c",
+                "á",
+                "c",
+                "h",
+                "."
+              ],
+              "answer": 0,
+              "explanationVi": "Tâm không còn cần thiết",
+              "explanationEn": "Mọi phép quay đều phóng đại"
+            },
+            {
+              "vi": "Phép quay 90° ngược chiều kim đồng hồ quanh gốc biến (u,v) thành?",
+              "en": "A 90° counterclockwise origin rotation maps (u,v) to?",
+              "options": [
+                "(−v,u)",
+                "(v,−u)",
+                "(−u,−v)",
+                "(u,−v)"
+              ],
+              "optionsEn": [
+                "(−v,u)",
+                "(v,−u)",
+                "(−u,−v)",
+                "(u,−v)"
+              ],
+              "answer": 0,
+              "explanationVi": "Ma trận quay 90° là [[0,−1],[1,0]].",
+              "explanationEn": "The quarter-turn matrix is [[0,−1],[1,0]]."
+            },
+            {
+              "vi": "Phép quay vật rắn phẳng có bảo toàn diện tích không?",
+              "en": "Does a planar rigid rotation preserve area?",
+              "options": [
+                "Có",
+                "K",
+                "h",
+                "ô",
+                "n",
+                "g"
+              ],
+              "optionsEn": [
+                "Có",
+                "Đ",
+                "ị",
+                "n",
+                "h",
+                " ",
+                "t",
+                "h",
+                "ứ",
+                "c",
+                " ",
+                "c",
+                "ủ",
+                "a",
+                " ",
+                "m",
+                "a",
+                " ",
+                "t",
+                "r",
+                "ậ",
+                "n",
+                " ",
+                "q",
+                "u",
+                "a",
+                "y",
+                " ",
+                "b",
+                "ằ",
+                "n",
+                "g",
+                " ",
+                "1",
+                "."
+              ],
+              "answer": 0,
+              "explanationVi": "Chỉ khi P ở gốc",
+              "explanationEn": "Chỉ khi góc 180°"
+            },
+            {
+              "vi": "Tại sao mô hình quay 2D không đủ cho cánh tay robot có khớp ba chiều?",
+              "en": "Why may a 2D rotation fail for a 3D robotic joint?",
+              "options": [
+                "Bỏ qua trục và động học 3D",
+                "2",
+                "D",
+                " ",
+                "l",
+                "u",
+                "ô",
+                "n",
+                " ",
+                "đ",
+                "ầ",
+                "y",
+                " ",
+                "đ",
+                "ủ"
+              ],
+              "optionsEn": [
+                "Bỏ qua trục và động học 3D",
+                "C",
+                "ầ",
+                "n",
+                " ",
+                "m",
+                "a",
+                " ",
+                "t",
+                "r",
+                "ậ",
+                "n",
+                "/",
+                "b",
+                "i",
+                "ế",
+                "n",
+                " ",
+                "đ",
+                "ổ",
+                "i",
+                " ",
+                "3",
+                "D",
+                " ",
+                "v",
+                "à",
+                " ",
+                "c",
+                "ấ",
+                "u",
+                " ",
+                "h",
+                "ì",
+                "n",
+                "h",
+                " ",
+                "k",
+                "h",
+                "ớ",
+                "p",
+                " ",
+                "t",
+                "h",
+                "ự",
+                "c",
+                "."
+              ],
+              "answer": 0,
+              "explanationVi": "Vì không có vectơ trong 3D",
+              "explanationEn": "Vì phép quay không thể mô tả bằng ma trận"
             }
           ]
         }
