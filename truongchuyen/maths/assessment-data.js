@@ -1,4 +1,4 @@
-/* Bilingual chapter assessments; original teaching questions; not calibrated. */
+/* Three separate twenty-item bilingual formative assessments for A01-C05. */
 window.VTALENT_MATH_ASSESSMENTS={
   "version": "A01-C05-2026-11-29",
   "notes": "Formative original educational tasks, not copied competition papers or psychometrically calibrated",
@@ -538,6 +538,273 @@ window.VTALENT_MATH_ASSESSMENTS={
               "answer": 0,
               "explanationVi": "r=AI sin(A/2)=4.",
               "explanationEn": "r=AI·sin(A/2)=4."
+            }
+          ]
+        },
+        {
+          "id": "A01-C05-S3",
+          "titleVi": "5.3 Chuyển giao STEM và kiểm chứng lời giải",
+          "titleEn": "5.3 STEM transfer and proof verification",
+          "questions": [
+            {
+              "vi": "Muốn tối đa ax+by trên đĩa x²+y²≤R², điều kiện đạt dấu bằng?",
+              "en": "Maximise ax+by on disk x²+y²≤R². Equality condition?",
+              "options": [
+                "(x,y) cùng hướng (a,b) và trên đường tròn",
+                "(x,y) vuông góc (a,b)",
+                "x=y luôn đúng",
+                "(x,y) tại tâm"
+              ],
+              "answer": 0,
+              "explanationVi": "Cauchy–Schwarz đạt cực đại khi hai vectơ cùng hướng và điểm nằm trên biên.",
+              "explanationEn": "Cauchy–Schwarz equality requires same-direction vectors and boundary contact."
+            },
+            {
+              "vi": "Từ thể tích hình chóp cụt có suy ra sức chịu lực?",
+              "en": "Does a geometric frustum volume determine structural load capacity?",
+              "options": [
+                "Không, cần vật liệu và tải trọng",
+                "Có, thể tích là đủ",
+                "Có, nếu đáy vuông",
+                "Có, nếu chóp cân"
+              ],
+              "answer": 0,
+              "explanationVi": "Độ bền phụ thuộc cơ học vật liệu, tải và hệ số an toàn.",
+              "explanationEn": "Strength requires mechanics and material assumptions."
+            },
+            {
+              "vi": "Trừ hai phương trình đường tròn ra đường thẳng. Điều gì chưa chắc đúng?",
+              "en": "Subtracting two circle equations yields a line. Which claim is unwarranted?",
+              "options": [
+                "Hai đường tròn có giao điểm thực",
+                "Đó là nơi phương tích bằng nhau",
+                "Hạng tử x²+y² bị khử",
+                "Đó là đường thẳng nếu không đồng tâm"
+              ],
+              "answer": 0,
+              "explanationVi": "Trục đẳng phương tồn tại kể cả khi hai đường tròn rời nhau.",
+              "explanationEn": "The radical axis exists even when no real intersections exist."
+            },
+            {
+              "vi": "Chóp cụt đáy cạnh 10 và 4, cao 9. Chiều cao chóp lớn, chóp bị cắt?",
+              "en": "Square frustum sides 10,4 and height 9. Full/removed pyramid heights?",
+              "options": [
+                "(15,6)",
+                "(9,0)",
+                "(18,9)",
+                "(10,4)"
+              ],
+              "answer": 0,
+              "explanationVi": "Tỉ số h/H=4/10, H−h=9 nên H=15,h=6.",
+              "explanationEn": "From h/H=4/10 and H−h=9 follows (15,6)."
+            },
+            {
+              "vi": "Trong PT²=PA·PB với P ngoài và A gần hơn B, PB là gì?",
+              "en": "In PT²=PA·PB with exterior P and A nearer than B, what is PB?",
+              "options": [
+                "Khoảng cách từ P đến giao điểm xa B",
+                "Chỉ là đoạn AB",
+                "Nửa dây qua P",
+                "Bán kính"
+              ],
+              "answer": 0,
+              "explanationVi": "PB phải đo từ cùng P tới giao điểm xa, không phải chiều dài dây.",
+              "explanationEn": "PB is the full distance from exterior P to far intersection B."
+            },
+            {
+              "vi": "Khi khoảng cách hai tâm bằng tổng bán kính, số giao điểm?",
+              "en": "Two circles have centre distance equal to sum of radii. Number of intersections?",
+              "options": [
+                "1",
+                "0",
+                "2",
+                "Vô hạn / infinite"
+              ],
+              "answer": 0,
+              "explanationVi": "Đây là trường hợp tiếp xúc ngoài.",
+              "explanationEn": "The circles are externally tangent."
+            },
+            {
+              "vi": "Nếu khoảng cách hai tâm lớn hơn tổng bán kính, số giao điểm?",
+              "en": "Centre distance exceeds sum of circle radii. Number of intersections?",
+              "options": [
+                "0",
+                "1",
+                "2",
+                "Vô hạn / infinite"
+              ],
+              "answer": 0,
+              "explanationVi": "Hai đường tròn ở ngoài nhau, không cắt.",
+              "explanationEn": "They are separated and do not intersect."
+            },
+            {
+              "vi": "Tại diện tích lớn nhất của hình chữ nhật nội tiếp nửa đường tròn, nửa rộng x và cao y thỏa?",
+              "en": "Maximal semicircle rectangle: half-width x and height y satisfy?",
+              "options": [
+                "x=y",
+                "x=2y",
+                "x=0",
+                "y=0"
+              ],
+              "answer": 0,
+              "explanationVi": "Dấu bằng 2xy≤x²+y² yêu cầu x=y.",
+              "explanationEn": "Equality in 2xy≤x²+y² requires x=y."
+            },
+            {
+              "vi": "Ba tam giác ABG,BCG,CAG bằng diện tích vì?",
+              "en": "Why do ABG, BCG and CAG have equal area?",
+              "options": [
+                "Trung tuyến chia đôi đáy và G chia trung tuyến 2:1",
+                "Chúng luôn đồng dạng",
+                "G là tâm nội tiếp",
+                "Chúng là tam giác đều"
+              ],
+              "answer": 0,
+              "explanationVi": "Lập luận dựa trên tỉ số đáy và chiều cao qua trung tuyến.",
+              "explanationEn": "Use midpoint base ratios and the centroid's 2:1 division."
+            },
+            {
+              "vi": "Hai cát tuyến ngoài: phép tính góc nào sai?",
+              "en": "External secant angle: which operation is invalid?",
+              "options": [
+                "Lấy nửa tổng hai cung",
+                "Lấy nửa hiệu dương hai cung",
+                "Xác định cung gần/xa",
+                "Kiểm tra kết quả góc nhọn"
+              ],
+              "answer": 0,
+              "explanationVi": "Góc bên ngoài bằng nửa hiệu, không phải nửa tổng.",
+              "explanationEn": "The exterior angle uses half the difference, not the sum."
+            },
+            {
+              "vi": "Khi tìm max bằng bất đẳng thức, cần gì để kết luận chắc chắn?",
+              "en": "To prove a maximum using an inequality, what else is essential?",
+              "options": [
+                "Chứng minh điểm đạt dấu bằng nằm trong miền",
+                "Một hình vẽ đẹp",
+                "Chỉ nêu tên bất đẳng thức",
+                "Chỉ thử vài số"
+              ],
+              "answer": 0,
+              "explanationVi": "Cận trên phải đạt được bởi một cấu hình hợp lệ.",
+              "explanationEn": "An admissible equality case must attain the bound."
+            },
+            {
+              "vi": "Chóp cụt tạo từ hai chóp đồng dạng: tỉ số độ cao bằng?",
+              "en": "Similar pyramid heights are in the ratio of what?",
+              "options": [
+                "Độ dài cạnh hai đáy tương ứng",
+                "Bình phương cạnh hai đáy",
+                "Thể tích",
+                "Diện tích mặt bên"
+              ],
+              "answer": 0,
+              "explanationVi": "Độ dài là đại lượng tỷ lệ bậc nhất theo đồng dạng.",
+              "explanationEn": "Heights and corresponding side lengths share the linear similarity ratio."
+            },
+            {
+              "vi": "Khối chóp cụt có diện tích đáy 100 và 16, cao 9. Thể tích?",
+              "en": "Frustum with base areas 100,16 and height 9. Volume?",
+              "options": [
+                "468",
+                "522",
+                "348",
+                "300"
+              ],
+              "answer": 0,
+              "explanationVi": "V=9/3(100+16+√1600)=3·156=468.",
+              "explanationEn": "V=9/3(100+16+40)=468."
+            },
+            {
+              "vi": "Hai đường tròn đồng bán kính r có dây chung dài r. Khoảng cách tâm d?",
+              "en": "Two equal circles radius r have a common chord of length r. Centre distance?",
+              "options": [
+                "√3·r",
+                "r",
+                "2r",
+                "r/2"
+              ],
+              "answer": 0,
+              "explanationVi": "r=2√(r²−d²/4), suy ra d²=3r².",
+              "explanationEn": "Solve r=2√(r²−d²/4), giving d=√3 r."
+            },
+            {
+              "vi": "Tính R=abc/(4K) từ ba cạnh, bước trung gian thường cần?",
+              "en": "For R=abc/(4K) given three sides, what intermediate value is needed?",
+              "options": [
+                "Diện tích K từ Heron",
+                "Đạo hàm",
+                "Đường tròn Euler",
+                "Trục đẳng phương"
+              ],
+              "answer": 0,
+              "explanationVi": "Tính K bằng Heron rồi thay vào công thức bán kính ngoại tiếp.",
+              "explanationEn": "First compute area K using Heron."
+            },
+            {
+              "vi": "Hình không theo tỉ lệ: căn cứ kiểm chứng hợp lệ?",
+              "en": "Diagram not to scale: what validly supports a conclusion?",
+              "options": [
+                "Các đẳng thức suy từ giả thiết",
+                "Đo bằng thước trên ảnh",
+                "Chọn phương án gần nhất",
+                "Xem đường nào dài hơn trên hình"
+              ],
+              "answer": 0,
+              "explanationVi": "Chỉ các quan hệ suy luận từ giả thiết mới là bằng chứng.",
+              "explanationEn": "Only relations derived from hypotheses constitute evidence."
+            },
+            {
+              "vi": "Từ bài toán thể tích sang thiết kế kết cấu, cần bổ sung?",
+              "en": "Transferring a volume model to structural engineering requires what?",
+              "options": [
+                "Tải trọng, ứng suất và vật liệu",
+                "Chỉ đổi màu mô hình",
+                "Bỏ qua liên kết",
+                "Chỉ tăng chiều cao"
+              ],
+              "answer": 0,
+              "explanationVi": "Mô hình hình học không kiểm tra ứng suất hoặc độ bền.",
+              "explanationEn": "A geometric model alone does not determine structural stress or safety."
+            },
+            {
+              "vi": "Quỹ tích điểm có phương tích bằng nhau với hai đường tròn không đồng tâm?",
+              "en": "Equal-power locus for two nonconcentric circles?",
+              "options": [
+                "Một đường thẳng",
+                "Parabol",
+                "Elip",
+                "Đường tròn"
+              ],
+              "answer": 0,
+              "explanationVi": "Hiệu hai biểu thức phương tích là tuyến tính.",
+              "explanationEn": "The difference of the two power expressions is linear."
+            },
+            {
+              "vi": "Đường thẳng qua hai giao điểm của hai đường tròn tên gì?",
+              "en": "Line through two circle intersection points is called?",
+              "options": [
+                "Trục đẳng phương",
+                "Trung tuyến",
+                "Đường kính chung",
+                "Đường tiếp tuyến chung"
+              ],
+              "answer": 0,
+              "explanationVi": "Hai giao điểm đều có phương tích 0 nên nằm trên trục đẳng phương.",
+              "explanationEn": "Both intersection points have zero and hence equal power."
+            },
+            {
+              "vi": "Mở rộng tự nhiên sau đồng dạng và phương tích cho cấu hình nhiều đường tròn?",
+              "en": "What is a natural next topic after similarity and point power with many circles?",
+              "options": [
+                "Nghịch đảo hình học hoặc tâm đẳng phương",
+                "Chỉ thống kê trung bình",
+                "Phương trình hồi quy",
+                "Chỉ đếm hoán vị"
+              ],
+              "answer": 0,
+              "explanationVi": "Nghịch đảo và tâm đẳng phương kết nối cấu hình đường tròn, nhưng cần nền tảng chắc.",
+              "explanationEn": "Inversion and radical centres extend circle geometry after fundamentals."
             }
           ]
         }
