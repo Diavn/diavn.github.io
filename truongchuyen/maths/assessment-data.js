@@ -1,4 +1,4 @@
-/* Original bilingual formative assessment tasks and source-aligned modelling judgment. */
+/* Original VI/EN formative tasks, source-coded lessons, and written transfer prompts. */
 window.VTALENT_MATH_ASSESSMENTS={
   "version": "A01-C05/C06-2026-11-29",
   "notes": "A01-C05 3x20, A01-C06 5x20 original bilingual formative items; not IRT calibrated or official contest questions.",
@@ -392,6 +392,25 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "Ignore units"
               ]
             }
+          ],
+          "writtenTaskVi": "Chọn hai bài G33–G40 thuộc những miền hình học khác nhau. Trình bày vì sao một chiến lược giải phù hợp hơn chiến lược thay thế và cách tự kiểm chứng.",
+          "writtenTaskEn": "Choose two G33–G40 challenges from different domains; justify the preferred solution strategies over alternatives and explain independent checks.",
+          "rubric": [
+            {
+              "criterionVi": "Thiết lập mô hình/giả thiết",
+              "criterionEn": "Model and assumptions",
+              "max": 3
+            },
+            {
+              "criterionVi": "Lập luận toán học và giải pháp",
+              "criterionEn": "Mathematical reasoning and solution",
+              "max": 4
+            },
+            {
+              "criterionVi": "Kiểm chứng và giới hạn",
+              "criterionEn": "Verification and limitations",
+              "max": 3
+            }
           ]
         },
         {
@@ -779,6 +798,25 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "8"
               ]
             }
+          ],
+          "writtenTaskVi": "Viết một chứng minh đầy đủ cho bài G36 hoặc G39; phải nêu giả thiết, mối liên hệ, điều kiện dấu bằng hoặc điều kiện tồn tại, và kết luận.",
+          "writtenTaskEn": "Write a complete proof for G36 or G39. Explicitly state hypotheses, mathematical relations, equality/existence conditions and conclusion.",
+          "rubric": [
+            {
+              "criterionVi": "Thiết lập mô hình/giả thiết",
+              "criterionEn": "Model and assumptions",
+              "max": 3
+            },
+            {
+              "criterionVi": "Lập luận toán học và giải pháp",
+              "criterionEn": "Mathematical reasoning and solution",
+              "max": 4
+            },
+            {
+              "criterionVi": "Kiểm chứng và giới hạn",
+              "criterionEn": "Verification and limitations",
+              "max": 3
+            }
           ]
         },
         {
@@ -1165,6 +1203,25 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "Regression equation",
                 "Only count permutations"
               ]
+            }
+          ],
+          "writtenTaskVi": "Chọn mô hình chóp cụt trong G40, mô tả cách dùng đồng dạng để tính thể tích, và giải thích ba yếu tố kỹ thuật còn thiếu khi dùng mô hình để thiết kế thực.",
+          "writtenTaskEn": "Choose the frustum model in G40, derive the volume by similarity and subtraction, and identify three extra engineering constraints before use in a real design.",
+          "rubric": [
+            {
+              "criterionVi": "Thiết lập mô hình/giả thiết",
+              "criterionEn": "Model and assumptions",
+              "max": 3
+            },
+            {
+              "criterionVi": "Lập luận toán học và giải pháp",
+              "criterionEn": "Mathematical reasoning and solution",
+              "max": 4
+            },
+            {
+              "criterionVi": "Kiểm chứng và giới hạn",
+              "criterionEn": "Verification and limitations",
+              "max": 3
             }
           ]
         }
@@ -1635,6 +1692,25 @@ window.VTALENT_MATH_ASSESSMENTS={
               "answer": 0,
               "explanationVi": "Hai giá trị tan dương nên x/L=tanβ/(tanα+tanβ) nằm giữa 0 và 1.",
               "explanationEn": "Positive tangents imply 0<x/L<1."
+            }
+          ],
+          "writtenTaskVi": "Tự chứng minh công thức h=Ltanαtanβ/(tanα+tanβ) bằng hai tam giác vuông. Giải thích vì sao H nằm giữa A và B khi cả α và β đều nhọn.",
+          "writtenTaskEn": "Derive h=Ltanαtanβ/(tanα+tanβ) using two right triangles, and explain why the perpendicular foot H lies between A and B for two acute interior angles.",
+          "rubric": [
+            {
+              "criterionVi": "Thiết lập mô hình/giả thiết",
+              "criterionEn": "Model and assumptions",
+              "max": 3
+            },
+            {
+              "criterionVi": "Lập luận toán học và giải pháp",
+              "criterionEn": "Mathematical reasoning and solution",
+              "max": 4
+            },
+            {
+              "criterionVi": "Kiểm chứng và giới hạn",
+              "criterionEn": "Verification and limitations",
+              "max": 3
             }
           ]
         },
@@ -2367,6 +2443,25 @@ window.VTALENT_MATH_ASSESSMENTS={
               "explanationVi": "Vì không có vectơ trong 3D",
               "explanationEn": "Vì phép quay không thể mô tả bằng ma trận"
             }
+          ],
+          "writtenTaskVi": "Chứng minh một phép quay 90° quanh C bảo toàn khoảng cách từ P tới C với P bất kỳ. Thử kiểm chứng bằng ví dụ tọa độ rồi nêu một hạn chế cơ khí của mô hình.",
+          "writtenTaskEn": "Prove that a 90° rotation about arbitrary C preserves |P−C|. Verify with numerical coordinates and discuss one mechanical limitation.",
+          "rubric": [
+            {
+              "criterionVi": "Thiết lập mô hình/giả thiết",
+              "criterionEn": "Model and assumptions",
+              "max": 3
+            },
+            {
+              "criterionVi": "Lập luận toán học và giải pháp",
+              "criterionEn": "Mathematical reasoning and solution",
+              "max": 4
+            },
+            {
+              "criterionVi": "Kiểm chứng và giới hạn",
+              "criterionEn": "Verification and limitations",
+              "max": 3
+            }
           ]
         },
         {
@@ -2759,6 +2854,25 @@ window.VTALENT_MATH_ASSESSMENTS={
               "explanationVi": "W phụ thuộc d; còn tỉ số W/d chỉ phụ thuộc φ.",
               "explanationEn": "W depends on d; the ratio W/d depends only on φ."
             }
+          ],
+          "writtenTaskVi": "Tự suy ra W=2d tan(φ/2) từ hình học tam giác vuông, sau đó giải thích vì sao kết quả có thể sai nếu tường nghiêng hoặc thấu kính biến dạng.",
+          "writtenTaskEn": "Derive W=2d tan(φ/2) using right-triangle geometry, then explain why a tilted wall or lens distortion may invalidate the prediction.",
+          "rubric": [
+            {
+              "criterionVi": "Thiết lập mô hình/giả thiết",
+              "criterionEn": "Model and assumptions",
+              "max": 3
+            },
+            {
+              "criterionVi": "Lập luận toán học và giải pháp",
+              "criterionEn": "Mathematical reasoning and solution",
+              "max": 4
+            },
+            {
+              "criterionVi": "Kiểm chứng và giới hạn",
+              "criterionEn": "Verification and limitations",
+              "max": 3
+            }
           ]
         },
         {
@@ -3145,6 +3259,25 @@ window.VTALENT_MATH_ASSESSMENTS={
               "answer": 0,
               "explanationVi": "Cạnh ngang vuông góc cạnh đứng, dùng Pythagoras.",
               "explanationEn": "The horizontal and vertical legs are perpendicular."
+            }
+          ],
+          "writtenTaskVi": "Thiết kế mô hình hình học cho giàn mái tam giác với khẩu độ 20 m và cao 7,5 m. Tính thanh chéo, trình bày hình minh họa và nêu ba điều kiện kết cấu cần kiểm tra ngoài hình học.",
+          "writtenTaskEn": "Model a roof truss of span 20 m and rise 7.5 m. Compute a diagonal, sketch the right-triangle model and identify three additional structural design checks.",
+          "rubric": [
+            {
+              "criterionVi": "Thiết lập mô hình/giả thiết",
+              "criterionEn": "Model and assumptions",
+              "max": 3
+            },
+            {
+              "criterionVi": "Lập luận toán học và giải pháp",
+              "criterionEn": "Mathematical reasoning and solution",
+              "max": 4
+            },
+            {
+              "criterionVi": "Kiểm chứng và giới hạn",
+              "criterionEn": "Verification and limitations",
+              "max": 3
             }
           ]
         },
