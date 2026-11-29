@@ -1,4 +1,4 @@
-/* Chapter register aligned to manuscript TOCs checked 2026-11-29. Online adaptation status is distinct from source PDF transcription. */
+/* Chapter register with source manuscript page references. 'adapted-online' denotes a NEW teaching adaptation, not verbatim transcription. */
 window.VTALENT_CHAPTERS={
   "updated": "2026-11-29",
   "amcPages": 475,
@@ -61,33 +61,25 @@ window.VTALENT_CHAPTERS={
       "title": "True and False Statements",
       "levels": [
         1,
-        2
+        2,
+        3
       ],
       "primary": 2,
       "pageStart": 14,
       "pageEnd": 20,
       "volumeStart": 1,
       "volumeEnd": 61,
-      "status": "source-verified",
+      "status": "adapted-online",
       "parts": [
-        "Propositions and truth tables",
-        "Implication and contradiction",
+        "Truth values and propositions",
+        "Inclusive OR, implication and truth tables",
         "Truth-tellers and liars",
-        "Worked examples",
-        "Full solutions"
+        "Countermodels and uniqueness",
+        "Graded practice and complete solutions"
       ],
       "partLevels": [
         [
-          1,
-          2
-        ],
-        [
-          1,
-          2
-        ],
-        [
-          1,
-          2
+          1
         ],
         [
           1,
@@ -95,8 +87,18 @@ window.VTALENT_CHAPTERS={
         ],
         [
           2
+        ],
+        [
+          3
+        ],
+        [
+          1,
+          2,
+          3
         ]
-      ]
+      ],
+      "onlineUrl": "./foundations-reader.html?id=G02",
+      "editorialNote": "New bilingual pedagogical adaptation; distinguish from manuscript PDF"
     },
     {
       "id": "G03",
@@ -160,44 +162,45 @@ window.VTALENT_CHAPTERS={
       "domain": "Graph Theory",
       "title": "Graph Theory: Networks and Paths",
       "levels": [
+        1,
         2,
         3
       ],
-      "primary": 3,
+      "primary": 2,
       "pageStart": 27,
       "pageEnd": 33,
       "volumeStart": 1,
       "volumeEnd": 61,
-      "status": "source-verified",
+      "status": "adapted-online",
       "parts": [
-        "Vertices, edges and degrees",
-        "Handshaking lemma",
-        "Euler trails and cycles",
-        "Graph problems",
-        "Complete solutions"
+        "Visual graphs, vertices, edges and paths",
+        "Degrees and the handshaking lemma",
+        "Trees and connectedness",
+        "Euler trails and bipartite colouring",
+        "Graded practice and complete solutions"
       ],
       "partLevels": [
         [
-          2,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2
+        ],
+        [
           3
         ],
         [
-          2,
-          3
-        ],
-        [
-          2,
-          3
-        ],
-        [
-          2,
-          3
-        ],
-        [
+          1,
           2,
           3
         ]
-      ]
+      ],
+      "onlineUrl": "./foundations-reader.html?id=G04",
+      "editorialNote": "New bilingual pedagogical adaptation; distinguish from manuscript PDF"
     },
     {
       "id": "G05",
