@@ -3217,6 +3217,98 @@
       "source": "VN10B, items 41.1–41.11 and 42.1–42.2, PDF pp.81–84; concept mapping",
       "assessment_eligible": false,
       "learning_page": "./topic-phy103-a.html"
+    },
+    {
+      "id": "PHY102-A-V7239-1.1",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "mech",
+      "level": 1,
+      "module": "PHY102-A",
+      "chapter": 1,
+      "stem": {
+        "vi": "Sông rộng 90 m, dòng 1.5 m/s, thuyền 3 m/s đối với nước. Tính thời gian nhanh nhất và độ trôi. Sau đó tìm hướng và thời gian đến điểm đối diện.",
+        "en": "River width 90 m, current 1.5 m/s, boat speed 3 m/s relative to water. Find fastest time and drift. Then find heading and time for direct crossing."
+      },
+      "solution": {
+        "vi": "Nhanh nhất θ=0: t=90/3=30 s, x=45 m. Đến đối diện sin θ=−0.5, θ=−30°, v_y=3 cos30°=2.598 m/s, t≈34.64 s. Mục tiêu ngắn thời gian không trùng mục tiêu không trôi.",
+        "en": "Fastest θ=0: t=30 s, drift 45 m. Direct crossing sin θ=−0.5, θ=−30°, v_y=2.598 m/s, t≈34.64 s. Minimum time and zero drift are different goals."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "VN10A, items 4.4–4.6, 4.12, PDF pp.21–25; concept mapping",
+      "assessment_eligible": false,
+      "learning_page": "./topic-phy102-a.html"
+    },
+    {
+      "id": "PHY102-A-V7239-1.2",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "mech",
+      "level": 2,
+      "module": "PHY102-A",
+      "chapter": 1,
+      "stem": {
+        "vi": "Level 2: người đón ở (0,60) m, vật ở (−80,0) m tại t=0 và chuyển động với U=(10,0) m/s. Người đón chọn một vận tốc không đổi. Tìm tốc độ nhỏ nhất để gặp vật và thời điểm gặp.",
+        "en": "Level 2: interceptor starts at (0,60) m, target at (−80,0) m at t=0 with U=(10,0) m/s. Interceptor chooses constant velocity. Find minimum interception speed and meeting time."
+      },
+      "solution": {
+        "vi": "r=(−80,−60) m. |r|²=10000 m², U·r=−800 m²/s. λ=0.08 s⁻¹ nên t=12.5 s. v=U+λr=(3.6,−4.8) m/s; tốc độ 6 m/s. Điểm gặp (45,0) m. Bình phương tốc độ là tam thức lồi theo λ nên cực tiểu là toàn cục.",
+        "en": "r=(−80,−60) m, |r|²=10000 m², U·r=−800 m²/s. λ=0.08 s⁻¹ gives t=12.5 s. v=(3.6,−4.8) m/s, speed 6 m/s. Meeting point (45,0) m. Squared speed is convex in λ, so this is the global minimum."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "VN10A, items 4.4–4.6, 4.12, PDF pp.21–25; concept mapping",
+      "assessment_eligible": false,
+      "learning_page": "./topic-phy102-a.html"
+    },
+    {
+      "id": "PHY203-B-V7239-2.1",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "thermal",
+      "level": 2,
+      "module": "PHY203-B",
+      "chapter": 1,
+      "stem": {
+        "vi": "Một mol khí đơn nguyên tử theo p(kPa)=500−40V(L), V từ 3 đến 10 L. Tìm Tmax, công, biến thiên nội năng và nhiệt lượng; R=8.314.",
+        "en": "One mole of monatomic gas follows p(kPa)=500−40V(L) from 3 to 10 L. Find Tmax, work, internal energy change and heat; R=8.314."
+      },
+      "solution": {
+        "vi": "V*=500/80=6.25 L, p*=250 kPa, Tmax=1562.5/8.314≈187.94 K. p1=380 kPa, p2=100 kPa. W=(380+100)×7/2=1680 J. ΔU=1.5(1000−1140)=−210 J, Q=1470 J. V* nằm trong miền 3–10 L.",
+        "en": "V*=6.25 L, p*=250 kPa, Tmax≈187.94 K. p1=380 kPa, p2=100 kPa. W=1680 J. ΔU=1.5(1000−1140)=−210 J, Q=1470 J. V* lies within the interval."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "VN10B, items 39.38–39.50, PDF pp.75–77; concept mapping",
+      "assessment_eligible": false,
+      "learning_page": "./topic-phy203-b.html"
+    },
+    {
+      "id": "PHY203-B-V7239-2.2",
+      "source_type": "original_written",
+      "format": "constructed_response",
+      "topic": "thermal",
+      "level": 2,
+      "module": "PHY203-B",
+      "chapter": 1,
+      "stem": {
+        "vi": "Cùng đường p(kPa)=500−40V(L), n=1 mol nhưng chỉ xét V từ 8 đến 10 L. Nhiệt độ cực đại ở đâu? Tính tỷ số nhiệt độ cuối/đầu và giải thích lỗi nếu dùng nghiệm dT/dV=0 ngoài miền.",
+        "en": "Same p(kPa)=500−40V(L), n=1 mole, but restrict V to 8–10 L. Where is maximum temperature? Find final/initial temperature ratio and explain why the stationary root outside the interval is invalid."
+      },
+      "solution": {
+        "vi": "V*=6.25 L ngoài miền; T giảm trên [8,10] vì 500−80V<0. Tmax tại 8 L, p=180 kPa, pV=1440 J; T_end/T_start=1000/1440=25/36≈0.6944. Cực trị có ràng buộc phải xét biên.",
+        "en": "V*=6.25 L is outside the domain; T decreases throughout [8,10] since 500−80V<0. Maximum at 8 L, p=180 kPa, pV=1440 J; T_end/T_start=1000/1440=25/36≈0.6944. Constrained extrema require endpoint checks."
+      },
+      "difficulty": "not_calibrated",
+      "review_status": "draft_not_independently_reviewed",
+      "rights": "original_draft",
+      "source": "VN10B, items 39.38–39.50, PDF pp.75–77; concept mapping",
+      "assessment_eligible": false,
+      "learning_page": "./topic-phy203-b.html"
     }
   ]
 }
