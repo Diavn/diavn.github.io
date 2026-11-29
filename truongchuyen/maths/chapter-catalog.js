@@ -1,4 +1,4 @@
-/* Chapter catalogue: complete online chapters vs manuscript reading maps. */
+/* Chapter catalogue: substantive online status requires sourced teaching text and full solutions. */
 window.VTALENT_CHAPTERS={
   "updated": "2026-11-29",
   "amcPages": 475,
@@ -565,28 +565,25 @@ window.VTALENT_CHAPTERS={
       "pageEnd": 17,
       "volumeStart": 1,
       "volumeEnd": 29,
-      "status": "source-verified",
+      "status": "adapted-online",
       "parts": [
-        "Coordinate choices and equations",
-        "Vectors and metric constraints",
-        "Shortest paths and optimization without calculus",
-        "Graded practice and transfer",
-        "Complete solutions (volume appendix)"
+        "Coordinate choices, distances and circle/line equations",
+        "Dot products and perpendicular-bisector loci",
+        "Reflection theorem with proof and shortest paths",
+        "Examples 10–12 and graded G25–G32 practice",
+        "Full original G25–G32 solutions at chapter end"
       ],
       "solutionsFrom": 23,
       "solutionsTo": 29,
       "pageReference": "rechecked against compiled PDF headings",
       "partLevels": [
         [
-          3,
-          4
+          3
         ],
         [
-          3,
-          4
+          3
         ],
         [
-          3,
           4
         ],
         [
@@ -597,7 +594,11 @@ window.VTALENT_CHAPTERS={
           3,
           4
         ]
-      ]
+      ],
+      "onlineUrl": "./foundations-reader.html?id=A01-C04",
+      "pdfUrlVie": "./books/VTalent_Maths_Online_A01-C04_VIE.pdf",
+      "pdfUrlEn": "./books/VTalent_Maths_Online_A01-C04_EN.pdf",
+      "editorialNote": "Source-grounded bilingual online teaching adaptation of AMC 12 Preparation, Advanced Geometry I Chapter 4 (source chapter-local pp. 10–12 and appendix solution page 20). Preserves 3 concept lessons, Examples 10–12, theorem and proof, original textbook items G25–G32 with eight complete bilingual solutions. Distinct student PDFs VIE and EN. Internal mathematics check only; independent peer review pending."
     },
     {
       "id": "A01-C05",
