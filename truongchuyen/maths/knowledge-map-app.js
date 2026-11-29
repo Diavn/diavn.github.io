@@ -2,11 +2,18 @@
 "use strict";
 var d=window.VTALENT_KNOWLEDGE_GRAPH;if(!d)return;
 var grade=document.getElementById("kmGrade"),level=document.getElementById("kmLevel"),search=document.getElementById("kmSearch"),svg=document.getElementById("kmDiagram");
-var lang="vi";
+var lang=new URLSearchParams(location.search).get("lang")==="en"?"en":"vi";
 for(var i=4;i<=12;i++){var o=document.createElement("option");o.value=i;o.textContent="Grade "+i;grade.appendChild(o);}
 d.levels.forEach(function(l){var o=document.createElement("option");o.value=l.id;o.textContent="Level "+l.id;level.appendChild(o);});
 var esc=function(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");};
 function render(){
+document.documentElement.lang=lang;
+document.querySelectorAll("[data-vi]").forEach(function(el){el.hidden=lang!=="vi";});
+document.querySelectorAll("[data-en]").forEach(function(el){el.hidden=lang!=="en";});
+document.getElementById("vi").setAttribute("aria-pressed",lang==="vi"?"true":"false");
+document.getElementById("en").setAttribute("aria-pressed",lang==="en"?"true":"false");
+d.levels.forEach(function(l){var opt=level.querySelector('option[value="'+l.id+'"]');opt.textContent="Level "+l.id+" · "+(lang==="vi"?l.nameVi:l.nameEn);});
+
 var q=search.value.toLowerCase();
 var a=d.concepts.filter(function(c){return (grade.value==="all"||c.grades.indexOf(+grade.value)>=0)&&(level.value==="all"||c.level===+level.value)&&(!q||(c.code+" "+c.titleEn+" "+c.titleVi).toLowerCase().indexOf(q)>=0);});
 var g={};a.forEach(function(c){(g[c.level]||(g[c.level]=[])).push(c);});
@@ -14,11 +21,21 @@ var lev=Object.keys(g),n=Math.max(1,...lev.map(function(k){return g[k].length;})
 svg.setAttribute("viewBox","0 0 1450 "+(120+n*96));
 var s="",pos={};
 lev.forEach(function(k,j){s+='<text x="'+(40+j*350)+'" y="25" fill="#315a52" font-size="18">LEVEL '+k+'</text>';g[k].forEach(function(c,i){var x=40+j*350,y=55+i*96;pos[c.code]=[x,y];s+='<rect x="'+x+'" y="'+y+'" width="290" height="70" rx="7" fill="'+(c.status==="online"?"#e3f0e9":"#f6f0e4")+'" stroke="#99b5aa"/><text x="'+(x+8)+'" y="'+(y+20)+'" fill="#26483e" font-size="12">'+esc((lang==="vi"?c.titleVi:c.titleEn).slice(0,37))+'</text><text x="'+(x+8)+'" y="'+(y+45)+'" fill="#866b48" font-size="11">'+c.code+'</text>';});});
-svg.innerHTML=s;
-document.getElementById("kmSummary").textContent=a.length+" / 27 concepts";
+var edges='<defs><marker id="km-arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9Z" fill="#789B8F"/></marker></defs>';
+var visible=0;
+a.forEach(function(c){c.prereqs.forEach(function(pre){var p=pos[pre],t=pos[c.code];if(!p||!t)return;
+visible++;
+var x1=p[0]+290,y1=p[1]+34,x2=t[0],y2=t[1]+34;
+if(x1<x2)edges+='<path d="M'+x1+' '+y1+' C'+(x1+28)+' '+y1+' '+(x2-28)+' '+y2+' '+x2+' '+y2+'" fill="none" stroke="#91AFA4" stroke-width="1.6" opacity=".65" marker-end="url(#km-arrow)"/>';
+else edges+='<path d="M'+(x1-10)+' '+y1+' Q'+(x1+30)+' '+(y1+y2)/2+' '+(x1-10)+' '+y2+'" fill="none" stroke="#A9BDB1" stroke-width="1.2" opacity=".5" marker-end="url(#km-arrow)"/>';
+});});
+svg.innerHTML=edges+s;
+document.getElementById("kmSummary").textContent=a.length+" / "+d.concepts.length+" concepts · "+visible+" visible prerequisite links";
 document.getElementById("kmCards").innerHTML=a.map(function(c){var u=c.lessonRef?"./foundations-reader.html?id="+c.lessonRef.slice(0,7)+"#"+c.lessonRef:"";return '<article class="m-feature-card"><div class="m-feature-meta">'+c.code+' · L'+c.level+' · Grade '+c.grades.join(",")+'</div><h3>'+esc(lang==="vi"?c.titleVi:c.titleEn)+'</h3><p>'+esc(lang==="vi"?c.descriptionVi:c.descriptionEn)+'</p><p>'+esc(c.formula)+'</p><p>'+esc(c.prereqs.join(" → "))+'</p>'+(u?'<a href="'+u+'">Theory →</a>':'<small>Full lesson pending</small>')+'</article>';}).join("");
-document.getElementById("kmSources").innerHTML=d.sources.map(function(x){return '<article class="m-feature-card"><h3>'+esc(x.title)+'</h3><p>'+esc(x.status)+'</p></article>';}).join("");
+document.getElementById("kmSources").innerHTML=d.sources.map(function(x){var link=x.access.indexOf("https://")===0?'<a href="'+esc(x.access)+'" target="_blank" rel="noopener noreferrer">Source ↗</a>':'<small>'+esc(x.access)+'</small>';return '<article class="m-feature-card"><h3>'+esc(x.title)+'</h3><p>'+esc(x.status)+'</p><p>'+esc(x.rights||"Index and source metadata only")+'</p>'+link+'</article>';}).join("");
 }
+var initial=new URLSearchParams(location.search).get("code");
+if(initial)search.value=initial;
 grade.addEventListener("change",render);level.addEventListener("change",render);search.addEventListener("input",render);
 document.getElementById("vi").addEventListener("click",function(){lang="vi";render();});
 document.getElementById("en").addEventListener("click",function(){lang="en";render();});
