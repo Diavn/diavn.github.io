@@ -22,7 +22,7 @@ BOOKS = ROOT / "truongchuyen" / "maths" / "books"
 PORT = 18746
 CHAPTERS = {
     "G01": 12, "G02": 12, "G03": 12, "G04": 12, "G05": 12, "G06": 12,
-    "A01-C01": 8, "A01-C02": 8, "A01-C03": 8, "A01-C04": 8, "A01-C05": 8,
+    "A01-C01": 8, "A01-C02": 8, "A01-C03": 8, "A01-C04": 8, "A01-C05": 8, "A01-C06": 4,
     "INV-CH": 24,
 }
 LANGUAGES = (("vi", "VIE"), ("en", "EN"))
