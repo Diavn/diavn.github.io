@@ -31,8 +31,9 @@ SPECS=[
 ("physics-volume11-v66.html","V66",2)]
 if PUBLIC:
     reg=json.loads((ROOT/"physics-resources-v3.json").read_text(encoding="utf-8"))
-    SPECS=[(m["topic_page"],"V723F",2) for m in reg["modules"]]+[(v["candidate_page"],"V723F",2) for v in reg["master_series"]["volumes"]]
-    assert len(SPECS)==55 and len({x[0] for x in SPECS})==55
+    SPECS=[(m["topic_page"],"V723G",2) for m in reg["modules"]]+[(v["candidate_page"],"V723G",2) for v in reg["master_series"]["volumes"]]
+    SPECS += [("topic-eng-mat01.html","V723G",2),("topic-eng-mat02.html","V723G",2)]
+    assert len(SPECS)==57 and len({x[0] for x in SPECS})==57
 class Reader(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
@@ -105,7 +106,7 @@ def fmt(s):
         return "".join(result)
     return "".join(x if i%2 else prose(x) for i,x in enumerate(re.split(r'(\\\(.*?\\\))',s,flags=re.S)))
 
-ID=re.compile(r"\bPHY(?:104|105|(?:101|102|103|201|202|203|204|205|206|207|208|209|210)-[A-F])-(?:V\d+-)?\d+\.\d+\b")
+ID=re.compile(r"\b(?:ENG-MAT0[12]|PHY(?:104|105|(?:101|102|103|201|202|203|204|205|206|207|208|209|210)-[A-F]))-(?:V\d+-)?\d+\.\d+\b")
 expected={}
 for filename,version,num in SPECS:
     p=Reader()
@@ -122,7 +123,7 @@ for filename,version,num in SPECS:
     for (code,lang),parts in p.books.items():
         author="TS. Đặng Minh Tuấn" if lang=="vi" else "Dr. Dang Minh Tuan"
         title=parts[0][1]
-        if PUBLIC and filename.startswith("topic-"):
+        if PUBLIC and filename.startswith("topic-") and not code.startswith("ENG-"):
             title=next(m["title"][lang] for m in reg["modules"] if m["id"]==code)
         if PUBLIC:
             # Move answer blocks to the end; do not silently drop content.
@@ -153,7 +154,7 @@ for filename,version,num in SPECS:
                 b.append(r"\subsection{"+fmt(value)+"}")
             else:b.append(fmt(value))
         (OUT/(stem+".tex")).write_text(pre+"\n\n"+"\n\n".join(b)+r"\end{document}",encoding="utf-8")
-assert len(expected)==(110 if PUBLIC else 112)
+assert len(expected)==(114 if PUBLIC else 112)
 report=["V-TALENT Physics PDF review: candidate builds, not independently validated textbooks.","Existing published PDFs (page counts and extracted IDs; not proof of correctness):"]
 for code in ([] if PUBLIC else ["PHY101-A","PHY101-B","PHY102-A","PHY102-B","PHY102-C","PHY102-D"]):
     for lang in ["vi","en"]:
