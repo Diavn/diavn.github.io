@@ -27,6 +27,27 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded exercises",
         "Full solutions"
+      ],
+      "partLevels": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2
+        ]
       ]
     },
     {
@@ -52,6 +73,27 @@ window.VTALENT_CHAPTERS={
         "Truth-tellers and liars",
         "Worked examples",
         "Full solutions"
+      ],
+      "partLevels": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2
+        ]
       ]
     },
     {
@@ -78,6 +120,32 @@ window.VTALENT_CHAPTERS={
         "Counting examples",
         "Graded practice",
         "Complete solutions"
+      ],
+      "partLevels": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ]
       ]
     },
     {
@@ -103,6 +171,28 @@ window.VTALENT_CHAPTERS={
         "Euler trails and cycles",
         "Graph problems",
         "Complete solutions"
+      ],
+      "partLevels": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ]
       ]
     },
     {
@@ -128,6 +218,26 @@ window.VTALENT_CHAPTERS={
         "Conservation and invariants",
         "Mixing and repeated transfers",
         "24 exercises and full solutions"
+      ],
+      "partLevels": [
+        [
+          2,
+          3
+        ],
+        [
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3
+        ],
+        [
+          2,
+          3
+        ]
       ]
     },
     {
@@ -154,6 +264,31 @@ window.VTALENT_CHAPTERS={
         "Adaptive decision trees",
         "Known/unknown counterfeit mass",
         "24 exercises and full solutions"
+      ],
+      "partLevels": [
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ]
       ]
     },
     {
@@ -182,6 +317,45 @@ window.VTALENT_CHAPTERS={
         "24 graded exercises",
         "Complete solutions",
         "STEM transfer"
+      ],
+      "partLevels": [
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ]
       ]
     },
     {
@@ -210,7 +384,29 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 23,
       "solutionsTo": 29,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A01-C02",
@@ -238,7 +434,29 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 23,
       "solutionsTo": 29,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A01-C03",
@@ -266,7 +484,29 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 23,
       "solutionsTo": 29,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A01-C04",
@@ -294,7 +534,29 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 23,
       "solutionsTo": 29,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A01-C05",
@@ -322,7 +584,29 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 23,
       "solutionsTo": 29,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A01-C06",
@@ -350,7 +634,29 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 23,
       "solutionsTo": 29,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A02-C01",
@@ -378,7 +684,29 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 47,
       "solutionsTo": 51,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A02-C02",
@@ -406,7 +734,29 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 47,
       "solutionsTo": 51,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A02-C03",
@@ -434,7 +784,29 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 47,
       "solutionsTo": 51,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A02-C04",
@@ -462,7 +834,29 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 47,
       "solutionsTo": 51,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A02-C05",
@@ -490,7 +884,29 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 47,
       "solutionsTo": 51,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A02-C06",
@@ -518,7 +934,29 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 47,
       "solutionsTo": 51,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A03-C01",
@@ -546,7 +984,29 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 66,
       "solutionsTo": 70,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A03-C02",
@@ -574,7 +1034,29 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 66,
       "solutionsTo": 70,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A03-C03",
@@ -602,7 +1084,29 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 66,
       "solutionsTo": 70,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A03-C04",
@@ -630,7 +1134,29 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 66,
       "solutionsTo": 70,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A03-C05",
@@ -658,7 +1184,29 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 66,
       "solutionsTo": 70,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A04-C01",
@@ -687,7 +1235,34 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 85,
       "solutionsTo": 89,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "practiceTierNote": "Foundation L2; Intermediate L3; Hard/Olympiad L4 (editorial guidance)",
+      "partLevels": [
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A04-C02",
@@ -715,7 +1290,29 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 85,
       "solutionsTo": 89,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A04-C03",
@@ -743,7 +1340,29 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 85,
       "solutionsTo": 89,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A04-C04",
@@ -771,7 +1390,29 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 85,
       "solutionsTo": 89,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A04-C05",
@@ -799,7 +1440,29 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 85,
       "solutionsTo": 89,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A05-C01",
@@ -828,7 +1491,34 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 106,
       "solutionsTo": 111,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "practiceTierNote": "Foundation L2; Intermediate L3; Hard/Olympiad L4 (editorial guidance)",
+      "partLevels": [
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A05-C02",
@@ -856,7 +1546,29 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 106,
       "solutionsTo": 111,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A05-C03",
@@ -884,7 +1596,29 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 106,
       "solutionsTo": 111,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A05-C04",
@@ -912,7 +1646,29 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 106,
       "solutionsTo": 111,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A05-C05",
@@ -940,7 +1696,29 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 106,
       "solutionsTo": 111,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A05-C06",
@@ -968,7 +1746,29 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 106,
       "solutionsTo": 111,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A06-C01",
@@ -997,7 +1797,34 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 128,
       "solutionsTo": 132,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "practiceTierNote": "Foundation L2; Intermediate L3; Hard/Olympiad L4 (editorial guidance)",
+      "partLevels": [
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A06-C02",
@@ -1025,7 +1852,29 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 128,
       "solutionsTo": 132,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A06-C03",
@@ -1053,7 +1902,29 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 128,
       "solutionsTo": 132,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A06-C04",
@@ -1081,7 +1952,29 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 128,
       "solutionsTo": 132,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A06-C05",
@@ -1109,7 +2002,29 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 128,
       "solutionsTo": 132,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A06-C06",
@@ -1137,7 +2052,29 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 128,
       "solutionsTo": 132,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A07-C01",
@@ -1164,7 +2101,24 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 150,
       "solutionsTo": 156,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A07-C02",
@@ -1191,7 +2145,24 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 150,
       "solutionsTo": 156,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A07-C03",
@@ -1218,7 +2189,24 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 150,
       "solutionsTo": 156,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A07-C04",
@@ -1245,7 +2233,24 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 150,
       "solutionsTo": 156,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A07-C05",
@@ -1272,7 +2277,24 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 150,
       "solutionsTo": 156,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A07-C06",
@@ -1299,7 +2321,24 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 150,
       "solutionsTo": 156,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A08-C01",
@@ -1326,7 +2365,24 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 174,
       "solutionsTo": 181,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A08-C02",
@@ -1351,7 +2407,18 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 174,
       "solutionsTo": 181,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A08-C03",
@@ -1376,7 +2443,18 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 174,
       "solutionsTo": 181,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A09-C01",
@@ -1401,7 +2479,18 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 198,
       "solutionsTo": 212,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A09-C02",
@@ -1426,7 +2515,18 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 198,
       "solutionsTo": 212,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A09-C03",
@@ -1451,7 +2551,18 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 198,
       "solutionsTo": 212,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A09-C04",
@@ -1478,7 +2589,24 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 198,
       "solutionsTo": 212,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A10-C01",
@@ -1506,7 +2634,29 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 235,
       "solutionsTo": 242,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A10-C02",
@@ -1534,7 +2684,29 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 235,
       "solutionsTo": 242,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A10-C03",
@@ -1562,7 +2734,29 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 235,
       "solutionsTo": 242,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A10-C04",
@@ -1590,7 +2784,29 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 235,
       "solutionsTo": 242,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A10-C05",
@@ -1618,7 +2834,29 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 235,
       "solutionsTo": 242,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A10-C06",
@@ -1646,7 +2884,29 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 235,
       "solutionsTo": 242,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A10-C07",
@@ -1674,7 +2934,29 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 235,
       "solutionsTo": 242,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A11-C01",
@@ -1699,7 +2981,18 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 269,
       "solutionsTo": 277,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A11-C02",
@@ -1724,7 +3017,18 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 269,
       "solutionsTo": 277,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A11-C03",
@@ -1749,7 +3053,18 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 269,
       "solutionsTo": 277,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A11-C04",
@@ -1774,7 +3089,18 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 269,
       "solutionsTo": 277,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A12-C01",
@@ -1799,7 +3125,18 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 297,
       "solutionsTo": 308,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A12-C02",
@@ -1824,7 +3161,18 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 297,
       "solutionsTo": 308,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A13-C01",
@@ -1852,7 +3200,29 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 332,
       "solutionsTo": 337,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A13-C02",
@@ -1880,7 +3250,29 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 332,
       "solutionsTo": 337,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A13-C03",
@@ -1908,7 +3300,29 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 332,
       "solutionsTo": 337,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A13-C04",
@@ -1936,7 +3350,29 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 332,
       "solutionsTo": 337,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A13-C05",
@@ -1964,7 +3400,29 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 332,
       "solutionsTo": 337,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A13-C06",
@@ -1992,7 +3450,29 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 332,
       "solutionsTo": 337,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A14-C01",
@@ -2019,7 +3499,24 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 361,
       "solutionsTo": 367,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A14-C02",
@@ -2046,7 +3543,24 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 361,
       "solutionsTo": 367,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A14-C03",
@@ -2073,7 +3587,24 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 361,
       "solutionsTo": 367,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A14-C04",
@@ -2100,7 +3631,24 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 361,
       "solutionsTo": 367,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A14-C05",
@@ -2127,7 +3675,24 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 361,
       "solutionsTo": 367,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A14-C06",
@@ -2154,7 +3719,24 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 361,
       "solutionsTo": 367,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A15-C01",
@@ -2182,7 +3764,29 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 387,
       "solutionsTo": 390,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A15-C02",
@@ -2209,7 +3813,24 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 387,
       "solutionsTo": 390,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A15-C03",
@@ -2236,7 +3857,24 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 387,
       "solutionsTo": 390,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A15-C04",
@@ -2263,7 +3901,24 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 387,
       "solutionsTo": 390,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A15-C05",
@@ -2290,7 +3945,24 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 387,
       "solutionsTo": 390,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A15-C06",
@@ -2317,7 +3989,24 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 387,
       "solutionsTo": 390,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A16-C01",
@@ -2344,7 +4033,24 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 413,
       "solutionsTo": 418,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A16-C02",
@@ -2371,7 +4077,24 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 413,
       "solutionsTo": 418,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A16-C03",
@@ -2398,7 +4121,24 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 413,
       "solutionsTo": 418,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A16-C04",
@@ -2425,7 +4165,24 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 413,
       "solutionsTo": 418,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A16-C05",
@@ -2452,7 +4209,24 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 413,
       "solutionsTo": 418,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A16-C06",
@@ -2479,7 +4253,24 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 413,
       "solutionsTo": 418,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A17-C01",
@@ -2507,7 +4298,29 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 438,
       "solutionsTo": 443,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
     },
     {
       "id": "A17-C02",
@@ -2534,7 +4347,24 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 438,
       "solutionsTo": 443,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A17-C03",
@@ -2561,7 +4391,24 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 438,
       "solutionsTo": 443,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A17-C04",
@@ -2588,7 +4435,24 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 438,
       "solutionsTo": 443,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A17-C05",
@@ -2615,7 +4479,24 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 438,
       "solutionsTo": 443,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A17-C06",
@@ -2642,7 +4523,24 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 438,
       "solutionsTo": 443,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A18-C01",
@@ -2669,7 +4567,24 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 469,
       "solutionsTo": 475,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A18-C02",
@@ -2696,7 +4611,24 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 469,
       "solutionsTo": 475,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A18-C03",
@@ -2723,7 +4655,24 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 469,
       "solutionsTo": 475,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A18-C04",
@@ -2750,7 +4699,24 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 469,
       "solutionsTo": 475,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A18-C05",
@@ -2777,7 +4743,24 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 469,
       "solutionsTo": 475,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A18-C06",
@@ -2804,7 +4787,24 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 469,
       "solutionsTo": 475,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     },
     {
       "id": "A18-C07",
@@ -2831,7 +4831,24 @@ window.VTALENT_CHAPTERS={
       ],
       "solutionsFrom": 469,
       "solutionsTo": 475,
-      "pageReference": "rechecked against compiled PDF headings"
+      "pageReference": "rechecked against compiled PDF headings",
+      "partLevels": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
     }
   ],
   "note": "Only INV-CH has full HTML reading online. The 97 AMC and six Olympic Mathematics entries have chapter-level reading maps, original chapter-page locations and manuscript solutions references. Their full PDF sources are available in this conversation but not hosted on GitHub Pages.",
