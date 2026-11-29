@@ -1,6 +1,6 @@
-/* Bilingual source-grounded lesson texts with explicit theorem boundary conditions. */
+/* Original bilingual extended proof-first lessons, source-coded for review. */
 window.VTALENT_FOUNDATIONS={
-  "edition": "1.9 · 2026-11-29",
+  "edition": "A01-C01 S2/S3 expanded 2026-11-29",
   "status": "Author-source grounded mathematics chapters with explicit theorem conditions and known independent verification limits.",
   "chapters": [
     {
@@ -1435,7 +1435,64 @@ window.VTALENT_FOUNDATIONS={
           "titleVi": "Phân giác, trung tuyến và định lý Stewart",
           "en": "When the internal angle bisector AD meets BC at D, the segment ratio equals the adjacent-side ratio. The bisector length follows from Stewart's theorem, while the median has a separate length formula. The formulas do not apply to arbitrary cevians without the required assumptions. The identity AD²=bc−mn is not independent of the angle-bisector theorem: with m/n=c/b and m+n=a, substitute m=ac/(b+c), n=ab/(b+c) into Stewart’s theorem and simplify. This derivation must be justified before applying the compact formula.",
           "vi": "Khi phân giác trong AD cắt BC tại D, tỉ số hai đoạn trên BC bằng tỉ số hai cạnh kề góc A. Độ dài phân giác được suy ra từ định lý Stewart, còn trung tuyến có công thức độ dài riêng. Không được áp dụng công thức phân giác cho một đường cevian bất kỳ. Hệ thức AD²=bc−mn không phải một công thức độc lập: từ m/n=c/b và m+n=a, ta có m=ac/(b+c), n=ab/(b+c). Thế vào định lý Stewart rồi rút gọn sẽ suy ra hệ thức. Học sinh cần chứng minh điều kiện sử dụng trước khi áp dụng công thức rút gọn.",
-          "math": "\\[\n\\frac{BD}{DC}=\\frac{AB}{AC}=\\frac cb,\\quad\nAD^2=bc-BD\\cdot DC,\\quad\nm_a=\\frac12\\sqrt{2b^2+2c^2-a^2}.\n\\]"
+          "math": "\\[\n\\frac{BD}{DC}=\\frac{AB}{AC}=\\frac cb,\\quad\nAD^2=bc-BD\\cdot DC,\\quad\nm_a=\\frac12\\sqrt{2b^2+2c^2-a^2}.\n\\]",
+          "detailedTheory": [
+            {
+              "code": "GEO-TRI-MED-01",
+              "titleEn": "Median and centroid: what is preserved?",
+              "titleVi": "Trung tuyến và trọng tâm bảo toàn điều gì?",
+              "en": "A median joins a vertex to the midpoint of the opposite side. The medians are concurrent at a centroid G, and each is divided 2:1 from the vertex. A coordinate proof chooses position vectors a,b,c and midpoint m=(b+c)/2; then g=(a+b+c)/3=a+(2/3)(m−a). The relation AG:GM=2:1 is a consequence, not a diagram measurement.",
+              "vi": "Trung tuyến nối đỉnh với trung điểm cạnh đối. Ba trung tuyến đồng quy tại G, mỗi trung tuyến được chia theo tỉ số 2:1 từ đỉnh. Dùng vectơ vị trí a,b,c, trung điểm m=(b+c)/2 thì g=(a+b+c)/3=a+(2/3)(m−a). Tỉ số AG:GM=2:1 phải được suy ra từ phép tính hoặc diện tích, không đo hình.",
+              "math": "\\[M=\\frac{B+C}{2},\\qquad G=\\frac{A+B+C}{3},\\qquad AG:GM=2:1.\\]",
+              "readingHintEn": "Try source item G06 and new assessment S2-Q14–Q17.",
+              "readingHintVi": "Thử bài gốc G06 và các câu đánh giá S2-Q14–Q17.",
+              "provenance": "Original independent exposition; aligned with author's Chapter 1 G03–G08 and standard Euclidean theorems. World Scientific Vol. 8 ch. 14/15 used at topic-index level only."
+            },
+            {
+              "code": "GEO-TRI-BIS-01",
+              "titleEn": "Angle-bisector theorem from areas",
+              "titleVi": "Chứng minh định lý phân giác bằng diện tích",
+              "en": "Let AD be the internal bisector of ∠BAC and D∈BC. Triangles ABD and ACD have a common altitude from A to line BC, so their area ratio is BD/DC. Using two sides and their included angles at A, their area ratio is also AB·sin∠BAD/(AC·sin∠DAC)=AB/AC, since ∠BAD=∠DAC. Equate the two ratios. It is essential that the two triangles are nondegenerate and AD is the internal, rather than an arbitrary, cevian.",
+              "vi": "Cho AD là phân giác trong ∠BAC và D∈BC. Hai tam giác ABD và ACD có chung chiều cao từ A xuống BC nên tỉ số diện tích bằng BD/DC. Mặt khác, công thức diện tích theo hai cạnh và góc xen giữa cho tỉ số bằng AB·sin∠BAD/(AC·sin∠DAC)=AB/AC vì hai góc tại A bằng nhau. Đồng nhất hai tỉ số. Điều kiện cần: hai tam giác không suy biến và AD thực sự là phân giác trong.",
+              "math": "\\[\\frac{BD}{DC}=\\frac{[ABD]}{[ACD]}=\\frac{AB\\sin\\angle BAD}{AC\\sin\\angle DAC}=\\frac{AB}{AC}.\\]",
+              "readingHintEn": "Before G03/G05, verify BD+DC=BC and the adjacent-side pairing.",
+              "readingHintVi": "Trước G03/G05, kiểm tra BD+DC=BC và ghép đúng hai cạnh kề.",
+              "provenance": "Original independent exposition; aligned with author's Chapter 1 G03–G08 and standard Euclidean theorems. World Scientific Vol. 8 ch. 14/15 used at topic-index level only."
+            },
+            {
+              "code": "GEO-TRI-STEW-01",
+              "titleEn": "Stewart's theorem for a general cevian",
+              "titleVi": "Định lý Stewart cho một cevian bất kỳ",
+              "en": "Fix triangle ABC with a=BC, b=CA, c=AB and a point D strictly between B and C. Write m=BD, n=DC and d=AD. Choose coordinates B=(0,0), C=(m+n,0), D=(m,0), A=(u,v). Expand the squared distances. The general cevian identity follows without assuming D is a midpoint or angle-bisector foot. This is the correct formula for a point D whose side ratio is arbitrary.",
+              "vi": "Trong tam giác ABC đặt a=BC, b=CA, c=AB và D ở bên trong BC. Gọi m=BD, n=DC, d=AD. Chọn B=(0,0), C=(m+n,0), D=(m,0), A=(u,v). Khai triển bình phương các khoảng cách để thu được hệ thức tổng quát. Không cần giả thiết D là trung điểm hay giao điểm phân giác. Đây mới là công thức phù hợp với D tùy ý.",
+              "math": "\\[b^2m+c^2n=(m+n)(d^2+mn),\\qquad d^2=\\frac{b^2m+c^2n}{m+n}-mn.\\]",
+              "readingHintEn": "Apply to source G05, then alter BD from 5 to 3 to see why the shortcut fails.",
+              "readingHintVi": "Giải G05, rồi thay BD từ 5 thành 3 để thấy công thức rút gọn không còn đúng.",
+              "provenance": "Original independent exposition; aligned with author's Chapter 1 G03–G08 and standard Euclidean theorems. World Scientific Vol. 8 ch. 14/15 used at topic-index level only."
+            },
+            {
+              "code": "GEO-TRI-STEW-02",
+              "titleEn": "Bisector-length formula as a corollary",
+              "titleVi": "Công thức độ dài phân giác là một hệ quả",
+              "en": "Under the internal angle-bisector condition, m/n=c/b and m+n=a. Hence m=ac/(b+c), n=ab/(b+c). Substitute these into Stewart's theorem and simplify to d²=bc−mn. The formula is invalid for arbitrary cevians; compare with the actual median in a scalene triangle.",
+              "vi": "Khi AD là phân giác trong, m/n=c/b và m+n=a nên m=ac/(b+c), n=ab/(b+c). Thay hai biểu thức vào Stewart rồi rút gọn được d²=bc−mn. Không dùng công thức này cho cevian bất kỳ; hãy so sánh với trung tuyến trong tam giác thường.",
+              "math": "\\[m=\\frac{ac}{b+c},\\qquad n=\\frac{ab}{b+c},\\qquad d^2=bc-mn.\\]",
+              "readingHintEn": "An answer with the correct number but an invalid formula is not a correct proof.",
+              "readingHintVi": "Đúng số nhưng dùng công thức không thỏa giả thiết vẫn là một lời giải sai.",
+              "provenance": "Original independent exposition; aligned with author's Chapter 1 G03–G08 and standard Euclidean theorems. World Scientific Vol. 8 ch. 14/15 used at topic-index level only."
+            },
+            {
+              "code": "GEO-TRI-EXTBIS-01",
+              "titleEn": "External angle bisectors and directed ratios",
+              "titleVi": "Phân giác ngoài và tỉ số có hướng",
+              "en": "The external bisector, if it meets the opposite side-line at a finite point, meets an extension rather than the segment itself; a directed-segment convention is safer than treating all ratios as positive interior divisions. In an isosceles case the external bisector can be parallel to the opposite side. State point order and exceptional cases before calculation.",
+              "vi": "Phân giác ngoài, nếu có giao điểm hữu hạn với đường thẳng chứa cạnh đối, sẽ cắt phần kéo dài chứ không cắt đoạn cạnh. Vì vậy phải quy ước đoạn có hướng thay vì dùng máy móc công thức chia trong. Với tam giác cân, phân giác ngoài có thể song song với cạnh đối. Cần nêu rõ thứ tự điểm và trường hợp đặc biệt.",
+              "math": "\\[\\frac{\\overline{BD}}{\\overline{DC}}=-\\frac{AB}{AC}\\quad\\text{(one consistent directed-length convention)}.\\]",
+              "readingHintEn": "Advanced boundary check: show which part of the proof of the internal bisector theorem breaks.",
+              "readingHintVi": "Kiểm chứng nâng cao: chỉ ra bước nào của chứng minh phân giác trong không áp dụng được.",
+              "provenance": "Original independent exposition; aligned with author's Chapter 1 G03–G08 and standard Euclidean theorems. World Scientific Vol. 8 ch. 14/15 used at topic-index level only."
+            }
+          ]
         },
         {
           "id": "A01-C01-S3",
@@ -1446,7 +1503,64 @@ window.VTALENT_FOUNDATIONS={
           "titleVi": "Ceva, Menelaus và lập luận bằng tỉ số diện tích",
           "en": "For points D on BC, E on CA and F on AB, Ceva identifies concurrency of AD, BE, CF. When F lies beyond B on the line AB and D,E are on the other sides, Menelaus identifies collinearity. Both involve a product of ratios equal to one in the specified configurations. Their geometric meanings differ; the external point must not be overlooked. Domain check: the positive-length Ceva relation requires D,E,F on the three segments and concurrency of the corresponding cevians; the positive-length Menelaus expression used here requires D∈BC, E∈CA and F beyond B on the ray AB, with D,E,F collinear. Other configurations require directed ratios and their signs. For G07, area ratios can also be verified by choosing [ABP]=4t, [BCP]=3t, [CAP]=6t and checking both given side divisions.",
           "vi": "Với D thuộc BC, E thuộc CA và F thuộc AB, định lý Ceva xác định điều kiện để AD, BE, CF đồng quy. Nếu F nằm ngoài đoạn AB về phía B, còn D và E nằm trên hai cạnh kia, định lý Menelaus xác định điều kiện thẳng hàng. Cả hai có tích các tỉ số bằng một trong những cấu hình đã nêu, nhưng mang ý nghĩa hình học khác nhau. Điểm nằm ngoài tam giác là giả thiết quan trọng. Điều kiện miền: hệ thức Ceva theo độ dài dương dùng cho D,E,F nằm trên ba cạnh và ba đường cevian đồng quy; hệ thức Menelaus theo độ dài dương ở đây chỉ áp dụng với D∈BC, E∈CA và F ở ngoài B trên tia AB, đồng thời D,E,F thẳng hàng. Các cấu hình khác cần tỉ số đoạn có hướng cùng dấu thích hợp. Với G07, có thể kiểm tra ngược các tỉ số diện tích [ABP]=4t, [BCP]=3t, [CAP]=6t bằng hai tỉ số chia cạnh đã cho.",
-          "math": "\\[\n\\frac{BD}{DC}\\cdot\\frac{CE}{EA}\\cdot\\frac{AF}{FB}=1.\n\\]\n\\(\\text{Ceva: concurrency; Menelaus (specified external configuration): collinearity.}\\)"
+          "math": "\\[\n\\frac{BD}{DC}\\cdot\\frac{CE}{EA}\\cdot\\frac{AF}{FB}=1.\n\\]\n\\(\\text{Ceva: concurrency; Menelaus (specified external configuration): collinearity.}\\)",
+          "detailedTheory": [
+            {
+              "code": "GEO-TRI-AREA-01",
+              "titleEn": "The equal-altitude area lemma",
+              "titleVi": "Bổ đề diện tích khi cùng chiều cao",
+              "en": "Two triangles with bases on the same straight line and the same perpendicular height have areas proportional to their bases. If P lies on the segment AD from vertex A to BC and D∈BC, then [ABP]/[ACP]=BD/DC. This remains true because triangles ABP and ACP are obtained by scaling the triangles ABD and ACD by the same factor along AD.",
+              "vi": "Hai tam giác có đáy trên cùng đường thẳng và cùng chiều cao thì tỉ số diện tích bằng tỉ số đáy. Với P thuộc đoạn AD và D∈BC, [ABP]/[ACP]=BD/DC. Điều này đúng vì hai tam giác ABP và ACP có tỉ số với ABD và ACD cùng bằng hệ số vị trí P trên AD.",
+              "math": "\\[\\frac{[ABP]}{[ACP]}=\\frac{BD}{DC},\\qquad \\frac{[BCP]}{[ABP]}=\\frac{CE}{EA}.\\]",
+              "readingHintEn": "Draw P inside ABC and use the diagram to test both equal-altitude pairs.",
+              "readingHintVi": "Vẽ P trong tam giác và kiểm chứng hai cặp tam giác có cùng chiều cao.",
+              "provenance": "Original independent exposition; aligned with author's Chapter 1 G03–G08 and standard Euclidean theorems. World Scientific Vol. 8 ch. 14/15 used at topic-index level only."
+            },
+            {
+              "code": "GEO-TRI-CEVA-01",
+              "titleEn": "Ceva: why three cevians concur",
+              "titleVi": "Ceva: vì sao ba cevian đồng quy",
+              "en": "Assume D∈BC, E∈CA, F∈AB, and AD, BE, CF meet at an interior P. The three factors are [ABP]/[CAP], [BCP]/[ABP] and [CAP]/[BCP]. Their product telescopes to one. Conversely, construct P=AD∩BE; the line CP reaches AB at a unique F′ that satisfies the product. Thus if a third point F satisfies the same ratio, F=F′, proving concurrence. This establishes an if-and-only-if criterion.",
+              "vi": "Giả sử D∈BC, E∈CA, F∈AB và AD, BE, CF gặp nhau tại P bên trong. Ba thừa số Ceva lần lượt bằng [ABP]/[CAP], [BCP]/[ABP], [CAP]/[BCP]. Tích triệt tiêu bằng 1. Chiều đảo: lấy P=AD∩BE, CP cắt AB ở F′ duy nhất thỏa tích. Nếu F cũng cho đúng tỉ số thì F=F′, suy ra ba cevian đồng quy. Vì vậy Ceva là điều kiện cần và đủ.",
+              "math": "\\[\\frac{BD}{DC}\\frac{CE}{EA}\\frac{AF}{FB}=\\frac{[ABP]}{[CAP]}\\frac{[BCP]}{[ABP]}\\frac{[CAP]}{[BCP]}=1.\\]",
+              "readingHintEn": "Source G07 gives the three areas in ratio 4:3:6; reconstruct all side ratios.",
+              "readingHintVi": "Bài nguồn G07 cho tỉ số diện tích 4:3:6; hãy dựng lại ba tỉ số chia cạnh.",
+              "provenance": "Original independent exposition; aligned with author's Chapter 1 G03–G08 and standard Euclidean theorems. World Scientific Vol. 8 ch. 14/15 used at topic-index level only."
+            },
+            {
+              "code": "GEO-TRI-MEN-01",
+              "titleEn": "Menelaus: collinearity and external points",
+              "titleVi": "Menelaus: thẳng hàng và điểm ngoài",
+              "en": "For D∈BC, E∈CA and F beyond B on ray AB, the collinearity of D,E,F implies (BD/DC)(CE/EA)(AF/FB)=1 in positive lengths. The same product as Ceva has a different meaning only because one of the points lies outside the triangle. Use directed ratios for other arrangements. This does not imply concurrency of AD, BE, CF.",
+              "vi": "Cho D∈BC, E∈CA, F nằm ngoài B trên tia AB. Nếu D,E,F thẳng hàng thì (BD/DC)(CE/EA)(AF/FB)=1 với độ dài dương. Tuy biểu thức giống Ceva, ý nghĩa hình học khác hẳn vì một điểm nằm ngoài tam giác. Cấu hình khác đòi hỏi đoạn có hướng. Không suy ra ba đường AD, BE, CF đồng quy.",
+              "math": "\\[\\frac{BD}{DC}\\cdot\\frac{CE}{EA}\\cdot\\frac{AF}{FB}=1\\quad\\text{(external F beyond B).}\\]",
+              "readingHintEn": "For original source G08, the factors are 1/2, 1/3 and 6.",
+              "readingHintVi": "Bài nguồn G08 có ba thừa số 1/2, 1/3 và 6.",
+              "provenance": "Original independent exposition; aligned with author's Chapter 1 G03–G08 and standard Euclidean theorems. World Scientific Vol. 8 ch. 14/15 used at topic-index level only."
+            },
+            {
+              "code": "GEO-TRI-BARY-01",
+              "titleEn": "Area coordinates for deeper Olympiad reasoning",
+              "titleVi": "Tọa độ diện tích cho lập luận Olympic",
+              "en": "For an interior point P of ABC, let x=[BCP]/K, y=[CAP]/K, z=[ABP]/K, where K=[ABC]. Then x,y,z>0 and x+y+z=1. These are barycentric weights relative to the vertices A,B,C. Ceva becomes a product identity among the weights, and area ratios can be manipulated without assigning Cartesian coordinates.",
+              "vi": "Với P bên trong ABC, đặt x=[BCP]/K, y=[CAP]/K, z=[ABP]/K, K=[ABC]. Khi đó x,y,z>0, x+y+z=1. Đây là trọng số barycentric đối với các đỉnh A,B,C. Ta có thể phân tích Ceva và tỉ số diện tích mà không cần đặt hệ trục Descartes.",
+              "math": "\\[x+y+z=1,\\quad x,y,z>0,\\quad \\frac{BD}{DC}=\\frac zy,\\ \\frac{CE}{EA}=\\frac xz,\\ \\frac{AF}{FB}=\\frac yx.\\]",
+              "readingHintEn": "Transfer check: from 4:3:6 and K=65, reconstruct the three subareas and the Ceva product.",
+              "readingHintVi": "Bài chuyển giao: từ 4:3:6 và K=65 suy ra các diện tích thành phần và tích Ceva.",
+              "provenance": "Original independent exposition; aligned with author's Chapter 1 G03–G08 and standard Euclidean theorems. World Scientific Vol. 8 ch. 14/15 used at topic-index level only."
+            },
+            {
+              "code": "GEO-TRI-STRAT-01",
+              "titleEn": "When to choose Ceva, Menelaus, area ratios or coordinates",
+              "titleVi": "Chọn Ceva, Menelaus, diện tích hay tọa độ",
+              "en": "First inspect the task's demand: concurrence suggests Ceva, collinearity suggests Menelaus, unknown subareas suggest a common-altitude argument, and multiple constructed intersections may justify barycentric or coordinate methods. An identical numeric product does not identify the correct theorem; incidence and point order must be verified. Advanced VMO/TST circle configurations also require circle geometry and transformations outside this chapter.",
+              "vi": "Trước tiên xác định đích chứng minh: đồng quy hướng tới Ceva, thẳng hàng hướng tới Menelaus, tỉ số diện tích hướng tới bổ đề cùng chiều cao; nhiều giao điểm có thể cần tọa độ diện tích hoặc Descartes. Không dựa riêng vào tích số bằng 1 để gọi tên định lý; phải kiểm tra cấu hình và thứ tự điểm. Những cấu hình VMO/TST liên quan đường tròn còn cần kiến thức phép quay, vị tự và phương tích ngoài chương này.",
+              "math": "\\[\\text{Identify geometry}\\ \\longrightarrow\\ \\text{select tool}\\ \\longrightarrow\\ \\text{check signed ratios}.\\]",
+              "readingHintEn": "VMO 2026 Day 2 Problem 5 is indexed as a later capstone—not presented as a direct Ceva exercise.",
+              "readingHintVi": "Bài 5 VMO 2026 ngày 2 chỉ được lập chỉ mục như chủ đề đỉnh cao, không gán trực tiếp thành bài Ceva.",
+              "provenance": "Original independent exposition; aligned with author's Chapter 1 G03–G08 and standard Euclidean theorems. World Scientific Vol. 8 ch. 14/15 used at topic-index level only."
+            }
+          ]
         }
       ],
       "theorem": {
@@ -1561,7 +1675,8 @@ window.VTALENT_FOUNDATIONS={
           "By Menelaus, (BD/DC)(CE/EA)(AF/FB)=1 for the specified external configuration. Thus (1/2)(1/3)(AF/FB)=1, so AF:FB=6:1, consistent with F beyond B.",
           4
         ]
-      ]
+      ],
+      "detailedStatus": "S1 metric foundation authored; S2/S3 five extended original theory units each, detailed proof and boundary conditions; third-party Vol. 8 only topic-indexed (copyright)."
     },
     {
       "id": "A01-C02",
