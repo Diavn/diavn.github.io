@@ -1,4 +1,4 @@
-/* Original bilingual extended proof-first lessons, source-coded for review. */
+/* Source-grounded bilingual foundation books; original circle angle/cyclicity proofs. */
 window.VTALENT_FOUNDATIONS={
   "edition": "A01-C01 S2/S3 expanded 2026-11-29",
   "status": "Author-source grounded mathematics chapters with explicit theorem conditions and known independent verification limits.",
@@ -1712,7 +1712,53 @@ window.VTALENT_FOUNDATIONS={
           "titleVi": "Góc nội tiếp, tứ giác nội tiếp và Ptolemy",
           "en": "An inscribed angle equals half the measure of its intercepted arc. Opposite angles in a cyclic quadrilateral sum to 180 degrees; conversely, a convex quadrilateral with one pair of supplementary opposite angles is cyclic. Ptolemy's theorem relates the diagonals and sides of four concyclic points in cyclic order. Ptolemy’s formula depends on the cyclic order A–B–C–D; the identity must be relabelled if the vertex order changes. A convex quadrilateral is cyclic if and only if opposite interior angles are supplementary.",
           "vi": "Góc nội tiếp bằng nửa số đo cung bị chắn. Hai góc đối của tứ giác nội tiếp bù nhau; ngược lại, một tứ giác lồi có một cặp góc đối bù nhau là tứ giác nội tiếp. Định lý Ptolemy liên hệ hai đường chéo và bốn cạnh của tứ giác có các đỉnh cùng thuộc một đường tròn, theo thứ tự chu vi. Đẳng thức Ptolemy phụ thuộc thứ tự điểm A–B–C–D trên đường tròn; nếu thay thứ tự đỉnh phải đổi nhãn các đường chéo và cặp cạnh đối. Tứ giác lồi nội tiếp khi và chỉ khi hai góc đối bù nhau.",
-          "math": "\\[\n\\angle A+\\angle C=180^\\circ,\\qquad AC\\cdot BD=AB\\cdot CD+BC\\cdot DA.\n\\]"
+          "math": "\\[\n\\angle A+\\angle C=180^\\circ,\\qquad AC\\cdot BD=AB\\cdot CD+BC\\cdot DA.\n\\]",
+          "detailedTheory": [
+            {
+              "code": "GEO-CIRC-BAS-01",
+              "titleEn": "Inscribed angles and intercepted arcs",
+              "titleVi": "Góc nội tiếp và cung bị chắn",
+              "en": "An inscribed angle has its vertex on the circle and its sides are chords. Its measure is half the measure of the arc not containing the vertex. A central angle subtending the same arc has twice the inscribed angle. Clearly specify which arc is intercepted; a major arc gives a different inscribed angle. The special case of a diameter implies a 90° inscribed angle.",
+              "vi": "Góc nội tiếp có đỉnh trên đường tròn và hai cạnh là dây. Số đo góc bằng một nửa cung bị chắn không chứa đỉnh. Góc ở tâm cùng chắn cung đó gấp đôi góc nội tiếp. Phải chọn đúng cung bị chắn; cung lớn cho góc nội tiếp khác cung nhỏ. Góc nội tiếp chắn nửa đường tròn (đường kính) bằng 90°.",
+              "math": "\\[\\angle APB=\\tfrac12\\,\\widehat{AB}_{\\mathrm{intercepted}},\\qquad \\angle AOB=2\\angle APB\\quad\\text{(same intercepted arc).}\\]",
+              "readingHintEn": "Example: an intercepted minor arc of 110° gives a 55° inscribed angle. Try original G09.",
+              "readingHintVi": "Cung nhỏ bị chắn 110° thì góc nội tiếp 55°. Giải G09.",
+              "provenance": "Independent authored proof exposition aligned with source Chapter 2 G09–G16; cross-references publisher Vol.8 circle/cyclic topics at title level only."
+            },
+            {
+              "code": "GEO-CIRC-CYCLIC-01",
+              "titleEn": "Cyclic quadrilaterals and the converse",
+              "titleVi": "Tứ giác nội tiếp và điều kiện đảo",
+              "en": "If A,B,C,D occur in that cyclic order around a circle, the opposite angles ∠A and ∠C subtend complementary arcs with total 360°, so ∠A+∠C=180°. Conversely, for a convex quadrilateral, supplementary opposite interior angles imply that all four vertices lie on a circle. Convexity and the actual cyclic vertex order must be stated; arbitrary self-intersecting polygons require separate signed-angle conventions.",
+              "vi": "Nếu A,B,C,D nằm theo thứ tự vòng quanh một đường tròn, hai góc đối ∠A và ∠C chắn hai cung có tổng 360°, nên ∠A+∠C=180°. Chiều đảo: với tứ giác lồi, hai góc đối bù nhau thì bốn đỉnh cùng thuộc một đường tròn. Phải nêu tính lồi và thứ tự đỉnh; tứ giác tự cắt cần góc có hướng riêng.",
+              "math": "\\[\\angle BAD+\\angle BCD=180^\\circ,\\qquad \\angle ABC+\\angle CDA=180^\\circ.\\]",
+              "readingHintEn": "Work G10 and test the converse with a quadrilateral whose opposite angles add to 170°, not 180°.",
+              "readingHintVi": "Giải G10 và thử phản ví dụ có hai góc đối cộng thành 170°.",
+              "provenance": "Independent authored proof exposition aligned with source Chapter 2 G09–G16; cross-references publisher Vol.8 circle/cyclic topics at title level only."
+            },
+            {
+              "code": "GEO-CIRC-PTOLEMY-01",
+              "titleEn": "Ptolemy's theorem and necessary vertex order",
+              "titleVi": "Định lý Ptolemy và thứ tự các đỉnh",
+              "en": "For a convex cyclic quadrilateral ABCD listed around its circle, Ptolemy relates products of the two diagonals to two pairs of opposite sides. To prove it, construct a point K on diagonal AC with ∠ABK=∠DBC; first use similarity ABK∼DBC to obtain AB·CD=BD·AK, then similarity BCK∼BAD to obtain BC·DA=BD·CK. Adding yields the theorem. For an arbitrary convex noncyclic quadrilateral only the inequality AC·BD≤AB·CD+BC·DA holds, and equality characterises cyclicity.",
+              "vi": "Cho tứ giác lồi nội tiếp ABCD được liệt kê theo đúng thứ tự vòng quanh. Ptolemy liên hệ tích hai đường chéo với tổng tích hai cặp cạnh đối. Để chứng minh, dựng K trên AC sao cho ∠ABK=∠DBC; dùng đồng dạng ABK∼DBC để suy ra AB·CD=BD·AK, rồi dùng đồng dạng BCK∼BAD để có BC·DA=BD·CK. Cộng hai đẳng thức thu được hệ thức. Tứ giác lồi bất kỳ chỉ thỏa bất đẳng thức AC·BD≤AB·CD+BC·DA; dấu bằng tương đương nội tiếp.",
+              "math": "\\[AC\\cdot BD=AB\\cdot CD+BC\\cdot DA\\quad\\text{for cyclic }A,B,C,D.\\]",
+              "readingHintEn": "Check a 3×4 rectangle: diagonals 5, so 5·5=3·3+4·4. Test a distorted quadrilateral as a counterexample to equality.",
+              "readingHintVi": "Thử hình chữ nhật 3×4: hai đường chéo 5, nên 5·5=3·3+4·4. Sau đó dựng một tứ giác không nội tiếp để thấy đẳng thức không còn đúng.",
+              "provenance": "Independent authored proof exposition aligned with source Chapter 2 G09–G16; cross-references publisher Vol.8 circle/cyclic topics at title level only."
+            },
+            {
+              "code": "GEO-CIRC-STRAT-01",
+              "titleEn": "Choosing angle, cyclicity and metric tools",
+              "titleVi": "Lựa chọn giữa góc, nội tiếp và hệ thức độ dài",
+              "en": "A statement asking for an angle frequently suggests identifying its intercepted arc. To prove four points cyclic, search for supplementary opposite angles or equal subtended angles. When known side lengths and diagonals occur, Ptolemy becomes useful only after cyclicity is justified. If point power or tangent/secant segments appear, study Sections 2.2–2.3 instead. Every drawn arc and point order must be checked rather than inferred by scale.",
+              "vi": "Yêu cầu tính góc thường dẫn đến xác định cung bị chắn. Muốn chứng minh bốn điểm nội tiếp, hãy tìm hai góc đối bù hoặc hai góc cùng chắn một cung. Khi biết độ dài các cạnh, đường chéo, Ptolemy hữu ích nhưng phải chứng minh nội tiếp trước. Nếu có phương tích, tiếp tuyến, cát tuyến thì học mục 2.2–2.3. Phải kiểm tra cung và thứ tự điểm thay vì dựa vào hình vẽ theo tỉ lệ.",
+              "math": "\\[\\text{Identify arcs}\\longrightarrow\\text{prove cyclicity}\\longrightarrow\\text{apply Ptolemy, if relevant.}\\]",
+              "readingHintEn": "After the four foundational steps, apply them to a square and an isosceles trapezoid, then solve source G09/G10.",
+              "readingHintVi": "Sau bốn bước nền tảng, giải hình vuông và hình thang cân nội tiếp, rồi làm G09/G10.",
+              "provenance": "Independent authored proof exposition aligned with source Chapter 2 G09–G16; cross-references publisher Vol.8 circle/cyclic topics at title level only."
+            }
+          ]
         },
         {
           "id": "A01-C02-S2",
@@ -1849,7 +1895,8 @@ window.VTALENT_FOUNDATIONS={
           "The sector area is (120/360)π·12²=48π. The triangle formed by the radii has area (1/2)·12²·sin120°=36√3. Their difference is 48π−36√3.",
           4
         ]
-      ]
+      ],
+      "detailedStatus": "Circle section S1 has 4 independently authored theory units, full theorem conditions, example links and a 20-item formative assessment planned; S2/S3 long-form adaptation still pending."
     },
     {
       "id": "A01-C03",
