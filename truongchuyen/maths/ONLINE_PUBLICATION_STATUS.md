@@ -8,21 +8,21 @@
 - Level tags are editorial recommendations, not calibrated student ability estimates.
 
 ## Published online reading
-| Code | Scope and editorial status | Online HTML | Reproducible XeLaTeX/PDF |
+| Code | Scope and editorial status | Online HTML | Public PDF |
 |---|---|---|---|
-| INV-CH | Original Invariants, Parity and Colouring chapter, 24 exercises | `invariants.html` | `books/VTalent_Maths_Invariants_Chapter.tex`, `.pdf` |
-| G01 | New bilingual Story Logic adaptation, 3 lessons, 4 examples, 12 graded items, full solutions | `foundations-reader.html?id=G01` | `books/VTalent_Maths_Online_G01.tex`, `.pdf` |
-| G02 | New bilingual True/False adaptation, 4 lessons, 4 examples, 12 graded items, full solutions | `foundations-reader.html?id=G02` | `books/VTalent_Maths_Online_G02.tex`, `.pdf` |
-| G03 | New bilingual Dirichlet adaptation, 3 lessons, 4 examples, 12 graded items, full solutions | `foundations-reader.html?id=G03` | `books/VTalent_Maths_Online_G03.tex`, `.pdf` |
-| G04 | New bilingual Graph Theory adaptation, 4 lessons, 4 examples, 12 graded items, full solutions, diagram | `foundations-reader.html?id=G04` | `books/VTalent_Maths_Online_G04.tex`, `.pdf` |
-| G05 | New bilingual Water-jug & State Transitions adaptation, 5 lessons, 4 examples, 12 graded items, full solutions | `foundations-reader.html?id=G05` | `books/VTalent_Maths_Online_G05.tex`, `.pdf` |
-| G06 | New bilingual Weighing & Decision Trees adaptation, 5 lessons, 4 examples, 12 graded items, full solutions | `foundations-reader.html?id=G06` | `books/VTalent_Maths_Online_G06.tex`, `.pdf` |
+| INV-CH | Original Invariants, Parity and Colouring chapter, 24 exercises | `invariants.html` | `books/VTalent_Maths_Invariants_Chapter.pdf` |
+| G01 | New bilingual Story Logic adaptation, 3 lessons, 4 examples, 12 graded items, full solutions | `foundations-reader.html?id=G01` | `books/VTalent_Maths_Online_G01.pdf` |
+| G02 | New bilingual True/False adaptation, 4 lessons, 4 examples, 12 graded items, full solutions | `foundations-reader.html?id=G02` | `books/VTalent_Maths_Online_G02.pdf` |
+| G03 | New bilingual Dirichlet adaptation, 3 lessons, 4 examples, 12 graded items, full solutions | `foundations-reader.html?id=G03` | `books/VTalent_Maths_Online_G03.pdf` |
+| G04 | New bilingual Graph Theory adaptation, 4 lessons, 4 examples, 12 graded items, full solutions, diagram | `foundations-reader.html?id=G04` | `books/VTalent_Maths_Online_G04.pdf` |
+| G05 | New bilingual Water-jug & State Transitions adaptation, 5 lessons, 4 examples, 12 graded items, full solutions | `foundations-reader.html?id=G05` | `books/VTalent_Maths_Online_G05.pdf` |
+| G06 | New bilingual Weighing & Decision Trees adaptation, 5 lessons, 4 examples, 12 graded items, full solutions | `foundations-reader.html?id=G06` | `books/VTalent_Maths_Online_G06.pdf` |
 
 All new G01–G04 exercises, teaching explanations and examples are independently authored adaptations informed by the conceptual structure of the existing six-module manuscript. They are **not identical reproductions** of the source Gorbachev problems. The source volume is N. V. Gorbachev's *Tuyển tập các bài toán Olympic*, Vietnamese translation by Nguyễn Hữu Điển. Rights review would be necessary before distributing verbatim source text.
 
 ## Compiled PDF reference
 - `books/VTalent_Maths_Four_Level_Syllabus.pdf` — four-level syllabus; the 16 books and 64 planned chapter headings are **planned**, not completed publications.
-- `.github/workflows/maths-books.yml` serializes XeLaTeX jobs and rebuilds the latest main branch when necessary. The G01–G06 compiled PDFs were checked as repository files on 2026-11-29.
+- `.github/workflows/maths-books.yml` serializes XeLaTeX jobs and rebuilds the latest main branch when necessary. The G01–G06 compiled PDFs were checked as repository files on 2026-11-29. The learner-facing website links to PDF and online readings only; no LaTeX source-download buttons are displayed.
 - Static files are verified in repository; final pages deployment is separately checked.
 
 ## Quality boundary
@@ -36,3 +36,6 @@ The V-TALENT Mathematics landing page now has two explanatory diagrams matching 
 
 ## Next editorial priorities
 Independent mathematical checking and student difficulty calibration remain necessary. For publication, add fully reviewed sections to G05 and G06 before treating their online 12-question adaptations as equivalent to earlier complete 24-question manuscripts. Continue converting the 97 remaining reading maps only when the full learning text and solutions exist.
+
+## Reading colours and public link policy (2026-11-29)
+Theory: cool blue-grey #EAF0F3; problems: warm parchment #F7F0DF; complete solutions: sage #E7F0E9; reading paper #F5F4EF, text #21383F. Labels and coloured left rules reinforce distinction. PDF and interactive HTML are learner-facing. Public LaTeX download links have been removed from the Mathematics pages. **The existing .tex files remain in the public GitHub repository as build sources and are not confidential.** Changing that requires a private source repository with a protected build pipeline.
