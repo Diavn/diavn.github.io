@@ -1,4 +1,4 @@
-/* Math chapter index; source-verified items are NOT all online. */
+/* Chapter catalogue: full HTML status only where authentic content and solutions exist. */
 window.VTALENT_CHAPTERS={
   "updated": "2026-11-29",
   "amcPages": 475,
@@ -446,39 +446,37 @@ window.VTALENT_CHAPTERS={
       "pageEnd": 11,
       "volumeStart": 1,
       "volumeEnd": 29,
-      "status": "source-verified",
+      "status": "adapted-online",
       "parts": [
-        "Inscribed angles, cyclic quadrilaterals and arcs",
-        "Power of a point",
-        "Tangency, chords and circular segments",
-        "Graded practice and transfer",
-        "Complete solutions (volume appendix)"
+        "Inscribed angles and cyclic quadrilaterals",
+        "Ptolemy's theorem and proof",
+        "Power of a point, secants and tangents",
+        "Chord and sector geometry",
+        "Eight exercises and complete source solutions"
       ],
       "solutionsFrom": 23,
       "solutionsTo": 29,
       "pageReference": "rechecked against compiled PDF headings",
       "partLevels": [
         [
-          3,
-          4
+          3
         ],
         [
-          3,
-          4
+          3
         ],
         [
-          3,
-          4
+          3
         ],
         [
-          3,
           4
         ],
         [
           3,
           4
         ]
-      ]
+      ],
+      "onlineUrl": "./foundations-reader.html?id=A01-C02",
+      "editorialNote": "Source-grounded bilingual author-manuscript conversion: 3 lessons, 3 worked examples, original G09–G16 practice, 8 complete solutions and a new secant/tangent SVG. Browser Print to PDF; no hosted chapter-specific PDF yet."
     },
     {
       "id": "A01-C03",
