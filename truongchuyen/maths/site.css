@@ -232,3 +232,45 @@
 .maths-site .m-map-services{grid-template-columns:repeat(4,minmax(0,1fr))}
 .maths-site .m-map-connector{height:23px}
 }
+
+
+/* Reading semantics v1.3 · calm paper scheme, distinct by tone + words + border.
+   Theory = cool muted blue; problems = muted warm parchment; solutions = sage.
+   Never rely on colour alone; all online chapters show role text labels. */
+.maths-site{
+ --study-page:#F5F4EF;--study-ink:#21383F;
+ --study-theory:#EAF0F3;--study-theory-edge:#567C8B;
+ --study-question:#F7F0DF;--study-question-edge:#9B7846;
+ --study-solution:#E7F0E9;--study-solution-edge:#567A62;
+}
+.maths-site .layout{background:var(--study-page);border-radius:4px;padding-top:22px;padding-bottom:28px}
+.maths-site .layout main{color:var(--study-ink);line-height:1.82}
+.maths-site .layout main p,.maths-site .layout main li{line-height:1.82}
+.maths-site .layout #theory .box,.maths-site .layout #theorem .box,.maths-site .layout .box.theorem,
+.maths-site #foundation .box,.maths-site #parity .box,.maths-site #graphs .box,.maths-site #monovariant .box{
+ background:var(--study-theory);border:1px solid #CADAE0;border-left:4px solid var(--study-theory-edge);
+ border-radius:5px;padding:clamp(16px,2.5vw,23px);color:var(--study-ink);margin:16px 0;
+}
+.maths-site .layout #practice .exercise,.maths-site .layout .problem{
+ background:var(--study-question);border:1px solid #E7D9BC;border-left:4px solid var(--study-question-edge);
+ border-radius:5px;padding:clamp(15px,2.5vw,22px);margin:13px 0;color:var(--study-ink);
+}
+.maths-site .layout #solutions .solution,.maths-site .layout .worked .proof,.maths-site .layout .example .proof,
+.maths-site .layout details[open]{
+ background:var(--study-solution);border:1px solid #C8DDCE;border-left:4px solid var(--study-solution-edge);
+ border-radius:5px;padding:clamp(14px,2.3vw,21px);color:var(--study-ink);
+}
+.maths-site .layout .example{background:#FBFBF7;border:1px solid #DFE4DC;border-left:3px solid #7E9894;border-radius:5px;padding:20px 22px;margin:17px 0}
+.maths-site .layout .proof{background:var(--study-solution);border-left:3px solid var(--study-solution-edge);color:var(--study-ink)}
+.maths-site .layout .solution p,.maths-site .layout .exercise p{color:var(--study-ink)}
+.maths-site .study-key{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:16px 0 24px}
+.maths-site .study-key span{font-size:12px;font-weight:700;letter-spacing:.01em;padding:7px 11px;border-radius:4px;border-left:4px solid}
+.maths-site .study-key .study-theory{background:var(--study-theory);border-color:var(--study-theory-edge)}
+.maths-site .study-key .study-question{background:var(--study-question);border-color:var(--study-question-edge)}
+.maths-site .study-key .study-solution{background:var(--study-solution);border-color:var(--study-solution-edge)}
+.maths-site .study-label{display:block;font-size:11px;font-weight:750;letter-spacing:.08em;text-transform:uppercase;margin-bottom:11px;color:#34565B}
+.maths-site #practice .study-label{color:#75582B}
+.maths-site #solutions .study-label{color:#3D6548}
+.maths-site .layout mjx-container[display="true"]{max-width:100%;overflow-x:auto;overflow-y:hidden;padding:5px 0}
+@media(max-width:780px){.maths-site .layout{padding:12px 14px}.maths-site .layout .example{padding:15px}}
+@media print{.maths-site .layout{background:#fff!important}.maths-site .layout #theory .box,.maths-site .layout #theorem .box,.maths-site .layout #practice .exercise,.maths-site .layout #solutions .solution{background:#fff!important;border-color:#aaa!important}.maths-site .study-key{display:none}}
