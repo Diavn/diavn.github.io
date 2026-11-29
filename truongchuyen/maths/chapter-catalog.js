@@ -1,4 +1,4 @@
-/* Original source-derived topic maps, distinct from complete bilingual teaching adaptations. */
+/* Math chapter index; source-verified items are NOT all online. */
 window.VTALENT_CHAPTERS={
   "updated": "2026-11-29",
   "amcPages": 475,
@@ -397,28 +397,25 @@ window.VTALENT_CHAPTERS={
       "pageEnd": 8,
       "volumeStart": 1,
       "volumeEnd": 29,
-      "status": "source-verified",
+      "status": "adapted-online",
       "parts": [
-        "Metric relations beyond the Pythagorean theorem",
-        "Angle bisectors and cevian lengths",
-        "Concurrency and collinearity",
-        "Graded practice and transfer",
-        "Complete solutions (volume appendix)"
+        "Metric relations and triangle centres",
+        "Angle bisectors and Stewart's theorem",
+        "Ceva and Menelaus",
+        "Worked examples and eight graded exercises",
+        "Complete original-manuscript solutions"
       ],
       "solutionsFrom": 23,
       "solutionsTo": 29,
       "pageReference": "rechecked against compiled PDF headings",
       "partLevels": [
         [
-          3,
-          4
+          3
         ],
         [
-          3,
-          4
+          3
         ],
         [
-          3,
           4
         ],
         [
@@ -429,7 +426,9 @@ window.VTALENT_CHAPTERS={
           3,
           4
         ]
-      ]
+      ],
+      "onlineUrl": "./foundations-reader.html?id=A01-C01",
+      "editorialNote": "Source-grounded bilingual online edition from AMC 12 Preparation Volume I Chapter 1: 3 lessons, 3 worked examples, 8 original exercises with complete end solutions and vector geometry figure. PDF for this specific online edition not yet hosted; print to PDF from browser."
     },
     {
       "id": "A01-C02",
