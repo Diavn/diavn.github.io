@@ -179,7 +179,7 @@ assert len(results)==20
 for i,(q,expected) in enumerate(zip(part["questions"],results)):
     assert len(q["options"])==len(q["optionsEn"])==4
     assert len(set(q["options"]))==len(set(q["optionsEn"]))==4
-    assert q["optionsEn"][q["answer"]]==expected,(i+1,q["en"],q["optionsEn"][0],expected)
+    assert q["optionsEn"][q["answer"]].replace("−","-")==expected.replace("−","-"),(i+1,q["en"],q["optionsEn"][0],expected)
     assert q["explanationVi"] and q["explanationEn"]
 assert part["writtenTaskEn"] and part["writtenTaskVi"]
 assert len(part["rubric"])==3 and sum(t["max"] for t in part["rubric"])==10
