@@ -1,8 +1,8 @@
-/* External competition directory: metadata and links only, no copied exam question texts. */
+/* Verified international mathematics contest year index, no copied contest content. */
 window.VTALENT_COMPETITIONS={
   "dateChecked": "2026-11-29",
   "aggregator": "https://olimpicos.net/math/",
-  "rights": "Metadata, summaries and external links only. External permission to host does not grant V-TALENT reuse of question text, images, PDFs, answer keys or transcriptions.",
+  "rights": "Only metadata and externally verified source links; do not reproduce contest problem statements, figures, solutions or source PDFs without an express licence.",
   "entries": [
     {
       "code": "AMC12",
@@ -205,5 +205,143 @@ window.VTALENT_COMPETITIONS={
       "vi": "Dành cho sinh viên đại học; chỉ dùng làm nội dung mở rộng Level 4, không coi là yêu cầu chuẩn AMC 12.",
       "en": "University-level contest: enrichment only, not a normal AMC 12 curriculum requirement."
     }
-  ]
+  ],
+  "yearResources": [
+    {
+      "id": "AMC12-2026A",
+      "competition": "AMC12",
+      "year": 2026,
+      "paper": "12A",
+      "source": "https://live.poshenloh.com/past-contests/amc12/2026A",
+      "provenance": "MAA-permitted external archive (LIVE), not the MAA organizer site",
+      "release": "Online problems/answer key/solutions",
+      "topic": [
+        "AMC12",
+        "Geometry",
+        "Algebra"
+      ],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "AMC12-2026B",
+      "competition": "AMC12",
+      "year": 2026,
+      "paper": "12B",
+      "source": "https://live.poshenloh.com/past-contests/amc12/2026B/solutions",
+      "provenance": "MAA-permitted external archive (LIVE), not the MAA organizer site",
+      "release": "Published professional solutions and linked contest",
+      "topic": [
+        "AMC12",
+        "Problem solving"
+      ],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "AMC12-2025B-P12",
+      "competition": "AMC12",
+      "year": 2025,
+      "paper": "12B Problem 12",
+      "source": "https://live.poshenloh.com/past-contests/amc12/2025B/problem/12",
+      "provenance": "MAA-permitted external archive (LIVE)",
+      "release": "Windshield-wiper swept-area geometry; link-only reference",
+      "topic": [
+        "Geometry",
+        "Motion",
+        "Area",
+        "STEM"
+      ],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "IMO-2026",
+      "competition": "IMO",
+      "year": 2026,
+      "paper": "Day 1 & Day 2 · six problems",
+      "source": "https://www.imo-official.org/problems/2026/",
+      "provenance": "Official IMO problem database",
+      "release": "Six problem descriptions available; P2 involves triangle geometry",
+      "topic": [
+        "Geometry",
+        "Number theory",
+        "Combinatorics",
+        "Algebra"
+      ],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "IMO-2025",
+      "competition": "IMO",
+      "year": 2025,
+      "paper": "Day 1 & Day 2 · six problems",
+      "source": "https://www.imo-official.org/problems/2025/",
+      "provenance": "Official IMO problem database",
+      "release": "Six problems with language selector",
+      "topic": [
+        "Geometry",
+        "Problem solving"
+      ],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "EGMO-2026",
+      "competition": "EGMO",
+      "year": 2026,
+      "paper": "Two competition days · six problems",
+      "source": "https://www.egmo.org/egmos/egmo15/",
+      "provenance": "Official EGMO edition page",
+      "release": "2026 Bordeaux; two papers; six problems",
+      "topic": [
+        "Geometry",
+        "Algebra",
+        "Number theory",
+        "Combinatorics"
+      ],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "EGMO-2025",
+      "competition": "EGMO",
+      "year": 2025,
+      "paper": "Official edition archive",
+      "source": "https://www.egmo.org/egmos/",
+      "provenance": "Official EGMO edition list; select 2025",
+      "release": "Edition listing (navigate to 2025)",
+      "topic": [
+        "Geometry",
+        "Problem solving"
+      ],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "APMO-2026",
+      "competition": "APMO",
+      "year": 2026,
+      "paper": "Five problems · official year selector",
+      "source": "https://www.apmo-official.org/problems",
+      "provenance": "Official APMO problem/solution selector; select 2026",
+      "release": "2026 link present for problem paper and solutions",
+      "topic": [
+        "Geometry",
+        "Number theory",
+        "Algebra",
+        "Combinatorics"
+      ],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "APMO-2025",
+      "competition": "APMO",
+      "year": 2025,
+      "paper": "Five problems · official year selector",
+      "source": "https://www.apmo-official.org/problems",
+      "provenance": "Official APMO problem/solution selector; select 2025",
+      "release": "2025 links present for paper and solutions",
+      "topic": [
+        "Geometry",
+        "Problem solving"
+      ],
+      "checked": "2026-11-29"
+    }
+  ],
+  "version": "2026-11-29 year/source register"
 };
