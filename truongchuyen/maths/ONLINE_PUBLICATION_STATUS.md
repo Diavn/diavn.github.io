@@ -3,9 +3,9 @@
 
 ## Inventory and publication status
 - **104** catalogue entries are indexed. This does not mean all are fully published.
-- **10** chapters contain substantive complete online reading and paired student PDF editions: G01–G06, INV-CH, A01-C01, A01-C02 and A01-C03.
-- **94** remaining entries are chapter-level reading maps and cannot yet be described as full online textbooks.
-- Each completed chapter has **two separately rendered downloadable PDFs**: `_VIE.pdf` in Vietnamese and `_EN.pdf` in English. Total: **20 PDFs**.
+- **11** chapters contain substantive complete online reading and paired student PDF editions: G01–G06, INV-CH, A01-C01, A01-C02, A01-C03 and A01-C04.
+- **93** remaining entries are chapter-level reading maps and cannot yet be described as full online textbooks.
+- Each completed chapter has **two separately rendered downloadable PDFs**: `_VIE.pdf` in Vietnamese and `_EN.pdf` in English. Total: **22 PDFs**.
 - Neither the student-facing HTML pages nor the library expose Print / Save as PDF or download links for `.tex` files.
 - The original 104-PDF author manuscript archive is not individually published in the online repository.
 
@@ -22,6 +22,8 @@
 | A01-C01 | Advanced Triangle Geometry · original textbook items G01–G08 and complete solutions | `foundations-reader.html?id=A01-C01` | `books/VTalent_Maths_Online_A01-C01_VIE.pdf` | `books/VTalent_Maths_Online_A01-C01_EN.pdf` |
 | A01-C02 | Circle Geometry & Power of a Point · original textbook items G09–G16 and complete solutions | `foundations-reader.html?id=A01-C02` | `books/VTalent_Maths_Online_A01-C02_VIE.pdf` | `books/VTalent_Maths_Online_A01-C02_EN.pdf` |
 | A01-C03 | Similarity, Area, and Transformations · original textbook items G17–G24 and complete solutions | `foundations-reader.html?id=A01-C03` | `books/VTalent_Maths_Online_A01-C03_VIE.pdf` | `books/VTalent_Maths_Online_A01-C03_EN.pdf` |
+
+| A01-C04 | Analytic Geometry, Vectors, and Loci · original textbook items G25–G32, Examples 10–12, reflection theorem, eight complete bilingual solutions | `foundations-reader.html?id=A01-C04` | `books/VTalent_Maths_Online_A01-C04_VIE.pdf` | `books/VTalent_Maths_Online_A01-C04_EN.pdf` |
 
 ## Academic source provenance and editorial review
 - A01-C01 is extracted and reauthored bilingually from the author's *AMC 12 Preparation*, Volume I, Chapter 1, with original problems G01–G08 and Appendix A solutions.
@@ -40,7 +42,7 @@
 - **Security boundary:** older `.tex` build-source files may still be directly accessible in the public GitHub repository even without website download links. Truly private LaTeX requires a private source repository and a separate public-output pipeline.
 
 ## Editorial priorities
-1. Complete independent mathematical proof checks for A01-C01 through A01-C03 and review diagrams at high magnification.
+1. Complete independent mathematical proof checks for A01-C01 through A01-C04 and review diagrams at high magnification.
 2. Convert A01-C04 *Analytic Geometry, Vectors, and Loci* using the same source-page, problem-code and complete-solution audit.
 3. Audit learner-level tags and rubric alignment before treating question levels as empirically calibrated.
 4. Retain separate VIE/EN PDFs for all future published chapters; do not advertise PDFs for reading-map entries that lack full text.
