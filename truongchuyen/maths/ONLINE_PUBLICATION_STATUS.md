@@ -1,30 +1,33 @@
-# V-TALENT Mathematics — Publication and Validation Register
+# V-TALENT Mathematics — Chapter Publication Register
 *Updated: 2026-11-29 · Author: Dr. Dang Minh Tuan · VNU University of Education*
 
-## Corpus and chapter mapping
-- 104 manuscript chapter PDF extracts were inspected in the conversation workspace. All 104 files were readable; their page counts total 979 **including repeated solution appendix material**.
-- This ZIP of PDF extracts belongs to the conversation workspace; the ZIP is **not yet a static asset within this GitHub repository**.
-- The chapter register at `chapter-catalog.js` retains source-manuscript page references and editorial level guidance. Do not present those levels as psychometrically calibrated.
-- The 18-volume AMC 12 collection and Gorbachev-inspired modules are separate from MAA official past papers and from the original Gorbachev edition.
+## Inventory
+- 104 unique **chapter entries** in `chapter-catalog.js`, sourced from indexed PDF extracts.
+- The full archive of 104 source manuscript PDF extracts is **not yet hosted individually** in this repository.
+- 5 entries currently have substantial online teaching texts; 99 entries remain reading maps only.
+- Level tags are editorial recommendations, not calibrated student ability estimates.
 
-## Full or adapted online reading
-| Chapter code | Online source | Status | Reading Level |
+## Published online reading
+| Code | Scope and editorial status | Online HTML | Reproducible XeLaTeX/PDF |
 |---|---|---|---|
-| INV-CH | `invariants.html` | Full original online teaching chapter; 24 exercises | L2–L4 |
-| G01 | `foundations-reader.html?id=G01` | Original bilingual **teaching adaptation** (not verbatim Gorbachev PDF); 12 exercises, end-of-chapter solutions | L1–L2 |
-| G03 | `foundations-reader.html?id=G03` | Original bilingual **teaching adaptation** (not verbatim Gorbachev PDF); 12 exercises, end-of-chapter solutions | L1–L3 |
+| INV-CH | Original Invariants, Parity and Colouring chapter, 24 exercises | `invariants.html` | `books/VTalent_Maths_Invariants_Chapter.tex`, `.pdf` |
+| G01 | New bilingual Story Logic adaptation, 3 lessons, 4 examples, 12 graded items, full solutions | `foundations-reader.html?id=G01` | `books/VTalent_Maths_Online_G01.tex`, `.pdf` |
+| G02 | New bilingual True/False adaptation, 4 lessons, 4 examples, 12 graded items, full solutions | `foundations-reader.html?id=G02` | `books/VTalent_Maths_Online_G02.tex`, `.pdf` |
+| G03 | New bilingual Dirichlet adaptation, 3 lessons, 4 examples, 12 graded items, full solutions | `foundations-reader.html?id=G03` | `books/VTalent_Maths_Online_G03.tex`, `.pdf` |
+| G04 | New bilingual Graph Theory adaptation, 4 lessons, 4 examples, 12 graded items, full solutions, diagram | `foundations-reader.html?id=G04` | `books/VTalent_Maths_Online_G04.tex`, `.pdf` |
 
-The remaining **101 entries** are reading maps. They must not be labelled fully published HTML chapters or downloadable website PDFs until the assets actually exist.
+All new G01–G04 exercises, teaching explanations and examples are independently authored adaptations informed by the conceptual structure of the existing six-module manuscript. They are **not identical reproductions** of the source Gorbachev problems. The source volume is N. V. Gorbachev's *Tuyển tập các bài toán Olympic*, Vietnamese translation by Nguyễn Hữu Điển. Rights review would be necessary before distributing verbatim source text.
 
-## XeLaTeX publication
-The sources under `books/*.tex` are built with XeLaTeX by the workflow `.github/workflows/maths-books.yml`. Static PDF links should only be exposed after checking the named file in the repository.
-A failed prior workflow run was caused by parallel binary PDF commits; the latest workflow serializes builds and re-fetches the current main branch before publishing.
+## Compiled PDF reference
+- `books/VTalent_Maths_Four_Level_Syllabus.pdf` — four-level syllabus; the 16 books and 64 planned chapter headings are **planned**, not completed publications.
+- `.github/workflows/maths-books.yml` serializes XeLaTeX jobs and rebuilds the latest main branch when necessary. G02 and G04 compilation jobs returned successful results on 2026-11-29.
+- Static files are verified in repository; final pages deployment is separately checked.
 
-## Quality and safeguards
-- The new G01/G03 learning data contains 3 foundational subsections, 4 worked examples and 12 original practice items with full solutions per chapter. Each entry is linked to a learner level.
-- The local HTML/JS syntax and the mapping of 24 practice items to 24 solutions were checked, but no independent mathematical peer review or student calibration has yet been completed.
-- Use `classes/index.html` for questions; the form has consent, a parent/guardian recommendation for minors, and a data-handling notice.
-- Retain attribution to N. V. Gorbachev and translator Nguyễn Hữu Điển for the thematic reference; do not publish verbatim source problem statements without rights review.
+## Quality boundary
+- Each G02/G04 practice item has a distinct ID and paired bilingual solution, without any duplicate ID.
+- Logic examples have been checked with exhaustive two-type assignments; basic graph counts and parity arguments were inspected.
+- Web scripts passed syntax checks; this is an internal validation, **not independent mathematical peer review**.
+- These exercises and Level recommendations have **not** been psychometrically calibrated.
 
-## Next editorial batch
-Level 1: adapt the visual foundations of G02 (True/False) and the elementary parts of Graph Theory G04. Each added online chapter must be an actual learning text with a graded practice set and complete solutions, not merely a heading from a PDF.
+## Next editorial modules
+G05 — Pouring Liquids and State Transitions; G06 — Weighing Puzzles and Decision Trees, each with explicit Level 2–4 boundary conditions and end-of-chapter complete solutions.
