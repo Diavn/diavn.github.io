@@ -1,4 +1,4 @@
-/* Indexed chapters; complete online status is limited to verified authored text with solutions. */
+/* Chapter catalogue: distinguish complete online editions from reading maps. */
 window.VTALENT_CHAPTERS={
   "updated": "2026-11-29",
   "amcPages": 475,
@@ -667,14 +667,14 @@ window.VTALENT_CHAPTERS={
       "pageEnd": 22,
       "volumeStart": 1,
       "volumeEnd": 29,
-      "status": "source-verified",
+      "status": "adapted-online",
       "parts": [
-        "Surveying and triangulation",
-        "Robotics and rigid-body motion",
-        "Optics, cameras and field of view",
-        "Structural geometry and material length",
-        "Graded practice and transfer",
-        "Complete solutions (volume appendix)"
+        "6.1 Surveying and triangulation + 20-item test",
+        "6.2 Robotics and rigid-body motion + 20-item test",
+        "6.3 Optics and camera field-of-view + 20-item test",
+        "6.4 Structural geometry + 20-item test",
+        "6.5 Modelling judgment and uncertainty + 20-item test",
+        "Original source tasks S01–S04 and end-of-chapter full solutions"
       ],
       "solutionsFrom": 23,
       "solutionsTo": 29,
@@ -697,14 +697,17 @@ window.VTALENT_CHAPTERS={
           4
         ],
         [
-          3,
           4
         ],
         [
           3,
           4
         ]
-      ]
+      ],
+      "onlineUrl": "./foundations-reader.html?id=A01-C06",
+      "pdfUrlVie": "./books/VTalent_Maths_Online_A01-C06_VIE.pdf",
+      "pdfUrlEn": "./books/VTalent_Maths_Online_A01-C06_EN.pdf",
+      "editorialNote": "Source verified in original Advanced Geometry I Chapter 6 (manuscript pp. 15–17) and Appendix A.6 (pp. 21–22). Five STEM modelling sections; four source-created S01–S04 problems and complete solutions; five newly authored guided examples, five separate twenty-item bilingual formative assessments and written transfer rubrics. Original paper 2025 AMC12B Q12 is linked externally only. Independent mathematical peer review and IRT calibration pending."
     },
     {
       "id": "A02-C01",
