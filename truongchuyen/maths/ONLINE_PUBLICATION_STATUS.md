@@ -4,7 +4,7 @@
 ## Inventory
 - 104 unique **chapter entries** in `chapter-catalog.js`, sourced from indexed PDF extracts.
 - The full archive of 104 source manuscript PDF extracts is **not yet hosted individually** in this repository.
-- 7 entries currently have substantive online teaching texts; 97 entries remain reading maps only.
+- 8 entries currently have substantive online teaching texts; 96 entries remain reading maps only.
 - Level tags are editorial recommendations, not calibrated student ability estimates.
 
 ## Published online reading
@@ -19,6 +19,8 @@
 | G06 | New bilingual Weighing & Decision Trees adaptation, 5 lessons, 4 examples, 12 graded items, full solutions | `foundations-reader.html?id=G06` | `books/VTalent_Maths_Online_G06.pdf` |
 
 All new G01–G04 exercises, teaching explanations and examples are independently authored adaptations informed by the conceptual structure of the existing six-module manuscript. They are **not identical reproductions** of the source Gorbachev problems. The source volume is N. V. Gorbachev's *Tuyển tập các bài toán Olympic*, Vietnamese translation by Nguyễn Hữu Điển. Rights review would be necessary before distributing verbatim source text.
+
+| A01-C01 | **Source-grounded AMC 12 Preparation (Volume I, Chapter 1)** Advanced Triangle Geometry; 3 lessons, 3 worked examples, 8 original manuscript problems, all eight complete end solutions and an SVG geometry figure | `foundations-reader.html?id=A01-C01` | Browser Print / Save PDF; no hosted chapter-specific PDF yet |
 
 ## Compiled PDF reference
 - `books/VTalent_Maths_Four_Level_Syllabus.pdf` — four-level syllabus; the 16 books and 64 planned chapter headings are **planned**, not completed publications.
@@ -39,3 +41,9 @@ Independent mathematical checking and student difficulty calibration remain nece
 
 ## Reading colours and public link policy (2026-11-29)
 Theory: cool blue-grey #EAF0F3; problems: warm parchment #F7F0DF; complete solutions: sage #E7F0E9; reading paper #F5F4EF, text #21383F. Labels and coloured left rules reinforce distinction. PDF and interactive HTML are learner-facing. Public LaTeX download links have been removed from the Mathematics pages. **The existing .tex files remain in the public GitHub repository as build sources and are not confidential.** Changing that requires a private source repository with a protected build pipeline.
+
+## Reading controls / visual QA (2026-11-29)
+- Mathematics online readers now support Focus Reading (side navigation hidden), A/A+/A++ text sizing, Soft/Warm paper backgrounds and Reset; keyboard Escape exits focus. Controls follow VI/EN and remember preferences locally if storage is available.
+- The Physics reader has compact responsive volume headings and hides duplicated legacy language buttons while preserving its top language controls.
+- Browser smoke tests are in `truongchuyen/tests/reading_smoke.py` and `.github/workflows/reading-qa.yml`; results and screenshots are emitted as GitHub Actions artifacts. A successful workflow must be inspected before treating all browser QA checks as passed.
+- A01-C01 was converted from a verifiable source manuscript PDF in the Library (Advanced Triangle Geometry, 3 content pages and Appendix A solutions). It is an author-created book, **not** the official AMC 12 past paper. Peer-review and learner-level calibration remain outstanding.
