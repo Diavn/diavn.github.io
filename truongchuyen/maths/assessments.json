@@ -1,0 +1,1468 @@
+{
+  "metadata": {
+    "name": "V-TALENT Mathematics Formative Assessment Bank",
+    "version": "0.1",
+    "published": "2026-11-29",
+    "assessment_status": "uncalibrated formative",
+    "privacy": "self-marked in client browser; not transmitted to server",
+    "notes": "Baseline and endline forms share some solution structures and should not be treated as psychometrically equivalent."
+  },
+  "forms": {
+    "L1-start": [
+      {
+        "vi": "Tính 27 + 38.",
+        "en": "Compute 27 + 38.",
+        "answer": 65,
+        "exvi": "Cộng hai số.",
+        "exen": "Add the integers.",
+        "topic": "Arithmetic",
+        "id": "L1-S-01"
+      },
+      {
+        "vi": "Số hạng tiếp theo của dãy 2, 5, 8, 11, ... là?",
+        "en": "Find the next term: 2, 5, 8, 11, ...",
+        "answer": 14,
+        "exvi": "Mỗi bước thêm 3.",
+        "exen": "The difference is 3.",
+        "topic": "Patterns",
+        "id": "L1-S-02"
+      },
+      {
+        "vi": "Tính 12 × 5.",
+        "en": "Calculate 12 × 5.",
+        "answer": 60,
+        "exvi": "Nhân hai số.",
+        "exen": "Multiply the two numbers.",
+        "topic": "Arithmetic",
+        "id": "L1-S-03"
+      },
+      {
+        "vi": "Một hình chữ nhật dài 8 cm và rộng 5 cm. Chu vi là bao nhiêu cm?",
+        "en": "A rectangle has length 8 cm and width 5 cm. Find the perimeter in cm.",
+        "answer": 26,
+        "exvi": "Chu vi bằng hai lần tổng hai cạnh.",
+        "exen": "Twice the sum of length and width.",
+        "topic": "Geometry",
+        "id": "L1-S-04"
+      },
+      {
+        "vi": "Một hình vuông cạnh 6 cm có diện tích bao nhiêu cm²?",
+        "en": "A square has side 6 cm. Find its area in cm².",
+        "answer": 36,
+        "exvi": "Bình phương cạnh.",
+        "exen": "Square the side length.",
+        "topic": "Geometry",
+        "id": "L1-S-05"
+      },
+      {
+        "vi": "Có 25 viên bi, chia đều vào 5 hộp. Mỗi hộp có bao nhiêu viên?",
+        "en": "There are 25 marbles shared equally into 5 boxes. How many per box?",
+        "answer": 5,
+        "exvi": "Chia đều số viên bi cho số hộp.",
+        "exen": "Divide marbles by boxes.",
+        "topic": "Counting",
+        "id": "L1-S-06"
+      },
+      {
+        "vi": "Một số chia 4 dư 1. Trong 10, 11, 12, 13, số nào thỏa mãn?",
+        "en": "Which of 10, 11, 12, 13 leaves remainder 1 when divided by 4?",
+        "answer": 13,
+        "exvi": "Xét số dư khi chia cho 4.",
+        "exen": "Check each remainder modulo 4.",
+        "topic": "Number sense",
+        "id": "L1-S-07"
+      },
+      {
+        "vi": "Dãy 1, 4, 9, 16, ... có số tiếp theo là?",
+        "en": "The next square number after 1, 4, 9, 16 is?",
+        "answer": 25,
+        "exvi": "Số chính phương tiếp theo 5².",
+        "exen": "The next square is 5².",
+        "topic": "Patterns",
+        "id": "L1-S-08"
+      },
+      {
+        "vi": "Có bao nhiêu số chẵn từ 1 đến 20?",
+        "en": "How many even integers lie between 1 and 20 inclusive?",
+        "answer": 10,
+        "exvi": "Cứ hai số có một số chẵn.",
+        "exen": "Half of the integers are even.",
+        "topic": "Number sense",
+        "id": "L1-S-09"
+      },
+      {
+        "vi": "Trong một tam giác, tổng ba góc bằng bao nhiêu độ?",
+        "en": "What is the angle sum, in degrees, of a triangle?",
+        "answer": 180,
+        "exvi": "Tổng góc tam giác bằng 180°.",
+        "exen": "Angles sum to 180°.",
+        "topic": "Geometry",
+        "id": "L1-S-10"
+      },
+      {
+        "vi": "Tính 100 − 37.",
+        "en": "Compute 100 − 37.",
+        "answer": 63,
+        "exvi": "Thực hiện phép trừ.",
+        "exen": "Subtract.",
+        "topic": "Arithmetic",
+        "id": "L1-S-11"
+      },
+      {
+        "vi": "Có 4 bạn, mỗi cặp bắt tay một lần. Có bao nhiêu cái bắt tay?",
+        "en": "Four friends shake hands once per pair. How many handshakes?",
+        "answer": 6,
+        "exvi": "Chọn 2 trong 4: 4×3/2.",
+        "exen": "Choose 2 from 4.",
+        "topic": "Counting",
+        "id": "L1-S-12"
+      },
+      {
+        "vi": "Hình lập phương có bao nhiêu cạnh?",
+        "en": "How many edges does a cube have?",
+        "answer": 12,
+        "exvi": "Hình lập phương có 12 cạnh.",
+        "exen": "A cube has 12 edges.",
+        "topic": "Spatial",
+        "id": "L1-S-13"
+      },
+      {
+        "vi": "Nếu hôm nay là thứ Hai, sau 8 ngày là thứ mấy? (Thứ Hai = 1, Chủ nhật = 7)",
+        "en": "If today is Monday, what weekday is it 8 days later? (Monday=1, Sunday=7)",
+        "answer": 2,
+        "exvi": "Ngày chuyển theo chu kỳ 7.",
+        "exen": "Weekdays cycle modulo 7.",
+        "topic": "Patterns",
+        "id": "L1-S-14"
+      },
+      {
+        "vi": "Tính số nhỏ nhất chia hết cho cả 6 và 8.",
+        "en": "Find the least positive multiple shared by 6 and 8.",
+        "answer": 24,
+        "exvi": "BCNN(6,8)=24.",
+        "exen": "LCM(6,8)=24.",
+        "topic": "Number sense",
+        "id": "L1-S-15"
+      },
+      {
+        "vi": "Đặt 3 đồng xu khác nhau có thể ngửa hoặc sấp. Có bao nhiêu kết quả?",
+        "en": "Three distinct coins are each heads or tails. How many outcomes?",
+        "answer": 8,
+        "exvi": "2×2×2=8.",
+        "exen": "Two choices per coin.",
+        "topic": "Counting",
+        "id": "L1-S-16"
+      },
+      {
+        "vi": "Tính tổng 1 + 2 + 3 + ... + 10.",
+        "en": "Evaluate 1 + 2 + ... + 10.",
+        "answer": 55,
+        "exvi": "Dùng n(n+1)/2.",
+        "exen": "Use n(n+1)/2.",
+        "topic": "Patterns",
+        "id": "L1-S-17"
+      },
+      {
+        "vi": "Một hình chữ nhật dài 9 cm rộng 4 cm: diện tích cm² là?",
+        "en": "A 9 cm by 4 cm rectangle: area in cm²?",
+        "answer": 36,
+        "exvi": "9×4=36.",
+        "exen": "Multiply sides.",
+        "topic": "Geometry",
+        "id": "L1-S-18"
+      },
+      {
+        "vi": "Số hạng tiếp theo: 3, 6, 12, 24, ...?",
+        "en": "Next term: 3, 6, 12, 24, ...?",
+        "answer": 48,
+        "exvi": "Mỗi số gấp đôi.",
+        "exen": "Each term doubles.",
+        "topic": "Patterns",
+        "id": "L1-S-19"
+      },
+      {
+        "vi": "Số lẻ cộng số lẻ luôn có tính chẵn lẻ nào? (Nhập 0 nếu chẵn, 1 nếu lẻ)",
+        "en": "Odd + odd: enter 0 for even or 1 for odd.",
+        "answer": 0,
+        "exvi": "Hai số lẻ cộng thành chẵn.",
+        "exen": "Odd plus odd is even.",
+        "topic": "Logic",
+        "id": "L1-S-20"
+      }
+    ],
+    "L1-end": [
+      {
+        "vi": "Tính 32 + 42.",
+        "en": "Compute 32 + 42.",
+        "answer": 74,
+        "exvi": "Cộng hai số.",
+        "exen": "Add the integers.",
+        "topic": "Arithmetic",
+        "id": "L1-E-01"
+      },
+      {
+        "vi": "Số hạng tiếp theo của dãy 2, 5, 8, 11, ... là?",
+        "en": "Find the next term: 2, 5, 8, 11, ...",
+        "answer": 14,
+        "exvi": "Mỗi bước thêm 3.",
+        "exen": "The difference is 3.",
+        "topic": "Patterns",
+        "id": "L1-E-02"
+      },
+      {
+        "vi": "Tính 14 × 6.",
+        "en": "Calculate 14 × 6.",
+        "answer": 84,
+        "exvi": "Nhân hai số.",
+        "exen": "Multiply the two numbers.",
+        "topic": "Arithmetic",
+        "id": "L1-E-03"
+      },
+      {
+        "vi": "Một hình chữ nhật dài 10 cm và rộng 6 cm. Chu vi là bao nhiêu cm?",
+        "en": "A rectangle has length 10 cm and width 6 cm. Find the perimeter in cm.",
+        "answer": 32,
+        "exvi": "Chu vi bằng hai lần tổng hai cạnh.",
+        "exen": "Twice the sum of length and width.",
+        "topic": "Geometry",
+        "id": "L1-E-04"
+      },
+      {
+        "vi": "Một hình vuông cạnh 7 cm có diện tích bao nhiêu cm²?",
+        "en": "A square has side 7 cm. Find its area in cm².",
+        "answer": 49,
+        "exvi": "Bình phương cạnh.",
+        "exen": "Square the side length.",
+        "topic": "Geometry",
+        "id": "L1-E-05"
+      },
+      {
+        "vi": "Có 36 viên bi, chia đều vào 6 hộp. Mỗi hộp có bao nhiêu viên?",
+        "en": "There are 36 marbles shared equally into 6 boxes. How many per box?",
+        "answer": 6,
+        "exvi": "Chia đều số viên bi cho số hộp.",
+        "exen": "Divide marbles by boxes.",
+        "topic": "Counting",
+        "id": "L1-E-06"
+      },
+      {
+        "vi": "Một số chia 4 dư 2. Trong 10, 11, 12, 13, số nào thỏa mãn?",
+        "en": "Which of 10, 11, 12, 13 leaves remainder 2 when divided by 4?",
+        "answer": 10,
+        "exvi": "Xét số dư khi chia cho 4.",
+        "exen": "Check each remainder modulo 4.",
+        "topic": "Number sense",
+        "id": "L1-E-07"
+      },
+      {
+        "vi": "Dãy 1, 4, 9, 16, ... có số tiếp theo là?",
+        "en": "The next square number after 1, 4, 9, 16 is?",
+        "answer": 25,
+        "exvi": "Số chính phương tiếp theo 5².",
+        "exen": "The next square is 5².",
+        "topic": "Patterns",
+        "id": "L1-E-08"
+      },
+      {
+        "vi": "Có bao nhiêu số chẵn từ 1 đến 30?",
+        "en": "How many even integers lie between 1 and 30 inclusive?",
+        "answer": 15,
+        "exvi": "Cứ hai số có một số chẵn.",
+        "exen": "Half of the integers are even.",
+        "topic": "Number sense",
+        "id": "L1-E-09"
+      },
+      {
+        "vi": "Trong một tam giác, tổng ba góc bằng bao nhiêu độ?",
+        "en": "What is the angle sum, in degrees, of a triangle?",
+        "answer": 180,
+        "exvi": "Tổng góc tam giác bằng 180°.",
+        "exen": "Angles sum to 180°.",
+        "topic": "Geometry",
+        "id": "L1-E-10"
+      },
+      {
+        "vi": "Tính 100 − 46.",
+        "en": "Compute 100 − 46.",
+        "answer": 54,
+        "exvi": "Thực hiện phép trừ.",
+        "exen": "Subtract.",
+        "topic": "Arithmetic",
+        "id": "L1-E-11"
+      },
+      {
+        "vi": "Có 4 bạn, mỗi cặp bắt tay một lần. Có bao nhiêu cái bắt tay?",
+        "en": "Four friends shake hands once per pair. How many handshakes?",
+        "answer": 6,
+        "exvi": "Chọn 2 trong 4: 4×3/2.",
+        "exen": "Choose 2 from 4.",
+        "topic": "Counting",
+        "id": "L1-E-12"
+      },
+      {
+        "vi": "Hình lập phương có bao nhiêu cạnh?",
+        "en": "How many edges does a cube have?",
+        "answer": 12,
+        "exvi": "Hình lập phương có 12 cạnh.",
+        "exen": "A cube has 12 edges.",
+        "topic": "Spatial",
+        "id": "L1-E-13"
+      },
+      {
+        "vi": "Nếu hôm nay là thứ Hai, sau 15 ngày là thứ mấy? (Thứ Hai = 1, Chủ nhật = 7)",
+        "en": "If today is Monday, what weekday is it 15 days later? (Monday=1, Sunday=7)",
+        "answer": 2,
+        "exvi": "Ngày chuyển theo chu kỳ 7.",
+        "exen": "Weekdays cycle modulo 7.",
+        "topic": "Patterns",
+        "id": "L1-E-14"
+      },
+      {
+        "vi": "Tính số nhỏ nhất chia hết cho cả 6 và 8.",
+        "en": "Find the least positive multiple shared by 6 and 8.",
+        "answer": 24,
+        "exvi": "BCNN(6,8)=24.",
+        "exen": "LCM(6,8)=24.",
+        "topic": "Number sense",
+        "id": "L1-E-15"
+      },
+      {
+        "vi": "Đặt 3 đồng xu khác nhau có thể ngửa hoặc sấp. Có bao nhiêu kết quả?",
+        "en": "Three distinct coins are each heads or tails. How many outcomes?",
+        "answer": 8,
+        "exvi": "2×2×2=8.",
+        "exen": "Two choices per coin.",
+        "topic": "Counting",
+        "id": "L1-E-16"
+      },
+      {
+        "vi": "Tính tổng 1 + 2 + 3 + ... + 12.",
+        "en": "Evaluate 1 + 2 + ... + 12.",
+        "answer": 78,
+        "exvi": "Dùng n(n+1)/2.",
+        "exen": "Use n(n+1)/2.",
+        "topic": "Patterns",
+        "id": "L1-E-17"
+      },
+      {
+        "vi": "Một hình chữ nhật dài 9 cm rộng 4 cm: diện tích cm² là?",
+        "en": "A 9 cm by 4 cm rectangle: area in cm²?",
+        "answer": 36,
+        "exvi": "9×4=36.",
+        "exen": "Multiply sides.",
+        "topic": "Geometry",
+        "id": "L1-E-18"
+      },
+      {
+        "vi": "Số hạng tiếp theo: 3, 6, 12, 24, ...?",
+        "en": "Next term: 3, 6, 12, 24, ...?",
+        "answer": 48,
+        "exvi": "Mỗi số gấp đôi.",
+        "exen": "Each term doubles.",
+        "topic": "Patterns",
+        "id": "L1-E-19"
+      },
+      {
+        "vi": "Số lẻ cộng số lẻ luôn có tính chẵn lẻ nào? (Nhập 0 nếu chẵn, 1 nếu lẻ)",
+        "en": "Odd + odd: enter 0 for even or 1 for odd.",
+        "answer": 0,
+        "exvi": "Hai số lẻ cộng thành chẵn.",
+        "exen": "Odd plus odd is even.",
+        "topic": "Logic",
+        "id": "L1-E-20"
+      }
+    ],
+    "L2-start": [
+      {
+        "vi": "Tính ƯCLN(42, 30).",
+        "en": "Find gcd(42, 30).",
+        "answer": 6,
+        "exvi": "Dùng thuật toán Euclid.",
+        "exen": "Use Euclid's algorithm.",
+        "topic": "Number theory",
+        "id": "L2-S-01"
+      },
+      {
+        "vi": "Giải x + 7 = 19.",
+        "en": "Solve x + 7 = 19.",
+        "answer": 12,
+        "exvi": "Chuyển hạng tử.",
+        "exen": "Subtract the constant.",
+        "topic": "Algebra",
+        "id": "L2-S-02"
+      },
+      {
+        "vi": "Tính 2³.",
+        "en": "Compute 2³.",
+        "answer": 8,
+        "exvi": "Lũy thừa bậc ba.",
+        "exen": "Cube the integer.",
+        "topic": "Arithmetic",
+        "id": "L2-S-03"
+      },
+      {
+        "vi": "Trong dãy số học 4, 7, 10,... số hạng thứ 8 là?",
+        "en": "In 4, 7, 10,... find term 8.",
+        "answer": 25,
+        "exvi": "aₙ=4+3(n−1).",
+        "exen": "Use arithmetic-sequence formula.",
+        "topic": "Sequences",
+        "id": "L2-S-04"
+      },
+      {
+        "vi": "Một tam giác có hai góc 45° và 65°. Góc thứ ba bằng?",
+        "en": "Triangle angles are 45° and 65°. Find the third.",
+        "answer": 70,
+        "exvi": "180 trừ hai góc đã biết.",
+        "exen": "Subtract known angles from 180.",
+        "topic": "Geometry",
+        "id": "L2-S-05"
+      },
+      {
+        "vi": "Có bao nhiêu số nguyên dương chia hết cho 3 từ 1 tới 30?",
+        "en": "How many multiples of 3 are at most 30?",
+        "answer": 10,
+        "exvi": "Lấy phần nguyên của n/3.",
+        "exen": "Use floor(n/3).",
+        "topic": "Number theory",
+        "id": "L2-S-06"
+      },
+      {
+        "vi": "Giải 3x = 21.",
+        "en": "Solve 3x = 21.",
+        "answer": 7,
+        "exvi": "Chia 3.",
+        "exen": "Divide by 3.",
+        "topic": "Algebra",
+        "id": "L2-S-07"
+      },
+      {
+        "vi": "Một đa giác đều có 5 cạnh. Tổng góc trong là bao nhiêu độ?",
+        "en": "Interior angle sum of a 5-gon, in degrees?",
+        "answer": 540,
+        "exvi": "(n−2)×180.",
+        "exen": "Use (n−2)×180.",
+        "topic": "Geometry",
+        "id": "L2-S-08"
+      },
+      {
+        "vi": "Tính 2 + 4 + ... + 20.",
+        "en": "Sum 2 + 4 + ... + 20.",
+        "answer": 110,
+        "exvi": "Tổng số chẵn đầu tiên là n(n+1).",
+        "exen": "First n even numbers sum to n(n+1).",
+        "topic": "Sequences",
+        "id": "L2-S-09"
+      },
+      {
+        "vi": "Có bao nhiêu cách chọn hai bạn từ 6 bạn?",
+        "en": "Choose two students from 6. How many choices?",
+        "answer": 15,
+        "exvi": "n(n−1)/2.",
+        "exen": "Use combinations.",
+        "topic": "Counting",
+        "id": "L2-S-10"
+      },
+      {
+        "vi": "Số dư của 47 chia 5 là?",
+        "en": "Find remainder when 47 is divided by 5.",
+        "answer": 2,
+        "exvi": "Chia lấy dư.",
+        "exen": "Use modular reduction.",
+        "topic": "Number theory",
+        "id": "L2-S-11"
+      },
+      {
+        "vi": "Một tỉ số 2:3 có tổng phần bằng 25. Phần thứ nhất là?",
+        "en": "Two parts are in ratio 2:3 and sum to 25. Find the first part.",
+        "answer": 10,
+        "exvi": "2/5 tổng.",
+        "exen": "Take two fifths.",
+        "topic": "Ratio",
+        "id": "L2-S-12"
+      },
+      {
+        "vi": "Hai đường thẳng song song bị cắt bởi cát tuyến. Một góc đồng vị 68°. Góc còn lại bằng?",
+        "en": "Parallel lines: one corresponding angle is 68°. Find the other.",
+        "answer": 68,
+        "exvi": "Góc đồng vị bằng nhau.",
+        "exen": "Corresponding angles are equal.",
+        "topic": "Geometry",
+        "id": "L2-S-13"
+      },
+      {
+        "vi": "Có bao nhiêu tập con của tập gồm 4 phần tử?",
+        "en": "How many subsets of a set of 4 elements?",
+        "answer": 16,
+        "exvi": "2ⁿ.",
+        "exen": "Each element is selected or not.",
+        "topic": "Counting",
+        "id": "L2-S-14"
+      },
+      {
+        "vi": "Giải 2(x+3)=18.",
+        "en": "Solve 2(x+3)=18.",
+        "answer": 6,
+        "exvi": "Chia 2 rồi trừ 3.",
+        "exen": "Divide and subtract.",
+        "topic": "Algebra",
+        "id": "L2-S-15"
+      },
+      {
+        "vi": "Tổng bậc của một đồ thị vô hướng có 7 cạnh bằng?",
+        "en": "A finite undirected graph has 7 edges. Sum of degrees?",
+        "answer": 14,
+        "exvi": "Định lý bắt tay.",
+        "exen": "Handshaking lemma.",
+        "topic": "Graph",
+        "id": "L2-S-16"
+      },
+      {
+        "vi": "Một bàn cờ 8×8 bỏ hai góc đối diện. Có thể lát domino? (0=không, 1=có)",
+        "en": "8×8 chessboard, two opposite corners removed. Domino tileable? 0=no,1=yes",
+        "answer": 0,
+        "exvi": "Hai góc cùng màu; mất cân bằng màu.",
+        "exen": "Both corners share a colour.",
+        "topic": "Invariants",
+        "id": "L2-S-17"
+      },
+      {
+        "vi": "Số nguyên tố nhỏ nhất lớn hơn 20 là?",
+        "en": "Smallest prime greater than 20?",
+        "answer": 23,
+        "exvi": "Thử chia cho các số nguyên tố nhỏ.",
+        "exen": "Test primality.",
+        "topic": "Number theory",
+        "id": "L2-S-18"
+      },
+      {
+        "vi": "Ba lần liên tiếp tung đồng xu, số kết quả bằng?",
+        "en": "Three coin tosses: number of ordered outcomes?",
+        "answer": 8,
+        "exvi": "2³=8.",
+        "exen": "Two outcomes per toss.",
+        "topic": "Counting",
+        "id": "L2-S-19"
+      },
+      {
+        "vi": "Một góc ngoài tam giác bằng 110°, một góc trong không kề bằng 40°. Góc còn lại không kề bằng?",
+        "en": "Exterior angle 110°, one remote interior angle 40°. Find the other.",
+        "answer": 70,
+        "exvi": "Góc ngoài bằng tổng hai góc trong không kề.",
+        "exen": "Exterior-angle theorem.",
+        "topic": "Geometry",
+        "id": "L2-S-20"
+      }
+    ],
+    "L2-end": [
+      {
+        "vi": "Tính ƯCLN(56, 40).",
+        "en": "Find gcd(56, 40).",
+        "answer": 8,
+        "exvi": "Dùng thuật toán Euclid.",
+        "exen": "Use Euclid's algorithm.",
+        "topic": "Number theory",
+        "id": "L2-E-01"
+      },
+      {
+        "vi": "Giải x + 10 = 24.",
+        "en": "Solve x + 10 = 24.",
+        "answer": 14,
+        "exvi": "Chuyển hạng tử.",
+        "exen": "Subtract the constant.",
+        "topic": "Algebra",
+        "id": "L2-E-02"
+      },
+      {
+        "vi": "Tính 3³.",
+        "en": "Compute 3³.",
+        "answer": 27,
+        "exvi": "Lũy thừa bậc ba.",
+        "exen": "Cube the integer.",
+        "topic": "Arithmetic",
+        "id": "L2-E-03"
+      },
+      {
+        "vi": "Trong dãy số học 4, 7, 10,... số hạng thứ 9 là?",
+        "en": "In 4, 7, 10,... find term 9.",
+        "answer": 28,
+        "exvi": "aₙ=4+3(n−1).",
+        "exen": "Use arithmetic-sequence formula.",
+        "topic": "Sequences",
+        "id": "L2-E-04"
+      },
+      {
+        "vi": "Một tam giác có hai góc 45° và 70°. Góc thứ ba bằng?",
+        "en": "Triangle angles are 45° and 70°. Find the third.",
+        "answer": 65,
+        "exvi": "180 trừ hai góc đã biết.",
+        "exen": "Subtract known angles from 180.",
+        "topic": "Geometry",
+        "id": "L2-E-05"
+      },
+      {
+        "vi": "Có bao nhiêu số nguyên dương chia hết cho 3 từ 1 tới 42?",
+        "en": "How many multiples of 3 are at most 42?",
+        "answer": 14,
+        "exvi": "Lấy phần nguyên của n/3.",
+        "exen": "Use floor(n/3).",
+        "topic": "Number theory",
+        "id": "L2-E-06"
+      },
+      {
+        "vi": "Giải 3x = 27.",
+        "en": "Solve 3x = 27.",
+        "answer": 9,
+        "exvi": "Chia 3.",
+        "exen": "Divide by 3.",
+        "topic": "Algebra",
+        "id": "L2-E-07"
+      },
+      {
+        "vi": "Một đa giác đều có 6 cạnh. Tổng góc trong là bao nhiêu độ?",
+        "en": "Interior angle sum of a 6-gon, in degrees?",
+        "answer": 720,
+        "exvi": "(n−2)×180.",
+        "exen": "Use (n−2)×180.",
+        "topic": "Geometry",
+        "id": "L2-E-08"
+      },
+      {
+        "vi": "Tính 2 + 4 + ... + 24.",
+        "en": "Sum 2 + 4 + ... + 24.",
+        "answer": 156,
+        "exvi": "Tổng số chẵn đầu tiên là n(n+1).",
+        "exen": "First n even numbers sum to n(n+1).",
+        "topic": "Sequences",
+        "id": "L2-E-09"
+      },
+      {
+        "vi": "Có bao nhiêu cách chọn hai bạn từ 7 bạn?",
+        "en": "Choose two students from 7. How many choices?",
+        "answer": 21,
+        "exvi": "n(n−1)/2.",
+        "exen": "Use combinations.",
+        "topic": "Counting",
+        "id": "L2-E-10"
+      },
+      {
+        "vi": "Số dư của 64 chia 5 là?",
+        "en": "Find remainder when 64 is divided by 5.",
+        "answer": 4,
+        "exvi": "Chia lấy dư.",
+        "exen": "Use modular reduction.",
+        "topic": "Number theory",
+        "id": "L2-E-11"
+      },
+      {
+        "vi": "Một tỉ số 2:3 có tổng phần bằng 35. Phần thứ nhất là?",
+        "en": "Two parts are in ratio 2:3 and sum to 35. Find the first part.",
+        "answer": 14,
+        "exvi": "2/5 tổng.",
+        "exen": "Take two fifths.",
+        "topic": "Ratio",
+        "id": "L2-E-12"
+      },
+      {
+        "vi": "Hai đường thẳng song song bị cắt bởi cát tuyến. Một góc đồng vị 68°. Góc còn lại bằng?",
+        "en": "Parallel lines: one corresponding angle is 68°. Find the other.",
+        "answer": 68,
+        "exvi": "Góc đồng vị bằng nhau.",
+        "exen": "Corresponding angles are equal.",
+        "topic": "Geometry",
+        "id": "L2-E-13"
+      },
+      {
+        "vi": "Có bao nhiêu tập con của tập gồm 5 phần tử?",
+        "en": "How many subsets of a set of 5 elements?",
+        "answer": 32,
+        "exvi": "2ⁿ.",
+        "exen": "Each element is selected or not.",
+        "topic": "Counting",
+        "id": "L2-E-14"
+      },
+      {
+        "vi": "Giải 2(x+3)=22.",
+        "en": "Solve 2(x+3)=22.",
+        "answer": 8,
+        "exvi": "Chia 2 rồi trừ 3.",
+        "exen": "Divide and subtract.",
+        "topic": "Algebra",
+        "id": "L2-E-15"
+      },
+      {
+        "vi": "Tổng bậc của một đồ thị vô hướng có 9 cạnh bằng?",
+        "en": "A finite undirected graph has 9 edges. Sum of degrees?",
+        "answer": 18,
+        "exvi": "Định lý bắt tay.",
+        "exen": "Handshaking lemma.",
+        "topic": "Graph",
+        "id": "L2-E-16"
+      },
+      {
+        "vi": "Một bàn cờ 8×8 bỏ hai góc đối diện. Có thể lát domino? (0=không, 1=có)",
+        "en": "8×8 chessboard, two opposite corners removed. Domino tileable? 0=no,1=yes",
+        "answer": 0,
+        "exvi": "Hai góc cùng màu; mất cân bằng màu.",
+        "exen": "Both corners share a colour.",
+        "topic": "Invariants",
+        "id": "L2-E-17"
+      },
+      {
+        "vi": "Số nguyên tố nhỏ nhất lớn hơn 26 là?",
+        "en": "Smallest prime greater than 26?",
+        "answer": 29,
+        "exvi": "Thử chia cho các số nguyên tố nhỏ.",
+        "exen": "Test primality.",
+        "topic": "Number theory",
+        "id": "L2-E-18"
+      },
+      {
+        "vi": "Ba lần liên tiếp tung đồng xu, số kết quả bằng?",
+        "en": "Three coin tosses: number of ordered outcomes?",
+        "answer": 8,
+        "exvi": "2³=8.",
+        "exen": "Two outcomes per toss.",
+        "topic": "Counting",
+        "id": "L2-E-19"
+      },
+      {
+        "vi": "Một góc ngoài tam giác bằng 110°, một góc trong không kề bằng 40°. Góc còn lại không kề bằng?",
+        "en": "Exterior angle 110°, one remote interior angle 40°. Find the other.",
+        "answer": 70,
+        "exvi": "Góc ngoài bằng tổng hai góc trong không kề.",
+        "exen": "Exterior-angle theorem.",
+        "topic": "Geometry",
+        "id": "L2-E-20"
+      }
+    ],
+    "L3-start": [
+      {
+        "vi": "Giải x²−5x+6=0. Tổng hai nghiệm là?",
+        "en": "For x²−5x+6=0, find sum of roots.",
+        "answer": 5,
+        "exvi": "Hệ thức Viète.",
+        "exen": "Viète's formulas.",
+        "topic": "Algebra",
+        "id": "L3-S-01"
+      },
+      {
+        "vi": "Số dư của 2^6 khi chia 5 là?",
+        "en": "Remainder of 2^6 modulo 5?",
+        "answer": 4,
+        "exvi": "Chu kỳ 2,4,3,1.",
+        "exen": "Powers cycle modulo 5.",
+        "topic": "Number theory",
+        "id": "L3-S-02"
+      },
+      {
+        "vi": "Giải 3x−7=11.",
+        "en": "Solve 3x−7=11.",
+        "answer": 6,
+        "exvi": "Chuyển vế rồi chia.",
+        "exen": "Rearrange.",
+        "topic": "Algebra",
+        "id": "L3-S-03"
+      },
+      {
+        "vi": "Một tam giác vuông có hai cạnh góc vuông 6 và 8. Tính cạnh huyền.",
+        "en": "A right triangle has legs 6 and 8. Find hypotenuse.",
+        "answer": 10,
+        "exvi": "Định lý Pythagoras.",
+        "exen": "Pythagoras.",
+        "topic": "Geometry",
+        "id": "L3-S-04"
+      },
+      {
+        "vi": "Có bao nhiêu nghiệm nguyên không âm của x+y=8?",
+        "en": "Nonnegative integer solutions to x+y=8?",
+        "answer": 9,
+        "exvi": "Có n+1 nghiệm.",
+        "exen": "There are n+1 possibilities.",
+        "topic": "Counting",
+        "id": "L3-S-05"
+      },
+      {
+        "vi": "Tổng 1+3+...+19 bằng?",
+        "en": "Evaluate 1+3+...+19.",
+        "answer": 100,
+        "exvi": "Tổng n số lẻ đầu là n².",
+        "exen": "Sum of first n odds is n².",
+        "topic": "Sequences",
+        "id": "L3-S-06"
+      },
+      {
+        "vi": "Phương trình x²−9=0 có mấy nghiệm thực?",
+        "en": "How many real solutions does x²−9=0 have?",
+        "answer": 2,
+        "exvi": "x=±3.",
+        "exen": "Solutions ±3.",
+        "topic": "Algebra",
+        "id": "L3-S-07"
+      },
+      {
+        "vi": "Tổng góc trong lục giác là bao nhiêu độ?",
+        "en": "Sum of interior angles of a hexagon, in degrees?",
+        "answer": 720,
+        "exvi": "(6−2)×180.",
+        "exen": "Polygon angle sum.",
+        "topic": "Geometry",
+        "id": "L3-S-08"
+      },
+      {
+        "vi": "Có bao nhiêu số nguyên từ 1 đến 100 chia hết cho 3 hoặc 5?",
+        "en": "Count integers 1–100 divisible by 3 or 5.",
+        "answer": 47,
+        "exvi": "33+20−6.",
+        "exen": "Inclusion–exclusion.",
+        "topic": "Counting",
+        "id": "L3-S-09"
+      },
+      {
+        "vi": "Tính gcd(252,198).",
+        "en": "Find gcd(252,198).",
+        "answer": 18,
+        "exvi": "Thuật toán Euclid.",
+        "exen": "Euclid algorithm.",
+        "topic": "Number theory",
+        "id": "L3-S-10"
+      },
+      {
+        "vi": "Một hình tròn bán kính 5 có diện tích bằng kπ. Tìm k.",
+        "en": "Circle radius 5 area = kπ; find k.",
+        "answer": 25,
+        "exvi": "S=πr².",
+        "exen": "Area formula.",
+        "topic": "Geometry",
+        "id": "L3-S-11"
+      },
+      {
+        "vi": "Giải 2^x = 32.",
+        "en": "Solve 2^x = 32.",
+        "answer": 5,
+        "exvi": "Nhận dạng lũy thừa 2.",
+        "exen": "Powers of two.",
+        "topic": "Algebra",
+        "id": "L3-S-12"
+      },
+      {
+        "vi": "Đa giác đều có mỗi góc ngoài 30°. Có bao nhiêu cạnh?",
+        "en": "Regular polygon exterior angle 30°. How many sides?",
+        "answer": 12,
+        "exvi": "360/30.",
+        "exen": "Exterior angles sum 360°.",
+        "topic": "Geometry",
+        "id": "L3-S-13"
+      },
+      {
+        "vi": "Trong 5 lần tung đồng xu, có bao nhiêu kết quả đúng 2 lần ngửa?",
+        "en": "Five tosses: exactly 2 heads. Number of outcomes?",
+        "answer": 10,
+        "exvi": "C(5,2).",
+        "exen": "Binomial coefficient.",
+        "topic": "Counting",
+        "id": "L3-S-14"
+      },
+      {
+        "vi": "Định lý Fermat nhỏ: 2^6 chia 7 dư bao nhiêu?",
+        "en": "Find 2^6 mod 7.",
+        "answer": 1,
+        "exvi": "2^6=64≡1.",
+        "exen": "64 modulo 7.",
+        "topic": "Number theory",
+        "id": "L3-S-15"
+      },
+      {
+        "vi": "Một cấp số cộng có u₁=3, công sai 4. Tìm u₁₀.",
+        "en": "Arithmetic sequence u1=3, common difference 4. Find u10.",
+        "answer": 39,
+        "exvi": "3+9×4.",
+        "exen": "Use nth term.",
+        "topic": "Sequences",
+        "id": "L3-S-16"
+      },
+      {
+        "vi": "Có bao nhiêu giao điểm tối đa của 4 đường thẳng đôi một khác nhau?",
+        "en": "Maximum number of intersection points of 4 distinct lines?",
+        "answer": 6,
+        "exvi": "Mỗi cặp một giao điểm, không ba đường đồng quy.",
+        "exen": "Choose 2 lines, no triple concurrence.",
+        "topic": "Geometry",
+        "id": "L3-S-17"
+      },
+      {
+        "vi": "Một đa thức bậc 2 có nhiều nhất bao nhiêu nghiệm thực phân biệt?",
+        "en": "Maximum distinct real roots of a quadratic polynomial?",
+        "answer": 2,
+        "exvi": "Bậc đa thức giới hạn nghiệm.",
+        "exen": "Degree bounds roots.",
+        "topic": "Algebra",
+        "id": "L3-S-18"
+      },
+      {
+        "vi": "Một đồ thị có 7 đỉnh và mỗi đỉnh bậc 3. Có tồn tại? (0=không,1=có)",
+        "en": "7 vertices all degree 3: possible? 0=no,1=yes",
+        "answer": 0,
+        "exvi": "Tổng bậc 21 lẻ.",
+        "exen": "Odd degree sum impossible.",
+        "topic": "Graph",
+        "id": "L3-S-19"
+      },
+      {
+        "vi": "Cho a+b=10, ab=21. Tính a²+b².",
+        "en": "Given a+b=10 and ab=21, find a²+b².",
+        "answer": 58,
+        "exvi": "(a+b)²−2ab.",
+        "exen": "Square-sum identity.",
+        "topic": "Algebra",
+        "id": "L3-S-20"
+      }
+    ],
+    "L3-end": [
+      {
+        "vi": "Giải x²−6x+8=0. Tổng hai nghiệm là?",
+        "en": "For x²−6x+8=0, find sum of roots.",
+        "answer": 6,
+        "exvi": "Hệ thức Viète.",
+        "exen": "Viète's formulas.",
+        "topic": "Algebra",
+        "id": "L3-E-01"
+      },
+      {
+        "vi": "Số dư của 2^8 khi chia 5 là?",
+        "en": "Remainder of 2^8 modulo 5?",
+        "answer": 1,
+        "exvi": "Chu kỳ 2,4,3,1.",
+        "exen": "Powers cycle modulo 5.",
+        "topic": "Number theory",
+        "id": "L3-E-02"
+      },
+      {
+        "vi": "Giải 3x−7=17.",
+        "en": "Solve 3x−7=17.",
+        "answer": 8,
+        "exvi": "Chuyển vế rồi chia.",
+        "exen": "Rearrange.",
+        "topic": "Algebra",
+        "id": "L3-E-03"
+      },
+      {
+        "vi": "Một tam giác vuông có hai cạnh góc vuông 9 và 12. Tính cạnh huyền.",
+        "en": "A right triangle has legs 9 and 12. Find hypotenuse.",
+        "answer": 15,
+        "exvi": "Định lý Pythagoras.",
+        "exen": "Pythagoras.",
+        "topic": "Geometry",
+        "id": "L3-E-04"
+      },
+      {
+        "vi": "Có bao nhiêu nghiệm nguyên không âm của x+y=10?",
+        "en": "Nonnegative integer solutions to x+y=10?",
+        "answer": 11,
+        "exvi": "Có n+1 nghiệm.",
+        "exen": "There are n+1 possibilities.",
+        "topic": "Counting",
+        "id": "L3-E-05"
+      },
+      {
+        "vi": "Tổng 1+3+...+23 bằng?",
+        "en": "Evaluate 1+3+...+23.",
+        "answer": 144,
+        "exvi": "Tổng n số lẻ đầu là n².",
+        "exen": "Sum of first n odds is n².",
+        "topic": "Sequences",
+        "id": "L3-E-06"
+      },
+      {
+        "vi": "Phương trình x²−9=0 có mấy nghiệm thực?",
+        "en": "How many real solutions does x²−9=0 have?",
+        "answer": 2,
+        "exvi": "x=±3.",
+        "exen": "Solutions ±3.",
+        "topic": "Algebra",
+        "id": "L3-E-07"
+      },
+      {
+        "vi": "Tổng góc trong lục giác là bao nhiêu độ?",
+        "en": "Sum of interior angles of a hexagon, in degrees?",
+        "answer": 720,
+        "exvi": "(6−2)×180.",
+        "exen": "Polygon angle sum.",
+        "topic": "Geometry",
+        "id": "L3-E-08"
+      },
+      {
+        "vi": "Có bao nhiêu số nguyên từ 1 đến 100 chia hết cho 3 hoặc 5?",
+        "en": "Count integers 1–100 divisible by 3 or 5.",
+        "answer": 47,
+        "exvi": "33+20−6.",
+        "exen": "Inclusion–exclusion.",
+        "topic": "Counting",
+        "id": "L3-E-09"
+      },
+      {
+        "vi": "Tính gcd(252,198).",
+        "en": "Find gcd(252,198).",
+        "answer": 18,
+        "exvi": "Thuật toán Euclid.",
+        "exen": "Euclid algorithm.",
+        "topic": "Number theory",
+        "id": "L3-E-10"
+      },
+      {
+        "vi": "Một hình tròn bán kính 5 có diện tích bằng kπ. Tìm k.",
+        "en": "Circle radius 5 area = kπ; find k.",
+        "answer": 25,
+        "exvi": "S=πr².",
+        "exen": "Area formula.",
+        "topic": "Geometry",
+        "id": "L3-E-11"
+      },
+      {
+        "vi": "Giải 2^x = 64.",
+        "en": "Solve 2^x = 64.",
+        "answer": 6,
+        "exvi": "Nhận dạng lũy thừa 2.",
+        "exen": "Powers of two.",
+        "topic": "Algebra",
+        "id": "L3-E-12"
+      },
+      {
+        "vi": "Đa giác đều có mỗi góc ngoài 30°. Có bao nhiêu cạnh?",
+        "en": "Regular polygon exterior angle 30°. How many sides?",
+        "answer": 12,
+        "exvi": "360/30.",
+        "exen": "Exterior angles sum 360°.",
+        "topic": "Geometry",
+        "id": "L3-E-13"
+      },
+      {
+        "vi": "Trong 5 lần tung đồng xu, có bao nhiêu kết quả đúng 2 lần ngửa?",
+        "en": "Five tosses: exactly 2 heads. Number of outcomes?",
+        "answer": 10,
+        "exvi": "C(5,2).",
+        "exen": "Binomial coefficient.",
+        "topic": "Counting",
+        "id": "L3-E-14"
+      },
+      {
+        "vi": "Định lý Fermat nhỏ: 2^6 chia 7 dư bao nhiêu?",
+        "en": "Find 2^6 mod 7.",
+        "answer": 1,
+        "exvi": "2^6=64≡1.",
+        "exen": "64 modulo 7.",
+        "topic": "Number theory",
+        "id": "L3-E-15"
+      },
+      {
+        "vi": "Một cấp số cộng có u₁=3, công sai 4. Tìm u₁₀.",
+        "en": "Arithmetic sequence u1=3, common difference 4. Find u10.",
+        "answer": 39,
+        "exvi": "3+9×4.",
+        "exen": "Use nth term.",
+        "topic": "Sequences",
+        "id": "L3-E-16"
+      },
+      {
+        "vi": "Có bao nhiêu giao điểm tối đa của 4 đường thẳng đôi một khác nhau?",
+        "en": "Maximum number of intersection points of 4 distinct lines?",
+        "answer": 6,
+        "exvi": "Mỗi cặp một giao điểm, không ba đường đồng quy.",
+        "exen": "Choose 2 lines, no triple concurrence.",
+        "topic": "Geometry",
+        "id": "L3-E-17"
+      },
+      {
+        "vi": "Một đa thức bậc 2 có nhiều nhất bao nhiêu nghiệm thực phân biệt?",
+        "en": "Maximum distinct real roots of a quadratic polynomial?",
+        "answer": 2,
+        "exvi": "Bậc đa thức giới hạn nghiệm.",
+        "exen": "Degree bounds roots.",
+        "topic": "Algebra",
+        "id": "L3-E-18"
+      },
+      {
+        "vi": "Một đồ thị có 7 đỉnh và mỗi đỉnh bậc 3. Có tồn tại? (0=không,1=có)",
+        "en": "7 vertices all degree 3: possible? 0=no,1=yes",
+        "answer": 0,
+        "exvi": "Tổng bậc 21 lẻ.",
+        "exen": "Odd degree sum impossible.",
+        "topic": "Graph",
+        "id": "L3-E-19"
+      },
+      {
+        "vi": "Cho a+b=10, ab=21. Tính a²+b².",
+        "en": "Given a+b=10 and ab=21, find a²+b².",
+        "answer": 58,
+        "exvi": "(a+b)²−2ab.",
+        "exen": "Square-sum identity.",
+        "topic": "Algebra",
+        "id": "L3-E-20"
+      }
+    ],
+    "L4-start": [
+      {
+        "vi": "Đa thức bậc ba có các nghiệm 1,2,3. Tổng bình phương nghiệm bằng?",
+        "en": "A cubic has roots 1,2,3. Find sum of squared roots.",
+        "answer": 14,
+        "exvi": "1²+2²+3².",
+        "exen": "Sum squares.",
+        "topic": "Algebra",
+        "id": "L4-S-01"
+      },
+      {
+        "vi": "Giải x²−5x+6=0. Tổng các nghiệm dương bằng?",
+        "en": "Find the sum of positive solutions of x²−5x+6=0.",
+        "answer": 5,
+        "exvi": "Hai nghiệm 2 và 3.",
+        "exen": "Roots 2 and 3.",
+        "topic": "Algebra",
+        "id": "L4-S-02"
+      },
+      {
+        "vi": "Số dư của 3^8 chia 10 là?",
+        "en": "Find 3^8 mod 10.",
+        "answer": 1,
+        "exvi": "Chu kỳ 3,9,7,1.",
+        "exen": "Cycle length 4.",
+        "topic": "Number theory",
+        "id": "L4-S-03"
+      },
+      {
+        "vi": "Có bao nhiêu hàm từ tập 3 phần tử vào tập 2 phần tử?",
+        "en": "How many functions from a 3-element set to a 2-element set?",
+        "answer": 8,
+        "exvi": "2³.",
+        "exen": "Two choices for each element.",
+        "topic": "Counting",
+        "id": "L4-S-04"
+      },
+      {
+        "vi": "Có bao nhiêu hàm toàn ánh từ tập 3 phần tử vào tập 2 phần tử?",
+        "en": "Surjections from 3-element set onto 2-element set?",
+        "answer": 6,
+        "exvi": "2³−2.",
+        "exen": "Exclude constant maps.",
+        "topic": "Counting",
+        "id": "L4-S-05"
+      },
+      {
+        "vi": "Tính diện tích tam giác cạnh 13,14,15.",
+        "en": "Area of triangle with sides 13,14,15.",
+        "answer": 84,
+        "exvi": "Heron: s=21.",
+        "exen": "Heron's formula.",
+        "topic": "Geometry",
+        "id": "L4-S-06"
+      },
+      {
+        "vi": "Số nghiệm nguyên không âm của x+y+z=5 là?",
+        "en": "Nonnegative solutions to x+y+z=5?",
+        "answer": 21,
+        "exvi": "C(7,2).",
+        "exen": "Stars and bars.",
+        "topic": "Counting",
+        "id": "L4-S-07"
+      },
+      {
+        "vi": "Tính tổng hệ số của đa thức (x+2)^4.",
+        "en": "Sum of coefficients of (x+2)^4.",
+        "answer": 81,
+        "exvi": "Thế x=1.",
+        "exen": "Evaluate at x=1.",
+        "topic": "Algebra",
+        "id": "L4-S-08"
+      },
+      {
+        "vi": "Một đa thức P có P(2)=7. Số dư khi chia P(x) cho x−2 bằng?",
+        "en": "Given P(2)=7, remainder on division by x−2?",
+        "answer": 7,
+        "exvi": "Định lý số dư.",
+        "exen": "Remainder theorem.",
+        "topic": "Algebra",
+        "id": "L4-S-09"
+      },
+      {
+        "vi": "Có bao nhiêu cách chọn 3 trong 8 phần tử?",
+        "en": "Choose 3 from 8 elements.",
+        "answer": 56,
+        "exvi": "C(8,3).",
+        "exen": "Combination.",
+        "topic": "Counting",
+        "id": "L4-S-10"
+      },
+      {
+        "vi": "Đồ thị K₅ có bao nhiêu cạnh?",
+        "en": "How many edges does complete graph K5 have?",
+        "answer": 10,
+        "exvi": "C(5,2).",
+        "exen": "Complete graph.",
+        "topic": "Graph",
+        "id": "L4-S-11"
+      },
+      {
+        "vi": "Một tam giác có diện tích 48, đáy 12. Chiều cao tương ứng là?",
+        "en": "Triangle area 48, base 12. Corresponding height?",
+        "answer": 8,
+        "exvi": "2S/b.",
+        "exen": "Twice area divided by base.",
+        "topic": "Geometry",
+        "id": "L4-S-12"
+      },
+      {
+        "vi": "Tổng 1+2+...+20 bằng?",
+        "en": "Sum 1+2+...+20.",
+        "answer": 210,
+        "exvi": "20×21/2.",
+        "exen": "Arithmetic series.",
+        "topic": "Sequences",
+        "id": "L4-S-13"
+      },
+      {
+        "vi": "Trong 4 lần tung đồng xu, có bao nhiêu kết quả có số lần ngửa chẵn?",
+        "en": "Four coin tosses: outcomes with even number of heads?",
+        "answer": 8,
+        "exvi": "Một nửa 2⁴.",
+        "exen": "Half of all outcomes.",
+        "topic": "Probability",
+        "id": "L4-S-14"
+      },
+      {
+        "vi": "Số bội của 7 trong khoảng 1 đến 2026 bằng?",
+        "en": "Number of multiples of 7 from 1 to 2026?",
+        "answer": 289,
+        "exvi": "⌊2026/7⌋.",
+        "exen": "Floor division.",
+        "topic": "Number theory",
+        "id": "L4-S-15"
+      },
+      {
+        "vi": "Một số có 6 chữ số nhị phân. Có bao nhiêu chuỗi?",
+        "en": "How many binary strings have length 6?",
+        "answer": 64,
+        "exvi": "2⁶.",
+        "exen": "Two choices per bit.",
+        "topic": "Counting",
+        "id": "L4-S-16"
+      },
+      {
+        "vi": "Tìm tổng các nghiệm của x³−6x²+11x−6=0.",
+        "en": "Sum of roots of x³−6x²+11x−6=0.",
+        "answer": 6,
+        "exvi": "Viète.",
+        "exen": "Viète.",
+        "topic": "Algebra",
+        "id": "L4-S-17"
+      },
+      {
+        "vi": "Hình chóp có đáy diện tích 12 và chiều cao 9. Thể tích bằng?",
+        "en": "A pyramid has base area 12 and height 9. Find its volume.",
+        "answer": 36,
+        "exvi": "V=Sh/3.",
+        "exen": "Volume formula.",
+        "topic": "Geometry",
+        "id": "L4-S-18"
+      },
+      {
+        "vi": "Số ước dương của 360 bằng?",
+        "en": "Number of positive divisors of 360?",
+        "answer": 24,
+        "exvi": "360=2³3²5.",
+        "exen": "Prime factor exponents.",
+        "topic": "Number theory",
+        "id": "L4-S-19"
+      },
+      {
+        "vi": "Số đồ thị đơn không hướng trên 3 đỉnh được đánh nhãn bằng?",
+        "en": "How many undirected simple graphs on 3 labelled vertices?",
+        "answer": 8,
+        "exvi": "3 cạnh có/không: 2³.",
+        "exen": "Three optional edges.",
+        "topic": "Graph",
+        "id": "L4-S-20"
+      }
+    ],
+    "L4-end": [
+      {
+        "vi": "Đa thức bậc ba có các nghiệm 1,2,3. Tổng bình phương nghiệm bằng?",
+        "en": "A cubic has roots 1,2,3. Find sum of squared roots.",
+        "answer": 14,
+        "exvi": "1²+2²+3².",
+        "exen": "Sum squares.",
+        "topic": "Algebra",
+        "id": "L4-E-01"
+      },
+      {
+        "vi": "Giải x²−5x+6=0. Tổng các nghiệm dương bằng?",
+        "en": "Find the sum of positive solutions of x²−5x+6=0.",
+        "answer": 5,
+        "exvi": "Hai nghiệm 2 và 3.",
+        "exen": "Roots 2 and 3.",
+        "topic": "Algebra",
+        "id": "L4-E-02"
+      },
+      {
+        "vi": "Số dư của 3^10 chia 10 là?",
+        "en": "Find 3^10 mod 10.",
+        "answer": 9,
+        "exvi": "Chu kỳ 3,9,7,1.",
+        "exen": "Cycle length 4.",
+        "topic": "Number theory",
+        "id": "L4-E-03"
+      },
+      {
+        "vi": "Có bao nhiêu hàm từ tập 3 phần tử vào tập 2 phần tử?",
+        "en": "How many functions from a 3-element set to a 2-element set?",
+        "answer": 8,
+        "exvi": "2³.",
+        "exen": "Two choices for each element.",
+        "topic": "Counting",
+        "id": "L4-E-04"
+      },
+      {
+        "vi": "Có bao nhiêu hàm toàn ánh từ tập 3 phần tử vào tập 2 phần tử?",
+        "en": "Surjections from 3-element set onto 2-element set?",
+        "answer": 6,
+        "exvi": "2³−2.",
+        "exen": "Exclude constant maps.",
+        "topic": "Counting",
+        "id": "L4-E-05"
+      },
+      {
+        "vi": "Tính diện tích tam giác cạnh 13,14,15.",
+        "en": "Area of triangle with sides 13,14,15.",
+        "answer": 84,
+        "exvi": "Heron: s=21.",
+        "exen": "Heron's formula.",
+        "topic": "Geometry",
+        "id": "L4-E-06"
+      },
+      {
+        "vi": "Số nghiệm nguyên không âm của x+y+z=5 là?",
+        "en": "Nonnegative solutions to x+y+z=5?",
+        "answer": 21,
+        "exvi": "C(7,2).",
+        "exen": "Stars and bars.",
+        "topic": "Counting",
+        "id": "L4-E-07"
+      },
+      {
+        "vi": "Tính tổng hệ số của đa thức (x+2)^4.",
+        "en": "Sum of coefficients of (x+2)^4.",
+        "answer": 81,
+        "exvi": "Thế x=1.",
+        "exen": "Evaluate at x=1.",
+        "topic": "Algebra",
+        "id": "L4-E-08"
+      },
+      {
+        "vi": "Một đa thức P có P(2)=7. Số dư khi chia P(x) cho x−2 bằng?",
+        "en": "Given P(2)=7, remainder on division by x−2?",
+        "answer": 7,
+        "exvi": "Định lý số dư.",
+        "exen": "Remainder theorem.",
+        "topic": "Algebra",
+        "id": "L4-E-09"
+      },
+      {
+        "vi": "Có bao nhiêu cách chọn 3 trong 8 phần tử?",
+        "en": "Choose 3 from 8 elements.",
+        "answer": 56,
+        "exvi": "C(8,3).",
+        "exen": "Combination.",
+        "topic": "Counting",
+        "id": "L4-E-10"
+      },
+      {
+        "vi": "Đồ thị K₅ có bao nhiêu cạnh?",
+        "en": "How many edges does complete graph K5 have?",
+        "answer": 10,
+        "exvi": "C(5,2).",
+        "exen": "Complete graph.",
+        "topic": "Graph",
+        "id": "L4-E-11"
+      },
+      {
+        "vi": "Một tam giác có diện tích 48, đáy 12. Chiều cao tương ứng là?",
+        "en": "Triangle area 48, base 12. Corresponding height?",
+        "answer": 8,
+        "exvi": "2S/b.",
+        "exen": "Twice area divided by base.",
+        "topic": "Geometry",
+        "id": "L4-E-12"
+      },
+      {
+        "vi": "Tổng 1+2+...+20 bằng?",
+        "en": "Sum 1+2+...+20.",
+        "answer": 210,
+        "exvi": "20×21/2.",
+        "exen": "Arithmetic series.",
+        "topic": "Sequences",
+        "id": "L4-E-13"
+      },
+      {
+        "vi": "Trong 4 lần tung đồng xu, có bao nhiêu kết quả có số lần ngửa chẵn?",
+        "en": "Four coin tosses: outcomes with even number of heads?",
+        "answer": 8,
+        "exvi": "Một nửa 2⁴.",
+        "exen": "Half of all outcomes.",
+        "topic": "Probability",
+        "id": "L4-E-14"
+      },
+      {
+        "vi": "Số bội của 7 trong khoảng 1 đến 2026 bằng?",
+        "en": "Number of multiples of 7 from 1 to 2026?",
+        "answer": 289,
+        "exvi": "⌊2026/7⌋.",
+        "exen": "Floor division.",
+        "topic": "Number theory",
+        "id": "L4-E-15"
+      },
+      {
+        "vi": "Một số có 6 chữ số nhị phân. Có bao nhiêu chuỗi?",
+        "en": "How many binary strings have length 6?",
+        "answer": 64,
+        "exvi": "2⁶.",
+        "exen": "Two choices per bit.",
+        "topic": "Counting",
+        "id": "L4-E-16"
+      },
+      {
+        "vi": "Tìm tổng các nghiệm của x³−6x²+11x−6=0.",
+        "en": "Sum of roots of x³−6x²+11x−6=0.",
+        "answer": 6,
+        "exvi": "Viète.",
+        "exen": "Viète.",
+        "topic": "Algebra",
+        "id": "L4-E-17"
+      },
+      {
+        "vi": "Hình chóp có đáy diện tích 12 và chiều cao 9. Thể tích bằng?",
+        "en": "A pyramid has base area 12 and height 9. Find its volume.",
+        "answer": 36,
+        "exvi": "V=Sh/3.",
+        "exen": "Volume formula.",
+        "topic": "Geometry",
+        "id": "L4-E-18"
+      },
+      {
+        "vi": "Số ước dương của 360 bằng?",
+        "en": "Number of positive divisors of 360?",
+        "answer": 24,
+        "exvi": "360=2³3²5.",
+        "exen": "Prime factor exponents.",
+        "topic": "Number theory",
+        "id": "L4-E-19"
+      },
+      {
+        "vi": "Số đồ thị đơn không hướng trên 3 đỉnh được đánh nhãn bằng?",
+        "en": "How many undirected simple graphs on 3 labelled vertices?",
+        "answer": 8,
+        "exvi": "3 cạnh có/không: 2³.",
+        "exen": "Three optional edges.",
+        "topic": "Graph",
+        "id": "L4-E-20"
+      }
+    ]
+  }
+}
