@@ -20,6 +20,7 @@ PAGES = {
     "g05": "truongchuyen/maths/foundations-reader.html?id=G05",
     "g06": "truongchuyen/maths/foundations-reader.html?id=G06",
     "triangle": "truongchuyen/maths/foundations-reader.html?id=A01-C01",
+    "circle": "truongchuyen/maths/foundations-reader.html?id=A01-C02",
     "invariants": "truongchuyen/maths/invariants.html",
     "physics-v04": "truongchuyen/physics/physics-volume04-v63.html",
 }
@@ -44,10 +45,10 @@ def run_case(browser, label: str, target: str, device: str, viewport: tuple[int,
     url = f"http://127.0.0.1:{PORT}/{target}"
     try:
         page.goto(url, wait_until="domcontentloaded", timeout=45000)
-        if label in {"g05", "g06", "triangle"}:
+        if label in {"g05", "g06", "triangle", "circle"}:
             page.locator("#mReaderTools").wait_for(timeout=30000)
             page.locator("#practice .exercise").first.wait_for(timeout=15000)
-            expected = 8 if label == "triangle" else 12
+            expected = 8 if label in {"triangle", "circle"} else 12
             check(page.locator("#practice .exercise").count() == expected,
                   f"{label}: expected {expected} source-grounded practice items")
             check(page.locator("#solutions .solution").count() == expected,
