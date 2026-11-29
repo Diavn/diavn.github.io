@@ -21,6 +21,10 @@ PAGES = {
     "g06": "truongchuyen/maths/foundations-reader.html?id=G06",
     "triangle": "truongchuyen/maths/foundations-reader.html?id=A01-C01",
     "triangle-assess-1": "truongchuyen/maths/assessments.html?part=A01-C01-S1",
+    "triangle-assess-2": "truongchuyen/maths/assessments.html?part=A01-C01-S2",
+    "triangle-assess-3": "truongchuyen/maths/assessments.html?part=A01-C01-S3",
+    "knowledge-map": "truongchuyen/maths/knowledge-map.html",
+    "geometry-diagrams": "truongchuyen/maths/geometry-diagrams.html",
     "circle": "truongchuyen/maths/foundations-reader.html?id=A01-C02",
     "similarity": "truongchuyen/maths/foundations-reader.html?id=A01-C03",
     "analytic": "truongchuyen/maths/foundations-reader.html?id=A01-C04",
@@ -137,9 +141,9 @@ def run_case(browser, label: str, target: str, device: str, viewport: tuple[int,
             page.screenshot(path=str(OUT / f"{label}-{device}-en.png"))
         elif label == "competitions":
             page.locator(".m-competition-card").last.wait_for(timeout=18000)
-            check(page.locator(".m-competition-card").count()==10, "expected 10 indexed competitions")
+            check(page.locator(".m-competition-card").count()==12, "expected 12 indexed competitions including VMO and TST")
             page.locator("#compLevel").select_option("3")
-            check(page.locator(".m-competition-card").count()<10, "level filter is not operational")
+            check(page.locator(".m-competition-card").count()<12, "level filter is not operational")
             page.locator("#compLevel").select_option("all")
             page.locator("#compSearch").fill("IMO")
             check(page.locator(".m-competition-card").count()>=1, "search failed")
@@ -147,12 +151,35 @@ def run_case(browser, label: str, target: str, device: str, viewport: tuple[int,
             check(page.locator(".m-year-resource").count()==4,
                   "year-index expected four verified 2025 source links")
             page.locator("#compYear").select_option("2026")
-            check(page.locator(".m-year-resource").count()==5,
-                  "year-index expected five verified 2026 source links")
-            check(page.locator(".m-year-resource a[href^='https://']").count()==5,
-                  "every 2026 year entry requires a source URL")
+            check(page.locator(".m-year-resource").count()==8,
+                  "year-index expected eight 2026 source links including VMO and TST index")
+            check(page.locator(".m-year-resource a[href^='https://']").count()==8,
+                  "every 2026 year entry requires an external source URL")
             page.screenshot(path=str(OUT / f"{label}-{device}.png"))
             check(horizontal_overflow(page)<=4, f"competitions/{device}: overflow")
+        elif label == "knowledge-map":
+            page.locator("#kmCards article").first.wait_for(timeout=18000)
+            check(page.locator("#kmCards article").count()==27, "knowledge map should have 27 concept cards")
+            check(page.locator("#kmDiagram path[marker-end]").count()>=20, "prerequisite graph needs visible dependency arrows")
+            page.locator("#kmGrade").select_option("8")
+            check(0<page.locator("#kmCards article").count()<27, "grade filtering not effective")
+            page.locator("#kmGrade").select_option("all")
+            page.locator("#kmLevel").select_option("3")
+            check(0<page.locator("#kmCards article").count()<27, "level filtering not effective")
+            page.locator("#kmLevel").select_option("all")
+            page.locator("#kmSearch").fill("GEO-TRI-STEW-01")
+            check(page.locator("#kmCards article").count()==1, "concept-code lookup failed")
+            check(page.locator("#kmCards a[href*='A01-C01-S2']").count()==1, "missing concept-to-theory link")
+            page.locator("#en").click()
+            check(page.locator("html").get_attribute("lang")=="en", "knowledge-map language switch failed")
+            check(horizontal_overflow(page)<=4, "knowledge map horizontal overflow outside its scroll container")
+            page.screenshot(path=str(OUT / f"{label}-{device}.png"))
+        elif label == "geometry-diagrams":
+            check(page.locator("svg[role=img]").count()==3, "Stewart/Ceva/Menelaus diagrams absent")
+            check(page.locator("#stewart").count()==1 and page.locator("#ceva").count()==1 and page.locator("#menelaus").count()==1, "missing diagram section")
+            check(page.locator("a[href*='A01-C01-S2']").count()>=1, "no theory-to-practice link")
+            check(horizontal_overflow(page)<=4, "diagram layout overflows screen")
+            page.screenshot(path=str(OUT / f"{label}-{device}.png"))
         elif label == "invariants":
             page.locator("#mReaderTools").wait_for(timeout=30000)
             check(page.locator(".problem").count() >= 24,
