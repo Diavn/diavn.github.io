@@ -31,8 +31,8 @@ SPECS=[
 ("physics-volume11-v66.html","V66",2)]
 if PUBLIC:
     reg=json.loads((ROOT/"physics-resources-v3.json").read_text(encoding="utf-8"))
-    SPECS=[(m["topic_page"],"V724B",2) for m in reg["modules"]]+[(v["candidate_page"],"V724B",2) for v in reg["master_series"]["volumes"]]
-    SPECS += [("topic-eng-mat01.html","V724B",2),("topic-eng-mat02.html","V724B",2)]
+    SPECS=[(m["topic_page"],"V724C",2) for m in reg["modules"]]+[(v["candidate_page"],"V724C",2) for v in reg["master_series"]["volumes"]]
+    SPECS += [("topic-eng-mat01.html","V724C",2),("topic-eng-mat02.html","V724C",2)]
     assert len(SPECS)==57 and len({x[0] for x in SPECS})==57
 class Reader(HTMLParser):
     def __init__(self):
@@ -111,8 +111,8 @@ ID=re.compile(r"\b(?:ENG-MAT0[12]|PHY(?:104|105|(?:101|102|103|201|202|203|204|2
 assert ID.fullmatch("PHY202-C-V722-1.1")
 assert ID.fullmatch("PHY202-C-V723J-1")
 assert ID.fullmatch("PHY203-B-V723L-1.1")
-assert ID.fullmatch("PHY202-D-V724B-04.3")
-assert ID.fullmatch("PHY202-E-V724B-03.3")
+assert ID.fullmatch("PHY202-D-V724C-04.3")
+assert ID.fullmatch("PHY202-E-V724C-03.3")
 assert not ID.fullmatch("PHY203-B-V723L")
 expected={}
 for filename,version,num in SPECS:
@@ -162,54 +162,54 @@ for filename,version,num in SPECS:
             else:b.append(fmt(value))
         (OUT/(stem+".tex")).write_text(pre+"\n\n"+"\n\n".join(b)+r"\end{document}",encoding="utf-8")
 
-# Separate, cumulative source-traced V03 supplements. The master volume stays
-# authoritative; these derivative PDFs do not replace the full V03.
+# Cumulative supplementary theory and workbook PDFs from master volumes.
 if PUBLIC:
-    src=(ROOT/"physics-volume03-v62.html").read_text(encoding="utf-8")
-    for lang in ("vi","en"):
-        article=re.search(r'<article\b[^>]*lang="'+lang+r'"[^>]*>[\s\S]*?</article>',src).group(0)
-        modules=re.findall(r'<section class="foundation-v[0-9a-z]+" id="((?:ENE|MOM|ROT|GRV)-\d+-'+lang+r')">([\s\S]*?)</section>',article)
-        assert len(modules)>=13 and len({x[0] for x in modules})==len(modules),(lang,len(modules))
-        theory=[]; questions=[]
-        for mid,inner in modules:
-            cut=re.search(r'<h4>(?:Bài tự luyện|Independent practice)</h4>',inner)
-            assert cut,mid
-            theory.append(inner[:cut.start()])
-            heading=re.search(r'<h3>[\s\S]*?</h3>',inner).group(0)
-            questions.append(heading+inner[cut.start():])
-        qids=ID.findall(" ".join(questions))
-        assert len(qids)>=39 and len(set(qids))==len(qids),(lang,qids)
-        answers=[]
-        for para in re.findall(r'<p\b[^>]*>[\s\S]*?</p>',article):
-            found=ID.findall(para)
-            if found and found[0] in qids and "Rubric (5):" in para:
-                answers.append(para)
-        assert sorted(ID.findall(" ".join(answers)))==sorted(qids),(lang,"solution mismatch")
-        for kind,raw,ids in (
-            ("theory","".join(theory),set()),
-            ("workbook","".join(questions)+('<h3>Lời giải và rubric</h3>' if lang=="vi" else '<h3>Solutions and marking</h3>')+"".join(answers),set(qids))):
-            author="TS. Đặng Minh Tuấn" if lang=="vi" else "Dr. Dang Minh Tuan"
-            title={"theory":("V03: Bổ sung lý thuyết","V03: Theory supplements"),"workbook":("V03: Bổ sung bài tập và lời giải","V03: Workbook supplements")}[kind][lang=="en"]
-            key="V03-"+kind+"-supplement"
-            stem=key+"-V724B-"+lang
-            reader=Reader()
-            reader.feed(prepare_figures('<article data-book="'+key+'" lang="'+lang+'"><h2>'+title+'</h2>'+raw+'</article>',stem+".html"))
-            parts=reader.books[(key,lang)]
-            figure_count=sum(v.startswith("FIGTOKEN") for t,v,z in parts)
-            expected[stem]=(author,ids,figure_count)
-            pre=r"\documentclass[11pt,a4paper,openany]{book}\usepackage[margin=22mm]{geometry}\usepackage{fontspec}\setmainfont{DejaVu Serif}\usepackage{amsmath,amssymb,graphicx,xurl,hyperref}\hypersetup{hidelinks}\raggedright\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\setlength{\emergencystretch}{5em}\setcounter{secnumdepth}{0}"
-            pre+=r"\begin{document}\title{V-TALENT Physics\\ "+fmt(title)+r"}\author{"+author+r"}\date{V7.2.4B / "+REV+r"}\maketitle\tableofcontents"
-            b=[fmt("Phần bổ sung từ quyển V03, không phải toàn bộ giáo trình. Chưa thẩm định độc lập." if lang=="vi" else "Supplements from V03, not the entire textbook. Independent review pending.")]
-            for tag,value,sol in parts[1:]:
-                if not value:continue
-                if value.startswith("FIGTOKEN"):
-                    b.append(r"\begin{center}\includegraphics[width=.80\linewidth]{"+value[len("FIGTOKEN"):]+r".pdf}\end{center}")
-                elif tag=="h3":b.append(r"\chapter{"+fmt(value)+"}")
-                elif tag=="h4":b.append(r"\section{"+fmt(value)+"}")
-                else:b.append(fmt(value))
-            (OUT/(stem+".tex")).write_text(pre+"\n\n"+"\n\n".join(b)+r"\end{document}",encoding="utf-8")
+    for volume,source,prefix,minimum in (("V03","physics-volume03-v62.html","ENE|MOM|ROT|GRV",13),("V04","physics-volume04-v63.html","FLU|THM",9)):
+        src=(ROOT/source).read_text(encoding="utf-8")
+        for lang in ("vi","en"):
+            article=re.search(r'<article\b[^>]*lang="'+lang+r'"[^>]*>[\s\S]*?</article>',src).group(0)
+            modules=re.findall(r'<section class="foundation-v[0-9a-z]+" id="((?:'+prefix+r')-\d+-'+lang+r')">([\s\S]*?)</section>',article)
+            assert len(modules)>=minimum and len({x[0] for x in modules})==len(modules),(lang,len(modules))
+            theory=[]; questions=[]
+            for mid,inner in modules:
+                cut=re.search(r'<h4>(?:Bài tự luyện|Independent practice)</h4>',inner)
+                assert cut,mid
+                theory.append(inner[:cut.start()])
+                heading=re.search(r'<h3>[\s\S]*?</h3>',inner).group(0)
+                questions.append(heading+inner[cut.start():])
+            qids=ID.findall(" ".join(questions))
+            assert len(qids)>=minimum*3 and len(set(qids))==len(qids),(lang,qids)
+            answers=[]
+            for para in re.findall(r'<p\b[^>]*>[\s\S]*?</p>',article):
+                found=ID.findall(para)
+                if found and found[0] in qids and "Rubric (5):" in para:
+                    answers.append(para)
+            assert sorted(ID.findall(" ".join(answers)))==sorted(qids),(lang,"solution mismatch")
+            for kind,raw,ids in (
+                ("theory","".join(theory),set()),
+                ("workbook","".join(questions)+('<h3>Lời giải và rubric</h3>' if lang=="vi" else '<h3>Solutions and marking</h3>')+"".join(answers),set(qids))):
+                author="TS. Đặng Minh Tuấn" if lang=="vi" else "Dr. Dang Minh Tuan"
+                title={"theory":(volume+": Bổ sung lý thuyết",volume+": Theory supplements"),"workbook":(volume+": Bổ sung bài tập và lời giải",volume+": Workbook supplements")}[kind][lang=="en"]
+                key=volume+"-"+kind+"-supplement"
+                stem=key+"-V724C-"+lang
+                reader=Reader()
+                reader.feed(prepare_figures('<article data-book="'+key+'" lang="'+lang+'"><h2>'+title+'</h2>'+raw+'</article>',stem+".html"))
+                parts=reader.books[(key,lang)]
+                figure_count=sum(v.startswith("FIGTOKEN") for t,v,z in parts)
+                expected[stem]=(author,ids,figure_count)
+                pre=r"\documentclass[11pt,a4paper,openany]{book}\usepackage[margin=22mm]{geometry}\usepackage{fontspec}\setmainfont{DejaVu Serif}\usepackage{amsmath,amssymb,graphicx,xurl,hyperref}\hypersetup{hidelinks}\raggedright\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\setlength{\emergencystretch}{5em}\setcounter{secnumdepth}{0}"
+                pre+=r"\begin{document}\title{V-TALENT Physics\\ "+fmt(title)+r"}\author{"+author+r"}\date{V7.2.4C / "+REV+r"}\maketitle\tableofcontents"
+                b=[fmt("Phần bổ sung từ quyển "+volume+", không phải toàn bộ giáo trình. Chưa thẩm định độc lập." if lang=="vi" else "Supplements from "+volume+", not the entire textbook. Independent review pending.")]
+                for tag,value,sol in parts[1:]:
+                    if not value:continue
+                    if value.startswith("FIGTOKEN"):
+                        b.append(r"\begin{center}\includegraphics[width=.80\linewidth]{"+value[len("FIGTOKEN"):]+r".pdf}\end{center}")
+                    elif tag=="h3":b.append(r"\chapter{"+fmt(value)+"}")
+                    elif tag=="h4":b.append(r"\section{"+fmt(value)+"}")
+                    else:b.append(fmt(value))
+                (OUT/(stem+".tex")).write_text(pre+"\n\n"+"\n\n".join(b)+r"\end{document}",encoding="utf-8")
 
-assert len(expected)==(118 if PUBLIC else 112)
+assert len(expected)==(122 if PUBLIC else 112)
 report=["V-TALENT Physics PDF review: candidate builds, not independently validated textbooks.","Existing published PDFs (page counts and extracted IDs; not proof of correctness):"]
 for code in ([] if PUBLIC else ["PHY101-A","PHY101-B","PHY102-A","PHY102-B","PHY102-C","PHY102-D"]):
     for lang in ["vi","en"]:
@@ -261,8 +261,8 @@ if PUBLIC:
         code,version,lang=stem.rsplit("-",2)
         pdf=OUT/(stem+".pdf")
         info=subprocess.check_output(["pdfinfo",str(pdf)],text=True)
-        target=supplement_manifest if code.startswith("V03-") else manifest
+        target=supplement_manifest if code.startswith(("V03-","V04-")) else manifest
         target[code+"-"+lang]={"file":pdf.name,"pages":int(re.search(r"^Pages:\s+(\d+)",info,re.M).group(1)),"ids":len(ids),"figures":figures}
-    assert len(manifest)==114 and len(supplement_manifest)==4
+    assert len(manifest)==114 and len(supplement_manifest)==8
     (OUT/"public-manifest.json").write_text(json.dumps(manifest),encoding="utf-8")
     (OUT/"supplement-manifest.json").write_text(json.dumps(supplement_manifest),encoding="utf-8")
