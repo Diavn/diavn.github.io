@@ -1,0 +1,157 @@
+"""Browser smoke tests for V-TALENT reader pages.
+Tests actual HTML/CSS/JS served from the repository, with mobile and desktop
+screenshots. This is a UI integration test, not a mathematical proof audit.
+"""
+from __future__ import annotations
+import contextlib
+import functools
+import http.server
+import json
+from pathlib import Path
+import socketserver
+import threading
+from playwright.sync_api import sync_playwright
+
+REPO = Path(__file__).resolve().parents[2]
+OUT = REPO / "reading-qa-artifacts"
+OUT.mkdir(parents=True, exist_ok=True)
+PORT = 18734
+PAGES = {
+    "g05": "truongchuyen/maths/foundations-reader.html?id=G05",
+    "g06": "truongchuyen/maths/foundations-reader.html?id=G06",
+    "invariants": "truongchuyen/maths/invariants.html",
+    "physics-v04": "truongchuyen/physics/physics-volume04-v63.html",
+}
+VIEWPORTS = {"desktop": (1440, 900), "mobile": (390, 844)}
+RESULTS: list[dict] = []
+
+
+def check(condition: bool, message: str) -> None:
+    if not condition:
+        raise AssertionError(message)
+
+
+def horizontal_overflow(page) -> int:
+    return page.evaluate("Math.max(0, document.documentElement.scrollWidth - window.innerWidth)")
+
+
+def run_case(browser, label: str, target: str, device: str, viewport: tuple[int, int]):
+    context = browser.new_context(viewport={"width": viewport[0], "height": viewport[1]}, locale="en-US")
+    page = context.new_page()
+    errors = []
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    url = f"http://127.0.0.1:{PORT}/{target}"
+    try:
+        page.goto(url, wait_until="domcontentloaded", timeout=45000)
+        if label in {"g05", "g06"}:
+            page.locator("#mReaderTools").wait_for(timeout=30000)
+            page.locator("#practice .exercise").first.wait_for(timeout=15000)
+            check(page.locator("#practice .exercise").count() == 12,
+                  f"{label}: should display all twelve practice items")
+            check(page.locator("#solutions .solution").count() == 12,
+                  f"{label}: should display all twelve complete solutions")
+            check(page.locator("#theory svg").count() >= 1,
+                  f"{label}: expected original explanatory vector diagram")
+            check(page.locator('a[href$=".tex"]').count() == 0,
+                  f"{label}: public LaTeX link remains")
+            check(horizontal_overflow(page) <= 4, f"{label}/{device}: overflow at normal text size")
+            page.screenshot(path=str(OUT / f"{label}-{device}-top.png"))
+            page.locator("#mReaderSize").select_option("xl")
+            font = page.locator("#content").evaluate("(e) => parseFloat(getComputedStyle(e).fontSize)")
+            check(font >= 19.5, f"{label}: A++ did not increase body text to 20px (got {font})")
+            page.locator("#mReaderPaper").select_option("warm")
+            bg = page.locator("body").evaluate("(e) => getComputedStyle(e).backgroundColor")
+            check(bg == "rgb(238, 234, 224)", f"{label}: unexpected warm paper {bg}")
+            page.locator("#mReaderFocus").click()
+            check(page.locator("body").evaluate("(e) => e.classList.contains('m-reading-focus')"),
+                  f"{label}: focus mode not activated")
+            check(page.locator(".layout aside").evaluate("(e) => getComputedStyle(e).display") == "none",
+                  f"{label}: focus mode did not hide TOC sidebar")
+            check(horizontal_overflow(page) <= 4, f"{label}/{device}: overflow after A++ focus")
+            page.screenshot(path=str(OUT / f"{label}-{device}-focus.png"))
+            page.keyboard.press("Escape")
+            check(page.locator("body").evaluate("(e) => !e.classList.contains('m-reading-focus')"),
+                  f"{label}: Escape did not exit focus")
+            page.locator("#en").click()
+            check(page.locator("html").get_attribute("lang") == "en",
+                  f"{label}: English switch failed")
+            check(page.locator("#mReaderSizeLabel").inner_text() == "Text size",
+                  f"{label}: toolbar label not translated")
+            check(page.locator("#practice .exercise").count() == 12 and
+                  page.locator("#solutions .solution").count() == 12,
+                  f"{label}: missing content after language switch")
+            page.locator("#practice").scroll_into_view_if_needed()
+            page.screenshot(path=str(OUT / f"{label}-{device}-problems.png"))
+            page.locator("#mReaderReset").click()
+            check(page.locator("#mReaderSize").input_value() == "normal", f"{label}: reset size failed")
+            check(page.locator("#mReaderPaper").input_value() == "soft", f"{label}: reset paper failed")
+            check(page.locator("#mReaderFocus").get_attribute("aria-pressed") == "false",
+                  f"{label}: reset focus failed")
+        elif label == "invariants":
+            page.locator("#mReaderTools").wait_for(timeout=30000)
+            check(page.locator(".problem").count() >= 24,
+                  "invariants: exercise corpus unexpectedly missing")
+            page.locator("#mReaderFocus").click()
+            check(page.locator(".layout aside").evaluate("(e) => getComputedStyle(e).display") == "none",
+                  "invariants: focus did not hide sidebar")
+            check(horizontal_overflow(page) <= 4, f"invariants/{device}: horizontal overflow")
+            page.screenshot(path=str(OUT / f"{label}-{device}-focus.png"))
+        elif label == "physics-v04":
+            page.locator(".pr-reading .pr-settings").wait_for(timeout=30000)
+            h = page.locator("main > h1")
+            box = h.bounding_box()
+            check(bool(box), "physics-v04: main heading not visible")
+            check(box["x"] >= -4 and box["x"] + box["width"] <= viewport[0] + 5,
+                  f"physics-v04/{device}: title element wider than viewport: {box}")
+            check(h.evaluate("(e) => getComputedStyle(e).whiteSpace") != "nowrap",
+                  "physics-v04: heading has nowrap style")
+            check(page.locator("main > #vi").evaluate("(e) => getComputedStyle(e).display") == "none",
+                  "physics-v04: duplicate VI button still visible")
+            check(page.locator("main > #en").evaluate("(e) => getComputedStyle(e).display") == "none",
+                  "physics-v04: duplicate EN button still visible")
+            check(page.locator(".pr-settings [data-setting=size]").count() == 1,
+                  "physics-v04: missing size preference")
+            check(page.locator(".pr-settings [data-setting=paper]").count() == 1,
+                  "physics-v04: missing paper preference")
+            check(horizontal_overflow(page) <= 4,
+                  f"physics-v04/{device}: page still has horizontal overflow")
+            page.screenshot(path=str(OUT / f"{label}-{device}-top.png"))
+        check(not errors, f"{label}/{device}: JavaScript page errors: {errors[:3]}")
+        RESULTS.append({"page": label, "viewport": device, "status": "pass",
+                        "horizontal_overflow_px": horizontal_overflow(page),
+                        "js_errors": errors})
+    finally:
+        context.close()
+
+
+def main():
+    handler = functools.partial(http.server.SimpleHTTPRequestHandler, directory=str(REPO))
+    class ReuseTCPServer(socketserver.ThreadingTCPServer):
+        allow_reuse_address = True
+    with ReuseTCPServer(("127.0.0.1", PORT), handler) as httpd:
+        worker = threading.Thread(target=httpd.serve_forever, daemon=True)
+        worker.start()
+        try:
+            with sync_playwright() as playwright:
+                browser = playwright.chromium.launch(headless=True, args=["--no-sandbox"])
+                try:
+                    for name, target in PAGES.items():
+                        for device, dimensions in VIEWPORTS.items():
+                            try:
+                                run_case(browser, name, target, device, dimensions)
+                            except Exception as error:
+                                RESULTS.append({"page": name, "viewport": device, "status": "fail",
+                                                "error": str(error)})
+                    print(json.dumps(RESULTS, ensure_ascii=False, indent=2))
+                finally:
+                    browser.close()
+        finally:
+            httpd.shutdown()
+    (OUT / "reading-qa-results.json").write_text(json.dumps(RESULTS, indent=2), encoding="utf-8")
+    failures = [row for row in RESULTS if row["status"] != "pass"]
+    if failures:
+        raise SystemExit(f"{len(failures)} out of {len(RESULTS)} reading UI checks failed")
+
+
+if __name__ == "__main__":
+    main()
