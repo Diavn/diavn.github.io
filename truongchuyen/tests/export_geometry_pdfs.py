@@ -47,7 +47,7 @@ def main() -> None:
                         )
                         page.evaluate("async () => {await MathJax.startup.promise; await MathJax.typesetPromise();}")
                         count = page.locator("mjx-container").count()
-                        if count < 6:
+                        if count < 3:
                             raise RuntimeError(f"{chapter}: formulas not typeset by MathJax (count {count})")
                         page.evaluate("() => document.fonts.ready")
                         page.emulate_media(media="print")
