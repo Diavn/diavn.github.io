@@ -1,7 +1,7 @@
-/* Bilingual original teaching adaptations; topic connections to source indicated without reproducing source statements. */
+/* V-TALENT bilingual original teaching adaptations. Topic pointers are not source text reproductions. */
 window.VTALENT_FOUNDATIONS={
-  "edition": "1.1 · 2026-11-29",
-  "status": "Four online bilingual original teaching adaptations: G01, G02, G03, G04. Internal mathematics review only; no reproduction of source problem text.",
+  "edition": "1.2 · 2026-11-29",
+  "status": "Six bilingual teaching adaptations G01–G06 with 12 newly authored practice items and paired end-of-chapter solutions each; one separate Invariants chapter. Internal editorial QA only.",
   "chapters": [
     {
       "id": "G01",
@@ -889,6 +889,504 @@ window.VTALENT_FOUNDATIONS={
           "Tô xen kẽ dọc chu trình độ dài lẻ buộc đỉnh cuối và đầu cùng màu dù kề nhau; mâu thuẫn.",
           "Alternating colours around an odd cycle forces the last and first adjacent vertices to share a colour, a contradiction.",
           3
+        ]
+      ]
+    },
+    {
+      "id": "G05",
+      "primary": 3,
+      "levels": [
+        2,
+        3,
+        4
+      ],
+      "title": "Pouring Liquids and State Transitions",
+      "titleVi": "Rót chất lỏng và phép chuyển trạng thái",
+      "source": "Adapted from the author-prepared 17-page teaching manuscript Pouring Liquids and State Transitions (v0.3, 2 November 2026), inspired by N. V. Gorbachev’s Topic 3, items 3.1–3.29 (Vietnamese translation by Nguyễn Hữu Điển). The online examples and 12 coded practice questions are new teaching adaptations; the source problems are not reproduced verbatim.",
+      "outcomes": {
+        "vi": [
+          "Biểu diễn trạng thái các bình bằng cặp có thứ tự và mô tả chính xác các thao tác hợp lệ.",
+          "Phân biệt hệ mở có nguồn nước và hệ kín chỉ chuyển nước; chứng minh bảo toàn thể tích.",
+          "Dùng ước chung lớn nhất để loại trừ mục tiêu không thể đạt.",
+          "Xác định số thao tác tối thiểu bằng duyệt theo chiều rộng và giải thích giới hạn của mô hình.",
+          "Lập công thức truy hồi cho bài toán pha loãng lặp lại và phân biệt hội tụ với đạt đúng."
+        ],
+        "en": [
+          "Encode vessel states as ordered pairs and specify legal operations precisely.",
+          "Distinguish open systems with filling/emptying from closed transfer-only systems; prove conservation.",
+          "Apply gcd divisibility obstructions to rule out impossible targets.",
+          "Use breadth-first search to certify a shortest move sequence and explain model boundaries.",
+          "Model repeated dilution by a recurrence and distinguish convergence from exact attainment."
+        ]
+      },
+      "lessons": [
+        {
+          "id": "G05-S1",
+          "levels": [
+            2,
+            3
+          ],
+          "titleVi": "Biểu diễn trạng thái và thao tác hợp lệ",
+          "titleEn": "State encoding and legal moves",
+          "vi": "Với hai bình dung tích a và b, trạng thái là (x,y), trong đó 0≤x≤a, 0≤y≤b. Phép rót từ bình A sang B phải dừng khi A hết hoặc B đầy; không được dừng tùy ý nếu thiếu vạch chia. Hệ mở cho phép thêm nước từ nguồn và đổ bỏ; hệ kín chỉ được chuyển giữa các bình.",
+          "en": "With vessel capacities a and b, a state (x,y) satisfies 0≤x≤a and 0≤y≤b. A legal maximal pour stops when the source is empty or the destination is full. An open system allows filling and emptying; a closed system allows transfers only.",
+          "math": "\\[\\delta=\\min(x,b-y),\\qquad(x,y)\\longmapsto(x-\\delta,y+\\delta).\\]"
+        },
+        {
+          "id": "G05-S2",
+          "levels": [
+            2,
+            3
+          ],
+          "titleVi": "Bảo toàn trong hệ kín",
+          "titleEn": "Conservation in a closed system",
+          "vi": "Khi chuyển δ lít từ bình A sang bình B mà không hao hụt, tổng thể tích của tất cả các bình không đổi. Một đích có tổng khác tổng ban đầu là bất khả thi. Nhưng cùng tổng vẫn chưa chắc có đường đi hợp lệ.",
+          "en": "A lossless transfer of δ units from A to B preserves the sum of all vessel volumes. A target with a different total is impossible. Equal totals alone do not guarantee that a sequence of maximal pours exists.",
+          "math": "\\[(x-\\delta)+(y+\\delta)=x+y.\\]"
+        },
+        {
+          "id": "G05-S3",
+          "levels": [
+            3,
+            4
+          ],
+          "titleVi": "Ước chung lớn nhất và tính đạt được",
+          "titleEn": "Gcd obstructions and reachability",
+          "vi": "Trong mô hình hai bình hệ mở có dung tích nguyên a,b, ban đầu rỗng và chỉ được đổ đầy, làm rỗng hoặc rót tối đa, mọi thể tích đạt được là bội của d=ƯCLN(a,b). Vì vậy không thể đo số t không chia hết cho d. Đây là điều kiện cần; nếu thay đổi mô hình cho phép thì cần chứng minh lại.",
+          "en": "For integral capacities a,b in the standard two-jug open model, starting empty and using fill, empty and maximal pour operations, every reachable amount is divisible by d=gcd(a,b). A target not divisible by d is impossible. Changing the move rules can invalidate a sufficiency claim.",
+          "math": "\\[d=\\gcd(a,b),\\quad d\\mid x,\\;d\\mid y\\quad\\text{at every reachable state}.\\]"
+        },
+        {
+          "id": "G05-S4",
+          "levels": [
+            3,
+            4
+          ],
+          "titleVi": "Tìm đường đi ngắn nhất bằng BFS",
+          "titleEn": "Breadth-first search and shortest paths",
+          "vi": "Xem mỗi trạng thái là một đỉnh, mỗi thao tác hợp lệ là một cạnh có độ dài một bước. Duyệt theo chiều rộng (BFS) thăm các đỉnh theo số bước tăng dần. Lần đầu tới trạng thái đích cho một chứng chỉ tối ưu theo số thao tác, không phải tối thiểu về thời gian hay lượng nước.",
+          "en": "Build a directed graph of legal states, with one edge per permitted operation. Breadth-first search (BFS) explores states in nondecreasing move count: its first target is a shortest solution in moves, not necessarily in time, effort or waste.",
+          "math": "\\[|V|\\le(a+1)(b+1)\\quad\\text{for integer-valued two-vessel states}.\\]"
+        },
+        {
+          "id": "G05-S5",
+          "levels": [
+            3,
+            4
+          ],
+          "titleVi": "Pha loãng lặp lại và giới hạn",
+          "titleEn": "Repeated dilution and limiting values",
+          "vi": "Nếu trộn đều rồi rút tỉ phần α của dung dịch và thay bằng cùng lượng chất lỏng mới có nồng độ q, nồng độ sau một lần là (1−α)c+αq. Với 0<α<1, c_n tiến dần về q, nhưng nói chung không bằng đúng q trong hữu hạn bước.",
+          "en": "After mixing, remove a fraction α and replace it with liquid of concentration q. The resulting concentration is (1−α)c+αq. For 0<α<1, the sequence converges to q, but in general it never equals q in a finite number of operations.",
+          "math": "\\[c_{n+1}=(1-\\alpha)c_n+\\alpha q,\\quad c_n=q+(1-\\alpha)^n(c_0-q).\\]"
+        }
+      ],
+      "theorem": {
+        "nameVi": "Tính chia hết trong bài toán đong nước hệ mở",
+        "nameEn": "Divisibility invariant in open two-jug puzzles",
+        "vi": "Cho hai bình dung tích nguyên a,b, ban đầu đều rỗng; cho phép đổ đầy, làm rỗng và rót tối đa từ bình này sang bình kia. Với d=ƯCLN(a,b), mọi lượng nước ở mỗi bình tại mọi thời điểm đều chia hết cho d.",
+        "en": "Let a,b be positive integer capacities, initially empty, with only fill, empty and maximal-pour operations. Every amount present in either vessel at every reachable state is divisible by d=gcd(a,b).",
+        "proofVi": "Ban đầu x=y=0 chia hết cho d. Đổ đầy cho lượng a hoặc b đều chia hết cho d; làm rỗng cho 0. Khi rót, lượng chuyển δ=min(x,b−y) là bội của d nếu x,y là bội d. Quy nạp qua các thao tác.",
+        "proofEn": "Initially both amounts are zero. Filling gives a or b, each a multiple of d; emptying gives zero. In a maximal pour, δ=min(x,b−y) is a multiple of d when x and y are, so the next state also has the property. Induct on the number of moves.",
+        "levels": [
+          3,
+          4
+        ]
+      },
+      "examples": [
+        {
+          "levels": [
+            2,
+            3
+          ],
+          "nameVi": "Hai bình 3 và 5 lít đo 1 lít",
+          "nameEn": "Measuring one litre with 3- and 5-litre vessels",
+          "qVi": "Hai bình 3 và 5 lít ban đầu rỗng; có nguồn nước và chỗ đổ bỏ, mỗi lần rót phải tối đa. Đo đúng 1 lít.",
+          "qEn": "Two empty vessels hold 3 and 5 litres; filling and emptying are available and pours are maximal. Measure exactly one litre.",
+          "solVi": "(0,0) → (3,0) → (0,3) → (3,3) → (1,5). Có 1 lít trong bình 3 lít sau bốn thao tác.",
+          "solEn": "(0,0) → (3,0) → (0,3) → (3,3) → (1,5). After four moves, one litre remains in the three-litre vessel."
+        },
+        {
+          "levels": [
+            2,
+            3
+          ],
+          "nameVi": "Hệ kín: tổng đúng vẫn chưa đủ",
+          "nameEn": "Closed system: total alone is insufficient",
+          "qVi": "Bình A dung tích 4, bình B dung tích 7; ban đầu (0,6), chỉ rót tối đa giữa hai bình. Có đạt (3,3) không?",
+          "qEn": "Vessels A and B hold 4 and 7 units, start at (0,6), and allow only maximal inter-vessel pours. Is (3,3) reachable?",
+          "solVi": "Không. Chỉ có hai trạng thái (0,6) và (4,2) có thể chuyển qua lại, nên (3,3) không đạt được dù tổng đều bằng 6.",
+          "solEn": "No. Only (0,6) and (4,2) alternate under the legal moves. The target (3,3) has the same total of six but is unreachable."
+        },
+        {
+          "levels": [
+            3
+          ],
+          "nameVi": "Cản trở do ước chung lớn nhất",
+          "nameEn": "A gcd obstruction",
+          "qVi": "Hai bình 6 và 10 lít trong hệ mở, ban đầu rỗng. Có đo 3 lít không?",
+          "qEn": "Can an open system with empty 6- and 10-litre vessels measure exactly three litres?",
+          "solVi": "Không, vì ƯCLN(6,10)=2. Mọi trạng thái hợp lệ đều có lượng nước chẵn trong từng bình, trong khi 3 lẻ.",
+          "solEn": "No. Since gcd(6,10)=2, every achievable vessel content is even, whereas three is odd."
+        },
+        {
+          "levels": [
+            3,
+            4
+          ],
+          "nameVi": "Pha loãng liên tiếp",
+          "nameEn": "Repeated dilution",
+          "qVi": "Bình chứa 8 lít dung dịch chỉ có chất A. Mỗi lần rút 2 lít, thay bằng 2 lít nước, khuấy đều. Sau ba lần còn bao nhiêu lít chất A?",
+          "qEn": "A vessel contains eight litres of pure substance A. Remove two litres, replace them with two litres of water, and mix each time. How much A remains after three rounds?",
+          "solVi": "Mỗi lần giữ lại tỉ phần 6/8=3/4. Lượng A còn 8×(3/4)³=27/8 lít.",
+          "solEn": "Each round retains fraction 6/8=3/4 of A. After three rounds the quantity is 8(3/4)³=27/8 litres."
+        }
+      ],
+      "exercises": [
+        [
+          "Bình A dung tích 3 lít, B dung tích 5 lít đang ở (2,4). Rót tối đa A→B. Trạng thái mới?",
+          "Vessel capacities are (3,5), current state (2,4). Pour maximally A→B. What is the new state?",
+          "(1,5)",
+          "B chỉ thiếu 1 lít; chuyển δ=min(2,5−4)=1 nên còn (1,5).",
+          "B has room for one litre, so δ=min(2,5−4)=1 and the result is (1,5).",
+          2
+        ],
+        [
+          "Hai bình dung tích (4,7), đang ở (0,2). Đổ đầy bình A từ nguồn. Trạng thái mới là gì?",
+          "Capacities (4,7), state (0,2). Fill A from a reservoir. What state results?",
+          "(4,2)",
+          "Phép đổ đầy thay lượng trong A bằng 4, giữ y=2.",
+          "Filling sets A to capacity four while B remains at two.",
+          2
+        ],
+        [
+          "Trong hệ mở, hai bình (3,5) bắt đầu (0,0). Có được đổ đầy bình A trực tiếp không?",
+          "In an open (3,5) jug model starting (0,0), is filling vessel A directly allowed?",
+          "Có / Yes",
+          "Hệ mở có thao tác đổ đầy từ nguồn; kết quả (3,0).",
+          "An open system permits filling from the reservoir, yielding (3,0).",
+          2
+        ],
+        [
+          "Ba bình ban đầu chứa (2,3,1) lít. Trong hệ kín không mất nước, có thể đạt trạng thái tổng 7 lít không?",
+          "Three closed-system vessels initially hold (2,3,1) litres. Can their contents later total seven litres?",
+          "Không / No",
+          "Tổng ban đầu 2+3+1=6 không đổi qua chuyển nước, nên không thể bằng 7.",
+          "The initial total 2+3+1=6 is invariant under lossless transfers.",
+          2
+        ],
+        [
+          "Hai bình 4 và 6 lít ban đầu rỗng, có nguồn và chỗ đổ. Có thể đo 3 lít không?",
+          "Empty jugs of capacities 4 and 6 allow filling, emptying and maximal pouring. Can three litres be measured?",
+          "Không / No",
+          "ƯCLN(4,6)=2, mỗi lượng đạt được đều chẵn; 3 không chia hết cho 2.",
+          "The gcd is two, so all reachable contents are multiples of two.",
+          3
+        ],
+        [
+          "Hai bình 3 và 5 lít trong hệ mở, từ (0,0), cần ít nhất bao nhiêu thao tác để có 1 lít trong một bình?",
+          "For empty open-system (3,5) jugs, what is the minimum number of operations needed to leave one litre in a vessel?",
+          "4",
+          "Dãy (0,0)→(3,0)→(0,3)→(3,3)→(1,5) có 4 thao tác. Liệt kê các trạng thái ở độ sâu BFS 0–3 cho thấy chưa có 1 lít, nên tối ưu.",
+          "Four moves suffice via (0,0)→(3,0)→(0,3)→(3,3)→(1,5). Exhaustive BFS layers 0–3 contain no state with one litre, proving optimality.",
+          3
+        ],
+        [
+          "Hai bình 3 và 5 lít trong hệ mở, ban đầu rỗng. Ít nhất bao nhiêu thao tác để có 4 lít?",
+          "Empty open-system jugs of capacities 3 and 5: minimum operations to measure four litres?",
+          "6",
+          "Dãy (0,0)→(0,5)→(3,2)→(0,2)→(2,0)→(2,5)→(3,4). BFS cho thấy không có đích ở các độ sâu 0–5.",
+          "The path (0,0)→(0,5)→(3,2)→(0,2)→(2,0)→(2,5)→(3,4) has six moves; BFS finds no goal at depths 0–5.",
+          3
+        ],
+        [
+          "Hệ kín hai bình dung tích 4 và 7 lít, ban đầu (0,6), chỉ rót tối đa. Có thể đạt (3,3) không?",
+          "In a closed (4,7) vessel system starting (0,6) with maximal pours only, is (3,3) reachable?",
+          "Không / No",
+          "Trạng thái duy nhất có thể đạt là (0,6) và (4,2). Không có (3,3).",
+          "The legal reachable states are exactly (0,6) and (4,2); (3,3) is absent.",
+          3
+        ],
+        [
+          "Bình 12 lít chứa dung dịch có một chất tan duy nhất, mỗi vòng rút 1/4 và thay bằng nước, khuấy đều. Sau hai vòng còn bao nhiêu lít chất ban đầu?",
+          "A 12-litre vessel initially holds pure A. Each round removes one quarter and replaces it with water. How much A remains after two rounds?",
+          "27/4 lít",
+          "Lượng A còn 12×(3/4)²=27/4=6,75 lít.",
+          "A retained after two rounds is 12(3/4)²=27/4=6.75 litres.",
+          3
+        ],
+        [
+          "Hai bình 2 và 7 lít trong hệ mở, ban đầu rỗng. Tối thiểu bao nhiêu thao tác để có 1 lít?",
+          "For empty open-system vessels of capacities 2 and 7, what is the minimum moves required for one litre?",
+          "6",
+          "Dãy (0,0)→(0,7)→(2,5)→(0,5)→(2,3)→(0,3)→(2,1) có 6 thao tác, BFS xác nhận không có đường ngắn hơn.",
+          "A six-move path is (0,0)→(0,7)→(2,5)→(0,5)→(2,3)→(0,3)→(2,1). Exhaustive BFS confirms no shorter solution.",
+          4
+        ],
+        [
+          "Nồng độ ban đầu 0,7; thay mỗi vòng 1/4 bằng dung dịch có nồng độ 0,3. Sau hai vòng nồng độ bằng bao nhiêu?",
+          "Initial concentration 0.7; each round replaces one quarter with fluid of concentration 0.3. Find concentration after two rounds.",
+          "0.525",
+          "Công thức c₂=0,3+(3/4)²(0,7−0,3)=0,3+0,225=0,525.",
+          "Using c₂=0.3+(3/4)²(0.7−0.3)=0.525.",
+          4
+        ],
+        [
+          "Trong hệ kín chỉ rót tối đa, hai trạng thái cùng tổng thể tích thì luôn chuyển được giữa chúng?",
+          "In a maximal-pour closed system, does equal total volume guarantee a path between any two states?",
+          "Không / No",
+          "Đó chỉ là điều kiện cần. Ví dụ bình (4,7) từ (0,6) không thể tới (3,3) dù tổng đều là 6.",
+          "Equal total is necessary, not sufficient: capacities (4,7), from (0,6) the target (3,3) is unreachable.",
+          4
+        ]
+      ]
+    },
+    {
+      "id": "G06",
+      "primary": 3,
+      "levels": [
+        2,
+        3,
+        4
+      ],
+      "title": "Weighing Puzzles, Information Theory and Decision Trees",
+      "titleVi": "Bài toán cân, lý thuyết thông tin và cây quyết định",
+      "source": "Adapted from the author-prepared 14-page teaching manuscript Weighing Puzzles (v0.4, 2 November 2026), drawing on the theme of N. V. Gorbachev's Topic 4, items 4.1–4.55 (Vietnamese translation by Nguyễn Hữu Điển). Online examples and 12 coded exercises are newly authored teaching adaptations; source problems are not reproduced.",
+      "outcomes": {
+        "vi": [
+          "Xác định loại cân và số kết quả một phép cân cung cấp.",
+          "Đếm số giả thuyết có thể xảy ra và tính cận dưới về số phép cân.",
+          "Thiết kế chiến lược thích ứng tìm một đồng xu nhẹ hơn trong thời gian tồi nhất tối ưu.",
+          "Phân biệt đồng xu giả đã biết nhẹ hơn với đồng xu chưa biết nặng hay nhẹ.",
+          "Giải thích khác biệt giữa cây quyết định cân đĩa, cân điện tử và hệ tam phân cân bằng."
+        ],
+        "en": [
+          "Specify the measuring instrument and the possible outcomes of a weighing.",
+          "Count admissible hypotheses and derive information-theoretic lower bounds.",
+          "Design optimal worst-case strategies for one known-lighter counterfeit coin.",
+          "Distinguish known-direction from unknown-heavy-or-light counterfeit puzzles.",
+          "Explain ternary balance trees, digital weighing and balanced ternary weights."
+        ]
+      },
+      "lessons": [
+        {
+          "id": "G06-S1",
+          "levels": [
+            2,
+            3
+          ],
+          "titleVi": "Mỗi loại cân cho loại thông tin khác nhau",
+          "titleEn": "Specify the instrument and its outcomes",
+          "vi": "Cân đĩa đối xứng có tối đa ba kết quả: trái nặng, cân bằng, phải nặng. Cân điện tử hiện số khối lượng có thể có nhiều kết quả khác nhau; không áp dụng máy móc giới hạn ba nhánh.",
+          "en": "An equal-arm balance yields at most three results: left heavier, equal, right heavier. A precise digital scale may report many numerical results and should not be treated as ternary.",
+          "math": "\\[\\text{Balance outcomes}=\\{L,E,R\\}.\\]"
+        },
+        {
+          "id": "G06-S2",
+          "levels": [
+            2,
+            3
+          ],
+          "titleVi": "Giả thuyết và cây quyết định",
+          "titleEn": "Hypotheses and adaptive decision trees",
+          "vi": "Mỗi giả thuyết là một tình huống xác định đầy đủ, chẳng hạn 'đồng xu 5 nhẹ hơn' khác 'đồng xu 5 nặng hơn'. Chiến lược cân tối ưu phải xử lý mọi nhánh kết quả, không chỉ một lộ trình thuận lợi.",
+          "en": "A hypothesis is a fully specified state, such as 'coin 5 is light' versus 'coin 5 is heavy'. A complete adaptive weighing strategy must account for all possible outcome branches, not one successful path.",
+          "math": "\\[\\text{hypotheses }H\\ \\Longrightarrow\\ H\\le 3^k\\ \\text{is necessary for }k\\text{ balance weighings}.\\]"
+        },
+        {
+          "id": "G06-S3",
+          "levels": [
+            3,
+            4
+          ],
+          "titleVi": "Một đồng xu biết chắc nhẹ hơn",
+          "titleEn": "Searching for one known-lighter coin",
+          "vi": "Nếu chính xác một trong n đồng xu là nhẹ hơn và các đồng còn lại như nhau, tách nhóm gần bằng nhau và cân hai nhóm cùng số lượng. Nhánh nghi vấn giảm còn tối đa ⌈n/3⌉, nên số lần cân ít nhất trong tình huống xấu nhất là ⌈log₃n⌉.",
+          "en": "With one known-lighter coin among n otherwise identical coins, split candidates into three nearly equal sets and weigh two equal-sized sets. Each outcome leaves at most ceil(n/3) candidates. The exact optimal worst-case count is ceil(log_3 n).",
+          "math": "\\[k_{\\min}=\\left\\lceil\\log_3 n\\right\\rceil\\quad(n\\ge 2).\\]"
+        },
+        {
+          "id": "G06-S4",
+          "levels": [
+            3,
+            4
+          ],
+          "titleVi": "Khi không biết đồng xu nặng hay nhẹ",
+          "titleEn": "Unknown heavy or light counterfeit",
+          "vi": "Mỗi đồng xu nghi vấn tạo hai giả thuyết, nặng hoặc nhẹ, nên có 2n khả năng. Cận 2n≤3^k chỉ là cần, không đủ: phép cân đĩa hai bên phải chứa số đồng xu bằng nhau và kết quả đối xứng hạn chế cấu trúc cây.",
+          "en": "Each suspect coin yields two hypotheses, heavy or light, giving 2n in total. The condition 2n≤3^k is necessary but not sufficient: equal-sized comparison pans and outcome symmetry constrain what decision trees can actually be realised.",
+          "math": "\\[H=2n,\\quad 2n\\le 3^k\\ \\text{(necessary only)}.\\]"
+        },
+        {
+          "id": "G06-S5",
+          "levels": [
+            3,
+            4
+          ],
+          "titleVi": "Hệ tam phân cân bằng và cân điện tử",
+          "titleEn": "Balanced ternary and digital weighing",
+          "vi": "Với cân đĩa và các quả cân khối lượng 1,3,9 đơn vị, có thể đặt quả cân ở cả hai bên: ví dụ 8=9−1. Nếu cân điện tử có độ chính xác lý tưởng và số đồng xu lấy từ mỗi túi khác nhau, một phép cân có thể mã hóa nhiều giả thuyết.",
+          "en": "On an equal-arm balance, weights 1,3,9 can be placed on either pan, so 8=9−1 can be represented. An ideal digital scale can encode many hypotheses in a single precise reading by sampling different counts from different bags.",
+          "math": "\\[m=\\sum_{j=0}^{r}\\varepsilon_j3^j,\\qquad\\varepsilon_j\\in\\{-1,0,1\\}.\\]"
+        }
+      ],
+      "theorem": {
+        "nameVi": "Số lần cân tối ưu khi đồng xu giả chắc chắn nhẹ hơn",
+        "nameEn": "Optimal search for a known-lighter counterfeit",
+        "vi": "Trong n≥2 đồng xu giống nhau, chính xác một đồng xu đã biết là nhẹ hơn. Với cân đĩa đối xứng, số lần cân ít nhất trong trường hợp xấu nhất để xác định đồng xu ấy là ⌈log₃n⌉.",
+        "en": "Among n≥2 visually identical coins, exactly one is known to be lighter. The minimum worst-case number of equal-arm balance weighings required to identify it is ceil(log_3 n).",
+        "proofVi": "Cây quyết định k phép cân có nhiều nhất 3^k lá, nên n≤3^k. Ngược lại, chia n nghi vấn thành ba nhóm có kích thước chênh nhau không quá một, cân hai nhóm có cùng số lượng (điều chỉnh cách chia theo n mod 3). Mỗi kết quả để lại không quá ⌈n/3⌉ nghi vấn; lặp cho tới một đồng xu.",
+        "proofEn": "A depth-k ternary decision tree has at most 3^k leaves, so n≤3^k. Conversely, partition n candidates into three groups of sizes differing by at most one, comparing two equally sized groups (choose sizes according to n mod 3). Each outcome leaves at most ceil(n/3) suspects. Repeating attains the lower bound.",
+        "levels": [
+          3,
+          4
+        ]
+      },
+      "examples": [
+        {
+          "levels": [
+            2,
+            3
+          ],
+          "nameVi": "Ba đồng xu, một đồng chắc chắn nhẹ hơn",
+          "nameEn": "Three coins, one known to be lighter",
+          "qVi": "Ba đồng xu A,B,C giống nhau, một đồng nhẹ hơn. Tìm bằng một lần cân.",
+          "qEn": "Three identical-looking coins A,B,C contain exactly one lighter coin. Find it in one weighing.",
+          "solVi": "Cân A với B. Nếu cân bằng thì C nhẹ; nếu lệch thì đồng ở bên nhẹ là giả. Ba kết quả xác định ba đồng xu.",
+          "solEn": "Weigh A against B. If equal, C is light; otherwise the coin on the lighter pan is the counterfeit. Three outcomes identify three possibilities."
+        },
+        {
+          "levels": [
+            3
+          ],
+          "nameVi": "Chín đồng xu và hai phép cân",
+          "nameEn": "Nine coins and two weighings",
+          "qVi": "Một trong chín đồng xu nhẹ hơn. Vì sao hai lần cân là đủ và tối ưu?",
+          "qEn": "Exactly one of nine coins is lighter. Why do two weighings suffice and why is this optimal?",
+          "solVi": "Chia ba nhóm 3–3–3, cân 3 với 3 để xác định nhóm chứa đồng giả; sau đó cân 1 với 1 trong nhóm ba. Một lần chỉ có ba kết quả <9 nên hai lần là tối ưu.",
+          "solEn": "Split 3–3–3, compare two groups, and then weigh one against one from the selected group of three. One weighing has only three outcomes, fewer than nine, so two are optimal."
+        },
+        {
+          "levels": [
+            3,
+            4
+          ],
+          "nameVi": "Ba đồng nghi vấn nặng hoặc nhẹ, có một đồng chuẩn",
+          "nameEn": "Three suspects, heavy-or-light unknown, plus a genuine coin",
+          "qVi": "Có ba đồng A,B,C; đúng một đồng giả nhưng có thể nặng hay nhẹ; có thêm G chắc chắn chuẩn. Tìm đồng giả và chiều lệch trong hai lần cân.",
+          "qEn": "Among A,B,C exactly one is counterfeit, heavy or light, and G is certified genuine. Identify both the coin and the direction in two weighings.",
+          "solVi": "Cân A với B. Nếu cân bằng, C là giả; cân C với G để biết nặng/nhẹ. Nếu A>B, chỉ còn A nặng hoặc B nhẹ; cân A với G: A>G thì A nặng, cân bằng thì B nhẹ. Trường hợp A<B đối xứng. Sáu giả thuyết không thể phân biệt chỉ qua ba kết quả của một phép cân.",
+          "solEn": "Weigh A versus B. If equal, compare C with G to determine its direction. If A>B, candidates are A-heavy or B-light; compare A with G: heavier means A-heavy, equality means B-light. The A<B case is symmetric. Six hypotheses cannot be resolved by one ternary weighing."
+        },
+        {
+          "levels": [
+            3,
+            4
+          ],
+          "nameVi": "Biểu diễn số 11 bằng quả cân 1,3,9",
+          "nameEn": "Balanced ternary for mass eleven",
+          "qVi": "Với quả cân 1,3,9 đơn vị và một cân đĩa, giải thích cách cân vật khối lượng 11 đơn vị.",
+          "qEn": "Given unit weights 1,3,9 and an equal-arm balance, explain how to measure an 11-unit object.",
+          "solVi": "Vì 11=9+3−1, đặt vật và quả 1 cùng một đĩa; đĩa kia đặt quả 9 và 3. Hai bên cân bằng nếu vật có khối lượng 11.",
+          "solEn": "Since 11=9+3−1, place the object with the 1-unit weight on one pan and the 9- and 3-unit weights on the other."
+        }
+      ],
+      "exercises": [
+        [
+          "Có ba đồng xu giống nhau, biết đúng một đồng nhẹ hơn. Số lần cân đĩa ít nhất?",
+          "Three visually identical coins contain one known-lighter coin. Minimum balance weighings?",
+          "1",
+          "Cân A với B; lệch thì xác định đồng nhẹ, cân bằng thì C nhẹ. Không cần hơn một phép.",
+          "Compare A and B; their relative weights or equality identifies the lighter coin in one weighing.",
+          2
+        ],
+        [
+          "Có chín đồng xu và đúng một đồng nhẹ hơn. Tối thiểu bao nhiêu phép cân đĩa?",
+          "Nine coins with exactly one lighter coin: minimum balance weighings?",
+          "2",
+          "3²=9, hai phép cân đủ bằng chia 3–3–3 rồi 1–1; một phép có tối đa ba kết quả.",
+          "Split 3–3–3 and then compare two of the remaining three. One weighing can distinguish at most three suspects.",
+          2
+        ],
+        [
+          "Cân đĩa đối xứng cho tối đa bao nhiêu loại kết quả trong một lần cân?",
+          "How many outcomes can one equal-arm balance weighing produce?",
+          "3",
+          "Trái nặng, cân bằng, phải nặng.",
+          "Left-heavy, equal, or right-heavy: three outcomes.",
+          2
+        ],
+        [
+          "Có bốn đồng xu, một đồng đã biết nhẹ hơn. Cần tối thiểu bao nhiêu phép cân?",
+          "Four coins contain one known-lighter coin. What is the minimum number of weighings?",
+          "2",
+          "Một phép có tối đa ba kết quả nên chưa đủ cho bốn đồng. Cân 1 với 1; nếu cân bằng cân hai đồng còn lại, nếu lệch biết ngay. Trường hợp xấu nhất hai phép.",
+          "One weighing has at most three outcomes. Compare one against one; if equal, compare the remaining two; otherwise the lighter pan identifies it.",
+          2
+        ],
+        [
+          "Có mười đồng xu, một đồng đã biết nhẹ hơn. Cần tối thiểu bao nhiêu phép cân?",
+          "Ten coins contain one known-lighter coin. Minimum worst-case weighings?",
+          "3",
+          "3²=9<10≤27=3³. Chia gần đều thành 3 nhóm, lặp tối đa ba lần.",
+          "Since 9<10≤27, the ternary bound gives three; near-equal group splitting attains it.",
+          3
+        ],
+        [
+          "Có 27 đồng xu và một đồng đã biết nhẹ hơn. Số lần cân tối ưu là bao nhiêu?",
+          "One known-lighter coin among 27. Optimal worst-case weighing count?",
+          "3",
+          "Chia 9–9–9, rồi 3–3–3 và cuối 1–1. Hai phép chỉ có 9 kết quả, nên ít nhất ba.",
+          "Split into groups 9–9–9, then 3–3–3, then 1–1. Two weighings yield at most nine leaves, so three are optimal.",
+          3
+        ],
+        [
+          "Ba đồng A,B,C có đúng một đồng giả chưa biết nặng hay nhẹ và có thêm G chuẩn. Cần ít nhất bao nhiêu lần cân để tìm đồng giả và chiều lệch?",
+          "Among A,B,C one coin is heavy or light counterfeit; G is known genuine. Minimum balance weighings to identify coin and direction?",
+          "2",
+          "Có sáu giả thuyết nên một phép cân tối đa ba nhánh không đủ. Hai phép đạt được: cân A–B; nếu cân bằng cân C–G, nếu lệch cân A–G và suy luận theo chiều lệch.",
+          "Six hypotheses require at least two weighings. A vs B then C vs G (if equal) or A vs G (if unbalanced) resolves all outcomes.",
+          3
+        ],
+        [
+          "Chín đồng xu, đúng một đồng giả có thể nặng hoặc nhẹ. Chỉ dùng cận 3^k, số phép cân ít nhất theo thông tin là bao nhiêu?",
+          "Nine suspects, exactly one counterfeit either heavy or light. What is the information-theoretic lower bound k, without claiming feasibility?",
+          "3",
+          "Có 18 giả thuyết; 3²=9<18≤3³=27 nên k≥3. Cận chỉ cần, chưa chứng minh làm được.",
+          "There are 18 hypotheses and 3²<18≤3³, giving k≥3; this counting bound does not establish a valid weighing strategy.",
+          3
+        ],
+        [
+          "Với ba quả cân 1,3,9 đặt được ở cả hai đĩa, khối lượng 8 biểu diễn bằng hiệu nào?",
+          "Using 1,3,9 weights on either pan, express mass eight as a signed combination.",
+          "9−1",
+          "Đặt vật 8 cùng quả cân 1 ở một đĩa, quả 9 ở đĩa kia: 8+1=9.",
+          "Put the 8-unit object with the 1-unit weight against the 9-unit weight: 8+1=9.",
+          3
+        ],
+        [
+          "Có 13 đồng xu nghi vấn, đúng một đồng giả nặng hoặc nhẹ, không có đồng chuẩn độc lập. Ba phép cân đĩa có bảo đảm tìm đúng đồng và chiều lệch?",
+          "Thirteen suspects, exactly one heavy-or-light counterfeit, no certified genuine coin. Can three balance weighings always identify both coin and direction?",
+          "Không / No",
+          "Ở phép đầu cân x đồng với x đồng. Nếu lệch, còn 2x giả thuyết định hướng, đòi 2x≤9 nên x≤4. Nếu cân bằng, còn 13−2x đồng nghi vấn mỗi đồng có hai chiều, đòi 2(13−2x)≤9 nên x≥5. Mâu thuẫn.",
+          "Suppose the first comparison uses x versus x coins. An imbalance leaves 2x directed hypotheses, forcing 2x≤9, hence x≤4. A balance leaves 13−2x suspect coins with two directions each, forcing 2(13−2x)≤9, hence x≥5. Contradiction.",
+          4
+        ],
+        [
+          "Có bốn túi, mỗi đồng chuẩn 10g; chỉ một túi có đồng 11g; mỗi túi đủ đồng. Dùng cân điện tử chính xác và lấy lần lượt 1,2,3,4 đồng thì cần bao nhiêu phép cân để xác định túi giả?",
+          "Four bags contain coins normally weighing 10 g, but exactly one bag has 11 g coins. Each bag has enough coins. If we take 1,2,3,4 coins respectively and use an exact digital scale, how many weighings identify the faulty bag?",
+          "1",
+          "Khối lượng chuẩn 10×(1+2+3+4)=100g. Khối lượng đo được 101,102,103 hoặc 104g, sai lệch cho biết túi 1–4, nên một lần đủ.",
+          "The expected mass is 100 g. The measured mass is 101,102,103, or 104 g, and its excess identifies the corresponding bag in one weighing.",
+          4
+        ],
+        [
+          "Dùng quả cân 1,3,9 ở hai đĩa cân, biểu diễn 11 bằng tổng có dấu.",
+          "Using weights 1,3,9 on both sides of a balance, give a signed representation of 11.",
+          "9+3−1",
+          "Vì 11+1=9+3, đặt vật với quả cân 1 một bên và 9,3 bên kia.",
+          "Because 11+1=9+3, place the object and 1 on one pan, and 9 and 3 on the other.",
+          4
         ]
       ]
     }
