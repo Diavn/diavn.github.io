@@ -22,12 +22,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Independently check STEM source arithmetic and 160 assessment entries
+        run: python truongchuyen/tests/verify_stem_math.py
       - name: Install browser test dependencies
         run: |
           python -m pip install --upgrade pip
           python -m pip install playwright==1.57.0
           python -m playwright install --with-deps chromium
-      - name: Test Maths G05/G06/Triangle, Invariants and Physics V04
+      - name: Test Maths STEM, eight lesson quizzes, competition index, Invariants and Physics V04
         run: python truongchuyen/tests/reading_smoke.py
       - name: Save desktop/mobile screenshots and browser results
         uses: actions/upload-artifact@v4
