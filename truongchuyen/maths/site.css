@@ -349,3 +349,18 @@
  .maths-site.m-reading-focus .m-header,.maths-site.m-reading-focus .m-footer{display:initial}
  .maths-site.m-reading-focus .layout aside{display:none}
 }
+
+
+/* Source-labelled advanced geometry figures and reference IDs. */
+.maths-site .m-geometry-figure{
+ max-width:640px;margin:20px auto 28px;padding:15px;
+ border:1px solid #D1DDD5;border-radius:8px;background:#FAF9F4;text-align:center;
+}
+.maths-site .m-geometry-figure svg{display:block;max-width:100%;height:auto}
+.maths-site .m-geometry-figure figcaption{font-size:12px;line-height:1.65;color:#657C74;margin-top:10px}
+.maths-site .m-source-code{font-size:12px;line-height:1.4;color:#597168;margin-inline:8px}
+@media(max-width:560px){.maths-site .m-geometry-figure{padding:8px}}
+@media print{
+ .maths-site.m-reading-focus .m-header,.maths-site.m-reading-focus .m-footer{display:none!important}
+ .maths-site .m-geometry-figure{background:#fff;border-color:#999;break-inside:avoid}
+}
