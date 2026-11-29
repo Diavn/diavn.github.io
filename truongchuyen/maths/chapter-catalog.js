@@ -1,4 +1,4 @@
-/* Chapter catalogue: full HTML status only where authentic content and solutions exist. */
+/* Chapter catalogue: substantive online status requires full text, original exercises, and complete solutions. */
 window.VTALENT_CHAPTERS={
   "updated": "2026-11-29",
   "amcPages": 475,
@@ -428,7 +428,8 @@ window.VTALENT_CHAPTERS={
         ]
       ],
       "onlineUrl": "./foundations-reader.html?id=A01-C01",
-      "editorialNote": "Source-grounded bilingual online edition from AMC 12 Preparation Volume I Chapter 1: 3 lessons, 3 worked examples, 8 original exercises with complete end solutions and vector geometry figure. PDF for this specific online edition not yet hosted; print to PDF from browser."
+      "editorialNote": "Source-grounded bilingual online edition from AMC 12 Preparation Volume I Chapter 1: 3 lessons, 3 worked examples, 8 original exercises with complete end solutions and vector geometry figure. A4 PDF from the online edition is now hosted; no LaTeX source download is shown.",
+      "pdfUrl": "./books/VTalent_Maths_Online_A01-C01.pdf"
     },
     {
       "id": "A01-C02",
@@ -476,7 +477,8 @@ window.VTALENT_CHAPTERS={
         ]
       ],
       "onlineUrl": "./foundations-reader.html?id=A01-C02",
-      "editorialNote": "Source-grounded bilingual author-manuscript conversion: 3 lessons, 3 worked examples, original G09–G16 practice, 8 complete solutions and a new secant/tangent SVG. Browser Print to PDF; no hosted chapter-specific PDF yet."
+      "editorialNote": "Source-grounded bilingual author-manuscript conversion: 3 lessons, 3 worked examples, original G09–G16 practice, 8 complete solutions and a new secant/tangent SVG. Hosted A4 student PDF published through the verified HTML-to-PDF build; source .tex not exposed.",
+      "pdfUrl": "./books/VTalent_Maths_Online_A01-C02.pdf"
     },
     {
       "id": "A01-C03",
