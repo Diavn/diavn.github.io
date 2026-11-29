@@ -5,3 +5,33 @@ body.pr-reading{background:#F6F5F0;color:#20343B}.pr-reading main{color:#20343B}
 
 /* V7.2.3K reading preferences */
 .pr-settings{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;max-width:1160px;margin:auto;padding:5px 16px 9px;font-size:13px}.pr-settings label{display:flex;align-items:center;gap:6px}.pr-settings button,.pr-settings select{font:inherit;color:#20343b;background:#f6f5f0;border:1px solid #b8c7c6;border-radius:6px;padding:5px 9px;min-height:32px}.pr-settings button[aria-pressed=true]{background:#235b55;color:white}.pr-reading[data-pr-size=large] main article{font-size:18px}.pr-reading[data-pr-size=xl] main article{font-size:20px}.pr-reading[data-pr-size=large] main article p,.pr-reading[data-pr-size=large] main article li,.pr-reading[data-pr-size=xl] main article p,.pr-reading[data-pr-size=xl] main article li{font-size:inherit}.pr-reading[data-pr-paper=warm]{background:#eee9dc}.pr-reading[data-pr-paper=warm] .pr-theory{--pr-bg:#e5ecec}.pr-reading[data-pr-paper=warm] .pr-question{--pr-bg:#f2e7d0}.pr-reading[data-pr-paper=warm] .pr-solution,.pr-reading[data-pr-paper=warm] .solutions,.pr-reading[data-pr-paper=warm] .zp-study-solution{--pr-bg:#e4ebdf}.pr-focus main{max-width:790px!important}.pr-focus main>nav,.pr-focus main>button#vi,.pr-focus main>button#en{display:none}.pr-focus .pr-bar>a:not(.pr-help){display:none}.pr-focus .pr-bar .pr-help{margin-left:0}.pr-key>span{font-weight:650}.pr-key span span{padding:0;border:0;background:transparent}@media(max-width:560px){.pr-settings{padding:4px 8px 7px;gap:5px 9px}.pr-settings button,.pr-settings select{min-height:36px}}@media print{.pr-nav,.pr-settings{display:none!important}}
+
+
+/* Unified calm reading palette (matches Mathematics) — 2026-11-29.
+   Theory / question / solution are identified by explicit labels + border,
+   and remain legible in grey-scale and focus mode. */
+body.pr-reading{
+ --reading-theory:#EAF0F3;--reading-theory-edge:#567C8B;
+ --reading-question:#F7F0DF;--reading-question-edge:#9B7846;
+ --reading-solution:#E7F0E9;--reading-solution-edge:#567A62;
+ background:#F5F4EF;color:#21383F;
+}
+.pr-reading .pr-theory{--pr-bg:var(--reading-theory);--pr-edge:var(--reading-theory-edge)}
+.pr-reading .pr-question{--pr-bg:var(--reading-question);--pr-edge:var(--reading-question-edge)}
+.pr-reading .pr-solution,.pr-reading .solutions,.pr-reading .zp-study-solution{--pr-bg:var(--reading-solution);--pr-edge:var(--reading-solution-edge)}
+.pr-reading main .pr-block,.pr-reading main details.pr-solution,.pr-reading main .solutions,.pr-reading main .zp-study-solution{
+ line-height:1.82;color:#21383F;border:1px solid #D5DFDA;border-left:4px solid var(--pr-edge);border-radius:5px;
+}
+.pr-reading main .pr-block.pr-theory{border-color:#CADAE0;border-left-color:var(--reading-theory-edge)}
+.pr-reading main .pr-block.pr-question{border-color:#E7D9BC;border-left-color:var(--reading-question-edge)}
+.pr-reading main .pr-block.pr-solution,.pr-reading main .solutions,.pr-reading main details.pr-solution{border-color:#C8DDCE;border-left-color:var(--reading-solution-edge)}
+.pr-reading main .pr-label{font-size:.78rem;color:#34565B}
+.pr-reading main .pr-question .pr-label{color:#75582B}
+.pr-reading main .pr-solution .pr-label{color:#3D6548}
+.pr-reading main .pr-block p,.pr-reading main .pr-block li,.pr-reading main .solutions p{line-height:1.82}
+.pr-reading main mjx-container[display="true"]{max-width:100%;overflow-x:auto;padding:5px 0}
+.pr-reading[data-pr-paper=warm]{background:#EEEAE0}
+.pr-reading[data-pr-paper=warm] .pr-theory{--pr-bg:#E5EBEB}
+.pr-reading[data-pr-paper=warm] .pr-question{--pr-bg:#F1E7D5}
+.pr-reading[data-pr-paper=warm] .pr-solution,.pr-reading[data-pr-paper=warm] .solutions,.pr-reading[data-pr-paper=warm] .zp-study-solution{--pr-bg:#E4EBDD}
+@media print{.pr-reading main .pr-block,.pr-reading main .solutions,.pr-reading main details.pr-solution{background:white!important;border-color:#888!important}}
