@@ -1,4 +1,4 @@
-/* Bilingual original formative assessments. */
+/* Bilingual 20-item formative assessments, indexed by source-grounded lessons. */
 window.VTALENT_MATH_ASSESSMENTS={
   "version": "A01-C05/C06-2026-11-29",
   "notes": "A01-C05: 3x20; A01-C06: 5x20 when completed. Original formative bilingual tasks, no psychometric calibration; not official contest questions.",
@@ -2366,6 +2366,398 @@ window.VTALENT_MATH_ASSESSMENTS={
               "answer": 0,
               "explanationVi": "Vì không có vectơ trong 3D",
               "explanationEn": "Vì phép quay không thể mô tả bằng ma trận"
+            }
+          ]
+        },
+        {
+          "id": "A01-C06-S3",
+          "titleVi": "6.3 Quang học, camera và góc nhìn",
+          "titleEn": "6.3 Optics, cameras and field of view",
+          "questions": [
+            {
+              "vi": "Camera có góc nhìn ngang 90° và cách tường vuông góc 2 m. Tìm chiều rộng nhìn thấy.",
+              "en": "Camera horizontal field angle 90°, perpendicular wall distance 2 m. Visible width?",
+              "options": [
+                "4 m",
+                "2 m",
+                "8 m",
+                "2√3 m"
+              ],
+              "optionsEn": [
+                "4 m",
+                "2 m",
+                "8 m",
+                "2√3 m"
+              ],
+              "answer": 0,
+              "explanationVi": "W=2·2tan(90/2°)=4 m.",
+              "explanationEn": "W=2×2×tan(90/2°)=4 m."
+            },
+            {
+              "vi": "Camera có góc nhìn ngang 90° và cách tường vuông góc 3 m. Tìm chiều rộng nhìn thấy.",
+              "en": "Camera horizontal field angle 90°, perpendicular wall distance 3 m. Visible width?",
+              "options": [
+                "6 m",
+                "3 m",
+                "9 m",
+                "3√3 m"
+              ],
+              "optionsEn": [
+                "6 m",
+                "3 m",
+                "9 m",
+                "3√3 m"
+              ],
+              "answer": 0,
+              "explanationVi": "W=2·3tan(90/2°)=6 m.",
+              "explanationEn": "W=2×3×tan(90/2°)=6 m."
+            },
+            {
+              "vi": "Camera có góc nhìn ngang 90° và cách tường vuông góc 4 m. Tìm chiều rộng nhìn thấy.",
+              "en": "Camera horizontal field angle 90°, perpendicular wall distance 4 m. Visible width?",
+              "options": [
+                "8 m",
+                "4 m",
+                "16 m",
+                "4√3 m"
+              ],
+              "optionsEn": [
+                "8 m",
+                "4 m",
+                "16 m",
+                "4√3 m"
+              ],
+              "answer": 0,
+              "explanationVi": "W=2·4tan(90/2°)=8 m.",
+              "explanationEn": "W=2×4×tan(90/2°)=8 m."
+            },
+            {
+              "vi": "Camera có góc nhìn ngang 60° và cách tường vuông góc 3 m. Tìm chiều rộng nhìn thấy.",
+              "en": "Camera horizontal field angle 60°, perpendicular wall distance 3 m. Visible width?",
+              "options": [
+                "2√3 m",
+                "6√3 m",
+                "3√3 m",
+                "3 m"
+              ],
+              "optionsEn": [
+                "2√3 m",
+                "6√3 m",
+                "3√3 m",
+                "3 m"
+              ],
+              "answer": 0,
+              "explanationVi": "W=2·3tan(60/2°)=2√3 m.",
+              "explanationEn": "W=2×3×tan(60/2°)=2√3 m."
+            },
+            {
+              "vi": "Camera có góc nhìn ngang 60° và cách tường vuông góc 6 m. Tìm chiều rộng nhìn thấy.",
+              "en": "Camera horizontal field angle 60°, perpendicular wall distance 6 m. Visible width?",
+              "options": [
+                "4√3 m",
+                "6√3 m",
+                "12√3 m",
+                "6 m"
+              ],
+              "optionsEn": [
+                "4√3 m",
+                "6√3 m",
+                "12√3 m",
+                "6 m"
+              ],
+              "answer": 0,
+              "explanationVi": "W=2·6tan(60/2°)=4√3 m.",
+              "explanationEn": "W=2×6×tan(60/2°)=4√3 m."
+            },
+            {
+              "vi": "Camera có góc nhìn ngang 60° và cách tường vuông góc 9 m. Tìm chiều rộng nhìn thấy.",
+              "en": "Camera horizontal field angle 60°, perpendicular wall distance 9 m. Visible width?",
+              "options": [
+                "6√3 m",
+                "3√3 m",
+                "9√3 m",
+                "18 m"
+              ],
+              "optionsEn": [
+                "6√3 m",
+                "3√3 m",
+                "9√3 m",
+                "18 m"
+              ],
+              "answer": 0,
+              "explanationVi": "W=2·9tan(60/2°)=6√3 m.",
+              "explanationEn": "W=2×9×tan(60/2°)=6√3 m."
+            },
+            {
+              "vi": "Camera có góc nhìn ngang 60° và cách tường vuông góc 5 m. Tìm chiều rộng nhìn thấy.",
+              "en": "Camera horizontal field angle 60°, perpendicular wall distance 5 m. Visible width?",
+              "options": [
+                "10/√3 m",
+                "5/√3 m",
+                "10√3 m",
+                "5 m"
+              ],
+              "optionsEn": [
+                "10/√3 m",
+                "5/√3 m",
+                "10√3 m",
+                "5 m"
+              ],
+              "answer": 0,
+              "explanationVi": "W=2·5tan(60/2°)=10/√3 m.",
+              "explanationEn": "W=2×5×tan(60/2°)=10/√3 m."
+            },
+            {
+              "vi": "Camera có góc nhìn ngang 60° và cách tường vuông góc 10 m. Tìm chiều rộng nhìn thấy.",
+              "en": "Camera horizontal field angle 60°, perpendicular wall distance 10 m. Visible width?",
+              "options": [
+                "20/√3 m",
+                "10/√3 m",
+                "20√3 m",
+                "10 m"
+              ],
+              "optionsEn": [
+                "20/√3 m",
+                "10/√3 m",
+                "20√3 m",
+                "10 m"
+              ],
+              "answer": 0,
+              "explanationVi": "W=2·10tan(60/2°)=20/√3 m.",
+              "explanationEn": "W=2×10×tan(60/2°)=20/√3 m."
+            },
+            {
+              "vi": "Camera φ=90°, W=14 m. Tìm d.",
+              "en": "Camera φ=90°, W=14 m. Find d.",
+              "options": [
+                "7 m",
+                "14 m",
+                "3.5 m",
+                "28 m"
+              ],
+              "optionsEn": [
+                "7 m",
+                "14 m",
+                "3.5 m",
+                "28 m"
+              ],
+              "answer": 0,
+              "explanationVi": "d=W/2=7 m.",
+              "explanationEn": "d=W/2=7 m."
+            },
+            {
+              "vi": "Camera φ=60°, W=4√3 m. Tìm d.",
+              "en": "Camera φ=60°, W=4√3 m. Find d.",
+              "options": [
+                "6 m",
+                "12 m",
+                "3 m",
+                "4 m"
+              ],
+              "optionsEn": [
+                "6 m",
+                "12 m",
+                "3 m",
+                "4 m"
+              ],
+              "answer": 0,
+              "explanationVi": "d=W√3/2=6 m.",
+              "explanationEn": "d=W√3/2=6 m."
+            },
+            {
+              "vi": "Camera φ=90°, d=5 m, W=10 m. Khi d tăng thành 15 m, W mới?",
+              "en": "Camera φ=90°, d rises from 5 m to 15 m, original W=10 m. New W?",
+              "options": [
+                "30 m",
+                "15 m",
+                "20 m",
+                "10 m"
+              ],
+              "optionsEn": [
+                "30 m",
+                "15 m",
+                "20 m",
+                "10 m"
+              ],
+              "answer": 0,
+              "explanationVi": "W∝d nên tăng gấp ba lên 30 m.",
+              "explanationEn": "With φ fixed, W∝d and triples to 30 m."
+            },
+            {
+              "vi": "Với cùng góc nhìn φ, tăng khoảng cách từ d lên 2d ảnh hưởng W thế nào?",
+              "en": "At fixed field angle φ, doubling camera-wall distance changes W how?",
+              "options": [
+                "Gấp đôi",
+                "Không đổi",
+                "Gấp bốn",
+                "Giảm một nửa"
+              ],
+              "optionsEn": [
+                "Gấp đôi",
+                "Doubles",
+                "Unchanged",
+                "Quadruples",
+                "Halves"
+              ],
+              "answer": 0,
+              "explanationVi": "W=2d tan(φ/2), nên tỉ lệ thuận d.",
+              "explanationEn": "W=2d tan(φ/2), hence linear scaling."
+            },
+            {
+              "vi": "Tại d=5 m, W=10 m, góc nhìn ngang φ?",
+              "en": "At distance d=5 m and W=10 m, what is the full field angle φ?",
+              "options": [
+                "90°",
+                "45°",
+                "60°",
+                "120°"
+              ],
+              "optionsEn": [
+                "90°",
+                "45°",
+                "60°",
+                "120°"
+              ],
+              "answer": 0,
+              "explanationVi": "tan(φ/2)=W/(2d)=1, nên φ=90°.",
+              "explanationEn": "tan(φ/2)=1, so φ=90°."
+            },
+            {
+              "vi": "Tại d=5 m, W=10/√3 m, góc nhìn ngang φ?",
+              "en": "At d=5 m, W=10/√3 m, what is φ?",
+              "options": [
+                "60°",
+                "30°",
+                "90°",
+                "120°"
+              ],
+              "optionsEn": [
+                "60°",
+                "30°",
+                "90°",
+                "120°"
+              ],
+              "answer": 0,
+              "explanationVi": "tan(φ/2)=1/√3, nên φ=60°.",
+              "explanationEn": "tan(φ/2)=1/√3, so φ=60°."
+            },
+            {
+              "vi": "Camera φ=60° và d=6 m. Nửa bề rộng w là?",
+              "en": "For φ=60° and d=6 m, what is half-width w?",
+              "options": [
+                "2√3 m",
+                "4√3 m",
+                "6√3 m",
+                "2 m"
+              ],
+              "optionsEn": [
+                "2√3 m",
+                "4√3 m",
+                "6√3 m",
+                "2 m"
+              ],
+              "answer": 0,
+              "explanationVi": "w=d tan30°=2√3 m.",
+              "explanationEn": "w=d tan30°=2√3 m."
+            },
+            {
+              "vi": "Vì sao mô hình dùng nửa góc φ/2?",
+              "en": "Why does the model use half-field angle φ/2?",
+              "options": [
+                "Hai tia biên đối xứng qua trục quang học",
+                "Vì có hai camera",
+                "Vì khoảng cách bị chia đôi",
+                "Vì tường luôn nghiêng"
+              ],
+              "optionsEn": [
+                "Hai tia biên đối xứng qua trục quang học",
+                "Boundary rays are symmetric about the optical axis",
+                "There are two cameras",
+                "Distance is halved",
+                "The wall always tilts"
+              ],
+              "answer": 0,
+              "explanationVi": "Góc nhìn toàn phần chia đều sang hai phía của trục.",
+              "explanationEn": "The full angle is split symmetrically by the optical axis."
+            },
+            {
+              "vi": "Yếu tố nào có thể khiến công thức chiều rộng lý tưởng sai lệch?",
+              "en": "Which effect may invalidate the ideal footprint-width formula?",
+              "options": [
+                "Méo thấu kính hoặc tường nghiêng",
+                "Tường vuông góc hoàn hảo",
+                "Dùng mét làm đơn vị",
+                "Cùng góc nhìn"
+              ],
+              "optionsEn": [
+                "Méo thấu kính hoặc tường nghiêng",
+                "Lens distortion or tilted wall",
+                "Perfect perpendicular wall",
+                "Using metre units",
+                "Fixed field angle"
+              ],
+              "answer": 0,
+              "explanationVi": "Mô hình pinhole giả thiết quang học lý tưởng và tường vuông góc.",
+              "explanationEn": "Pinhole geometry assumes no lens distortion and a perpendicular wall."
+            },
+            {
+              "vi": "Tăng góc nhìn φ khi giữ khoảng cách và 0<φ<180°. W thay đổi?",
+              "en": "Increase φ at fixed distance (0<φ<180°). What happens to W?",
+              "options": [
+                "Tăng",
+                "Giảm",
+                "Không đổi",
+                "Luôn bằng 2d"
+              ],
+              "optionsEn": [
+                "Tăng",
+                "Increases",
+                "Decreases",
+                "Unchanged",
+                "Always equals 2d"
+              ],
+              "answer": 0,
+              "explanationVi": "tan(φ/2) tăng khi φ/2 thuộc (0°,90°).",
+              "explanationEn": "tan(φ/2) increases in that angular interval."
+            },
+            {
+              "vi": "Ở d=4 m thấy W=8 m. Với cùng φ, d=6 m thấy W?",
+              "en": "At d=4 m visible width is 8 m. Same angle at d=6 m; W?",
+              "options": [
+                "12 m",
+                "6 m",
+                "8 m",
+                "16 m"
+              ],
+              "optionsEn": [
+                "12 m",
+                "6 m",
+                "8 m",
+                "16 m"
+              ],
+              "answer": 0,
+              "explanationVi": "Theo đồng dạng W=8·6/4=12 m.",
+              "explanationEn": "Similarity yields W=8·6/4=12 m."
+            },
+            {
+              "vi": "Chỉ biết góc nhìn φ chưa biết d, không thể tìm gì?",
+              "en": "Given φ but not d, what cannot be determined?",
+              "options": [
+                "Chiều rộng tuyệt đối W",
+                "Nửa góc φ/2",
+                "Tỉ số W/d",
+                "Hướng hai tia biên"
+              ],
+              "optionsEn": [
+                "Chiều rộng tuyệt đối W",
+                "Absolute width W",
+                "Half-angle φ/2",
+                "Ratio W/d",
+                "Boundary ray directions"
+              ],
+              "answer": 0,
+              "explanationVi": "W phụ thuộc d; còn tỉ số W/d chỉ phụ thuộc φ.",
+              "explanationEn": "W depends on d; the ratio W/d depends only on φ."
             }
           ]
         }
