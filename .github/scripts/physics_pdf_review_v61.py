@@ -31,8 +31,8 @@ SPECS=[
 ("physics-volume11-v66.html","V66",2)]
 if PUBLIC:
     reg=json.loads((ROOT/"physics-resources-v3.json").read_text(encoding="utf-8"))
-    SPECS=[(m["topic_page"],"V724A",2) for m in reg["modules"]]+[(v["candidate_page"],"V724A",2) for v in reg["master_series"]["volumes"]]
-    SPECS += [("topic-eng-mat01.html","V724A",2),("topic-eng-mat02.html","V724A",2)]
+    SPECS=[(m["topic_page"],"V724B",2) for m in reg["modules"]]+[(v["candidate_page"],"V724B",2) for v in reg["master_series"]["volumes"]]
+    SPECS += [("topic-eng-mat01.html","V724B",2),("topic-eng-mat02.html","V724B",2)]
     assert len(SPECS)==57 and len({x[0] for x in SPECS})==57
 class Reader(HTMLParser):
     def __init__(self):
@@ -111,6 +111,8 @@ ID=re.compile(r"\b(?:ENG-MAT0[12]|PHY(?:104|105|(?:101|102|103|201|202|203|204|2
 assert ID.fullmatch("PHY202-C-V722-1.1")
 assert ID.fullmatch("PHY202-C-V723J-1")
 assert ID.fullmatch("PHY203-B-V723L-1.1")
+assert ID.fullmatch("PHY202-D-V724B-04.3")
+assert ID.fullmatch("PHY202-E-V724B-03.3")
 assert not ID.fullmatch("PHY203-B-V723L")
 expected={}
 for filename,version,num in SPECS:
@@ -166,8 +168,8 @@ if PUBLIC:
     src=(ROOT/"physics-volume03-v62.html").read_text(encoding="utf-8")
     for lang in ("vi","en"):
         article=re.search(r'<article\b[^>]*lang="'+lang+r'"[^>]*>[\s\S]*?</article>',src).group(0)
-        modules=re.findall(r'<section class="foundation-v[0-9a-z]+" id="((?:ENE|MOM)-\d+-'+lang+r')">([\s\S]*?)</section>',article)
-        assert len(modules)>=6 and len({x[0] for x in modules})==len(modules),(lang,len(modules))
+        modules=re.findall(r'<section class="foundation-v[0-9a-z]+" id="((?:ENE|MOM|ROT|GRV)-\d+-'+lang+r')">([\s\S]*?)</section>',article)
+        assert len(modules)>=13 and len({x[0] for x in modules})==len(modules),(lang,len(modules))
         theory=[]; questions=[]
         for mid,inner in modules:
             cut=re.search(r'<h4>(?:Bài tự luyện|Independent practice)</h4>',inner)
@@ -176,7 +178,7 @@ if PUBLIC:
             heading=re.search(r'<h3>[\s\S]*?</h3>',inner).group(0)
             questions.append(heading+inner[cut.start():])
         qids=ID.findall(" ".join(questions))
-        assert len(qids)>=18 and len(set(qids))==len(qids),(lang,qids)
+        assert len(qids)>=39 and len(set(qids))==len(qids),(lang,qids)
         answers=[]
         for para in re.findall(r'<p\b[^>]*>[\s\S]*?</p>',article):
             found=ID.findall(para)
@@ -189,14 +191,14 @@ if PUBLIC:
             author="TS. Đặng Minh Tuấn" if lang=="vi" else "Dr. Dang Minh Tuan"
             title={"theory":("V03: Bổ sung lý thuyết","V03: Theory supplements"),"workbook":("V03: Bổ sung bài tập và lời giải","V03: Workbook supplements")}[kind][lang=="en"]
             key="V03-"+kind+"-supplement"
-            stem=key+"-V724A-"+lang
+            stem=key+"-V724B-"+lang
             reader=Reader()
             reader.feed(prepare_figures('<article data-book="'+key+'" lang="'+lang+'"><h2>'+title+'</h2>'+raw+'</article>',stem+".html"))
             parts=reader.books[(key,lang)]
             figure_count=sum(v.startswith("FIGTOKEN") for t,v,z in parts)
             expected[stem]=(author,ids,figure_count)
             pre=r"\documentclass[11pt,a4paper,openany]{book}\usepackage[margin=22mm]{geometry}\usepackage{fontspec}\setmainfont{DejaVu Serif}\usepackage{amsmath,amssymb,graphicx,xurl,hyperref}\hypersetup{hidelinks}\raggedright\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\setlength{\emergencystretch}{5em}\setcounter{secnumdepth}{0}"
-            pre+=r"\begin{document}\title{V-TALENT Physics\\ "+fmt(title)+r"}\author{"+author+r"}\date{V7.2.4A / "+REV+r"}\maketitle\tableofcontents"
+            pre+=r"\begin{document}\title{V-TALENT Physics\\ "+fmt(title)+r"}\author{"+author+r"}\date{V7.2.4B / "+REV+r"}\maketitle\tableofcontents"
             b=[fmt("Phần bổ sung từ quyển V03, không phải toàn bộ giáo trình. Chưa thẩm định độc lập." if lang=="vi" else "Supplements from V03, not the entire textbook. Independent review pending.")]
             for tag,value,sol in parts[1:]:
                 if not value:continue
