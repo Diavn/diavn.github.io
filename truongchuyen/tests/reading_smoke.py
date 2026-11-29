@@ -24,6 +24,12 @@ PAGES = {
     "similarity": "truongchuyen/maths/foundations-reader.html?id=A01-C03",
     "analytic": "truongchuyen/maths/foundations-reader.html?id=A01-C04",
     "integrated": "truongchuyen/maths/foundations-reader.html?id=A01-C05",
+    "stem": "truongchuyen/maths/foundations-reader.html?id=A01-C06",
+    "stem-assess-1": "truongchuyen/maths/assessments.html?part=A01-C06-S1",
+    "stem-assess-2": "truongchuyen/maths/assessments.html?part=A01-C06-S2",
+    "stem-assess-3": "truongchuyen/maths/assessments.html?part=A01-C06-S3",
+    "stem-assess-4": "truongchuyen/maths/assessments.html?part=A01-C06-S4",
+    "stem-assess-5": "truongchuyen/maths/assessments.html?part=A01-C06-S5",
     "assess-1": "truongchuyen/maths/assessments.html?part=A01-C05-S1",
     "assess-2": "truongchuyen/maths/assessments.html?part=A01-C05-S2",
     "assess-3": "truongchuyen/maths/assessments.html?part=A01-C05-S3",
@@ -52,10 +58,10 @@ def run_case(browser, label: str, target: str, device: str, viewport: tuple[int,
     url = f"http://127.0.0.1:{PORT}/{target}"
     try:
         page.goto(url, wait_until="domcontentloaded", timeout=45000)
-        if label in {"g05", "g06", "triangle", "circle", "similarity", "analytic", "integrated"}:
+        if label in {"g05", "g06", "triangle", "circle", "similarity", "analytic", "integrated", "stem"}:
             page.locator("#mReaderTools").wait_for(timeout=30000)
             page.locator("#practice .exercise").first.wait_for(timeout=15000)
-            expected = 8 if label in {"triangle", "circle", "similarity", "analytic", "integrated"} else 12
+            expected = 4 if label == "stem" else (8 if label in {"triangle", "circle", "similarity", "analytic", "integrated"} else 12)
             check(page.locator("#practice .exercise").count() == expected,
                   f"{label}: expected {expected} source-grounded practice items")
             check(page.locator("#solutions .solution").count() == expected,
@@ -103,7 +109,7 @@ def run_case(browser, label: str, target: str, device: str, viewport: tuple[int,
             check(page.locator("#mReaderPaper").input_value() == "soft", f"{label}: reset paper failed")
             check(page.locator("#mReaderFocus").get_attribute("aria-pressed") == "false",
                   f"{label}: reset focus failed")
-        elif label.startswith("assess-"):
+        elif label.startswith("assess-") or label.startswith("stem-assess-"):
             page.locator("#mQuizQuestions fieldset").last.wait_for(timeout=18000)
             check(page.locator("#mQuizQuestions fieldset").count()==20,
                   f"{label}: expected 20 separate assessment questions")
@@ -118,6 +124,10 @@ def run_case(browser, label: str, target: str, device: str, viewport: tuple[int,
                   f"{label}: full-score grading failed")
             check(page.locator(".m-item-feedback.correct").count()==20,
                   f"{label}: missing complete explanations")
+            check(page.locator("#mWrittenTask").is_visible(),
+                  f"{label}: independent written transfer prompt is missing")
+            check(page.locator("#mWrittenTask li").count()==3,
+                  f"{label}: written transfer rubric should have three criteria")
             page.locator("#en").click()
             check(page.locator("html").get_attribute("lang")=="en",
                   f"{label}: failed to switch to English")
