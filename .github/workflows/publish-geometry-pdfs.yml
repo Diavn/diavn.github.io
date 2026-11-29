@@ -1,53 +1,13 @@
-name: Publish AMC12 Geometry PDFs (no TeX on learning site)
+# Archived workflow: replaced by publish-maths-languages.yml.
+# Manual-only as a pointer; does not publish the former English-only PDFs.
+name: Legacy Geometry PDF Publisher (replaced)
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'truongchuyen/maths/foundations-data.js'
-      - 'truongchuyen/maths/foundations-reader.html'
-      - 'truongchuyen/maths/site.css'
-      - 'truongchuyen/tests/export_geometry_pdfs.py'
-      - '.github/workflows/publish-geometry-pdfs.yml'
   workflow_dispatch:
 permissions:
-  contents: write
-concurrency:
-  group: vtalent-geometry-pdf-publish
-  cancel-in-progress: true
+  contents: read
 jobs:
-  render-verified-geometry:
+  superseded:
     runs-on: ubuntu-24.04
-    timeout-minutes: 18
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - name: Install headless Chromium
-        run: |
-          python -m pip install playwright==1.57.0
-          python -m playwright install --with-deps chromium
-      - name: Render and validate two complete online geometry PDFs
-        run: python truongchuyen/tests/export_geometry_pdfs.py
-      - name: Commit public PDF files only (not TeX)
-        shell: bash
-        run: |
-          set -euo pipefail
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add truongchuyen/maths/books/VTalent_Maths_Online_A01-C01.pdf truongchuyen/maths/books/VTalent_Maths_Online_A01-C02.pdf
-          if git diff --cached --quiet; then
-            echo "Both published PDFs already match their HTML sources."
-            exit 0
-          fi
-          git commit -m "docs(maths): publish source-verified triangle and circle geometry PDFs"
-          for attempt in 1 2 3; do
-            git fetch origin main
-            git rebase origin/main
-            if git push origin HEAD:main; then
-              echo "Both geometry PDFs published."
-              exit 0
-            fi
-            echo "Retry $attempt after another commit advanced main."
-          done
-          exit 1
+      - name: Explain replacement
+        run: echo "Use Publish V-TALENT Maths PDF VIE + EN for all current online chapters."
