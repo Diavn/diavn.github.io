@@ -39,7 +39,17 @@ function render(){
  html+='<section id="theory"><h2>'+tr("Kiến thức nền tảng","Mathematical foundations")+'</h2>';
  if(!lessons.length)html+='<p class="empty">'+tr("Không có mục học ở Level này.","No subsections at this level.")+'</p>';
  lessons.forEach((l,i)=>{html+='<article class="box" id="'+escapeHtml(l.id)+'"><p class="eyebrow">'+escapeHtml(l.id)+' · '+l.levels.map(levelBadge).join(" ")+'</p><h3>'+escapeHtml(lang==="vi"?l.titleVi:l.titleEn)+'</h3>'+para(l[lang])+('<div class="math">'+l.math+'</div>')+'</article>';});
- html+='</section><section id="theorem"><h2>'+tr("Định lý hoặc nguyên tắc","Theorem or key principle")+'</h2><div class="box theorem"><h3>'+escapeHtml(lang==="vi"?record.theorem.nameVi:record.theorem.nameEn)+'</h3>'+para(record.theorem[lang])+'<div class="proof"><strong>'+tr("Chứng minh.","Proof.")+'</strong> '+escapeHtml(record.theorem[lang==="vi"?"proofVi":"proofEn"])+'</div></div></section>';
+ if(record.id==="G02" && (levelSel.value==="0"||Number(levelSel.value)>=2)){
+ html+='<div class="box"><strong>'+tr("Bảng chân trị cho kéo theo","Truth table for implication")+'</strong><div class="math">\\[\\begin{array}{cc|c}P&Q&P\\Rightarrow Q\\\\\\hline T&T&T\\\\T&F&F\\\\F&T&T\\\\F&F&T\\end{array}\\]</div><p class="muted">'+tr("P⇒Q chỉ sai nếu P đúng, Q sai.","P⇒Q is false only when P is true and Q false.")+'</p></div>';
+ }
+ if(record.id==="G04"){
+ html+='<figure style="margin:22px auto;max-width:430px;text-align:center"><svg viewBox="0 0 420 170" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Network with a triangle and one leaf vertex"><g fill="none" stroke="#0b6f69" stroke-width="3"><path d="M85 113 L215 30 L345 113 L85 113 L37 148"/></g><g fill="#e0f2ea" stroke="#0b6f69" stroke-width="2"><circle cx="85" cy="113" r="18"/><circle cx="215" cy="30" r="18"/><circle cx="345" cy="113" r="18"/><circle cx="37" cy="148" r="18"/></g><g font-size="16" font-family="sans-serif" fill="#183840" text-anchor="middle" dominant-baseline="middle"><text x="85" y="113">A</text><text x="215" y="30">B</text><text x="345" y="113">C</text><text x="37" y="148">D</text></g></svg><figcaption class="muted">'+tr("Tam giác ABC và đỉnh lá D: bậc đỉnh là 3, 2, 2, 1.","Triangle ABC with leaf D: degree sequence 3, 2, 2, 1.")+'</figcaption></figure>';
+ }
+ html+='</section>';
+ if(!record.theorem.levels || levelSel.value==="0" || record.theorem.levels.includes(Number(levelSel.value))){
+ html+='<section id="theorem"><h2>'+tr("Định lý hoặc nguyên tắc","Theorem or key principle")+'</h2><div class="box theorem"><h3>'+escapeHtml(lang==="vi"?record.theorem.nameVi:record.theorem.nameEn)+'</h3>'+para(record.theorem[lang])+'<div class="proof"><strong>'+tr("Chứng minh.","Proof.")+'</strong> '+escapeHtml(record.theorem[lang==="vi"?"proofVi":"proofEn"])+'</div></div></section>';
+ }
+
  html+='<section id="examples"><h2>'+tr("Ví dụ có lời giải","Worked examples")+'</h2>';
  examples.forEach((e,i)=>{html+='<article class="example"><p class="eyebrow">'+tr("VÍ DỤ","WORKED EXAMPLE")+' '+(i+1)+' · '+e.levels.map(levelBadge).join(" ")+'</p><h3>'+escapeHtml(lang==="vi"?e.nameVi:e.nameEn)+'</h3>'+para(e[lang==="vi"?"qVi":"qEn"])+'<div class="proof"><strong>'+tr("Lời giải.","Solution.")+'</strong> '+escapeHtml(e[lang==="vi"?"solVi":"solEn"])+'</div></article>';});
  html+='</section>';
