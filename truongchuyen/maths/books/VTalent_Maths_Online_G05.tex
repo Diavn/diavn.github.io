@@ -1,0 +1,206 @@
+\documentclass[11pt,a4paper,openany]{book}
+\usepackage[margin=23mm]{geometry}
+\usepackage{fontspec}
+\setmainfont{Noto Serif}
+\setsansfont{Noto Sans}
+\usepackage{amsmath,amssymb,mathtools,booktabs,array,enumitem,hyperref}
+\usepackage{tikz}\usetikzlibrary{positioning,arrows.meta,calc}
+\usepackage[most]{tcolorbox}
+\usepackage{fancyhdr}
+\definecolor{schoolgreen}{HTML}{346E66}
+\definecolor{schoolgold}{HTML}{BB8D4D}
+\definecolor{schoolcream}{HTML}{F8F5ED}
+\hypersetup{colorlinks=true,linkcolor=schoolgreen,urlcolor=schoolgreen}
+\newtcolorbox{mathnote}{breakable,colback=schoolcream,colframe=schoolgreen,boxrule=.65pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small V-TALENT MATHEMATICS}
+\fancyhead[R]{\sffamily\small LEVELS 2--4}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\begin{titlepage}\centering\vspace*{32mm}
+{\sffamily\Large V-TALENT MATHEMATICS}\par\vspace{8mm}
+\rule{60mm}{.6pt}\par\vspace{17mm}
+{\Huge\bfseries Pouring Liquids and State Transitions}\par\vspace{9mm}
+{\Large Rót chất lỏng và phép chuyển trạng thái}\par\vspace{19mm}
+{\Large Dr. Dang Minh Tuan}\par
+VNU University of Education\\
+Vietnam National University, Hanoi
+\vfill \sffamily November 2026\\
+Bilingual original teaching adaptation\\
+Complete solutions at the end of the chapter
+\end{titlepage}
+\tableofcontents
+\chapter{Pouring Liquids and State Transitions}
+\section{Learning outcomes -- Mục tiêu học tập}
+\subsection*{English}
+\begin{itemize}[leftmargin=*]
+\item Encode vessel states as ordered pairs and specify legal operations precisely.
+\item Distinguish open systems with filling/emptying from closed transfer-only systems; prove conservation.
+\item Apply gcd divisibility obstructions to rule out impossible targets.
+\item Use breadth-first search to certify a shortest move sequence and explain model boundaries.
+\item Model repeated dilution by a recurrence and distinguish convergence from exact attainment.
+\end{itemize}
+\subsection*{Tiếng Việt}
+\begin{itemize}[leftmargin=*]
+\item Biểu diễn trạng thái các bình bằng cặp có thứ tự và mô tả chính xác các thao tác hợp lệ.
+\item Phân biệt hệ mở có nguồn nước và hệ kín chỉ chuyển nước; chứng minh bảo toàn thể tích.
+\item Dùng ước chung lớn nhất để loại trừ mục tiêu không thể đạt.
+\item Xác định số thao tác tối thiểu bằng duyệt theo chiều rộng và giải thích giới hạn của mô hình.
+\item Lập công thức truy hồi cho bài toán pha loãng lặp lại và phân biệt hội tụ với đạt đúng.
+\end{itemize}
+\section{Foundations -- Kiến thức nền tảng}
+\subsection{State encoding and legal moves / Biểu diễn trạng thái và thao tác hợp lệ}
+\textbf{Level(s):} L2, L3\par
+\noindent\textbf{EN.} With vessel capacities a and b, a state (x,y) satisfies 0≤x≤a and 0≤y≤b. A legal maximal pour stops when the source is empty or the destination is full. An open system allows filling and emptying; a closed system allows transfers only.\par
+\noindent\textbf{VI.} Với hai bình dung tích a và b, trạng thái là (x,y), trong đó 0≤x≤a, 0≤y≤b. Phép rót từ bình A sang B phải dừng khi A hết hoặc B đầy; không được dừng tùy ý nếu thiếu vạch chia. Hệ mở cho phép thêm nước từ nguồn và đổ bỏ; hệ kín chỉ được chuyển giữa các bình.\par
+\begin{mathnote}\[\delta=\min(x,b-y),\qquad(x,y)\longmapsto(x-\delta,y+\delta).\]\end{mathnote}
+\subsection{Conservation in a closed system / Bảo toàn trong hệ kín}
+\textbf{Level(s):} L2, L3\par
+\noindent\textbf{EN.} A lossless transfer of δ units from A to B preserves the sum of all vessel volumes. A target with a different total is impossible. Equal totals alone do not guarantee that a sequence of maximal pours exists.\par
+\noindent\textbf{VI.} Khi chuyển δ lít từ bình A sang bình B mà không hao hụt, tổng thể tích của tất cả các bình không đổi. Một đích có tổng khác tổng ban đầu là bất khả thi. Nhưng cùng tổng vẫn chưa chắc có đường đi hợp lệ.\par
+\begin{mathnote}\[(x-\delta)+(y+\delta)=x+y.\]\end{mathnote}
+\subsection{Gcd obstructions and reachability / Ước chung lớn nhất và tính đạt được}
+\textbf{Level(s):} L3, L4\par
+\noindent\textbf{EN.} For integral capacities a,b in the standard two-jug open model, starting empty and using fill, empty and maximal pour operations, every reachable amount is divisible by d=gcd(a,b). A target not divisible by d is impossible. Changing the move rules can invalidate a sufficiency claim.\par
+\noindent\textbf{VI.} Trong mô hình hai bình hệ mở có dung tích nguyên a,b, ban đầu rỗng và chỉ được đổ đầy, làm rỗng hoặc rót tối đa, mọi thể tích đạt được là bội của d=ƯCLN(a,b). Vì vậy không thể đo số t không chia hết cho d. Đây là điều kiện cần; nếu thay đổi mô hình cho phép thì cần chứng minh lại.\par
+\begin{mathnote}\[d=\gcd(a,b),\quad d\mid x,\;d\mid y\quad\text{at every reachable state}.\]\end{mathnote}
+\subsection{Breadth-first search and shortest paths / Tìm đường đi ngắn nhất bằng BFS}
+\textbf{Level(s):} L3, L4\par
+\noindent\textbf{EN.} Build a directed graph of legal states, with one edge per permitted operation. Breadth-first search (BFS) explores states in nondecreasing move count: its first target is a shortest solution in moves, not necessarily in time, effort or waste.\par
+\noindent\textbf{VI.} Xem mỗi trạng thái là một đỉnh, mỗi thao tác hợp lệ là một cạnh có độ dài một bước. Duyệt theo chiều rộng (BFS) thăm các đỉnh theo số bước tăng dần. Lần đầu tới trạng thái đích cho một chứng chỉ tối ưu theo số thao tác, không phải tối thiểu về thời gian hay lượng nước.\par
+\begin{mathnote}\[|V|\le(a+1)(b+1)\quad\text{for integer-valued two-vessel states}.\]\end{mathnote}
+\subsection{Repeated dilution and limiting values / Pha loãng lặp lại và giới hạn}
+\textbf{Level(s):} L3, L4\par
+\noindent\textbf{EN.} After mixing, remove a fraction α and replace it with liquid of concentration q. The resulting concentration is (1−α)c+αq. For 0<α<1, the sequence converges to q, but in general it never equals q in a finite number of operations.\par
+\noindent\textbf{VI.} Nếu trộn đều rồi rút tỉ phần α của dung dịch và thay bằng cùng lượng chất lỏng mới có nồng độ q, nồng độ sau một lần là (1−α)c+αq. Với 0<α<1, c\_n tiến dần về q, nhưng nói chung không bằng đúng q trong hữu hạn bước.\par
+\begin{mathnote}\[c_{n+1}=(1-\alpha)c_n+\alpha q,\quad c_n=q+(1-\alpha)^n(c_0-q).\]\end{mathnote}
+\subsection*{A short state path / Đường đi trạng thái}
+\begin{center}
+\begin{tikzpicture}[>=Stealth, every node/.style={draw=schoolgreen,fill=schoolcream,rounded corners=2pt,inner sep=6pt}, node distance=14mm]
+\node (s0) {$(0,0)$};
+\node (s1) [right=of s0] {$(3,0)$};
+\node (s2) [right=of s1] {$(0,3)$};
+\node (s3) [right=of s2] {$(3,3)$};
+\node (s4) [right=of s3] {$(1,5)$};
+\draw[->,thick,schoolgold] (s0)--(s1);
+\draw[->,thick,schoolgold] (s1)--(s2);
+\draw[->,thick,schoolgold] (s2)--(s3);
+\draw[->,thick,schoolgold] (s3)--(s4);
+\end{tikzpicture}
+\end{center}
+\noindent Each arrow denotes one legal action with capacities $(3,5)$. A search of all shorter paths is needed to prove minimality.
+\section{Divisibility invariant in open two-jug puzzles / Tính chia hết trong bài toán đong nước hệ mở}
+\begin{mathnote}\textbf{EN.} Let a,b be positive integer capacities, initially empty, with only fill, empty and maximal-pour operations. Every amount present in either vessel at every reachable state is divisible by d=gcd(a,b).\par\medskip\textbf{VI.} Cho hai bình dung tích nguyên a,b, ban đầu đều rỗng; cho phép đổ đầy, làm rỗng và rót tối đa từ bình này sang bình kia. Với d=ƯCLN(a,b), mọi lượng nước ở mỗi bình tại mọi thời điểm đều chia hết cho d.\end{mathnote}
+\noindent\textbf{Proof.} Initially both amounts are zero. Filling gives a or b, each a multiple of d; emptying gives zero. In a maximal pour, δ=min(x,b−y) is a multiple of d when x and y are, so the next state also has the property. Induct on the number of moves.\par
+\noindent\textbf{Chứng minh.} Ban đầu x=y=0 chia hết cho d. Đổ đầy cho lượng a hoặc b đều chia hết cho d; làm rỗng cho 0. Khi rót, lượng chuyển δ=min(x,b−y) là bội của d nếu x,y là bội d. Quy nạp qua các thao tác.\par
+\section{Worked examples -- Ví dụ giải mẫu}
+\subsection*{Example 1: Measuring one litre with 3- and 5-litre vessels}
+\textbf{Levels:} L2, L3\par
+\textbf{English.} Two empty vessels hold 3 and 5 litres; filling and emptying are available and pours are maximal. Measure exactly one litre.\par
+\textbf{Tiếng Việt.} Hai bình 3 và 5 lít ban đầu rỗng; có nguồn nước và chỗ đổ bỏ, mỗi lần rót phải tối đa. Đo đúng 1 lít.\par
+\begin{mathnote}\textbf{Complete solution (EN).} (0,0) → (3,0) → (0,3) → (3,3) → (1,5). After four moves, one litre remains in the three-litre vessel.\par\medskip\textbf{Lời giải đầy đủ (VI).} (0,0) → (3,0) → (0,3) → (3,3) → (1,5). Có 1 lít trong bình 3 lít sau bốn thao tác.\end{mathnote}
+\subsection*{Example 2: Closed system: total alone is insufficient}
+\textbf{Levels:} L2, L3\par
+\textbf{English.} Vessels A and B hold 4 and 7 units, start at (0,6), and allow only maximal inter-vessel pours. Is (3,3) reachable?\par
+\textbf{Tiếng Việt.} Bình A dung tích 4, bình B dung tích 7; ban đầu (0,6), chỉ rót tối đa giữa hai bình. Có đạt (3,3) không?\par
+\begin{mathnote}\textbf{Complete solution (EN).} No. Only (0,6) and (4,2) alternate under the legal moves. The target (3,3) has the same total of six but is unreachable.\par\medskip\textbf{Lời giải đầy đủ (VI).} Không. Chỉ có hai trạng thái (0,6) và (4,2) có thể chuyển qua lại, nên (3,3) không đạt được dù tổng đều bằng 6.\end{mathnote}
+\subsection*{Example 3: A gcd obstruction}
+\textbf{Levels:} L3\par
+\textbf{English.} Can an open system with empty 6- and 10-litre vessels measure exactly three litres?\par
+\textbf{Tiếng Việt.} Hai bình 6 và 10 lít trong hệ mở, ban đầu rỗng. Có đo 3 lít không?\par
+\begin{mathnote}\textbf{Complete solution (EN).} No. Since gcd(6,10)=2, every achievable vessel content is even, whereas three is odd.\par\medskip\textbf{Lời giải đầy đủ (VI).} Không, vì ƯCLN(6,10)=2. Mọi trạng thái hợp lệ đều có lượng nước chẵn trong từng bình, trong khi 3 lẻ.\end{mathnote}
+\subsection*{Example 4: Repeated dilution}
+\textbf{Levels:} L3, L4\par
+\textbf{English.} A vessel contains eight litres of pure substance A. Remove two litres, replace them with two litres of water, and mix each time. How much A remains after three rounds?\par
+\textbf{Tiếng Việt.} Bình chứa 8 lít dung dịch chỉ có chất A. Mỗi lần rút 2 lít, thay bằng 2 lít nước, khuấy đều. Sau ba lần còn bao nhiêu lít chất A?\par
+\begin{mathnote}\textbf{Complete solution (EN).} Each round retains fraction 6/8=3/4 of A. After three rounds the quantity is 8(3/4)³=27/8 litres.\par\medskip\textbf{Lời giải đầy đủ (VI).} Mỗi lần giữ lại tỉ phần 6/8=3/4. Lượng A còn 8×(3/4)³=27/8 lít.\end{mathnote}
+\chapter{Graded practice -- Bài tập luyện tập}
+\subsection*{G05-P01 (Level 2)}
+\textbf{English.} Vessel capacities are (3,5), current state (2,4). Pour maximally A→B. What is the new state?\par
+\textbf{Tiếng Việt.} Bình A dung tích 3 lít, B dung tích 5 lít đang ở (2,4). Rót tối đa A→B. Trạng thái mới?\par\medskip
+\subsection*{G05-P02 (Level 2)}
+\textbf{English.} Capacities (4,7), state (0,2). Fill A from a reservoir. What state results?\par
+\textbf{Tiếng Việt.} Hai bình dung tích (4,7), đang ở (0,2). Đổ đầy bình A từ nguồn. Trạng thái mới là gì?\par\medskip
+\subsection*{G05-P03 (Level 2)}
+\textbf{English.} In an open (3,5) jug model starting (0,0), is filling vessel A directly allowed?\par
+\textbf{Tiếng Việt.} Trong hệ mở, hai bình (3,5) bắt đầu (0,0). Có được đổ đầy bình A trực tiếp không?\par\medskip
+\subsection*{G05-P04 (Level 2)}
+\textbf{English.} Three closed-system vessels initially hold (2,3,1) litres. Can their contents later total seven litres?\par
+\textbf{Tiếng Việt.} Ba bình ban đầu chứa (2,3,1) lít. Trong hệ kín không mất nước, có thể đạt trạng thái tổng 7 lít không?\par\medskip
+\subsection*{G05-P05 (Level 3)}
+\textbf{English.} Empty jugs of capacities 4 and 6 allow filling, emptying and maximal pouring. Can three litres be measured?\par
+\textbf{Tiếng Việt.} Hai bình 4 và 6 lít ban đầu rỗng, có nguồn và chỗ đổ. Có thể đo 3 lít không?\par\medskip
+\subsection*{G05-P06 (Level 3)}
+\textbf{English.} For empty open-system (3,5) jugs, what is the minimum number of operations needed to leave one litre in a vessel?\par
+\textbf{Tiếng Việt.} Hai bình 3 và 5 lít trong hệ mở, từ (0,0), cần ít nhất bao nhiêu thao tác để có 1 lít trong một bình?\par\medskip
+\subsection*{G05-P07 (Level 3)}
+\textbf{English.} Empty open-system jugs of capacities 3 and 5: minimum operations to measure four litres?\par
+\textbf{Tiếng Việt.} Hai bình 3 và 5 lít trong hệ mở, ban đầu rỗng. Ít nhất bao nhiêu thao tác để có 4 lít?\par\medskip
+\subsection*{G05-P08 (Level 3)}
+\textbf{English.} In a closed (4,7) vessel system starting (0,6) with maximal pours only, is (3,3) reachable?\par
+\textbf{Tiếng Việt.} Hệ kín hai bình dung tích 4 và 7 lít, ban đầu (0,6), chỉ rót tối đa. Có thể đạt (3,3) không?\par\medskip
+\subsection*{G05-P09 (Level 3)}
+\textbf{English.} A 12-litre vessel initially holds pure A. Each round removes one quarter and replaces it with water. How much A remains after two rounds?\par
+\textbf{Tiếng Việt.} Bình 12 lít chứa dung dịch có một chất tan duy nhất, mỗi vòng rút 1/4 và thay bằng nước, khuấy đều. Sau hai vòng còn bao nhiêu lít chất ban đầu?\par\medskip
+\subsection*{G05-P10 (Level 4)}
+\textbf{English.} For empty open-system vessels of capacities 2 and 7, what is the minimum moves required for one litre?\par
+\textbf{Tiếng Việt.} Hai bình 2 và 7 lít trong hệ mở, ban đầu rỗng. Tối thiểu bao nhiêu thao tác để có 1 lít?\par\medskip
+\subsection*{G05-P11 (Level 4)}
+\textbf{English.} Initial concentration 0.7; each round replaces one quarter with fluid of concentration 0.3. Find concentration after two rounds.\par
+\textbf{Tiếng Việt.} Nồng độ ban đầu 0,7; thay mỗi vòng 1/4 bằng dung dịch có nồng độ 0,3. Sau hai vòng nồng độ bằng bao nhiêu?\par\medskip
+\subsection*{G05-P12 (Level 4)}
+\textbf{English.} In a maximal-pour closed system, does equal total volume guarantee a path between any two states?\par
+\textbf{Tiếng Việt.} Trong hệ kín chỉ rót tối đa, hai trạng thái cùng tổng thể tích thì luôn chuyển được giữa chúng?\par\medskip
+\chapter{Complete solutions -- Lời giải cuối chương}
+\subsection*{G05-P01 (Level 2)}
+\textbf{Answer / Đáp án.} (1,5)\par
+\textbf{English.} B has room for one litre, so δ=min(2,5−4)=1 and the result is (1,5).\par
+\textbf{Tiếng Việt.} B chỉ thiếu 1 lít; chuyển δ=min(2,5−4)=1 nên còn (1,5).\par\medskip
+\subsection*{G05-P02 (Level 2)}
+\textbf{Answer / Đáp án.} (4,2)\par
+\textbf{English.} Filling sets A to capacity four while B remains at two.\par
+\textbf{Tiếng Việt.} Phép đổ đầy thay lượng trong A bằng 4, giữ y=2.\par\medskip
+\subsection*{G05-P03 (Level 2)}
+\textbf{Answer / Đáp án.} Có / Yes\par
+\textbf{English.} An open system permits filling from the reservoir, yielding (3,0).\par
+\textbf{Tiếng Việt.} Hệ mở có thao tác đổ đầy từ nguồn; kết quả (3,0).\par\medskip
+\subsection*{G05-P04 (Level 2)}
+\textbf{Answer / Đáp án.} Không / No\par
+\textbf{English.} The initial total 2+3+1=6 is invariant under lossless transfers.\par
+\textbf{Tiếng Việt.} Tổng ban đầu 2+3+1=6 không đổi qua chuyển nước, nên không thể bằng 7.\par\medskip
+\subsection*{G05-P05 (Level 3)}
+\textbf{Answer / Đáp án.} Không / No\par
+\textbf{English.} The gcd is two, so all reachable contents are multiples of two.\par
+\textbf{Tiếng Việt.} ƯCLN(4,6)=2, mỗi lượng đạt được đều chẵn; 3 không chia hết cho 2.\par\medskip
+\subsection*{G05-P06 (Level 3)}
+\textbf{Answer / Đáp án.} 4\par
+\textbf{English.} Four moves suffice via (0,0)→(3,0)→(0,3)→(3,3)→(1,5). Exhaustive BFS layers 0–3 contain no state with one litre, proving optimality.\par
+\textbf{Tiếng Việt.} Dãy (0,0)→(3,0)→(0,3)→(3,3)→(1,5) có 4 thao tác. Liệt kê các trạng thái ở độ sâu BFS 0–3 cho thấy chưa có 1 lít, nên tối ưu.\par\medskip
+\subsection*{G05-P07 (Level 3)}
+\textbf{Answer / Đáp án.} 6\par
+\textbf{English.} The path (0,0)→(0,5)→(3,2)→(0,2)→(2,0)→(2,5)→(3,4) has six moves; BFS finds no goal at depths 0–5.\par
+\textbf{Tiếng Việt.} Dãy (0,0)→(0,5)→(3,2)→(0,2)→(2,0)→(2,5)→(3,4). BFS cho thấy không có đích ở các độ sâu 0–5.\par\medskip
+\subsection*{G05-P08 (Level 3)}
+\textbf{Answer / Đáp án.} Không / No\par
+\textbf{English.} The legal reachable states are exactly (0,6) and (4,2); (3,3) is absent.\par
+\textbf{Tiếng Việt.} Trạng thái duy nhất có thể đạt là (0,6) và (4,2). Không có (3,3).\par\medskip
+\subsection*{G05-P09 (Level 3)}
+\textbf{Answer / Đáp án.} 27/4 lít\par
+\textbf{English.} A retained after two rounds is 12(3/4)²=27/4=6.75 litres.\par
+\textbf{Tiếng Việt.} Lượng A còn 12×(3/4)²=27/4=6,75 lít.\par\medskip
+\subsection*{G05-P10 (Level 4)}
+\textbf{Answer / Đáp án.} 6\par
+\textbf{English.} A six-move path is (0,0)→(0,7)→(2,5)→(0,5)→(2,3)→(0,3)→(2,1). Exhaustive BFS confirms no shorter solution.\par
+\textbf{Tiếng Việt.} Dãy (0,0)→(0,7)→(2,5)→(0,5)→(2,3)→(0,3)→(2,1) có 6 thao tác, BFS xác nhận không có đường ngắn hơn.\par\medskip
+\subsection*{G05-P11 (Level 4)}
+\textbf{Answer / Đáp án.} 0.525\par
+\textbf{English.} Using c₂=0.3+(3/4)²(0.7−0.3)=0.525.\par
+\textbf{Tiếng Việt.} Công thức c₂=0,3+(3/4)²(0,7−0,3)=0,3+0,225=0,525.\par\medskip
+\subsection*{G05-P12 (Level 4)}
+\textbf{Answer / Đáp án.} Không / No\par
+\textbf{English.} Equal total is necessary, not sufficient: capacities (4,7), from (0,6) the target (3,3) is unreachable.\par
+\textbf{Tiếng Việt.} Đó chỉ là điều kiện cần. Ví dụ bình (4,7) từ (0,6) không thể tới (3,3) dù tổng đều là 6.\par\medskip
+\chapter*{Provenance and editorial status}
+Adapted from the author-prepared 17-page teaching manuscript Pouring Liquids and State Transitions (v0.3, 2 November 2026), inspired by N. V. Gorbachev’s Topic 3, items 3.1–3.29 (Vietnamese translation by Nguyễn Hữu Điển). The online examples and 12 coded practice questions are new teaching adaptations; the source problems are not reproduced verbatim.\par\medskip
+This is an original teaching adaptation with internal mathematical checks. Level guidance is editorial and not calibrated by learner data. Independent expert review is pending. The earlier full English manuscripts with 24 practice items are separate documents.
+\end{document}
