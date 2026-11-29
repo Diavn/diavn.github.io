@@ -8,6 +8,10 @@ on:
       - 'truongchuyen/maths/invariants.html'
       - 'truongchuyen/maths/site.css'
       - 'truongchuyen/tests/publish_maths_language_pdfs.py'
+      - 'truongchuyen/maths/assessment-data.js'
+      - 'truongchuyen/maths/assessment-app.js'
+      - 'truongchuyen/maths/assessments.html'
+      - 'truongchuyen/tests/publish_maths_assessment_pdfs.py'
       - '.github/workflows/publish-maths-languages.yml'
   workflow_dispatch:
 permissions:
@@ -30,6 +34,8 @@ jobs:
           python -m playwright install --with-deps chromium
       - name: Check and render complete language-specific student PDFs
         run: python truongchuyen/tests/publish_maths_language_pdfs.py
+      - name: Render six separate lesson-assessment PDFs with end solutions
+        run: python truongchuyen/tests/publish_maths_assessment_pdfs.py
       - name: Commit and push generated PDFs only
         shell: bash
         run: |
@@ -37,16 +43,17 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add truongchuyen/maths/books/VTalent_Maths_Online_*_VIE.pdf truongchuyen/maths/books/VTalent_Maths_Online_*_EN.pdf
+          git add truongchuyen/maths/books/VTalent_Maths_Assessment_*_VIE.pdf truongchuyen/maths/books/VTalent_Maths_Assessment_*_EN.pdf
           if git diff --cached --quiet; then
-            echo "24 language-specific student PDFs are already up to date."
+            echo "24 chapter PDFs and 6 assessment PDFs are already up to date."
             exit 0
           fi
-          git commit -m "docs(maths): publish twelve chapter pairs, VIE and EN student PDFs"
+          git commit -m "docs(maths): publish twelve chapter pairs plus six lesson-assessment PDFs"
           for attempt in 1 2 3 4 5; do
             git fetch origin main
             git rebase origin/main
             if git push origin HEAD:main; then
-              echo "Published all 24 language-specific student PDFs."
+              echo "Published 24 chapter and six assessment PDFs."
               exit 0
             fi
             echo "Retrying push after repository updates ($attempt)."
