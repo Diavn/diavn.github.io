@@ -1,7 +1,7 @@
-/* Bilingual author manuscript study chapters with verified full solutions. */
+/* Bilingual source-grounded lesson texts with explicit theorem boundary conditions. */
 window.VTALENT_FOUNDATIONS={
-  "edition": "1.8 · 2026-11-29",
-  "status": "Five complete source-grounded Advanced Geometry I chapters plus STEM Chapter 6 (four S-series problems), the six G foundation series and Invariants; remaining 91 chapter maps pending.",
+  "edition": "1.9 · 2026-11-29",
+  "status": "Author-source grounded mathematics chapters with explicit theorem conditions and known independent verification limits.",
   "chapters": [
     {
       "id": "G01",
@@ -1433,8 +1433,8 @@ window.VTALENT_FOUNDATIONS={
           ],
           "titleEn": "Angle bisectors, medians, and Stewart's theorem",
           "titleVi": "Phân giác, trung tuyến và định lý Stewart",
-          "en": "When the internal angle bisector AD meets BC at D, the segment ratio equals the adjacent-side ratio. The bisector length follows from Stewart's theorem, while the median has a separate length formula. The formulas do not apply to arbitrary cevians without the required assumptions.",
-          "vi": "Khi phân giác trong AD cắt BC tại D, tỉ số hai đoạn trên BC bằng tỉ số hai cạnh kề góc A. Độ dài phân giác được suy ra từ định lý Stewart, còn trung tuyến có công thức độ dài riêng. Không được áp dụng công thức phân giác cho một đường cevian bất kỳ.",
+          "en": "When the internal angle bisector AD meets BC at D, the segment ratio equals the adjacent-side ratio. The bisector length follows from Stewart's theorem, while the median has a separate length formula. The formulas do not apply to arbitrary cevians without the required assumptions. The identity AD²=bc−mn is not independent of the angle-bisector theorem: with m/n=c/b and m+n=a, substitute m=ac/(b+c), n=ab/(b+c) into Stewart’s theorem and simplify. This derivation must be justified before applying the compact formula.",
+          "vi": "Khi phân giác trong AD cắt BC tại D, tỉ số hai đoạn trên BC bằng tỉ số hai cạnh kề góc A. Độ dài phân giác được suy ra từ định lý Stewart, còn trung tuyến có công thức độ dài riêng. Không được áp dụng công thức phân giác cho một đường cevian bất kỳ. Hệ thức AD²=bc−mn không phải một công thức độc lập: từ m/n=c/b và m+n=a, ta có m=ac/(b+c), n=ab/(b+c). Thế vào định lý Stewart rồi rút gọn sẽ suy ra hệ thức. Học sinh cần chứng minh điều kiện sử dụng trước khi áp dụng công thức rút gọn.",
           "math": "\\[\n\\frac{BD}{DC}=\\frac{AB}{AC}=\\frac cb,\\quad\nAD^2=bc-BD\\cdot DC,\\quad\nm_a=\\frac12\\sqrt{2b^2+2c^2-a^2}.\n\\]"
         },
         {
@@ -1444,8 +1444,8 @@ window.VTALENT_FOUNDATIONS={
           ],
           "titleEn": "Ceva, Menelaus, and area-ratio reasoning",
           "titleVi": "Ceva, Menelaus và lập luận bằng tỉ số diện tích",
-          "en": "For points D on BC, E on CA and F on AB, Ceva identifies concurrency of AD, BE, CF. When F lies beyond B on the line AB and D,E are on the other sides, Menelaus identifies collinearity. Both involve a product of ratios equal to one in the specified configurations. Their geometric meanings differ; the external point must not be overlooked.",
-          "vi": "Với D thuộc BC, E thuộc CA và F thuộc AB, định lý Ceva xác định điều kiện để AD, BE, CF đồng quy. Nếu F nằm ngoài đoạn AB về phía B, còn D và E nằm trên hai cạnh kia, định lý Menelaus xác định điều kiện thẳng hàng. Cả hai có tích các tỉ số bằng một trong những cấu hình đã nêu, nhưng mang ý nghĩa hình học khác nhau. Điểm nằm ngoài tam giác là giả thiết quan trọng.",
+          "en": "For points D on BC, E on CA and F on AB, Ceva identifies concurrency of AD, BE, CF. When F lies beyond B on the line AB and D,E are on the other sides, Menelaus identifies collinearity. Both involve a product of ratios equal to one in the specified configurations. Their geometric meanings differ; the external point must not be overlooked. Domain check: the positive-length Ceva relation requires D,E,F on the three segments and concurrency of the corresponding cevians; the positive-length Menelaus expression used here requires D∈BC, E∈CA and F beyond B on the ray AB, with D,E,F collinear. Other configurations require directed ratios and their signs. For G07, area ratios can also be verified by choosing [ABP]=4t, [BCP]=3t, [CAP]=6t and checking both given side divisions.",
+          "vi": "Với D thuộc BC, E thuộc CA và F thuộc AB, định lý Ceva xác định điều kiện để AD, BE, CF đồng quy. Nếu F nằm ngoài đoạn AB về phía B, còn D và E nằm trên hai cạnh kia, định lý Menelaus xác định điều kiện thẳng hàng. Cả hai có tích các tỉ số bằng một trong những cấu hình đã nêu, nhưng mang ý nghĩa hình học khác nhau. Điểm nằm ngoài tam giác là giả thiết quan trọng. Điều kiện miền: hệ thức Ceva theo độ dài dương dùng cho D,E,F nằm trên ba cạnh và ba đường cevian đồng quy; hệ thức Menelaus theo độ dài dương ở đây chỉ áp dụng với D∈BC, E∈CA và F ở ngoài B trên tia AB, đồng thời D,E,F thẳng hàng. Các cấu hình khác cần tỉ số đoạn có hướng cùng dấu thích hợp. Với G07, có thể kiểm tra ngược các tỉ số diện tích [ABP]=4t, [BCP]=3t, [CAP]=6t bằng hai tỉ số chia cạnh đã cho.",
           "math": "\\[\n\\frac{BD}{DC}\\cdot\\frac{CE}{EA}\\cdot\\frac{AF}{FB}=1.\n\\]\n\\(\\text{Ceva: concurrency; Menelaus (specified external configuration): collinearity.}\\)"
         }
       ],
@@ -1481,8 +1481,8 @@ window.VTALENT_FOUNDATIONS={
           "nameVi": "Độ dài phân giác trong",
           "qEn": "In triangle ABC, AB=10, AC=14 and BC=12. The internal bisector of A meets BC at D. Find AD.",
           "qVi": "Trong tam giác ABC, AB=10, AC=14, BC=12. Phân giác trong của góc A cắt BC tại D. Tính AD.",
-          "solEn": "BD:DC=10:14=5:7, and BD+DC=12, so BD=5, DC=7. The bisector identity gives AD²=AB·AC−BD·DC=140−35=105. Thus AD=√105.",
-          "solVi": "Theo định lý phân giác, BD:DC=10:14=5:7; vì BC=12 nên BD=5, DC=7. Công thức độ dài phân giác cho AD²=10·14−5·7=105. Vậy AD=√105."
+          "solEn": "BD:DC=10:14=5:7, and BD+DC=12, so BD=5, DC=7. The bisector identity gives AD²=AB·AC−BD·DC=140−35=105. Thus AD=√105. The identity follows by substituting the angle-bisector ratio into Stewart’s theorem; it applies to the internal bisector, not to an arbitrary cevian.",
+          "solVi": "Theo định lý phân giác, BD:DC=10:14=5:7; vì BC=12 nên BD=5, DC=7. Công thức độ dài phân giác cho AD²=10·14−5·7=105. Vậy AD=√105. Hệ thức rút gọn xuất phát từ định lý Stewart kết hợp định lý phân giác trong; không áp dụng nguyên dạng cho một cevian bất kỳ."
         },
         {
           "levels": [
@@ -1595,8 +1595,8 @@ window.VTALENT_FOUNDATIONS={
           ],
           "titleEn": "Inscribed angles, cyclic quadrilaterals and Ptolemy",
           "titleVi": "Góc nội tiếp, tứ giác nội tiếp và Ptolemy",
-          "en": "An inscribed angle equals half the measure of its intercepted arc. Opposite angles in a cyclic quadrilateral sum to 180 degrees; conversely, a convex quadrilateral with one pair of supplementary opposite angles is cyclic. Ptolemy's theorem relates the diagonals and sides of four concyclic points in cyclic order.",
-          "vi": "Góc nội tiếp bằng nửa số đo cung bị chắn. Hai góc đối của tứ giác nội tiếp bù nhau; ngược lại, một tứ giác lồi có một cặp góc đối bù nhau là tứ giác nội tiếp. Định lý Ptolemy liên hệ hai đường chéo và bốn cạnh của tứ giác có các đỉnh cùng thuộc một đường tròn, theo thứ tự chu vi.",
+          "en": "An inscribed angle equals half the measure of its intercepted arc. Opposite angles in a cyclic quadrilateral sum to 180 degrees; conversely, a convex quadrilateral with one pair of supplementary opposite angles is cyclic. Ptolemy's theorem relates the diagonals and sides of four concyclic points in cyclic order. Ptolemy’s formula depends on the cyclic order A–B–C–D; the identity must be relabelled if the vertex order changes. A convex quadrilateral is cyclic if and only if opposite interior angles are supplementary.",
+          "vi": "Góc nội tiếp bằng nửa số đo cung bị chắn. Hai góc đối của tứ giác nội tiếp bù nhau; ngược lại, một tứ giác lồi có một cặp góc đối bù nhau là tứ giác nội tiếp. Định lý Ptolemy liên hệ hai đường chéo và bốn cạnh của tứ giác có các đỉnh cùng thuộc một đường tròn, theo thứ tự chu vi. Đẳng thức Ptolemy phụ thuộc thứ tự điểm A–B–C–D trên đường tròn; nếu thay thứ tự đỉnh phải đổi nhãn các đường chéo và cặp cạnh đối. Tứ giác lồi nội tiếp khi và chỉ khi hai góc đối bù nhau.",
           "math": "\\[\n\\angle A+\\angle C=180^\\circ,\\qquad AC\\cdot BD=AB\\cdot CD+BC\\cdot DA.\n\\]"
         },
         {
@@ -1606,8 +1606,8 @@ window.VTALENT_FOUNDATIONS={
           ],
           "titleEn": "Power of a point: chords, secants and tangents",
           "titleVi": "Phương tích của điểm: dây, cát tuyến và tiếp tuyến",
-          "en": "The product of the two intersection distances from P is independent of the chosen line through P, using directed segments for interior points. For an exterior point P, with near-to-far intersections A,B on a secant and tangent PT, PA·PB=PT². PB is the full distance from P to the farther intersection, not just AB.",
-          "vi": "Tích các độ dài đại số đến hai giao điểm của đường thẳng qua P với đường tròn không phụ thuộc cát tuyến; với P bên trong đường tròn cần quy ước đoạn có hướng. Nếu P ở ngoài, A và B là hai giao điểm gần–xa trên một cát tuyến, còn PT là tiếp tuyến, thì PA·PB=PT². PB là khoảng cách từ P đến giao điểm xa, không phải chỉ là đoạn AB.",
+          "en": "The product of the two intersection distances from P is independent of the chosen line through P, using directed segments for interior points. For an exterior point P, with near-to-far intersections A,B on a secant and tangent PT, PA·PB=PT². PB is the full distance from P to the farther intersection, not just AB. For an interior point P, the signed power is negative: if the line is oriented consistently through P, its two directed intersection parameters have opposite signs, and PA·PB=OP²−R²<0. The formula PA·PB=PT² with positive lengths is used only for exterior P with A and B ordered near-to-far. These two conventions must not be mixed.",
+          "vi": "Tích các độ dài đại số đến hai giao điểm của đường thẳng qua P với đường tròn không phụ thuộc cát tuyến; với P bên trong đường tròn cần quy ước đoạn có hướng. Nếu P ở ngoài, A và B là hai giao điểm gần–xa trên một cát tuyến, còn PT là tiếp tuyến, thì PA·PB=PT². PB là khoảng cách từ P đến giao điểm xa, không phải chỉ là đoạn AB. Với P nằm trong đường tròn, phương tích có dấu âm: nếu định hướng đường thẳng đi qua P nhất quán, hai tham số giao điểm trái dấu và PA·PB=OP²−R²<0. Công thức PA·PB=PT² với độ dài dương chỉ dùng khi P ở ngoài đường tròn, A và B là giao điểm gần–xa. Không được trộn hai quy ước độ dài có hướng và độ dài dương.",
           "math": "\\[\nPA\\cdot PB=PC\\cdot PD=PT^2\\quad\\text{(exterior P, positive lengths).}\n\\]"
         },
         {
@@ -1617,8 +1617,8 @@ window.VTALENT_FOUNDATIONS={
           ],
           "titleEn": "Tangency, chord distance and circular segments",
           "titleVi": "Tiếp xúc, khoảng cách đến dây và hình viên phân",
-          "en": "The radius to a point of tangency is perpendicular to the tangent. A perpendicular from the centre to a chord bisects the chord. For radius R, half-chord length ℓ and distance d from centre to chord, use R²=ℓ²+d². Sector area for central angle θ in degrees is (θ/360)πR², while the minor segment area for θ≤180° subtracts the isosceles triangle area (R²/2)sinθ.",
-          "vi": "Bán kính đến tiếp điểm vuông góc với tiếp tuyến. Đường vuông góc từ tâm đến dây đi qua trung điểm dây. Nếu bán kính R, nửa dây ℓ và khoảng cách từ tâm đến dây là d thì R²=ℓ²+d². Diện tích hình quạt với góc ở tâm θ (độ) bằng (θ/360)πR²; hình viên phân nhỏ có diện tích bằng diện tích quạt trừ tam giác cân tạo bởi hai bán kính.",
+          "en": "The radius to a point of tangency is perpendicular to the tangent. A perpendicular from the centre to a chord bisects the chord. For radius R, half-chord length ℓ and distance d from centre to chord, use R²=ℓ²+d². Sector area for central angle θ in degrees is (θ/360)πR², while the minor segment area for θ≤180° subtracts the isosceles triangle area (R²/2)sinθ. In the minor-segment formula the central angle θ must describe the minor arc, hence 0<θ≤180° when expressed in degrees. For a major arc, choose the corresponding sector and triangle signs consistently rather than reusing the minor-segment formula without checking.",
+          "vi": "Bán kính đến tiếp điểm vuông góc với tiếp tuyến. Đường vuông góc từ tâm đến dây đi qua trung điểm dây. Nếu bán kính R, nửa dây ℓ và khoảng cách từ tâm đến dây là d thì R²=ℓ²+d². Diện tích hình quạt với góc ở tâm θ (độ) bằng (θ/360)πR²; hình viên phân nhỏ có diện tích bằng diện tích quạt trừ tam giác cân tạo bởi hai bán kính. Trong công thức diện tích hình viên phân nhỏ, θ phải chắn cung nhỏ, do đó 0<θ≤180° nếu đo theo độ. Với cung lớn phải chọn đúng quạt tròn và dấu diện tích tam giác thay vì áp dụng máy móc công thức dành cho viên phân nhỏ.",
           "math": "\\[\nR^2=\\ell^2+d^2,\\quad S_{\\rm sector}=\\frac{\\theta}{360^\\circ}\\pi R^2,\\quad\nS_{\\rm minor\\ segment}=\\frac{\\theta}{360^\\circ}\\pi R^2-\\frac12R^2\\sin\\theta.\n\\]"
         }
       ],
@@ -1768,8 +1768,8 @@ window.VTALENT_FOUNDATIONS={
           ],
           "titleEn": "Similarity and the geometry of scale",
           "titleVi": "Đồng dạng và quy luật tỉ lệ",
-          "en": "Triangles are similar when corresponding angles match. A positive similarity factor k multiplies lengths and perimeter by k, but area by k². If D lies on AB, E lies on AC and DE is parallel to BC, triangles ADE and ABC are similar; the scale factor is AD/AB=AE/AC=DE/BC. This formula applies to corresponding sides in the indicated order.",
-          "vi": "Hai tam giác đồng dạng khi các góc tương ứng bằng nhau. Tỉ số đồng dạng k>0 làm độ dài và chu vi nhân với k, còn diện tích nhân với k². Nếu D nằm trên AB, E nằm trên AC và DE song song BC thì hai tam giác ADE và ABC đồng dạng, hệ số tỉ lệ k=AD/AB=AE/AC=DE/BC. Cần xác định đúng các cạnh tương ứng.",
+          "en": "Triangles are similar when corresponding angles match. A positive similarity factor k multiplies lengths and perimeter by k, but area by k². If D lies on AB, E lies on AC and DE is parallel to BC, triangles ADE and ABC are similar; the scale factor is AD/AB=AE/AC=DE/BC. This formula applies to corresponding sides in the indicated order. A negative signed homothety factor reverses the direction of radius vectors, but the resulting length factor is |k| and the area factor is k². Do not treat a negative area as a consequence of a negative homothety.",
+          "vi": "Hai tam giác đồng dạng khi các góc tương ứng bằng nhau. Tỉ số đồng dạng k>0 làm độ dài và chu vi nhân với k, còn diện tích nhân với k². Nếu D nằm trên AB, E nằm trên AC và DE song song BC thì hai tam giác ADE và ABC đồng dạng, hệ số tỉ lệ k=AD/AB=AE/AC=DE/BC. Cần xác định đúng các cạnh tương ứng. Phép vị tự với tỉ số có dấu k<0 làm đảo hướng vectơ bán kính, nhưng hệ số tỉ lệ độ dài là |k| và hệ số diện tích là k². Không suy ra diện tích âm từ tỉ số vị tự âm.",
           "math": "\\[\n\\frac{AD}{AB}=\\frac{AE}{AC}=\\frac{DE}{BC}=k,\\qquad\n\\frac{[ADE]}{[ABC]}=k^2.\n\\]"
         },
         {
