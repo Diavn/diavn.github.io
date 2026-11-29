@@ -7,6 +7,7 @@ STEM identities. Uses no external data and creates no student records.
 from __future__ import annotations
 import json
 import math
+import re
 from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[2]/"truongchuyen"/"maths"
@@ -57,6 +58,49 @@ for idx,anchor in enumerate(source_answers):
     assert anchor in stem["exercises"][idx][2],(idx,"source answer changed")
     assert stem["exercises"][idx][3] and stem["exercises"][idx][4]
 
+# Recompute the first ten authored robotics-coordinate questions directly.
+robot=tests["A01-C06"]["parts"][1]["questions"]
+for q in robot[:10]:
+    match=re.search(r"P=\((-?\d+),(-?\d+)\) by (\d+)° (counterclockwise|clockwise) about C=\((-?\d+),(-?\d+)\)",q["en"])
+    assert match is not None, q["en"]
+    px,py,ang,direction,cx,cy=match.groups()
+    px,py,ang,cx,cy=map(int,(px,py,ang,cx,cy))
+    u,v=px-cx,py-cy
+    if ang==180:
+        a,b=-u,-v
+    elif ang==90 and direction=="clockwise":
+        a,b=v,-u
+    elif ang==90 and direction=="counterclockwise":
+        a,b=-v,u
+    else:
+        raise AssertionError(("unsupported rotation",q["en"]))
+    assert q["options"][q["answer"]]==f"({cx+a},{cy+b})",q["en"]
+
+# Recompute numeric camera field-of-view and structural truss tasks.
+camera=tests["A01-C06"]["parts"][2]["questions"]
+for q in camera[:8]:
+    match=re.search(r"field angle (\d+)°, perpendicular wall distance (\d+) m",q["en"])
+    assert match is not None,q["en"]
+    phi,dist=map(int,match.groups())
+    answer=q["options"][q["answer"]].removesuffix(" m")
+    if "√3" in answer and "/" in answer:
+        numeric=float(answer.split("/")[0])/math.sqrt(3)
+    elif "√3" in answer:
+        numeric=float(answer.replace("√3",""))*math.sqrt(3)
+    else:
+        numeric=float(answer)
+    expected=2*dist*math.tan(math.radians(phi/2))
+    assert math.isclose(numeric,expected,rel_tol=1e-12),(q["en"],numeric,expected)
+
+truss=tests["A01-C06"]["parts"][3]["questions"]
+for q in truss[:8]:
+    match=re.search(r"span (\d+) m, rise ([\d.]+) m",q["en"])
+    assert match is not None,q["en"]
+    span,rise=map(float,match.groups())
+    expected=math.hypot(span/2,rise)
+    actual=float(q["options"][q["answer"]].removesuffix(" m"))
+    assert math.isclose(actual,expected,rel_tol=1e-12),(q["en"],actual,expected)
+
 for p in tests["A01-C06"]["parts"]:
     assert p["id"] in [x["id"] for x in stem["lessons"]]
-print("PASS: source-grounded S01–S04 maths; 5 C06 sections; 100 C06 + 60 C05 bilingual items; eight open transfer rubrics.")
+print("PASS: source-grounded S01–S04 maths; robot/camera/truss numeric items; 5 C06 sections; 100 C06 + 60 C05 bilingual items; eight open transfer rubrics.")
