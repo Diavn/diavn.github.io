@@ -140,3 +140,5 @@
 }
 @media(prefers-reduced-motion:reduce){.maths-site *{scroll-behavior:auto!important;transition:none!important}}
 @media print{.maths-site .header,.maths-site .m-footer,.maths-site .m-menu-toggle,.maths-site .m-actions{display:none!important}}
+
+@media(max-width:520px){.maths-site .header .brand-type small{display:none}.maths-site .header .brand-type strong{font-size:16px}.maths-site .header .brand-mark{width:34px;height:34px;flex-basis:34px}.maths-site .header .nav-shell{gap:7px}.maths-site .m-menu-toggle{padding:7px}.maths-site .m-language{gap:2px}}
