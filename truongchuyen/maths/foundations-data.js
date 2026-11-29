@@ -1,7 +1,7 @@
-/* Bilingual educational online editions. All full-text records have complete solution pairs. */
+/* Bilingual educational online editions: source-derived chapters preserve original problem content and complete answers. */
 window.VTALENT_FOUNDATIONS={
-  "edition": "1.3 · 2026-11-29",
-  "status": "Seven bilingual adapted foundation chapters plus one authored AMC12 Advanced Triangle Geometry chapter and a separate invariants chapter. Only source-grounded chapters count as complete.",
+  "edition": "1.4 · 2026-11-29",
+  "status": "Six original foundation teaching adaptations and two author-manuscript AMC12 Geometry online editions A01-C01/C02, all with paired complete solutions, plus Invariants.",
   "chapters": [
     {
       "id": "G01",
@@ -1559,6 +1559,179 @@ window.VTALENT_FOUNDATIONS={
           "6:1",
           "Áp dụng Menelaus với cấu hình có F nằm ngoài cạnh AB: (BD/DC)(CE/EA)(AF/FB)=1. Do (1/2)(1/3)(AF/FB)=1, suy ra AF:FB=6:1. Tỉ số >1 phù hợp với F ngoài B.",
           "By Menelaus, (BD/DC)(CE/EA)(AF/FB)=1 for the specified external configuration. Thus (1/2)(1/3)(AF/FB)=1, so AF:FB=6:1, consistent with F beyond B.",
+          4
+        ]
+      ]
+    },
+    {
+      "id": "A01-C02",
+      "primary": 3,
+      "levels": [
+        3,
+        4
+      ],
+      "title": "Circle Geometry and Power of a Point",
+      "titleVi": "Hình học đường tròn và phương tích của điểm",
+      "source": "From Dr. Dang Minh Tuan's AMC 12 Preparation Revised Edition, Volume I, Chapter 2, Circle Geometry and Power of a Point (author manuscript content pp. 4–6, with Appendix A solutions on p. 19). The eight exercises G09–G16 and their solutions are source-grounded. This is an author-created preparation chapter, not the MAA official examination text.",
+      "outcomes": {
+        "en": [
+          "Relate inscribed angles, arcs and cyclic quadrilaterals through direct and converse theorems.",
+          "Apply Ptolemy's identity to cyclic quadrilaterals with a justified configuration.",
+          "Use intersecting chords, external secants and tangent–secant products correctly.",
+          "Calculate chord distances, common tangents and circular segment areas."
+        ],
+        "vi": [
+          "Liên hệ góc nội tiếp, cung tròn và tứ giác nội tiếp qua cả định lý thuận và đảo.",
+          "Áp dụng đẳng thức Ptolemy cho tứ giác nội tiếp và giải thích rõ cấu hình.",
+          "Sử dụng đúng hệ thức hai dây cắt nhau, hai cát tuyến và tiếp tuyến–cát tuyến.",
+          "Tính khoảng cách từ tâm đến dây, tiếp tuyến chung và diện tích hình viên phân."
+        ]
+      },
+      "lessons": [
+        {
+          "id": "A01-C02-S1",
+          "levels": [
+            3
+          ],
+          "titleEn": "Inscribed angles, cyclic quadrilaterals and Ptolemy",
+          "titleVi": "Góc nội tiếp, tứ giác nội tiếp và Ptolemy",
+          "en": "An inscribed angle equals half the measure of its intercepted arc. Opposite angles in a cyclic quadrilateral sum to 180 degrees; conversely, a convex quadrilateral with one pair of supplementary opposite angles is cyclic. Ptolemy's theorem relates the diagonals and sides of four concyclic points in cyclic order.",
+          "vi": "Góc nội tiếp bằng nửa số đo cung bị chắn. Hai góc đối của tứ giác nội tiếp bù nhau; ngược lại, một tứ giác lồi có một cặp góc đối bù nhau là tứ giác nội tiếp. Định lý Ptolemy liên hệ hai đường chéo và bốn cạnh của tứ giác có các đỉnh cùng thuộc một đường tròn, theo thứ tự chu vi.",
+          "math": "\\[\n\\angle A+\\angle C=180^\\circ,\\qquad AC\\cdot BD=AB\\cdot CD+BC\\cdot DA.\n\\]"
+        },
+        {
+          "id": "A01-C02-S2",
+          "levels": [
+            3
+          ],
+          "titleEn": "Power of a point: chords, secants and tangents",
+          "titleVi": "Phương tích của điểm: dây, cát tuyến và tiếp tuyến",
+          "en": "The product of the two intersection distances from P is independent of the chosen line through P, using directed segments for interior points. For an exterior point P, with near-to-far intersections A,B on a secant and tangent PT, PA·PB=PT². PB is the full distance from P to the farther intersection, not just AB.",
+          "vi": "Tích các độ dài đại số đến hai giao điểm của đường thẳng qua P với đường tròn không phụ thuộc cát tuyến; với P bên trong đường tròn cần quy ước đoạn có hướng. Nếu P ở ngoài, A và B là hai giao điểm gần–xa trên một cát tuyến, còn PT là tiếp tuyến, thì PA·PB=PT². PB là khoảng cách từ P đến giao điểm xa, không phải chỉ là đoạn AB.",
+          "math": "\\[\nPA\\cdot PB=PC\\cdot PD=PT^2\\quad\\text{(exterior P, positive lengths).}\n\\]"
+        },
+        {
+          "id": "A01-C02-S3",
+          "levels": [
+            4
+          ],
+          "titleEn": "Tangency, chord distance and circular segments",
+          "titleVi": "Tiếp xúc, khoảng cách đến dây và hình viên phân",
+          "en": "The radius to a point of tangency is perpendicular to the tangent. A perpendicular from the centre to a chord bisects the chord. For radius R, half-chord length ℓ and distance d from centre to chord, use R²=ℓ²+d². Sector area for central angle θ in degrees is (θ/360)πR², while the minor segment area for θ≤180° subtracts the isosceles triangle area (R²/2)sinθ.",
+          "vi": "Bán kính đến tiếp điểm vuông góc với tiếp tuyến. Đường vuông góc từ tâm đến dây đi qua trung điểm dây. Nếu bán kính R, nửa dây ℓ và khoảng cách từ tâm đến dây là d thì R²=ℓ²+d². Diện tích hình quạt với góc ở tâm θ (độ) bằng (θ/360)πR²; hình viên phân nhỏ có diện tích bằng diện tích quạt trừ tam giác cân tạo bởi hai bán kính.",
+          "math": "\\[\nR^2=\\ell^2+d^2,\\quad S_{\\rm sector}=\\frac{\\theta}{360^\\circ}\\pi R^2,\\quad\nS_{\\rm minor\\ segment}=\\frac{\\theta}{360^\\circ}\\pi R^2-\\frac12R^2\\sin\\theta.\n\\]"
+        }
+      ],
+      "theorem": {
+        "nameEn": "Ptolemy's theorem",
+        "nameVi": "Định lý Ptolemy",
+        "en": "For concyclic points A,B,C,D in that cyclic order, the product of the diagonals equals the sum of the products of opposite sides: AC·BD=AB·CD+BC·DA.",
+        "vi": "Với bốn điểm A,B,C,D nằm trên cùng một đường tròn theo thứ tự vòng quanh, tích hai đường chéo bằng tổng các tích hai cặp cạnh đối: AC·BD=AB·CD+BC·DA.",
+        "proofEn": "Choose K on AC such that ∠ABK=∠DBC. Since ∠BAK=∠BDC, triangles ABK and DBC are similar, yielding AB·CD=BD·AK. Angle comparisons also make triangles BCK and BAD similar, yielding BC·AD=BD·CK. Adding gives AB·CD+BC·AD=BD(AK+KC)=BD·AC.",
+        "proofVi": "Chọn K trên AC sao cho ∠ABK=∠DBC. Vì ∠BAK=∠BDC (cùng chắn cung BC), các tam giác ABK và DBC đồng dạng, nên AB·CD=BD·AK. Tương tự, các tam giác BCK và BAD đồng dạng, suy ra BC·AD=BD·CK. Cộng hai đẳng thức: AB·CD+BC·AD=BD(AK+KC)=BD·AC.",
+        "levels": [
+          3,
+          4
+        ]
+      },
+      "examples": [
+        {
+          "levels": [
+            3
+          ],
+          "nameEn": "Supplementary angles in a cyclic quadrilateral",
+          "nameVi": "Hai góc đối bù nhau",
+          "qEn": "A cyclic quadrilateral has ∠A=74°. Find ∠C.",
+          "qVi": "Một tứ giác nội tiếp có góc A=74°. Tính góc C.",
+          "solEn": "Opposite angles of a cyclic quadrilateral are supplementary; therefore ∠C=180°−74°=106°.",
+          "solVi": "Hai góc đối tứ giác nội tiếp bù nhau, nên ∠C=180°−74°=106°."
+        },
+        {
+          "levels": [
+            3
+          ],
+          "nameEn": "External tangent from a secant",
+          "nameVi": "Tính tiếp tuyến từ cát tuyến",
+          "qEn": "From exterior P, a secant intersects a circle at A and B in near-to-far order. If PA=4 and PB=25, find tangent length PT.",
+          "qVi": "Từ P ngoài đường tròn, một cát tuyến cắt đường tròn lần lượt ở A (gần) và B (xa). Nếu PA=4, PB=25, hãy tìm độ dài tiếp tuyến PT.",
+          "solEn": "The tangent–secant formula gives PT²=PA·PB=4·25=100. Because length is positive, PT=10.",
+          "solVi": "Theo hệ thức tiếp tuyến–cát tuyến, PT²=PA·PB=4·25=100. Vì độ dài dương nên PT=10."
+        },
+        {
+          "levels": [
+            4
+          ],
+          "nameEn": "Distance from chord to centre",
+          "nameVi": "Khoảng cách từ tâm đến dây",
+          "qEn": "A circle of radius 10 has a chord of length 16. What is its perpendicular distance from the centre?",
+          "qVi": "Đường tròn bán kính 10 có dây dài 16. Tính khoảng cách vuông góc từ tâm đến dây.",
+          "solEn": "The perpendicular from the centre bisects the chord; the half-chord is 8. The Pythagorean relation gives d=√(10²−8²)=6.",
+          "solVi": "Đường vuông góc từ tâm đi qua trung điểm dây, nên nửa dây bằng 8. Theo Pythagoras, d=√(10²−8²)=6."
+        }
+      ],
+      "exercises": [
+        [
+          "Một góc nội tiếp chắn cung nhỏ 110°. Tính góc đó.",
+          "An inscribed angle intercepts a minor arc of 110°. Find its measure.",
+          "55°",
+          "Góc nội tiếp bằng nửa số đo cung bị chắn, nên góc cần tìm bằng 110°/2=55°.",
+          "The inscribed angle equals half the measure of its intercepted arc, hence 110°/2=55°.",
+          3
+        ],
+        [
+          "Trong tứ giác nội tiếp ABCD, góc A=73°. Tính góc C.",
+          "In cyclic quadrilateral ABCD, ∠A=73°. Find ∠C.",
+          "107°",
+          "Hai góc đối bù nhau, vì vậy ∠C=180°−73°=107°.",
+          "Opposite angles in a cyclic quadrilateral are supplementary; thus ∠C=180°−73°=107°.",
+          3
+        ],
+        [
+          "Hai dây AB và CD cắt nhau tại P nằm trong đường tròn. PA=3, PB=8, PC=4. Tính PD.",
+          "Chords AB and CD intersect at interior point P. If PA=3, PB=8 and PC=4, find PD.",
+          "6",
+          "Hệ thức hai dây cắt nhau cho PA·PB=PC·PD. Vậy 3·8=4·PD, suy ra PD=6.",
+          "The intersecting-chords identity gives PA·PB=PC·PD. Therefore 3·8=4·PD and PD=6.",
+          3
+        ],
+        [
+          "Hai cát tuyến từ P ngoài đường tròn đi qua A,B và C,D theo thứ tự gần–xa. Biết PA=3, PB=15, PC=5. Tính PD.",
+          "Two secants from exterior point P meet the circle at A,B and C,D in near-to-far order. If PA=3, PB=15 and PC=5, find PD.",
+          "9",
+          "Theo phương tích PA·PB=PC·PD nên 3·15=5·PD, suy ra PD=9. Kết quả lớn hơn PC=5, phù hợp thứ tự gần–xa.",
+          "By the exterior power relation, PA·PB=PC·PD, so 3·15=5·PD and PD=9. This exceeds the nearer distance PC=5, as required.",
+          3
+        ],
+        [
+          "Từ P kẻ tiếp tuyến PT và cát tuyến cắt đường tròn tại A,B gần–xa. PA=6, PB=24. Tính PT.",
+          "A tangent from P touches the circle at T. A secant has PA=6, PB=24 in near-to-far order. Find PT.",
+          "12",
+          "PT²=PA·PB=6·24=144, nên độ dài tiếp tuyến PT=12.",
+          "The tangent–secant identity yields PT²=6·24=144; tangent length PT=12.",
+          3
+        ],
+        [
+          "Một dây dài 16 nằm cách tâm đường tròn 6 đơn vị. Tính bán kính.",
+          "A chord is 16 units long and lies 6 units from the circle centre. Find the radius.",
+          "10",
+          "Nửa dây dài 8. Tam giác vuông có các cạnh góc vuông 8 và 6, nên bán kính R=√(8²+6²)=10.",
+          "The perpendicular bisects the chord, so the half-chord is 8. By Pythagoras, R=√(8²+6²)=10.",
+          3
+        ],
+        [
+          "Hai đường tròn bán kính 8 và 3 có khoảng cách hai tâm bằng 13. Tính độ dài đoạn tiếp tuyến chung ngoài nối hai tiếp điểm.",
+          "Two circles of radii 8 and 3 have centres 13 units apart. Find the common external tangent segment joining their contact points.",
+          "12",
+          "Hai bán kính tới tiếp điểm vuông góc với tiếp tuyến và song song. Thành phần vuông góc của đoạn nối tâm bằng hiệu bán kính 8−3=5. Khi đó 13²=5²+L², nên L=√144=12.",
+          "Radii to tangent contacts are perpendicular to the common external tangent. The perpendicular centre displacement equals 8−3=5. Hence 13²=5²+L² and L=12.",
+          4
+        ],
+        [
+          "Hình viên phân nhỏ giới hạn bởi dây và cung nhỏ ứng với góc ở tâm 120° trong đường tròn bán kính 12. Tính diện tích viên phân.",
+          "A circular segment is bounded by a chord and minor arc subtended by a 120° central angle in a radius-12 circle. Find its area.",
+          "48π−36√3",
+          "Diện tích hình quạt là (120/360)π·12²=48π. Tam giác cân do hai bán kính tạo thành có diện tích (1/2)·12²·sin120°=36√3. Lấy hiệu: 48π−36√3.",
+          "The sector area is (120/360)π·12²=48π. The triangle formed by the radii has area (1/2)·12²·sin120°=36√3. Their difference is 48π−36√3.",
           4
         ]
       ]
