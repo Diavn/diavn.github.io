@@ -142,6 +142,14 @@ def run_case(browser, label: str, target: str, device: str, viewport: tuple[int,
             page.locator("#compLevel").select_option("all")
             page.locator("#compSearch").fill("IMO")
             check(page.locator(".m-competition-card").count()>=1, "search failed")
+            page.locator("#compYear").select_option("2025")
+            check(page.locator(".m-year-resource").count()==4,
+                  "year-index expected four verified 2025 source links")
+            page.locator("#compYear").select_option("2026")
+            check(page.locator(".m-year-resource").count()==5,
+                  "year-index expected five verified 2026 source links")
+            check(page.locator(".m-year-resource a[href^='https://']").count()==5,
+                  "every 2026 year entry requires a source URL")
             page.screenshot(path=str(OUT / f"{label}-{device}.png"))
             check(horizontal_overflow(page)<=4, f"competitions/{device}: overflow")
         elif label == "invariants":
