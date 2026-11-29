@@ -364,3 +364,17 @@
  .maths-site.m-reading-focus .m-header,.maths-site.m-reading-focus .m-footer{display:none!important}
  .maths-site .m-geometry-figure{background:#fff;border-color:#999;break-inside:avoid}
 }
+
+/* Bilingual PDF downloads: user selects separate VIE or EN edition. */
+.maths-site .m-pdf-links,.maths-site .m-pdf-choices{display:flex;align-items:center;gap:11px;flex-wrap:wrap}
+.maths-site .m-pdf-links{margin-top:13px}
+.maths-site .m-pdf-links a{font:700 12px/1.4 var(--sans);padding:7px 12px;text-decoration:none;border:1px solid #C7D9CE;border-radius:4px;color:#285F56;background:#F3F7F1}
+.maths-site .m-pdf-links a:hover{background:#E8F0EA;border-color:#7DA58C}
+.maths-site .m-pdf-choices a{white-space:normal}
+.maths-site #solutionList .solution{background:var(--study-solution);border-left:4px solid var(--study-solution-edge);padding:15px 18px;border-radius:5px;margin:13px 0}
+@media print{
+ .maths-site #practice .problem details{display:none!important}
+ .maths-site #solutionIndex{display:none}
+ .maths-site #solutionList .solution{break-inside:avoid}
+ .maths-site .m-pdf-choices,.maths-site .m-pdf-links{display:none!important}
+}
