@@ -24,6 +24,8 @@ jobs:
           python-version: '3.12'
       - name: Independently cross-check all 24 advanced geometry source questions (G01–G24)
         run: python truongchuyen/tests/verify_geometry_c01_c03.py
+      - name: Verify forty original angle-bisector, Stewart, Ceva and Menelaus assessment questions
+        run: python truongchuyen/tests/verify_triangle_s2_s3.py
       - name: Independently check STEM source arithmetic and 160 assessment entries
         run: python truongchuyen/tests/verify_stem_math.py
       - name: Install browser test dependencies
@@ -31,7 +33,7 @@ jobs:
           python -m pip install --upgrade pip
           python -m pip install playwright==1.57.0
           python -m playwright install --with-deps chromium
-      - name: Test Maths STEM, eight lesson quizzes, competition index, Invariants and Physics V04
+      - name: Test all triangle lessons, Grade 4–12 map, national Olympiad sources and cross-device reading
         run: python truongchuyen/tests/reading_smoke.py
       - name: Save desktop/mobile screenshots and browser results
         uses: actions/upload-artifact@v4
