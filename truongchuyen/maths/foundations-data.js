@@ -1,7 +1,7 @@
-/* Verified source-based original mathematics teaching data: each chapter has full solutions. */
+/* Online bilingual teaching chapters; source provenance is declared within each chapter. */
 window.VTALENT_FOUNDATIONS={
-  "edition": "1.6 · 2026-11-29",
-  "status": "Original bilingual Olympic foundation chapters, AMC12 Advanced Geometry I author-source online adaptations A01-C01 to C04 with full G01–G32 solutions, and Invariants.",
+  "edition": "1.7 · 2026-11-29",
+  "status": "Six original Olympic foundation chapters, author-grounded AMC12 Volume I geometry A01-C01–C05 with complete original book solutions, and Invariants.",
   "chapters": [
     {
       "id": "G01",
@@ -2079,6 +2079,182 @@ window.VTALENT_FOUNDATIONS={
           "Maximum 25 at (3,4) only",
           "Bất đẳng thức Cauchy–Schwarz: 3x+4y≤√(3²+4²)√(x²+y²)≤5·5=25. Dấu bằng đồng thời đòi hỏi (x,y) là bội không âm của (3,4) và x²+y²=25, nên (x,y)=(3,4). Điểm này có y=4≥0, vì vậy max=25 và chỉ đạt tại (3,4).",
           "Cauchy–Schwarz gives 3x+4y≤√(3²+4²)√(x²+y²)≤5·5=25. Both equalities hold only when (x,y) is a nonnegative multiple of (3,4) of length 5. This forces (x,y)=(3,4), which satisfies y≥0. Thus the unique maximum is 25 at (3,4).",
+          4
+        ]
+      ]
+    },
+    {
+      "id": "A01-C05",
+      "primary": 4,
+      "levels": [
+        3,
+        4
+      ],
+      "title": "Integrated Olympiad Challenges",
+      "titleVi": "Thử thách hình học Olympic tích hợp",
+      "source": "Dr. Dang Minh Tuan, AMC 12 Preparation, Volume I: Advanced Geometry, original author manuscript Chapter 5, pp. 13–14, and Appendix A.5, pp. 20–21. Verified against A01-C05_L3_L3_L4.pdf in archived 104-chapter collection on 2026-11-29. G33–G40 are the author's original textbook problems, not official AMC 12 problems. Original answers transcribed and mathematically rechecked; independent peer review pending.",
+      "outcomes": {
+        "en": [
+          "Represent, classify, select and verify a strategy rather than guessing the formula from answer choices.",
+          "Integrate triangle metrics, incentres, radical axes, circle geometry and inequalities in multi-step competition problems.",
+          "Solve coordinate-circle intersections and maxima without unnecessary algebra or calculus.",
+          "Justify centroid area partition and volume of a square-pyramid frustum through similarity.",
+          "Recognise what changes when moving from introductory geometry to inversion, barycentrics or projective configurations."
+        ],
+        "vi": [
+          "Biểu diễn – phân loại – lựa chọn – kiểm chứng chiến lược giải, không suy đoán công thức từ các lựa chọn trắc nghiệm.",
+          "Kết hợp hệ thức lượng tam giác, tâm nội tiếp, trục đẳng phương, hình học đường tròn và bất đẳng thức trong bài toán đa bước.",
+          "Giải giao tuyến đường tròn và bài toán cực đại bằng lập luận ngắn gọn, tránh khai triển hoặc đạo hàm không cần thiết.",
+          "Chứng minh sự phân chia diện tích bởi trọng tâm và thể tích khối chóp cụt bằng phép đồng dạng.",
+          "Nhận diện ranh giới kiến thức và chuẩn bị cho hình học nghịch đảo, tọa độ barycentric, và các cấu hình xạ ảnh."
+        ]
+      },
+      "lessons": [
+        {
+          "id": "A01-C05-S1",
+          "levels": [
+            3,
+            4
+          ],
+          "titleEn": "5.1 A systematic plan for difficult problems",
+          "titleVi": "5.1 Quy trình giải bài hình học khó",
+          "en": "A strong competition solution begins before calculation. (1) Represent the configuration with all stated constraints, without trusting proportions in the drawing. (2) Classify what remains invariant: angle, ratio, area, length product, symmetry or transformation. (3) Compare synthetic, coordinate, vector and trigonometric approaches. (4) Verify sign, positivity, point order, units, equality conditions and limiting cases. A method is justified when it exploits the problem's structure, not merely because it reaches an answer. For two circles, subtract equations to find their radical axis. For a cyclic quadrilateral, consider Ptolemy; for xy with x²+y² fixed, try AM–GM.",
+          "vi": "Lời giải thi đấu tốt bắt đầu trước khi tính toán. (1) Biểu diễn cấu hình với đầy đủ giả thiết; không coi hình vẽ là theo tỉ lệ. (2) Phân loại đại lượng bất biến: góc, tỉ số, diện tích, tích độ dài, đối xứng hoặc phép biến hình. (3) So sánh con đường tổng hợp, tọa độ, vectơ và lượng giác. (4) Kiểm tra dấu, tính dương, thứ tự điểm, đơn vị, dấu bằng và trường hợp biên. Một phương pháp được lựa chọn vì khai thác cấu trúc bài toán, không chỉ vì cho ra kết quả. Hai đường tròn thường dẫn tới phép trừ phương trình; tứ giác nội tiếp gợi Ptolemy; biểu thức xy với x²+y² cố định gợi AM–GM.",
+          "math": "\\[\n\\text{Represent}\\longrightarrow\\text{Classify}\\longrightarrow\\text{Choose}\\longrightarrow\\text{Verify}.\n\\]"
+        },
+        {
+          "id": "A01-C05-S2",
+          "levels": [
+            4
+          ],
+          "titleEn": "5.2 Integrating geometry across eight challenges",
+          "titleVi": "5.2 Kết hợp các công cụ qua tám thử thách",
+          "en": "Problems G33–G40 deliberately connect methods introduced in earlier chapters. A 13–14–15 triangle links Heron, inradius, circumradius and angle bisectors. Subtracting two equal quadratic circle equations reveals a line containing their intersection, but proving the circles actually intersect requires a radius–centre distance check. A rectangle under a semicircle or a frustum can be solved by equalities or similarity rather than calculus. Centroid medians create equal-area triangles only after an area argument. For external secants use half the positive difference of intercepted arcs, not half their sum. Try each source problem without opening the end solutions.",
+          "vi": "Các bài G33–G40 cố ý kết nối phương pháp của những chương trước. Tam giác 13–14–15 liên hệ Heron, nội tiếp, ngoại tiếp và phân giác. Lấy hiệu hai phương trình đường tròn làm mất số hạng bậc hai để tìm đường thẳng chứa giao điểm, nhưng cần kiểm tra hai đường tròn thực sự cắt nhau bằng khoảng cách tâm và bán kính. Hình chữ nhật nội tiếp nửa đường tròn hoặc hình chóp cụt có thể giải bằng bất đẳng thức và đồng dạng thay vì tích phân. Ba tam giác từ trọng tâm có diện tích bằng nhau cần một lập luận diện tích rõ ràng. Với hai cát tuyến từ điểm ngoài, góc bằng nửa hiệu dương hai cung bị chắn, không phải nửa tổng. Hãy tự giải trước khi xem đáp án cuối chương.",
+          "math": "\\[\nK=\\sqrt{s(s-a)(s-b)(s-c)},\\quad\nR=\\frac{abc}{4K},\\quad r=\\frac Ks,\\quad\n2xy\\le x^2+y^2.\n\\]"
+        },
+        {
+          "id": "A01-C05-S3",
+          "levels": [
+            4
+          ],
+          "titleEn": "5.3 Beyond the volume: transfer and STEM modelling",
+          "titleVi": "5.3 Vận dụng mở rộng và mô hình hóa STEM",
+          "en": "Once students can prove similarity, power of a point and oriented-area relations, extensions include inversion, radical centres, barycentric coordinates, projective configurations and olympiad inequalities. At the transition, do not rush into new machinery: reconstruct a solution and ask whether an extremal invariant, a transformation or a model assumption explains it. A square-pyramid frustum provides a STEM example: extend the lateral faces to a larger pyramid and subtract the similar smaller pyramid. This is an ideal geometric volume model; real engineering also requires material and safety constraints.",
+          "vi": "Khi học sinh đã chứng minh vững đồng dạng, phương tích và tỉ số diện tích có hướng, có thể mở rộng sang phép nghịch đảo, tâm đẳng phương, tọa độ barycentric, cấu hình xạ ảnh và bất đẳng thức Olympic. Không nên vội đưa thêm định lý: hãy yêu cầu học sinh xây dựng lại lời giải và xác định đại lượng bất biến, phép biến hình hay giả thiết mô hình hóa quyết định kết quả. Khối chóp cụt đáy vuông là ví dụ STEM: kéo dài mặt bên về đỉnh của khối chóp lớn, rồi trừ khối chóp nhỏ đồng dạng. Đây là mô hình thể tích lý tưởng; thiết kế kỹ thuật thực còn cần tải trọng, vật liệu và hệ số an toàn.",
+          "math": "\\[\nV_{\\rm frustum}=\\frac h3(A_1+A_2+\\sqrt{A_1A_2})\n\\quad\\text{for parallel similar square cross-sections.}\n\\]"
+        }
+      ],
+      "theorem": {
+        "nameEn": "Radical axis of two intersecting circles",
+        "nameVi": "Trục đẳng phương của hai đường tròn cắt nhau",
+        "en": "The equations of two nonconcentric circles, written with the same x²+y² coefficient, differ by a nonzero linear expression. Their common points lie on the line obtained by subtracting the equations. If the circles intersect twice, that line contains the common chord. One must separately verify the intersection condition.",
+        "vi": "Hai đường tròn không đồng tâm khi viết phương trình với cùng hệ số của x²+y² có hiệu là biểu thức bậc nhất khác hằng số. Mọi giao điểm chung đều thuộc đường thẳng thu được bằng cách trừ hai phương trình. Nếu hai đường tròn cắt nhau tại hai điểm, đường thẳng đó chứa dây chung. Cần kiểm tra riêng điều kiện hai đường tròn cắt nhau.",
+        "proofEn": "At any point lying on both circles, both normalized defining expressions vanish, so their difference vanishes. The quadratic terms cancel and leave a linear equation (the radical axis). Conversely, points on that line have equal circle-power expressions, but need not lie on either circle; hence the intersection assumption is essential.",
+        "proofVi": "Tại mỗi điểm thuộc cả hai đường tròn, hai vế phương trình chuẩn đều bằng 0, nên hiệu của chúng cũng bằng 0. Các số hạng x²+y² triệt tiêu và còn lại một phương trình bậc nhất (trục đẳng phương). Chiều ngược lại, điểm trên đường này chỉ có phương tích đối với hai đường tròn bằng nhau chứ chưa chắc nằm trên đường tròn nào; do đó giả thiết cắt nhau là cần thiết.",
+        "levels": [
+          3,
+          4
+        ]
+      },
+      "examples": [
+        {
+          "levels": [
+            3
+          ],
+          "nameEn": "Worked example: right-triangle radii",
+          "nameVi": "Ví dụ: bán kính trong tam giác vuông",
+          "qEn": "A right triangle has legs 5 and 12. Determine area, inradius and circumradius.",
+          "qVi": "Tam giác vuông có hai cạnh góc vuông dài 5 và 12. Tìm diện tích, bán kính nội tiếp và ngoại tiếp.",
+          "solEn": "The hypotenuse is 13, K=5·12/2=30, s=(5+12+13)/2=15. Therefore r=K/s=2. For any right triangle, the hypotenuse is a diameter of the circumcircle, so R=13/2.",
+          "solVi": "Cạnh huyền bằng 13, K=5·12/2=30, s=(5+12+13)/2=15. Suy ra r=K/s=2. Trong tam giác vuông, cạnh huyền là đường kính ngoại tiếp, nên R=13/2."
+        },
+        {
+          "levels": [
+            4
+          ],
+          "nameEn": "Worked example: a radical-axis shortcut",
+          "nameVi": "Ví dụ: trừ phương trình tìm trục đẳng phương",
+          "qEn": "Find the radical axis of x²+y²−4x=0 and x²+y²+2y−4=0.",
+          "qVi": "Tìm trục đẳng phương của x²+y²−4x=0 và x²+y²+2y−4=0.",
+          "solEn": "Subtract the second equation from the first: −4x−2y+4=0, equivalent to 2x+y=2. This linear equation describes equal powers; locating actual circle intersections would require an additional check.",
+          "solVi": "Trừ phương trình thứ hai khỏi thứ nhất: −4x−2y+4=0, tương đương 2x+y=2. Đây là quỹ tích các điểm có phương tích bằng nhau; xác định giao điểm hai đường tròn cần thêm bước kiểm tra."
+        },
+        {
+          "levels": [
+            4
+          ],
+          "nameEn": "Worked example: a rectangle beneath a semicircle",
+          "nameVi": "Ví dụ: hình chữ nhật trong nửa đường tròn",
+          "qEn": "A rectangle of half-width x and height y has its top vertices on a semicircle of radius 3. Find its largest possible area.",
+          "qVi": "Hình chữ nhật có nửa chiều rộng x và chiều cao y với hai đỉnh trên thuộc nửa đường tròn bán kính 3. Tìm diện tích lớn nhất.",
+          "solEn": "The vertices impose x²+y²=9, x,y≥0. The rectangle area A=2xy≤x²+y²=9 because (x−y)²≥0. Equality occurs when x=y=3/√2, hence maximum A=9.",
+          "solVi": "Hai đỉnh thuộc đường tròn cho x²+y²=9, x,y≥0. Diện tích A=2xy≤x²+y²=9 vì (x−y)²≥0. Dấu bằng khi x=y=3/√2, vậy diện tích lớn nhất bằng 9."
+        }
+      ],
+      "exercises": [
+        [
+          "Một tam giác có các cạnh 13,14,15. Tính chính xác diện tích, bán kính nội tiếp và bán kính ngoại tiếp.",
+          "A triangle has sides 13, 14 and 15. Find its exact area, inradius and circumradius.",
+          "84; 4; 65/8",
+          "Nửa chu vi s=21. Công thức Heron: K=√(21·8·7·6)=84. Bán kính nội tiếp r=K/s=84/21=4. Bán kính ngoại tiếp R=abc/(4K)=13·14·15/(4·84)=65/8. Cả ba đại lượng đều dương và phù hợp kích thước tam giác.",
+          "The semiperimeter is s=21. Heron's formula gives K=√(21·8·7·6)=84. Then r=K/s=4 and R=abc/(4K)=(13·14·15)/(4·84)=65/8. Both radii are positive and geometrically plausible.",
+          4
+        ],
+        [
+          "Trong tam giác ABC, AB=13, AC=15, BC=14. Gọi I là tâm đường tròn nội tiếp. Tính AI.",
+          "In triangle ABC, AB=13, AC=15 and BC=14. Let I be the incenter. Find AI.",
+          "√65",
+          "Từ G33, r=4. Định lý cosin: cos A=(13²+15²−14²)/(2·13·15)=33/65. Do đó sin²(A/2)=(1−cos A)/2=16/65; vì A/2 nhọn nên sin(A/2)=4/√65. Khoảng cách từ I đến AB bằng r=AI·sin(A/2), suy ra AI=4/(4/√65)=√65.",
+          "From G33, r=4. The cosine rule yields cos A=(13²+15²−14²)/(2·13·15)=33/65, hence sin²(A/2)=(1−33/65)/2=16/65 and sin(A/2)=4/√65. As the incenter lies on the angle bisector, r=AI·sin(A/2), giving AI=√65.",
+          4
+        ],
+        [
+          "Hai đường tròn có phương trình x²+y²−4x+2y−5=0 và x²+y²+2x−6y−5=0. Tìm đường thẳng chứa dây chung và chứng minh có đúng hai giao điểm.",
+          "Two circles satisfy x²+y²−4x+2y−5=0 and x²+y²+2x−6y−5=0. Find their common-chord line and justify that there are two intersections.",
+          "3x−4y=0",
+          "Lấy phương trình thứ nhất trừ phương trình thứ hai: −6x+8y=0, tương đương 3x−4y=0. Hai tâm lần lượt (2,−1), (−1,3), cách nhau 5; bán kính √10 và √15. Vì |√15−√10|<5<√15+√10 nên hai đường tròn cắt nhau tại hai điểm phân biệt và đường trên thực sự chứa dây chung.",
+          "Subtract the second equation from the first: −6x+8y=0, so 3x−4y=0. The circle centres are (2,−1) and (−1,3), separated by 5, with radii √10 and √15. Since |√15−√10|<5<√15+√10, two distinct intersections exist and this is their common-chord line.",
+          4
+        ],
+        [
+          "Một hình chữ nhật nội tiếp nửa đường tròn bán kính 5, có cạnh đáy nằm trên đường kính và hai đỉnh trên cung. Tìm diện tích lớn nhất không dùng đạo hàm.",
+          "A rectangle is inscribed in a semicircle of radius 5 with its base on the diameter and upper vertices on the arc. Find its maximum area without calculus.",
+          "25",
+          "Gọi x≥0 là nửa chiều rộng và y≥0 là chiều cao hình chữ nhật. Hai đỉnh trên cung cho x²+y²=25. Diện tích S=2xy≤x²+y²=25 theo (x−y)²≥0. Dấu bằng khi x=y=5/√2, thỏa điều kiện nội tiếp. Vậy S_max=25.",
+          "Let x≥0 be the half-width and y≥0 the height. The upper vertices lie on the circle, so x²+y²=25. Rectangle area A=2xy≤x²+y²=25 since (x−y)²≥0. Equality holds at x=y=5/√2, satisfying the geometric constraints, hence maximum 25.",
+          4
+        ],
+        [
+          "Trung tuyến của tam giác có diện tích 72 cắt nhau tại G. Tìm diện tích của ba tam giác ABG, BCG và CAG và giải thích vì sao bằng nhau.",
+          "The medians of a triangle of area 72 meet at G. Find [ABG], [BCG], [CAG] and explain equality.",
+          "24;24;24",
+          "Gọi M là trung điểm BC. Vì BM=MC, [ABM]=[AMC]=36. Trọng tâm G chia AM theo AG:GM=2:1. Các tam giác BGM và ABM có cùng chiều cao từ B xuống AM, nên [BGM]=[ABM]/3=12. Tương tự [CGM]=12, vậy [BGC]=24. Hoán vị vòng quanh các đỉnh thu được [ABG]=[BCG]=[CAG]=24.",
+          "Let M be the midpoint of BC. Equal bases give [ABM]=[AMC]=36. Since G divides AM in ratio AG:GM=2:1, triangles BGM and ABM share the altitude from B to AM, and [BGM]=[ABM]/3=12. Similarly [CGM]=12, so [BGC]=24. Cycling the argument yields [ABG]=[BCG]=[CAG]=24.",
+          4
+        ],
+        [
+          "Hai cát tuyến xuất phát từ điểm ngoài đường tròn tạo thành góc nhọn. Hai cung bị chắn tương ứng có số đo 160° và 40°. Tính góc giữa hai cát tuyến.",
+          "Two secants from a point outside a circle form an acute angle. The far and near intercepted arcs measure 160° and 40°. Find the angle between secants.",
+          "60°",
+          "Góc tạo bởi hai cát tuyến xuất phát từ điểm ngoài bằng nửa hiệu dương hai cung bị chắn. Vì vậy góc bằng (160°−40°)/2=60°, đúng điều kiện góc nhọn.",
+          "The external secant-angle theorem states that the angle is half the positive difference of intercepted arc measures: (160°−40°)/2=60°, consistent with an acute angle.",
+          4
+        ],
+        [
+          "Hai đường tròn cùng bán kính 5, hai tâm cách nhau 6. Tìm độ dài dây chung.",
+          "Two circles both have radius 5 and their centres are 6 units apart. Find the length of their common chord.",
+          "8",
+          "Dây chung vuông góc với đoạn nối hai tâm và đi qua trung điểm đoạn này do hai bán kính bằng nhau. Khoảng cách từ mỗi tâm đến dây là 3. Nửa dây dài √(5²−3²)=4. Vậy dây chung dài 8.",
+          "The common chord is perpendicular to and bisects the segment between equal-radius centres. The distance from either centre to the chord is 3, so half the chord is √(5²−3²)=4. The full chord length is 8.",
+          4
+        ],
+        [
+          "Khối chóp cụt đáy vuông có hai mặt đáy song song cạnh 10 và 4, chiều cao vuông góc 9. Tính thể tích bằng phép đồng dạng và hiệu hai khối chóp, không dùng tích phân.",
+          "A square-pyramid frustum has parallel square faces with side lengths 10 and 4 and perpendicular height 9. Find its volume by similarity and subtraction of pyramids, without integration.",
+          "468",
+          "Kéo dài các mặt bên tới đỉnh chung. Gọi H là chiều cao chóp lớn, h là chiều cao chóp nhỏ bị cắt. Đồng dạng cho h/H=4/10=2/5; mặt khác H−h=9, suy ra H=15, h=6. V=⅓·10²·15−⅓·4²·6=500−32=468 đơn vị thể tích.",
+          "Extend the lateral faces to the apex of a full square pyramid. With full height H and removed height h, similarity gives h/H=4/10=2/5; H−h=9 yields H=15, h=6. Subtract volumes: V=(10²·15)/3−(4²·6)/3=500−32=468.",
           4
         ]
       ]
