@@ -207,7 +207,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 23,
+      "solutionsTo": 29,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A01-C02",
@@ -232,7 +235,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 23,
+      "solutionsTo": 29,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A01-C03",
@@ -257,7 +263,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 23,
+      "solutionsTo": 29,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A01-C04",
@@ -282,7 +291,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 23,
+      "solutionsTo": 29,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A01-C05",
@@ -307,7 +319,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 23,
+      "solutionsTo": 29,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A01-C06",
@@ -322,7 +337,7 @@ window.VTALENT_CHAPTERS={
       ],
       "primary": 4,
       "pageStart": 20,
-      "pageEnd": 29,
+      "pageEnd": 22,
       "volumeStart": 1,
       "volumeEnd": 29,
       "status": "source-verified",
@@ -332,7 +347,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 23,
+      "solutionsTo": 29,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A02-C01",
@@ -346,8 +364,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 35,
-      "pageEnd": 37,
+      "pageStart": 34,
+      "pageEnd": 35,
       "volumeStart": 30,
       "volumeEnd": 51,
       "status": "source-verified",
@@ -357,7 +375,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 47,
+      "solutionsTo": 51,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A02-C02",
@@ -371,8 +392,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 38,
-      "pageEnd": 40,
+      "pageStart": 36,
+      "pageEnd": 38,
       "volumeStart": 30,
       "volumeEnd": 51,
       "status": "source-verified",
@@ -382,7 +403,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 47,
+      "solutionsTo": 51,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A02-C03",
@@ -396,8 +420,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 41,
-      "pageEnd": 43,
+      "pageStart": 39,
+      "pageEnd": 40,
       "volumeStart": 30,
       "volumeEnd": 51,
       "status": "source-verified",
@@ -407,7 +431,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 47,
+      "solutionsTo": 51,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A02-C04",
@@ -421,8 +448,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 44,
-      "pageEnd": 46,
+      "pageStart": 41,
+      "pageEnd": 42,
       "volumeStart": 30,
       "volumeEnd": 51,
       "status": "source-verified",
@@ -432,7 +459,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 47,
+      "solutionsTo": 51,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A02-C05",
@@ -446,8 +476,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 47,
-      "pageEnd": 48,
+      "pageStart": 43,
+      "pageEnd": 44,
       "volumeStart": 30,
       "volumeEnd": 51,
       "status": "source-verified",
@@ -457,7 +487,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 47,
+      "solutionsTo": 51,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A02-C06",
@@ -471,8 +504,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 49,
-      "pageEnd": 51,
+      "pageStart": 45,
+      "pageEnd": 46,
       "volumeStart": 30,
       "volumeEnd": 51,
       "status": "source-verified",
@@ -482,7 +515,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 47,
+      "solutionsTo": 51,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A03-C01",
@@ -496,8 +532,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 57,
-      "pageEnd": 59,
+      "pageStart": 56,
+      "pageEnd": 57,
       "volumeStart": 52,
       "volumeEnd": 70,
       "status": "source-verified",
@@ -507,7 +543,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 66,
+      "solutionsTo": 70,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A03-C02",
@@ -521,8 +560,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 60,
-      "pageEnd": 62,
+      "pageStart": 58,
+      "pageEnd": 59,
       "volumeStart": 52,
       "volumeEnd": 70,
       "status": "source-verified",
@@ -532,7 +571,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 66,
+      "solutionsTo": 70,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A03-C03",
@@ -546,8 +588,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 63,
-      "pageEnd": 65,
+      "pageStart": 60,
+      "pageEnd": 61,
       "volumeStart": 52,
       "volumeEnd": 70,
       "status": "source-verified",
@@ -557,7 +599,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 66,
+      "solutionsTo": 70,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A03-C04",
@@ -571,8 +616,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 66,
-      "pageEnd": 68,
+      "pageStart": 62,
+      "pageEnd": 63,
       "volumeStart": 52,
       "volumeEnd": 70,
       "status": "source-verified",
@@ -582,7 +627,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 66,
+      "solutionsTo": 70,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A03-C05",
@@ -596,8 +644,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 69,
-      "pageEnd": 70,
+      "pageStart": 64,
+      "pageEnd": 65,
       "volumeStart": 52,
       "volumeEnd": 70,
       "status": "source-verified",
@@ -607,7 +655,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 66,
+      "solutionsTo": 70,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A04-C01",
@@ -622,8 +673,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 76,
-      "pageEnd": 78,
+      "pageStart": 75,
+      "pageEnd": 76,
       "volumeStart": 71,
       "volumeEnd": 89,
       "status": "source-verified",
@@ -633,7 +684,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 85,
+      "solutionsTo": 89,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A04-C02",
@@ -647,8 +701,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 79,
-      "pageEnd": 81,
+      "pageStart": 77,
+      "pageEnd": 78,
       "volumeStart": 71,
       "volumeEnd": 89,
       "status": "source-verified",
@@ -658,7 +712,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 85,
+      "solutionsTo": 89,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A04-C03",
@@ -672,8 +729,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 82,
-      "pageEnd": 84,
+      "pageStart": 79,
+      "pageEnd": 80,
       "volumeStart": 71,
       "volumeEnd": 89,
       "status": "source-verified",
@@ -683,7 +740,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 85,
+      "solutionsTo": 89,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A04-C04",
@@ -697,8 +757,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 85,
-      "pageEnd": 87,
+      "pageStart": 81,
+      "pageEnd": 82,
       "volumeStart": 71,
       "volumeEnd": 89,
       "status": "source-verified",
@@ -708,7 +768,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 85,
+      "solutionsTo": 89,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A04-C05",
@@ -722,8 +785,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 88,
-      "pageEnd": 89,
+      "pageStart": 83,
+      "pageEnd": 84,
       "volumeStart": 71,
       "volumeEnd": 89,
       "status": "source-verified",
@@ -733,7 +796,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 85,
+      "solutionsTo": 89,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A05-C01",
@@ -748,8 +814,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 95,
-      "pageEnd": 97,
+      "pageStart": 94,
+      "pageEnd": 95,
       "volumeStart": 90,
       "volumeEnd": 111,
       "status": "source-verified",
@@ -759,7 +825,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 106,
+      "solutionsTo": 111,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A05-C02",
@@ -773,8 +842,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 98,
-      "pageEnd": 100,
+      "pageStart": 96,
+      "pageEnd": 97,
       "volumeStart": 90,
       "volumeEnd": 111,
       "status": "source-verified",
@@ -784,7 +853,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 106,
+      "solutionsTo": 111,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A05-C03",
@@ -798,8 +870,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 101,
-      "pageEnd": 103,
+      "pageStart": 98,
+      "pageEnd": 99,
       "volumeStart": 90,
       "volumeEnd": 111,
       "status": "source-verified",
@@ -809,7 +881,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 106,
+      "solutionsTo": 111,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A05-C04",
@@ -823,8 +898,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 104,
-      "pageEnd": 106,
+      "pageStart": 100,
+      "pageEnd": 101,
       "volumeStart": 90,
       "volumeEnd": 111,
       "status": "source-verified",
@@ -834,7 +909,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 106,
+      "solutionsTo": 111,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A05-C05",
@@ -848,8 +926,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 107,
-      "pageEnd": 108,
+      "pageStart": 102,
+      "pageEnd": 103,
       "volumeStart": 90,
       "volumeEnd": 111,
       "status": "source-verified",
@@ -859,7 +937,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 106,
+      "solutionsTo": 111,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A05-C06",
@@ -873,8 +954,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 109,
-      "pageEnd": 111,
+      "pageStart": 104,
+      "pageEnd": 105,
       "volumeStart": 90,
       "volumeEnd": 111,
       "status": "source-verified",
@@ -884,7 +965,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 106,
+      "solutionsTo": 111,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A06-C01",
@@ -899,8 +983,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 117,
-      "pageEnd": 119,
+      "pageStart": 116,
+      "pageEnd": 117,
       "volumeStart": 112,
       "volumeEnd": 132,
       "status": "source-verified",
@@ -910,7 +994,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 128,
+      "solutionsTo": 132,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A06-C02",
@@ -924,8 +1011,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 120,
-      "pageEnd": 122,
+      "pageStart": 118,
+      "pageEnd": 119,
       "volumeStart": 112,
       "volumeEnd": 132,
       "status": "source-verified",
@@ -935,7 +1022,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 128,
+      "solutionsTo": 132,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A06-C03",
@@ -949,8 +1039,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 123,
-      "pageEnd": 125,
+      "pageStart": 120,
+      "pageEnd": 121,
       "volumeStart": 112,
       "volumeEnd": 132,
       "status": "source-verified",
@@ -960,7 +1050,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 128,
+      "solutionsTo": 132,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A06-C04",
@@ -974,8 +1067,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 126,
-      "pageEnd": 128,
+      "pageStart": 122,
+      "pageEnd": 123,
       "volumeStart": 112,
       "volumeEnd": 132,
       "status": "source-verified",
@@ -985,7 +1078,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 128,
+      "solutionsTo": 132,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A06-C05",
@@ -999,8 +1095,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 129,
-      "pageEnd": 130,
+      "pageStart": 124,
+      "pageEnd": 125,
       "volumeStart": 112,
       "volumeEnd": 132,
       "status": "source-verified",
@@ -1010,7 +1106,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 128,
+      "solutionsTo": 132,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A06-C06",
@@ -1024,8 +1123,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 131,
-      "pageEnd": 132,
+      "pageStart": 126,
+      "pageEnd": 127,
       "volumeStart": 112,
       "volumeEnd": 132,
       "status": "source-verified",
@@ -1035,7 +1134,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 128,
+      "solutionsTo": 132,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A07-C01",
@@ -1048,8 +1150,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 138,
-      "pageEnd": 140,
+      "pageStart": 137,
+      "pageEnd": 138,
       "volumeStart": 133,
       "volumeEnd": 156,
       "status": "source-verified",
@@ -1059,7 +1161,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 150,
+      "solutionsTo": 156,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A07-C02",
@@ -1072,8 +1177,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 141,
-      "pageEnd": 143,
+      "pageStart": 139,
+      "pageEnd": 140,
       "volumeStart": 133,
       "volumeEnd": 156,
       "status": "source-verified",
@@ -1083,7 +1188,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 150,
+      "solutionsTo": 156,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A07-C03",
@@ -1096,7 +1204,61 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 144,
+      "pageStart": 141,
+      "pageEnd": 142,
+      "volumeStart": 133,
+      "volumeEnd": 156,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ],
+      "solutionsFrom": 150,
+      "solutionsTo": 156,
+      "pageReference": "rechecked against compiled PDF headings"
+    },
+    {
+      "id": "A07-C04",
+      "collection": "AMC12",
+      "volume": 7,
+      "book": "Advanced Precalculus",
+      "domain": "Precalculus",
+      "title": "Exponential Functions and Logarithmic Reasoning",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 143,
+      "pageEnd": 144,
+      "volumeStart": 133,
+      "volumeEnd": 156,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ],
+      "solutionsFrom": 150,
+      "solutionsTo": 156,
+      "pageReference": "rechecked against compiled PDF headings"
+    },
+    {
+      "id": "A07-C05",
+      "collection": "AMC12",
+      "volume": 7,
+      "book": "Advanced Precalculus",
+      "domain": "Precalculus",
+      "title": "Sequences, Series, and Algebraic Patterns",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 145,
       "pageEnd": 146,
       "volumeStart": 133,
       "volumeEnd": 156,
@@ -1107,15 +1269,18 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 150,
+      "solutionsTo": 156,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
-      "id": "A07-C04",
+      "id": "A07-C06",
       "collection": "AMC12",
       "volume": 7,
       "book": "Advanced Precalculus",
       "domain": "Precalculus",
-      "title": "Exponential Functions and Logarithmic Reasoning",
+      "title": "Integrated Challenge and STEM Applications",
       "levels": [
         4
       ],
@@ -1131,55 +1296,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
-    },
-    {
-      "id": "A07-C05",
-      "collection": "AMC12",
-      "volume": 7,
-      "book": "Advanced Precalculus",
-      "domain": "Precalculus",
-      "title": "Sequences, Series, and Algebraic Patterns",
-      "levels": [
-        4
       ],
-      "primary": 4,
-      "pageStart": 150,
-      "pageEnd": 151,
-      "volumeStart": 133,
-      "volumeEnd": 156,
-      "status": "source-verified",
-      "parts": [
-        "Conceptual foundations",
-        "Theorems and proof checks",
-        "Worked examples",
-        "Graded practice",
-        "Complete solutions (volume appendix)"
-      ]
-    },
-    {
-      "id": "A07-C06",
-      "collection": "AMC12",
-      "volume": 7,
-      "book": "Advanced Precalculus",
-      "domain": "Precalculus",
-      "title": "Integrated Challenge and STEM Applications",
-      "levels": [
-        4
-      ],
-      "primary": 4,
-      "pageStart": 152,
-      "pageEnd": 156,
-      "volumeStart": 133,
-      "volumeEnd": 156,
-      "status": "source-verified",
-      "parts": [
-        "Conceptual foundations",
-        "Theorems and proof checks",
-        "Worked examples",
-        "Graded practice",
-        "Complete solutions (volume appendix)"
-      ]
+      "solutionsFrom": 150,
+      "solutionsTo": 156,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A08-C01",
@@ -1192,8 +1312,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 162,
-      "pageEnd": 164,
+      "pageStart": 160,
+      "pageEnd": 161,
       "volumeStart": 157,
       "volumeEnd": 181,
       "status": "source-verified",
@@ -1203,7 +1323,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 174,
+      "solutionsTo": 181,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A08-C02",
@@ -1216,8 +1339,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 165,
-      "pageEnd": 167,
+      "pageStart": 162,
+      "pageEnd": 166,
       "volumeStart": 157,
       "volumeEnd": 181,
       "status": "source-verified",
@@ -1225,7 +1348,10 @@ window.VTALENT_CHAPTERS={
         "Timed problem set",
         "Answer record",
         "Teacher solution and diagnosis"
-      ]
+      ],
+      "solutionsFrom": 174,
+      "solutionsTo": 181,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A08-C03",
@@ -1238,8 +1364,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 168,
-      "pageEnd": 181,
+      "pageStart": 167,
+      "pageEnd": 173,
       "volumeStart": 157,
       "volumeEnd": 181,
       "status": "source-verified",
@@ -1247,7 +1373,10 @@ window.VTALENT_CHAPTERS={
         "Timed problem set",
         "Answer record",
         "Teacher solution and diagnosis"
-      ]
+      ],
+      "solutionsFrom": 174,
+      "solutionsTo": 181,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A09-C01",
@@ -1260,8 +1389,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 187,
-      "pageEnd": 189,
+      "pageStart": 185,
+      "pageEnd": 186,
       "volumeStart": 182,
       "volumeEnd": 212,
       "status": "source-verified",
@@ -1269,7 +1398,10 @@ window.VTALENT_CHAPTERS={
         "Timed problem set",
         "Answer record",
         "Teacher solution and diagnosis"
-      ]
+      ],
+      "solutionsFrom": 198,
+      "solutionsTo": 212,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A09-C02",
@@ -1282,8 +1414,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 190,
-      "pageEnd": 192,
+      "pageStart": 187,
+      "pageEnd": 190,
       "volumeStart": 182,
       "volumeEnd": 212,
       "status": "source-verified",
@@ -1291,7 +1423,10 @@ window.VTALENT_CHAPTERS={
         "Timed problem set",
         "Answer record",
         "Teacher solution and diagnosis"
-      ]
+      ],
+      "solutionsFrom": 198,
+      "solutionsTo": 212,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A09-C03",
@@ -1304,7 +1439,7 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 193,
+      "pageStart": 191,
       "pageEnd": 208,
       "volumeStart": 182,
       "volumeEnd": 212,
@@ -1313,7 +1448,10 @@ window.VTALENT_CHAPTERS={
         "Timed problem set",
         "Answer record",
         "Teacher solution and diagnosis"
-      ]
+      ],
+      "solutionsFrom": 198,
+      "solutionsTo": 212,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A09-C04",
@@ -1327,7 +1465,7 @@ window.VTALENT_CHAPTERS={
       ],
       "primary": 4,
       "pageStart": 209,
-      "pageEnd": 212,
+      "pageEnd": 209,
       "volumeStart": 182,
       "volumeEnd": 212,
       "status": "source-verified",
@@ -1337,7 +1475,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 198,
+      "solutionsTo": 212,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A10-C01",
@@ -1362,7 +1503,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 235,
+      "solutionsTo": 242,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A10-C02",
@@ -1377,7 +1521,7 @@ window.VTALENT_CHAPTERS={
       ],
       "primary": 4,
       "pageStart": 221,
-      "pageEnd": 223,
+      "pageEnd": 222,
       "volumeStart": 213,
       "volumeEnd": 242,
       "status": "source-verified",
@@ -1387,7 +1531,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 235,
+      "solutionsTo": 242,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A10-C03",
@@ -1401,8 +1548,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 224,
-      "pageEnd": 226,
+      "pageStart": 223,
+      "pageEnd": 225,
       "volumeStart": 213,
       "volumeEnd": 242,
       "status": "source-verified",
@@ -1412,7 +1559,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 235,
+      "solutionsTo": 242,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A10-C04",
@@ -1426,8 +1576,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 227,
-      "pageEnd": 229,
+      "pageStart": 226,
+      "pageEnd": 228,
       "volumeStart": 213,
       "volumeEnd": 242,
       "status": "source-verified",
@@ -1437,7 +1587,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 235,
+      "solutionsTo": 242,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A10-C05",
@@ -1451,7 +1604,7 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 230,
+      "pageStart": 229,
       "pageEnd": 231,
       "volumeStart": 213,
       "volumeEnd": 242,
@@ -1462,7 +1615,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 235,
+      "solutionsTo": 242,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A10-C06",
@@ -1487,7 +1643,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 235,
+      "solutionsTo": 242,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A10-C07",
@@ -1502,7 +1661,7 @@ window.VTALENT_CHAPTERS={
       ],
       "primary": 4,
       "pageStart": 239,
-      "pageEnd": 242,
+      "pageEnd": 239,
       "volumeStart": 213,
       "volumeEnd": 242,
       "status": "source-verified",
@@ -1512,7 +1671,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 235,
+      "solutionsTo": 242,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A11-C01",
@@ -1526,7 +1688,7 @@ window.VTALENT_CHAPTERS={
       ],
       "primary": 4,
       "pageStart": 248,
-      "pageEnd": 250,
+      "pageEnd": 249,
       "volumeStart": 243,
       "volumeEnd": 277,
       "status": "source-verified",
@@ -1534,7 +1696,10 @@ window.VTALENT_CHAPTERS={
         "Competency evidence",
         "Problem-solving processes",
         "Answer key and feedback"
-      ]
+      ],
+      "solutionsFrom": 269,
+      "solutionsTo": 277,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A11-C02",
@@ -1547,8 +1712,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 251,
-      "pageEnd": 253,
+      "pageStart": 250,
+      "pageEnd": 254,
       "volumeStart": 243,
       "volumeEnd": 277,
       "status": "source-verified",
@@ -1556,7 +1721,10 @@ window.VTALENT_CHAPTERS={
         "Competency evidence",
         "Problem-solving processes",
         "Answer key and feedback"
-      ]
+      ],
+      "solutionsFrom": 269,
+      "solutionsTo": 277,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A11-C03",
@@ -1569,8 +1737,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 254,
-      "pageEnd": 256,
+      "pageStart": 255,
+      "pageEnd": 259,
       "volumeStart": 243,
       "volumeEnd": 277,
       "status": "source-verified",
@@ -1578,7 +1746,10 @@ window.VTALENT_CHAPTERS={
         "Timed problem set",
         "Answer record",
         "Teacher solution and diagnosis"
-      ]
+      ],
+      "solutionsFrom": 269,
+      "solutionsTo": 277,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A11-C04",
@@ -1591,8 +1762,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 257,
-      "pageEnd": 277,
+      "pageStart": 260,
+      "pageEnd": 268,
       "volumeStart": 243,
       "volumeEnd": 277,
       "status": "source-verified",
@@ -1600,7 +1771,10 @@ window.VTALENT_CHAPTERS={
         "Timed problem set",
         "Answer record",
         "Teacher solution and diagnosis"
-      ]
+      ],
+      "solutionsFrom": 269,
+      "solutionsTo": 277,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A12-C01",
@@ -1622,7 +1796,10 @@ window.VTALENT_CHAPTERS={
         "Competency evidence",
         "Problem-solving processes",
         "Answer key and feedback"
-      ]
+      ],
+      "solutionsFrom": 297,
+      "solutionsTo": 308,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A12-C02",
@@ -1636,7 +1813,7 @@ window.VTALENT_CHAPTERS={
       ],
       "primary": 4,
       "pageStart": 288,
-      "pageEnd": 308,
+      "pageEnd": 296,
       "volumeStart": 278,
       "volumeEnd": 308,
       "status": "source-verified",
@@ -1644,7 +1821,10 @@ window.VTALENT_CHAPTERS={
         "Competency evidence",
         "Problem-solving processes",
         "Answer key and feedback"
-      ]
+      ],
+      "solutionsFrom": 297,
+      "solutionsTo": 308,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A13-C01",
@@ -1669,7 +1849,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 332,
+      "solutionsTo": 337,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A13-C02",
@@ -1694,7 +1877,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 332,
+      "solutionsTo": 337,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A13-C03",
@@ -1719,7 +1905,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 332,
+      "solutionsTo": 337,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A13-C04",
@@ -1744,7 +1933,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 332,
+      "solutionsTo": 337,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A13-C05",
@@ -1759,7 +1951,7 @@ window.VTALENT_CHAPTERS={
       ],
       "primary": 4,
       "pageStart": 326,
-      "pageEnd": 327,
+      "pageEnd": 328,
       "volumeStart": 309,
       "volumeEnd": 337,
       "status": "source-verified",
@@ -1769,7 +1961,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 332,
+      "solutionsTo": 337,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A13-C06",
@@ -1783,8 +1978,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 328,
-      "pageEnd": 337,
+      "pageStart": 329,
+      "pageEnd": 331,
       "volumeStart": 309,
       "volumeEnd": 337,
       "status": "source-verified",
@@ -1794,7 +1989,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 332,
+      "solutionsTo": 337,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A14-C01",
@@ -1818,7 +2016,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 361,
+      "solutionsTo": 367,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A14-C02",
@@ -1842,7 +2043,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 361,
+      "solutionsTo": 367,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A14-C03",
@@ -1866,7 +2070,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 361,
+      "solutionsTo": 367,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A14-C04",
@@ -1890,7 +2097,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 361,
+      "solutionsTo": 367,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A14-C05",
@@ -1904,7 +2114,7 @@ window.VTALENT_CHAPTERS={
       ],
       "primary": 4,
       "pageStart": 355,
-      "pageEnd": 356,
+      "pageEnd": 357,
       "volumeStart": 338,
       "volumeEnd": 367,
       "status": "source-verified",
@@ -1914,7 +2124,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 361,
+      "solutionsTo": 367,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A14-C06",
@@ -1927,8 +2140,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 357,
-      "pageEnd": 367,
+      "pageStart": 358,
+      "pageEnd": 360,
       "volumeStart": 338,
       "volumeEnd": 367,
       "status": "source-verified",
@@ -1938,7 +2151,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 361,
+      "solutionsTo": 367,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A15-C01",
@@ -1953,7 +2169,7 @@ window.VTALENT_CHAPTERS={
       ],
       "primary": 4,
       "pageStart": 373,
-      "pageEnd": 375,
+      "pageEnd": 374,
       "volumeStart": 368,
       "volumeEnd": 390,
       "status": "source-verified",
@@ -1963,7 +2179,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 387,
+      "solutionsTo": 390,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A15-C02",
@@ -1976,8 +2195,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 376,
-      "pageEnd": 378,
+      "pageStart": 375,
+      "pageEnd": 376,
       "volumeStart": 368,
       "volumeEnd": 390,
       "status": "source-verified",
@@ -1987,7 +2206,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 387,
+      "solutionsTo": 390,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A15-C03",
@@ -2000,8 +2222,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 379,
-      "pageEnd": 381,
+      "pageStart": 377,
+      "pageEnd": 378,
       "volumeStart": 368,
       "volumeEnd": 390,
       "status": "source-verified",
@@ -2011,7 +2233,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 387,
+      "solutionsTo": 390,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A15-C04",
@@ -2024,8 +2249,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 382,
-      "pageEnd": 384,
+      "pageStart": 379,
+      "pageEnd": 380,
       "volumeStart": 368,
       "volumeEnd": 390,
       "status": "source-verified",
@@ -2035,7 +2260,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 387,
+      "solutionsTo": 390,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A15-C05",
@@ -2048,8 +2276,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 385,
-      "pageEnd": 386,
+      "pageStart": 381,
+      "pageEnd": 382,
       "volumeStart": 368,
       "volumeEnd": 390,
       "status": "source-verified",
@@ -2059,7 +2287,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 387,
+      "solutionsTo": 390,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A15-C06",
@@ -2072,8 +2303,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 387,
-      "pageEnd": 390,
+      "pageStart": 383,
+      "pageEnd": 386,
       "volumeStart": 368,
       "volumeEnd": 390,
       "status": "source-verified",
@@ -2083,7 +2314,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 387,
+      "solutionsTo": 390,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A16-C01",
@@ -2107,7 +2341,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 413,
+      "solutionsTo": 418,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A16-C02",
@@ -2131,7 +2368,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 413,
+      "solutionsTo": 418,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A16-C03",
@@ -2155,7 +2395,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 413,
+      "solutionsTo": 418,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A16-C04",
@@ -2169,7 +2412,7 @@ window.VTALENT_CHAPTERS={
       ],
       "primary": 4,
       "pageStart": 405,
-      "pageEnd": 407,
+      "pageEnd": 406,
       "volumeStart": 391,
       "volumeEnd": 418,
       "status": "source-verified",
@@ -2179,7 +2422,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 413,
+      "solutionsTo": 418,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A16-C05",
@@ -2192,7 +2438,7 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 408,
+      "pageStart": 407,
       "pageEnd": 409,
       "volumeStart": 391,
       "volumeEnd": 418,
@@ -2203,7 +2449,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 413,
+      "solutionsTo": 418,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A16-C06",
@@ -2217,7 +2466,7 @@ window.VTALENT_CHAPTERS={
       ],
       "primary": 4,
       "pageStart": 410,
-      "pageEnd": 418,
+      "pageEnd": 412,
       "volumeStart": 391,
       "volumeEnd": 418,
       "status": "source-verified",
@@ -2227,7 +2476,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 413,
+      "solutionsTo": 418,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A17-C01",
@@ -2241,8 +2493,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 424,
-      "pageEnd": 426,
+      "pageStart": 423,
+      "pageEnd": 424,
       "volumeStart": 419,
       "volumeEnd": 443,
       "status": "source-verified",
@@ -2252,7 +2504,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 438,
+      "solutionsTo": 443,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A17-C02",
@@ -2265,7 +2520,34 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 427,
+      "pageStart": 425,
+      "pageEnd": 427,
+      "volumeStart": 419,
+      "volumeEnd": 443,
+      "status": "source-verified",
+      "parts": [
+        "Conceptual foundations",
+        "Theorems and proof checks",
+        "Worked examples",
+        "Graded practice",
+        "Complete solutions (volume appendix)"
+      ],
+      "solutionsFrom": 438,
+      "solutionsTo": 443,
+      "pageReference": "rechecked against compiled PDF headings"
+    },
+    {
+      "id": "A17-C03",
+      "collection": "AMC12",
+      "volume": 17,
+      "book": "Elite Probability and Random Processes",
+      "domain": "Probability",
+      "title": "Expected Value, Indicator Variables, and Stopping Times",
+      "levels": [
+        4
+      ],
+      "primary": 4,
+      "pageStart": 428,
       "pageEnd": 429,
       "volumeStart": 419,
       "volumeEnd": 443,
@@ -2276,15 +2558,18 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 438,
+      "solutionsTo": 443,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
-      "id": "A17-C03",
+      "id": "A17-C04",
       "collection": "AMC12",
       "volume": 17,
       "book": "Elite Probability and Random Processes",
       "domain": "Probability",
-      "title": "Expected Value, Indicator Variables, and Stopping Times",
+      "title": "Random Walks, Absorbing States, and First-Step Equations",
       "levels": [
         4
       ],
@@ -2300,31 +2585,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
-    },
-    {
-      "id": "A17-C04",
-      "collection": "AMC12",
-      "volume": 17,
-      "book": "Elite Probability and Random Processes",
-      "domain": "Probability",
-      "title": "Random Walks, Absorbing States, and First-Step Equations",
-      "levels": [
-        4
       ],
-      "primary": 4,
-      "pageStart": 433,
-      "pageEnd": 435,
-      "volumeStart": 419,
-      "volumeEnd": 443,
-      "status": "source-verified",
-      "parts": [
-        "Conceptual foundations",
-        "Theorems and proof checks",
-        "Worked examples",
-        "Graded practice",
-        "Complete solutions (volume appendix)"
-      ]
+      "solutionsFrom": 438,
+      "solutionsTo": 443,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A17-C05",
@@ -2337,8 +2601,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 436,
-      "pageEnd": 437,
+      "pageStart": 433,
+      "pageEnd": 434,
       "volumeStart": 419,
       "volumeEnd": 443,
       "status": "source-verified",
@@ -2348,7 +2612,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 438,
+      "solutionsTo": 443,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A17-C06",
@@ -2361,8 +2628,8 @@ window.VTALENT_CHAPTERS={
         4
       ],
       "primary": 4,
-      "pageStart": 438,
-      "pageEnd": 443,
+      "pageStart": 435,
+      "pageEnd": 437,
       "volumeStart": 419,
       "volumeEnd": 443,
       "status": "source-verified",
@@ -2372,7 +2639,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 438,
+      "solutionsTo": 443,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A18-C01",
@@ -2396,7 +2666,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 469,
+      "solutionsTo": 475,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A18-C02",
@@ -2420,7 +2693,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 469,
+      "solutionsTo": 475,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A18-C03",
@@ -2444,7 +2720,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 469,
+      "solutionsTo": 475,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A18-C04",
@@ -2468,7 +2747,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 469,
+      "solutionsTo": 475,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A18-C05",
@@ -2492,7 +2774,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 469,
+      "solutionsTo": 475,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A18-C06",
@@ -2516,7 +2801,10 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 469,
+      "solutionsTo": 475,
+      "pageReference": "rechecked against compiled PDF headings"
     },
     {
       "id": "A18-C07",
@@ -2530,7 +2818,7 @@ window.VTALENT_CHAPTERS={
       ],
       "primary": 4,
       "pageStart": 466,
-      "pageEnd": 475,
+      "pageEnd": 468,
       "volumeStart": 444,
       "volumeEnd": 475,
       "status": "source-verified",
@@ -2540,8 +2828,12 @@ window.VTALENT_CHAPTERS={
         "Worked examples",
         "Graded practice",
         "Complete solutions (volume appendix)"
-      ]
+      ],
+      "solutionsFrom": 469,
+      "solutionsTo": 475,
+      "pageReference": "rechecked against compiled PDF headings"
     }
   ],
-  "note": "Only INV-CH has full HTML reading online. All other entries are manuscript-indexed reading maps; PDFs are not yet hosted by GitHub Pages. Graded exercise and solution provenance are preserved in the offline manuscript source."
+  "note": "Only INV-CH has full HTML reading online. The 97 AMC and six Olympic Mathematics entries have chapter-level reading maps, original chapter-page locations and manuscript solutions references. Their full PDF sources are available in this conversation but not hosted on GitHub Pages.",
+  "pageCheckDate": "2026-11-29"
 };
