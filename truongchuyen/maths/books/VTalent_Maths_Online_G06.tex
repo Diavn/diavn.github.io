@@ -1,0 +1,202 @@
+\documentclass[11pt,a4paper,openany]{book}
+\usepackage[margin=23mm]{geometry}
+\usepackage{fontspec}
+\setmainfont{Noto Serif}
+\setsansfont{Noto Sans}
+\usepackage{amsmath,amssymb,mathtools,booktabs,array,enumitem,hyperref}
+\usepackage{tikz}\usetikzlibrary{positioning,arrows.meta,calc}
+\usepackage[most]{tcolorbox}
+\usepackage{fancyhdr}
+\definecolor{schoolgreen}{HTML}{346E66}
+\definecolor{schoolgold}{HTML}{BB8D4D}
+\definecolor{schoolcream}{HTML}{F8F5ED}
+\hypersetup{colorlinks=true,linkcolor=schoolgreen,urlcolor=schoolgreen}
+\newtcolorbox{mathnote}{breakable,colback=schoolcream,colframe=schoolgreen,boxrule=.65pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small V-TALENT MATHEMATICS}
+\fancyhead[R]{\sffamily\small LEVELS 2--4}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\begin{titlepage}\centering\vspace*{32mm}
+{\sffamily\Large V-TALENT MATHEMATICS}\par\vspace{8mm}
+\rule{60mm}{.6pt}\par\vspace{17mm}
+{\Huge\bfseries Weighing Puzzles, Information Theory and Decision Trees}\par\vspace{9mm}
+{\Large Bài toán cân, lý thuyết thông tin và cây quyết định}\par\vspace{19mm}
+{\Large Dr. Dang Minh Tuan}\par
+VNU University of Education\\
+Vietnam National University, Hanoi
+\vfill \sffamily November 2026\\
+Bilingual original teaching adaptation\\
+Complete solutions at the end of the chapter
+\end{titlepage}
+\tableofcontents
+\chapter{Weighing Puzzles, Information Theory and Decision Trees}
+\section{Learning outcomes -- Mục tiêu học tập}
+\subsection*{English}
+\begin{itemize}[leftmargin=*]
+\item Specify the measuring instrument and the possible outcomes of a weighing.
+\item Count admissible hypotheses and derive information-theoretic lower bounds.
+\item Design optimal worst-case strategies for one known-lighter counterfeit coin.
+\item Distinguish known-direction from unknown-heavy-or-light counterfeit puzzles.
+\item Explain ternary balance trees, digital weighing and balanced ternary weights.
+\end{itemize}
+\subsection*{Tiếng Việt}
+\begin{itemize}[leftmargin=*]
+\item Xác định loại cân và số kết quả một phép cân cung cấp.
+\item Đếm số giả thuyết có thể xảy ra và tính cận dưới về số phép cân.
+\item Thiết kế chiến lược thích ứng tìm một đồng xu nhẹ hơn trong thời gian tồi nhất tối ưu.
+\item Phân biệt đồng xu giả đã biết nhẹ hơn với đồng xu chưa biết nặng hay nhẹ.
+\item Giải thích khác biệt giữa cây quyết định cân đĩa, cân điện tử và hệ tam phân cân bằng.
+\end{itemize}
+\section{Foundations -- Kiến thức nền tảng}
+\subsection{Specify the instrument and its outcomes / Mỗi loại cân cho loại thông tin khác nhau}
+\textbf{Level(s):} L2, L3\par
+\noindent\textbf{EN.} An equal-arm balance yields at most three results: left heavier, equal, right heavier. A precise digital scale may report many numerical results and should not be treated as ternary.\par
+\noindent\textbf{VI.} Cân đĩa đối xứng có tối đa ba kết quả: trái nặng, cân bằng, phải nặng. Cân điện tử hiện số khối lượng có thể có nhiều kết quả khác nhau; không áp dụng máy móc giới hạn ba nhánh.\par
+\begin{mathnote}\[\text{Balance outcomes}=\{L,E,R\}.\]\end{mathnote}
+\subsection{Hypotheses and adaptive decision trees / Giả thuyết và cây quyết định}
+\textbf{Level(s):} L2, L3\par
+\noindent\textbf{EN.} A hypothesis is a fully specified state, such as 'coin 5 is light' versus 'coin 5 is heavy'. A complete adaptive weighing strategy must account for all possible outcome branches, not one successful path.\par
+\noindent\textbf{VI.} Mỗi giả thuyết là một tình huống xác định đầy đủ, chẳng hạn 'đồng xu 5 nhẹ hơn' khác 'đồng xu 5 nặng hơn'. Chiến lược cân tối ưu phải xử lý mọi nhánh kết quả, không chỉ một lộ trình thuận lợi.\par
+\begin{mathnote}\[\text{hypotheses }H\ \Longrightarrow\ H\le 3^k\ \text{is necessary for }k\text{ balance weighings}.\]\end{mathnote}
+\subsection{Searching for one known-lighter coin / Một đồng xu biết chắc nhẹ hơn}
+\textbf{Level(s):} L3, L4\par
+\noindent\textbf{EN.} With one known-lighter coin among n otherwise identical coins, split candidates into three nearly equal sets and weigh two equal-sized sets. Each outcome leaves at most ceil(n/3) candidates. The exact optimal worst-case count is ceil(log\_3 n).\par
+\noindent\textbf{VI.} Nếu chính xác một trong n đồng xu là nhẹ hơn và các đồng còn lại như nhau, tách nhóm gần bằng nhau và cân hai nhóm cùng số lượng. Nhánh nghi vấn giảm còn tối đa ⌈n/3⌉, nên số lần cân ít nhất trong tình huống xấu nhất là ⌈log₃n⌉.\par
+\begin{mathnote}\[k_{\min}=\left\lceil\log_3 n\right\rceil\quad(n\ge 2).\]\end{mathnote}
+\subsection{Unknown heavy or light counterfeit / Khi không biết đồng xu nặng hay nhẹ}
+\textbf{Level(s):} L3, L4\par
+\noindent\textbf{EN.} Each suspect coin yields two hypotheses, heavy or light, giving 2n in total. The condition 2n≤3\textasciicircum{}k is necessary but not sufficient: equal-sized comparison pans and outcome symmetry constrain what decision trees can actually be realised.\par
+\noindent\textbf{VI.} Mỗi đồng xu nghi vấn tạo hai giả thuyết, nặng hoặc nhẹ, nên có 2n khả năng. Cận 2n≤3\textasciicircum{}k chỉ là cần, không đủ: phép cân đĩa hai bên phải chứa số đồng xu bằng nhau và kết quả đối xứng hạn chế cấu trúc cây.\par
+\begin{mathnote}\[H=2n,\quad 2n\le 3^k\ \text{(necessary only)}.\]\end{mathnote}
+\subsection{Balanced ternary and digital weighing / Hệ tam phân cân bằng và cân điện tử}
+\textbf{Level(s):} L3, L4\par
+\noindent\textbf{EN.} On an equal-arm balance, weights 1,3,9 can be placed on either pan, so 8=9−1 can be represented. An ideal digital scale can encode many hypotheses in a single precise reading by sampling different counts from different bags.\par
+\noindent\textbf{VI.} Với cân đĩa và các quả cân khối lượng 1,3,9 đơn vị, có thể đặt quả cân ở cả hai bên: ví dụ 8=9−1. Nếu cân điện tử có độ chính xác lý tưởng và số đồng xu lấy từ mỗi túi khác nhau, một phép cân có thể mã hóa nhiều giả thuyết.\par
+\begin{mathnote}\[m=\sum_{j=0}^{r}\varepsilon_j3^j,\qquad\varepsilon_j\in\{-1,0,1\}.\]\end{mathnote}
+\subsection*{A ternary decision tree / Cây quyết định ba nhánh}
+\begin{center}
+\begin{tikzpicture}[>=Stealth,level distance=19mm,sibling distance=38mm,
+every node/.style={align=center,font=\small},
+edge from parent/.style={draw=schoolgreen,-{Stealth[length=2mm]}}]
+\node[draw=schoolgreen,fill=schoolcream,rounded corners,inner sep=6pt] {Weigh A against B}
+ child {node[draw=schoolgreen,fill=schoolcream,rounded corners,inner sep=5pt] {A light} edge from parent node[left,draw=none,fill=none] {$A<B$}}
+ child {node[draw=schoolgreen,fill=schoolcream,rounded corners,inner sep=5pt] {C light} edge from parent node[right,draw=none,fill=none] {$A=B$}}
+ child {node[draw=schoolgreen,fill=schoolcream,rounded corners,inner sep=5pt] {B light} edge from parent node[right,draw=none,fill=none] {$A>B$}};
+\end{tikzpicture}
+\end{center}
+\section{Optimal search for a known-lighter counterfeit / Số lần cân tối ưu khi đồng xu giả chắc chắn nhẹ hơn}
+\begin{mathnote}\textbf{EN.} Among n≥2 visually identical coins, exactly one is known to be lighter. The minimum worst-case number of equal-arm balance weighings required to identify it is ceil(log\_3 n).\par\medskip\textbf{VI.} Trong n≥2 đồng xu giống nhau, chính xác một đồng xu đã biết là nhẹ hơn. Với cân đĩa đối xứng, số lần cân ít nhất trong trường hợp xấu nhất để xác định đồng xu ấy là ⌈log₃n⌉.\end{mathnote}
+\noindent\textbf{Proof.} A depth-k ternary decision tree has at most 3\textasciicircum{}k leaves, so n≤3\textasciicircum{}k. Conversely, partition n candidates into three groups of sizes differing by at most one, comparing two equally sized groups (choose sizes according to n mod 3). Each outcome leaves at most ceil(n/3) suspects. Repeating attains the lower bound.\par
+\noindent\textbf{Chứng minh.} Cây quyết định k phép cân có nhiều nhất 3\textasciicircum{}k lá, nên n≤3\textasciicircum{}k. Ngược lại, chia n nghi vấn thành ba nhóm có kích thước chênh nhau không quá một, cân hai nhóm có cùng số lượng (điều chỉnh cách chia theo n mod 3). Mỗi kết quả để lại không quá ⌈n/3⌉ nghi vấn; lặp cho tới một đồng xu.\par
+\section{Worked examples -- Ví dụ giải mẫu}
+\subsection*{Example 1: Three coins, one known to be lighter}
+\textbf{Levels:} L2, L3\par
+\textbf{English.} Three identical-looking coins A,B,C contain exactly one lighter coin. Find it in one weighing.\par
+\textbf{Tiếng Việt.} Ba đồng xu A,B,C giống nhau, một đồng nhẹ hơn. Tìm bằng một lần cân.\par
+\begin{mathnote}\textbf{Complete solution (EN).} Weigh A against B. If equal, C is light; otherwise the coin on the lighter pan is the counterfeit. Three outcomes identify three possibilities.\par\medskip\textbf{Lời giải đầy đủ (VI).} Cân A với B. Nếu cân bằng thì C nhẹ; nếu lệch thì đồng ở bên nhẹ là giả. Ba kết quả xác định ba đồng xu.\end{mathnote}
+\subsection*{Example 2: Nine coins and two weighings}
+\textbf{Levels:} L3\par
+\textbf{English.} Exactly one of nine coins is lighter. Why do two weighings suffice and why is this optimal?\par
+\textbf{Tiếng Việt.} Một trong chín đồng xu nhẹ hơn. Vì sao hai lần cân là đủ và tối ưu?\par
+\begin{mathnote}\textbf{Complete solution (EN).} Split 3–3–3, compare two groups, and then weigh one against one from the selected group of three. One weighing has only three outcomes, fewer than nine, so two are optimal.\par\medskip\textbf{Lời giải đầy đủ (VI).} Chia ba nhóm 3–3–3, cân 3 với 3 để xác định nhóm chứa đồng giả; sau đó cân 1 với 1 trong nhóm ba. Một lần chỉ có ba kết quả <9 nên hai lần là tối ưu.\end{mathnote}
+\subsection*{Example 3: Three suspects, heavy-or-light unknown, plus a genuine coin}
+\textbf{Levels:} L3, L4\par
+\textbf{English.} Among A,B,C exactly one is counterfeit, heavy or light, and G is certified genuine. Identify both the coin and the direction in two weighings.\par
+\textbf{Tiếng Việt.} Có ba đồng A,B,C; đúng một đồng giả nhưng có thể nặng hay nhẹ; có thêm G chắc chắn chuẩn. Tìm đồng giả và chiều lệch trong hai lần cân.\par
+\begin{mathnote}\textbf{Complete solution (EN).} Weigh A versus B. If equal, compare C with G to determine its direction. If A>B, candidates are A-heavy or B-light; compare A with G: heavier means A-heavy, equality means B-light. The A<B case is symmetric. Six hypotheses cannot be resolved by one ternary weighing.\par\medskip\textbf{Lời giải đầy đủ (VI).} Cân A với B. Nếu cân bằng, C là giả; cân C với G để biết nặng/nhẹ. Nếu A>B, chỉ còn A nặng hoặc B nhẹ; cân A với G: A>G thì A nặng, cân bằng thì B nhẹ. Trường hợp A<B đối xứng. Sáu giả thuyết không thể phân biệt chỉ qua ba kết quả của một phép cân.\end{mathnote}
+\subsection*{Example 4: Balanced ternary for mass eleven}
+\textbf{Levels:} L3, L4\par
+\textbf{English.} Given unit weights 1,3,9 and an equal-arm balance, explain how to measure an 11-unit object.\par
+\textbf{Tiếng Việt.} Với quả cân 1,3,9 đơn vị và một cân đĩa, giải thích cách cân vật khối lượng 11 đơn vị.\par
+\begin{mathnote}\textbf{Complete solution (EN).} Since 11=9+3−1, place the object with the 1-unit weight on one pan and the 9- and 3-unit weights on the other.\par\medskip\textbf{Lời giải đầy đủ (VI).} Vì 11=9+3−1, đặt vật và quả 1 cùng một đĩa; đĩa kia đặt quả 9 và 3. Hai bên cân bằng nếu vật có khối lượng 11.\end{mathnote}
+\chapter{Graded practice -- Bài tập luyện tập}
+\subsection*{G06-P01 (Level 2)}
+\textbf{English.} Three visually identical coins contain one known-lighter coin. Minimum balance weighings?\par
+\textbf{Tiếng Việt.} Có ba đồng xu giống nhau, biết đúng một đồng nhẹ hơn. Số lần cân đĩa ít nhất?\par\medskip
+\subsection*{G06-P02 (Level 2)}
+\textbf{English.} Nine coins with exactly one lighter coin: minimum balance weighings?\par
+\textbf{Tiếng Việt.} Có chín đồng xu và đúng một đồng nhẹ hơn. Tối thiểu bao nhiêu phép cân đĩa?\par\medskip
+\subsection*{G06-P03 (Level 2)}
+\textbf{English.} How many outcomes can one equal-arm balance weighing produce?\par
+\textbf{Tiếng Việt.} Cân đĩa đối xứng cho tối đa bao nhiêu loại kết quả trong một lần cân?\par\medskip
+\subsection*{G06-P04 (Level 2)}
+\textbf{English.} Four coins contain one known-lighter coin. What is the minimum number of weighings?\par
+\textbf{Tiếng Việt.} Có bốn đồng xu, một đồng đã biết nhẹ hơn. Cần tối thiểu bao nhiêu phép cân?\par\medskip
+\subsection*{G06-P05 (Level 3)}
+\textbf{English.} Ten coins contain one known-lighter coin. Minimum worst-case weighings?\par
+\textbf{Tiếng Việt.} Có mười đồng xu, một đồng đã biết nhẹ hơn. Cần tối thiểu bao nhiêu phép cân?\par\medskip
+\subsection*{G06-P06 (Level 3)}
+\textbf{English.} One known-lighter coin among 27. Optimal worst-case weighing count?\par
+\textbf{Tiếng Việt.} Có 27 đồng xu và một đồng đã biết nhẹ hơn. Số lần cân tối ưu là bao nhiêu?\par\medskip
+\subsection*{G06-P07 (Level 3)}
+\textbf{English.} Among A,B,C one coin is heavy or light counterfeit; G is known genuine. Minimum balance weighings to identify coin and direction?\par
+\textbf{Tiếng Việt.} Ba đồng A,B,C có đúng một đồng giả chưa biết nặng hay nhẹ và có thêm G chuẩn. Cần ít nhất bao nhiêu lần cân để tìm đồng giả và chiều lệch?\par\medskip
+\subsection*{G06-P08 (Level 3)}
+\textbf{English.} Nine suspects, exactly one counterfeit either heavy or light. What is the information-theoretic lower bound k, without claiming feasibility?\par
+\textbf{Tiếng Việt.} Chín đồng xu, đúng một đồng giả có thể nặng hoặc nhẹ. Chỉ dùng cận 3\textasciicircum{}k, số phép cân ít nhất theo thông tin là bao nhiêu?\par\medskip
+\subsection*{G06-P09 (Level 3)}
+\textbf{English.} Using 1,3,9 weights on either pan, express mass eight as a signed combination.\par
+\textbf{Tiếng Việt.} Với ba quả cân 1,3,9 đặt được ở cả hai đĩa, khối lượng 8 biểu diễn bằng hiệu nào?\par\medskip
+\subsection*{G06-P10 (Level 4)}
+\textbf{English.} Thirteen suspects, exactly one heavy-or-light counterfeit, no certified genuine coin. Can three balance weighings always identify both coin and direction?\par
+\textbf{Tiếng Việt.} Có 13 đồng xu nghi vấn, đúng một đồng giả nặng hoặc nhẹ, không có đồng chuẩn độc lập. Ba phép cân đĩa có bảo đảm tìm đúng đồng và chiều lệch?\par\medskip
+\subsection*{G06-P11 (Level 4)}
+\textbf{English.} Four bags contain coins normally weighing 10 g, but exactly one bag has 11 g coins. Each bag has enough coins. If we take 1,2,3,4 coins respectively and use an exact digital scale, how many weighings identify the faulty bag?\par
+\textbf{Tiếng Việt.} Có bốn túi, mỗi đồng chuẩn 10g; chỉ một túi có đồng 11g; mỗi túi đủ đồng. Dùng cân điện tử chính xác và lấy lần lượt 1,2,3,4 đồng thì cần bao nhiêu phép cân để xác định túi giả?\par\medskip
+\subsection*{G06-P12 (Level 4)}
+\textbf{English.} Using weights 1,3,9 on both sides of a balance, give a signed representation of 11.\par
+\textbf{Tiếng Việt.} Dùng quả cân 1,3,9 ở hai đĩa cân, biểu diễn 11 bằng tổng có dấu.\par\medskip
+\chapter{Complete solutions -- Lời giải cuối chương}
+\subsection*{G06-P01 (Level 2)}
+\textbf{Answer / Đáp án.} 1\par
+\textbf{English.} Compare A and B; their relative weights or equality identifies the lighter coin in one weighing.\par
+\textbf{Tiếng Việt.} Cân A với B; lệch thì xác định đồng nhẹ, cân bằng thì C nhẹ. Không cần hơn một phép.\par\medskip
+\subsection*{G06-P02 (Level 2)}
+\textbf{Answer / Đáp án.} 2\par
+\textbf{English.} Split 3–3–3 and then compare two of the remaining three. One weighing can distinguish at most three suspects.\par
+\textbf{Tiếng Việt.} 3²=9, hai phép cân đủ bằng chia 3–3–3 rồi 1–1; một phép có tối đa ba kết quả.\par\medskip
+\subsection*{G06-P03 (Level 2)}
+\textbf{Answer / Đáp án.} 3\par
+\textbf{English.} Left-heavy, equal, or right-heavy: three outcomes.\par
+\textbf{Tiếng Việt.} Trái nặng, cân bằng, phải nặng.\par\medskip
+\subsection*{G06-P04 (Level 2)}
+\textbf{Answer / Đáp án.} 2\par
+\textbf{English.} One weighing has at most three outcomes. Compare one against one; if equal, compare the remaining two; otherwise the lighter pan identifies it.\par
+\textbf{Tiếng Việt.} Một phép có tối đa ba kết quả nên chưa đủ cho bốn đồng. Cân 1 với 1; nếu cân bằng cân hai đồng còn lại, nếu lệch biết ngay. Trường hợp xấu nhất hai phép.\par\medskip
+\subsection*{G06-P05 (Level 3)}
+\textbf{Answer / Đáp án.} 3\par
+\textbf{English.} Since 9<10≤27, the ternary bound gives three; near-equal group splitting attains it.\par
+\textbf{Tiếng Việt.} 3²=9<10≤27=3³. Chia gần đều thành 3 nhóm, lặp tối đa ba lần.\par\medskip
+\subsection*{G06-P06 (Level 3)}
+\textbf{Answer / Đáp án.} 3\par
+\textbf{English.} Split into groups 9–9–9, then 3–3–3, then 1–1. Two weighings yield at most nine leaves, so three are optimal.\par
+\textbf{Tiếng Việt.} Chia 9–9–9, rồi 3–3–3 và cuối 1–1. Hai phép chỉ có 9 kết quả, nên ít nhất ba.\par\medskip
+\subsection*{G06-P07 (Level 3)}
+\textbf{Answer / Đáp án.} 2\par
+\textbf{English.} Six hypotheses require at least two weighings. A vs B then C vs G (if equal) or A vs G (if unbalanced) resolves all outcomes.\par
+\textbf{Tiếng Việt.} Có sáu giả thuyết nên một phép cân tối đa ba nhánh không đủ. Hai phép đạt được: cân A–B; nếu cân bằng cân C–G, nếu lệch cân A–G và suy luận theo chiều lệch.\par\medskip
+\subsection*{G06-P08 (Level 3)}
+\textbf{Answer / Đáp án.} 3\par
+\textbf{English.} There are 18 hypotheses and 3²<18≤3³, giving k≥3; this counting bound does not establish a valid weighing strategy.\par
+\textbf{Tiếng Việt.} Có 18 giả thuyết; 3²=9<18≤3³=27 nên k≥3. Cận chỉ cần, chưa chứng minh làm được.\par\medskip
+\subsection*{G06-P09 (Level 3)}
+\textbf{Answer / Đáp án.} 9−1\par
+\textbf{English.} Put the 8-unit object with the 1-unit weight against the 9-unit weight: 8+1=9.\par
+\textbf{Tiếng Việt.} Đặt vật 8 cùng quả cân 1 ở một đĩa, quả 9 ở đĩa kia: 8+1=9.\par\medskip
+\subsection*{G06-P10 (Level 4)}
+\textbf{Answer / Đáp án.} Không / No\par
+\textbf{English.} Suppose the first comparison uses x versus x coins. An imbalance leaves 2x directed hypotheses, forcing 2x≤9, hence x≤4. A balance leaves 13−2x suspect coins with two directions each, forcing 2(13−2x)≤9, hence x≥5. Contradiction.\par
+\textbf{Tiếng Việt.} Ở phép đầu cân x đồng với x đồng. Nếu lệch, còn 2x giả thuyết định hướng, đòi 2x≤9 nên x≤4. Nếu cân bằng, còn 13−2x đồng nghi vấn mỗi đồng có hai chiều, đòi 2(13−2x)≤9 nên x≥5. Mâu thuẫn.\par\medskip
+\subsection*{G06-P11 (Level 4)}
+\textbf{Answer / Đáp án.} 1\par
+\textbf{English.} The expected mass is 100 g. The measured mass is 101,102,103, or 104 g, and its excess identifies the corresponding bag in one weighing.\par
+\textbf{Tiếng Việt.} Khối lượng chuẩn 10×(1+2+3+4)=100g. Khối lượng đo được 101,102,103 hoặc 104g, sai lệch cho biết túi 1–4, nên một lần đủ.\par\medskip
+\subsection*{G06-P12 (Level 4)}
+\textbf{Answer / Đáp án.} 9+3−1\par
+\textbf{English.} Because 11+1=9+3, place the object and 1 on one pan, and 9 and 3 on the other.\par
+\textbf{Tiếng Việt.} Vì 11+1=9+3, đặt vật với quả cân 1 một bên và 9,3 bên kia.\par\medskip
+\chapter*{Provenance and editorial status}
+Adapted from the author-prepared 14-page teaching manuscript Weighing Puzzles (v0.4, 2 November 2026), drawing on the theme of N. V. Gorbachev's Topic 4, items 4.1–4.55 (Vietnamese translation by Nguyễn Hữu Điển). Online examples and 12 coded exercises are newly authored teaching adaptations; source problems are not reproduced.\par\medskip
+This is an original teaching adaptation with internal mathematical checks. Level guidance is editorial and not calibrated by learner data. Independent expert review is pending. The earlier full English manuscripts with 24 practice items are separate documents.
+\end{document}
