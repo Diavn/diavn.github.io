@@ -1,4 +1,16 @@
 # V-TALENT Mathematics — Online Chapter and PDF Publication Register
+
+## 2026-11-30 Proof workbook integration — A01-C01-S2/S3
+
+- **Original open-response authored exercises:** S2-Q01–Q20 and S3-Q01–Q20 (40 distinct items). Bilingual VI/EN wording, mathematics in MathJax, return-to-theory links, level filters, focus reading controls, and all 40 complete explanations at the end of their respective lessons. Distinct from existing 40 single-answer quiz items.
+- **Online:** `maths/triangle-workbook.html?part=A01-C01-S2` and `...?part=A01-C01-S3`. Chapter 1 theory and the Grade/Level prerequisite map now link to the workbook.
+- **PDF publisher:** new `tests/publish_triangle_workbook_pdfs.py` builds 4 student PDF companions (VIE and EN for each lesson), with every problem and complete solution. Published only after its GitHub Action succeeds; generated PDFs do not expose LaTeX source links on the student site.
+- **Verification:** new `tests/verify_triangle_workbook.py` independently recalculates exact answers for bisectors, medians, Stewart, Ceva, Menelaus, barycentric area ratios; also checks complete bilingual item structure and IDs. Existing teacher-review and student-performance verification gates remain OPEN.
+- **Original editable LaTeX source:** delivered privately to the author in the separate S2/S3 ZIP package; not linked in the public student interface.
+- **Copyright:** the 40 new tasks are source-aligned with the author's original manuscript. External publisher materials are used only for conceptual background/provenance and are not transcribed wholesale.
+- **Next editorial gate:** C02-S2 (Power of a Point) from prerequisite Euclidean circles through cyclic configurations, 20 problems/solutions and diagram checks before higher VMO/TST geometry.
+
+
 **Updated:** 2026-11-29  |  **Author:** TS. Đặng Minh Tuấn / Dr. Dang Minh Tuan  |  **Affiliation:** VNU University of Education, Vietnam National University, Hanoi
 
 ## Inventory and publication status
