@@ -1,4 +1,4 @@
-"""Publish twenty-eight bilingual assessment PDFs for fourteen A01-C01/C02/C05/C06 lessons.
+"""Publish thirty bilingual assessment PDFs for fourteen A01-C01/C02/C05/C06 lessons.
 
 Each assessment PDF contains exactly 20 original questions and an end-of-test
 explanation key. Student website does not offer a Print/Save PDF control.
@@ -15,7 +15,7 @@ from playwright.sync_api import sync_playwright
 ROOT=pathlib.Path(__file__).resolve().parents[2]
 BOOKS=ROOT/"truongchuyen"/"maths"/"books"
 PORT=18749
-PARTS=("A01-C01-S1","A01-C01-S2","A01-C01-S3","A01-C02-S1","A01-C02-S2","A01-C02-S3","A01-C05-S1","A01-C05-S2","A01-C05-S3",
+PARTS=("A01-C01-S1","A01-C01-S2","A01-C01-S3","A01-C02-S1","A01-C02-S2","A01-C02-S3","A01-C03-S1","A01-C05-S1","A01-C05-S2","A01-C05-S3",
        "A01-C06-S1","A01-C06-S2","A01-C06-S3","A01-C06-S4","A01-C06-S5")
 LANGS=(("vi","VIE"),("en","EN"))
 
