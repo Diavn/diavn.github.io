@@ -44,8 +44,8 @@ jobs:
         with:
           name: physics-public-verified-pdfs
           path: |
-            /tmp/vtalent-pdf-review/*-V724I-*.pdf
-            /tmp/vtalent-pdf-review/*-V724I-*.tex
+            /tmp/vtalent-pdf-review/*-V724J-*.pdf
+            /tmp/vtalent-pdf-review/*-V724J-*.tex
             /tmp/vtalent-pdf-review/*-figure-*.pdf
             /tmp/vtalent-pdf-review/*-figure-*.svg
             /tmp/vtalent-pdf-review/public-manifest.json
@@ -60,7 +60,7 @@ jobs:
           git add truongchuyen/physics/physics-pdfs/*.pdf truongchuyen/physics/physics-pdf-library.html
           if git diff --cached --quiet; then exit 0; fi
           git fetch origin main
-          test "$(git rev-parse origin/main)" = "$GITHUB_SHA" || { echo "Main changed during build; refusing stale publication. Rerun on latest main."; exit 1; }
+          test "$(git rev-parse origin/main)" = "$GITHUB_SHA" || { echo "Main changed during build; refusing stale publication. Run on latest main after content edits finish."; exit 1; }
           git commit -m "Publish current bilingual physics review PDFs and catalogue"
           git push origin HEAD:main
       - name: Request Pages rebuild after bot commit
