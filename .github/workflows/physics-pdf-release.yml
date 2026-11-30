@@ -45,7 +45,7 @@ jobs:
         with:
           name: physics-public-verified-pdfs
           path: |
-            /tmp/vtalent-pdf-review/*-V724F-*.pdf
+            /tmp/vtalent-pdf-review/*-V724G-*.pdf
             /tmp/vtalent-pdf-review/public-manifest.json
             /tmp/vtalent-pdf-review/supplement-manifest.json
           if-no-files-found: error
