@@ -63,7 +63,28 @@ jobs:
           git commit -m "docs(maths): publish 26 chapter PDFs, 28 assessment PDFs and 6 proof-workbook PDFs"
           for attempt in 1 2 3 4 5; do
             git fetch origin main
-            git rebase origin/main
+            # A newer source revision must be rendered by its own build, not
+            # overwritten with PDFs generated from this job's older checkout.
+            if ! git diff --quiet HEAD origin/main -- \
+                truongchuyen/maths/foundations-data.js \
+                truongchuyen/maths/assessment-data.js \
+                truongchuyen/maths/circle-workbook-data.js \
+                truongchuyen/maths/circle-workbook.html \
+                truongchuyen/maths/triangle-workbook-data.js \
+                truongchuyen/maths/triangle-workbook.html \
+                truongchuyen/maths/foundations-reader.html \
+                truongchuyen/maths/site.css; then
+              echo "Newer mathematics source detected; skip obsolete PDF commit."
+              exit 0
+            fi
+            # Binary PDF outputs may differ between Chromium runs even when
+            # mathematical source is unchanged. On rebase, 'theirs' means the
+            # generated commit being replayed; never force-push repository history.
+            if ! git rebase -X theirs origin/main; then
+              git rebase --abort || true
+              echo "Rebase could not safely resolve generated PDF conflict."
+              exit 1
+            fi
             if git push origin HEAD:main; then
               echo "Published 26 chapter, 28 assessment and 6 proof-workbook PDFs."
               exit 0
