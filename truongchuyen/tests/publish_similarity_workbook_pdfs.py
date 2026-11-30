@@ -53,7 +53,7 @@ def build(browser,part,lang,suffix):
         assert len(doc)>=3,(part,lang,len(doc))
         alltext="\n".join(p.get_text() for p in doc)
         for i in range(1,21):
-            code=f"C02-S3-E{i:02d}"
+            code=f"C03-S1-E{i:02d}"
             if alltext.count(code)<2:
                 raise RuntimeError(f"{dest.name}: expected problem and solution for {code}, got {alltext.count(code)}")
         assert doc[0].get_text().strip(),dest
