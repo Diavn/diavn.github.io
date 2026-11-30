@@ -1,3 +1,11 @@
+## 2026-12-01 — A01-C03-S2 Homothety, Rotation and Transformation Strategy
+
+- **Curriculum:** eight original bilingual modules with stable `GEO-TRF-*` identifiers covering signed homothety; length/area scaling; midpoint as a homothety; rotations about arbitrary centres; orientation and orthogonality; composition of half-turns; equilateral/60° Olympiad constructions; and STEM/robot coordinate mapping.
+- **Assessment:** 20 original bilingual multiple-choice questions with answers, solution explanations, theorem backlinks and a 10-point written-transfer rubric; 16 sections / 320 assessment questions after inclusion.
+- **Workbook:** 20 original proof tasks (5 L2, 7 L3, 8 L4) with full end-of-section solutions in the author-owned `VTalent_A01-C03-S2_Editable_Package.zip`. EN/VIE XeLaTeX files and PDF versions are intended for author editing, while online reader `maths/transformation-workbook.html?part=A01-C03-S2` presents student-facing tasks without exposing TeX source.
+- **Publication:** GitHub PDF publisher configured to render the 2 online student workbook editions EN and VIE; links should be considered confirmed only after workflow completes.
+- **Reference triangulation:** Vol. 10 `Solving Problems in Geometry` (table of contents, Chapter 2 on similarity; Chapter 5 on technique) was consulted for pedagogical topic coverage, not copied. Mathematical definitions and new questions are written independently. External expert proof review and student pilot remain open.
+
 ## 2026-11-30 — A01-C03-S1, Similarity, Area and the Geometry of Scale
 
 - **EN/VI foundation:** seven original bilingual deep-theory entries on AA/SAS/SSS similarity, intercept theorem and converse, length/area/volume scaling, area ratios, right-triangle altitude, signed homothety and STEM maps; all use stable theorem identifiers linked beneath GEO-SIM-01.
