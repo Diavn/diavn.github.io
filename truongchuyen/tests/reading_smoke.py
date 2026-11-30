@@ -179,7 +179,17 @@ def run_case(browser, label: str, target: str, device: str, viewport: tuple[int,
             page.locator("#pwScale").select_option("2")
             page.locator("#pwFocus").click()
             check(page.locator("body").evaluate("(x) => x.classList.contains('pw-focus')"), "workbook focus mode inactive")
-            check(horizontal_overflow(page)<=4, "workbook horizontal overflow on "+device)
+            over=horizontal_overflow(page)
+            if over>4:
+                offenders=page.evaluate("""() => Array.from(document.querySelectorAll('body *')).map(el=>{
+                  const r=el.getBoundingClientRect();
+                  return {tag:el.tagName,cls:String(el.className?.baseVal??el.className).slice(0,65),
+                    width:Math.round(r.width),left:Math.round(r.left),right:Math.round(r.right),
+                    scrollWidth:el.scrollWidth,text:(el.textContent||'').trim().slice(0,65)};
+                }).filter(o=>o.right>innerWidth+4&&o.width>0)
+                  .sort((a,b)=>b.right-a.right).slice(0,12)""")
+                raise AssertionError(f"workbook horizontal overflow on {device}: {over}px offenders={offenders}")
+
             page.screenshot(path=str(OUT / f"{label}-{device}.png"))
         elif label == "knowledge-map":
             page.locator("#kmCards article").first.wait_for(timeout=18000)
