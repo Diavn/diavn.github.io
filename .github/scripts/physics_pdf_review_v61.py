@@ -31,8 +31,8 @@ SPECS=[
 ("physics-volume11-v66.html","V66",2)]
 if PUBLIC:
     reg=json.loads((ROOT/"physics-resources-v3.json").read_text(encoding="utf-8"))
-    SPECS=[(m["topic_page"],"V724M",2) for m in reg["modules"]]+[(v["candidate_page"],"V724M",2) for v in reg["master_series"]["volumes"]]
-    SPECS += [("topic-eng-mat01.html","V724M",2),("topic-eng-mat02.html","V724M",2)]
+    SPECS=[(m["topic_page"],"V724N",2) for m in reg["modules"]]+[(v["candidate_page"],"V724N",2) for v in reg["master_series"]["volumes"]]
+    SPECS += [("topic-eng-mat01.html","V724N",2),("topic-eng-mat02.html","V724N",2)]
     assert len(SPECS)==57 and len({x[0] for x in SPECS})==57
 class Reader(HTMLParser):
     def __init__(self):
@@ -111,8 +111,8 @@ ID=re.compile(r"\b(?:ENG-MAT0[12]|PHY(?:104|105|(?:101|102|103|201|202|203|204|2
 assert ID.fullmatch("PHY202-C-V722-1.1")
 assert ID.fullmatch("PHY202-C-V723J-1")
 assert ID.fullmatch("PHY203-B-V723L-1.1")
-assert ID.fullmatch("PHY202-D-V724M-04.3")
-assert ID.fullmatch("PHY202-E-V724M-03.3")
+assert ID.fullmatch("PHY202-D-V724N-04.3")
+assert ID.fullmatch("PHY202-E-V724N-03.3")
 assert not ID.fullmatch("PHY203-B-V723L")
 expected={}
 for filename,version,num in SPECS:
@@ -177,9 +177,11 @@ if PUBLIC:
                 theory.append(inner[:cut.start()])
                 heading=re.search(r'<h3>[\s\S]*?</h3>',inner).group(0)
                 questions.append(heading+inner[cut.start():])
-                if volume=="V11" and mid=="OLY-01-"+lang:
-                    assert len(ID.findall(inner[cut.start():]))==20,(mid,"OLY-01 must have 20 questions")
-                    assert len(re.findall(r'<h4 id="OLY-01-T\d+-'+lang+r'">',inner))==6,(mid,"OLY-01 must have six theory units")
+                deep_chapters={"OLY-01":6,"OLY-02":7}
+                chapter=mid.rsplit("-",1)[0]
+                if volume=="V11" and chapter in deep_chapters:
+                    assert len(ID.findall(inner[cut.start():]))==20,(mid,"Chapter must have 20 questions")
+                    assert len(re.findall(r'<h4 id="'+chapter+r'-T\d+-'+lang+r'">',inner))==deep_chapters[chapter],(mid,"Theory unit count mismatch")
             qids=ID.findall(" ".join(questions))
             assert len(qids)>=minimum*3 and len(set(qids))==len(qids),(lang,qids)
             answers=[]
@@ -194,14 +196,14 @@ if PUBLIC:
                 author="TS. Đặng Minh Tuấn" if lang=="vi" else "Dr. Dang Minh Tuan"
                 title={"theory":(volume+": Bổ sung lý thuyết",volume+": Theory supplements"),"workbook":(volume+": Bổ sung bài tập và lời giải",volume+": Workbook supplements")}[kind][lang=="en"]
                 key=volume+"-"+kind+"-supplement"
-                stem=key+"-V724M-"+lang
+                stem=key+"-V724N-"+lang
                 reader=Reader()
                 reader.feed(prepare_figures('<article data-book="'+key+'" lang="'+lang+'"><h2>'+title+'</h2>'+raw+'</article>',stem+".html"))
                 parts=reader.books[(key,lang)]
                 figure_count=sum(v.startswith("FIGTOKEN") for t,v,z in parts)
                 expected[stem]=(author,ids,figure_count)
                 pre=r"\documentclass[11pt,a4paper,openany]{book}\usepackage[margin=22mm]{geometry}\usepackage{fontspec}\setmainfont{DejaVu Serif}\usepackage{amsmath,amssymb,graphicx,xurl,hyperref}\hypersetup{hidelinks}\raggedright\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\setlength{\emergencystretch}{5em}\setcounter{secnumdepth}{0}"
-                pre+=r"\begin{document}\title{V-TALENT Physics\\ "+fmt(title)+r"}\author{"+author+r"}\date{V7.2.4M / "+REV+r"}\maketitle\tableofcontents"
+                pre+=r"\begin{document}\title{V-TALENT Physics\\ "+fmt(title)+r"}\author{"+author+r"}\date{V7.2.4N / "+REV+r"}\maketitle\tableofcontents"
                 b=[fmt("Phần bổ sung từ quyển "+volume+", không phải toàn bộ giáo trình. Chưa thẩm định độc lập." if lang=="vi" else "Supplements from "+volume+", not the entire textbook. Independent review pending.")]
                 for tag,value,sol in parts[1:]:
                     if not value:continue
