@@ -1,6 +1,6 @@
-/* Authored bilingual Olympiad theory and fully scoped geometric identities. */
+/* Original bilingual V-TALENT Olympiad theory and source-aligned item definitions. */
 window.VTALENT_FOUNDATIONS={
-  "edition": "A01-C02-S2 power-of-a-point expanded · 2026-11-30",
+  "edition": "C02-S3 source-linked full theory · 2026-11-30",
   "status": "Author-source grounded mathematics chapters with explicit theorem conditions and known independent verification limits.",
   "chapters": [
     {
@@ -1836,13 +1836,87 @@ window.VTALENT_FOUNDATIONS={
         {
           "id": "A01-C02-S3",
           "levels": [
+            2,
+            3,
             4
           ],
           "titleEn": "Tangency, chord distance and circular segments",
           "titleVi": "Tiếp xúc, khoảng cách đến dây và hình viên phân",
           "en": "The radius to a point of tangency is perpendicular to the tangent. A perpendicular from the centre to a chord bisects the chord. For radius R, half-chord length ℓ and distance d from centre to chord, use R²=ℓ²+d². Sector area for central angle θ in degrees is (θ/360)πR², while the minor segment area for θ≤180° subtracts the isosceles triangle area (R²/2)sinθ. In the minor-segment formula the central angle θ must describe the minor arc, hence 0<θ≤180° when expressed in degrees. For a major arc, choose the corresponding sector and triangle signs consistently rather than reusing the minor-segment formula without checking.",
           "vi": "Bán kính đến tiếp điểm vuông góc với tiếp tuyến. Đường vuông góc từ tâm đến dây đi qua trung điểm dây. Nếu bán kính R, nửa dây ℓ và khoảng cách từ tâm đến dây là d thì R²=ℓ²+d². Diện tích hình quạt với góc ở tâm θ (độ) bằng (θ/360)πR²; hình viên phân nhỏ có diện tích bằng diện tích quạt trừ tam giác cân tạo bởi hai bán kính. Trong công thức diện tích hình viên phân nhỏ, θ phải chắn cung nhỏ, do đó 0<θ≤180° nếu đo theo độ. Với cung lớn phải chọn đúng quạt tròn và dấu diện tích tam giác thay vì áp dụng máy móc công thức dành cho viên phân nhỏ.",
-          "math": "\\[\nR^2=\\ell^2+d^2,\\quad S_{\\rm sector}=\\frac{\\theta}{360^\\circ}\\pi R^2,\\quad\nS_{\\rm minor\\ segment}=\\frac{\\theta}{360^\\circ}\\pi R^2-\\frac12R^2\\sin\\theta.\n\\]"
+          "math": "\\[\nR^2=\\ell^2+d^2,\\quad S_{\\rm sector}=\\frac{\\theta}{360^\\circ}\\pi R^2,\\quad\nS_{\\rm minor\\ segment}=\\frac{\\theta}{360^\\circ}\\pi R^2-\\frac12R^2\\sin\\theta.\n\\]",
+          "detailedTheory": [
+            {
+              "code": "GEO-CIRC-CHORD-01",
+              "titleEn": "Perpendicular-bisector theorem and chord length",
+              "titleVi": "Đường vuông góc từ tâm và độ dài dây",
+              "en": "Let AB be a nondegenerate chord, O the circle centre, and M the foot of the perpendicular from O onto AB. Right triangles OMA and OMB are congruent because OA=OB and OM is shared. Therefore M bisects AB. If R is the radius, d=OM and ℓ=AM=BM, the Pythagorean theorem gives R²=d²+ℓ², so AB=2√(R²−d²). The domain for a nondegenerate chord is 0≤d<R; d=0 gives a diameter; d=R is the zero-length limiting case.",
+              "vi": "Cho dây AB không suy biến của đường tròn tâm O, M là chân đường vuông góc từ O xuống AB. Hai tam giác vuông OMA, OMB bằng nhau vì OA=OB và OM chung, suy ra M là trung điểm của AB. Nếu R là bán kính, d=OM, ℓ=AM=BM thì theo Pythagore R²=d²+ℓ², nên AB=2√(R²−d²). Miền giá trị của dây không suy biến là 0≤d<R; d=0 cho đường kính, d=R là trường hợp giới hạn dây dài 0.",
+              "math": "\\[\\boxed{AB=2\\sqrt{R^2-d^2}},\\quad 0\\le d<R.\\]",
+              "readingHintEn": "Can you prove AM=MB without assuming that the diagram is symmetric?",
+              "readingHintVi": "Có thể chứng minh AM=MB mà không dựa vào vẻ đối xứng của hình vẽ không?"
+            },
+            {
+              "code": "GEO-CIRC-CHORD-MON-01",
+              "titleEn": "Equal chords and monotonicity without calculus",
+              "titleVi": "Dây bằng nhau và tính đơn điệu không dùng đạo hàm",
+              "en": "For chords in the same circle, equal lengths are equivalent to equal nonnegative perpendicular distances from the centre. If 0≤d₁<d₂<R, then L(d₁)²=4(R²−d₁²)>4(R²−d₂²)=L(d₂)². Both lengths are positive, hence L(d₁)>L(d₂). This is a proof that a chord closer to the centre is longer, not merely an empirical picture rule.",
+              "vi": "Trong cùng một đường tròn, hai dây bằng nhau tương đương với khoảng cách vuông góc không âm từ tâm tới hai dây bằng nhau. Nếu 0≤d₁<d₂<R, ta có L(d₁)²=4(R²−d₁²)>4(R²−d₂²)=L(d₂)². Do cả hai độ dài dương, suy ra L(d₁)>L(d₂). Đây là chứng minh đại số, không chỉ là nhận xét từ hình.",
+              "math": "\\[0\\le d_1<d_2<R\\ \\Longrightarrow\\ L(d_1)>L(d_2).\\]",
+              "readingHintEn": "Where is positivity used when passing from squared chord lengths to chord lengths?",
+              "readingHintVi": "Tính dương được sử dụng ở bước nào khi suy ra bất đẳng thức độ dài từ bình phương độ dài?"
+            },
+            {
+              "code": "GEO-CIRC-TANGENT-01",
+              "titleEn": "Tangent perpendicularity and the two-tangent theorem",
+              "titleVi": "Bán kính vuông góc tiếp tuyến và hai tiếp tuyến bằng nhau",
+              "en": "If PT touches a circle at T, then OT is perpendicular to PT. For an external point P with OP>R, triangle OPT is right-angled at T, giving PT²=OP²−R². If PA and PB are the two tangents from P, the right triangles OAP and OBP have the same hypotenuse OP and equal radius legs OA=OB, so they are congruent and PA=PB. Do not assume a nondegenerate tangent segment exists for a point inside the circle.",
+              "vi": "Nếu PT tiếp xúc đường tròn tại T thì OT vuông góc PT. Với P ngoài đường tròn và OP>R, tam giác OPT vuông tại T nên PT²=OP²−R². Nếu PA, PB là hai tiếp tuyến từ P, hai tam giác vuông OAP, OBP có cùng cạnh huyền OP và cạnh góc vuông OA=OB, nên chúng bằng nhau và PA=PB. Điểm trong đường tròn không có đoạn tiếp tuyến thực không suy biến.",
+              "math": "\\[PT=\\sqrt{OP^2-R^2},\\quad OP>R,\\qquad PA=PB.\\]",
+              "readingHintEn": "Explain why two tangent segments from one external point must be equal.",
+              "readingHintVi": "Giải thích bằng trường hợp bằng nhau của hai tam giác vuông vì sao hai đoạn tiếp tuyến bằng nhau."
+            },
+            {
+              "code": "GEO-CIRC-CHORD-ANGLE-01",
+              "titleEn": "Central angle and chord inversion",
+              "titleVi": "Liên hệ góc ở tâm và độ dài dây",
+              "en": "For a circle of radius R and a chord subtending a minor central angle θ satisfying 0<θ≤180°, the two radii form an isosceles triangle. The perpendicular bisector of the chord creates two right triangles with half-angle θ/2, so c=2R sin(θ/2). Conversely θ=2arcsin(c/(2R)) on the minor-angle branch, for 0<c≤2R. The explicit branch restriction prevents confusing the minor and major arcs.",
+              "vi": "Với đường tròn bán kính R, dây chắn góc ở tâm nhỏ θ (0<θ≤180°). Hai bán kính tạo thành tam giác cân, đường cao xuống dây chia góc ở tâm thành θ/2, nên c=2R sin(θ/2). Chiều ngược θ=2arcsin(c/(2R)) theo nhánh góc nhỏ, với 0<c≤2R. Phải giữ điều kiện nhánh để không nhầm cung nhỏ và cung lớn.",
+              "math": "\\[c=2R\\sin\\frac{\\theta}{2},\\qquad \\theta=2\\arcsin\\frac{c}{2R}.\\]",
+              "readingHintEn": "Why must the inverse-sine solution be restricted to a minor central angle?",
+              "readingHintVi": "Vì sao cần hạn chế nghiệm arsin trong miền góc ở tâm nhỏ?"
+            },
+            {
+              "code": "GEO-CIRC-SEGMENT-01",
+              "titleEn": "Minor circular segment as sector minus triangle",
+              "titleVi": "Viên phân nhỏ bằng diện tích quạt trừ tam giác",
+              "en": "For 0<θ≤180° measured in degrees, the sector area is (θ/360°)πR². The central isosceles triangle has area (R²/2)sinθ. Their difference is the minor circular segment. In radians the formula is (R²/2)(θ−sinθ). Degrees and radians must not be substituted interchangeably. For θ>180°, do not reuse this minor-segment subtraction without reconsidering the region.",
+              "vi": "Với góc ở tâm nhỏ 0<θ≤180° đo bằng độ, diện tích quạt tròn là (θ/360°)πR². Tam giác cân ở tâm có diện tích (R²/2)sinθ. Hiệu hai diện tích chính là viên phân nhỏ. Khi θ đo bằng radian, công thức là (R²/2)(θ−sinθ). Không tráo đổi đơn vị góc hoặc áp dụng công thức viên phân nhỏ cho cung lớn mà không xét lại miền hình.",
+              "math": "\\[S_{\\mathrm{minor}}=\\frac{\\theta}{360^\\circ}\\pi R^2-\\frac{R^2}{2}\\sin\\theta\\quad\\text{(degrees)}.\\]",
+              "readingHintEn": "What geometric region is mistakenly counted if a student reports only the sector area?",
+              "readingHintVi": "Nếu học sinh chỉ tính diện tích quạt tròn thì đã cộng thừa miền hình nào?"
+            },
+            {
+              "code": "GEO-CIRC-SEGMENT-RAD-01",
+              "titleEn": "Radians, scale factors and analytic checks",
+              "titleVi": "Radian, tỉ lệ đồng dạng và kiểm chứng giải tích",
+              "en": "For θ radians in (0,π], the segment area S=(R²/2)(θ−sinθ). At fixed θ, doubling the radius multiplies area by four. This scaling law is a simple dimensional check on numerical answers. The boundary θ=π gives a semicircle, while θ approaching zero gives a vanishingly small segment.",
+              "vi": "Với θ radian thuộc (0,π], diện tích viên phân là S=(R²/2)(θ−sinθ). Khi θ cố định, tăng gấp đôi bán kính làm diện tích gấp bốn. Đó là phép kiểm tra thứ nguyên đối với đáp số. Ở θ=π, viên phân là nửa hình tròn; khi θ tiến về 0, diện tích tiến về 0.",
+              "math": "\\[S=\\frac{R^2}{2}(\\theta-\\sin\\theta),\\quad S(2R,\\theta)=4S(R,\\theta).\\]",
+              "readingHintEn": "Can your answer pass the radius-doubling check without recomputation?",
+              "readingHintVi": "Đáp số có thỏa quy luật gấp bốn diện tích khi bán kính tăng gấp đôi không?"
+            },
+            {
+              "code": "GEO-CIRC-STEM-01",
+              "titleEn": "STEM transfer: optical apertures and tank cross sections",
+              "titleVi": "Ứng dụng STEM: khẩu độ quang học và mặt cắt bồn chứa",
+              "en": "An ideal circular aperture limited by a straight baffle has a circular-segment cross section. The same mathematics models a horizontal cylindrical tank partly filled with liquid or a circular sensor footprint cut by a straight boundary. Always state the ideal-circle and negligible-boundary-thickness assumptions; units for area must be squared. A diagram is useful for choosing the correct segment, not a substitute for checking the sector-minus-triangle formula.",
+              "vi": "Khẩu độ tròn lý tưởng bị chặn bởi một đường thẳng tạo thành hình viên phân. Công thức này còn mô hình hóa mặt cắt bồn hình trụ nằm ngang chứa một phần chất lỏng hoặc vùng quét cảm biến tròn bị giới hạn bởi đường thẳng. Cần nêu giả thiết mặt cắt tròn và bỏ qua độ dày biên; đơn vị diện tích phải là bình phương. Sơ đồ giúp chọn đúng viên phân nhưng không thay thế phép suy luận quạt tròn trừ tam giác.",
+              "math": "\\[A_{\\mathrm{cap}}=\\frac{R^2}{2}(\\theta-\\sin\\theta)\\quad(\\theta\\text{ in radians}).\\]",
+              "readingHintEn": "Which physical assumptions could make the ideal circular-cap model inaccurate?",
+              "readingHintVi": "Những giả thiết vật lý nào có thể khiến mô hình viên phân lý tưởng kém chính xác?"
+            }
+          ]
         }
       ],
       "theorem": {
