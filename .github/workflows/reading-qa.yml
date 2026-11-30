@@ -28,6 +28,8 @@ jobs:
         run: python truongchuyen/tests/verify_circle_c02_s3.py
       - name: Verify 40 original open-response S2/S3 geometry workbook solutions
         run: python truongchuyen/tests/verify_triangle_workbook.py
+      - name: Verify 20 C03-S2 transformations and 20 bilingual proof tasks
+        run: python truongchuyen/tests/verify_transformations_c03_s2.py
       - name: Independently cross-check all 24 advanced geometry source questions (G01–G24)
         run: python truongchuyen/tests/verify_geometry_c01_c03.py
       - name: Verify forty original angle-bisector, Stewart, Ceva and Menelaus assessment questions
