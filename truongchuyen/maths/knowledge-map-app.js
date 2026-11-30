@@ -32,6 +32,7 @@ else edges+='<path d="M'+(x1-10)+' '+y1+' Q'+(x1+30)+' '+(y1+y2)/2+' '+(x1-10)+'
 });});
 svg.innerHTML=edges+s;
 document.getElementById("kmSummary").textContent=a.length+" / "+d.concepts.length+" concepts · "+visible+" visible prerequisite links";
+var alignedWorkbook={"GEO-TRI-BIS-01":"A01-C01-S2","GEO-TRI-MED-01":"A01-C01-S2","GEO-TRI-STEW-01":"A01-C01-S2","GEO-TRI-CENT-01":"A01-C01-S3","GEO-TRI-AREA-01":"A01-C01-S3","GEO-TRI-CEVA-01":"A01-C01-S3","GEO-TRI-MEN-01":"A01-C01-S3"};
 var alignedAssessment={
 "GEO-AREA-01":"A01-C01-S1","GEO-TRI-BASE-01":"A01-C01-S1",
 "GEO-TRI-MED-01":"A01-C01-S2","GEO-TRI-BIS-01":"A01-C01-S2","GEO-TRI-STEW-01":"A01-C01-S2",
@@ -41,6 +42,7 @@ var alignedAssessment={
 document.getElementById("kmCards").innerHTML=a.map(function(c){
  var theory=c.lessonRef?"./foundations-reader.html?id="+c.lessonRef.slice(0,7)+"#"+c.lessonRef:"";
  var test=alignedAssessment[c.code]?"./assessments.html?part="+alignedAssessment[c.code]+"&lang="+lang:"";
+ var practice=alignedWorkbook[c.code]?"./triangle-workbook.html?part="+alignedWorkbook[c.code]+"&lang="+lang:"";
  var status=c.status==="online"?(lang==="vi"?"Đã có bài đọc":"Online chapter"):(lang==="vi"?"Bản đồ / chưa có toàn văn":"Curriculum map / pending");
  var prereq=c.prereqs.length?(lang==="vi"?"Học trước: ":"Prerequisites: ")+c.prereqs.join(" → "):(lang==="vi"?"Không có tiên quyết trong sơ đồ":"No charted prerequisites");
  var src=c.sourceNotes&&c.sourceNotes.length?(lang==="vi"?"Gợi ý nguồn: ":"Reference topics: ")+c.sourceNotes.join("; "):"";
@@ -48,6 +50,7 @@ document.getElementById("kmCards").innerHTML=a.map(function(c){
  '<p>'+esc(lang==="vi"?c.descriptionVi:c.descriptionEn)+'</p><p><strong>'+esc(c.formula)+'</strong></p>'+
  '<p class="m-overline">'+esc(status)+'</p><p>'+esc(prereq)+'</p><p>'+esc(src)+'</p>'+
  (theory?'<a href="'+theory+'">'+(lang==="vi"?"Đọc lý thuyết":"Read theory")+' ↗</a>':"<small>"+(lang==="vi"?"Toàn văn đang biên soạn":"Full text pending")+"</small>")+
+ (practice?'<p><a href="'+practice+'">'+(lang==="vi"?"20 bài chứng minh, lời giải cuối phần":"20 original proof tasks, end solutions")+' ↗</a></p>':"")+
  (test?'<p><a href="'+test+'">'+(lang==="vi"?"20 câu đánh giá + lời giải":"20-item test and explanations")+' ↗</a></p>':"")+
  '</article>';
 }).join("");
