@@ -33,7 +33,7 @@ for chapter in tests.values():
             assert len(set(q["options"]))==len(set(q["optionsEn"]))==4
             assert q["answer"] in range(4)
             assert q.get("explanationVi") and q.get("explanationEn")
-assert count==300,count
+assert count==320,count
 reader=load("foundations-data.js")
 circle=next(c for c in reader["chapters"] if c["id"]=="A01-C02")
 power=next(l for l in circle["lessons"] if l["id"]=="A01-C02-S2")
@@ -54,5 +54,10 @@ s1=next(l for l in sim["lessons"] if l["id"]=="A01-C03-S1")
 sim_alias=next(x for x in concepts if x["code"]=="GEO-SIM-01")["aliasCodes"]
 assert len(s1["detailedTheory"])==7 and set(sim_alias)=={x["code"] for x in s1["detailedTheory"]}
 print("PASS: C03-S1 seven new bilingual similarity theorem codes and atlas back-links")
+s2=next(l for l in sim["lessons"] if l["id"]=="A01-C03-S2")
+trf={x["code"] for x in s2["detailedTheory"]}
+assert len(trf)==8 and trf.issubset(set(sim_alias))
+assert all(x.get("readingHintEn") and x.get("readingHintVi") and x.get("math") for x in s2["detailedTheory"])
+print("PASS: C03-S2 eight original bilingual transformation theory modules, all indexed")
 print("PASS: C02-S2 six bilingual circle-power subtheorems are indexed and reference valid full-theory targets")
-print("PASS: 57 knowledge nodes, valid prerequisite references, 17 PDFs / 3471 source pages indexed, 300 theory-linked quizzes")
+print("PASS: 57 knowledge nodes, valid prerequisite references, 17 PDFs / 3471 source pages indexed, 320 theory-linked quizzes")
