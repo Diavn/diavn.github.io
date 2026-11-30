@@ -24,6 +24,8 @@ jobs:
           python-version: '3.12'
       - name: Check 57 concept nodes and every theory-linked mathematics assessment
         run: python truongchuyen/tests/verify_maths_knowledge_atlas.py
+      - name: Verify 20 original circle proof tasks and 20 C02-S3 assessment items
+        run: python truongchuyen/tests/verify_circle_c02_s3.py
       - name: Verify 40 original open-response S2/S3 geometry workbook solutions
         run: python truongchuyen/tests/verify_triangle_workbook.py
       - name: Independently cross-check all 24 advanced geometry source questions (G01–G24)
