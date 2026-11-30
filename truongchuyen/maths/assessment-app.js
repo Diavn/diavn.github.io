@@ -44,6 +44,7 @@
    questions.innerHTML=bank.map((q,i)=>{
      const opts=orderFor(i),text=lang==="en"?(q.optionsEn||q.options):q.options;
      return '<fieldset class="m-quiz-question" id="aq-'+i+'"><legend><strong>'+(i+1)+'.</strong> '+escape(lang==="vi"?q.vi:q.en)+'</legend>'
+       +(q.theoryRef?'<p class="m-quiz-theory"><a href="./foundations-reader.html?id='+escape(q.theoryRef.slice(0,7))+'#'+escape(q.theoryRef)+'">'+tr("Cần ôn tập? Xem kiến thức nền tảng","Need a reminder? Review the prerequisite theory")+' · '+escape((q.conceptCodes||[]).join(" / "))+' ↗</a></p>':"")
        +'<div class="m-choice-list">'+opts.map((k,j)=>'<label class="m-quiz-choice"><input type="radio" name="q'+i+'" value="'+k+'"><span class="m-choice-letter">'+String.fromCharCode(65+j)+'</span><span>'+escape(text[k])+'</span></label>').join("")+'</div>'
        +'<div class="m-item-feedback" id="af-'+i+'" hidden></div></fieldset>';
    }).join("");
