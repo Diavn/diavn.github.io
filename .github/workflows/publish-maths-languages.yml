@@ -37,7 +37,7 @@ jobs:
           python -m playwright install --with-deps chromium
       - name: Check and render complete language-specific student PDFs
         run: python truongchuyen/tests/publish_maths_language_pdfs.py
-      - name: Render twenty-four independent section-assessment PDFs with end solutions
+      - name: Render twenty-six independent section-assessment PDFs with end solutions
         run: python truongchuyen/tests/publish_maths_assessment_pdfs.py
       - name: Render four new VI/EN S2/S3 proof workbook PDFs
         run: python truongchuyen/tests/publish_triangle_workbook_pdfs.py
@@ -51,15 +51,15 @@ jobs:
           git add truongchuyen/maths/books/VTalent_Maths_Assessment_*_VIE.pdf truongchuyen/maths/books/VTalent_Maths_Assessment_*_EN.pdf
           git add truongchuyen/maths/books/VTalent_Geometry_Workbook_*_VIE.pdf truongchuyen/maths/books/VTalent_Geometry_Workbook_*_EN.pdf
           if git diff --cached --quiet; then
-            echo "26 chapter, 24 assessment and 4 proof-workbook PDFs already up to date."
+            echo "26 chapter, 26 assessment and 4 proof-workbook PDFs already up to date."
             exit 0
           fi
-          git commit -m "docs(maths): publish 26 chapter PDFs, 24 assessment PDFs and 4 proof-workbook PDFs"
+          git commit -m "docs(maths): publish 26 chapter PDFs, 26 assessment PDFs and 4 proof-workbook PDFs"
           for attempt in 1 2 3 4 5; do
             git fetch origin main
             git rebase origin/main
             if git push origin HEAD:main; then
-              echo "Published 26 chapter, 24 assessment and 4 proof-workbook PDFs."
+              echo "Published 26 chapter, 26 assessment and 4 proof-workbook PDFs."
               exit 0
             fi
             echo "Retrying push after repository updates ($attempt)."
