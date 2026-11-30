@@ -1,4 +1,4 @@
-/* 57 top-level curriculum nodes with six advanced circle-power subtheorems; no third-party book text embedded. */
+/* Source-aware 57-node Grade/Level curriculum atlas with deeper 7-code C02-S3 map. */
 window.VTALENT_KNOWLEDGE_GRAPH={
   "edition": "2026-11-29 v0.1",
   "editorialPolicy": "Grade bands are recommendations, not placement decisions. Third-party material is concept-mapped, not reproduced. 'online' means supporting author-written teaching content is present, not externally reviewed.",
@@ -289,10 +289,20 @@ window.VTALENT_KNOWLEDGE_GRAPH={
       ],
       "lessonRef": "A01-C02-S1",
       "sourceNotes": [
-        "Mathematical Olympiad Series Vol. 8, ch. 10"
+        "Mathematical Olympiad Series Vol. 8, ch. 10",
+        "A01-C02-S3: seven original theorems and STEM extensions; Vol. 10 ch. 3 and Vol. 7 Geometry 3 for topic comparison"
       ],
       "status": "online",
-      "links": []
+      "links": [],
+      "aliasCodes": [
+        "GEO-CIRC-CHORD-01",
+        "GEO-CIRC-CHORD-MON-01",
+        "GEO-CIRC-TANGENT-01",
+        "GEO-CIRC-CHORD-ANGLE-01",
+        "GEO-CIRC-SEGMENT-01",
+        "GEO-CIRC-SEGMENT-RAD-01",
+        "GEO-CIRC-STEM-01"
+      ]
     },
     {
       "code": "GEO-TRI-MED-01",
