@@ -25,6 +25,8 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends texlive-xetex texlive-latex-extra texlive-fonts-recommended fonts-dejavu-core latexmk poppler-utils librsvg2-bin
+      - name: Verify source structure before compiling PDFs
+        run: python3 .github/scripts/physics_pdf_review_v61.py --public --preflight-only
       - name: Compile and validate current topic and master-volume PDFs
         run: python3 .github/scripts/physics_pdf_review_v61.py --public
       - name: Upload diagnostics
@@ -44,8 +46,8 @@ jobs:
         with:
           name: physics-public-verified-pdfs
           path: |
-            /tmp/vtalent-pdf-review/*-V724L-*.pdf
-            /tmp/vtalent-pdf-review/*-V724L-*.tex
+            /tmp/vtalent-pdf-review/*-V724M-*.pdf
+            /tmp/vtalent-pdf-review/*-V724M-*.tex
             /tmp/vtalent-pdf-review/*-figure-*.pdf
             /tmp/vtalent-pdf-review/*-figure-*.svg
             /tmp/vtalent-pdf-review/public-manifest.json
