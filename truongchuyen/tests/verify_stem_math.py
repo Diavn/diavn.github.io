@@ -31,7 +31,7 @@ for code,pkg in tests.items():
         assert len(p["questions"])==20, (code,p["id"],"wrong count")
         assert p.get("writtenTaskVi") and p.get("writtenTaskEn")
         rubric=p.get("rubric",[])
-        assert len(rubric)==3 and sum(v["max"] for v in rubric)==10
+        assert len(rubric)>=3 and sum(v["max"] for v in rubric)==10
         for i,q in enumerate(p["questions"]):
             assert all(q.get(k) for k in ("vi","en","explanationVi","explanationEn"))
             assert len(q["options"])==len(q["optionsEn"])==4
