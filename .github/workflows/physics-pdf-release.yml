@@ -9,7 +9,6 @@ on:
       - '.github/scripts/physics_pdf_review_v61.py'
       - 'truongchuyen/physics/topic-*.html'
       - 'truongchuyen/physics/physics-volume*.html'
-      - 'truongchuyen/physics/physics-interactive-lab-v723g.html'
 permissions:
   contents: write
   pages: write
@@ -19,7 +18,7 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - name: Install XeLaTeX and inspection tools
@@ -45,8 +44,10 @@ jobs:
         with:
           name: physics-public-verified-pdfs
           path: |
-            /tmp/vtalent-pdf-review/*-V724H-*.pdf
-            /tmp/vtalent-pdf-review/*-V724H-*.tex
+            /tmp/vtalent-pdf-review/*-V724I-*.pdf
+            /tmp/vtalent-pdf-review/*-V724I-*.tex
+            /tmp/vtalent-pdf-review/*-figure-*.pdf
+            /tmp/vtalent-pdf-review/*-figure-*.svg
             /tmp/vtalent-pdf-review/public-manifest.json
             /tmp/vtalent-pdf-review/supplement-manifest.json
           if-no-files-found: error
