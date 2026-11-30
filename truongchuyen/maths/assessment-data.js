@@ -1,4 +1,4 @@
-/* Bilingual original V-TALENT assessments with theorem-level learning references. */
+/* Original VI/EN mathematics assessments with concept-linked full explanations */
 window.VTALENT_MATH_ASSESSMENTS={
   "version": "A01-C02-S3 | 2026-11-30",
   "notes": "A01-C02-S3: 20 new original bilingual questions source-aligned with newly authored proof workbook; explanations available. Not psychometrically calibrated.",
@@ -7146,6 +7146,576 @@ window.VTALENT_MATH_ASSESSMENTS={
               "criterionEn": "Transfer, units and modelling limits",
               "criterionVi": "Chuyển giao, đơn vị và giới hạn mô hình",
               "max": 3
+            }
+          ]
+        }
+      ]
+    },
+    "A01-C03": {
+      "parts": [
+        {
+          "id": "A01-C03-S1",
+          "titleEn": "Similarity, Area and the Geometry of Scale",
+          "titleVi": "Đồng dạng, diện tích và quy luật tỉ lệ",
+          "questions": [
+            {
+              "id": "A01-C03-S1-Q01",
+              "en": "In triangle ABC, DE∥BC, AB=15, AC=20, AD=6. Find AE.",
+              "vi": "Trong ABC, DE∥BC, AB=15, AC=20, AD=6. Tính AE.",
+              "optionsEn": [
+                "8",
+                "6",
+                "12",
+                "10"
+              ],
+              "options": [
+                "8",
+                "6",
+                "12",
+                "10"
+              ],
+              "answer": 0,
+              "explanationEn": "AD/AB=AE/AC, hence AE=20(6/15)=8.",
+              "explanationVi": "AD/AB=AE/AC, do đó AE=20(6/15)=8.",
+              "conceptCodes": [
+                "GEO-SIM-INTERCEPT-01"
+              ],
+              "theoryRef": "A01-C03-S1",
+              "tier": "Foundation",
+              "origin": "original_teaching",
+              "assessmentType": "selected_response"
+            },
+            {
+              "id": "A01-C03-S1-Q02",
+              "en": "If DE∥BC, AD=4, DB=6, BC=15, find DE.",
+              "vi": "Nếu DE∥BC, AD=4, DB=6, BC=15, tính DE.",
+              "optionsEn": [
+                "4",
+                "9",
+                "15",
+                "6"
+              ],
+              "options": [
+                "4",
+                "9",
+                "15",
+                "6"
+              ],
+              "answer": 3,
+              "explanationEn": "AB=10, so DE/BC=AD/AB=4/10 and DE=6.",
+              "explanationVi": "AB=10, nên DE/BC=AD/AB=4/10 và DE=6.",
+              "conceptCodes": [
+                "GEO-SIM-INTERCEPT-01"
+              ],
+              "theoryRef": "A01-C03-S1",
+              "tier": "Foundation",
+              "origin": "original_teaching",
+              "assessmentType": "selected_response"
+            },
+            {
+              "id": "A01-C03-S1-Q03",
+              "en": "Triangles with corresponding sides 3,4,5 and 6,8,10: prove similarity and find the scale.",
+              "vi": "Tam giác có các cạnh tương ứng 3,4,5 và 6,8,10: chứng minh đồng dạng và tìm tỉ số.",
+              "optionsEn": [
+                "1/2",
+                "5/2",
+                "2",
+                "3"
+              ],
+              "options": [
+                "1/2",
+                "5/2",
+                "2",
+                "3"
+              ],
+              "answer": 2,
+              "explanationEn": "The three corresponding ratios equal 2, so SSS applies and the length factor is 2.",
+              "explanationVi": "Ba tỉ số cạnh tương ứng đều bằng 2, áp dụng CCC; hệ số độ dài bằng 2.",
+              "conceptCodes": [
+                "GEO-SIM-CRIT-01"
+              ],
+              "theoryRef": "A01-C03-S1",
+              "tier": "Foundation",
+              "origin": "original_teaching",
+              "assessmentType": "selected_response"
+            },
+            {
+              "id": "A01-C03-S1-Q04",
+              "en": "A triangle of perimeter 24 is enlarged by factor 3/2. Find its new perimeter.",
+              "vi": "Tam giác có chu vi 24 phóng theo hệ số 3/2. Tính chu vi mới.",
+              "optionsEn": [
+                "54",
+                "36",
+                "32",
+                "48"
+              ],
+              "options": [
+                "54",
+                "36",
+                "32",
+                "48"
+              ],
+              "answer": 1,
+              "explanationEn": "Perimeter scales linearly: 24×3/2=36.",
+              "explanationVi": "Chu vi tỉ lệ tuyến tính: 24×3/2=36.",
+              "conceptCodes": [
+                "GEO-SIM-SCALE-01"
+              ],
+              "theoryRef": "A01-C03-S1",
+              "tier": "Foundation",
+              "origin": "original_teaching",
+              "assessmentType": "selected_response"
+            },
+            {
+              "id": "A01-C03-S1-Q05",
+              "en": "A triangle of area 7 is enlarged by factor 3. Find the new area.",
+              "vi": "Tam giác diện tích 7 phóng theo hệ số 3. Tính diện tích mới.",
+              "optionsEn": [
+                "63",
+                "21",
+                "42",
+                "27"
+              ],
+              "options": [
+                "63",
+                "21",
+                "42",
+                "27"
+              ],
+              "answer": 0,
+              "explanationEn": "Area factor is 3²=9, hence 9×7=63.",
+              "explanationVi": "Hệ số diện tích là 3²=9 nên 9×7=63.",
+              "conceptCodes": [
+                "GEO-SIM-SCALE-01"
+              ],
+              "theoryRef": "A01-C03-S1",
+              "tier": "Foundation",
+              "origin": "original_teaching",
+              "assessmentType": "selected_response"
+            },
+            {
+              "id": "A01-C03-S1-Q06",
+              "en": "DE∥BC and AD/AB=2/5. Given [ABC]=100, find [ADE] and [DBCE].",
+              "vi": "DE∥BC, AD/AB=2/5, [ABC]=100. Tính [ADE] và [DBCE].",
+              "optionsEn": [
+                "40 and 60",
+                "20 and 80",
+                "4 and 96",
+                "16 and 84"
+              ],
+              "options": [
+                "40 và 60",
+                "20 và 80",
+                "4 và 96",
+                "16 và 84"
+              ],
+              "answer": 3,
+              "explanationEn": "The area ratio is (2/5)²=4/25, giving 16 and 100−16=84.",
+              "explanationVi": "Tỉ số diện tích (2/5)²=4/25 nên hai diện tích bằng 16 và 84.",
+              "conceptCodes": [
+                "GEO-SIM-AREA-01"
+              ],
+              "theoryRef": "A01-C03-S1",
+              "tier": "Advanced",
+              "origin": "original_teaching",
+              "assessmentType": "selected_response"
+            },
+            {
+              "id": "A01-C03-S1-Q07",
+              "en": "Two similar figures have areas 45 and 80. Find the positive length factor from smaller to larger.",
+              "vi": "Hai hình đồng dạng có diện tích 45 và 80. Tìm hệ số độ dài dương từ nhỏ sang lớn.",
+              "optionsEn": [
+                "3/4",
+                "5/4",
+                "4/3",
+                "16/9"
+              ],
+              "options": [
+                "3/4",
+                "5/4",
+                "4/3",
+                "16/9"
+              ],
+              "answer": 2,
+              "explanationEn": "Length factor √(80/45)=√(16/9)=4/3.",
+              "explanationVi": "Hệ số độ dài bằng √(80/45)=√(16/9)=4/3.",
+              "conceptCodes": [
+                "GEO-SIM-SCALE-01"
+              ],
+              "theoryRef": "A01-C03-S1",
+              "tier": "Advanced",
+              "origin": "original_teaching",
+              "assessmentType": "selected_response"
+            },
+            {
+              "id": "A01-C03-S1-Q08",
+              "en": "D∈AB, E∈AC, AD/AB=AE/AC=3/7. Prove DE∥BC.",
+              "vi": "D∈AB, E∈AC, AD/AB=AE/AC=3/7. Chứng minh DE∥BC.",
+              "optionsEn": [
+                "AD=DB",
+                "DE is parallel to BC",
+                "DE is perpendicular to BC",
+                "E is the midpoint of AC"
+              ],
+              "options": [
+                "AD=DB",
+                "DE song song BC",
+                "DE vuông góc BC",
+                "E là trung điểm AC"
+              ],
+              "answer": 1,
+              "explanationEn": "Draw through D a parallel meeting AC at E₀. Thales gives AE₀/AC=3/7. Interior division is unique, so E₀=E and DE∥BC.",
+              "explanationVi": "Qua D dựng đường song song BC cắt AC tại E₀. Thales cho AE₀/AC=3/7. Điểm chia trong duy nhất, vậy E₀=E và DE∥BC.",
+              "conceptCodes": [
+                "GEO-SIM-INTERCEPT-01"
+              ],
+              "theoryRef": "A01-C03-S1",
+              "tier": "Advanced",
+              "origin": "original_teaching",
+              "assessmentType": "selected_response"
+            },
+            {
+              "id": "A01-C03-S1-Q09",
+              "en": "Two triangles share an altitude and have bases 6 and 15 on the same line. Find their area ratio.",
+              "vi": "Hai tam giác cùng chiều cao, đáy trên một đường thẳng dài 6 và 15. Tìm tỉ số diện tích.",
+              "optionsEn": [
+                "2/5",
+                "4/25",
+                "5/2",
+                "3/5"
+              ],
+              "options": [
+                "2/5",
+                "4/25",
+                "5/2",
+                "3/5"
+              ],
+              "answer": 0,
+              "explanationEn": "Areas are half base times common height: 6/15=2/5, not its square.",
+              "explanationVi": "Diện tích là nửa tích đáy và chiều cao chung, tỉ số 6/15=2/5, không bình phương.",
+              "conceptCodes": [
+                "GEO-SIM-AREA-01"
+              ],
+              "theoryRef": "A01-C03-S1",
+              "tier": "Advanced",
+              "origin": "original_teaching",
+              "assessmentType": "selected_response"
+            },
+            {
+              "id": "A01-C03-S1-Q10",
+              "en": "A 1:500 map shows a rectangular site 4 cm × 7 cm. Find its real area in m².",
+              "vi": "Bản đồ 1:500 vẽ khu đất 4 cm × 7 cm. Tính diện tích thực m².",
+              "optionsEn": [
+                "140 m²",
+                "3500 m²",
+                "175 m²",
+                "700 m²"
+              ],
+              "options": [
+                "140 m²",
+                "3500 m²",
+                "175 m²",
+                "700 m²"
+              ],
+              "answer": 3,
+              "explanationEn": "Sides are 20 m and 35 m, so area=700 m².",
+              "explanationVi": "Hai cạnh thực 20 m và 35 m, diện tích=700 m².",
+              "conceptCodes": [
+                "GEO-SIM-STEM-01"
+              ],
+              "theoryRef": "A01-C03-S1",
+              "tier": "Advanced",
+              "origin": "original_teaching",
+              "assessmentType": "selected_response"
+            },
+            {
+              "id": "A01-C03-S1-Q11",
+              "en": "A right triangle has altitude to hypotenuse with BH=4, HC=9. Find AH.",
+              "vi": "Tam giác vuông có đường cao xuống cạnh huyền, BH=4, HC=9. Tính AH.",
+              "optionsEn": [
+                "36",
+                "5",
+                "6",
+                "13"
+              ],
+              "options": [
+                "36",
+                "5",
+                "6",
+                "13"
+              ],
+              "answer": 2,
+              "explanationEn": "Similarity gives AH²=BH·HC=36, hence AH=6.",
+              "explanationVi": "Đồng dạng cho AH²=BH·HC=36 nên AH=6.",
+              "conceptCodes": [
+                "GEO-SIM-ALT-01"
+              ],
+              "theoryRef": "A01-C03-S1",
+              "tier": "Advanced",
+              "origin": "original_teaching",
+              "assessmentType": "selected_response"
+            },
+            {
+              "id": "A01-C03-S1-Q12",
+              "en": "A right triangle has BH=9, HC=16 on the hypotenuse. Find AB and AC.",
+              "vi": "Tam giác vuông có BH=9, HC=16 trên cạnh huyền. Tính AB và AC.",
+              "optionsEn": [
+                "AB=25, AC=25",
+                "AB=15, AC=20",
+                "AB=20, AC=15",
+                "AB=9, AC=16"
+              ],
+              "options": [
+                "AB=25, AC=25",
+                "AB=15, AC=20",
+                "AB=20, AC=15",
+                "AB=9, AC=16"
+              ],
+              "answer": 1,
+              "explanationEn": "BC=25; AB²=9×25=225 and AC²=16×25=400, so AB=15, AC=20.",
+              "explanationVi": "BC=25; AB²=9×25=225, AC²=16×25=400, vậy AB=15, AC=20.",
+              "conceptCodes": [
+                "GEO-SIM-ALT-01"
+              ],
+              "theoryRef": "A01-C03-S1",
+              "tier": "Advanced",
+              "origin": "original_teaching",
+              "assessmentType": "selected_response"
+            },
+            {
+              "id": "A01-C03-S1-Q13",
+              "en": "Homothety of factor −3/2 sends a segment of length 8 to another. Find its length and the area factor.",
+              "vi": "Vị tự hệ số −3/2 biến đoạn dài 8 thành đoạn khác. Tìm độ dài và hệ số diện tích.",
+              "optionsEn": [
+                "length 12; area factor 9/4",
+                "length −12; area factor −9/4",
+                "length 12; area factor 3/2",
+                "length 8; area factor 9/4"
+              ],
+              "options": [
+                "dài 12; diện tích nhân 9/4",
+                "dài −12; diện tích nhân −9/4",
+                "dài 12; diện tích nhân 3/2",
+                "dài 8; diện tích nhân 9/4"
+              ],
+              "answer": 0,
+              "explanationEn": "Length factor |−3/2|=3/2 gives 12. Area factor (−3/2)²=9/4.",
+              "explanationVi": "Hệ số độ dài |−3/2|=3/2 cho 12. Hệ số diện tích (−3/2)²=9/4.",
+              "conceptCodes": [
+                "GEO-SIM-HOM-01"
+              ],
+              "theoryRef": "A01-C03-S1",
+              "tier": "Advanced",
+              "origin": "original_teaching",
+              "assessmentType": "selected_response"
+            },
+            {
+              "id": "A01-C03-S1-Q14",
+              "en": "Similar triangles have [ADE]/[ABC]=9/16 and DE=12. Find BC.",
+              "vi": "Hai tam giác đồng dạng có [ADE]/[ABC]=9/16 và DE=12. Tính BC.",
+              "optionsEn": [
+                "9",
+                "18",
+                "21",
+                "16"
+              ],
+              "options": [
+                "9",
+                "18",
+                "21",
+                "16"
+              ],
+              "answer": 3,
+              "explanationEn": "The length ratio is √(9/16)=3/4, so BC=12÷(3/4)=16.",
+              "explanationVi": "Tỉ số độ dài √(9/16)=3/4, nên BC=12÷(3/4)=16.",
+              "conceptCodes": [
+                "GEO-SIM-AREA-01"
+              ],
+              "theoryRef": "A01-C03-S1",
+              "tier": "Advanced",
+              "origin": "original_teaching",
+              "assessmentType": "selected_response"
+            },
+            {
+              "id": "A01-C03-S1-Q15",
+              "en": "Triangles have corresponding sides 4,6,8 and 6,9,12. Must they be similar?",
+              "vi": "Hai tam giác có cạnh tương ứng 4,6,8 và 6,9,12. Có nhất thiết đồng dạng?",
+              "optionsEn": [
+                "No, unequal areas",
+                "Yes, only by AA",
+                "Yes, by SSS",
+                "No, unequal perimeters"
+              ],
+              "options": [
+                "Không, vì diện tích khác",
+                "Có, chỉ theo GG",
+                "Có, theo CCC",
+                "Không, vì chu vi khác"
+              ],
+              "answer": 2,
+              "explanationEn": "Both triples satisfy the triangle inequality; all corresponding ratios equal 3/2, so SSS proves similarity.",
+              "explanationVi": "Cả hai bộ cạnh thỏa bất đẳng thức tam giác; các tỉ số tương ứng đều 3/2 nên CCC cho đồng dạng.",
+              "conceptCodes": [
+                "GEO-SIM-CRIT-01"
+              ],
+              "theoryRef": "A01-C03-S1",
+              "tier": "Advanced",
+              "origin": "original_teaching",
+              "assessmentType": "selected_response"
+            },
+            {
+              "id": "A01-C03-S1-Q16",
+              "en": "Which statement follows? Prove or decide: AH²=BH·HC for the altitude to the hypotenuse, without Pythagoras.",
+              "vi": "Chứng minh AH²=BH·HC cho đường cao cạnh huyền mà không dùng Pythagore.",
+              "optionsEn": [
+                "The cosine law on ABC",
+                "AA similarity of the two smaller right triangles",
+                "Pythagoras alone",
+                "A diagram without proof"
+              ],
+              "options": [
+                "Định lý cosin trong ABC",
+                "Đồng dạng GG của hai tam giác vuông nhỏ",
+                "Chỉ áp dụng Pythagore",
+                "Dựa vào hình vẽ không chứng minh"
+              ],
+              "answer": 1,
+              "explanationEn": "Right triangles ABH and CAH are similar by AA (the acute angles are complementary); thus AH/BH=HC/AH and AH²=BH·HC.",
+              "explanationVi": "Hai tam giác vuông ABH và CAH đồng dạng GG (các góc nhọn cùng phụ); do đó AH/BH=HC/AH và AH²=BH·HC.",
+              "conceptCodes": [
+                "GEO-SIM-ALT-01"
+              ],
+              "theoryRef": "A01-C03-S1",
+              "tier": "Olympiad",
+              "origin": "original_teaching",
+              "assessmentType": "selected_response"
+            },
+            {
+              "id": "A01-C03-S1-Q17",
+              "en": "The smaller triangle cut by a line parallel to BC has one ninth of [ABC]. AB=18. Find AD and DB.",
+              "vi": "Tam giác nhỏ do đường song song BC tạo có diện tích bằng 1/9 [ABC]. AB=18. Tính AD, DB.",
+              "optionsEn": [
+                "AD=6, DB=12",
+                "AD=2, DB=16",
+                "AD=9, DB=9",
+                "AD=12, DB=6"
+              ],
+              "options": [
+                "AD=6, DB=12",
+                "AD=2, DB=16",
+                "AD=9, DB=9",
+                "AD=12, DB=6"
+              ],
+              "answer": 0,
+              "explanationEn": "Positive similarity factor k satisfies k²=1/9, so k=1/3; AD=6 and DB=12.",
+              "explanationVi": "Hệ số k dương có k²=1/9 nên k=1/3; AD=6, DB=12.",
+              "conceptCodes": [
+                "GEO-SIM-AREA-01"
+              ],
+              "theoryRef": "A01-C03-S1",
+              "tier": "Olympiad",
+              "origin": "original_teaching",
+              "assessmentType": "selected_response"
+            },
+            {
+              "id": "A01-C03-S1-Q18",
+              "en": "Similar solids have length ratio 2/5. Prove their volume ratio is 8/125.",
+              "vi": "Hai khối đồng dạng có tỉ số độ dài 2/5. Chứng minh tỉ số thể tích 8/125.",
+              "optionsEn": [
+                "2/5",
+                "4/25",
+                "125/8",
+                "8/125"
+              ],
+              "options": [
+                "2/5",
+                "4/25",
+                "125/8",
+                "8/125"
+              ],
+              "answer": 3,
+              "explanationEn": "Uniform scale k multiplies each of three dimensions; volume factor is k³=(2/5)³=8/125.",
+              "explanationVi": "Phép co đều k nhân cả ba kích thước, hệ số thể tích k³=(2/5)³=8/125.",
+              "conceptCodes": [
+                "GEO-SIM-SCALE-01"
+              ],
+              "theoryRef": "A01-C03-S1",
+              "tier": "Olympiad",
+              "origin": "original_teaching",
+              "assessmentType": "selected_response"
+            },
+            {
+              "id": "A01-C03-S1-Q19",
+              "en": "Which statement follows? Prove or decide: a homothety of signed ratio −2 preserves plane orientation.",
+              "vi": "Chứng minh phép vị tự có tỉ số −2 bảo toàn định hướng phẳng.",
+              "optionsEn": [
+                "determinant −2, orientation reversed",
+                "determinant 0, collapsed area",
+                "determinant +4, orientation preserved",
+                "determinant −4, orientation reversed"
+              ],
+              "options": [
+                "định thức −2, đổi định hướng",
+                "định thức 0, suy biến",
+                "định thức +4, giữ định hướng",
+                "định thức −4, đổi định hướng"
+              ],
+              "answer": 2,
+              "explanationEn": "The linear map −2I has determinant (−2)²=4>0 and thus preserves signed-area orientation; it is a half-turn and enlargement, not reflection.",
+              "explanationVi": "Ánh xạ tuyến tính −2I có định thức (−2)²=4>0 nên giữ định hướng diện tích có hướng; là quay nửa vòng và phóng to, không phải đối xứng trục.",
+              "conceptCodes": [
+                "GEO-SIM-HOM-01"
+              ],
+              "theoryRef": "A01-C03-S1",
+              "tier": "Olympiad",
+              "origin": "original_teaching",
+              "assessmentType": "selected_response"
+            },
+            {
+              "id": "A01-C03-S1-Q20",
+              "en": "A 1:2000 plan has a park of drawing area 12 cm². Find its real area in hectares.",
+              "vi": "Bản đồ 1:2000 có công viên diện tích bản vẽ 12 cm². Tính diện tích thực (ha).",
+              "optionsEn": [
+                "48 ha",
+                "0.48 ha",
+                "4.8 ha",
+                "0.048 ha"
+              ],
+              "options": [
+                "48 ha",
+                "0,48 ha",
+                "4,8 ha",
+                "0,048 ha"
+              ],
+              "answer": 1,
+              "explanationEn": "Actual area=12×2000²=48,000,000 cm²=4,800 m²=0.48 ha.",
+              "explanationVi": "Diện tích thực=12×2000²=48.000.000 cm²=4.800 m²=0,48 ha.",
+              "conceptCodes": [
+                "GEO-SIM-STEM-01"
+              ],
+              "theoryRef": "A01-C03-S1",
+              "tier": "Olympiad",
+              "origin": "original_teaching",
+              "assessmentType": "selected_response"
+            }
+          ],
+          "writtenTaskEn": "Prove the three right-triangle altitude identities by AA similarity, then contrast linear and quadratic scaling using a physical-scale example. State the exact hypotheses required.",
+          "writtenTaskVi": "Chứng minh ba hệ thức đường cao tam giác vuông bằng đồng dạng GG; sau đó phân biệt tỉ lệ độ dài và tỉ lệ diện tích qua một mô hình thực tế, nêu đầy đủ giả thiết.",
+          "rubric": [
+            {
+              "criterionEn": "Correct diagram, correspondences and hypotheses",
+              "criterionVi": "Hình đúng, đỉnh tương ứng và giả thiết",
+              "max": 3
+            },
+            {
+              "criterionEn": "Proof and formula justification",
+              "criterionVi": "Chứng minh và giải thích công thức",
+              "max": 5
+            },
+            {
+              "criterionEn": "Transfer and units",
+              "criterionVi": "Chuyển giao và đơn vị",
+              "max": 2
             }
           ]
         }
