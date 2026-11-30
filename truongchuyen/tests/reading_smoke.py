@@ -29,6 +29,7 @@ PAGES = {
     "geometry-diagrams": "truongchuyen/maths/geometry-diagrams.html",
     "circle": "truongchuyen/maths/foundations-reader.html?id=A01-C02",
     "circle-assess-1": "truongchuyen/maths/assessments.html?part=A01-C02-S1",
+    "circle-assess-2": "truongchuyen/maths/assessments.html?part=A01-C02-S2",
     "similarity": "truongchuyen/maths/foundations-reader.html?id=A01-C03",
     "analytic": "truongchuyen/maths/foundations-reader.html?id=A01-C04",
     "integrated": "truongchuyen/maths/foundations-reader.html?id=A01-C05",
