@@ -20,6 +20,8 @@ PAGES = {
     "g05": "truongchuyen/maths/foundations-reader.html?id=G05",
     "g06": "truongchuyen/maths/foundations-reader.html?id=G06",
     "triangle": "truongchuyen/maths/foundations-reader.html?id=A01-C01",
+    "triangle-workbook-s2": "truongchuyen/maths/triangle-workbook.html?part=A01-C01-S2",
+    "triangle-workbook-s3": "truongchuyen/maths/triangle-workbook.html?part=A01-C01-S3",
     "triangle-assess-1": "truongchuyen/maths/assessments.html?part=A01-C01-S1",
     "triangle-assess-2": "truongchuyen/maths/assessments.html?part=A01-C01-S2",
     "triangle-assess-3": "truongchuyen/maths/assessments.html?part=A01-C01-S3",
@@ -158,6 +160,26 @@ def run_case(browser, label: str, target: str, device: str, viewport: tuple[int,
                   "every 2026 year entry requires an external source URL")
             page.screenshot(path=str(OUT / f"{label}-{device}.png"))
             check(horizontal_overflow(page)<=4, f"competitions/{device}: overflow")
+        elif label.startswith("triangle-workbook-"):
+            page.locator("#pwQuestionList article").first.wait_for(timeout=18000)
+            check(page.locator("#pwQuestionList article").count()==20, "workbook must have 20 open-ended exercises")
+            check(page.locator("#pwSolutionList details").count()==20, "workbook must have 20 complete end-of-book solutions")
+            check(page.locator('a[href$=".tex"]').count()==0, "workbook must not link LaTeX source")
+            page.locator("#pwToggleSolutions").click()
+            check(page.locator("#pwSolutionList details[open]").count()==20, "expand-all solutions broken")
+            page.locator("#pwLevel").select_option("4")
+            check(0<page.locator("#pwQuestionList article").count()<20, "Level 4 filtering broken")
+            page.locator("#pwLevel").select_option("all")
+            page.locator("#pwEn").click()
+            check(page.locator("html").get_attribute("lang")=="en", "workbook EN language toggle broken")
+            check(page.locator("#pwQuestionList article").count()==20, "language toggle removed workbook questions")
+            check(page.locator('a[href$="_VIE.pdf"]').count()==1, "VIE workbook PDF link absent")
+            check(page.locator('a[href$="_EN.pdf"]').count()==1, "EN workbook PDF link absent")
+            page.locator("#pwScale").select_option("2")
+            page.locator("#pwFocus").click()
+            check(page.locator("body").evaluate("(x) => x.classList.contains('pw-focus')"), "workbook focus mode inactive")
+            check(horizontal_overflow(page)<=4, "workbook horizontal overflow on "+device)
+            page.screenshot(path=str(OUT / f"{label}-{device}.png"))
         elif label == "knowledge-map":
             page.locator("#kmCards article").first.wait_for(timeout=18000)
             check(0<page.locator("#kmCards article").count()<57, "Grade 8 default should filter the 57 nodes")
@@ -170,6 +192,7 @@ def run_case(browser, label: str, target: str, device: str, viewport: tuple[int,
             page.locator("#kmLevel").select_option("3")
             check(0<page.locator("#kmCards article").count()<57, "level filtering not effective")
             page.locator("#kmLevel").select_option("all")
+            page.locator("#kmGrade").select_option("all")
             page.locator("#kmSearch").fill("GEO-TRI-STEW-01")
             check(page.locator("#kmCards article").count()==1, "concept-code lookup failed")
             check(page.locator("#kmCards a[href*='A01-C01-S2']").count()==1, "missing concept-to-theory link")
