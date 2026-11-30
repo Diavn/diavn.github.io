@@ -1,4 +1,4 @@
-/* Stable top-level concept atlas with theorem-level aliases. */
+/* V-TALENT 57-node curriculum knowledge atlas. */
 window.VTALENT_KNOWLEDGE_GRAPH={
   "edition": "2026-11-29 v0.1",
   "editorialPolicy": "Grade bands are recommendations, not placement decisions. Third-party material is concept-mapped, not reproduced. 'online' means supporting author-written teaching content is present, not externally reviewed.",
@@ -207,8 +207,8 @@ window.VTALENT_KNOWLEDGE_GRAPH={
       "code": "GEO-SIM-01",
       "titleEn": "Similarity and scale",
       "titleVi": "Đồng dạng và tỉ số",
-      "descriptionEn": "Corresponding angles, side ratios and area scaling.",
-      "descriptionVi": "Góc tương ứng, tỉ số cạnh, bình phương hệ số diện tích.",
+      "descriptionEn": "Similarity criteria and scale, followed by eight transformation subtheorems on signed homothety, rotations, invariants, composition and STEM coordinate models.",
+      "descriptionVi": "Tiêu chuẩn đồng dạng và tỉ lệ, nối tiếp tám chuyên đề biến hình: vị tự có dấu, phép quay, bất biến, hợp thành và tọa độ STEM.",
       "formula": "K′/K=k²",
       "level": 2,
       "grades": [
@@ -232,7 +232,15 @@ window.VTALENT_KNOWLEDGE_GRAPH={
         "GEO-SIM-AREA-01",
         "GEO-SIM-ALT-01",
         "GEO-SIM-HOM-01",
-        "GEO-SIM-STEM-01"
+        "GEO-SIM-STEM-01",
+        "GEO-TRF-HOM-01",
+        "GEO-TRF-SCALE-01",
+        "GEO-TRF-MID-01",
+        "GEO-TRF-ROT-01",
+        "GEO-TRF-INV-01",
+        "GEO-TRF-COMP-01",
+        "GEO-TRF-OLY-01",
+        "GEO-TRF-STEM-01"
       ]
     },
     {
