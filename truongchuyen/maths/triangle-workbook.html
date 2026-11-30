@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="author" content="Dr. Dang Minh Tuan"><meta name="theme-color" content="#102d34">
+<meta name="description" content="40 original Advanced Triangle Geometry open-response problems with full bilingual solutions, related mathematics concepts and Level 2–4 learning prerequisites.">
+<title>Advanced Triangle Geometry · Proof Workbook | V-TALENT Mathematics</title>
+<link rel="stylesheet" href="./site.css"><link rel="icon" href="../favicon.svg">
+<style>
+:root{--ink:#253b41;--theory:#eaf1f4;--question:#f7f0df;--solution:#eaf3ea;--teal:#286c65;--line:#cfdbd7;--muted:#567179}
+body{background:#f7f6f1;color:var(--ink)}.pw-shell{max-width:1060px;margin:0 auto;padding:28px 22px 95px}
+.pw-hero{padding:35px 30px 28px;background:#f1f1eb;border:1px solid #dee4db;border-radius:16px;margin-bottom:20px}
+.pw-hero h1{font:700 clamp(30px,4.5vw,55px)/1.13 Georgia,serif;letter-spacing:-.02em;margin:10px 0;color:#1d343d}
+.pw-hero .subtitle{max-width:800px;font-size:17px;line-height:1.8;color:#52686d}
+.pw-kicker{font:700 12px system-ui;letter-spacing:.13em;color:#407168}
+.pw-controls{display:flex;flex-wrap:wrap;align-items:end;gap:12px;margin:20px 0 25px;padding:14px 18px;border:1px solid #d4dfd8;background:#fffdf8;border-radius:10px}
+.pw-controls label{font:600 13px system-ui;color:#385b58;display:grid;gap:4px}
+.pw-controls select,.pw-controls button{padding:9px 12px;border:1px solid #adc1ba;border-radius:8px;background:white;color:#223b40;font:inherit}
+.pw-controls button[aria-pressed=true]{background:#236861;color:white;border-color:#236861}
+.pw-controls button:focus-visible,.pw-controls select:focus-visible,a:focus-visible{outline:3px solid #bb9c61;outline-offset:3px}
+.pw-section{margin:30px 0}.pw-section h2{font:700 clamp(25px,3.2vw,32px) Georgia,serif;margin:0 0 12px}
+.pw-theory{background:var(--theory);border-left:5px solid #5b899a;border-radius:9px;padding:17px 21px;margin:12px 0 24px}
+.pw-theory a,.pw-steps a{color:#176a63;font-weight:650}.pw-steps{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0 19px}
+.pw-steps a{border:1px solid #adc4bb;border-radius:20px;padding:6px 12px;text-decoration:none;font-size:13px;background:#f6faf7}
+.pw-ex{background:var(--question);border:1px solid #ded2b9;border-left:5px solid #b58b47;padding:18px 21px;border-radius:9px;margin:15px 0;break-inside:avoid}
+.pw-ex h3,.pw-sol h3{font:700 17px system-ui;color:#314d4c;margin:4px 0 10px}
+.pw-level{display:inline-block;color:#665028;background:#ede0bd;border:1px solid #ddcea3;border-radius:20px;padding:2px 10px;font:600 12px system-ui}
+.pw-ex p,.pw-sol p{line-height:1.8;font-size:16px;margin:8px 0}
+.pw-theory-return{font:600 13px system-ui;margin-top:14px}
+.pw-sol{background:var(--solution);border:1px solid #cbdccf;border-left:5px solid #648f70;border-radius:9px;padding:12px 20px;margin:10px 0}
+.pw-sol summary{cursor:pointer;list-style:none;font-weight:700;padding:6px 0;display:flex;gap:10px;justify-content:space-between}
+.pw-sol summary:after{content:"＋";font-size:19px}.pw-sol[open] summary:after{content:"−"}
+.pw-sol summary::-webkit-details-marker{display:none}
+.pw-sol div{border-top:1px solid #ceddcc;margin-top:8px;padding-top:8px}
+.pw-endnote{color:#596b67;font-size:14px;line-height:1.7;border-top:1px solid #d3dfdb;padding-top:19px;margin-top:35px}
+.pw-focus header,.pw-focus footer{display:none}
+.pw-focus .pw-shell{max-width:780px}
+.pw-readscale-1 .pw-ex p,.pw-readscale-1 .pw-sol p{font-size:18px}
+.pw-readscale-2 .pw-ex p,.pw-readscale-2 .pw-sol p{font-size:20px}
+#pwQuestions,#pwSolutions{scroll-margin-top:22px}.pw-pdf{display:flex;gap:12px;flex-wrap:wrap}
+.pw-pdf a{border:1px solid #a3c1b6;border-radius:7px;padding:7px 13px;text-decoration:none;background:#fff;color:#205e57;font-weight:650}
+.pw-empty{padding:16px;background:white;border:1px solid #ddd;border-radius:9px}
+@media(max-width:620px){.pw-hero{padding:23px 17px}.pw-shell{padding:18px 12px 60px}.pw-ex,.pw-sol{padding:14px}.pw-controls{padding:12px}.pw-controls label{width:100%}}
+@media print{.pw-controls,.pw-theory-return,.pw-steps,.pw-pdf,header,footer{display:none!important}body{background:white}.pw-shell{max-width:100%;padding:0}.pw-sol{break-inside:avoid}.pw-sol div{display:block!important}}
+</style>
+<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg:{fontCache:'global'}};</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+<script defer src="./triangle-workbook-data.js"></script>
+</head>
+<body class="maths-site"><header class="header"><div class="shell nav-shell">
+<a class="brand" href="./index.html"><span class="brand-mark"><span>V</span></span><span class="brand-type"><strong>V-TALENT <i>2045</i></strong><small>MATHEMATICS · WORKBOOK</small></span></a>
+<nav class="nav m-nav" aria-label="Mathematics navigation"><a href="./index.html">Mathematics</a><a href="./knowledge-map.html">Knowledge map</a><a href="./foundations-reader.html?id=A01-C01">Geometry I</a><a href="./assessments.html?part=A01-C01-S2">Assessment</a><a href="./classes/index.html">Ask teacher</a></nav>
+</div></header>
+<main class="pw-shell" id="pwMain">
+<section class="pw-hero"><div class="pw-kicker">A01-C01 · ADVANCED GEOMETRY I · L2–L4</div>
+<h1><span data-vi>Sách bài tập chứng minh hình học tam giác</span><span data-en hidden>Advanced Triangle Geometry — Proof Workbook</span></h1>
+<p class="subtitle"><span data-vi>40 bài tập tự luận song ngữ, mỗi bài có mã tra cứu và đường dẫn ôn lại lý thuyết; lời giải đầy đủ đặt ở cuối phần. Tự trình bày chứng minh trước khi mở lời giải.</span><span data-en hidden>40 original open-response geometry tasks, with concept codes, prerequisite theory and complete solutions at the end. Attempt an independent proof before opening the worked solution.</span></p>
+<p class="pw-kicker"><span data-vi>TS. Đặng Minh Tuấn · Trường Đại học Giáo dục, Đại học Quốc gia Hà Nội</span><span data-en hidden>Dr. Dang Minh Tuan · VNU University of Education, Vietnam National University, Hanoi</span></p></section>
+<section class="pw-controls" aria-label="Study controls">
+<label for="pwPart"><span data-vi>Chuyên đề</span><span data-en hidden>Lesson</span><select id="pwPart"><option value="A01-C01-S2">S2 · Stewart &amp; bisectors</option><option value="A01-C01-S3">S3 · Ceva &amp; Menelaus</option></select></label>
+<label for="pwLevel"><span data-vi>Mức bài tập</span><span data-en hidden>Problem level</span><select id="pwLevel"><option value="all">All levels</option><option value="2">L2</option><option value="3">L3</option><option value="4">L4</option></select></label>
+<button id="pwVi" type="button" aria-pressed="true">Tiếng Việt</button><button id="pwEn" type="button" aria-pressed="false">English</button>
+<button id="pwFocus" type="button" aria-pressed="false">◫ <span data-vi>Đọc tập trung</span><span data-en hidden>Focus</span></button>
+<label for="pwScale"><span data-vi>Cỡ chữ</span><span data-en hidden>Text size</span><select id="pwScale"><option value="0">A</option><option value="1">A+</option><option value="2">A++</option></select></label>
+</section>
+<div class="pw-steps"><a href="#pwTheory" id="pwJumpTheory">1 · Theory</a><a href="#pwQuestions">2 · Practice</a><a href="#pwSolutions">3 · Complete solutions</a></div>
+<section id="pwTheory" class="pw-section"><h2><span data-vi>Lý thuyết cần học trước</span><span data-en hidden>Prerequisite theory</span></h2><div class="pw-theory">
+<p><span data-vi>Trước khi giải, kiểm tra điều kiện áp dụng các định lý; không suy luận từ hình vẽ thay cho chứng minh.</span><span data-en hidden>Before attempting a proof, check hypotheses and theorem domains. The picture is a conjecture aid, not a proof.</span></p>
+<div id="pwPrereqs"></div>
+<div class="pw-pdf"><a id="pwTheoryLink" href="./foundations-reader.html?id=A01-C01#A01-C01-S2"> <span data-vi>Đọc chương lý thuyết</span><span data-en hidden>Read theory chapter</span></a><a href="./geometry-diagrams.html"><span data-vi>Xem hình minh họa</span><span data-en hidden>Geometry diagrams</span></a></div></div>
+</section>
+<section id="pwQuestions" class="pw-section"><h2><span data-vi>Bài tập luyện tập có mã</span><span data-en hidden>Numbered practice problems</span></h2>
+<p id="pwCount" class="pw-kicker" aria-live="polite"></p><div id="pwQuestionList"></div></section>
+<section id="pwSolutions" class="pw-section"><h2><span data-vi>Lời giải đầy đủ ở cuối phần</span><span data-en hidden>Complete solutions — end of lesson</span></h2>
+<p><span data-vi>Hãy viết lập luận độc lập, kiểm tra giả thiết và đối chiếu từng bước trước khi đọc lời giải.</span><span data-en hidden>Write a full independent argument, check the assumptions and compare your reasoning before reading the worked solutions.</span></p>
+<button type="button" id="pwToggleSolutions"><span data-vi>Mở toàn bộ lời giải</span><span data-en hidden>Expand all solutions</span></button><div id="pwSolutionList"></div></section>
+<div class="pw-theory"><strong><span data-vi>Bài đánh giá 20 câu sau bài học</span><span data-en hidden>Separate 20-question post-lesson assessment</span></strong>
+<p><span data-vi>Bài tập tự luận này độc lập với ngân hàng câu hỏi đánh giá; không được tự động xem là minh chứng đã đạt năng lực Olympic.</span><span data-en hidden>These worked proof tasks are separate from the 20-question formative quiz; neither is an empirically validated measure of Olympiad ability.</span></p>
+<div class="pw-pdf"><a id="pwAssessment" href="./assessments.html?part=A01-C01-S2"><span data-vi>Làm bài đánh giá</span><span data-en hidden>Take assessment</span></a><a id="pwPDFVi" href="./books/VTalent_Geometry_Workbook_A01-C01-S2_VIE.pdf">Workbook PDF VIE</a><a id="pwPDFEn" href="./books/VTalent_Geometry_Workbook_A01-C01-S2_EN.pdf">Workbook PDF EN</a></div></div>
+<p class="pw-endnote"><span data-vi>Bản biên soạn gốc của TS. Đặng Minh Tuấn. 40 bài tập được đối chiếu với bản nguồn LaTeX S2/S3. Chưa hoàn tất phản biện toán học độc lập hoặc thử nghiệm năng lực học sinh; không tái bản nguyên văn sách scan bên thứ ba.</span><span data-en hidden>Original authored material by Dr. Dang Minh Tuan, aligned with the S2/S3 LaTeX source. Independent external proof review and classroom validation remain outstanding; no third-party scanned book is reproduced.</span></p>
+</main><footer class="m-footer"><div class="shell m-footer-inner">V-TALENT Mathematics · <a href="./index.html">Mathematics</a> · <a href="./knowledge-map.html">Knowledge Map</a></div></footer>
+<script>
+"use strict";
+(()=>{
+ const escape=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+ const params=new URLSearchParams(location.search);
+ let lang=params.get("lang")==="en"?"en":"vi";let current=params.get("part")==="A01-C01-S3"?"A01-C01-S3":"A01-C01-S2";
+ const ids=["pwPart","pwLevel","pwQuestionList","pwSolutionList","pwPrereqs"];
+ const el=Object.fromEntries(ids.map(id=>[id,document.getElementById(id)]));
+ const parts=window.VTALENT_TRIANGLE_WORKBOOK?.parts;
+ if(!parts){document.getElementById("pwCount").textContent="Workbook data unavailable";return;}
+ const title=(vi,en)=>lang==="vi"?vi:en;
+ function currentPart(){return parts.find(p=>p.id===current);}
+ function syncLang(){
+  document.documentElement.lang=lang;
+  document.querySelectorAll("[data-vi]").forEach(x=>x.hidden=lang!=="vi");
+  document.querySelectorAll("[data-en]").forEach(x=>x.hidden=lang!=="en");
+  document.getElementById("pwVi").setAttribute("aria-pressed",lang==="vi");
+  document.getElementById("pwEn").setAttribute("aria-pressed",lang==="en");
+ }
+ function render(){
+  const p=currentPart();el.pwPart.value=current;
+  const chosen=el.pwLevel.value,pool=p.questions.filter(q=>chosen==="all"||q.level===+chosen);
+  el.pwPrereqs.innerHTML=p.prereq.map(code=>'<p><a href="./knowledge-map.html?code='+encodeURIComponent(code)+'&lang='+lang+'">'+escape(code)+'</a> · <a href="./foundations-reader.html?id=A01-C01#'+escape(code)+'">'+title("Ôn định lý","Review theorem")+'</a></p>').join("");
+  document.getElementById("pwTheoryLink").href="./foundations-reader.html?id=A01-C01#"+current;
+  document.getElementById("pwAssessment").href="./assessments.html?part="+current+"&lang="+lang;
+  document.getElementById("pwPDFVi").href="./books/VTalent_Geometry_Workbook_"+current+"_VIE.pdf";
+  document.getElementById("pwPDFEn").href="./books/VTalent_Geometry_Workbook_"+current+"_EN.pdf";
+  document.getElementById("pwCount").textContent=title("Đang xem ","Showing ")+pool.length+"/20 · "+(lang==="vi"?p.titleVi:p.titleEn);
+  el.pwQuestionList.innerHTML=pool.map(q=>'<article class="pw-ex" id="'+escape(q.id)+'"><span class="pw-level">L'+q.level+'</span><h3>'+escape(q.id)+'</h3><p>'+escape(title(q.vi,q.en))+'</p><p class="pw-theory-return"><a href="./foundations-reader.html?id=A01-C01#'+escape(q.concept)+'">'+title("Đọc lại lý thuyết","Review theorem")+' · '+escape(q.concept)+'</a> · <a href="#solution-'+escape(q.id)+'">'+title("Tìm lời giải cuối phần","Find solution at end")+'</a></p></article>').join("");
+  el.pwSolutionList.innerHTML=pool.map(q=>'<details class="pw-sol" id="solution-'+escape(q.id)+'"><summary>'+escape(q.id)+' · '+title("Lời giải đầy đủ","Full solution")+'</summary><div><p>'+escape(title(q.solutionVi,q.solutionEn))+'</p><p class="pw-theory-return"><a href="#'+escape(q.id)+'">'+title("Trở về đề bài","Back to problem")+'</a></p></div></details>').join("");
+  document.getElementById("pwToggleSolutions").textContent=title("Mở toàn bộ lời giải","Expand all solutions");
+  const u=new URL(location.href);u.searchParams.set("part",current);u.searchParams.set("lang",lang);history.replaceState(null,"",u);
+  syncLang();
+  if(window.MathJax?.typesetPromise)window.MathJax.typesetPromise([el.pwQuestionList,el.pwSolutionList]);
+ }
+ el.pwPart.addEventListener("change",()=>{current=el.pwPart.value;render();});
+ el.pwLevel.addEventListener("change",render);
+ document.getElementById("pwVi").addEventListener("click",()=>{lang="vi";render();});
+ document.getElementById("pwEn").addEventListener("click",()=>{lang="en";render();});
+ document.getElementById("pwScale").addEventListener("change",e=>{document.body.classList.remove("pw-readscale-1","pw-readscale-2");if(e.target.value!=="0")document.body.classList.add("pw-readscale-"+e.target.value);});
+ document.getElementById("pwFocus").addEventListener("click",e=>{const b=document.body.classList.toggle("pw-focus");e.currentTarget.setAttribute("aria-pressed",b);});
+ document.getElementById("pwToggleSolutions").addEventListener("click",e=>{const boxes=[...el.pwSolutionList.querySelectorAll("details")],open=boxes.some(b=>!b.open);boxes.forEach(b=>b.open=open);e.currentTarget.textContent=open?title("Thu gọn lời giải","Collapse solutions"):title("Mở toàn bộ lời giải","Expand all solutions");});
+ render();
+})();
+</script>
+</body></html>
