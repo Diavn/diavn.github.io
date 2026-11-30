@@ -14,6 +14,9 @@ on:
       - 'truongchuyen/maths/triangle-workbook-data.js'
       - 'truongchuyen/maths/triangle-workbook.html'
       - 'truongchuyen/maths/circle-workbook-data.js'
+      - 'truongchuyen/maths/similarity-workbook-data.js'
+      - 'truongchuyen/maths/similarity-workbook.html'
+      - 'truongchuyen/tests/publish_similarity_workbook_pdfs.py'
       - 'truongchuyen/maths/circle-workbook.html'
       - 'truongchuyen/maths/circle-advanced-proofs.html'
       - 'truongchuyen/tests/publish_circle_advanced_pdfs.py'
@@ -42,7 +45,7 @@ jobs:
           python -m playwright install --with-deps chromium
       - name: Check and render complete language-specific student PDFs
         run: python truongchuyen/tests/publish_maths_language_pdfs.py
-      - name: Render twenty-eight independent section-assessment PDFs with end solutions
+      - name: Render thirty independent section-assessment PDFs with end solutions
         run: python truongchuyen/tests/publish_maths_assessment_pdfs.py
       - name: Render four new VI/EN S2/S3 proof workbook PDFs
         run: python truongchuyen/tests/publish_triangle_workbook_pdfs.py
@@ -50,6 +53,8 @@ jobs:
         run: python truongchuyen/tests/publish_circle_workbook_pdfs.py
       - name: Render two advanced proof workbook PDF editions EN/VIE
         run: python truongchuyen/tests/publish_circle_advanced_pdfs.py
+      - name: Render two VI/EN C03-S1 worked-similarity PDFs
+        run: python truongchuyen/tests/publish_similarity_workbook_pdfs.py
       - name: Commit and push generated PDFs only
         shell: bash
         run: |
@@ -61,11 +66,12 @@ jobs:
           git add truongchuyen/maths/books/VTalent_Geometry_Workbook_*_VIE.pdf truongchuyen/maths/books/VTalent_Geometry_Workbook_*_EN.pdf
           git add truongchuyen/maths/books/VTalent_Circle_Workbook_*_VIE.pdf truongchuyen/maths/books/VTalent_Circle_Workbook_*_EN.pdf
           git add truongchuyen/maths/books/VTalent_A01-C02-S3_Advanced_Online_*.pdf
+          git add truongchuyen/maths/books/VTalent_Similarity_Workbook_*_VIE.pdf truongchuyen/maths/books/VTalent_Similarity_Workbook_*_EN.pdf
           if git diff --cached --quiet; then
-            echo "26 chapter, 28 assessment and 8 proof-workbook PDFs already up to date."
+            echo "26 chapter, 30 assessment and 10 proof-workbook PDFs already up to date."
             exit 0
           fi
-          git commit -m "docs(maths): publish 26 chapter PDFs, 28 assessment PDFs and 8 proof-workbook PDFs"
+          git commit -m "docs(maths): publish 26 chapter PDFs, 30 assessment PDFs and 10 proof-workbook PDFs"
           for attempt in 1 2 3 4 5; do
             git fetch origin main
             # A newer source revision must be rendered by its own build, not
@@ -76,6 +82,8 @@ jobs:
                 truongchuyen/maths/circle-workbook-data.js \
                 truongchuyen/maths/circle-workbook.html \
                 truongchuyen/maths/circle-advanced-proofs.html \
+                truongchuyen/maths/similarity-workbook-data.js \
+                truongchuyen/maths/similarity-workbook.html \
                 truongchuyen/maths/triangle-workbook-data.js \
                 truongchuyen/maths/triangle-workbook.html \
                 truongchuyen/maths/foundations-reader.html \
@@ -92,7 +100,7 @@ jobs:
               exit 1
             fi
             if git push origin HEAD:main; then
-              echo "Published 26 chapter, 28 assessment and 6 proof-workbook PDFs."
+              echo "Published 26 chapter, 30 assessment and 10 proof-workbook PDFs."
               exit 0
             fi
             echo "Retrying push after repository updates ($attempt)."
