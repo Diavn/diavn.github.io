@@ -1,4 +1,4 @@
-/* Original, curated Grade 4–12 prerequisite knowledge graph. Source metadata is not a third-party textbook transcription. */
+/* V-TALENT mathematics: verified TOC inventory and original staged learning graph. Third-party copyrighted PDFs are NOT embedded. */
 window.VTALENT_KNOWLEDGE_GRAPH={
   "edition": "2026-11-29 v0.1",
   "editorialPolicy": "Grade bands are recommendations, not placement decisions. Third-party material is concept-mapped, not reproduced. 'online' means supporting author-written teaching content is present, not externally reviewed.",
@@ -672,31 +672,885 @@ window.VTALENT_KNOWLEDGE_GRAPH={
           "url": "https://diendantoanhoc.org/topic/197258-%C4%91%E1%BB%81-thi-tst-vi%E1%BB%87t-nam-2026/page-1?cal_id=&langid=2&setlanguage=1"
         }
       ]
+    },
+    {
+      "code": "NUM-DIV-01",
+      "titleEn": "Divisibility and factors",
+      "titleVi": "Chia hết và ước số",
+      "descriptionEn": "The division algorithm, factors and integer reasoning.",
+      "descriptionVi": "Phép chia có dư, ước số và lập luận số nguyên.",
+      "formula": "a=bq+r",
+      "level": 1,
+      "grades": [
+        4,
+        5
+      ],
+      "prereqs": [
+        "NUM-OPS-01"
+      ],
+      "lessonRef": null,
+      "sourceNotes": [
+        "Vol. 2: Divisibility"
+      ],
+      "status": "curriculum_map",
+      "links": []
+    },
+    {
+      "code": "COMB-COUNT-01",
+      "titleEn": "Sum and product counting rules",
+      "titleVi": "Quy tắc cộng và nhân",
+      "descriptionEn": "Model decisions with cases, stages and small diagrams.",
+      "descriptionVi": "Mô hình hóa phân trường hợp và các bước lựa chọn.",
+      "formula": "|A×B|=|A||B|",
+      "level": 1,
+      "grades": [
+        4,
+        5
+      ],
+      "prereqs": [
+        "NUM-OPS-01"
+      ],
+      "lessonRef": null,
+      "sourceNotes": [
+        "Vol. 4: counting principles"
+      ],
+      "status": "curriculum_map",
+      "links": []
+    },
+    {
+      "code": "COMB-PIGEON-01",
+      "titleEn": "Pigeonhole principle",
+      "titleVi": "Nguyên lý Dirichlet",
+      "descriptionEn": "Prove an unavoidable repetition when objects exceed containers.",
+      "descriptionVi": "Chứng minh sự lặp lại tất yếu khi số vật vượt số ngăn.",
+      "formula": "n+1 objects, n boxes",
+      "level": 1,
+      "grades": [
+        4,
+        5
+      ],
+      "prereqs": [
+        "COMB-COUNT-01"
+      ],
+      "lessonRef": null,
+      "sourceNotes": [
+        "Vol. 1 / Vol. 4"
+      ],
+      "status": "curriculum_map",
+      "links": []
+    },
+    {
+      "code": "ALG-SEQ-01",
+      "titleEn": "Patterns and simple sequences",
+      "titleVi": "Quy luật dãy số đơn giản",
+      "descriptionEn": "Detect recursion, generate tables and test counterexamples.",
+      "descriptionVi": "Nhận ra quy luật đệ quy, lập bảng, thử phản ví dụ.",
+      "formula": "aₙ₊₁=f(aₙ)",
+      "level": 1,
+      "grades": [
+        4,
+        5
+      ],
+      "prereqs": [
+        "ALG-PAT-01"
+      ],
+      "lessonRef": null,
+      "sourceNotes": [
+        "Vol. 16: Sequences"
+      ],
+      "status": "curriculum_map",
+      "links": []
+    },
+    {
+      "code": "PROOF-COUNTER-01",
+      "titleEn": "Examples versus proofs",
+      "titleVi": "Ví dụ và phản ví dụ",
+      "descriptionEn": "Distinguish an observed pattern from a general theorem.",
+      "descriptionVi": "Phân biệt quy luật quan sát với định lý tổng quát.",
+      "formula": "one counterexample refutes ∀",
+      "level": 1,
+      "grades": [
+        5,
+        6
+      ],
+      "prereqs": [
+        "PROOF-LOG-01"
+      ],
+      "lessonRef": null,
+      "sourceNotes": [
+        "Vol. 1: Proof"
+      ],
+      "status": "curriculum_map",
+      "links": []
+    },
+    {
+      "code": "GEO-SYMM-01",
+      "titleEn": "Symmetry and reflections",
+      "titleVi": "Đối xứng và phản xạ",
+      "descriptionEn": "Recognise rigid motions and invariant lengths.",
+      "descriptionVi": "Nhận biết phép dời hình và tính bảo toàn độ dài.",
+      "formula": "|P'Q'|=|PQ|",
+      "level": 1,
+      "grades": [
+        4,
+        6
+      ],
+      "prereqs": [
+        "GEO-TRI-BASE-01"
+      ],
+      "lessonRef": null,
+      "sourceNotes": [
+        "Basic Euclidean geometry"
+      ],
+      "status": "curriculum_map",
+      "links": []
+    },
+    {
+      "code": "NUM-PRIME-01",
+      "titleEn": "Prime decomposition and gcd",
+      "titleVi": "Phân tích nguyên tố và ƯCLN",
+      "descriptionEn": "Prime factors, gcd/lcm and divisibility proofs.",
+      "descriptionVi": "Thừa số nguyên tố, ƯCLN/BCNN và chứng minh chia hết.",
+      "formula": "gcd(a,b)·lcm(a,b)=|ab|",
+      "level": 2,
+      "grades": [
+        6,
+        7
+      ],
+      "prereqs": [
+        "NUM-DIV-01"
+      ],
+      "lessonRef": null,
+      "sourceNotes": [
+        "Vol. 2, ch. 1–3"
+      ],
+      "status": "curriculum_map",
+      "links": []
+    },
+    {
+      "code": "NUM-MOD-01",
+      "titleEn": "Modular arithmetic",
+      "titleVi": "Số học đồng dư",
+      "descriptionEn": "Use residues for feasibility and invariants.",
+      "descriptionVi": "Dùng số dư xét tính khả thi và bất biến.",
+      "formula": "a≡b (mod m)",
+      "level": 2,
+      "grades": [
+        6,
+        8
+      ],
+      "prereqs": [
+        "NUM-PRIME-01"
+      ],
+      "lessonRef": null,
+      "sourceNotes": [
+        "Vol. 2: Congruence"
+      ],
+      "status": "curriculum_map",
+      "links": []
+    },
+    {
+      "code": "ALG-FACT-01",
+      "titleEn": "Algebraic factorisation",
+      "titleVi": "Phân tích đa thức",
+      "descriptionEn": "Factor products and recognise useful identities.",
+      "descriptionVi": "Phân tích thành nhân tử và nhận diện hằng đẳng thức.",
+      "formula": "a²−b²=(a−b)(a+b)",
+      "level": 2,
+      "grades": [
+        6,
+        8
+      ],
+      "prereqs": [
+        "ALG-PAT-01"
+      ],
+      "lessonRef": null,
+      "sourceNotes": [
+        "Vol. 6 Junior 1: factorisation"
+      ],
+      "status": "curriculum_map",
+      "links": []
+    },
+    {
+      "code": "ALG-EQN-01",
+      "titleEn": "Linear equations and systems",
+      "titleVi": "Phương trình và hệ phương trình",
+      "descriptionEn": "Solve and verify linear models.",
+      "descriptionVi": "Giải và kiểm tra các mô hình tuyến tính.",
+      "formula": "ax+b=0",
+      "level": 2,
+      "grades": [
+        6,
+        8
+      ],
+      "prereqs": [
+        "ALG-FACT-01"
+      ],
+      "lessonRef": null,
+      "sourceNotes": [
+        "Vol. 6 Junior 1"
+      ],
+      "status": "curriculum_map",
+      "links": []
+    },
+    {
+      "code": "GEO-CONGR-01",
+      "titleEn": "Congruence criteria and constructions",
+      "titleVi": "Các trường hợp bằng nhau và dựng hình",
+      "descriptionEn": "Explain SSS, SAS, ASA with correspondence of vertices.",
+      "descriptionVi": "Giải thích CCC, CGC, GCG theo cặp đỉnh tương ứng.",
+      "formula": "SSS · SAS · ASA",
+      "level": 2,
+      "grades": [
+        6,
+        8
+      ],
+      "prereqs": [
+        "GEO-TRI-BASE-01"
+      ],
+      "lessonRef": null,
+      "sourceNotes": [
+        "Vol. 6 Junior 1: ch.11"
+      ],
+      "status": "curriculum_map",
+      "links": []
+    },
+    {
+      "code": "GEO-MID-01",
+      "titleEn": "Midpoint theorem",
+      "titleVi": "Định lý đường trung bình",
+      "descriptionEn": "Construct proportional lines in triangles.",
+      "descriptionVi": "Dựng và nhận diện các đường song song, tỉ lệ trong tam giác.",
+      "formula": "MN=BC/2",
+      "level": 2,
+      "grades": [
+        6,
+        8
+      ],
+      "prereqs": [
+        "GEO-CONGR-01",
+        "RAT-RATIO-01"
+      ],
+      "lessonRef": null,
+      "sourceNotes": [
+        "Vol. 6 Junior 1: ch.12"
+      ],
+      "status": "curriculum_map",
+      "links": []
+    },
+    {
+      "code": "COMB-GRAPH-01",
+      "titleEn": "Graph vertices and edges",
+      "titleVi": "Đỉnh và cạnh của đồ thị",
+      "descriptionEn": "Represent interactions and test parity of degrees.",
+      "descriptionVi": "Mô tả quan hệ bằng đồ thị và xét bậc đỉnh.",
+      "formula": "Σdeg(v)=2|E|",
+      "level": 2,
+      "grades": [
+        6,
+        8
+      ],
+      "prereqs": [
+        "COMB-COUNT-01"
+      ],
+      "lessonRef": null,
+      "sourceNotes": [
+        "Vol. 3 Graph Theory"
+      ],
+      "status": "curriculum_map",
+      "links": []
+    },
+    {
+      "code": "PROOF-IND-01",
+      "titleEn": "Mathematical induction",
+      "titleVi": "Quy nạp toán học",
+      "descriptionEn": "Establish base case and induction step separately.",
+      "descriptionVi": "Chứng minh cơ sở và bước quy nạp độc lập.",
+      "formula": "P(1), P(n)⇒P(n+1)",
+      "level": 2,
+      "grades": [
+        7,
+        9
+      ],
+      "prereqs": [
+        "PROOF-COUNTER-01",
+        "ALG-SEQ-01"
+      ],
+      "lessonRef": null,
+      "sourceNotes": [
+        "Vol. 16: Induction"
+      ],
+      "status": "curriculum_map",
+      "links": []
+    },
+    {
+      "code": "COMB-BINOM-01",
+      "titleEn": "Permutations and combinations",
+      "titleVi": "Chỉnh hợp và tổ hợp",
+      "descriptionEn": "Choose between ordering and selection.",
+      "descriptionVi": "Phân biệt sắp xếp có thứ tự với chọn tập hợp.",
+      "formula": "C(n,k)=n!/(k!(n−k)!)",
+      "level": 2,
+      "grades": [
+        7,
+        9
+      ],
+      "prereqs": [
+        "COMB-COUNT-01"
+      ],
+      "lessonRef": null,
+      "sourceNotes": [
+        "Vol. 4: Counting"
+      ],
+      "status": "curriculum_map",
+      "links": []
+    },
+    {
+      "code": "ALG-POLY-01",
+      "titleEn": "Polynomials and identities",
+      "titleVi": "Đa thức và hằng đẳng thức",
+      "descriptionEn": "Work with degrees, factorisations and root relations.",
+      "descriptionVi": "Xử lý bậc đa thức, phân tích và quan hệ nghiệm.",
+      "formula": "P(x)=(x−r)Q(x)",
+      "level": 3,
+      "grades": [
+        8,
+        10
+      ],
+      "prereqs": [
+        "ALG-FACT-01"
+      ],
+      "lessonRef": null,
+      "sourceNotes": [
+        "Vol. 6 Junior 2"
+      ],
+      "status": "curriculum_map",
+      "links": []
+    },
+    {
+      "code": "ALG-INEQ-01",
+      "titleEn": "AM–GM, Cauchy and equality",
+      "titleVi": "BĐT AM–GM, Cauchy và dấu bằng",
+      "descriptionEn": "Prove with domain and equality conditions.",
+      "descriptionVi": "Chứng minh với điều kiện miền và trường hợp đẳng thức.",
+      "formula": "(a+b)/2≥√(ab)",
+      "level": 3,
+      "grades": [
+        8,
+        10
+      ],
+      "prereqs": [
+        "ALG-FACT-01"
+      ],
+      "lessonRef": null,
+      "sourceNotes": [
+        "Vol. 5: Basic inequalities"
+      ],
+      "status": "curriculum_map",
+      "links": []
+    },
+    {
+      "code": "NUM-DIO-01",
+      "titleEn": "Diophantine equations",
+      "titleVi": "Phương trình nghiệm nguyên",
+      "descriptionEn": "Use parity, congruence and bounds.",
+      "descriptionVi": "Sử dụng tính chẵn lẻ, đồng dư và đánh giá.",
+      "formula": "ax+by=c in integers",
+      "level": 3,
+      "grades": [
+        8,
+        10
+      ],
+      "prereqs": [
+        "NUM-MOD-01",
+        "ALG-EQN-01"
+      ],
+      "lessonRef": null,
+      "sourceNotes": [
+        "Vol. 6 Junior 2"
+      ],
+      "status": "curriculum_map",
+      "links": []
+    },
+    {
+      "code": "COMB-INV-01",
+      "titleEn": "Invariants and colouring",
+      "titleVi": "Bất biến và tô màu",
+      "descriptionEn": "Determine which transitions are possible.",
+      "descriptionVi": "Chứng minh trạng thái nào có thể hoặc không thể đạt.",
+      "formula": "I(state_next)=I(state)",
+      "level": 3,
+      "grades": [
+        8,
+        10
+      ],
+      "prereqs": [
+        "NUM-MOD-01",
+        "COMB-GRAPH-01"
+      ],
+      "lessonRef": null,
+      "sourceNotes": [
+        "Gorbachev: invariants / Vol. 7"
+      ],
+      "status": "curriculum_map",
+      "links": []
+    },
+    {
+      "code": "ALG-FUNC-01",
+      "titleEn": "Functions and monotonicity",
+      "titleVi": "Hàm số và tính đơn điệu",
+      "descriptionEn": "Investigate domain, transformations and monotonic behaviour.",
+      "descriptionVi": "Xét miền xác định, phép biến đổi và tính đơn điệu.",
+      "formula": "f(x+1)−f(x)",
+      "level": 3,
+      "grades": [
+        8,
+        10
+      ],
+      "prereqs": [
+        "ALG-EQN-01"
+      ],
+      "lessonRef": null,
+      "sourceNotes": [
+        "Vol. 8 Senior 1: Lecture 4"
+      ],
+      "status": "curriculum_map",
+      "links": []
+    },
+    {
+      "code": "GEO-COORD-01",
+      "titleEn": "Coordinate triangle proofs",
+      "titleVi": "Chứng minh hình học tọa độ",
+      "descriptionEn": "Encode distance, slopes and collinearity algebraically.",
+      "descriptionVi": "Biểu diễn khoảng cách, hệ số góc và thẳng hàng bằng đại số.",
+      "formula": "det(u,v)=0",
+      "level": 3,
+      "grades": [
+        8,
+        10
+      ],
+      "prereqs": [
+        "GEO-PYTH-01",
+        "ALG-EQN-01"
+      ],
+      "lessonRef": null,
+      "sourceNotes": [
+        "Vol. 1: Geometry 2"
+      ],
+      "status": "curriculum_map",
+      "links": []
+    },
+    {
+      "code": "COMB-RECUR-01",
+      "titleEn": "Recurrences and generating sequences",
+      "titleVi": "Truy hồi và dãy phát sinh",
+      "descriptionEn": "Prove recurrence correctness by induction.",
+      "descriptionVi": "Chứng minh công thức truy hồi bằng quy nạp.",
+      "formula": "aₙ=aₙ₋₁+aₙ₋₂",
+      "level": 3,
+      "grades": [
+        8,
+        10
+      ],
+      "prereqs": [
+        "PROOF-IND-01",
+        "COMB-BINOM-01"
+      ],
+      "lessonRef": null,
+      "sourceNotes": [
+        "Vol. 7: recurrence"
+      ],
+      "status": "curriculum_map",
+      "links": []
+    },
+    {
+      "code": "ALG-INEQ-ADV-01",
+      "titleEn": "Competition inequality design",
+      "titleVi": "Thiết kế chứng minh bất đẳng thức",
+      "descriptionEn": "Choose substitutions and verify equality cases.",
+      "descriptionVi": "Chọn phép thế, phân tích dấu bằng và kiểm tra biên.",
+      "formula": "Cauchy · AM–GM · Jensen",
+      "level": 4,
+      "grades": [
+        10,
+        12
+      ],
+      "prereqs": [
+        "ALG-INEQ-01",
+        "ALG-FUNC-01"
+      ],
+      "lessonRef": null,
+      "sourceNotes": [
+        "Vol. 5"
+      ],
+      "status": "curriculum_map",
+      "links": []
+    },
+    {
+      "code": "COMB-EXTREM-01",
+      "titleEn": "Extremal and double counting",
+      "titleVi": "Cực trị và đếm hai cách",
+      "descriptionEn": "Apply extremal selection and global constraints.",
+      "descriptionVi": "Dùng chọn cực trị và ràng buộc tổng thể.",
+      "formula": "double counting",
+      "level": 4,
+      "grades": [
+        10,
+        12
+      ],
+      "prereqs": [
+        "COMB-INV-01",
+        "COMB-BINOM-01"
+      ],
+      "lessonRef": null,
+      "sourceNotes": [
+        "Vol. 4 / Vol. 7"
+      ],
+      "status": "curriculum_map",
+      "links": []
+    },
+    {
+      "code": "COMB-GENFUN-01",
+      "titleEn": "Generating functions",
+      "titleVi": "Hàm sinh",
+      "descriptionEn": "Encode combinatorial counts by formal series.",
+      "descriptionVi": "Mã hóa số cách đếm bằng chuỗi hình thức.",
+      "formula": "G(x)=Σaₙxⁿ",
+      "level": 4,
+      "grades": [
+        10,
+        12
+      ],
+      "prereqs": [
+        "COMB-RECUR-01"
+      ],
+      "lessonRef": null,
+      "sourceNotes": [
+        "Vol. 7"
+      ],
+      "status": "curriculum_map",
+      "links": []
+    },
+    {
+      "code": "NUM-ADV-01",
+      "titleEn": "Advanced modular and valuations",
+      "titleVi": "Đồng dư nâng cao và số mũ p-adic",
+      "descriptionEn": "Combine divisibility and exponent valuations.",
+      "descriptionVi": "Kết hợp tính chia hết và số mũ của ước nguyên tố.",
+      "formula": "vₚ(ab)=vₚ(a)+vₚ(b)",
+      "level": 4,
+      "grades": [
+        10,
+        12
+      ],
+      "prereqs": [
+        "NUM-MOD-01",
+        "NUM-DIO-01"
+      ],
+      "lessonRef": null,
+      "sourceNotes": [
+        "Vol. 2"
+      ],
+      "status": "curriculum_map",
+      "links": []
+    },
+    {
+      "code": "GEO-TRI-OLY-01",
+      "titleEn": "Triangle transformations for olympiads",
+      "titleVi": "Phép biến đổi tam giác trong Olympic",
+      "descriptionEn": "Choose reflection, extension or mass-point constructions.",
+      "descriptionVi": "Chọn đối xứng, kéo dài đoạn, dựng hình và phương pháp trọng số.",
+      "formula": "construct → compare → prove",
+      "level": 4,
+      "grades": [
+        10,
+        12
+      ],
+      "prereqs": [
+        "GEO-TRI-STEW-01",
+        "GEO-TRI-CEVA-01"
+      ],
+      "lessonRef": null,
+      "sourceNotes": [
+        "Vol. 10: geometry strategies"
+      ],
+      "status": "curriculum_map",
+      "links": []
+    },
+    {
+      "code": "GEO-CIRC-EULER-01",
+      "titleEn": "Euler line and nine-point circle",
+      "titleVi": "Đường thẳng Euler và đường tròn 9 điểm",
+      "descriptionEn": "Relate circumcenter, centroid and orthocenter.",
+      "descriptionVi": "Liên hệ tâm ngoại tiếp, trọng tâm và trực tâm.",
+      "formula": "O,G,H collinear",
+      "level": 4,
+      "grades": [
+        10,
+        12
+      ],
+      "prereqs": [
+        "GEO-TRI-CENT-01",
+        "GEO-CIRC-BAS-01"
+      ],
+      "lessonRef": null,
+      "sourceNotes": [
+        "Vol. 7: Geometry 3"
+      ],
+      "status": "curriculum_map",
+      "links": []
+    },
+    {
+      "code": "PROOF-DESIGN-01",
+      "titleEn": "Proof engineering and counterexamples",
+      "titleVi": "Thiết kế chứng minh và phản ví dụ",
+      "descriptionEn": "Compare auxiliary constructions and independent checks.",
+      "descriptionVi": "So sánh dựng hình phụ và cách kiểm chứng độc lập.",
+      "formula": "hypothesis → lemma → conclusion",
+      "level": 4,
+      "grades": [
+        10,
+        12
+      ],
+      "prereqs": [
+        "PROOF-IND-01",
+        "GEO-TRI-STRAT-01"
+      ],
+      "lessonRef": null,
+      "sourceNotes": [
+        "Vol. 10: geometric insight"
+      ],
+      "status": "curriculum_map",
+      "links": []
+    },
+    {
+      "code": "OLY-TST-TRANSFER-01",
+      "titleEn": "International selection transfer",
+      "titleVi": "Chuyển giao TST/IMO",
+      "descriptionEn": "Use one theorem in an unfamiliar multi-step configuration.",
+      "descriptionVi": "Vận dụng định lý vào cấu hình mới nhiều bước.",
+      "formula": "source-linked; rights pending",
+      "level": 4,
+      "grades": [
+        11,
+        12
+      ],
+      "prereqs": [
+        "GEO-CIRC-SPIRAL-01",
+        "PROOF-DESIGN-01"
+      ],
+      "lessonRef": null,
+      "sourceNotes": [
+        "Saudi IMO Booklets 2023/2024 (Saudi TST only)"
+      ],
+      "status": "curriculum_map",
+      "links": []
     }
   ],
   "sources": [
     {
-      "id": "SRC-AUTHOR-C01",
-      "kind": "user-authored",
-      "title": "AMC12 Preparation — Advanced Geometry I, Chapter 1, G01–G08, full solutions",
-      "access": "author's 104-chapter source archive",
-      "status": "verified source chapter"
+      "id": "vol-1-pdf",
+      "title": "A First Step to Mathematical Olympiad Problems",
+      "author": "Derek Holton",
+      "pages": 199,
+      "filename": "Vol 1.pdf",
+      "topics": "Proof, elementary geometry, graph theory, number theory and combinatorics",
+      "status": "Table of contents/title checked; complete page-by-page proof audit NOT completed",
+      "quality": "text searchable",
+      "rights": "Third-party copyrighted volume. Bibliographic map only; no redistribution or verbatim problem copying.",
+      "access": "Uploaded privately; source PDF not publicly distributed"
     },
     {
-      "id": "SRC-WS8",
-      "kind": "third-party-book",
-      "title": "Lecture Notes on Mathematical Olympiad Courses, Senior Section, Mathematical Olympiad Series Vol. 8",
-      "access": "User Library Vol 8 (1).pdf",
-      "status": "contents/selected topic headings verified; full chapter-by-chapter scan conversion not verified",
-      "rights": "citation and original adaptation only"
+      "id": "vol-2-pdf",
+      "title": "Problems of Number Theory in Mathematical Competitions",
+      "author": "Yu Hong-Bing",
+      "pages": 109,
+      "filename": "Vol 2.pdf",
+      "topics": "Divisibility, prime numbers, congruence and integer equations",
+      "status": "Table of contents/title checked; complete page-by-page proof audit NOT completed",
+      "quality": "partly scanned",
+      "rights": "Third-party copyrighted volume. Bibliographic map only; no redistribution or verbatim problem copying.",
+      "access": "Uploaded privately; source PDF not publicly distributed"
     },
     {
-      "id": "SRC-WS7",
-      "kind": "third-party-book",
-      "title": "Derek Holton — A Second Step to Mathematical Olympiad Problems, Vol. 7",
-      "access": "User Library Vol 7.pdf",
-      "status": "front matter and contents sampled; full exercise extraction not complete",
-      "rights": "citation only"
+      "id": "vol-3-pdf",
+      "title": "Graph Theory",
+      "author": "Xiong Bin and Zheng Zhongyi",
+      "pages": 129,
+      "filename": "Vol 3.pdf",
+      "topics": "Vertices, degrees, Euler trails, trees, Hamilton, planar graphs and Ramsey problems",
+      "status": "Table of contents/title checked; complete page-by-page proof audit NOT completed",
+      "quality": "image-only scan",
+      "rights": "Third-party copyrighted volume. Bibliographic map only; no redistribution or verbatim problem copying.",
+      "access": "Uploaded privately; source PDF not publicly distributed"
+    },
+    {
+      "id": "vol-4-pdf",
+      "title": "Combinatorial Problems in Mathematical Competitions",
+      "author": "Yao Zhang",
+      "pages": 302,
+      "filename": "vol 4.pdf",
+      "topics": "Counting, pigeonhole, generating functions, extremal problems",
+      "status": "Table of contents/title checked; complete page-by-page proof audit NOT completed",
+      "quality": "image-only scan",
+      "rights": "Third-party copyrighted volume. Bibliographic map only; no redistribution or verbatim problem copying.",
+      "access": "Uploaded privately; source PDF not publicly distributed"
+    },
+    {
+      "id": "vol-5-pdf",
+      "title": "Selected Problems of the Vietnamese Mathematical Olympiad 1962–2009",
+      "author": "Le Hai Chau and Le Hai Khoi",
+      "pages": 331,
+      "filename": "Vol 5.pdf",
+      "topics": "VMO historical syllabus and selected national problems",
+      "status": "Table of contents/title checked; complete page-by-page proof audit NOT completed",
+      "quality": "searchable; complete content audit pending",
+      "rights": "Third-party copyrighted volume. Bibliographic map only; no redistribution or verbatim problem copying.",
+      "access": "Uploaded privately; source PDF not publicly distributed"
+    },
+    {
+      "id": "vol-6--1--pdf",
+      "title": "Lecture Notes on Mathematical Olympiad Courses: Junior Section 1",
+      "author": "Xu Jiagu",
+      "pages": 183,
+      "filename": "Vol 6 (1).pdf",
+      "topics": "Triangle sides/angles; Pythagoras; congruence; midpoints; similarity; triangle areas",
+      "status": "Table of contents/title checked; complete page-by-page proof audit NOT completed",
+      "quality": "searchable",
+      "rights": "Third-party copyrighted volume. Bibliographic map only; no redistribution or verbatim problem copying.",
+      "access": "Uploaded privately; source PDF not publicly distributed"
+    },
+    {
+      "id": "vol-6--2--pdf",
+      "title": "Lecture Notes on Mathematical Olympiad Courses: Junior Section 2",
+      "author": "Xu Jiagu",
+      "pages": 190,
+      "filename": "Vol 6 (2).pdf",
+      "topics": "Congruences; quadratic roots; integer equations; inequalities",
+      "status": "Table of contents/title checked; complete page-by-page proof audit NOT completed",
+      "quality": "searchable",
+      "rights": "Third-party copyrighted volume. Bibliographic map only; no redistribution or verbatim problem copying.",
+      "access": "Uploaded privately; source PDF not publicly distributed"
+    },
+    {
+      "id": "vol-7-pdf",
+      "title": "A Second Step to Mathematical Olympiad Problems",
+      "author": "Derek Holton",
+      "pages": 312,
+      "filename": "Vol 7.pdf",
+      "topics": "Higher combinatorics, geometry of incircles/circumcircles, Euler line and 9-point circle",
+      "status": "Table of contents/title checked; complete page-by-page proof audit NOT completed",
+      "quality": "searchable",
+      "rights": "Third-party copyrighted volume. Bibliographic map only; no redistribution or verbatim problem copying.",
+      "access": "Uploaded privately; source PDF not publicly distributed"
+    },
+    {
+      "id": "vol-8--1--pdf",
+      "title": "Lecture Notes on Mathematical Olympiad Courses: Senior Section 1",
+      "author": "Xu Jiagu",
+      "pages": 130,
+      "filename": "Vol 8 (1).pdf",
+      "topics": "Senior Olympic methods and selected lecture notes",
+      "status": "Table of contents/title checked; complete page-by-page proof audit NOT completed",
+      "quality": "searchable",
+      "rights": "Third-party copyrighted volume. Bibliographic map only; no redistribution or verbatim problem copying.",
+      "access": "Uploaded privately; source PDF not publicly distributed"
+    },
+    {
+      "id": "vol-8--1----lecturer-4--pdf",
+      "title": "Lecture 4: Indicial and Logarithmic Functions",
+      "author": "Xu Jiagu",
+      "pages": 6,
+      "filename": "Vol 8 (1) - Lecturer 4 .pdf",
+      "topics": "Exponential and logarithmic functions (photocopy subset of Vol. 8)",
+      "status": "Table of contents/title checked; complete page-by-page proof audit NOT completed",
+      "quality": "image-only scan",
+      "rights": "Third-party copyrighted volume. Bibliographic map only; no redistribution or verbatim problem copying.",
+      "access": "Uploaded privately; source PDF not publicly distributed"
+    },
+    {
+      "id": "vol-8--2--pdf",
+      "title": "Lecture Notes on Mathematical Olympiad Courses: Senior Section 2",
+      "author": "Xu Jiagu",
+      "pages": 300,
+      "filename": "Vol 8 (2).pdf",
+      "topics": "Higher senior-level Olympiad mathematical methods",
+      "status": "Table of contents/title checked; complete page-by-page proof audit NOT completed",
+      "quality": "image-only scan",
+      "rights": "Third-party copyrighted volume. Bibliographic map only; no redistribution or verbatim problem copying.",
+      "access": "Uploaded privately; source PDF not publicly distributed"
+    },
+    {
+      "id": "vol-9-pdf",
+      "title": "Mathematical Olympiad in China 2009–2010",
+      "author": "Xiong Bin and Lee Peng Yee (editors)",
+      "pages": 205,
+      "filename": "Vol 9.pdf",
+      "topics": "Competition papers and worked solutions",
+      "status": "Table of contents/title checked; complete page-by-page proof audit NOT completed",
+      "quality": "searchable",
+      "rights": "Third-party copyrighted volume. Bibliographic map only; no redistribution or verbatim problem copying.",
+      "access": "Uploaded privately; source PDF not publicly distributed"
+    },
+    {
+      "id": "vol-10-pdf",
+      "title": "Solving Problems in Geometry: Insights and Strategies",
+      "author": "Kim Hoo Hang and Haibin Wang",
+      "pages": 370,
+      "filename": "Vol 10.pdf",
+      "topics": "Congruent/similar triangles; Ceva/Menelaus; circles and insight-led strategies",
+      "status": "Table of contents/title checked; complete page-by-page proof audit NOT completed",
+      "quality": "searchable",
+      "rights": "Third-party copyrighted volume. Bibliographic map only; no redistribution or verbatim problem copying.",
+      "access": "Uploaded privately; source PDF not publicly distributed"
+    },
+    {
+      "id": "vol-15-pdf",
+      "title": "Mathematical Olympiad in China 2011–2014",
+      "author": "Xiong Bin and Lee Peng Yee (editors)",
+      "pages": 368,
+      "filename": "Vol 15.pdf",
+      "topics": "National/selection contest problems and solutions",
+      "status": "Table of contents/title checked; complete page-by-page proof audit NOT completed",
+      "quality": "searchable",
+      "rights": "Third-party copyrighted volume. Bibliographic map only; no redistribution or verbatim problem copying.",
+      "access": "Uploaded privately; source PDF not publicly distributed"
+    },
+    {
+      "id": "vol-16-pdf",
+      "title": "Sequences and Mathematical Induction (2nd ed.)",
+      "author": "Zhigang Feng",
+      "pages": 219,
+      "filename": "Vol 16.pdf",
+      "topics": "Induction, sequences and recurrences",
+      "status": "Table of contents/title checked; complete page-by-page proof audit NOT completed",
+      "quality": "searchable",
+      "rights": "Third-party copyrighted volume. Bibliographic map only; no redistribution or verbatim problem copying.",
+      "access": "Uploaded privately; source PDF not publicly distributed"
+    },
+    {
+      "id": "saudi-booklet-2023-pdf",
+      "title": "Saudi Arabian Mathematical Competitions 2023",
+      "author": "Mawhiba",
+      "pages": 57,
+      "filename": "Saudi Booklet 2023.pdf",
+      "topics": "Preselection; EGMO/JBMO/IMO team selection papers and solutions",
+      "status": "Table of contents/title checked; complete page-by-page proof audit NOT completed",
+      "quality": "searchable",
+      "rights": "Third-party copyrighted volume. Bibliographic map only; no redistribution or verbatim problem copying.",
+      "access": "Uploaded privately; source PDF not publicly distributed"
+    },
+    {
+      "id": "saudi-arabia-imo-booklet-2024--final--pdf",
+      "title": "Saudi Arabian IMO Booklet 2024",
+      "author": "Mawhiba",
+      "pages": 61,
+      "filename": "Saudi Arabia IMO booklet 2024 [Final].pdf",
+      "topics": "Preselection; EGMO/JBMO/IMO team selection papers and solutions",
+      "status": "Table of contents/title checked; complete page-by-page proof audit NOT completed",
+      "quality": "searchable",
+      "rights": "Third-party copyrighted volume. Bibliographic map only; no redistribution or verbatim problem copying.",
+      "access": "Uploaded privately; source PDF not publicly distributed"
     },
     {
       "id": "SRC-ZNOTES",
@@ -722,5 +1576,7 @@ window.VTALENT_KNOWLEDGE_GRAPH={
       "status": "reference discovered; primary problem scan not independently verified",
       "rights": "external links only"
     }
-  ]
+  ],
+  "lastUpdated": "2026-11-30",
+  "method": "57 source-aware graded prerequisite concepts; 17 uploaded volumes audited at file/title/TOC metadata level, not all 3471 pages checked in detail. Labels are educational scaffolds, not empirical difficulty parameters."
 };
