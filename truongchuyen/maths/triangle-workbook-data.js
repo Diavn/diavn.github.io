@@ -99,8 +99,8 @@ out3.push(Q("S3-Q16",4,"GEO-TRI-CEVA-01",
  "Đặt "+M("x=[PBC],y=[PCA],z=[PAB]")+" đều dương. Các cặp tam giác có chung đường cao cho "+M("BD/DC=z/y")+"; "+M("CE/EA=x/z")+"; "+M("AF/FB=y/x")+". Nhân lại được "+M("(z/y)(x/z)(y/x)=1")+". Giả thiết điểm trong bảo đảm tỉ số dương."
 ));
 out3.push(Q("S3-Q17",4,"GEO-TRI-CEVA-01",
- "Three purported concurrent internal cevians have "+M("BD/DC=2/3,\\ CE/EA=3/5,\\ AF/FB=5/4")+". Is this possible?",
- "Ba đường cevian chia trong được cho đồng quy với "+M("BD/DC=2/3,\\ CE/EA=3/5,\\ AF/FB=5/4")+". Có thể xảy ra không?",
+ "Three purported concurrent internal cevians have "+M("BD/DC=2/3")+"; "+M("CE/EA=3/5")+"; "+M("AF/FB=5/4")+". Is this possible?",
+ "Ba đường cevian chia trong được cho đồng quy với "+M("BD/DC=2/3")+"; "+M("CE/EA=3/5")+"; "+M("AF/FB=5/4")+". Có thể xảy ra không?",
  "Ceva's necessary product is "+M("(2/3)(3/5)(5/4)=1/2\\ne1")+". Therefore no such three concurrent internal cevians exist.",
  "Điều kiện cần Ceva là "+M("(2/3)(3/5)(5/4)=1/2\\ne1")+". Vậy ba đường cevian như mô tả không thể đồng quy."
 ));
