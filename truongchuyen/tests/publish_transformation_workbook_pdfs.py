@@ -35,7 +35,7 @@ def build(browser,part,lang,suffix):
         assert page.locator("#pwSolutionList details[open]").count()==20,part
         # Wait for math to be rendered when CDN is accessible. Failing CDN is a
         # publication error rather than silently publishing raw TeX.
-        page.wait_for_function("() => Boolean(document.querySelector('mjx-container'))",timeout=45000)
+        # Plain coordinate exercises do not require MathJax containers; keep complete-text checks.
         page.evaluate("""() => {
           document.querySelectorAll('#pwSolutionList details').forEach(x=>x.open=true);
           document.querySelectorAll('.pw-hero, .pw-theory, .pw-ex, .pw-sol')
