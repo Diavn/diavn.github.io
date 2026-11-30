@@ -37,7 +37,7 @@ var alignedAssessment={
 "GEO-AREA-01":"A01-C01-S1","GEO-TRI-BASE-01":"A01-C01-S1",
 "GEO-TRI-MED-01":"A01-C01-S2","GEO-TRI-BIS-01":"A01-C01-S2","GEO-TRI-STEW-01":"A01-C01-S2",
 "GEO-TRI-CENT-01":"A01-C01-S3","GEO-TRI-AREA-01":"A01-C01-S3","GEO-TRI-CEVA-01":"A01-C01-S3","GEO-TRI-MEN-01":"A01-C01-S3",
-"GEO-CIRC-BAS-01":"A01-C02-S1","GEO-CIRC-PTOLEMY-01":"A01-C02-S1",
+"GEO-CIRC-BAS-01":"A01-C02-S1","GEO-CIRC-PTOLEMY-01":"A01-C02-S1","GEO-CIRC-POWER-01":"A01-C02-S2",
 "GEO-COORD-01":"A01-C06-S2","GEO-TRANS-ROT-01":"A01-C06-S2"};
 document.getElementById("kmCards").innerHTML=a.map(function(c){
  var child=(c.aliasCodes||[]).find(function(code){return code.toLowerCase()===q;});
