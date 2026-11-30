@@ -41,14 +41,14 @@ page,n=re.subn(r'<p\b[^>]*\bid="pdf-note"[^>]*>[\s\S]*?</p>',lambda m:f'<p id="p
 assert n==1
 page=page.replace('data-pdf-state="pending"','data-pdf-state="built"')
 split=json.loads((out/"supplement-manifest.json").read_text())
-assert set(split)=={f"{volume}-{kind}-supplement-{l}" for volume in ("V03","V04") for kind in ("theory","workbook") for l in ("vi","en")}
+assert set(split)=={f"{volume}-{kind}-supplement-{l}" for volume in ("V03","V04","V05") for kind in ("theory","workbook") for l in ("vi","en")}
 links=[]
 for key,v in split.items():
     src=out/v["file"]
     assert src.is_file() and src.stat().st_size>1024
     shutil.copy2(src,dest/(key+".pdf"))
     links.append(f'<a href="./physics-pdfs/{key}.pdf">{html.escape(key)} ({v["pages"]} p.)</a>')
-insert='<p id="v03-supplement-pdfs">V03–V04 · 8 PDF bổ sung / supplement PDFs · '+' · '.join(links)+'</p>'
+insert='<p id="v03-supplement-pdfs">V03–V05 · 12 PDF bổ sung / supplement PDFs · '+' · '.join(links)+'</p>'
 if 'id="v03-supplement-pdfs"' in page:
     page=re.sub(r'<p id="v03-supplement-pdfs">[\s\S]*?</p>',lambda m:insert,page,count=1)
 else:
