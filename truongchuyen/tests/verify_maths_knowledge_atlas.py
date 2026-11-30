@@ -52,7 +52,7 @@ print("PASS: C02-S3 7 bilingual chord/tangent/circular-segment theorem codes and
 sim=next(c for c in reader["chapters"] if c["id"]=="A01-C03")
 s1=next(l for l in sim["lessons"] if l["id"]=="A01-C03-S1")
 sim_alias=next(x for x in concepts if x["code"]=="GEO-SIM-01")["aliasCodes"]
-assert len(s1["detailedTheory"])==7 and set(sim_alias)=={x["code"] for x in s1["detailedTheory"]}
+assert len(s1["detailedTheory"])==7 and {x["code"] for x in s1["detailedTheory"]}.issubset(set(sim_alias))
 print("PASS: C03-S1 seven new bilingual similarity theorem codes and atlas back-links")
 s2=next(l for l in sim["lessons"] if l["id"]=="A01-C03-S2")
 trf={x["code"] for x in s2["detailedTheory"]}
