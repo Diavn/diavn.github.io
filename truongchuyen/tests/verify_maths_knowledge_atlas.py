@@ -1,0 +1,37 @@
+"""Source-aware structural checks. Curriculum metadata, not psychometric validation."""
+import json
+from pathlib import Path
+root=Path(__file__).resolve().parents[1]/"maths"
+def load(name):
+    text=(root/name).read_text(encoding="utf-8")
+    return json.loads(text.split("=",1)[1].strip().removesuffix(";"))
+atlas=load("knowledge-data.js")
+tests=load("assessment-data.js")["chapters"]
+concepts=atlas["concepts"]
+assert len(concepts)==57, len(concepts)
+ids=[x["code"] for x in concepts]
+assert len(set(ids))==len(ids)
+valid=set(ids)
+for c in concepts:
+    assert 1<=c["level"]<=4 and c["grades"],c["code"]
+    assert all(4<=g<=12 for g in c["grades"]),c["code"]
+    assert c["status"] in {"online","curriculum_map","outline","source_index"},c["code"]
+    assert all(p in valid and p!=c["code"] for p in c["prereqs"]),c["code"]
+    assert c["titleVi"] and c["titleEn"] and c["descriptionVi"] and c["descriptionEn"]
+    if c["status"]=="online":assert c.get("lessonRef"),c["code"]
+assert len([s for s in atlas["sources"] if s.get("filename")])==17
+assert sum(s["pages"] for s in atlas["sources"] if s.get("filename"))==3471
+count=0
+for chapter in tests.values():
+    for part in chapter["parts"]:
+        assert len(part["questions"])==20,part["id"]
+        for q in part["questions"]:
+            count+=1
+            assert q.get("theoryRef") and q["theoryRef"].startswith(part["id"][:7]),part["id"]
+            assert all(code in valid for code in q.get("conceptCodes",[])),part["id"]
+            assert len(q["options"])==len(q["optionsEn"])==4
+            assert len(set(q["options"]))==len(set(q["optionsEn"]))==4
+            assert q["answer"] in range(4)
+            assert q.get("explanationVi") and q.get("explanationEn")
+assert count==240,count
+print("PASS: 57 knowledge nodes, valid prerequisite references, 17 PDFs / 3471 source pages indexed, 240 theory-linked quizzes")
