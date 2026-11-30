@@ -23,6 +23,7 @@ PAGES = {
     "triangle-workbook-s2": "truongchuyen/maths/triangle-workbook.html?part=A01-C01-S2",
     "triangle-workbook-s3": "truongchuyen/maths/triangle-workbook.html?part=A01-C01-S3",
     "circle-workbook-s3": "truongchuyen/maths/circle-workbook.html?part=A01-C02-S3",
+    "circle-advanced": "truongchuyen/maths/circle-advanced-proofs.html?lang=vi",
     "triangle-assess-1": "truongchuyen/maths/assessments.html?part=A01-C01-S1",
     "triangle-assess-2": "truongchuyen/maths/assessments.html?part=A01-C01-S2",
     "triangle-assess-3": "truongchuyen/maths/assessments.html?part=A01-C01-S3",
@@ -163,6 +164,22 @@ def run_case(browser, label: str, target: str, device: str, viewport: tuple[int,
                   "every 2026 year entry requires an external source URL")
             page.screenshot(path=str(OUT / f"{label}-{device}.png"))
             check(horizontal_overflow(page)<=4, f"competitions/{device}: overflow")
+        elif label=="circle-advanced":
+            page.locator("#prItems article").first.wait_for(timeout=20000)
+            check(page.locator("#prItems article").count()==20,"advanced circle: 20 source-authored questions")
+            check(page.locator("#prSolutions details").count()==20,"advanced circle: 20 end solutions")
+            check(page.locator('a[href$=".tex"]').count()==0,"student website must not expose LaTeX source")
+            check("PA=9" in page.locator("#prItems").inner_text(),"corrected physically feasible secant datum")
+            page.locator("#prShow").click()
+            check(page.locator("#prSolutions details[open]").count()==20,"expand-all solutions")
+            page.locator("#prLevel").select_option("4")
+            check(0<page.locator("#prItems article").count()<20,"level 4 filter")
+            page.locator("#prLevel").select_option("all")
+            page.locator("#prEn").click()
+            check(page.locator("html").get_attribute("lang")=="en","EN toggle")
+            check(page.locator("#prItems article").count()==20,"EN preserved 20 exercises")
+            check(horizontal_overflow(page)<=4,"advanced circle overflows "+device)
+            page.screenshot(path=str(OUT / f"{label}-{device}.png"))
         elif label.startswith("triangle-workbook-") or label.startswith("circle-workbook-"):
             page.locator("#pwQuestionList article").first.wait_for(timeout=18000)
             check(page.locator("#pwQuestionList article").count()==20, "workbook must have 20 open-ended exercises")
