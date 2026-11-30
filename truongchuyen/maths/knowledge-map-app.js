@@ -43,7 +43,7 @@ var alignedAssessment={
 document.getElementById("kmCards").innerHTML=a.map(function(c){
  var child=(c.aliasCodes||[]).find(function(code){return code.toLowerCase()===q;});
  var theory=c.lessonRef?"./foundations-reader.html?id="+c.lessonRef.slice(0,7)+"#"+(child||c.lessonRef):"";
- var checkId=child&&child.startsWith("GEO-SIM-")?"A01-C03-S1":(child&&child.startsWith("GEO-CIRC-")?"A01-C02-S3":alignedAssessment[c.code]);
+ var checkId=child&&child.startsWith("GEO-TRF-")?"A01-C03-S2":child&&child.startsWith("GEO-SIM-")?"A01-C03-S1":(child&&child.startsWith("GEO-CIRC-")?"A01-C02-S3":alignedAssessment[c.code]);
  var test=checkId?"./assessments.html?part="+checkId+"&lang="+lang:"";
  var practice=alignedWorkbook[c.code]?"./triangle-workbook.html?part="+alignedWorkbook[c.code]+"&lang="+lang:"";
  var circlePractice=alignedCircleWorkbook[c.code]?"./circle-workbook.html?part="+alignedCircleWorkbook[c.code]+"&lang="+lang:"";
