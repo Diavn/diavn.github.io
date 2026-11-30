@@ -22,6 +22,7 @@ PAGES = {
     "triangle": "truongchuyen/maths/foundations-reader.html?id=A01-C01",
     "triangle-workbook-s2": "truongchuyen/maths/triangle-workbook.html?part=A01-C01-S2",
     "triangle-workbook-s3": "truongchuyen/maths/triangle-workbook.html?part=A01-C01-S3",
+    "circle-workbook-s3": "truongchuyen/maths/circle-workbook.html?part=A01-C02-S3",
     "triangle-assess-1": "truongchuyen/maths/assessments.html?part=A01-C01-S1",
     "triangle-assess-2": "truongchuyen/maths/assessments.html?part=A01-C01-S2",
     "triangle-assess-3": "truongchuyen/maths/assessments.html?part=A01-C01-S3",
@@ -30,6 +31,7 @@ PAGES = {
     "circle": "truongchuyen/maths/foundations-reader.html?id=A01-C02",
     "circle-assess-1": "truongchuyen/maths/assessments.html?part=A01-C02-S1",
     "circle-assess-2": "truongchuyen/maths/assessments.html?part=A01-C02-S2",
+    "circle-assess-3": "truongchuyen/maths/assessments.html?part=A01-C02-S3",
     "similarity": "truongchuyen/maths/foundations-reader.html?id=A01-C03",
     "analytic": "truongchuyen/maths/foundations-reader.html?id=A01-C04",
     "integrated": "truongchuyen/maths/foundations-reader.html?id=A01-C05",
@@ -161,7 +163,7 @@ def run_case(browser, label: str, target: str, device: str, viewport: tuple[int,
                   "every 2026 year entry requires an external source URL")
             page.screenshot(path=str(OUT / f"{label}-{device}.png"))
             check(horizontal_overflow(page)<=4, f"competitions/{device}: overflow")
-        elif label.startswith("triangle-workbook-"):
+        elif label.startswith("triangle-workbook-") or label.startswith("circle-workbook-"):
             page.locator("#pwQuestionList article").first.wait_for(timeout=18000)
             check(page.locator("#pwQuestionList article").count()==20, "workbook must have 20 open-ended exercises")
             check(page.locator("#pwSolutionList details").count()==20, "workbook must have 20 complete end-of-book solutions")
