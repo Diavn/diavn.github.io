@@ -1,4 +1,4 @@
-/* Original VI/EN source-aligned formative questions with independent proof task. */
+/* Original bilingual formative assessments with source-aware prerequisite links; no copied source PDFs. */
 window.VTALENT_MATH_ASSESSMENTS={
   "version": "AMC12 2026-11-29 · A01-C01 S1–S3 completed",
   "notes": "New C01-S1 formative set: 20 authored bilingual items (6 easy, 8 intermediate, 6 advanced) with explanations and written proof transfer task. Not IRT-calibrated; source G01–G24 independently checked in CI.",
@@ -29,6 +29,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "Ptolemy",
                 "Ceva",
                 "Radical axis"
+              ],
+              "theoryRef": "A01-C05-S1",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -48,6 +52,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "Differentiate",
                 "Ptolemy",
                 "Menelaus"
+              ],
+              "theoryRef": "A01-C05-S1",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -67,6 +75,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "Ceva",
                 "Ptolemy",
                 "Menelaus"
+              ],
+              "theoryRef": "A01-C05-S1",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -86,6 +98,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "Tangent–secant",
                 "Radical axis",
                 "Inversion"
+              ],
+              "theoryRef": "A01-C05-S1",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -105,6 +121,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "Half the intercepted arc sum",
                 "Ceva",
                 "Heron"
+              ],
+              "theoryRef": "A01-C05-S1",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -124,6 +144,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "Menelaus",
                 "Cauchy–Schwarz",
                 "Ptolemy"
+              ],
+              "theoryRef": "A01-C05-S1",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -143,6 +167,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "Ceva",
                 "Trigonometry",
                 "Radical axis"
+              ],
+              "theoryRef": "A01-C05-S1",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -162,6 +190,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "Stewart",
                 "Menelaus",
                 "BFS"
+              ],
+              "theoryRef": "A01-C05-S1",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -181,6 +213,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "Heron",
                 "Menelaus",
                 "Ptolemy"
+              ],
+              "theoryRef": "A01-C05-S1",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -200,6 +236,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "Arbitrary radical axis",
                 "Median",
                 "Circumcircle"
+              ],
+              "theoryRef": "A01-C05-S1",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -219,6 +259,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "Ptolemy",
                 "Power of a point",
                 "Ceva"
+              ],
+              "theoryRef": "A01-C05-S1",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -238,6 +282,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "r=AI cos A",
                 "r=AI/2",
                 "AI=R"
+              ],
+              "theoryRef": "A01-C05-S1",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -257,6 +305,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "PT=PA·PB",
                 "PT=AB",
                 "PT²=PA+PB"
+              ],
+              "theoryRef": "A01-C05-S1",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -276,6 +328,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "Ptolemy",
                 "Heron",
                 "Ceva"
+              ],
+              "theoryRef": "A01-C05-S1",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -295,6 +351,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "Area",
                 "Radius",
                 "Power of a point"
+              ],
+              "theoryRef": "A01-C05-S1",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -314,6 +374,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "Menelaus",
                 "Heron",
                 "Ptolemy"
+              ],
+              "theoryRef": "A01-C05-S1",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -333,6 +397,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "Ceva",
                 "Stewart",
                 "Heron"
+              ],
+              "theoryRef": "A01-C05-S1",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -352,6 +420,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "Arbitrary similarity",
                 "Differentiation",
                 "Integration"
+              ],
+              "theoryRef": "A01-C05-S1",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -371,6 +443,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "Menelaus",
                 "Ptolemy",
                 "BFS"
+              ],
+              "theoryRef": "A01-C05-S1",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -390,6 +466,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "Measure the diagram",
                 "Choose nearest answer",
                 "Ignore units"
+              ],
+              "theoryRef": "A01-C05-S1",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             }
           ],
@@ -435,6 +515,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "60",
                 "13",
                 "15"
+              ],
+              "theoryRef": "A01-C05-S2",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -454,6 +538,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "3",
                 "13/2",
                 "5"
+              ],
+              "theoryRef": "A01-C05-S2",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -473,6 +561,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "5/2",
                 "13",
                 "12"
+              ],
+              "theoryRef": "A01-C05-S2",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -492,6 +584,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "42",
                 "90",
                 "63"
+              ],
+              "theoryRef": "A01-C05-S2",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -511,6 +607,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "65/8",
                 "3",
                 "7"
+              ],
+              "theoryRef": "A01-C05-S2",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -530,6 +630,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "4",
                 "13",
                 "7"
+              ],
+              "theoryRef": "A01-C05-S2",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -549,6 +653,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "6",
                 "18",
                 "3π"
+              ],
+              "theoryRef": "A01-C05-S2",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -568,6 +676,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "8",
                 "32",
                 "4π"
+              ],
+              "theoryRef": "A01-C05-S2",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -587,6 +699,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "45",
                 "60",
                 "15"
+              ],
+              "theoryRef": "A01-C05-S2",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -606,6 +722,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "36",
                 "12",
                 "18"
+              ],
+              "theoryRef": "A01-C05-S2",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -625,6 +745,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "100°",
                 "120°",
                 "40°"
+              ],
+              "theoryRef": "A01-C05-S2",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -644,6 +768,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "100°",
                 "75°",
                 "25°"
+              ],
+              "theoryRef": "A01-C05-S2",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -663,6 +791,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "6",
                 "10",
                 "4"
+              ],
+              "theoryRef": "A01-C05-S2",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -682,6 +814,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "12",
                 "20",
                 "8"
+              ],
+              "theoryRef": "A01-C05-S2",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -701,6 +837,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "54",
                 "72",
                 "81"
+              ],
+              "theoryRef": "A01-C05-S2",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -720,6 +860,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "192",
                 "256",
                 "160"
+              ],
+              "theoryRef": "A01-C05-S2",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -739,6 +883,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "x=6",
                 "y=3",
                 "y=0"
+              ],
+              "theoryRef": "A01-C05-S2",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -758,6 +906,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "x=8",
                 "y=4",
                 "y=0"
+              ],
+              "theoryRef": "A01-C05-S2",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -777,6 +929,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "0",
                 "1",
                 "Infinitely many"
+              ],
+              "theoryRef": "A01-C05-S2",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -796,6 +952,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "2",
                 "√65",
                 "8"
+              ],
+              "theoryRef": "A01-C05-S2",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             }
           ],
@@ -841,6 +1001,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "(x,y) perpendicular to (a,b)",
                 "x=y in every case",
                 "(x,y) at centre"
+              ],
+              "theoryRef": "A01-C05-S3",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -860,6 +1024,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "Yes, volume suffices",
                 "Yes, if base square",
                 "Yes, if pyramid regular"
+              ],
+              "theoryRef": "A01-C05-S3",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -879,6 +1047,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "Equal-power locus",
                 "Quadratic terms cancel",
                 "It is a line for nonconcentric circles"
+              ],
+              "theoryRef": "A01-C05-S3",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -898,6 +1070,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "(9,0)",
                 "(18,9)",
                 "(10,4)"
+              ],
+              "theoryRef": "A01-C05-S3",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -917,6 +1093,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "Only segment AB",
                 "Half the chord through P",
                 "Radius"
+              ],
+              "theoryRef": "A01-C05-S3",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -936,6 +1116,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "0",
                 "2",
                 "Infinitely many"
+              ],
+              "theoryRef": "A01-C05-S3",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -955,6 +1139,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "1",
                 "2",
                 "Infinitely many"
+              ],
+              "theoryRef": "A01-C05-S3",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -974,6 +1162,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "x=2y",
                 "x=0",
                 "y=0"
+              ],
+              "theoryRef": "A01-C05-S3",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -993,6 +1185,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "They are always similar",
                 "G is the incenter",
                 "They are equilateral"
+              ],
+              "theoryRef": "A01-C05-S3",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -1012,6 +1208,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "Half positive difference of arcs",
                 "Identify near/far arcs",
                 "Check angle is acute"
+              ],
+              "theoryRef": "A01-C05-S3",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -1031,6 +1231,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "Beautiful diagram",
                 "Only name the inequality",
                 "Try a few numbers"
+              ],
+              "theoryRef": "A01-C05-S3",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -1050,6 +1254,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "Squares of base-side lengths",
                 "Volume",
                 "Lateral surface area"
+              ],
+              "theoryRef": "A01-C05-S3",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -1069,6 +1277,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "522",
                 "348",
                 "300"
+              ],
+              "theoryRef": "A01-C05-S3",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -1088,6 +1300,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "r",
                 "2r",
                 "r/2"
+              ],
+              "theoryRef": "A01-C05-S3",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -1107,6 +1323,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "Differentiation",
                 "Euler circle",
                 "Radical axis"
+              ],
+              "theoryRef": "A01-C05-S3",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -1126,6 +1346,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "Measure the screenshot",
                 "Choose nearest answer",
                 "Judge segment length from drawing"
+              ],
+              "theoryRef": "A01-C05-S3",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -1145,6 +1369,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "Only change model colour",
                 "Ignore joints",
                 "Only increase height"
+              ],
+              "theoryRef": "A01-C05-S3",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -1164,6 +1392,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "Parabola",
                 "Ellipse",
                 "Circle"
+              ],
+              "theoryRef": "A01-C05-S3",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -1183,6 +1415,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "Median",
                 "Common diameter",
                 "Common tangent"
+              ],
+              "theoryRef": "A01-C05-S3",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             },
             {
@@ -1202,6 +1438,10 @@ window.VTALENT_MATH_ASSESSMENTS={
                 "Only averages",
                 "Regression equation",
                 "Only count permutations"
+              ],
+              "theoryRef": "A01-C05-S3",
+              "conceptCodes": [
+                "GEO-TRI-STRAT-01"
               ]
             }
           ],
@@ -1253,7 +1493,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Hai tam giác đối xứng, H là trung điểm AB; AH=30 m.",
-              "explanationEn": "Equal angles make the target projection the midpoint; AH=30 m."
+              "explanationEn": "Equal angles make the target projection the midpoint; AH=30 m.",
+              "theoryRef": "A01-C06-S1",
+              "conceptCodes": [
+                "GEO-COORD-01"
+              ]
             },
             {
               "vi": "Hai góc nhìn 45° và AB=90 m. TH bằng bao nhiêu?",
@@ -1272,7 +1516,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "AH=45 m; TH=AH tan45°=45 m.",
-              "explanationEn": "AH=45 m and tan45°=1, so TH=45 m."
+              "explanationEn": "AH=45 m and tan45°=1, so TH=45 m.",
+              "theoryRef": "A01-C06-S1",
+              "conceptCodes": [
+                "GEO-COORD-01"
+              ]
             },
             {
               "vi": "AB=80 m, α=30°, β=60°. Tìm AH.",
@@ -1291,7 +1539,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "AH=80tan60°/(tan30°+tan60°)=80·3/4=60.",
-              "explanationEn": "AH=80 tan60°/(tan30°+tan60°)=60."
+              "explanationEn": "AH=80 tan60°/(tan30°+tan60°)=60.",
+              "theoryRef": "A01-C06-S1",
+              "conceptCodes": [
+                "GEO-COORD-01"
+              ]
             },
             {
               "vi": "AB=80 m, α=30°, β=60°. Tìm TH.",
@@ -1310,7 +1562,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "TH=AHtan30°=60/√3=20√3 m.",
-              "explanationEn": "TH=AH tan30°=60/√3=20√3 m."
+              "explanationEn": "TH=AH tan30°=60/√3=20√3 m.",
+              "theoryRef": "A01-C06-S1",
+              "conceptCodes": [
+                "GEO-COORD-01"
+              ]
             },
             {
               "vi": "AB=80 m, α=60°, β=30°. Tìm AH.",
@@ -1329,7 +1585,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "AH=80tan30°/(tan60°+tan30°)=20 m.",
-              "explanationEn": "AH=80 tan30°/(tan60°+tan30°)=20 m."
+              "explanationEn": "AH=80 tan30°/(tan60°+tan30°)=20 m.",
+              "theoryRef": "A01-C06-S1",
+              "conceptCodes": [
+                "GEO-COORD-01"
+              ]
             },
             {
               "vi": "AB=80 m, α=60°, β=30°. Tìm TH.",
@@ -1348,7 +1608,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "TH=AHtan60°=20√3 m.",
-              "explanationEn": "TH=20tan60°=20√3 m."
+              "explanationEn": "TH=20tan60°=20√3 m.",
+              "theoryRef": "A01-C06-S1",
+              "conceptCodes": [
+                "GEO-COORD-01"
+              ]
             },
             {
               "vi": "AB=100 m, α=45°, β=60°. Biểu thức đúng cho AH?",
@@ -1367,7 +1631,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Giải x=√3(100−x), suy ra x=50(3−√3).",
-              "explanationEn": "Solve x=√3(100−x), obtaining x=50(3−√3)."
+              "explanationEn": "Solve x=√3(100−x), obtaining x=50(3−√3).",
+              "theoryRef": "A01-C06-S1",
+              "conceptCodes": [
+                "GEO-COORD-01"
+              ]
             },
             {
               "vi": "AB=80 m, α=45°, β=60°. Biểu thức đúng cho TH?",
@@ -1386,7 +1654,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Theo tỉ lệ từ AB=100: TH=80/100·50(3−√3)=40(3−√3).",
-              "explanationEn": "Scaling baseline by 0.8 gives TH=40(3−√3)."
+              "explanationEn": "Scaling baseline by 0.8 gives TH=40(3−√3).",
+              "theoryRef": "A01-C06-S1",
+              "conceptCodes": [
+                "GEO-COORD-01"
+              ]
             },
             {
               "vi": "AB=100 m, α=β=45°. Tọa độ T khi A=(0,0), B=(100,0)?",
@@ -1405,7 +1677,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "H tại x=50 và h=50 theo tan45°=1.",
-              "explanationEn": "The foot is at x=50 and the height is 50."
+              "explanationEn": "The foot is at x=50 and the height is 50.",
+              "theoryRef": "A01-C06-S1",
+              "conceptCodes": [
+                "GEO-COORD-01"
+              ]
             },
             {
               "vi": "AB=60 m, α=β=45°. Nếu AB tăng gấp đôi và góc không đổi, TH biến đổi thế nào?",
@@ -1424,7 +1700,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "TH=kL; k không đổi khi hai góc cố định.",
-              "explanationEn": "TH=kL with fixed angle-dependent k."
+              "explanationEn": "TH=kL with fixed angle-dependent k.",
+              "theoryRef": "A01-C06-S1",
+              "conceptCodes": [
+                "GEO-COORD-01"
+              ]
             },
             {
               "vi": "Trong mô hình A=(0,0), B=(L,0), T=(x,h), điều kiện chân H nằm giữa A,B là?",
@@ -1443,7 +1723,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "H=(x,0); nằm trong đoạn AB khi 0<x<L.",
-              "explanationEn": "H=(x,0) lies in the segment interior precisely when 0<x<L."
+              "explanationEn": "H=(x,0) lies in the segment interior precisely when 0<x<L.",
+              "theoryRef": "A01-C06-S1",
+              "conceptCodes": [
+                "GEO-COORD-01"
+              ]
             },
             {
               "vi": "Ở B, góc β là góc nhìn trong so với hướng nào?",
@@ -1462,7 +1746,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Góc trong tại B tạo bởi BA và BT.",
-              "explanationEn": "The interior angle at B is between BA and BT."
+              "explanationEn": "The interior angle at B is between BA and BT.",
+              "theoryRef": "A01-C06-S1",
+              "conceptCodes": [
+                "GEO-COORD-01"
+              ]
             },
             {
               "vi": "Công thức nào cho h khi H nằm trong AB?",
@@ -1481,7 +1769,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Từ h=x tanα=(L−x)tanβ, khử x.",
-              "explanationEn": "Eliminate x from h=x tanα=(L−x)tanβ."
+              "explanationEn": "Eliminate x from h=x tanα=(L−x)tanβ.",
+              "theoryRef": "A01-C06-S1",
+              "conceptCodes": [
+                "GEO-COORD-01"
+              ]
             },
             {
               "vi": "Tại sao đo hai góc và một đường chuẩn cho phép xác định T?",
@@ -1500,7 +1792,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Hai tia nhìn xác định giao điểm T trong mô hình phẳng.",
-              "explanationEn": "Two rays from known stations intersect at the target."
+              "explanationEn": "Two rays from known stations intersect at the target.",
+              "theoryRef": "A01-C06-S1",
+              "conceptCodes": [
+                "GEO-COORD-01"
+              ]
             },
             {
               "vi": "Nếu đường chuẩn có sai số +1% và các góc giữ nguyên, sai số tương đối của TH là?",
@@ -1519,7 +1815,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "TH tỉ lệ với L khi góc cố định.",
-              "explanationEn": "TH is proportional to L when angles are fixed."
+              "explanationEn": "TH is proportional to L when angles are fixed.",
+              "theoryRef": "A01-C06-S1",
+              "conceptCodes": [
+                "GEO-COORD-01"
+              ]
             },
             {
               "vi": "Với α=β=45°, AB=80 m thì TH=40 m. Nếu AB đo lại thành 82 m, TH dự đoán?",
@@ -1538,7 +1838,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "H là trung điểm và TH=AB/2=41 m.",
-              "explanationEn": "H is the midpoint and TH=AB/2=41 m."
+              "explanationEn": "H is the midpoint and TH=AB/2=41 m.",
+              "theoryRef": "A01-C06-S1",
+              "conceptCodes": [
+                "GEO-COORD-01"
+              ]
             },
             {
               "vi": "Nếu chân H thực nằm ngoài đoạn AB, điều nào cần làm?",
@@ -1557,7 +1861,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Phải xét góc nhìn ngoài và dấu của x hoặc L−x.",
-              "explanationEn": "Use the correct exterior bearing configuration and sign conventions."
+              "explanationEn": "Use the correct exterior bearing configuration and sign conventions.",
+              "theoryRef": "A01-C06-S1",
+              "conceptCodes": [
+                "GEO-COORD-01"
+              ]
             },
             {
               "vi": "Vì sao kết quả trắc địa tính theo mét?",
@@ -1576,7 +1884,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Góc tự mang đơn vị mét",
-              "explanationEn": "Tọa độ bắt buộc là centimet"
+              "explanationEn": "Tọa độ bắt buộc là centimet",
+              "theoryRef": "A01-C06-S1",
+              "conceptCodes": [
+                "GEO-COORD-01"
+              ]
             },
             {
               "vi": "Công thức đường chuẩn phẳng chưa mô tả tác động nào?",
@@ -1595,7 +1907,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Địa hình cong có thể làm mô hình phẳng thiếu chính xác.",
-              "explanationEn": "Curved terrain may violate the planar assumption."
+              "explanationEn": "Curved terrain may violate the planar assumption.",
+              "theoryRef": "A01-C06-S1",
+              "conceptCodes": [
+                "GEO-COORD-01"
+              ]
             },
             {
               "vi": "Từ α,β cố định và L>0, tính chất nào đúng cho x?",
@@ -1614,7 +1930,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Hai giá trị tan dương nên x/L=tanβ/(tanα+tanβ) nằm giữa 0 và 1.",
-              "explanationEn": "Positive tangents imply 0<x/L<1."
+              "explanationEn": "Positive tangents imply 0<x/L<1.",
+              "theoryRef": "A01-C06-S1",
+              "conceptCodes": [
+                "GEO-COORD-01"
+              ]
             }
           ],
           "writtenTaskVi": "Tự chứng minh công thức h=Ltanαtanβ/(tanα+tanβ) bằng hai tam giác vuông. Giải thích vì sao H nằm giữa A và B khi cả α và β đều nhọn.",
@@ -1659,7 +1979,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "P−C=(3,2), quay bằng (u,v)→(−v,u), sau đó cộng C; P′=(0,4).",
-              "explanationEn": "Subtract pivot C to get (3,2), use (u,v)→(−v,u), then add C to obtain P′=(0,4)."
+              "explanationEn": "Subtract pivot C to get (3,2), use (u,v)→(−v,u), then add C to obtain P′=(0,4).",
+              "theoryRef": "A01-C06-S2",
+              "conceptCodes": [
+                "GEO-TRANS-ROT-01"
+              ]
             },
             {
               "vi": "Điểm P=(7,4) quay 90° ngược chiều kim đồng hồ quanh C=(3,2). Tìm P′.",
@@ -1678,7 +2002,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "P−C=(4,2), quay bằng (u,v)→(−v,u), sau đó cộng C; P′=(1,6).",
-              "explanationEn": "Subtract pivot C to get (4,2), use (u,v)→(−v,u), then add C to obtain P′=(1,6)."
+              "explanationEn": "Subtract pivot C to get (4,2), use (u,v)→(−v,u), then add C to obtain P′=(1,6).",
+              "theoryRef": "A01-C06-S2",
+              "conceptCodes": [
+                "GEO-TRANS-ROT-01"
+              ]
             },
             {
               "vi": "Điểm P=(6,2) quay 180° ngược chiều kim đồng hồ quanh C=(2,2). Tìm P′.",
@@ -1697,7 +2025,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "P−C=(4,0), quay bằng (u,v)→(−u,−v), sau đó cộng C; P′=(-2,2).",
-              "explanationEn": "Subtract pivot C to get (4,0), use (u,v)→(−u,−v), then add C to obtain P′=(-2,2)."
+              "explanationEn": "Subtract pivot C to get (4,0), use (u,v)→(−u,−v), then add C to obtain P′=(-2,2).",
+              "theoryRef": "A01-C06-S2",
+              "conceptCodes": [
+                "GEO-TRANS-ROT-01"
+              ]
             },
             {
               "vi": "Điểm P=(6,1) quay 90° theo chiều kim đồng hồ quanh C=(2,1). Tìm P′.",
@@ -1716,7 +2048,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "P−C=(4,0), quay bằng (u,v)→(v,−u), sau đó cộng C; P′=(2,-3).",
-              "explanationEn": "Subtract pivot C to get (4,0), use (u,v)→(v,−u), then add C to obtain P′=(2,-3)."
+              "explanationEn": "Subtract pivot C to get (4,0), use (u,v)→(v,−u), then add C to obtain P′=(2,-3).",
+              "theoryRef": "A01-C06-S2",
+              "conceptCodes": [
+                "GEO-TRANS-ROT-01"
+              ]
             },
             {
               "vi": "Điểm P=(3,5) quay 90° ngược chiều kim đồng hồ quanh C=(1,1). Tìm P′.",
@@ -1735,7 +2071,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "P−C=(2,4), quay bằng (u,v)→(−v,u), sau đó cộng C; P′=(-3,3).",
-              "explanationEn": "Subtract pivot C to get (2,4), use (u,v)→(−v,u), then add C to obtain P′=(-3,3)."
+              "explanationEn": "Subtract pivot C to get (2,4), use (u,v)→(−v,u), then add C to obtain P′=(-3,3).",
+              "theoryRef": "A01-C06-S2",
+              "conceptCodes": [
+                "GEO-TRANS-ROT-01"
+              ]
             },
             {
               "vi": "Điểm P=(8,5) quay 180° ngược chiều kim đồng hồ quanh C=(4,2). Tìm P′.",
@@ -1754,7 +2094,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "P−C=(4,3), quay bằng (u,v)→(−u,−v), sau đó cộng C; P′=(0,-1).",
-              "explanationEn": "Subtract pivot C to get (4,3), use (u,v)→(−u,−v), then add C to obtain P′=(0,-1)."
+              "explanationEn": "Subtract pivot C to get (4,3), use (u,v)→(−u,−v), then add C to obtain P′=(0,-1).",
+              "theoryRef": "A01-C06-S2",
+              "conceptCodes": [
+                "GEO-TRANS-ROT-01"
+              ]
             },
             {
               "vi": "Điểm P=(4,7) quay 90° theo chiều kim đồng hồ quanh C=(1,3). Tìm P′.",
@@ -1773,7 +2117,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "P−C=(3,4), quay bằng (u,v)→(v,−u), sau đó cộng C; P′=(5,0).",
-              "explanationEn": "Subtract pivot C to get (3,4), use (u,v)→(v,−u), then add C to obtain P′=(5,0)."
+              "explanationEn": "Subtract pivot C to get (3,4), use (u,v)→(v,−u), then add C to obtain P′=(5,0).",
+              "theoryRef": "A01-C06-S2",
+              "conceptCodes": [
+                "GEO-TRANS-ROT-01"
+              ]
             },
             {
               "vi": "Điểm P=(3,4) quay 90° ngược chiều kim đồng hồ quanh C=(0,0). Tìm P′.",
@@ -1792,7 +2140,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "P−C=(3,4), quay bằng (u,v)→(−v,u), sau đó cộng C; P′=(-4,3).",
-              "explanationEn": "Subtract pivot C to get (3,4), use (u,v)→(−v,u), then add C to obtain P′=(-4,3)."
+              "explanationEn": "Subtract pivot C to get (3,4), use (u,v)→(−v,u), then add C to obtain P′=(-4,3).",
+              "theoryRef": "A01-C06-S2",
+              "conceptCodes": [
+                "GEO-TRANS-ROT-01"
+              ]
             },
             {
               "vi": "Điểm P=(7,2) quay 90° ngược chiều kim đồng hồ quanh C=(3,2). Tìm P′.",
@@ -1811,7 +2163,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "P−C=(4,0), quay bằng (u,v)→(−v,u), sau đó cộng C; P′=(3,6).",
-              "explanationEn": "Subtract pivot C to get (4,0), use (u,v)→(−v,u), then add C to obtain P′=(3,6)."
+              "explanationEn": "Subtract pivot C to get (4,0), use (u,v)→(−v,u), then add C to obtain P′=(3,6).",
+              "theoryRef": "A01-C06-S2",
+              "conceptCodes": [
+                "GEO-TRANS-ROT-01"
+              ]
             },
             {
               "vi": "Điểm P=(4,9) quay 180° ngược chiều kim đồng hồ quanh C=(4,5). Tìm P′.",
@@ -1830,7 +2186,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "P−C=(0,4), quay bằng (u,v)→(−u,−v), sau đó cộng C; P′=(4,1).",
-              "explanationEn": "Subtract pivot C to get (0,4), use (u,v)→(−u,−v), then add C to obtain P′=(4,1)."
+              "explanationEn": "Subtract pivot C to get (0,4), use (u,v)→(−u,−v), then add C to obtain P′=(4,1).",
+              "theoryRef": "A01-C06-S2",
+              "conceptCodes": [
+                "GEO-TRANS-ROT-01"
+              ]
             },
             {
               "vi": "Phép quay vật rắn giữ nguyên đại lượng nào?",
@@ -1849,7 +2209,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Tọa độ x của mọi điểm",
-              "explanationEn": "Diện tích luôn bằng 0"
+              "explanationEn": "Diện tích luôn bằng 0",
+              "theoryRef": "A01-C06-S2",
+              "conceptCodes": [
+                "GEO-TRANS-ROT-01"
+              ]
             },
             {
               "vi": "Vì sao phải lấy P−C trước khi dùng Rθ?",
@@ -1868,7 +2232,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Để loại bỏ đơn vị đo",
-              "explanationEn": "Để giảm độ dài của mọi vectơ"
+              "explanationEn": "Để giảm độ dài của mọi vectơ",
+              "theoryRef": "A01-C06-S2",
+              "conceptCodes": [
+                "GEO-TRANS-ROT-01"
+              ]
             },
             {
               "vi": "Nếu θ=0°, phép quay quanh C cho kết quả nào?",
@@ -1887,7 +2255,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Ma trận R0 là ma trận đơn vị.",
-              "explanationEn": "R0 is the identity matrix."
+              "explanationEn": "R0 is the identity matrix.",
+              "theoryRef": "A01-C06-S2",
+              "conceptCodes": [
+                "GEO-TRANS-ROT-01"
+              ]
             },
             {
               "vi": "Hai phép quay 90° cùng chiều quanh một tâm tương đương phép quay nào?",
@@ -1906,7 +2278,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Tổng góc quay 90°+90°=180°.",
-              "explanationEn": "Angles add: 90°+90°=180°."
+              "explanationEn": "Angles add: 90°+90°=180°.",
+              "theoryRef": "A01-C06-S2",
+              "conceptCodes": [
+                "GEO-TRANS-ROT-01"
+              ]
             },
             {
               "vi": "Một phép quay 360° quanh C có tác dụng gì?",
@@ -1925,7 +2301,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Đối xứng P qua trục Ox",
-              "explanationEn": "Phóng đại độ dài gấp 2"
+              "explanationEn": "Phóng đại độ dài gấp 2",
+              "theoryRef": "A01-C06-S2",
+              "conceptCodes": [
+                "GEO-TRANS-ROT-01"
+              ]
             },
             {
               "vi": "Từ vectơ P−C=(3,4) cm, khoảng cách tới tâm là?",
@@ -1944,7 +2324,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "√(3²+4²)=5 cm.",
-              "explanationEn": "Norm √(3²+4²)=5 cm."
+              "explanationEn": "Norm √(3²+4²)=5 cm.",
+              "theoryRef": "A01-C06-S2",
+              "conceptCodes": [
+                "GEO-TRANS-ROT-01"
+              ]
             },
             {
               "vi": "Nếu sau quay, khoảng cách tới tâm thay đổi từ 5 cm lên 6 cm, kết luận nào hợp lý?",
@@ -1963,7 +2347,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Tâm không còn cần thiết",
-              "explanationEn": "Mọi phép quay đều phóng đại"
+              "explanationEn": "Mọi phép quay đều phóng đại",
+              "theoryRef": "A01-C06-S2",
+              "conceptCodes": [
+                "GEO-TRANS-ROT-01"
+              ]
             },
             {
               "vi": "Phép quay 90° ngược chiều kim đồng hồ quanh gốc biến (u,v) thành?",
@@ -1982,7 +2370,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Ma trận quay 90° là [[0,−1],[1,0]].",
-              "explanationEn": "The quarter-turn matrix is [[0,−1],[1,0]]."
+              "explanationEn": "The quarter-turn matrix is [[0,−1],[1,0]].",
+              "theoryRef": "A01-C06-S2",
+              "conceptCodes": [
+                "GEO-TRANS-ROT-01"
+              ]
             },
             {
               "vi": "Phép quay vật rắn phẳng có bảo toàn diện tích không?",
@@ -2001,7 +2393,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Chỉ khi P ở gốc",
-              "explanationEn": "Chỉ khi góc 180°"
+              "explanationEn": "Chỉ khi góc 180°",
+              "theoryRef": "A01-C06-S2",
+              "conceptCodes": [
+                "GEO-TRANS-ROT-01"
+              ]
             },
             {
               "vi": "Tại sao mô hình quay 2D không đủ cho cánh tay robot có khớp ba chiều?",
@@ -2020,7 +2416,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Vì không có vectơ trong 3D",
-              "explanationEn": "Vì phép quay không thể mô tả bằng ma trận"
+              "explanationEn": "Vì phép quay không thể mô tả bằng ma trận",
+              "theoryRef": "A01-C06-S2",
+              "conceptCodes": [
+                "GEO-TRANS-ROT-01"
+              ]
             }
           ],
           "writtenTaskVi": "Chứng minh một phép quay 90° quanh C bảo toàn khoảng cách từ P tới C với P bất kỳ. Thử kiểm chứng bằng ví dụ tọa độ rồi nêu một hạn chế cơ khí của mô hình.",
@@ -2065,7 +2465,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "W=2·2tan(90/2°)=4 m.",
-              "explanationEn": "W=2×2×tan(90/2°)=4 m."
+              "explanationEn": "W=2×2×tan(90/2°)=4 m.",
+              "theoryRef": "A01-C06-S3",
+              "conceptCodes": [
+                "GEO-TRI-BASE-01"
+              ]
             },
             {
               "vi": "Camera có góc nhìn ngang 90° và cách tường vuông góc 3 m. Tìm chiều rộng nhìn thấy.",
@@ -2084,7 +2488,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "W=2·3tan(90/2°)=6 m.",
-              "explanationEn": "W=2×3×tan(90/2°)=6 m."
+              "explanationEn": "W=2×3×tan(90/2°)=6 m.",
+              "theoryRef": "A01-C06-S3",
+              "conceptCodes": [
+                "GEO-TRI-BASE-01"
+              ]
             },
             {
               "vi": "Camera có góc nhìn ngang 90° và cách tường vuông góc 4 m. Tìm chiều rộng nhìn thấy.",
@@ -2103,7 +2511,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "W=2·4tan(90/2°)=8 m.",
-              "explanationEn": "W=2×4×tan(90/2°)=8 m."
+              "explanationEn": "W=2×4×tan(90/2°)=8 m.",
+              "theoryRef": "A01-C06-S3",
+              "conceptCodes": [
+                "GEO-TRI-BASE-01"
+              ]
             },
             {
               "vi": "Camera có góc nhìn ngang 60° và cách tường vuông góc 3 m. Tìm chiều rộng nhìn thấy.",
@@ -2122,7 +2534,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "W=2·3tan(60/2°)=2√3 m.",
-              "explanationEn": "W=2×3×tan(60/2°)=2√3 m."
+              "explanationEn": "W=2×3×tan(60/2°)=2√3 m.",
+              "theoryRef": "A01-C06-S3",
+              "conceptCodes": [
+                "GEO-TRI-BASE-01"
+              ]
             },
             {
               "vi": "Camera có góc nhìn ngang 60° và cách tường vuông góc 6 m. Tìm chiều rộng nhìn thấy.",
@@ -2141,7 +2557,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "W=2·6tan(60/2°)=4√3 m.",
-              "explanationEn": "W=2×6×tan(60/2°)=4√3 m."
+              "explanationEn": "W=2×6×tan(60/2°)=4√3 m.",
+              "theoryRef": "A01-C06-S3",
+              "conceptCodes": [
+                "GEO-TRI-BASE-01"
+              ]
             },
             {
               "vi": "Camera có góc nhìn ngang 60° và cách tường vuông góc 9 m. Tìm chiều rộng nhìn thấy.",
@@ -2160,7 +2580,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "W=2·9tan(60/2°)=6√3 m.",
-              "explanationEn": "W=2×9×tan(60/2°)=6√3 m."
+              "explanationEn": "W=2×9×tan(60/2°)=6√3 m.",
+              "theoryRef": "A01-C06-S3",
+              "conceptCodes": [
+                "GEO-TRI-BASE-01"
+              ]
             },
             {
               "vi": "Camera có góc nhìn ngang 60° và cách tường vuông góc 5 m. Tìm chiều rộng nhìn thấy.",
@@ -2179,7 +2603,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "W=2·5tan(60/2°)=10/√3 m.",
-              "explanationEn": "W=2×5×tan(60/2°)=10/√3 m."
+              "explanationEn": "W=2×5×tan(60/2°)=10/√3 m.",
+              "theoryRef": "A01-C06-S3",
+              "conceptCodes": [
+                "GEO-TRI-BASE-01"
+              ]
             },
             {
               "vi": "Camera có góc nhìn ngang 60° và cách tường vuông góc 10 m. Tìm chiều rộng nhìn thấy.",
@@ -2198,7 +2626,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "W=2·10tan(60/2°)=20/√3 m.",
-              "explanationEn": "W=2×10×tan(60/2°)=20/√3 m."
+              "explanationEn": "W=2×10×tan(60/2°)=20/√3 m.",
+              "theoryRef": "A01-C06-S3",
+              "conceptCodes": [
+                "GEO-TRI-BASE-01"
+              ]
             },
             {
               "vi": "Camera φ=90°, W=14 m. Tìm d.",
@@ -2217,7 +2649,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "d=W/2=7 m.",
-              "explanationEn": "d=W/2=7 m."
+              "explanationEn": "d=W/2=7 m.",
+              "theoryRef": "A01-C06-S3",
+              "conceptCodes": [
+                "GEO-TRI-BASE-01"
+              ]
             },
             {
               "vi": "Camera φ=60°, W=4√3 m. Tìm d.",
@@ -2236,7 +2672,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "d=W√3/2=6 m.",
-              "explanationEn": "d=W√3/2=6 m."
+              "explanationEn": "d=W√3/2=6 m.",
+              "theoryRef": "A01-C06-S3",
+              "conceptCodes": [
+                "GEO-TRI-BASE-01"
+              ]
             },
             {
               "vi": "Camera φ=90°, d=5 m, W=10 m. Khi d tăng thành 15 m, W mới?",
@@ -2255,7 +2695,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "W∝d nên tăng gấp ba lên 30 m.",
-              "explanationEn": "With φ fixed, W∝d and triples to 30 m."
+              "explanationEn": "With φ fixed, W∝d and triples to 30 m.",
+              "theoryRef": "A01-C06-S3",
+              "conceptCodes": [
+                "GEO-TRI-BASE-01"
+              ]
             },
             {
               "vi": "Với cùng góc nhìn φ, tăng khoảng cách từ d lên 2d ảnh hưởng W thế nào?",
@@ -2274,7 +2718,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "W=2d tan(φ/2), nên tỉ lệ thuận d.",
-              "explanationEn": "W=2d tan(φ/2), hence linear scaling."
+              "explanationEn": "W=2d tan(φ/2), hence linear scaling.",
+              "theoryRef": "A01-C06-S3",
+              "conceptCodes": [
+                "GEO-TRI-BASE-01"
+              ]
             },
             {
               "vi": "Tại d=5 m, W=10 m, góc nhìn ngang φ?",
@@ -2293,7 +2741,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "tan(φ/2)=W/(2d)=1, nên φ=90°.",
-              "explanationEn": "tan(φ/2)=1, so φ=90°."
+              "explanationEn": "tan(φ/2)=1, so φ=90°.",
+              "theoryRef": "A01-C06-S3",
+              "conceptCodes": [
+                "GEO-TRI-BASE-01"
+              ]
             },
             {
               "vi": "Tại d=5 m, W=10/√3 m, góc nhìn ngang φ?",
@@ -2312,7 +2764,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "tan(φ/2)=1/√3, nên φ=60°.",
-              "explanationEn": "tan(φ/2)=1/√3, so φ=60°."
+              "explanationEn": "tan(φ/2)=1/√3, so φ=60°.",
+              "theoryRef": "A01-C06-S3",
+              "conceptCodes": [
+                "GEO-TRI-BASE-01"
+              ]
             },
             {
               "vi": "Camera φ=60° và d=6 m. Nửa bề rộng w là?",
@@ -2331,7 +2787,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "w=d tan30°=2√3 m.",
-              "explanationEn": "w=d tan30°=2√3 m."
+              "explanationEn": "w=d tan30°=2√3 m.",
+              "theoryRef": "A01-C06-S3",
+              "conceptCodes": [
+                "GEO-TRI-BASE-01"
+              ]
             },
             {
               "vi": "Vì sao mô hình dùng nửa góc φ/2?",
@@ -2350,7 +2810,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Góc nhìn toàn phần chia đều sang hai phía của trục.",
-              "explanationEn": "The full angle is split symmetrically by the optical axis."
+              "explanationEn": "The full angle is split symmetrically by the optical axis.",
+              "theoryRef": "A01-C06-S3",
+              "conceptCodes": [
+                "GEO-TRI-BASE-01"
+              ]
             },
             {
               "vi": "Yếu tố nào có thể khiến công thức chiều rộng lý tưởng sai lệch?",
@@ -2369,7 +2833,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Mô hình pinhole giả thiết quang học lý tưởng và tường vuông góc.",
-              "explanationEn": "Pinhole geometry assumes no lens distortion and a perpendicular wall."
+              "explanationEn": "Pinhole geometry assumes no lens distortion and a perpendicular wall.",
+              "theoryRef": "A01-C06-S3",
+              "conceptCodes": [
+                "GEO-TRI-BASE-01"
+              ]
             },
             {
               "vi": "Tăng góc nhìn φ khi giữ khoảng cách và 0<φ<180°. W thay đổi?",
@@ -2388,7 +2856,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "tan(φ/2) tăng khi φ/2 thuộc (0°,90°).",
-              "explanationEn": "tan(φ/2) increases in that angular interval."
+              "explanationEn": "tan(φ/2) increases in that angular interval.",
+              "theoryRef": "A01-C06-S3",
+              "conceptCodes": [
+                "GEO-TRI-BASE-01"
+              ]
             },
             {
               "vi": "Ở d=4 m thấy W=8 m. Với cùng φ, d=6 m thấy W?",
@@ -2407,7 +2879,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Theo đồng dạng W=8·6/4=12 m.",
-              "explanationEn": "Similarity yields W=8·6/4=12 m."
+              "explanationEn": "Similarity yields W=8·6/4=12 m.",
+              "theoryRef": "A01-C06-S3",
+              "conceptCodes": [
+                "GEO-TRI-BASE-01"
+              ]
             },
             {
               "vi": "Chỉ biết góc nhìn φ chưa biết d, không thể tìm gì?",
@@ -2426,7 +2902,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "W phụ thuộc d; còn tỉ số W/d chỉ phụ thuộc φ.",
-              "explanationEn": "W depends on d; the ratio W/d depends only on φ."
+              "explanationEn": "W depends on d; the ratio W/d depends only on φ.",
+              "theoryRef": "A01-C06-S3",
+              "conceptCodes": [
+                "GEO-TRI-BASE-01"
+              ]
             }
           ],
           "writtenTaskVi": "Tự suy ra W=2d tan(φ/2) từ hình học tam giác vuông, sau đó giải thích vì sao kết quả có thể sai nếu tường nghiêng hoặc thấu kính biến dạng.",
@@ -2471,7 +2951,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Nửa khẩu độ 6 m. s=√((12/2)²+8²)=10 m.",
-              "explanationEn": "Half-span 6 m. Pythagoras gives s=√((12/2)²+8²)=10 m."
+              "explanationEn": "Half-span 6 m. Pythagoras gives s=√((12/2)²+8²)=10 m.",
+              "theoryRef": "A01-C06-S4",
+              "conceptCodes": [
+                "GEO-PYTH-01"
+              ]
             },
             {
               "vi": "Giàn mái tam giác đối xứng có khẩu độ 16 m, độ vồng 6 m. Một thanh chéo dài?",
@@ -2490,7 +2974,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Nửa khẩu độ 8 m. s=√((16/2)²+6²)=10 m.",
-              "explanationEn": "Half-span 8 m. Pythagoras gives s=√((16/2)²+6²)=10 m."
+              "explanationEn": "Half-span 8 m. Pythagoras gives s=√((16/2)²+6²)=10 m.",
+              "theoryRef": "A01-C06-S4",
+              "conceptCodes": [
+                "GEO-PYTH-01"
+              ]
             },
             {
               "vi": "Giàn mái tam giác đối xứng có khẩu độ 24 m, độ vồng 5 m. Một thanh chéo dài?",
@@ -2509,7 +2997,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Nửa khẩu độ 12 m. s=√((24/2)²+5²)=13 m.",
-              "explanationEn": "Half-span 12 m. Pythagoras gives s=√((24/2)²+5²)=13 m."
+              "explanationEn": "Half-span 12 m. Pythagoras gives s=√((24/2)²+5²)=13 m.",
+              "theoryRef": "A01-C06-S4",
+              "conceptCodes": [
+                "GEO-PYTH-01"
+              ]
             },
             {
               "vi": "Giàn mái tam giác đối xứng có khẩu độ 20 m, độ vồng 7.5 m. Một thanh chéo dài?",
@@ -2528,7 +3020,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Nửa khẩu độ 10 m. s=√((20/2)²+7.5²)=12.5 m.",
-              "explanationEn": "Half-span 10 m. Pythagoras gives s=√((20/2)²+7.5²)=12.5 m."
+              "explanationEn": "Half-span 10 m. Pythagoras gives s=√((20/2)²+7.5²)=12.5 m.",
+              "theoryRef": "A01-C06-S4",
+              "conceptCodes": [
+                "GEO-PYTH-01"
+              ]
             },
             {
               "vi": "Giàn mái tam giác đối xứng có khẩu độ 30 m, độ vồng 20 m. Một thanh chéo dài?",
@@ -2547,7 +3043,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Nửa khẩu độ 15 m. s=√((30/2)²+20²)=25 m.",
-              "explanationEn": "Half-span 15 m. Pythagoras gives s=√((30/2)²+20²)=25 m."
+              "explanationEn": "Half-span 15 m. Pythagoras gives s=√((30/2)²+20²)=25 m.",
+              "theoryRef": "A01-C06-S4",
+              "conceptCodes": [
+                "GEO-PYTH-01"
+              ]
             },
             {
               "vi": "Giàn mái tam giác đối xứng có khẩu độ 24 m, độ vồng 9 m. Một thanh chéo dài?",
@@ -2566,7 +3066,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Nửa khẩu độ 12 m. s=√((24/2)²+9²)=15 m.",
-              "explanationEn": "Half-span 12 m. Pythagoras gives s=√((24/2)²+9²)=15 m."
+              "explanationEn": "Half-span 12 m. Pythagoras gives s=√((24/2)²+9²)=15 m.",
+              "theoryRef": "A01-C06-S4",
+              "conceptCodes": [
+                "GEO-PYTH-01"
+              ]
             },
             {
               "vi": "Giàn mái tam giác đối xứng có khẩu độ 40 m, độ vồng 15 m. Một thanh chéo dài?",
@@ -2585,7 +3089,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Nửa khẩu độ 20 m. s=√((40/2)²+15²)=25 m.",
-              "explanationEn": "Half-span 20 m. Pythagoras gives s=√((40/2)²+15²)=25 m."
+              "explanationEn": "Half-span 20 m. Pythagoras gives s=√((40/2)²+15²)=25 m.",
+              "theoryRef": "A01-C06-S4",
+              "conceptCodes": [
+                "GEO-PYTH-01"
+              ]
             },
             {
               "vi": "Giàn mái tam giác đối xứng có khẩu độ 6 m, độ vồng 4 m. Một thanh chéo dài?",
@@ -2604,7 +3112,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Nửa khẩu độ 3 m. s=√((6/2)²+4²)=5 m.",
-              "explanationEn": "Half-span 3 m. Pythagoras gives s=√((6/2)²+4²)=5 m."
+              "explanationEn": "Half-span 3 m. Pythagoras gives s=√((6/2)²+4²)=5 m.",
+              "theoryRef": "A01-C06-S4",
+              "conceptCodes": [
+                "GEO-PYTH-01"
+              ]
             },
             {
               "vi": "Khẩu độ 12 m, độ vồng 8 m. Tổng hai thanh chéo là?",
@@ -2623,7 +3135,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "2√((12/2)²+8²)=20 m.",
-              "explanationEn": "Twice the member length gives 20 m."
+              "explanationEn": "Twice the member length gives 20 m.",
+              "theoryRef": "A01-C06-S4",
+              "conceptCodes": [
+                "GEO-PYTH-01"
+              ]
             },
             {
               "vi": "Khẩu độ 24 m, độ vồng 5 m. Tổng hai thanh chéo là?",
@@ -2642,7 +3158,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "2√((24/2)²+5²)=26 m.",
-              "explanationEn": "Twice the member length gives 26 m."
+              "explanationEn": "Twice the member length gives 26 m.",
+              "theoryRef": "A01-C06-S4",
+              "conceptCodes": [
+                "GEO-PYTH-01"
+              ]
             },
             {
               "vi": "Khẩu độ 20 m, độ vồng 7.5 m. Tổng hai thanh chéo là?",
@@ -2661,7 +3181,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "2√((20/2)²+7.5²)=25 m.",
-              "explanationEn": "Twice the member length gives 25 m."
+              "explanationEn": "Twice the member length gives 25 m.",
+              "theoryRef": "A01-C06-S4",
+              "conceptCodes": [
+                "GEO-PYTH-01"
+              ]
             },
             {
               "vi": "Khẩu độ 16 m, độ vồng 6 m. Tổng hai thanh chéo là?",
@@ -2680,7 +3204,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "2√((16/2)²+6²)=20 m.",
-              "explanationEn": "Twice the member length gives 20 m."
+              "explanationEn": "Twice the member length gives 20 m.",
+              "theoryRef": "A01-C06-S4",
+              "conceptCodes": [
+                "GEO-PYTH-01"
+              ]
             },
             {
               "vi": "Khẩu độ 12 m, một thanh dài 10 m. Độ vồng h?",
@@ -2699,7 +3227,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "h=√(10²−6²)=8 m.",
-              "explanationEn": "h=√(10²−6²)=8 m."
+              "explanationEn": "h=√(10²−6²)=8 m.",
+              "theoryRef": "A01-C06-S4",
+              "conceptCodes": [
+                "GEO-PYTH-01"
+              ]
             },
             {
               "vi": "Độ vồng 8 m, mỗi thanh chéo 10 m. Khẩu độ toàn phần?",
@@ -2718,7 +3250,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Nửa khẩu độ √(10²−8²)=6 m, nên khẩu độ 12 m.",
-              "explanationEn": "Half-span √(10²−8²)=6 m, so total span 12 m."
+              "explanationEn": "Half-span √(10²−8²)=6 m, so total span 12 m.",
+              "theoryRef": "A01-C06-S4",
+              "conceptCodes": [
+                "GEO-PYTH-01"
+              ]
             },
             {
               "vi": "Giữ nhịp L, tăng h>0 thì chiều dài thanh chéo?",
@@ -2737,7 +3273,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "s=√((L/2)²+h²) tăng với h>0.",
-              "explanationEn": "The hypotenuse increases with positive rise."
+              "explanationEn": "The hypotenuse increases with positive rise.",
+              "theoryRef": "A01-C06-S4",
+              "conceptCodes": [
+                "GEO-PYTH-01"
+              ]
             },
             {
               "vi": "Giữ h, tăng L>0 thì chiều dài thanh chéo?",
@@ -2756,7 +3296,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Nửa nhịp tăng nên cạnh huyền tăng.",
-              "explanationEn": "The horizontal half-span increases the hypotenuse."
+              "explanationEn": "The horizontal half-span increases the hypotenuse.",
+              "theoryRef": "A01-C06-S4",
+              "conceptCodes": [
+                "GEO-PYTH-01"
+              ]
             },
             {
               "vi": "Giả thiết thiết yếu của mô hình hai tam giác vuông đối xứng?",
@@ -2775,7 +3319,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Đỉnh nằm thẳng trên trung điểm tạo hai cạnh ngang L/2.",
-              "explanationEn": "The apex vertically above the midpoint makes equal half-spans."
+              "explanationEn": "The apex vertically above the midpoint makes equal half-spans.",
+              "theoryRef": "A01-C06-S4",
+              "conceptCodes": [
+                "GEO-PYTH-01"
+              ]
             },
             {
               "vi": "Chỉ biết chiều dài thanh chéo đủ để chứng minh giàn mái chịu tải an toàn?",
@@ -2794,7 +3342,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Bài toán chiều dài bỏ qua tải trọng, ứng suất, mối nối.",
-              "explanationEn": "Member length omits material, loads, stress and joints."
+              "explanationEn": "Member length omits material, loads, stress and joints.",
+              "theoryRef": "A01-C06-S4",
+              "conceptCodes": [
+                "GEO-PYTH-01"
+              ]
             },
             {
               "vi": "Vì sao chiều dài cắt vật liệu có thể khác chiều dài trục thanh?",
@@ -2813,7 +3365,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Chi tiết mối nối và dung sai ảnh hưởng chiều dài gia công.",
-              "explanationEn": "Joints, offsets and tolerances alter actual cut lengths."
+              "explanationEn": "Joints, offsets and tolerances alter actual cut lengths.",
+              "theoryRef": "A01-C06-S4",
+              "conceptCodes": [
+                "GEO-PYTH-01"
+              ]
             },
             {
               "vi": "Nửa nhịp L/2, độ vồng h và thanh chéo tạo thành tam giác gì?",
@@ -2832,7 +3388,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Cạnh ngang vuông góc cạnh đứng, dùng Pythagoras.",
-              "explanationEn": "The horizontal and vertical legs are perpendicular."
+              "explanationEn": "The horizontal and vertical legs are perpendicular.",
+              "theoryRef": "A01-C06-S4",
+              "conceptCodes": [
+                "GEO-PYTH-01"
+              ]
             }
           ],
           "writtenTaskVi": "Thiết kế mô hình hình học cho giàn mái tam giác với khẩu độ 20 m và cao 7,5 m. Tính thanh chéo, trình bày hình minh họa và nêu ba điều kiện kết cấu cần kiểm tra ngoài hình học.",
@@ -2877,7 +3437,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Vì h=kL nên h_mới=40·80.8/80=40.4 m.",
-              "explanationEn": "At fixed angles, h=kL, so new height is 40×80.8/80=40.4 m."
+              "explanationEn": "At fixed angles, h=kL, so new height is 40×80.8/80=40.4 m.",
+              "theoryRef": "A01-C06-S5",
+              "conceptCodes": [
+                "PROOF-DESIGN-01"
+              ]
             },
             {
               "vi": "Với góc đo cố định, đường chuẩn 100 m cho độ cao 50 m. Khi đường chuẩn thành 102 m, dự đoán độ cao mới?",
@@ -2896,7 +3460,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Vì h=kL nên h_mới=50·102/100=51 m.",
-              "explanationEn": "At fixed angles, h=kL, so new height is 50×102/100=51 m."
+              "explanationEn": "At fixed angles, h=kL, so new height is 50×102/100=51 m.",
+              "theoryRef": "A01-C06-S5",
+              "conceptCodes": [
+                "PROOF-DESIGN-01"
+              ]
             },
             {
               "vi": "Với góc đo cố định, đường chuẩn 80 m cho độ cao 40 m. Khi đường chuẩn thành 84 m, dự đoán độ cao mới?",
@@ -2915,7 +3483,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Vì h=kL nên h_mới=40·84/80=42 m.",
-              "explanationEn": "At fixed angles, h=kL, so new height is 40×84/80=42 m."
+              "explanationEn": "At fixed angles, h=kL, so new height is 40×84/80=42 m.",
+              "theoryRef": "A01-C06-S5",
+              "conceptCodes": [
+                "PROOF-DESIGN-01"
+              ]
             },
             {
               "vi": "Với góc đo cố định, đường chuẩn 100 m cho độ cao 100 m. Khi đường chuẩn thành 98 m, dự đoán độ cao mới?",
@@ -2934,7 +3506,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Vì h=kL nên h_mới=100·98/100=98 m.",
-              "explanationEn": "At fixed angles, h=kL, so new height is 100×98/100=98 m."
+              "explanationEn": "At fixed angles, h=kL, so new height is 100×98/100=98 m.",
+              "theoryRef": "A01-C06-S5",
+              "conceptCodes": [
+                "PROOF-DESIGN-01"
+              ]
             },
             {
               "vi": "Với góc đo cố định, đường chuẩn 80 m cho độ cao 40 m. Khi đường chuẩn thành 82 m, dự đoán độ cao mới?",
@@ -2953,7 +3529,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Vì h=kL nên h_mới=40·82/80=41 m.",
-              "explanationEn": "At fixed angles, h=kL, so new height is 40×82/80=41 m."
+              "explanationEn": "At fixed angles, h=kL, so new height is 40×82/80=41 m.",
+              "theoryRef": "A01-C06-S5",
+              "conceptCodes": [
+                "PROOF-DESIGN-01"
+              ]
             },
             {
               "vi": "Với góc đo cố định, đường chuẩn 100 m cho độ cao 50 m. Khi đường chuẩn thành 95 m, dự đoán độ cao mới?",
@@ -2972,7 +3552,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Vì h=kL nên h_mới=50·95/100=47.5 m.",
-              "explanationEn": "At fixed angles, h=kL, so new height is 50×95/100=47.5 m."
+              "explanationEn": "At fixed angles, h=kL, so new height is 50×95/100=47.5 m.",
+              "theoryRef": "A01-C06-S5",
+              "conceptCodes": [
+                "PROOF-DESIGN-01"
+              ]
             },
             {
               "vi": "Góc camera cố định, tại d=5 m có W=8 m. Tại d=10 m, W bằng?",
@@ -2991,7 +3575,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "W tỉ lệ thuận với d khi φ cố định.",
-              "explanationEn": "At fixed field angle, visible width scales with distance."
+              "explanationEn": "At fixed field angle, visible width scales with distance.",
+              "theoryRef": "A01-C06-S5",
+              "conceptCodes": [
+                "PROOF-DESIGN-01"
+              ]
             },
             {
               "vi": "Góc camera cố định, W=6 m tại d=3 m. Tại d=4 m, W bằng?",
@@ -3010,7 +3598,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "W=6×4/3=8 m.",
-              "explanationEn": "W=6×4/3=8 m."
+              "explanationEn": "W=6×4/3=8 m.",
+              "theoryRef": "A01-C06-S5",
+              "conceptCodes": [
+                "PROOF-DESIGN-01"
+              ]
             },
             {
               "vi": "Thanh giàn mái có phần ngang 8 m và độ cao 6 m. Chiều dài?",
@@ -3029,7 +3621,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "√(8²+6²)=10 m.",
-              "explanationEn": "Pythagoras gives √(8²+6²)=10 m."
+              "explanationEn": "Pythagoras gives √(8²+6²)=10 m.",
+              "theoryRef": "A01-C06-S5",
+              "conceptCodes": [
+                "PROOF-DESIGN-01"
+              ]
             },
             {
               "vi": "Vectơ tương đối từ tâm quay dài (3,4) cm. Sau phép quay cứng độ dài?",
@@ -3048,7 +3644,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Phép quay giữ nguyên √(9+16)=5 cm.",
-              "explanationEn": "Rigid rotation preserves the norm √(9+16)=5 cm."
+              "explanationEn": "Rigid rotation preserves the norm √(9+16)=5 cm.",
+              "theoryRef": "A01-C06-S5",
+              "conceptCodes": [
+                "PROOF-DESIGN-01"
+              ]
             },
             {
               "vi": "Sai số góc đo trắc địa có thể ảnh hưởng độ cao như thế nào?",
@@ -3067,7 +3667,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Hệ số k phụ thuộc tanα,tanβ.",
-              "explanationEn": "The coefficient depends nonlinearly on tangent angles."
+              "explanationEn": "The coefficient depends nonlinearly on tangent angles.",
+              "theoryRef": "A01-C06-S5",
+              "conceptCodes": [
+                "PROOF-DESIGN-01"
+              ]
             },
             {
               "vi": "Kết quả h=63,4 m trong mô hình chưa chứng minh điều gì?",
@@ -3086,7 +3690,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Chưa biết độ bất định đo và sai lệch mô hình.",
-              "explanationEn": "Uncertainty and model bias remain unassessed."
+              "explanationEn": "Uncertainty and model bias remain unassessed.",
+              "theoryRef": "A01-C06-S5",
+              "conceptCodes": [
+                "PROOF-DESIGN-01"
+              ]
             },
             {
               "vi": "Khi nào mô hình camera pinhole lý tưởng có thể thất bại?",
@@ -3105,7 +3713,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Tường nghiêng và méo ảnh vi phạm giả thiết.",
-              "explanationEn": "Wall tilt and lens distortion violate assumptions."
+              "explanationEn": "Wall tilt and lens distortion violate assumptions.",
+              "theoryRef": "A01-C06-S5",
+              "conceptCodes": [
+                "PROOF-DESIGN-01"
+              ]
             },
             {
               "vi": "Chỉ đo chiều dài thanh chéo có chứng minh giàn mái chịu lực an toàn?",
@@ -3124,7 +3736,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Độ bền phụ thuộc tải, ứng suất và liên kết.",
-              "explanationEn": "Strength also depends on loads, stress and joints."
+              "explanationEn": "Strength also depends on loads, stress and joints.",
+              "theoryRef": "A01-C06-S5",
+              "conceptCodes": [
+                "PROOF-DESIGN-01"
+              ]
             },
             {
               "vi": "Sáu chữ số thập phân có bảo đảm mô hình thực tế đúng đến mức đó?",
@@ -3143,7 +3759,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Độ chính xác số học khác độ đúng thực nghiệm.",
-              "explanationEn": "Numerical precision differs from empirical accuracy."
+              "explanationEn": "Numerical precision differs from empirical accuracy.",
+              "theoryRef": "A01-C06-S5",
+              "conceptCodes": [
+                "PROOF-DESIGN-01"
+              ]
             },
             {
               "vi": "Điều kiện mô hình 0<x<L nhưng nghiệm tính ra x<0. Cách xử lý?",
@@ -3162,7 +3782,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Nghiệm ngoài miền có thể cho thấy góc bị diễn giải sai.",
-              "explanationEn": "An infeasible solution suggests misinterpreted geometry."
+              "explanationEn": "An infeasible solution suggests misinterpreted geometry.",
+              "theoryRef": "A01-C06-S5",
+              "conceptCodes": [
+                "PROOF-DESIGN-01"
+              ]
             },
             {
               "vi": "Cách kiểm chứng độc lập vị trí T từ hai trạm?",
@@ -3181,7 +3805,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Dữ liệu trạm thứ ba là phép kiểm chứng ngoài tập dữ liệu gốc.",
-              "explanationEn": "A third station adds independent observations."
+              "explanationEn": "A third station adds independent observations.",
+              "theoryRef": "A01-C06-S5",
+              "conceptCodes": [
+                "PROOF-DESIGN-01"
+              ]
             },
             {
               "vi": "Mái mất đối xứng do đỉnh lệch khỏi trung điểm: bước hình học cần làm?",
@@ -3200,7 +3828,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Hai thanh có các cạnh ngang khác nhau nên tính riêng.",
-              "explanationEn": "Different horizontal runs require separate member lengths."
+              "explanationEn": "Different horizontal runs require separate member lengths.",
+              "theoryRef": "A01-C06-S5",
+              "conceptCodes": [
+                "PROOF-DESIGN-01"
+              ]
             },
             {
               "vi": "Báo cáo kết quả đo độ cao nên kèm thông tin nào?",
@@ -3219,7 +3851,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Nguồn và độ bất định là cơ sở đánh giá kết quả.",
-              "explanationEn": "Provenance and uncertainty establish interpretability."
+              "explanationEn": "Provenance and uncertainty establish interpretability.",
+              "theoryRef": "A01-C06-S5",
+              "conceptCodes": [
+                "PROOF-DESIGN-01"
+              ]
             },
             {
               "vi": "Bằng chứng nào cho năng lực chuyển giao STEM tốt hơn điểm MCQ đơn thuần?",
@@ -3238,7 +3874,11 @@ window.VTALENT_MATH_ASSESSMENTS={
               ],
               "answer": 0,
               "explanationVi": "Cần học sinh tự xây dựng mô hình và xác minh tính phù hợp.",
-              "explanationEn": "Independent modelling and validation evidence transfer."
+              "explanationEn": "Independent modelling and validation evidence transfer.",
+              "theoryRef": "A01-C06-S5",
+              "conceptCodes": [
+                "PROOF-DESIGN-01"
+              ]
             }
           ],
           "writtenTaskVi": "Thiết kế kế hoạch kiểm chứng phép tam giác đạc bằng một trạm thứ ba: trình bày ba giả thiết, hai nguồn bất định và một giới hạn áp dụng.",
@@ -3291,7 +3931,12 @@ window.VTALENT_MATH_ASSESSMENTS={
               "explanationVi": "Nửa chu vi s=21; dùng Heron: K=√(21·8·7·6)=84.",
               "explanationEn": "s=21; K=√[21·(21−13)·(21−14)·(21−15)]=√(21·8·7·6)=84.",
               "skill": "Heron",
-              "tier": "easy"
+              "tier": "easy",
+              "theoryRef": "A01-C01-S1",
+              "conceptCodes": [
+                "GEO-TRI-BASE-01",
+                "GEO-AREA-01"
+              ]
             },
             {
               "vi": "Tam giác 13–14–15 có bán kính nội tiếp bằng bao nhiêu?",
@@ -3312,7 +3957,12 @@ window.VTALENT_MATH_ASSESSMENTS={
               "explanationVi": "Vì K=84 và s=21, r=K/s=4.",
               "explanationEn": "Since K=84 and s=21, r=K/s=4.",
               "skill": "Area–inradius identity",
-              "tier": "easy"
+              "tier": "easy",
+              "theoryRef": "A01-C01-S1",
+              "conceptCodes": [
+                "GEO-TRI-BASE-01",
+                "GEO-AREA-01"
+              ]
             },
             {
               "vi": "Tam giác 13–14–15 có bán kính ngoại tiếp bằng bao nhiêu?",
@@ -3333,7 +3983,12 @@ window.VTALENT_MATH_ASSESSMENTS={
               "explanationVi": "R=abc/(4K)=13·14·15/(4·84)=65/8.",
               "explanationEn": "R=abc/(4K)=(13·14·15)/(4·84)=65/8.",
               "skill": "Area–circumradius identity",
-              "tier": "easy"
+              "tier": "easy",
+              "theoryRef": "A01-C01-S1",
+              "conceptCodes": [
+                "GEO-TRI-BASE-01",
+                "GEO-AREA-01"
+              ]
             },
             {
               "vi": "Trong tam giác ABC, AB=13, AC=15, BC=14. Tính cos A.",
@@ -3354,7 +4009,12 @@ window.VTALENT_MATH_ASSESSMENTS={
               "explanationVi": "Định lý cosin: cos A=(13²+15²−14²)/(2·13·15)=198/390=33/65.",
               "explanationEn": "Cosine law: cos A=(13²+15²−14²)/(2·13·15)=198/390=33/65.",
               "skill": "Law of cosines",
-              "tier": "easy"
+              "tier": "easy",
+              "theoryRef": "A01-C01-S1",
+              "conceptCodes": [
+                "GEO-TRI-BASE-01",
+                "GEO-AREA-01"
+              ]
             },
             {
               "vi": "Với tam giác 13–14–15, A đối diện cạnh 14. Tính sin A.",
@@ -3375,7 +4035,12 @@ window.VTALENT_MATH_ASSESSMENTS={
               "explanationVi": "K=(1/2)·13·15·sin A=84, suy ra sin A=168/195=56/65.",
               "explanationEn": "K=(1/2)·13·15·sin A=84, so sin A=168/195=56/65.",
               "skill": "Area from included angle",
-              "tier": "easy"
+              "tier": "easy",
+              "theoryRef": "A01-C01-S1",
+              "conceptCodes": [
+                "GEO-TRI-BASE-01",
+                "GEO-AREA-01"
+              ]
             },
             {
               "vi": "Trong tam giác ABC, A=30°, B=45°, BC=6. Tính CA.",
@@ -3396,7 +4061,12 @@ window.VTALENT_MATH_ASSESSMENTS={
               "explanationVi": "Theo định lý sin, CA=6·sin45°/sin30°=6√2.",
               "explanationEn": "The sine rule gives CA=BC·sin B/sin A=6(√2/2)/(1/2)=6√2.",
               "skill": "Law of sines",
-              "tier": "easy"
+              "tier": "easy",
+              "theoryRef": "A01-C01-S1",
+              "conceptCodes": [
+                "GEO-TRI-BASE-01",
+                "GEO-AREA-01"
+              ]
             },
             {
               "vi": "Tam giác vuông có ba cạnh 5–12–13 có bán kính ngoại tiếp bằng bao nhiêu?",
@@ -3417,7 +4087,12 @@ window.VTALENT_MATH_ASSESSMENTS={
               "explanationVi": "Cạnh huyền là đường kính đường tròn ngoại tiếp nên R=13/2.",
               "explanationEn": "The hypotenuse is a diameter of the circumcircle, so R=13/2.",
               "skill": "Right-triangle circumcircle",
-              "tier": "intermediate"
+              "tier": "intermediate",
+              "theoryRef": "A01-C01-S1",
+              "conceptCodes": [
+                "GEO-TRI-BASE-01",
+                "GEO-AREA-01"
+              ]
             },
             {
               "vi": "Tam giác cân có các cạnh 10,10,12. Tính diện tích.",
@@ -3438,7 +4113,12 @@ window.VTALENT_MATH_ASSESSMENTS={
               "explanationVi": "Đường cao xuống đáy 12 chia đáy thành hai đoạn 6; h=√(100−36)=8 và K=12·8/2=48.",
               "explanationEn": "The altitude to the side 12 bisects it into 6 and 6; h=√(10²−6²)=8, so K=12·8/2=48.",
               "skill": "Isosceles altitude",
-              "tier": "intermediate"
+              "tier": "intermediate",
+              "theoryRef": "A01-C01-S1",
+              "conceptCodes": [
+                "GEO-TRI-BASE-01",
+                "GEO-AREA-01"
+              ]
             },
             {
               "vi": "Tính bán kính nội tiếp tam giác 10–10–12.",
@@ -3459,7 +4139,12 @@ window.VTALENT_MATH_ASSESSMENTS={
               "explanationVi": "K=48, s=(10+10+12)/2=16, do đó r=3.",
               "explanationEn": "With area K=48 and semiperimeter s=16, r=K/s=3.",
               "skill": "Inradius via Heron",
-              "tier": "intermediate"
+              "tier": "intermediate",
+              "theoryRef": "A01-C01-S1",
+              "conceptCodes": [
+                "GEO-TRI-BASE-01",
+                "GEO-AREA-01"
+              ]
             },
             {
               "vi": "Tính bán kính ngoại tiếp tam giác 10–10–12.",
@@ -3480,7 +4165,12 @@ window.VTALENT_MATH_ASSESSMENTS={
               "explanationVi": "R=10·10·12/(4·48)=25/4.",
               "explanationEn": "R=abc/(4K)=10·10·12/(4·48)=25/4.",
               "skill": "Circumradius via area",
-              "tier": "intermediate"
+              "tier": "intermediate",
+              "theoryRef": "A01-C01-S1",
+              "conceptCodes": [
+                "GEO-TRI-BASE-01",
+                "GEO-AREA-01"
+              ]
             },
             {
               "vi": "Hai cạnh b=8,c=12 của một tam giác cố định. Diện tích lớn nhất khi góc xen giữa thay đổi là bao nhiêu?",
@@ -3501,7 +4191,12 @@ window.VTALENT_MATH_ASSESSMENTS={
               "explanationVi": "K=(1/2)bc sin A≤48; dấu bằng tại A=90°.",
               "explanationEn": "K=(1/2)bc sin A≤(1/2)·8·12=48; equality requires A=90°.",
               "skill": "Maximum area and equality",
-              "tier": "intermediate"
+              "tier": "intermediate",
+              "theoryRef": "A01-C01-S1",
+              "conceptCodes": [
+                "GEO-TRI-BASE-01",
+                "GEO-AREA-01"
+              ]
             },
             {
               "vi": "Phát biểu nào đúng về ba độ dài dự định làm cạnh tam giác 4,7,12?",
@@ -3522,7 +4217,12 @@ window.VTALENT_MATH_ASSESSMENTS={
               "explanationVi": "Bất đẳng thức tam giác không thỏa: 4+7=11<12. Không áp dụng Heron cho bộ cạnh không tồn tại.",
               "explanationEn": "Triangle inequality fails because 4+7=11<12. Do not apply Heron's formula to impossible side lengths.",
               "skill": "Triangle feasibility",
-              "tier": "intermediate"
+              "tier": "intermediate",
+              "theoryRef": "A01-C01-S1",
+              "conceptCodes": [
+                "GEO-TRI-BASE-01",
+                "GEO-AREA-01"
+              ]
             },
             {
               "vi": "Tam giác có ba cạnh 9,10,17. Tính diện tích.",
@@ -3543,7 +4243,12 @@ window.VTALENT_MATH_ASSESSMENTS={
               "explanationVi": "Nửa chu vi s=18; Heron: K=√(18·9·8·1)=36.",
               "explanationEn": "s=18 and K=√(18·9·8·1)=√1296=36.",
               "skill": "Heron nonstandard configuration",
-              "tier": "intermediate"
+              "tier": "intermediate",
+              "theoryRef": "A01-C01-S1",
+              "conceptCodes": [
+                "GEO-TRI-BASE-01",
+                "GEO-AREA-01"
+              ]
             },
             {
               "vi": "Tam giác vuông 3–4–5 có bán kính ngoại tiếp bằng bao nhiêu?",
@@ -3564,7 +4269,12 @@ window.VTALENT_MATH_ASSESSMENTS={
               "explanationVi": "Tam giác vuông có bán kính ngoại tiếp bằng nửa cạnh huyền, R=5/2.",
               "explanationEn": "For a right triangle the circumradius is half the hypotenuse, R=5/2.",
               "skill": "Circumcircle reasoning",
-              "tier": "intermediate"
+              "tier": "intermediate",
+              "theoryRef": "A01-C01-S1",
+              "conceptCodes": [
+                "GEO-TRI-BASE-01",
+                "GEO-AREA-01"
+              ]
             },
             {
               "vi": "Cho AB=13, AC=15 và [ABC]=84. Tính sin A mà không cần tìm BC trước.",
@@ -3585,7 +4295,12 @@ window.VTALENT_MATH_ASSESSMENTS={
               "explanationVi": "Từ K=(1/2)AB·AC·sin A, suy ra sin A=168/(13·15)=56/65.",
               "explanationEn": "From K=(1/2)AB·AC·sin A, sin A=2K/(13·15)=168/195=56/65.",
               "skill": "Choose a direct representation",
-              "tier": "advanced"
+              "tier": "advanced",
+              "theoryRef": "A01-C01-S1",
+              "conceptCodes": [
+                "GEO-TRI-BASE-01",
+                "GEO-AREA-01"
+              ]
             },
             {
               "vi": "Hai cạnh b,c cố định và góc xen giữa A=150°. Diện tích tam giác là bao nhiêu?",
@@ -3606,7 +4321,12 @@ window.VTALENT_MATH_ASSESSMENTS={
               "explanationVi": "K=(1/2)bc sin150°=(1/2)bc·(1/2)=bc/4.",
               "explanationEn": "K=(1/2)bc sin150°=(1/2)bc·(1/2)=bc/4.",
               "skill": "Oblique area",
-              "tier": "advanced"
+              "tier": "advanced",
+              "theoryRef": "A01-C01-S1",
+              "conceptCodes": [
+                "GEO-TRI-BASE-01",
+                "GEO-AREA-01"
+              ]
             },
             {
               "vi": "Tam giác cân 13,13,10 có trung tuyến đến cạnh 10 dài bao nhiêu?",
@@ -3627,7 +4347,12 @@ window.VTALENT_MATH_ASSESSMENTS={
               "explanationVi": "Trung tuyến ứng với đáy cũng là đường cao; m=√(13²−5²)=12.",
               "explanationEn": "The median is perpendicular to the base: m=√(13²−5²)=12.",
               "skill": "Median / Stewart",
-              "tier": "advanced"
+              "tier": "advanced",
+              "theoryRef": "A01-C01-S1",
+              "conceptCodes": [
+                "GEO-TRI-BASE-01",
+                "GEO-AREA-01"
+              ]
             },
             {
               "vi": "Nếu nhân tất cả cạnh của một tam giác lên 3 lần, diện tích tăng theo hệ số nào?",
@@ -3648,7 +4373,12 @@ window.VTALENT_MATH_ASSESSMENTS={
               "explanationVi": "Phép đồng dạng tỉ số độ dài 3 làm diện tích nhân 3²=9.",
               "explanationEn": "A similarity with length factor 3 multiplies area by 3²=9.",
               "skill": "Dimensional scaling",
-              "tier": "advanced"
+              "tier": "advanced",
+              "theoryRef": "A01-C01-S1",
+              "conceptCodes": [
+                "GEO-TRI-BASE-01",
+                "GEO-AREA-01"
+              ]
             },
             {
               "vi": "Tam giác có các cạnh 6,7,11. Tính cosin góc đối diện cạnh 11.",
@@ -3669,7 +4399,12 @@ window.VTALENT_MATH_ASSESSMENTS={
               "explanationVi": "Theo định lý cosin, (6²+7²−11²)/(2·6·7)=−36/84=−3/7. Cosin âm vì góc tù.",
               "explanationEn": "Cosine law: (6²+7²−11²)/(2·6·7)=(85−121)/84=−36/84=−3/7. The negative sign confirms an obtuse angle.",
               "skill": "Oblique triangle and angle classification",
-              "tier": "advanced"
+              "tier": "advanced",
+              "theoryRef": "A01-C01-S1",
+              "conceptCodes": [
+                "GEO-TRI-BASE-01",
+                "GEO-AREA-01"
+              ]
             },
             {
               "vi": "Tam giác diện tích 84 có một cạnh dài 14. Tính đường cao tương ứng với cạnh đó.",
@@ -3690,7 +4425,12 @@ window.VTALENT_MATH_ASSESSMENTS={
               "explanationVi": "K=(1/2)·14·h=84, do đó h=12.",
               "explanationEn": "K=(1/2)·14·h=84, so h=12.",
               "skill": "Area and altitude",
-              "tier": "advanced"
+              "tier": "advanced",
+              "theoryRef": "A01-C01-S1",
+              "conceptCodes": [
+                "GEO-TRI-BASE-01",
+                "GEO-AREA-01"
+              ]
             }
           ],
           "writtenTaskEn": "Derive R=abc/(4K) using the law of sines and the triangle area formula. For a 13–14–15 triangle, independently calculate K and R; compare the efficiency and assumptions of using Heron's formula and trigonometric information.",
@@ -5359,5 +6099,6 @@ window.VTALENT_MATH_ASSESSMENTS={
         }
       ]
     }
-  }
+  },
+  "learningLinkage": "Every one of 240 question records links to authored theory or its source chapter; the semantics of individual codes are editorial and not validated as item Q-matrix."
 };
