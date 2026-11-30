@@ -45,7 +45,7 @@ jobs:
           python -m playwright install --with-deps chromium
       - name: Check and render complete language-specific student PDFs
         run: python truongchuyen/tests/publish_maths_language_pdfs.py
-      - name: Render thirty independent section-assessment PDFs with end solutions
+      - name: Render thirty-two independent section-assessment PDFs with end solutions
         run: python truongchuyen/tests/publish_maths_assessment_pdfs.py
       - name: Render four new VI/EN S2/S3 proof workbook PDFs
         run: python truongchuyen/tests/publish_triangle_workbook_pdfs.py
