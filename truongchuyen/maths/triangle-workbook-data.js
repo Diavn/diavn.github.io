@@ -51,12 +51,12 @@ const code=(part,n)=>part+"-Q"+String(n).padStart(2,"0");
 out2.push(Q("S2-Q18",4,"GEO-TRI-STEW-01",
  "Prove for an internal bisector "+M("AD")+" that "+M("AD^2=AB\\cdot AC-BD\\cdot DC")+". Identify where the bisector assumption is used.",
  "Chứng minh với phân giác trong "+M("AD")+" rằng "+M("AD^2=AB\\cdot AC-BD\\cdot DC")+". Chỉ ra bước dùng giả thiết phân giác.",
- "Put "+M("a=BC,b=AC,c=AB,m=BD,n=DC,d=AD")+". The internal bisector theorem gives "+M("m=ac/(b+c),\\ n=ab/(b+c)")+". Stewart states "+M("b^2m+c^2n=a(d^2+mn)")+". Substitution makes the left side "+M("abc")+", so division by "+M("a>0")+" gives "+M("d^2=bc-mn")+". The bisector assumption is used exactly in those two division formulae.",
- "Đặt "+M("a=BC,b=AC,c=AB,m=BD,n=DC,d=AD")+". Định lý phân giác cho "+M("m=ac/(b+c),\\ n=ab/(b+c)")+". Stewart: "+M("b^2m+c^2n=a(d^2+mn)")+". Thay vào, vế trái bằng "+M("abc")+". Chia cho "+M("a>0")+" được "+M("d^2=bc-mn")+". Giả thiết phân giác chỉ dùng khi suy ra "+M("m,n")+"."
+ "Put "+M("a=BC,b=AC,c=AB")+"; "+M("m=BD,n=DC,d=AD")+". The internal bisector theorem gives "+M("m=ac/(b+c),\\ n=ab/(b+c)")+". Stewart states "+M("b^2m+c^2n=a(d^2+mn)")+". Substitution makes the left side "+M("abc")+", so division by "+M("a>0")+" gives "+M("d^2=bc-mn")+". The bisector assumption is used exactly in those two division formulae.",
+ "Đặt "+M("a=BC,b=AC,c=AB")+"; "+M("m=BD,n=DC,d=AD")+". Định lý phân giác cho "+M("m=ac/(b+c),\\ n=ab/(b+c)")+". Stewart: "+M("b^2m+c^2n=a(d^2+mn)")+". Thay vào, vế trái bằng "+M("abc")+". Chia cho "+M("a>0")+" được "+M("d^2=bc-mn")+". Giả thiết phân giác chỉ dùng khi suy ra "+M("m,n")+"."
 ));
 out2.push(Q("S2-Q19",4,"GEO-TRI-STEW-01",
- "In the "+M("13,14,15")+" triangle with "+M("AB=13,AC=15,BC=14,BD=6,DC=8")+", compare "+M("AD^2")+" from general Stewart with an invalid bisector shortcut.",
- "Trong tam giác "+M("13,14,15")+" có "+M("AB=13,AC=15,BC=14,BD=6,DC=8")+", so sánh "+M("AD^2")+" theo Stewart tổng quát và công thức phân giác áp dụng sai.",
+ "In the "+M("13,14,15")+" triangle with "+M("AB=13,AC=15,BC=14")+"; "+M("BD=6,DC=8")+", compare "+M("AD^2")+" from general Stewart with an invalid bisector shortcut.",
+ "Trong tam giác "+M("13,14,15")+" có "+M("AB=13,AC=15,BC=14")+"; "+M("BD=6,DC=8")+", so sánh "+M("AD^2")+" theo Stewart tổng quát và công thức phân giác áp dụng sai.",
  "The general formula gives "+M("AD^2=(225\\cdot6+169\\cdot8)/14-48=145")+". The bisector-only expression incorrectly gives "+M("13\\cdot15-48=147")+". Since "+M("BD/DC=3/4\\ne13/15=AB/AC")+", "+M("AD")+" is not a bisector.",
  "Stewart tổng quát: "+M("AD^2=(225\\cdot6+169\\cdot8)/14-48=145")+". Công thức phân giác dùng sai cho "+M("13\\cdot15-48=147")+". Vì "+M("BD/DC=3/4\\ne13/15=AB/AC")+", "+M("AD")+" không phải phân giác."
 ));
@@ -95,8 +95,8 @@ out2.push(Q("S2-Q20",4,"GEO-TRI-BIS-01",
 out3.push(Q("S3-Q16",4,"GEO-TRI-CEVA-01",
  "Prove Ceva from area ratios, without invoking the theorem, for an interior concurrence point "+M("P")+" of "+M("AD,BE,CF")+".",
  "Chứng minh Ceva bằng tỉ số diện tích mà không viện dẫn định lý, với "+M("P")+" là giao điểm trong của "+M("AD,BE,CF")+".",
- "Set "+M("x=[PBC],y=[PCA],z=[PAB]")+" (all positive). Equal-altitude subtriangles give "+M("BD/DC=z/y,\\ CE/EA=x/z,\\ AF/FB=y/x")+". Hence "+M("(BD/DC)(CE/EA)(AF/FB)=(z/y)(x/z)(y/x)=1")+". The interior hypothesis ensures positive ratios.",
- "Đặt "+M("x=[PBC],y=[PCA],z=[PAB]")+" đều dương. Các cặp tam giác có chung đường cao cho "+M("BD/DC=z/y,\\ CE/EA=x/z,\\ AF/FB=y/x")+". Nhân lại được "+M("(z/y)(x/z)(y/x)=1")+". Giả thiết điểm trong bảo đảm tỉ số dương."
+ "Set "+M("x=[PBC],y=[PCA],z=[PAB]")+" (all positive). Equal-altitude subtriangles give "+M("BD/DC=z/y")+"; "+M("CE/EA=x/z")+"; "+M("AF/FB=y/x")+". Hence "+M("(BD/DC)(CE/EA)(AF/FB)")+"="+M("(z/y)(x/z)(y/x)=1")+". The interior hypothesis ensures positive ratios.",
+ "Đặt "+M("x=[PBC],y=[PCA],z=[PAB]")+" đều dương. Các cặp tam giác có chung đường cao cho "+M("BD/DC=z/y")+"; "+M("CE/EA=x/z")+"; "+M("AF/FB=y/x")+". Nhân lại được "+M("(z/y)(x/z)(y/x)=1")+". Giả thiết điểm trong bảo đảm tỉ số dương."
 ));
 out3.push(Q("S3-Q17",4,"GEO-TRI-CEVA-01",
  "Three purported concurrent internal cevians have "+M("BD/DC=2/3,\\ CE/EA=3/5,\\ AF/FB=5/4")+". Is this possible?",
@@ -119,8 +119,8 @@ out3.push(Q("S3-Q19",4,"GEO-TRI-AREA-01",
 out3.push(Q("S3-Q20",4,"GEO-TRI-CEVA-01",
  "Given internal points "+M("D,E,F")+" with "+M("(BD/DC)(CE/EA)(AF/FB)=1")+", prove the three cevians concur. Start from "+M("P=AD\\cap BE")+".",
  "Cho "+M("D,E,F")+" chia trong và "+M("(BD/DC)(CE/EA)(AF/FB)=1")+". Chứng minh ba cevian đồng quy, bắt đầu từ "+M("P=AD\\cap BE")+".",
- "Let "+M("P=AD\\cap BE")+" (interior). Let "+M("F_0=CP\\cap AB")+". Applying the necessary Ceva identity to "+M("AD,BE,CF_0")+" gives "+M("AF_0/F_0B=1/((BD/DC)(CE/EA))=AF/FB")+". The internal point on "+M("AB")+" with a specified positive division ratio is unique, hence "+M("F_0=F")+" and "+M("CF")+" passes through "+M("P")+".",
- "Đặt "+M("P=AD\\cap BE")+" nằm trong tam giác và "+M("F_0=CP\\cap AB")+". Chiều cần Ceva đối với "+M("AD,BE,CF_0")+" cho "+M("AF_0/F_0B=1/((BD/DC)(CE/EA))=AF/FB")+". Điểm chia trong có tỉ số dương xác định duy nhất, do đó "+M("F_0=F")+" và "+M("CF")+" đi qua "+M("P")+"."
+ "Let "+M("P=AD\\cap BE")+" (interior). Let "+M("F_0=CP\\cap AB")+". Applying the necessary Ceva identity to "+M("AD,BE,CF_0")+" gives "+M("AF_0/F_0B")+"="+M("1/((BD/DC)(CE/EA))")+"="+M("AF/FB")+". The internal point on "+M("AB")+" with a specified positive division ratio is unique, hence "+M("F_0=F")+" and "+M("CF")+" passes through "+M("P")+".",
+ "Đặt "+M("P=AD\\cap BE")+" nằm trong tam giác và "+M("F_0=CP\\cap AB")+". Chiều cần Ceva đối với "+M("AD,BE,CF_0")+" cho "+M("AF_0/F_0B")+"="+M("1/((BD/DC)(CE/EA))")+"="+M("AF/FB")+". Điểm chia trong có tỉ số dương xác định duy nhất, do đó "+M("F_0=F")+" và "+M("CF")+" đi qua "+M("P")+"."
 ));
 if(out2.length!==20||out3.length!==20)throw Error("wrong question count");
 const ids=[...out2,...out3].map(x=>x.id);if(new Set(ids).size!==40)throw Error("duplicate IDs");
