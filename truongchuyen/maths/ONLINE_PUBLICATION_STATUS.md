@@ -1,3 +1,13 @@
+## 2026-11-30 — A01-C03-S1, Similarity, Area and the Geometry of Scale
+
+- **EN/VI foundation:** seven original bilingual deep-theory entries on AA/SAS/SSS similarity, intercept theorem and converse, length/area/volume scaling, area ratios, right-triangle altitude, signed homothety and STEM maps; all use stable theorem identifiers linked beneath GEO-SIM-01.
+- **New independent print editions:** XeLaTeX PDFs and author-only editable .tex files; eight A4 pages per language; four fully worked teaching examples, two independently drawn TikZ configurations, twenty original graduated proof problems and complete end solutions. Source archive is delivered privately, never exposed from student web UI.
+- **Online reader:** `maths/similarity-workbook.html?part=A01-C03-S1` with language toggle, L2/L3/L4 filter, low-glare colour coding, concept backlinks and complete end-of-section explanations. The online exercise wording is condensed relative to the longer offline print wording but covers the same numbered 20 mathematical tasks.
+- **Assessment:** 20 original selected-response items and written proof-transfer rubric; post-lesson assessment corpus totals **300 records / 15 assessments**. This is formative, not an independently validated ability measurement.
+- **Publication:** the GitHub Actions browser publisher has been configured to produce a separate EN/VIE student workbook PDF pair; check its actual result before declaring these two online PDF URLs active. Publisher should now yield 26 chapter, 30 assessment and 10 supplemental proof PDFs once successful.
+- **Source consulted:** *Solving Problems in Geometry* (Kim Hoo Hang and Haibin Wang), uploaded Vol. 10, PDF pp. 10, 66, 71 and 76, for topic placement and geometric method background only. Original diagrams and newly authored tasks are not extracted copies of protected text or images.
+- **Unresolved validation:** independent external mathematical peer review and student pilot remain open.
+
 ## 2026-11-30 — A01-C02-S3, Tangency, Chord Distance and Circular Segments
 
 - **Original author-created chapter:** English and Vietnamese LaTeX/XeLaTeX source, two 8-page chapter PDFs, 3 TikZ figures (chord midpoint, equal tangents, circular cap), 4 worked examples, 20 open-response problems `C02-S3-E01..E20`, and their full end-of-lesson solutions. Author: Dr. Dang Minh Tuan / TS. Đặng Minh Tuấn (VNU UEd). Editable TeX remains in the author delivery package, not linked for students.
