@@ -1,4 +1,4 @@
-/* V-TALENT mathematics: verified TOC inventory and original staged learning graph. Third-party copyrighted PDFs are NOT embedded. */
+/* 57 top-level curriculum nodes with six advanced circle-power subtheorems; no third-party book text embedded. */
 window.VTALENT_KNOWLEDGE_GRAPH={
   "edition": "2026-11-29 v0.1",
   "editorialPolicy": "Grade bands are recommendations, not placement decisions. Third-party material is concept-mapped, not reproduced. 'online' means supporting author-written teaching content is present, not externally reviewed.",
@@ -506,8 +506,8 @@ window.VTALENT_KNOWLEDGE_GRAPH={
       "code": "GEO-CIRC-POWER-01",
       "titleEn": "Signed power of a point",
       "titleVi": "Phương tích có hướng",
-      "descriptionEn": "Relate chords, secants and tangents with proper signs.",
-      "descriptionVi": "Dây, cát tuyến và tiếp tuyến với đúng quy ước dấu.",
+      "descriptionEn": "Six source-aware sub-lessons: signed point power, intersecting chords, secants, tangent–secant, Viète's proof, and the radical axis.",
+      "descriptionVi": "Sáu bài học thành phần: phương tích có hướng, hai dây, cát tuyến, tiếp tuyến, chứng minh bằng Viète, trục đẳng phương.",
       "formula": "Pow(P)=OP²−R²",
       "level": 4,
       "grades": [
@@ -523,7 +523,15 @@ window.VTALENT_KNOWLEDGE_GRAPH={
         "Mathematical Olympiad Series Vol. 8, ch. 13"
       ],
       "status": "online",
-      "links": []
+      "links": [],
+      "aliasCodes": [
+        "GEO-CIRC-POW-SIGN-01",
+        "GEO-CIRC-POW-CHORD-01",
+        "GEO-CIRC-POW-SEC-01",
+        "GEO-CIRC-POW-TAN-01",
+        "GEO-CIRC-POW-VIETE-01",
+        "GEO-CIRC-POW-RAD-01"
+      ]
     },
     {
       "code": "GEO-CIRC-PTOLEMY-01",
