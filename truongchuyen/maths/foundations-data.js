@@ -1,6 +1,6 @@
-/* Source-grounded bilingual foundation books; original circle angle/cyclicity proofs. */
+/* Authored bilingual Olympiad theory and fully scoped geometric identities. */
 window.VTALENT_FOUNDATIONS={
-  "edition": "A01-C01 S2/S3 expanded 2026-11-29",
+  "edition": "A01-C02-S2 power-of-a-point expanded · 2026-11-30",
   "status": "Author-source grounded mathematics chapters with explicit theorem conditions and known independent verification limits.",
   "chapters": [
     {
@@ -1769,7 +1769,69 @@ window.VTALENT_FOUNDATIONS={
           "titleVi": "Phương tích của điểm: dây, cát tuyến và tiếp tuyến",
           "en": "The product of the two intersection distances from P is independent of the chosen line through P, using directed segments for interior points. For an exterior point P, with near-to-far intersections A,B on a secant and tangent PT, PA·PB=PT². PB is the full distance from P to the farther intersection, not just AB. For an interior point P, the signed power is negative: if the line is oriented consistently through P, its two directed intersection parameters have opposite signs, and PA·PB=OP²−R²<0. The formula PA·PB=PT² with positive lengths is used only for exterior P with A and B ordered near-to-far. These two conventions must not be mixed.",
           "vi": "Tích các độ dài đại số đến hai giao điểm của đường thẳng qua P với đường tròn không phụ thuộc cát tuyến; với P bên trong đường tròn cần quy ước đoạn có hướng. Nếu P ở ngoài, A và B là hai giao điểm gần–xa trên một cát tuyến, còn PT là tiếp tuyến, thì PA·PB=PT². PB là khoảng cách từ P đến giao điểm xa, không phải chỉ là đoạn AB. Với P nằm trong đường tròn, phương tích có dấu âm: nếu định hướng đường thẳng đi qua P nhất quán, hai tham số giao điểm trái dấu và PA·PB=OP²−R²<0. Công thức PA·PB=PT² với độ dài dương chỉ dùng khi P ở ngoài đường tròn, A và B là giao điểm gần–xa. Không được trộn hai quy ước độ dài có hướng và độ dài dương.",
-          "math": "\\[\nPA\\cdot PB=PC\\cdot PD=PT^2\\quad\\text{(exterior P, positive lengths).}\n\\]"
+          "math": "\\[\nPA\\cdot PB=PC\\cdot PD=PT^2\\quad\\text{(exterior P, positive lengths).}\n\\]",
+          "detailedTheory": [
+            {
+              "code": "GEO-CIRC-POW-SIGN-01",
+              "titleEn": "Power of a point: signed definition and domain",
+              "titleVi": "Phương tích: định nghĩa có hướng và điều kiện",
+              "en": "Let the circle have centre O and radius R. The signed power of any point P is OP²−R², irrespective of which line through P is chosen. For P outside the circle it is positive; on the circle it is zero; inside it is negative. If two intersections along an oriented line have directed parameters t₁ and t₂ measured from P, their product equals the signed power. The product of two unsigned interior lengths has the opposite sign. Never equate an interior positive-length product to the negative signed power.",
+              "vi": "Cho đường tròn tâm O bán kính R. Phương tích có hướng của P là OP²−R², không phụ thuộc đường thẳng qua P. Nếu P ngoài đường tròn, phương tích dương; trên đường tròn bằng 0; bên trong âm. Với hai giao điểm trên một đường thẳng có hướng, tích hai tham số có hướng tính từ P bằng phương tích. Nếu P trong đường tròn, tích hai độ dài không âm bằng số đối của phương tích có hướng. Không được trộn hai quy ước.",
+              "math": "\\[\\operatorname{Pow}_{\\omega}(P)=OP^{2}-R^{2}=t_1t_2.\\]",
+              "readingHintEn": "Why does an interior point have negative signed power although the products PA·PB of ordinary lengths are positive?",
+              "readingHintVi": "Vì sao P trong đường tròn có phương tích âm trong khi tích các độ dài thông thường PA·PB vẫn dương?"
+            },
+            {
+              "code": "GEO-CIRC-POW-CHORD-01",
+              "titleEn": "Intersecting chords: derive the positive segment identity",
+              "titleVi": "Hai dây cắt nhau: chứng minh tích các đoạn dương",
+              "en": "Let chords AB and CD meet at interior P. The two triangles PAC and PDB have one vertical angle and equal inscribed angles intercepting the same arcs, so they are similar; matching corresponding sides yields PA·PB=PC·PD. The ordinary-length product equals R²−OP², not OP²−R². If PA=3, PB=8 and PC=4 then PD=6, all lengths positive.",
+              "vi": "Giả sử hai dây AB, CD cắt tại P nằm trong đường tròn. Hai tam giác PAC và PDB có một cặp góc đối đỉnh và các góc nội tiếp chắn cùng cung, nên đồng dạng. Từ các cạnh tương ứng suy ra PA·PB=PC·PD. Tích độ dài dương bằng R²−OP², không phải OP²−R². Với PA=3, PB=8, PC=4 thì PD=6.",
+              "math": "\\[PA\\cdot PB=PC\\cdot PD=R^2-OP^2\\qquad(P\\text{ inside}).\\]",
+              "readingHintEn": "Which triangles are similar, and where exactly are the inscribed-angle equalities used?",
+              "readingHintVi": "Cặp tam giác nào đồng dạng? Hai góc nội tiếp bằng nhau được sử dụng ở đâu?"
+            },
+            {
+              "code": "GEO-CIRC-POW-SEC-01",
+              "titleEn": "Two secants from one external point: near-to-far ordering",
+              "titleVi": "Hai cát tuyến từ điểm ngoài: thứ tự gần–xa",
+              "en": "For exterior point P, each crossing ray meets the circle first at A and then B; the second ray meets C then D. The power identity uses the full distances PB and PD to the farther intersections. In particular PB=PA+AB, not AB. If PA=3, PB=15, PC=5 then PD=9, consistent with PD>PC.",
+              "vi": "Với P ngoài đường tròn, mỗi tia cát tuyến cắt đường tròn lần lượt tại A rồi B; tia thứ hai tại C rồi D. Công thức phương tích dùng PB và PD là toàn bộ khoảng cách đến giao điểm xa. Cụ thể PB=PA+AB, không phải AB. Nếu PA=3, PB=15, PC=5 thì PD=9, đúng với PD>PC.",
+              "math": "\\[PA\\cdot PB=PC\\cdot PD,\\qquad PA<PB,\\quad PC<PD.\\]",
+              "readingHintEn": "What goes wrong if you replace the complete far distance PB by the chord length AB?",
+              "readingHintVi": "Điều gì sai khi thay khoảng cách xa PB bằng độ dài dây AB?"
+            },
+            {
+              "code": "GEO-CIRC-POW-TAN-01",
+              "titleEn": "Tangent–secant theorem from a limiting secant",
+              "titleVi": "Tiếp tuyến–cát tuyến: hệ thức phương tích",
+              "en": "Let PT be tangent at T and PAB a secant, with A near and B far. The tangent is perpendicular to OT. Hence in the right triangle POT, PT²=PO²−R². The secant product equals the same point power, so PT²=PA·PB. A real tangent exists only if PO≥R; for a genuine external tangent segment require PO>R.",
+              "vi": "Cho PT là tiếp tuyến tại T, và PAB là cát tuyến (A gần, B xa). Bán kính OT vuông góc PT. Bởi định lý Pythagore trong tam giác POT, PT²=PO²−R². Tích cát tuyến cũng bằng phương tích ấy, do đó PT²=PA·PB. Tiếp tuyến thực chỉ tồn tại khi PO≥R; đoạn tiếp tuyến ngoài không suy biến cần PO>R.",
+              "math": "\\[PT^2=PO^2-R^2=PA\\cdot PB.\\]",
+              "readingHintEn": "Explain why a point inside the circle cannot have a real tangent segment.",
+              "readingHintVi": "Giải thích vì sao điểm nằm trong đường tròn không thể có tiếp tuyến thực."
+            },
+            {
+              "code": "GEO-CIRC-POW-VIETE-01",
+              "titleEn": "Olympiad proof: invariance by coordinate and Viète",
+              "titleVi": "Chứng minh nâng cao: phương tích không đổi qua Viète",
+              "en": "Write the circle as |X−O|²=R². Choose a unit direction u and parameterise a line through P as X=P+tu. Substitution gives the quadratic t²+2(P−O)·u t+(|P−O|²−R²)=0. By Viète, the product of the directed intersection parameters is |P−O|²−R², independent of u. This proves the general formula and clarifies the signed convention for all point locations, including tangent double roots.",
+              "vi": "Viết đường tròn dưới dạng |X−O|²=R². Với vectơ đơn vị u, tham số hóa đường qua P bởi X=P+tu. Thế vào phương trình đường tròn thu được t²+2(P−O)·u t+(|P−O|²−R²)=0. Theo Viète, tích hai nghiệm (tham số có hướng) bằng |P−O|²−R², không phụ thuộc u. Đây là chứng minh tổng quát, đồng thời giải thích dấu và trường hợp tiếp tuyến là nghiệm kép.",
+              "math": "\\[t^2+2(P-O)\\cdot u\\,t+(|P-O|^2-R^2)=0,\\qquad t_1t_2=|P-O|^2-R^2.\\]",
+              "readingHintEn": "Does the result still hold if the line does not meet the circle in real points? Distinguish the algebraic identity from real intersections.",
+              "readingHintVi": "Nếu đường thẳng không cắt đường tròn tại điểm thực, kết luận đại số còn đúng không? Phân biệt nghiệm đại số với giao điểm thực."
+            },
+            {
+              "code": "GEO-CIRC-POW-RAD-01",
+              "titleEn": "National-team extension: equal powers and radical axes",
+              "titleVi": "Mở rộng đội tuyển: đẳng phương và trục đẳng phương",
+              "en": "For two nonconcentric circles with centres O₁,O₂ and radii R₁,R₂, subtract their power functions. The difference is affine-linear in the coordinates of P; therefore the equal-power locus, when nonempty, is a straight line perpendicular to O₁O₂. For concentric circles with different radii the locus is empty; if the circles coincide every point has equal power. The radical axis often replaces a complicated multi-circle angle chase with an algebraic incidence statement.",
+              "vi": "Cho hai đường tròn không đồng tâm có tâm O₁,O₂ và bán kính R₁,R₂. Lấy hiệu hai hàm phương tích theo P sẽ được một biểu thức affine tuyến tính. Vì thế quỹ tích điểm có hai phương tích bằng nhau (nếu không rỗng) là một đường thẳng vuông góc O₁O₂. Hai đường tròn đồng tâm bán kính khác nhau không có trục đẳng phương; nếu trùng nhau thì mọi điểm đều có phương tích bằng nhau. Công cụ này giúp giải cấu hình nhiều đường tròn ở mức VMO/TST.",
+              "math": "\\[\\operatorname{Pow}_{\\omega_1}(P)=\\operatorname{Pow}_{\\omega_2}(P)\\iff |P-O_1|^2-R_1^2=|P-O_2|^2-R_2^2.\\]",
+              "readingHintEn": "Why is the difference of two squared distances linear in P rather than quadratic?",
+              "readingHintVi": "Vì sao hiệu hai bình phương khoảng cách theo P lại tuyến tính, không còn bậc hai?"
+            }
+          ]
         },
         {
           "id": "A01-C02-S3",
