@@ -1,7 +1,7 @@
-/* Original VI/EN formative questions with traced concept codes. */
+/* Bilingual original V-TALENT assessments with theorem-level learning references. */
 window.VTALENT_MATH_ASSESSMENTS={
-  "version": "C02-S2 original assessment added 2026-11-30",
-  "notes": "New C01-S1 formative set: 20 authored bilingual items (6 easy, 8 intermediate, 6 advanced) with explanations and written proof transfer task. Not IRT-calibrated; source G01–G24 independently checked in CI.",
+  "version": "A01-C02-S3 | 2026-11-30",
+  "notes": "A01-C02-S3: 20 new original bilingual questions source-aligned with newly authored proof workbook; explanations available. Not psychometrically calibrated.",
   "chapters": {
     "A01-C05": {
       "titleEn": "Integrated Olympiad Challenges",
@@ -6599,6 +6599,552 @@ window.VTALENT_MATH_ASSESSMENTS={
             {
               "criterionVi": "Tính trục đẳng phương và kiểm tra suy luận",
               "criterionEn": "Radical-axis derivation and independent checking",
+              "max": 3
+            }
+          ]
+        },
+        {
+          "id": "A01-C02-S3",
+          "titleEn": "Tangency, Chord Distance and Circular Segments",
+          "titleVi": "Tiếp tuyến, khoảng cách đến dây và viên phân tròn",
+          "questions": [
+            {
+              "id": "A01-C02-S3-Q01",
+              "en": "A radius-\\(13\\) circle has a chord at distance \\(5\\) from its centre. Find the chord length.",
+              "vi": "Đường tròn bán kính \\(13\\) có một dây cách tâm \\(5\\). Tính độ dài dây.",
+              "optionsEn": [
+                "24",
+                "12",
+                "20",
+                "26"
+              ],
+              "options": [
+                "24",
+                "12",
+                "20",
+                "26"
+              ],
+              "answer": 0,
+              "explanationEn": "The perpendicular bisects the chord. Half-length \\(\\ell=\\sqrt{13^2-5^2}=12\\), so \\(AB=2\\ell=24\\).",
+              "explanationVi": "Đường vuông góc từ tâm chia đôi dây. Nửa dây \\(\\ell=\\sqrt{13^2-5^2}=12\\), do đó \\(AB=24\\).",
+              "conceptCodes": [
+                "GEO-CIRC-CHORD-01"
+              ],
+              "theoryRef": "A01-C02-S3",
+              "tier": "Foundation",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C02-S3-Q02",
+              "en": "A chord is \\(16\\) units long in a radius-\\(10\\) circle. Find its distance from the centre.",
+              "vi": "Trong đường tròn bán kính \\(10\\), dây dài \\(16\\). Tìm khoảng cách từ tâm đến dây.",
+              "optionsEn": [
+                "6",
+                "8",
+                "12",
+                "16"
+              ],
+              "options": [
+                "6",
+                "8",
+                "12",
+                "16"
+              ],
+              "answer": 0,
+              "explanationEn": "The half-chord is \\(8\\); thus \\(d=\\sqrt{10^2-8^2}=6\\).",
+              "explanationVi": "Nửa dây bằng \\(8\\), nên \\(d=\\sqrt{10^2-8^2}=6\\).",
+              "conceptCodes": [
+                "GEO-CIRC-CHORD-01"
+              ],
+              "theoryRef": "A01-C02-S3",
+              "tier": "Foundation",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C02-S3-Q03",
+              "en": "A chord has length \\(30\\) in a radius-\\(17\\) circle. Find the centre-to-chord distance.",
+              "vi": "Dây dài \\(30\\) trong đường tròn bán kính \\(17\\). Tính khoảng cách đến tâm.",
+              "optionsEn": [
+                "8",
+                "15",
+                "30",
+                "9"
+              ],
+              "options": [
+                "8",
+                "15",
+                "30",
+                "9"
+              ],
+              "answer": 0,
+              "explanationEn": "By the right triangle at the chord midpoint, \\(d=\\sqrt{17^2-15^2}=8\\).",
+              "explanationVi": "Áp dụng Pythagore tại trung điểm dây: \\(d=\\sqrt{17^2-15^2}=8\\).",
+              "conceptCodes": [
+                "GEO-CIRC-CHORD-01"
+              ],
+              "theoryRef": "A01-C02-S3",
+              "tier": "Foundation",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C02-S3-Q04",
+              "en": "A chord has length \\(12\\) and lies \\(8\\) units from the centre. Find the radius.",
+              "vi": "Dây dài \\(12\\) và cách tâm \\(8\\). Tính bán kính.",
+              "optionsEn": [
+                "10",
+                "12",
+                "14",
+                "16"
+              ],
+              "options": [
+                "10",
+                "12",
+                "14",
+                "16"
+              ],
+              "answer": 0,
+              "explanationEn": "Half-chord \\(6\\) and distance \\(8\\) form perpendicular legs: \\(R=\\sqrt{6^2+8^2}=10\\).",
+              "explanationVi": "Nửa dây \\(6\\) và khoảng cách \\(8\\) là hai cạnh góc vuông: \\(R=\\sqrt{6^2+8^2}=10\\).",
+              "conceptCodes": [
+                "GEO-CIRC-CHORD-01"
+              ],
+              "theoryRef": "A01-C02-S3",
+              "tier": "Foundation",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C02-S3-Q05",
+              "en": "In the same radius-\\(13\\) circle, two chords lie at distances \\(5\\) and \\(12\\). Find the ratio of their lengths.",
+              "vi": "Trong cùng đường tròn bán kính \\(13\\), hai dây lần lượt cách tâm \\(5\\) và \\(12\\). Tính tỉ số độ dài.",
+              "optionsEn": [
+                "12:5",
+                "5:12",
+                "24:5",
+                "2:1"
+              ],
+              "options": [
+                "12:5",
+                "5:12",
+                "24:5",
+                "2:1"
+              ],
+              "answer": 0,
+              "explanationEn": "The chords have lengths \\(2\\sqrt{169-25}=24\\) and \\(2\\sqrt{169-144}=10\\). Their ratio is \\(12:5\\).",
+              "explanationVi": "Hai dây dài \\(2\\sqrt{169-25}=24\\) và \\(2\\sqrt{169-144}=10\\). Tỉ số bằng \\(12:5\\).",
+              "conceptCodes": [
+                "GEO-CIRC-CHORD-01"
+              ],
+              "theoryRef": "A01-C02-S3",
+              "tier": "Foundation",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C02-S3-Q06",
+              "en": "Two tangents from the same external point \\(P\\) touch at \\(A,B\\). If \\(PA=15\\), find \\(PB\\).",
+              "vi": "Tiếp tuyến từ cùng điểm ngoài \\(P\\) chạm tại \\(A,B\\). Biết \\(PA=15\\), tìm \\(PB\\).",
+              "optionsEn": [
+                "15",
+                "7",
+                "30",
+                "0"
+              ],
+              "options": [
+                "15",
+                "7",
+                "30",
+                "0"
+              ],
+              "answer": 0,
+              "explanationEn": "Right-triangle congruence gives equal tangent segments, so \\(PB=PA=15\\).",
+              "explanationVi": "Hai tam giác vuông tương ứng bằng nhau, nên \\(PB=PA=15\\).",
+              "conceptCodes": [
+                "GEO-CIRC-TANGENT-01"
+              ],
+              "theoryRef": "A01-C02-S3",
+              "tier": "Foundation",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C02-S3-Q07",
+              "en": "A circle has radius \\(5\\) and tangent \\(PT=12\\). Determine \\(OP\\).",
+              "vi": "Đường tròn bán kính \\(5\\) có tiếp tuyến \\(PT=12\\). Tính \\(OP\\).",
+              "optionsEn": [
+                "13",
+                "12",
+                "17",
+                "7"
+              ],
+              "options": [
+                "13",
+                "12",
+                "17",
+                "7"
+              ],
+              "answer": 0,
+              "explanationEn": "Because \\(OT\\perp PT\\), \\(OP=\\sqrt{5^2+12^2}=13\\).",
+              "explanationVi": "Vì \\(OT\\perp PT\\), suy ra \\(OP=\\sqrt{5^2+12^2}=13\\).",
+              "conceptCodes": [
+                "GEO-CIRC-TANGENT-01"
+              ],
+              "theoryRef": "A01-C02-S3",
+              "tier": "Foundation",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C02-S3-Q08",
+              "en": "An external point satisfies \\(OP=25\\) for a circle of radius \\(7\\). Find its tangent length.",
+              "vi": "Điểm ngoài có \\(OP=25\\) đối với đường tròn bán kính \\(7\\). Tính độ dài tiếp tuyến.",
+              "optionsEn": [
+                "24",
+                "18",
+                "25",
+                "32"
+              ],
+              "options": [
+                "24",
+                "18",
+                "25",
+                "32"
+              ],
+              "answer": 0,
+              "explanationEn": "The right triangle gives \\(PT=\\sqrt{25^2-7^2}=24\\).",
+              "explanationVi": "Tam giác vuông cho \\(PT=\\sqrt{25^2-7^2}=24\\).",
+              "conceptCodes": [
+                "GEO-CIRC-TANGENT-01"
+              ],
+              "theoryRef": "A01-C02-S3",
+              "tier": "Intermediate",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C02-S3-Q09",
+              "en": "Two tangents form angle \\(\\angle APB=60^\\circ\\) at an external point. Find the smaller central angle \\(\\angle AOB\\).",
+              "vi": "Hai tiếp tuyến tạo góc ngoài \\(\\angle APB=60^\\circ\\). Tính góc ở tâm nhỏ \\(\\angle AOB\\).",
+              "optionsEn": [
+                "120°",
+                "60°",
+                "90°",
+                "150°"
+              ],
+              "options": [
+                "120°",
+                "60°",
+                "90°",
+                "150°"
+              ],
+              "answer": 0,
+              "explanationEn": "In quadrilateral \\(OAPB\\) the angles at the tangent points are right; therefore \\(\\angle AOB=180^\\circ-60^\\circ=120^\\circ\\).",
+              "explanationVi": "Trong tứ giác \\(OAPB\\) hai góc tại tiếp điểm vuông; suy ra \\(\\angle AOB=180^\\circ-60^\\circ=120^\\circ\\).",
+              "conceptCodes": [
+                "GEO-CIRC-TANGENT-01"
+              ],
+              "theoryRef": "A01-C02-S3",
+              "tier": "Intermediate",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C02-S3-Q10",
+              "en": "A circle has radius \\(10\\) and \\(OP=26\\) for an external point. Find the sum of its two tangent segments.",
+              "vi": "Đường tròn bán kính \\(10\\) có điểm ngoài thỏa \\(OP=26\\). Tính tổng hai đoạn tiếp tuyến.",
+              "optionsEn": [
+                "48",
+                "24",
+                "36",
+                "52"
+              ],
+              "options": [
+                "48",
+                "24",
+                "36",
+                "52"
+              ],
+              "answer": 0,
+              "explanationEn": "Each tangent is \\(\\sqrt{26^2-10^2}=24\\). The two equal lengths sum to \\(48\\).",
+              "explanationVi": "Mỗi đoạn tiếp tuyến dài \\(\\sqrt{26^2-10^2}=24\\). Hai đoạn có tổng \\(48\\).",
+              "conceptCodes": [
+                "GEO-CIRC-TANGENT-01"
+              ],
+              "theoryRef": "A01-C02-S3",
+              "tier": "Intermediate",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C02-S3-Q11",
+              "en": "A radius-\\(12\\) circle has a minor central angle \\(60^\\circ\\). Determine the minor circular-segment area.",
+              "vi": "Viên phân nhỏ của đường tròn bán kính \\(12\\) có góc ở tâm \\(60^\\circ\\). Tính diện tích.",
+              "optionsEn": [
+                "24π−36√3",
+                "24π+36√3",
+                "48π−36√3",
+                "24π"
+              ],
+              "options": [
+                "24π−36√3",
+                "24π+36√3",
+                "48π−36√3",
+                "24π"
+              ],
+              "answer": 0,
+              "explanationEn": "Sector: \\(24\\pi\\); central triangle: \\(36\\sqrt3\\). Difference: \\(S=24\\pi-36\\sqrt3\\).",
+              "explanationVi": "Quạt tròn: \\(24\\pi\\); tam giác ở tâm: \\(36\\sqrt3\\). Hiệu: \\(S=24\\pi-36\\sqrt3\\).",
+              "conceptCodes": [
+                "GEO-CIRC-SEGMENT-01"
+              ],
+              "theoryRef": "A01-C02-S3",
+              "tier": "Intermediate",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C02-S3-Q12",
+              "en": "Find the minor segment area for \\(R=10\\) and \\(\\theta=90^\\circ\\).",
+              "vi": "Tìm diện tích viên phân nhỏ khi \\(R=10\\) và \\(\\theta=90^\\circ\\).",
+              "optionsEn": [
+                "25π−50",
+                "25π+50",
+                "25π",
+                "50π−25"
+              ],
+              "options": [
+                "25π−50",
+                "25π+50",
+                "25π",
+                "50π−25"
+              ],
+              "answer": 0,
+              "explanationEn": "The quarter-sector has area \\(25\\pi\\); the triangle has area \\(50\\). Hence \\(S=25\\pi-50\\).",
+              "explanationVi": "Diện tích quạt một phần tư là \\(25\\pi\\), tam giác bằng \\(50\\). Vậy \\(S=25\\pi-50\\).",
+              "conceptCodes": [
+                "GEO-CIRC-SEGMENT-01"
+              ],
+              "theoryRef": "A01-C02-S3",
+              "tier": "Intermediate",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C02-S3-Q13",
+              "en": "Compute the minor segment area of a radius-\\(6\\) circle for central angle \\(120^\\circ\\).",
+              "vi": "Tính diện tích viên phân nhỏ bán kính \\(6\\) với góc ở tâm \\(120^\\circ\\).",
+              "optionsEn": [
+                "12π−9√3",
+                "12π+9√3",
+                "12π−18√3",
+                "9√3"
+              ],
+              "options": [
+                "12π−9√3",
+                "12π+9√3",
+                "12π−18√3",
+                "9√3"
+              ],
+              "answer": 0,
+              "explanationEn": "Subtract triangle from sector: \\(S=12\\pi-\\frac12(36)\\sin120^\\circ=12\\pi-9\\sqrt3\\).",
+              "explanationVi": "Lấy quạt tròn trừ tam giác: \\(S=12\\pi-\\frac12(36)\\sin120^\\circ=12\\pi-9\\sqrt3\\).",
+              "conceptCodes": [
+                "GEO-CIRC-SEGMENT-01"
+              ],
+              "theoryRef": "A01-C02-S3",
+              "tier": "Intermediate",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C02-S3-Q14",
+              "en": "With \\(R=8\\) and minor central angle \\(60^\\circ\\), find the chord length and segment area.",
+              "vi": "Với \\(R=8\\) và góc ở tâm nhỏ \\(60^\\circ\\), tính độ dài dây và diện tích viên phân.",
+              "optionsEn": [
+                "c=8; S=32π/3−16√3",
+                "c=16; S=32π/3−16√3",
+                "c=8; S=32π/3+16√3",
+                "c=4; S=16π/3−16√3"
+              ],
+              "options": [
+                "c=8; S=32π/3−16√3",
+                "c=16; S=32π/3−16√3",
+                "c=8; S=32π/3+16√3",
+                "c=4; S=16π/3−16√3"
+              ],
+              "answer": 0,
+              "explanationEn": "The chord is \\(2R\\sin30^\\circ=8\\). The segment area is \\(S=\\frac{32\\pi}{3}-16\\sqrt3\\).",
+              "explanationVi": "Dây dài \\(2R\\sin30^\\circ=8\\). Diện tích viên phân là \\(S=\\frac{32\\pi}{3}-16\\sqrt3\\).",
+              "conceptCodes": [
+                "GEO-CIRC-CHORD-ANGLE-01"
+              ],
+              "theoryRef": "A01-C02-S3",
+              "tier": "Intermediate",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C02-S3-Q15",
+              "en": "Find the minor segment area for \\(R=6\\) and \\(\\theta=150^\\circ\\).",
+              "vi": "Tính diện tích viên phân nhỏ khi \\(R=6\\) và \\(\\theta=150^\\circ\\).",
+              "optionsEn": [
+                "15π−9",
+                "15π+9",
+                "15π",
+                "30π−9"
+              ],
+              "options": [
+                "15π−9",
+                "15π+9",
+                "15π",
+                "30π−9"
+              ],
+              "answer": 0,
+              "explanationEn": "Sector area \\(15\\pi\\), triangle area \\(9\\). Thus \\(S=15\\pi-9\\).",
+              "explanationVi": "Quạt tròn có diện tích \\(15\\pi\\), tam giác bằng \\(9\\). Vậy \\(S=15\\pi-9\\).",
+              "conceptCodes": [
+                "GEO-CIRC-SEGMENT-01"
+              ],
+              "theoryRef": "A01-C02-S3",
+              "tier": "Advanced",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C02-S3-Q16",
+              "en": "A radius-\\(6\\) minor segment subtends \\(60^\\circ\\). If the radius doubles, determine the new segment area.",
+              "vi": "Viên phân nhỏ bán kính \\(6\\) chắn \\(60^\\circ\\). Khi gấp đôi bán kính, diện tích mới bằng bao nhiêu?",
+              "optionsEn": [
+                "24π−36√3",
+                "6π−9√3",
+                "12π−18√3",
+                "24π+36√3"
+              ],
+              "options": [
+                "24π−36√3",
+                "6π−9√3",
+                "12π−18√3",
+                "24π+36√3"
+              ],
+              "answer": 0,
+              "explanationEn": "Initially \\(S_1=6\\pi-9\\sqrt3\\). Areas scale by the square of the radius ratio; hence \\(S_2=4S_1=24\\pi-36\\sqrt3\\).",
+              "explanationVi": "Ban đầu \\(S_1=6\\pi-9\\sqrt3\\). Diện tích tỉ lệ với bình phương tỉ lệ bán kính: \\(S_2=4S_1=24\\pi-36\\sqrt3\\).",
+              "conceptCodes": [
+                "GEO-CIRC-SEGMENT-01"
+              ],
+              "theoryRef": "A01-C02-S3",
+              "tier": "Advanced",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C02-S3-Q17",
+              "en": "Which conclusion follows from congruence of the two right triangles formed by radii to tangent points?",
+              "vi": "Kết luận nào suy ra từ tính bằng nhau của hai tam giác vuông tạo bởi bán kính tới tiếp điểm?",
+              "optionsEn": [
+                "PA=PB",
+                "PA=OP",
+                "PA+PB=R",
+                "PA=R"
+              ],
+              "options": [
+                "PA=PB",
+                "PA=OP",
+                "PA+PB=R",
+                "PA=R"
+              ],
+              "answer": 0,
+              "explanationEn": "The radii to the tangent points are perpendicular to both tangents. Right triangles \\(OAP,OBP\\) have common hypotenuse \\(OP\\) and legs \\(OA=OB\\). Hypotenuse–leg congruence yields \\(PA=PB\\).",
+              "explanationVi": "Hai bán kính tại tiếp điểm vuông góc hai tiếp tuyến. Hai tam giác vuông \\(OAP,OBP\\) có cạnh huyền chung \\(OP\\) và \\(OA=OB\\). Theo cạnh huyền–cạnh góc vuông, \\(PA=PB\\).",
+              "conceptCodes": [
+                "GEO-CIRC-TANGENT-01"
+              ],
+              "theoryRef": "A01-C02-S3",
+              "tier": "Advanced",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C02-S3-Q18",
+              "en": "Which expression correctly gives the chord length in a circle of radius R when its perpendicular centre-distance is d?",
+              "vi": "Công thức nào cho đúng độ dài dây của đường tròn bán kính R khi khoảng cách vuông góc từ tâm tới dây bằng d?",
+              "optionsEn": [
+                "AB=2√(R²−d²)",
+                "AB=√(R²−d²)",
+                "AB=2√(R²+d²)",
+                "AB=2(R−d)"
+              ],
+              "options": [
+                "AB=2√(R²−d²)",
+                "AB=√(R²−d²)",
+                "AB=2√(R²+d²)",
+                "AB=2(R−d)"
+              ],
+              "answer": 0,
+              "explanationEn": "Let \\(M\\) be the foot from \\(O\\) onto chord \\(AB\\). Congruent right triangles \\(OMA,OMB\\) give \\(AM=MB\\). Then \\(AM^2=R^2-d^2\\), so \\(AB=2\\sqrt{R^2-d^2}\\).",
+              "explanationVi": "Gọi \\(M\\) là chân đường vuông góc từ \\(O\\) đến dây \\(AB\\). Hai tam giác vuông \\(OMA,OMB\\) bằng nhau nên \\(AM=MB\\). Do đó \\(AM^2=R^2-d^2\\), suy ra \\(AB=2\\sqrt{R^2-d^2}\\).",
+              "conceptCodes": [
+                "GEO-CIRC-CHORD-01"
+              ],
+              "theoryRef": "A01-C02-S3",
+              "tier": "Advanced",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C02-S3-Q19",
+              "en": "For 0≤d₁<d₂<R in the same circle, which chord-length statement is correct?",
+              "vi": "Trong cùng đường tròn, với 0≤d₁<d₂<R, kết luận nào về độ dài dây là đúng?",
+              "optionsEn": [
+                "The nearer chord is longer",
+                "The farther chord is longer",
+                "Their lengths are always equal",
+                "No relation can be established"
+              ],
+              "options": [
+                "Dây gần tâm dài hơn",
+                "Dây xa tâm dài hơn",
+                "Hai dây luôn bằng nhau",
+                "Không thể suy ra quan hệ"
+              ],
+              "answer": 0,
+              "explanationEn": "For \\(0\\le d_1<d_2<R\\), \\(L(d)^2=4(R^2-d^2)\\) gives \\(L(d_1)^2>L(d_2)^2\\). As both lengths are positive, \\(L(d_1)>L(d_2)\\).",
+              "explanationVi": "Với \\(0\\le d_1<d_2<R\\), công thức \\(L(d)^2=4(R^2-d^2)\\) cho \\(L(d_1)^2>L(d_2)^2\\). Vì hai độ dài dương, \\(L(d_1)>L(d_2)\\).",
+              "conceptCodes": [
+                "GEO-CIRC-CHORD-01"
+              ],
+              "theoryRef": "A01-C02-S3",
+              "tier": "Advanced",
+              "origin": "original_teaching"
+            },
+            {
+              "id": "A01-C02-S3-Q20",
+              "en": "An ideal circular optical aperture has radius \\(10\\,\\mathrm{cm}\\) and a chord subtending \\(60^\\circ\\). Determine the circular cap area; explain why sector-only counting overestimates.",
+              "vi": "Khẩu độ quang học lý tưởng hình tròn bán kính \\(10\\,\\mathrm{cm}\\) bị chắn bởi dây tạo góc ở tâm \\(60^\\circ\\). Tính diện tích viên phân và giải thích việc lấy quạt tròn sẽ tính thừa.",
+              "optionsEn": [
+                "50π/3−25√3",
+                "50π/3",
+                "50π/3+25√3",
+                "25π/3−25√3"
+              ],
+              "options": [
+                "50π/3−25√3",
+                "50π/3",
+                "50π/3+25√3",
+                "25π/3−25√3"
+              ],
+              "answer": 0,
+              "explanationEn": "The sector is \\(\\frac{50\\pi}{3}\\,\\mathrm{cm}^2\\) and the central triangle is \\(25\\sqrt3\\,\\mathrm{cm}^2\\). The circular cap is \\(\\frac{50\\pi}{3}-25\\sqrt3\\,\\mathrm{cm}^2\\). Sector-only counting overestimates by that triangular area.",
+              "explanationVi": "Quạt tròn có diện tích \\(\\frac{50\\pi}{3}\\,\\mathrm{cm}^2\\) còn tam giác ở tâm bằng \\(25\\sqrt3\\,\\mathrm{cm}^2\\). Diện tích viên phân là \\(\\frac{50\\pi}{3}-25\\sqrt3\\,\\mathrm{cm}^2\\). Chỉ dùng diện tích quạt sẽ tính thừa phần tam giác.",
+              "conceptCodes": [
+                "GEO-CIRC-SEGMENT-01"
+              ],
+              "theoryRef": "A01-C02-S3",
+              "tier": "Advanced",
+              "origin": "original_teaching"
+            }
+          ],
+          "writtenTaskEn": "Without using calculus, prove that the perpendicular from a circle centre bisects its chord and deduce the chord-length formula. Derive the minor segment area from sector minus triangle for angles in degrees, then verify a radius-10 cm, 60° optical cap result and discuss two model assumptions.",
+          "writtenTaskVi": "Không dùng vi phân, chứng minh đường vuông góc từ tâm chia đôi dây rồi thiết lập công thức độ dài dây. Suy ra diện tích viên phân nhỏ bằng quạt tròn trừ tam giác với góc đo độ. Tính viên phân khẩu độ quang học bán kính 10 cm, góc 60°, và nêu hai giả thiết mô hình.",
+          "rubric": [
+            {
+              "criterionEn": "Correct domain and congruence proof",
+              "criterionVi": "Đúng miền áp dụng và chứng minh tam giác bằng nhau",
+              "max": 3
+            },
+            {
+              "criterionEn": "Correct sector-minus-triangle derivation",
+              "criterionVi": "Suy ra đúng quạt tròn trừ tam giác",
+              "max": 4
+            },
+            {
+              "criterionEn": "Transfer, units and modelling limits",
+              "criterionVi": "Chuyển giao, đơn vị và giới hạn mô hình",
               "max": 3
             }
           ]
