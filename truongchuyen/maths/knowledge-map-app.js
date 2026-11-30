@@ -4,7 +4,7 @@ var d=window.VTALENT_KNOWLEDGE_GRAPH;if(!d)return;
 var grade=document.getElementById("kmGrade"),level=document.getElementById("kmLevel"),search=document.getElementById("kmSearch"),svg=document.getElementById("kmDiagram");
 var lang=new URLSearchParams(location.search).get("lang")==="en"?"en":"vi";
 for(var i=4;i<=12;i++){var o=document.createElement("option");o.value=i;o.textContent="Grade "+i;grade.appendChild(o);}
-var requestedGrade=new URLSearchParams(location.search).get("grade");if(requestedGrade&&+requestedGrade>=4&&+requestedGrade<=12)grade.value=requestedGrade;else grade.value="8";
+var requestedGrade=new URLSearchParams(location.search).get("grade");if(requestedGrade&&+requestedGrade>=4&&+requestedGrade<=12)grade.value=requestedGrade;else grade.value=(new URLSearchParams(location.search).has("code")?"all":"8");
 d.levels.forEach(function(l){var o=document.createElement("option");o.value=l.id;o.textContent="Level "+l.id;level.appendChild(o);});
 var esc=function(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");};
 function render(){
