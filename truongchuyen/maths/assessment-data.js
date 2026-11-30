@@ -1,6 +1,6 @@
-/* Original VI/EN mathematics assessments with concept-linked full explanations */
+/* V-TALENT original EN/VIE assessment bank, source-linked and human-review pending. */
 window.VTALENT_MATH_ASSESSMENTS={
-  "version": "A01-C02-S3 | 2026-11-30",
+  "version": "A01-C03-S2 20 original transformation items · 2026-12-01",
   "notes": "A01-C02-S3: 20 new original bilingual questions source-aligned with newly authored proof workbook; explanations available. Not psychometrically calibrated.",
   "chapters": {
     "A01-C05": {
@@ -7715,6 +7715,557 @@ window.VTALENT_MATH_ASSESSMENTS={
             {
               "criterionEn": "Transfer and units",
               "criterionVi": "Chuyển giao và đơn vị",
+              "max": 2
+            }
+          ]
+        },
+        {
+          "id": "A01-C03-S2",
+          "titleEn": "Homothety, Rotation and Transformation Strategy",
+          "titleVi": "Phép vị tự, phép quay và chiến lược biến hình",
+          "questions": [
+            {
+              "id": "A01-C03-S2-Q01",
+              "en": "The homothety \\(H_{O,3}\\), where \\(O=(0,0)\\), maps \\(P=(2,-1)\\) to which point?",
+              "vi": "Phép vị tự \\(H_{O,3}\\), với \\(O=(0,0)\\), biến \\(P=(2,-1)\\) thành điểm nào?",
+              "optionsEn": [
+                "(2,−3)",
+                "(6,3)",
+                "(6,−3)",
+                "(−6,3)"
+              ],
+              "options": [
+                "(2,−3)",
+                "(6,3)",
+                "(6,−3)",
+                "(−6,3)"
+              ],
+              "answer": 2,
+              "explanationEn": "Multiply the displacement vector from O by 3: \\(P'=(3\\cdot2,3\\cdot(-1))=(6,-3)\\).",
+              "explanationVi": "Nhân vectơ từ tâm O với 3: \\(P'=(3\\cdot2,3\\cdot(-1))=(6,-3)\\).",
+              "conceptCodes": [
+                "GEO-TRF-HOM-01"
+              ],
+              "theoryRef": "A01-C03-S2",
+              "tier": "Foundation",
+              "origin": "author_original_2026_12_01"
+            },
+            {
+              "id": "A01-C03-S2-Q02",
+              "en": "Under \\(H_{O,-2}\\) centred at the origin, what is the image of \\(A=(-3,4)\\)?",
+              "vi": "Dưới vị tự \\(H_{O,-2}\\) tâm gốc tọa độ, ảnh của \\(A=(-3,4)\\) là gì?",
+              "optionsEn": [
+                "(−6,8)",
+                "(6,−8)",
+                "(−6,−8)",
+                "(6,8)"
+              ],
+              "options": [
+                "(−6,8)",
+                "(6,−8)",
+                "(−6,−8)",
+                "(6,8)"
+              ],
+              "answer": 1,
+              "explanationEn": "Apply the signed factor to both coordinates: \\((-2)(-3,4)=(6,-8)\\). The negative factor reverses rays from O.",
+              "explanationVi": "Nhân cả hai tọa độ với tỉ số có dấu: \\((-2)(-3,4)=(6,-8)\\). Tỉ số âm đảo tia xuất phát từ O.",
+              "conceptCodes": [
+                "GEO-TRF-HOM-01"
+              ],
+              "theoryRef": "A01-C03-S2",
+              "tier": "Foundation",
+              "origin": "author_original_2026_12_01"
+            },
+            {
+              "id": "A01-C03-S2-Q03",
+              "en": "A homothety centred at \\(C=(1,-1)\\) with ratio \\(1/2\\) sends \\(P=(7,3)\\) to which image?",
+              "vi": "Phép vị tự tâm \\(C=(1,-1)\\) tỉ số \\(1/2\\) biến \\(P=(7,3)\\) thành điểm nào?",
+              "optionsEn": [
+                "(4,1)",
+                "(7/2,3/2)",
+                "(3,2)",
+                "(−2,−3)"
+              ],
+              "options": [
+                "(4,1)",
+                "(7/2,3/2)",
+                "(3,2)",
+                "(−2,−3)"
+              ],
+              "answer": 0,
+              "explanationEn": "Use the correct centre: \\(P'=C+\\tfrac12(P-C)=(1,-1)+\\tfrac12(6,4)=(4,1)\\).",
+              "explanationVi": "Dùng đúng tâm: \\(P'=C+\\tfrac12(P-C)=(1,-1)+\\tfrac12(6,4)=(4,1)\\).",
+              "conceptCodes": [
+                "GEO-TRF-HOM-01"
+              ],
+              "theoryRef": "A01-C03-S2",
+              "tier": "Foundation",
+              "origin": "author_original_2026_12_01"
+            },
+            {
+              "id": "A01-C03-S2-Q04",
+              "en": "A nondegenerate segment of length 5 is transformed by a homothety of ratio \\(k=-3\\). Its image has length:",
+              "vi": "Một đoạn dài 5 được biến qua phép vị tự tỉ số \\(k=-3\\). Độ dài ảnh bằng:",
+              "optionsEn": [
+                "−15",
+                "5/3",
+                "5",
+                "15"
+              ],
+              "options": [
+                "−15",
+                "5/3",
+                "5",
+                "15"
+              ],
+              "answer": 3,
+              "explanationEn": "Lengths multiply by \\(|k|=3\\), not by signed k, hence \\(5\\cdot3=15\\).",
+              "explanationVi": "Độ dài nhân với \\(|k|=3\\), không dùng trực tiếp dấu âm: \\(5\\cdot3=15\\).",
+              "conceptCodes": [
+                "GEO-TRF-SCALE-01"
+              ],
+              "theoryRef": "A01-C03-S2",
+              "tier": "Foundation",
+              "origin": "author_original_2026_12_01"
+            },
+            {
+              "id": "A01-C03-S2-Q05",
+              "en": "A triangle of area \\(45\\) is mapped by a homothety with ratio \\(2/3\\). What is its image area?",
+              "vi": "Tam giác diện tích \\(45\\) qua phép vị tự tỉ số \\(2/3\\). Tính diện tích ảnh.",
+              "optionsEn": [
+                "30",
+                "45/2",
+                "20",
+                "10"
+              ],
+              "options": [
+                "30",
+                "45/2",
+                "20",
+                "10"
+              ],
+              "answer": 2,
+              "explanationEn": "The area factor is the square of the length factor: \\(45(2/3)^2=45(4/9)=20\\).",
+              "explanationVi": "Hệ số diện tích bằng bình phương hệ số độ dài: \\(45(2/3)^2=45(4/9)=20\\).",
+              "conceptCodes": [
+                "GEO-TRF-SCALE-01"
+              ],
+              "theoryRef": "A01-C03-S2",
+              "tier": "Foundation",
+              "origin": "author_original_2026_12_01"
+            },
+            {
+              "id": "A01-C03-S2-Q06",
+              "en": "The circle with centre \\((3,2)\\), radius 4, is mapped by \\(H_{O,-1/2}\\), \\(O=(0,0)\\). Identify the image circle.",
+              "vi": "Đường tròn tâm \\((3,2)\\), bán kính 4, qua vị tự \\(H_{O,-1/2}\\), \\(O=(0,0)\\). Xác định ảnh.",
+              "optionsEn": [
+                "Centre (3/2,1), radius 2",
+                "Centre (−3/2,−1), radius 2",
+                "Centre (−3/2,−1), radius −2",
+                "Centre (−6,−4), radius 8"
+              ],
+              "options": [
+                "Tâm (3/2,1), bán kính 2",
+                "Tâm (−3/2,−1), bán kính 2",
+                "Tâm (−3/2,−1), bán kính −2",
+                "Tâm (−6,−4), bán kính 8"
+              ],
+              "answer": 1,
+              "explanationEn": "The centre maps by the signed factor to \\((-3/2,-1)\\); the radius scales by the absolute factor to \\(|-1/2|4=2\\).",
+              "explanationVi": "Tâm nhân với tỉ số có dấu thành \\((-3/2,-1)\\); bán kính nhân với trị tuyệt đối thành \\(|-1/2|4=2\\).",
+              "conceptCodes": [
+                "GEO-TRF-SCALE-01"
+              ],
+              "theoryRef": "A01-C03-S2",
+              "tier": "Intermediate",
+              "origin": "author_original_2026_12_01"
+            },
+            {
+              "id": "A01-C03-S2-Q07",
+              "en": "For a planar homothety with \\(k=-2\\), which orientation statement is correct for an ordered nondegenerate triangle?",
+              "vi": "Trong mặt phẳng, vị tự \\(k=-2\\) có tính chất nào đối với định hướng của tam giác không suy biến có thứ tự đỉnh?",
+              "optionsEn": [
+                "It preserves orientation because its determinant is 4.",
+                "It reverses orientation because k<0.",
+                "It always collapses the triangle.",
+                "It changes orientation only for obtuse triangles."
+              ],
+              "options": [
+                "Bảo toàn định hướng vì định thức bằng 4.",
+                "Đảo định hướng vì k<0.",
+                "Luôn làm tam giác suy biến.",
+                "Chỉ đảo định hướng với tam giác tù."
+              ],
+              "answer": 0,
+              "explanationEn": "The linear matrix is \\(-2I\\); its planar determinant is \\((-2)^2=4>0\\). A negative homothety is a half-turn plus enlargement, not a reflection.",
+              "explanationVi": "Ma trận là \\(-2I\\), định thức mặt phẳng \\((-2)^2=4>0\\). Vị tự âm tương đương quay nửa vòng rồi phóng to, không phải đối xứng trục.",
+              "conceptCodes": [
+                "GEO-TRF-SCALE-01"
+              ],
+              "theoryRef": "A01-C03-S2",
+              "tier": "Advanced",
+              "origin": "author_original_2026_12_01"
+            },
+            {
+              "id": "A01-C03-S2-Q08",
+              "en": "In \\(\\triangle ABC\\), M and N are the midpoints of AB and AC. If \\(BC=18\\), find \\(MN\\).",
+              "vi": "Trong \\(\\triangle ABC\\), M,N lần lượt là trung điểm AB,AC. Biết \\(BC=18\\), tìm \\(MN\\).",
+              "optionsEn": [
+                "18",
+                "36",
+                "6",
+                "9"
+              ],
+              "options": [
+                "18",
+                "36",
+                "6",
+                "9"
+              ],
+              "answer": 3,
+              "explanationEn": "Homothety \\(H_{A,1/2}\\) maps \\(B\\to M,C\\to N\\), so \\(MN=\\tfrac12 BC=9\\) and \\(MN\\parallel BC\\).",
+              "explanationVi": "Vị tự \\(H_{A,1/2}\\) biến \\(B\\to M,C\\to N\\), suy ra \\(MN=\\tfrac12BC=9\\) và \\(MN\\parallel BC\\).",
+              "conceptCodes": [
+                "GEO-TRF-MID-01"
+              ],
+              "theoryRef": "A01-C03-S2",
+              "tier": "Intermediate",
+              "origin": "author_original_2026_12_01"
+            },
+            {
+              "id": "A01-C03-S2-Q09",
+              "en": "Rotate the vector \\((4,-3)\\) counterclockwise by \\(90^\\circ\\) about the origin. The result is:",
+              "vi": "Quay vectơ \\((4,-3)\\) ngược chiều kim đồng hồ \\(90^\\circ\\) quanh gốc. Kết quả là:",
+              "optionsEn": [
+                "(−3,−4)",
+                "(−4,3)",
+                "(3,4)",
+                "(4,3)"
+              ],
+              "options": [
+                "(−3,−4)",
+                "(−4,3)",
+                "(3,4)",
+                "(4,3)"
+              ],
+              "answer": 2,
+              "explanationEn": "The +90° rule is \\((x,y)\\mapsto(-y,x)\\); hence \\((4,-3)\\mapsto(3,4)\\).",
+              "explanationVi": "Quy tắc +90°: \\((x,y)\\mapsto(-y,x)\\), suy ra \\((4,-3)\\mapsto(3,4)\\).",
+              "conceptCodes": [
+                "GEO-TRF-ROT-01"
+              ],
+              "theoryRef": "A01-C03-S2",
+              "tier": "Foundation",
+              "origin": "author_original_2026_12_01"
+            },
+            {
+              "id": "A01-C03-S2-Q10",
+              "en": "A clockwise \\(90^\\circ\\) rotation about the origin maps \\((5,2)\\) to:",
+              "vi": "Phép quay \\(90^\\circ\\) cùng chiều kim đồng hồ quanh gốc biến \\((5,2)\\) thành:",
+              "optionsEn": [
+                "(2,−5)",
+                "(−2,5)",
+                "(−5,−2)",
+                "(5,−2)"
+              ],
+              "options": [
+                "(2,−5)",
+                "(−2,5)",
+                "(−5,−2)",
+                "(5,−2)"
+              ],
+              "answer": 0,
+              "explanationEn": "A clockwise quarter-turn is \\((x,y)\\mapsto(y,-x)\\), giving \\((2,-5)\\).",
+              "explanationVi": "Quay một góc vuông cùng chiều là \\((x,y)\\mapsto(y,-x)\\), được \\((2,-5)\\).",
+              "conceptCodes": [
+                "GEO-TRF-ROT-01"
+              ],
+              "theoryRef": "A01-C03-S2",
+              "tier": "Foundation",
+              "origin": "author_original_2026_12_01"
+            },
+            {
+              "id": "A01-C03-S2-Q11",
+              "en": "Rotate \\(X=(4,2)\\) by \\(+90^\\circ\\) about \\(C=(1,2)\\). Find \\(X'\\).",
+              "vi": "Quay \\(X=(4,2)\\) góc \\(+90^\\circ\\) quanh \\(C=(1,2)\\). Tìm \\(X'\\).",
+              "optionsEn": [
+                "(−2,4)",
+                "(1,5)",
+                "(5,1)",
+                "(1,−1)"
+              ],
+              "options": [
+                "(−2,4)",
+                "(1,5)",
+                "(5,1)",
+                "(1,−1)"
+              ],
+              "answer": 1,
+              "explanationEn": "The centre-relative vector \\(X-C=(3,0)\\) rotates to \\((0,3)\\); therefore \\(X'=C+(0,3)=(1,5)\\).",
+              "explanationVi": "Vectơ tương đối \\(X-C=(3,0)\\) quay thành \\((0,3)\\); suy ra \\(X'=C+(0,3)=(1,5)\\).",
+              "conceptCodes": [
+                "GEO-TRF-ROT-01"
+              ],
+              "theoryRef": "A01-C03-S2",
+              "tier": "Intermediate",
+              "origin": "author_original_2026_12_01"
+            },
+            {
+              "id": "A01-C03-S2-Q12",
+              "en": "A \\(180^\\circ\\) rotation about \\(C=(1,2)\\) maps \\(A=(5,-1)\\) to:",
+              "vi": "Phép quay \\(180^\\circ\\) quanh \\(C=(1,2)\\) biến \\(A=(5,-1)\\) thành:",
+              "optionsEn": [
+                "(3,1)",
+                "(−5,1)",
+                "(−3,−5)",
+                "(−3,5)"
+              ],
+              "options": [
+                "(3,1)",
+                "(−5,1)",
+                "(−3,−5)",
+                "(−3,5)"
+              ],
+              "answer": 3,
+              "explanationEn": "A half-turn obeys \\(A'=2C-A=(2,4)-(5,-1)=(-3,5)\\).",
+              "explanationVi": "Đối xứng tâm thỏa \\(A'=2C-A=(2,4)-(5,-1)=(-3,5)\\).",
+              "conceptCodes": [
+                "GEO-TRF-INV-01"
+              ],
+              "theoryRef": "A01-C03-S2",
+              "tier": "Intermediate",
+              "origin": "author_original_2026_12_01"
+            },
+            {
+              "id": "A01-C03-S2-Q13",
+              "en": "Rotate \\(A=(4,0)\\) through \\(+60^\\circ\\) about the origin. What is its image?",
+              "vi": "Quay \\(A=(4,0)\\) góc \\(+60^\\circ\\) quanh gốc. Ảnh của A là:",
+              "optionsEn": [
+                "(2,−2√3)",
+                "(4,2√3)",
+                "(2,2√3)",
+                "(−2,2√3)"
+              ],
+              "options": [
+                "(2,−2√3)",
+                "(4,2√3)",
+                "(2,2√3)",
+                "(−2,2√3)"
+              ],
+              "answer": 2,
+              "explanationEn": "Use \\((4\\cos60^\\circ,4\\sin60^\\circ)=(2,2\\sqrt3)\\). The image vector has unchanged length 4.",
+              "explanationVi": "Dùng \\((4\\cos60^\\circ,4\\sin60^\\circ)=(2,2\\sqrt3)\\); vectơ ảnh vẫn dài 4.",
+              "conceptCodes": [
+                "GEO-TRF-ROT-01"
+              ],
+              "theoryRef": "A01-C03-S2",
+              "tier": "Intermediate",
+              "origin": "author_original_2026_12_01"
+            },
+            {
+              "id": "A01-C03-S2-Q14",
+              "en": "Which property separates a rotation from a reflection of the plane?",
+              "vi": "Tính chất nào phân biệt phép quay với phép đối xứng trục trên mặt phẳng?",
+              "optionsEn": [
+                "Rotation changes all lengths.",
+                "Reflection always changes areas.",
+                "Rotation may collapse triangles.",
+                "Rotation preserves orientation; reflection reverses it."
+              ],
+              "options": [
+                "Phép quay đổi mọi độ dài.",
+                "Đối xứng trục luôn đổi diện tích.",
+                "Phép quay có thể làm tam giác suy biến.",
+                "Quay bảo toàn định hướng; đối xứng trục đảo định hướng."
+              ],
+              "answer": 3,
+              "explanationEn": "Both are length-preserving, but rotation has determinant +1 and reflection determinant −1. Thus their effects on orientation differ.",
+              "explanationVi": "Cả hai bảo toàn độ dài, nhưng phép quay có định thức +1, đối xứng trục có định thức −1, nên khác định hướng.",
+              "conceptCodes": [
+                "GEO-TRF-INV-01"
+              ],
+              "theoryRef": "A01-C03-S2",
+              "tier": "Advanced",
+              "origin": "author_original_2026_12_01"
+            },
+            {
+              "id": "A01-C03-S2-Q15",
+              "en": "A +90° rotation followed by a −90° rotation about the same centre is equivalent to:",
+              "vi": "Quay +90° rồi quay −90° quanh cùng tâm tương đương với:",
+              "optionsEn": [
+                "The identity transformation",
+                "A reflection",
+                "A nontrivial translation",
+                "A homothety with ratio 2"
+              ],
+              "options": [
+                "Phép đồng nhất",
+                "Đối xứng trục",
+                "Một phép tịnh tiến khác không",
+                "Vị tự tỉ số 2"
+              ],
+              "answer": 0,
+              "explanationEn": "Angles add when the centre is shared: \\(90^\\circ-90^\\circ=0^\\circ\\). Every point returns to itself.",
+              "explanationVi": "Cùng tâm, các góc quay cộng lại: \\(90^\\circ-90^\\circ=0^\\circ\\). Mọi điểm trở về vị trí ban đầu.",
+              "conceptCodes": [
+                "GEO-TRF-COMP-01"
+              ],
+              "theoryRef": "A01-C03-S2",
+              "tier": "Intermediate",
+              "origin": "author_original_2026_12_01"
+            },
+            {
+              "id": "A01-C03-S2-Q16",
+              "en": "Apply a half-turn about \\(U=(0,0)\\), followed by a half-turn about \\(V=(3,-2)\\). What is the overall translation vector?",
+              "vi": "Thực hiện đối xứng tâm \\(U=(0,0)\\), rồi đối xứng tâm \\(V=(3,-2)\\). Vectơ tịnh tiến tổng hợp là:",
+              "optionsEn": [
+                "(3,−2)",
+                "(6,−4)",
+                "(−6,4)",
+                "(0,0)"
+              ],
+              "options": [
+                "(3,−2)",
+                "(6,−4)",
+                "(−6,4)",
+                "(0,0)"
+              ],
+              "answer": 1,
+              "explanationEn": "The composition is \\(T_V(T_U(X))=X+2(V-U)\\); therefore its translation vector is \\(2(3,-2)=(6,-4)\\).",
+              "explanationVi": "Hợp thành: \\(T_V(T_U(X))=X+2(V-U)\\), nên vectơ tịnh tiến là \\(2(3,-2)=(6,-4)\\).",
+              "conceptCodes": [
+                "GEO-TRF-COMP-01"
+              ],
+              "theoryRef": "A01-C03-S2",
+              "tier": "Advanced",
+              "origin": "author_original_2026_12_01"
+            },
+            {
+              "id": "A01-C03-S2-Q17",
+              "en": "Reverse the order of the two half-turns about \\(U=(0,0)\\), \\(V=(3,-2)\\). What is now the translation vector?",
+              "vi": "Đảo thứ tự hai đối xứng tâm \\(U=(0,0)\\), \\(V=(3,-2)\\). Vectơ tịnh tiến khi đó là:",
+              "optionsEn": [
+                "(6,−4)",
+                "(3,2)",
+                "(−6,4)",
+                "(0,0)"
+              ],
+              "options": [
+                "(6,−4)",
+                "(3,2)",
+                "(−6,4)",
+                "(0,0)"
+              ],
+              "answer": 2,
+              "explanationEn": "Now \\(T_U(T_V(X))=X+2(U-V)=X+(-6,4)\\). The order of the two half-turns matters.",
+              "explanationVi": "Lần này \\(T_U(T_V(X))=X+2(U-V)=X+(-6,4)\\). Thứ tự hợp thành có ý nghĩa.",
+              "conceptCodes": [
+                "GEO-TRF-COMP-01"
+              ],
+              "theoryRef": "A01-C03-S2",
+              "tier": "Advanced",
+              "origin": "author_original_2026_12_01"
+            },
+            {
+              "id": "A01-C03-S2-Q18",
+              "en": "Apply \\(H_{O,-2}\\) to \\(P=(1,2)\\), then a \\(+90^\\circ\\) rotation about O. Find the final image.",
+              "vi": "Vị tự \\(H_{O,-2}\\) lên \\(P=(1,2)\\), rồi quay \\(+90^\\circ\\) quanh O. Ảnh cuối là:",
+              "optionsEn": [
+                "(4,−2)",
+                "(−4,2)",
+                "(−2,−4)",
+                "(2,−4)"
+              ],
+              "options": [
+                "(4,−2)",
+                "(−4,2)",
+                "(−2,−4)",
+                "(2,−4)"
+              ],
+              "answer": 0,
+              "explanationEn": "First \\((1,2)\\mapsto(-2,-4)\\); a +90° rotation takes it to \\((4,-2)\\). The total length factor is 2 and area factor 4.",
+              "explanationVi": "Trước hết \\((1,2)\\mapsto(-2,-4)\\); quay +90° thành \\((4,-2)\\). Hệ số độ dài là 2 và diện tích là 4.",
+              "conceptCodes": [
+                "GEO-TRF-COMP-01"
+              ],
+              "theoryRef": "A01-C03-S2",
+              "tier": "Advanced",
+              "origin": "author_original_2026_12_01"
+            },
+            {
+              "id": "A01-C03-S2-Q19",
+              "en": "In an ideal robot coordinate map, \\(X' = R_{90^\\circ}X+(3,-2)\\). For \\(X=(2,1)\\), find \\(X'\\).",
+              "vi": "Trong mô hình tọa độ robot lý tưởng, \\(X'=R_{90^\\circ}X+(3,-2)\\). Với \\(X=(2,1)\\), tìm \\(X'\\).",
+              "optionsEn": [
+                "(5,−1)",
+                "(2,0)",
+                "(4,1)",
+                "(−2,3)"
+              ],
+              "options": [
+                "(5,−1)",
+                "(2,0)",
+                "(4,1)",
+                "(−2,3)"
+              ],
+              "answer": 1,
+              "explanationEn": "The rotation gives \\((-1,2)\\), and adding translation \\((3,-2)\\) yields \\((2,0)\\). This assumes one consistent coordinate frame and exact rigid-body motion.",
+              "explanationVi": "Phép quay cho \\((-1,2)\\), cộng tịnh tiến \\((3,-2)\\) được \\((2,0)\\). Kết luận giả sử một hệ trục nhất quán và chuyển động vật rắn lý tưởng.",
+              "conceptCodes": [
+                "GEO-TRF-STEM-01"
+              ],
+              "theoryRef": "A01-C03-S2",
+              "tier": "Advanced",
+              "origin": "author_original_2026_12_01"
+            },
+            {
+              "id": "A01-C03-S2-Q20",
+              "en": "If \\(OA=OB=8\\) and \\(\\angle AOB=60^\\circ\\), what is the exact area of \\(\\triangle OAB\\)?",
+              "vi": "Nếu \\(OA=OB=8\\) và \\(\\angle AOB=60^\\circ\\), diện tích chính xác của \\(\\triangle OAB\\) bằng:",
+              "optionsEn": [
+                "8√3",
+                "32√3",
+                "16",
+                "16√3"
+              ],
+              "options": [
+                "8√3",
+                "32√3",
+                "16",
+                "16√3"
+              ],
+              "answer": 3,
+              "explanationEn": "Equal sides with an included 60° angle make OAB equilateral with side 8. Its area is \\(\\frac12\\cdot8^2\\sin60^\\circ=16\\sqrt3\\).",
+              "explanationVi": "Hai cạnh bằng nhau và góc xen giữa 60° khiến OAB là tam giác đều cạnh 8. Diện tích \\(\\frac12\\cdot8^2\\sin60^\\circ=16\\sqrt3\\).",
+              "conceptCodes": [
+                "GEO-TRF-OLY-01"
+              ],
+              "theoryRef": "A01-C03-S2",
+              "tier": "Advanced",
+              "origin": "author_original_2026_12_01"
+            }
+          ],
+          "writtenTaskEn": "Prove algebraically that two half-turns about distinct points U and V, taken in that order, give the translation vector 2(V−U). Next prove that a planar homothety with ratio −2 preserves orientation although its points reverse rays from the centre. Finally derive the map of point (2,1) under a 90° counterclockwise robot rotation followed by translation (3,−2), stating the modelling assumptions.",
+          "writtenTaskVi": "Chứng minh bằng tọa độ rằng hai phép đối xứng tâm U rồi V (U≠V) hợp thành phép tịnh tiến vectơ 2(V−U). Tiếp theo chứng minh vị tự phẳng tỉ số −2 bảo toàn định hướng dù đảo tia từ tâm. Cuối cùng xác định ảnh của (2,1) dưới phép quay robot +90° rồi tịnh tiến (3,−2), nêu giả định mô hình.",
+          "rubric": [
+            {
+              "criterionEn": "State transformation centres, signed ratios and coordinate conventions",
+              "criterionVi": "Nêu đúng tâm, tỉ số có dấu và quy ước hệ tọa độ",
+              "max": 2
+            },
+            {
+              "criterionEn": "Derive and justify the half-turn composition",
+              "criterionVi": "Suy luận và chứng minh công thức hợp thành hai đối xứng tâm",
+              "max": 3
+            },
+            {
+              "criterionEn": "Prove orientation invariance using determinant, not diagrams",
+              "criterionVi": "Chứng minh định hướng bằng định thức, không suy từ hình vẽ",
+              "max": 3
+            },
+            {
+              "criterionEn": "Complete and interpret robot transform with model conditions",
+              "criterionVi": "Tính và giải thích phép biến hình robot kèm điều kiện mô hình",
               "max": 2
             }
           ]
