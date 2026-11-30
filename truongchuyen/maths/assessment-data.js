@@ -1,6 +1,6 @@
-/* Original bilingual formative assessments with source-aware prerequisite links; no copied source PDFs. */
+/* Original VI/EN formative questions with traced concept codes. */
 window.VTALENT_MATH_ASSESSMENTS={
-  "version": "AMC12 2026-11-29 · A01-C01 S1–S3 completed",
+  "version": "C02-S2 original assessment added 2026-11-30",
   "notes": "New C01-S1 formative set: 20 authored bilingual items (6 easy, 8 intermediate, 6 advanced) with explanations and written proof transfer task. Not IRT-calibrated; source G01–G24 independently checked in CI.",
   "chapters": {
     "A01-C05": {
@@ -6093,6 +6093,512 @@ window.VTALENT_MATH_ASSESSMENTS={
             {
               "criterionEn": "Independent numerical and noncyclic checks",
               "criterionVi": "Kiểm chứng số và phản ví dụ",
+              "max": 3
+            }
+          ]
+        },
+        {
+          "id": "A01-C02-S2",
+          "titleVi": "Phương tích: dây, cát tuyến, tiếp tuyến và trục đẳng phương",
+          "titleEn": "Power of a Point: Chords, Secants, Tangents and Radical Axes",
+          "questions": [
+            {
+              "en": "Two chords intersect at an interior point P. PA=4, PB=9, PC=6. Find PD.",
+              "vi": "Hai dây cắt nhau tại điểm P trong đường tròn. PA=4, PB=9, PC=6. Tính PD.",
+              "optionsEn": [
+                "6",
+                "9",
+                "12",
+                "4"
+              ],
+              "options": [
+                "6",
+                "9",
+                "12",
+                "4"
+              ],
+              "answer": 0,
+              "explanationEn": "Inside the circle, PA×PB=PC×PD using positive segment lengths. Therefore 4×9=6×PD and PD=6.",
+              "explanationVi": "Với P nằm trong, tích các độ dài PA×PB=PC×PD. Suy ra 4×9=6×PD, nên PD=6.",
+              "conceptCodes": [
+                "GEO-CIRC-POW-CHORD-01"
+              ],
+              "theoryRef": "A01-C02-S2",
+              "tier": "easy"
+            },
+            {
+              "en": "Two chords through an interior point P satisfy PA=3, PB=12, PC=4. Find PD.",
+              "vi": "Hai dây qua P trong đường tròn có PA=3, PB=12, PC=4. Tính PD.",
+              "optionsEn": [
+                "9",
+                "12",
+                "4",
+                "6"
+              ],
+              "options": [
+                "9",
+                "12",
+                "4",
+                "6"
+              ],
+              "answer": 0,
+              "explanationEn": "The chord product gives 3×12=4×PD, hence PD=9.",
+              "explanationVi": "Hai dây cắt nhau cho 3×12=4×PD, suy ra PD=9.",
+              "conceptCodes": [
+                "GEO-CIRC-POW-CHORD-01"
+              ],
+              "theoryRef": "A01-C02-S2",
+              "tier": "easy"
+            },
+            {
+              "en": "From external point P, secants meet the circle at A,B and C,D in near-to-far order. PA=2, PB=18, PC=3. Find PD.",
+              "vi": "Từ P ngoài đường tròn có hai cát tuyến cắt tại A,B và C,D theo thứ tự gần–xa. PA=2, PB=18, PC=3. Tính PD.",
+              "optionsEn": [
+                "12",
+                "18",
+                "6",
+                "9"
+              ],
+              "options": [
+                "12",
+                "18",
+                "6",
+                "9"
+              ],
+              "answer": 0,
+              "explanationEn": "Use full far distances: PA×PB=PC×PD, so 2×18=3×PD and PD=12>PC.",
+              "explanationVi": "Dùng toàn bộ khoảng cách đến giao điểm xa: 2×18=3×PD, vậy PD=12>PC.",
+              "conceptCodes": [
+                "GEO-CIRC-POW-SEC-01"
+              ],
+              "theoryRef": "A01-C02-S2",
+              "tier": "easy"
+            },
+            {
+              "en": "Two external secants have PA=4, PB=25, PC=5 (A,C are nearer points). Find PD.",
+              "vi": "Hai cát tuyến ngoài có PA=4, PB=25, PC=5 (A,C là điểm gần). Tính PD.",
+              "optionsEn": [
+                "20",
+                "25",
+                "16",
+                "5"
+              ],
+              "options": [
+                "20",
+                "25",
+                "16",
+                "5"
+              ],
+              "answer": 0,
+              "explanationEn": "4×25=5×PD, hence PD=20, which is greater than PC=5.",
+              "explanationVi": "4×25=5×PD nên PD=20, lớn hơn PC=5 theo thứ tự gần–xa.",
+              "conceptCodes": [
+                "GEO-CIRC-POW-SEC-01"
+              ],
+              "theoryRef": "A01-C02-S2",
+              "tier": "easy"
+            },
+            {
+              "en": "An external tangent PT has length 12 and a secant has near distance PA=8. What is the full far distance PB?",
+              "vi": "Tiếp tuyến ngoài PT dài 12, cát tuyến có đoạn gần PA=8. Tính toàn bộ khoảng cách xa PB.",
+              "optionsEn": [
+                "18",
+                "12",
+                "16",
+                "20"
+              ],
+              "options": [
+                "18",
+                "12",
+                "16",
+                "20"
+              ],
+              "answer": 0,
+              "explanationEn": "Tangent–secant power gives PT²=PA×PB, so PB=144/8=18. This is the full distance, not chord AB.",
+              "explanationVi": "Phương tích tiếp tuyến–cát tuyến: PT²=PA×PB, suy ra PB=144/8=18. Đây là toàn bộ đoạn xa, không phải dây AB.",
+              "conceptCodes": [
+                "GEO-CIRC-POW-TAN-01"
+              ],
+              "theoryRef": "A01-C02-S2",
+              "tier": "easy"
+            },
+            {
+              "en": "For a tangent of length PT=15 and a secant with far distance PB=25, find the near distance PA.",
+              "vi": "PT=15 là tiếp tuyến và khoảng cách xa PB=25. Tính khoảng cách gần PA.",
+              "optionsEn": [
+                "9",
+                "15",
+                "16",
+                "25"
+              ],
+              "options": [
+                "9",
+                "15",
+                "16",
+                "25"
+              ],
+              "answer": 0,
+              "explanationEn": "PA=PT²/PB=225/25=9. Check 0<9<25.",
+              "explanationVi": "PA=PT²/PB=225/25=9. Kiểm tra 0<9<25.",
+              "conceptCodes": [
+                "GEO-CIRC-POW-TAN-01"
+              ],
+              "theoryRef": "A01-C02-S2",
+              "tier": "easy"
+            },
+            {
+              "en": "For a circle of radius 5, an external point P satisfies OP=13. Find tangent length PT.",
+              "vi": "Đường tròn bán kính 5, điểm P ngoài có OP=13. Tính PT.",
+              "optionsEn": [
+                "12",
+                "8",
+                "13",
+                "18"
+              ],
+              "options": [
+                "12",
+                "8",
+                "13",
+                "18"
+              ],
+              "answer": 0,
+              "explanationEn": "OT is perpendicular to PT. Therefore PT=√(OP²−R²)=√(169−25)=12.",
+              "explanationVi": "OT vuông góc PT, nên PT=√(OP²−R²)=√(169−25)=12.",
+              "conceptCodes": [
+                "GEO-CIRC-POW-TAN-01"
+              ],
+              "theoryRef": "A01-C02-S2",
+              "tier": "intermediate"
+            },
+            {
+              "en": "For an external point at distance OP=10 from a circle centre with radius R=6, find tangent length.",
+              "vi": "Với OP=10 và bán kính R=6, tính độ dài tiếp tuyến từ P.",
+              "optionsEn": [
+                "8",
+                "4",
+                "12",
+                "6"
+              ],
+              "options": [
+                "8",
+                "4",
+                "12",
+                "6"
+              ],
+              "answer": 0,
+              "explanationEn": "PT=√(10²−6²)=√64=8. This is real because OP>R.",
+              "explanationVi": "PT=√(10²−6²)=√64=8; tiếp tuyến thực tồn tại vì OP>R.",
+              "conceptCodes": [
+                "GEO-CIRC-POW-TAN-01"
+              ],
+              "theoryRef": "A01-C02-S2",
+              "tier": "intermediate"
+            },
+            {
+              "en": "If OP=3 and R=5, what is the SIGNED power Pow(P)=OP²−R²?",
+              "vi": "Nếu OP=3 và R=5, phương tích CÓ HƯỚNG Pow(P)=OP²−R² bằng bao nhiêu?",
+              "optionsEn": [
+                "−16",
+                "16",
+                "−34",
+                "34"
+              ],
+              "options": [
+                "−16",
+                "16",
+                "−34",
+                "34"
+              ],
+              "answer": 0,
+              "explanationEn": "Pow(P)=9−25=−16. P lies inside, so signed power is negative.",
+              "explanationVi": "Pow(P)=9−25=−16. P nằm trong đường tròn nên phương tích có hướng âm.",
+              "conceptCodes": [
+                "GEO-CIRC-POW-SIGN-01"
+              ],
+              "theoryRef": "A01-C02-S2",
+              "tier": "intermediate"
+            },
+            {
+              "en": "For the same circle OP=3, R=5, a chord through interior P has PA=2. Find the ordinary positive length PB.",
+              "vi": "Với OP=3, R=5, dây qua P trong đường tròn có PA=2. Tính độ dài dương PB.",
+              "optionsEn": [
+                "8",
+                "−8",
+                "4",
+                "16"
+              ],
+              "options": [
+                "8",
+                "−8",
+                "4",
+                "16"
+              ],
+              "answer": 0,
+              "explanationEn": "For inside P, the positive product is PA×PB=R²−OP²=25−9=16. Thus PB=16/2=8; never use the negative signed power as a positive length product.",
+              "explanationVi": "P ở trong: tích độ dài dương PA×PB=R²−OP²=25−9=16. Do đó PB=16/2=8; không nhầm phương tích âm với tích độ dài dương.",
+              "conceptCodes": [
+                "GEO-CIRC-POW-SIGN-01"
+              ],
+              "theoryRef": "A01-C02-S2",
+              "tier": "intermediate"
+            },
+            {
+              "en": "For an interior point P, PA×PB=36 for a chord and the circle radius is R=10. Find OP.",
+              "vi": "Với P nằm trong, PA×PB=36 và bán kính R=10. Tính OP.",
+              "optionsEn": [
+                "8",
+                "6",
+                "12",
+                "64"
+              ],
+              "options": [
+                "8",
+                "6",
+                "12",
+                "64"
+              ],
+              "answer": 0,
+              "explanationEn": "Positive chord product is R²−OP²=36, hence OP²=100−36=64 and OP=8.",
+              "explanationVi": "Tích đoạn dây dương bằng R²−OP²=36. Suy ra OP²=100−36=64, nên OP=8.",
+              "conceptCodes": [
+                "GEO-CIRC-POW-SIGN-01"
+              ],
+              "theoryRef": "A01-C02-S2",
+              "tier": "intermediate"
+            },
+            {
+              "en": "P is the circle centre and R=7. A diameter through P meets the circle at A and B. What is the positive product PA×PB?",
+              "vi": "P trùng tâm đường tròn bán kính R=7. Đường kính AB qua P. Tích độ dài dương PA×PB bằng bao nhiêu?",
+              "optionsEn": [
+                "49",
+                "−49",
+                "14",
+                "7"
+              ],
+              "options": [
+                "49",
+                "−49",
+                "14",
+                "7"
+              ],
+              "answer": 0,
+              "explanationEn": "PA=PB=R=7, so the ordinary product is 49. The signed power OP²−R² would instead be −49.",
+              "explanationVi": "PA=PB=R=7 nên tích độ dài dương là 49. Phương tích có hướng lại bằng OP²−R²=−49.",
+              "conceptCodes": [
+                "GEO-CIRC-POW-SIGN-01"
+              ],
+              "theoryRef": "A01-C02-S2",
+              "tier": "intermediate"
+            },
+            {
+              "en": "A tangent from P has PT=7 and the circle radius is 24. Find OP.",
+              "vi": "Từ P kẻ tiếp tuyến PT=7 tới đường tròn bán kính 24. Tính OP.",
+              "optionsEn": [
+                "25",
+                "17",
+                "31",
+                "24"
+              ],
+              "options": [
+                "25",
+                "17",
+                "31",
+                "24"
+              ],
+              "answer": 0,
+              "explanationEn": "Right triangle OPT gives OP²=PT²+R²=49+576=625; OP=25.",
+              "explanationVi": "Tam giác vuông OPT cho OP²=PT²+R²=49+576=625, suy ra OP=25.",
+              "conceptCodes": [
+                "GEO-CIRC-POW-TAN-01"
+              ],
+              "theoryRef": "A01-C02-S2",
+              "tier": "intermediate"
+            },
+            {
+              "en": "Two exterior secants satisfy PA=5, PB=20, PC=4, with near-to-far ordering. Find PD.",
+              "vi": "Hai cát tuyến từ P ngoài thỏa PA=5, PB=20, PC=4, theo thứ tự gần–xa. Tính PD.",
+              "optionsEn": [
+                "25",
+                "16",
+                "20",
+                "5"
+              ],
+              "options": [
+                "25",
+                "16",
+                "20",
+                "5"
+              ],
+              "answer": 0,
+              "explanationEn": "Power gives 5×20=4×PD, hence PD=25>PC.",
+              "explanationVi": "Theo phương tích 5×20=4×PD, nên PD=25>PC.",
+              "conceptCodes": [
+                "GEO-CIRC-POW-SEC-01"
+              ],
+              "theoryRef": "A01-C02-S2",
+              "tier": "advanced"
+            },
+            {
+              "en": "An external secant has PA=3 and chord AB=7, with A nearer. Find the tangent length from P.",
+              "vi": "Cát tuyến ngoài có PA=3, dây AB=7, A là điểm gần. Tính độ dài tiếp tuyến từ P.",
+              "optionsEn": [
+                "√30",
+                "√21",
+                "7",
+                "√10"
+              ],
+              "options": [
+                "√30",
+                "√21",
+                "7",
+                "√10"
+              ],
+              "answer": 0,
+              "explanationEn": "The full far distance is PB=PA+AB=10, not 7. Then PT²=PA×PB=3×10=30, so PT=√30.",
+              "explanationVi": "Khoảng cách xa PB=PA+AB=10, không phải 7. Khi đó PT²=PA×PB=3×10=30, nên PT=√30.",
+              "conceptCodes": [
+                "GEO-CIRC-POW-SEC-01"
+              ],
+              "theoryRef": "A01-C02-S2",
+              "tier": "advanced"
+            },
+            {
+              "en": "A point P satisfies OP=8 for a circle of radius 5. Evaluate its signed power.",
+              "vi": "Với OP=8 và R=5, tính phương tích có hướng của P.",
+              "optionsEn": [
+                "39",
+                "64",
+                "25",
+                "−39"
+              ],
+              "options": [
+                "39",
+                "64",
+                "25",
+                "−39"
+              ],
+              "answer": 0,
+              "explanationEn": "Pow(P)=8²−5²=64−25=39>0; P is outside.",
+              "explanationVi": "Pow(P)=8²−5²=64−25=39>0, P ở ngoài đường tròn.",
+              "conceptCodes": [
+                "GEO-CIRC-POW-SIGN-01"
+              ],
+              "theoryRef": "A01-C02-S2",
+              "tier": "advanced"
+            },
+            {
+              "en": "Circle 1 has centre (0,0), radius 5; circle 2 has centre (10,0), radius 3. The equal-power locus is which vertical line?",
+              "vi": "Đường tròn 1 có tâm (0,0), bán kính 5; đường tròn 2 có tâm (10,0), bán kính 3. Quỹ tích điểm đẳng phương là đường thẳng x bằng bao nhiêu?",
+              "optionsEn": [
+                "x=29/5",
+                "x=5",
+                "x=9/2",
+                "x=23/5"
+              ],
+              "options": [
+                "x=29/5",
+                "x=5",
+                "x=9/2",
+                "x=23/5"
+              ],
+              "answer": 0,
+              "explanationEn": "Set x²+y²−25=(x−10)²+y²−9. Cancelling x²+y² yields −25=−20x+91, hence x=116/20=29/5.",
+              "explanationVi": "Đặt x²+y²−25=(x−10)²+y²−9. Khử x²+y²: −25=−20x+91, suy ra x=116/20=29/5.",
+              "conceptCodes": [
+                "GEO-CIRC-POW-RAD-01"
+              ],
+              "theoryRef": "A01-C02-S2",
+              "tier": "advanced"
+            },
+            {
+              "en": "Two different concentric circles have radii 4 and 6. Which points have equal signed power to both?",
+              "vi": "Hai đường tròn đồng tâm khác bán kính 4 và 6. Điểm nào có phương tích có hướng bằng nhau đối với hai đường tròn?",
+              "optionsEn": [
+                "No point",
+                "Points on a straight line",
+                "Every point",
+                "Points on the smaller circle"
+              ],
+              "options": [
+                "Không có điểm nào",
+                "Các điểm trên một đường thẳng",
+                "Mọi điểm",
+                "Các điểm trên đường tròn nhỏ"
+              ],
+              "answer": 0,
+              "explanationEn": "Subtract the powers: (OP²−16)−(OP²−36)=20 for every P, never 0.",
+              "explanationVi": "Hiệu hai phương tích là (OP²−16)−(OP²−36)=20 với mọi P, không thể bằng 0.",
+              "conceptCodes": [
+                "GEO-CIRC-POW-RAD-01"
+              ],
+              "theoryRef": "A01-C02-S2",
+              "tier": "advanced"
+            },
+            {
+              "en": "If two circles coincide exactly, which points have equal signed powers?",
+              "vi": "Nếu hai đường tròn hoàn toàn trùng nhau, những điểm nào có phương tích có hướng bằng nhau?",
+              "optionsEn": [
+                "Every point in the plane",
+                "No point",
+                "Only points on the circumference",
+                "Only the centre"
+              ],
+              "options": [
+                "Mọi điểm trong mặt phẳng",
+                "Không có điểm nào",
+                "Chỉ các điểm trên đường tròn",
+                "Chỉ tâm"
+              ],
+              "answer": 0,
+              "explanationEn": "The two power functions are identical, so their values agree for every point of the plane. The usual radical-axis line is not uniquely defined in this degenerate case.",
+              "explanationVi": "Hai hàm phương tích trùng nhau nên bằng nhau tại mọi điểm trong mặt phẳng. Trường hợp suy biến này không có một trục đẳng phương duy nhất.",
+              "conceptCodes": [
+                "GEO-CIRC-POW-RAD-01"
+              ],
+              "theoryRef": "A01-C02-S2",
+              "tier": "advanced"
+            },
+            {
+              "en": "If OP=R=5, what is the signed point power and the tangent segment length at P?",
+              "vi": "Nếu OP=R=5, phương tích có hướng và độ dài đoạn tiếp tuyến tại P bằng bao nhiêu?",
+              "optionsEn": [
+                "Both are 0",
+                "Both are 5",
+                "Power is −25 and tangent length 5",
+                "Both are 25"
+              ],
+              "options": [
+                "Cả hai đều bằng 0",
+                "Cả hai đều bằng 5",
+                "Phương tích −25 và tiếp tuyến 5",
+                "Cả hai đều bằng 25"
+              ],
+              "answer": 0,
+              "explanationEn": "P is on the circle. Pow(P)=OP²−R²=0; the tangent line exists but the segment from P to its touching point is degenerate with length 0.",
+              "explanationVi": "P nằm trên đường tròn. Pow(P)=OP²−R²=0; tiếp tuyến là đường thẳng qua P, còn đoạn từ P tới tiếp điểm trùng chính P nên dài 0.",
+              "conceptCodes": [
+                "GEO-CIRC-POW-TAN-01"
+              ],
+              "theoryRef": "A01-C02-S2",
+              "tier": "advanced"
+            }
+          ],
+          "writtenTaskVi": "Chứng minh phương tích có hướng của P bằng OP²−R² bằng cách tham số hóa đường thẳng qua P và dùng Viète. Giải thích vì sao tích hai đoạn dương của dây qua P trong đường tròn bằng R²−OP², rồi tìm trục đẳng phương của hai đường tròn tâm (0,0), (10,0), bán kính lần lượt 5 và 3.",
+          "writtenTaskEn": "Using a line parameterization and Viète's formulas, prove that signed point power is OP²−R². Explain why the product of positive chord segments through an interior point equals R²−OP², and derive the radical axis of the circles centred at (0,0) and (10,0) with radii 5 and 3.",
+          "rubric": [
+            {
+              "criterionVi": "Thiết lập phương trình và miền áp dụng đúng",
+              "criterionEn": "Correct algebraic setup and geometric domains",
+              "max": 3
+            },
+            {
+              "criterionVi": "Chứng minh và phân biệt quy ước dấu",
+              "criterionEn": "Valid proof and signed/unsigned distinction",
+              "max": 4
+            },
+            {
+              "criterionVi": "Tính trục đẳng phương và kiểm tra suy luận",
+              "criterionEn": "Radical-axis derivation and independent checking",
               "max": 3
             }
           ]
