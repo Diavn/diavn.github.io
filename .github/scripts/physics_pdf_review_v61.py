@@ -31,8 +31,8 @@ SPECS=[
 ("physics-volume11-v66.html","V66",2)]
 if PUBLIC:
     reg=json.loads((ROOT/"physics-resources-v3.json").read_text(encoding="utf-8"))
-    SPECS=[(m["topic_page"],"V724K",2) for m in reg["modules"]]+[(v["candidate_page"],"V724K",2) for v in reg["master_series"]["volumes"]]
-    SPECS += [("topic-eng-mat01.html","V724K",2),("topic-eng-mat02.html","V724K",2)]
+    SPECS=[(m["topic_page"],"V724L",2) for m in reg["modules"]]+[(v["candidate_page"],"V724L",2) for v in reg["master_series"]["volumes"]]
+    SPECS += [("topic-eng-mat01.html","V724L",2),("topic-eng-mat02.html","V724L",2)]
     assert len(SPECS)==57 and len({x[0] for x in SPECS})==57
 class Reader(HTMLParser):
     def __init__(self):
@@ -111,8 +111,8 @@ ID=re.compile(r"\b(?:ENG-MAT0[12]|PHY(?:104|105|(?:101|102|103|201|202|203|204|2
 assert ID.fullmatch("PHY202-C-V722-1.1")
 assert ID.fullmatch("PHY202-C-V723J-1")
 assert ID.fullmatch("PHY203-B-V723L-1.1")
-assert ID.fullmatch("PHY202-D-V724K-04.3")
-assert ID.fullmatch("PHY202-E-V724K-03.3")
+assert ID.fullmatch("PHY202-D-V724L-04.3")
+assert ID.fullmatch("PHY202-E-V724L-03.3")
 assert not ID.fullmatch("PHY203-B-V723L")
 expected={}
 for filename,version,num in SPECS:
@@ -164,7 +164,7 @@ for filename,version,num in SPECS:
 
 # Cumulative supplementary theory and workbook PDFs from master volumes.
 if PUBLIC:
-    for volume,source,prefix,minimum in (("V01","physics-volume01-v61.html","MTH",8),("V02","physics-volume02-v62.html","KIN|DYN",6),("V03","physics-volume03-v62.html","ENE|MOM|ROT|GRV",13),("V04","physics-volume04-v63.html","FLU|THM",9),("V05","physics-volume05-v63.html","ELE",8),("V06","physics-volume06-v63.html","EMG",9),("V07","physics-volume07-v64.html","OSC|WAV",9),("V08","physics-volume08-v64.html","OPT",9),("V09","physics-volume09-v65.html","REL|QUA|MAT|SEM|NUC",12),("V10","physics-volume10-v65.html","EXP|COM|RES",10)):
+    for volume,source,prefix,minimum in (("V01","physics-volume01-v61.html","MTH",8),("V02","physics-volume02-v62.html","KIN|DYN",6),("V03","physics-volume03-v62.html","ENE|MOM|ROT|GRV",13),("V04","physics-volume04-v63.html","FLU|THM",9),("V05","physics-volume05-v63.html","ELE",8),("V06","physics-volume06-v63.html","EMG",9),("V07","physics-volume07-v64.html","OSC|WAV",9),("V08","physics-volume08-v64.html","OPT",9),("V09","physics-volume09-v65.html","REL|QUA|MAT|SEM|NUC",12),("V10","physics-volume10-v65.html","EXP|COM|RES",10),("V11","physics-volume11-v66.html","OLY",10)):
         src=(ROOT/source).read_text(encoding="utf-8")
         for lang in ("vi","en"):
             article=re.search(r'<article\b[^>]*lang="'+lang+r'"[^>]*>[\s\S]*?</article>',src).group(0)
@@ -191,14 +191,14 @@ if PUBLIC:
                 author="TS. Đặng Minh Tuấn" if lang=="vi" else "Dr. Dang Minh Tuan"
                 title={"theory":(volume+": Bổ sung lý thuyết",volume+": Theory supplements"),"workbook":(volume+": Bổ sung bài tập và lời giải",volume+": Workbook supplements")}[kind][lang=="en"]
                 key=volume+"-"+kind+"-supplement"
-                stem=key+"-V724K-"+lang
+                stem=key+"-V724L-"+lang
                 reader=Reader()
                 reader.feed(prepare_figures('<article data-book="'+key+'" lang="'+lang+'"><h2>'+title+'</h2>'+raw+'</article>',stem+".html"))
                 parts=reader.books[(key,lang)]
                 figure_count=sum(v.startswith("FIGTOKEN") for t,v,z in parts)
                 expected[stem]=(author,ids,figure_count)
                 pre=r"\documentclass[11pt,a4paper,openany]{book}\usepackage[margin=22mm]{geometry}\usepackage{fontspec}\setmainfont{DejaVu Serif}\usepackage{amsmath,amssymb,graphicx,xurl,hyperref}\hypersetup{hidelinks}\raggedright\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\setlength{\emergencystretch}{5em}\setcounter{secnumdepth}{0}"
-                pre+=r"\begin{document}\title{V-TALENT Physics\\ "+fmt(title)+r"}\author{"+author+r"}\date{V7.2.4K / "+REV+r"}\maketitle\tableofcontents"
+                pre+=r"\begin{document}\title{V-TALENT Physics\\ "+fmt(title)+r"}\author{"+author+r"}\date{V7.2.4L / "+REV+r"}\maketitle\tableofcontents"
                 b=[fmt("Phần bổ sung từ quyển "+volume+", không phải toàn bộ giáo trình. Chưa thẩm định độc lập." if lang=="vi" else "Supplements from "+volume+", not the entire textbook. Independent review pending.")]
                 for tag,value,sol in parts[1:]:
                     if not value:continue
@@ -209,7 +209,7 @@ if PUBLIC:
                     else:b.append(fmt(value))
                 (OUT/(stem+".tex")).write_text(pre+"\n\n"+"\n\n".join(b)+r"\end{document}",encoding="utf-8")
 
-assert len(expected)==(154 if PUBLIC else 112)
+assert len(expected)==(158 if PUBLIC else 112)
 report=["V-TALENT Physics PDF review: candidate builds, not independently validated textbooks.","Existing published PDFs (page counts and extracted IDs; not proof of correctness):"]
 for code in ([] if PUBLIC else ["PHY101-A","PHY101-B","PHY102-A","PHY102-B","PHY102-C","PHY102-D"]):
     for lang in ["vi","en"]:
@@ -261,8 +261,8 @@ if PUBLIC:
         code,version,lang=stem.rsplit("-",2)
         pdf=OUT/(stem+".pdf")
         info=subprocess.check_output(["pdfinfo",str(pdf)],text=True)
-        target=supplement_manifest if code.startswith(("V01-","V02-","V03-","V04-","V05-","V06-","V07-","V08-","V09-","V10-")) else manifest
+        target=supplement_manifest if code.startswith(("V01-","V02-","V03-","V04-","V05-","V06-","V07-","V08-","V09-","V10-","V11-")) else manifest
         target[code+"-"+lang]={"file":pdf.name,"pages":int(re.search(r"^Pages:\s+(\d+)",info,re.M).group(1)),"ids":len(ids),"figures":figures}
-    assert len(manifest)==114 and len(supplement_manifest)==40
+    assert len(manifest)==114 and len(supplement_manifest)==44
     (OUT/"public-manifest.json").write_text(json.dumps(manifest),encoding="utf-8")
     (OUT/"supplement-manifest.json").write_text(json.dumps(supplement_manifest),encoding="utf-8")
