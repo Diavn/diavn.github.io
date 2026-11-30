@@ -11,6 +11,14 @@
 
 # V-TALENT Mathematics — Online Chapter and PDF Publication Register
 
+## 2026-11-30 C02-S3 — Advanced Proof & STEM Companion
+
+- **Original deliverables:** 20 additional advanced geometry open-response problems with separate full English/Vietnamese worked solutions, author-only editable XeLaTeX sources, 4 original TikZ constructions, and independently compiled 9-page PDF editions.
+- **Online page:** `maths/circle-advanced-proofs.html`, with VI/EN toggle, difficulty filter, end-of-chapter solutions and links to circle geometry theory / 20-item formative assessment. The homepage and C02 theory reader link to it.
+- **Online student PDFs:** `books/VTalent_A01-C02-S3_Advanced_Online_VIE.pdf` and `books/VTalent_A01-C02-S3_Advanced_Online_EN.pdf`. The private editable LaTeX archive is kept as a downloadable conversation artifact for the author; there is no TeX source link on the student page.
+- **Mathematical correction:** for the tangent-secant configuration with OP=13 and R=5, the original proposed near distance PA=4 was geometrically impossible (minimum PA is OP−R=8). The printed and web versions use PA=9, PB=16 with PA·PB=144.
+- **Scope limits:** scripts check structural integrity, PDF render and mathematical sample relations. Peer-reviewed independent proof verification and field testing with students remain open. External textbook content was used for thematic background only, not copied into the book.
+
 ## 2026-11-30 C02-S2 — Power of a Point
 
 - **Lesson now expanded online:** six original bilingual theorem sections covering signed power (interior/exterior/boundary), intersecting chords, near-to-far secants, tangent–secant identity, Viète's independent analytic derivation, and equal-power radical axes.
