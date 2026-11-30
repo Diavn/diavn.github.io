@@ -33,7 +33,7 @@ for chapter in tests.values():
             assert len(set(q["options"]))==len(set(q["optionsEn"]))==4
             assert q["answer"] in range(4)
             assert q.get("explanationVi") and q.get("explanationEn")
-assert count==260,count
+assert count==280,count
 reader=load("foundations-data.js")
 circle=next(c for c in reader["chapters"] if c["id"]=="A01-C02")
 power=next(l for l in circle["lessons"] if l["id"]=="A01-C02-S2")
@@ -42,5 +42,12 @@ assert len(alias)==6 and len(power["detailedTheory"])==6
 assert set(alias)=={x["code"] for x in power["detailedTheory"]}
 for x in power["detailedTheory"]:
     assert all(x.get(f) for f in ("titleEn","titleVi","en","vi","math","readingHintEn","readingHintVi")),x["code"]
+segments=next(l for l in circle["lessons"] if l["id"]=="A01-C02-S3")
+codes={x["code"] for x in segments["detailedTheory"]}
+circle_alias=next(x for x in concepts if x["code"]=="GEO-CIRC-BAS-01")["aliasCodes"]
+assert len(codes)==7 and set(circle_alias)==codes
+for t in segments["detailedTheory"]:
+    assert all(t.get(f) for f in ("titleEn","titleVi","en","vi","math","readingHintEn","readingHintVi")),t["code"]
+print("PASS: C02-S3 7 bilingual chord/tangent/circular-segment theorem codes and alias graph")
 print("PASS: C02-S2 six bilingual circle-power subtheorems are indexed and reference valid full-theory targets")
-print("PASS: 57 knowledge nodes, valid prerequisite references, 17 PDFs / 3471 source pages indexed, 260 theory-linked quizzes")
+print("PASS: 57 knowledge nodes, valid prerequisite references, 17 PDFs / 3471 source pages indexed, 280 theory-linked quizzes")
