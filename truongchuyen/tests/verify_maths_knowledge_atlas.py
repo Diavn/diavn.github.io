@@ -11,7 +11,7 @@ concepts=atlas["concepts"]
 assert len(concepts)==57, len(concepts)
 ids=[x["code"] for x in concepts]
 assert len(set(ids))==len(ids)
-valid=set(ids)
+valid=set(ids)|{alias for c in concepts for alias in c.get("aliasCodes",[])}
 for c in concepts:
     assert 1<=c["level"]<=4 and c["grades"],c["code"]
     assert all(4<=g<=12 for g in c["grades"]),c["code"]
