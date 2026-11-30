@@ -15,6 +15,9 @@ on:
       - 'truongchuyen/maths/triangle-workbook.html'
       - 'truongchuyen/maths/circle-workbook-data.js'
       - 'truongchuyen/maths/similarity-workbook-data.js'
+      - 'truongchuyen/maths/transformation-workbook-data.js'
+      - 'truongchuyen/maths/transformation-workbook.html'
+      - 'truongchuyen/tests/publish_transformation_workbook_pdfs.py'
       - 'truongchuyen/maths/similarity-workbook.html'
       - 'truongchuyen/tests/publish_similarity_workbook_pdfs.py'
       - 'truongchuyen/maths/circle-workbook.html'
@@ -55,6 +58,8 @@ jobs:
         run: python truongchuyen/tests/publish_circle_advanced_pdfs.py
       - name: Render two VI/EN C03-S1 worked-similarity PDFs
         run: python truongchuyen/tests/publish_similarity_workbook_pdfs.py
+      - name: Render two VI/EN C03-S2 homothety and rotation worked-solution PDFs
+        run: python truongchuyen/tests/publish_transformation_workbook_pdfs.py
       - name: Commit and push generated PDFs only
         shell: bash
         run: |
@@ -67,6 +72,7 @@ jobs:
           git add truongchuyen/maths/books/VTalent_Circle_Workbook_*_VIE.pdf truongchuyen/maths/books/VTalent_Circle_Workbook_*_EN.pdf
           git add truongchuyen/maths/books/VTalent_A01-C02-S3_Advanced_Online_*.pdf
           git add truongchuyen/maths/books/VTalent_Similarity_Workbook_*_VIE.pdf truongchuyen/maths/books/VTalent_Similarity_Workbook_*_EN.pdf
+          git add truongchuyen/maths/books/VTalent_Transformation_Workbook_*_VIE.pdf truongchuyen/maths/books/VTalent_Transformation_Workbook_*_EN.pdf
           if git diff --cached --quiet; then
             echo "26 chapter, 30 assessment and 10 proof-workbook PDFs already up to date."
             exit 0
