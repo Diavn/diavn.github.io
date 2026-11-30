@@ -31,8 +31,8 @@ SPECS=[
 ("physics-volume11-v66.html","V66",2)]
 if PUBLIC:
     reg=json.loads((ROOT/"physics-resources-v3.json").read_text(encoding="utf-8"))
-    SPECS=[(m["topic_page"],"V724J",2) for m in reg["modules"]]+[(v["candidate_page"],"V724J",2) for v in reg["master_series"]["volumes"]]
-    SPECS += [("topic-eng-mat01.html","V724J",2),("topic-eng-mat02.html","V724J",2)]
+    SPECS=[(m["topic_page"],"V724K",2) for m in reg["modules"]]+[(v["candidate_page"],"V724K",2) for v in reg["master_series"]["volumes"]]
+    SPECS += [("topic-eng-mat01.html","V724K",2),("topic-eng-mat02.html","V724K",2)]
     assert len(SPECS)==57 and len({x[0] for x in SPECS})==57
 class Reader(HTMLParser):
     def __init__(self):
@@ -111,8 +111,8 @@ ID=re.compile(r"\b(?:ENG-MAT0[12]|PHY(?:104|105|(?:101|102|103|201|202|203|204|2
 assert ID.fullmatch("PHY202-C-V722-1.1")
 assert ID.fullmatch("PHY202-C-V723J-1")
 assert ID.fullmatch("PHY203-B-V723L-1.1")
-assert ID.fullmatch("PHY202-D-V724J-04.3")
-assert ID.fullmatch("PHY202-E-V724J-03.3")
+assert ID.fullmatch("PHY202-D-V724K-04.3")
+assert ID.fullmatch("PHY202-E-V724K-03.3")
 assert not ID.fullmatch("PHY203-B-V723L")
 expected={}
 for filename,version,num in SPECS:
@@ -164,7 +164,7 @@ for filename,version,num in SPECS:
 
 # Cumulative supplementary theory and workbook PDFs from master volumes.
 if PUBLIC:
-    for volume,source,prefix,minimum in (("V01","physics-volume01-v61.html","MTH",3),("V02","physics-volume02-v62.html","KIN|DYN",3),("V03","physics-volume03-v62.html","ENE|MOM|ROT|GRV",13),("V04","physics-volume04-v63.html","FLU|THM",9),("V05","physics-volume05-v63.html","ELE",8),("V06","physics-volume06-v63.html","EMG",9),("V07","physics-volume07-v64.html","OSC|WAV",9),("V08","physics-volume08-v64.html","OPT",9),("V09","physics-volume09-v65.html","REL|QUA|MAT|SEM|NUC",12),("V10","physics-volume10-v65.html","EXP|COM|RES",10)):
+    for volume,source,prefix,minimum in (("V01","physics-volume01-v61.html","MTH",8),("V02","physics-volume02-v62.html","KIN|DYN",6),("V03","physics-volume03-v62.html","ENE|MOM|ROT|GRV",13),("V04","physics-volume04-v63.html","FLU|THM",9),("V05","physics-volume05-v63.html","ELE",8),("V06","physics-volume06-v63.html","EMG",9),("V07","physics-volume07-v64.html","OSC|WAV",9),("V08","physics-volume08-v64.html","OPT",9),("V09","physics-volume09-v65.html","REL|QUA|MAT|SEM|NUC",12),("V10","physics-volume10-v65.html","EXP|COM|RES",10)):
         src=(ROOT/source).read_text(encoding="utf-8")
         for lang in ("vi","en"):
             article=re.search(r'<article\b[^>]*lang="'+lang+r'"[^>]*>[\s\S]*?</article>',src).group(0)
@@ -191,14 +191,14 @@ if PUBLIC:
                 author="TS. Đặng Minh Tuấn" if lang=="vi" else "Dr. Dang Minh Tuan"
                 title={"theory":(volume+": Bổ sung lý thuyết",volume+": Theory supplements"),"workbook":(volume+": Bổ sung bài tập và lời giải",volume+": Workbook supplements")}[kind][lang=="en"]
                 key=volume+"-"+kind+"-supplement"
-                stem=key+"-V724J-"+lang
+                stem=key+"-V724K-"+lang
                 reader=Reader()
                 reader.feed(prepare_figures('<article data-book="'+key+'" lang="'+lang+'"><h2>'+title+'</h2>'+raw+'</article>',stem+".html"))
                 parts=reader.books[(key,lang)]
                 figure_count=sum(v.startswith("FIGTOKEN") for t,v,z in parts)
                 expected[stem]=(author,ids,figure_count)
                 pre=r"\documentclass[11pt,a4paper,openany]{book}\usepackage[margin=22mm]{geometry}\usepackage{fontspec}\setmainfont{DejaVu Serif}\usepackage{amsmath,amssymb,graphicx,xurl,hyperref}\hypersetup{hidelinks}\raggedright\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\setlength{\emergencystretch}{5em}\setcounter{secnumdepth}{0}"
-                pre+=r"\begin{document}\title{V-TALENT Physics\\ "+fmt(title)+r"}\author{"+author+r"}\date{V7.2.4J / "+REV+r"}\maketitle\tableofcontents"
+                pre+=r"\begin{document}\title{V-TALENT Physics\\ "+fmt(title)+r"}\author{"+author+r"}\date{V7.2.4K / "+REV+r"}\maketitle\tableofcontents"
                 b=[fmt("Phần bổ sung từ quyển "+volume+", không phải toàn bộ giáo trình. Chưa thẩm định độc lập." if lang=="vi" else "Supplements from "+volume+", not the entire textbook. Independent review pending.")]
                 for tag,value,sol in parts[1:]:
                     if not value:continue
