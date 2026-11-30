@@ -23,6 +23,7 @@ PAGES = {
     "triangle-workbook-s2": "truongchuyen/maths/triangle-workbook.html?part=A01-C01-S2",
     "triangle-workbook-s3": "truongchuyen/maths/triangle-workbook.html?part=A01-C01-S3",
     "circle-workbook-s3": "truongchuyen/maths/circle-workbook.html?part=A01-C02-S3",
+    "transformation-workbook-s2": "truongchuyen/maths/transformation-workbook.html?part=A01-C03-S2",
     "circle-advanced": "truongchuyen/maths/circle-advanced-proofs.html?lang=vi",
     "triangle-assess-1": "truongchuyen/maths/assessments.html?part=A01-C01-S1",
     "triangle-assess-2": "truongchuyen/maths/assessments.html?part=A01-C01-S2",
@@ -33,6 +34,7 @@ PAGES = {
     "circle-assess-1": "truongchuyen/maths/assessments.html?part=A01-C02-S1",
     "circle-assess-2": "truongchuyen/maths/assessments.html?part=A01-C02-S2",
     "circle-assess-3": "truongchuyen/maths/assessments.html?part=A01-C02-S3",
+    "transform-assess-2": "truongchuyen/maths/assessments.html?part=A01-C03-S2",
     "similarity": "truongchuyen/maths/foundations-reader.html?id=A01-C03",
     "similarity-workbook-s1": "truongchuyen/maths/similarity-workbook.html?part=A01-C03-S1",
     "similarity-assess-s1": "truongchuyen/maths/assessments.html?part=A01-C03-S1",
@@ -182,7 +184,7 @@ def run_case(browser, label: str, target: str, device: str, viewport: tuple[int,
             check(page.locator("#prItems article").count()==20,"EN preserved 20 exercises")
             check(horizontal_overflow(page)<=4,"advanced circle overflows "+device)
             page.screenshot(path=str(OUT / f"{label}-{device}.png"))
-        elif label.startswith("triangle-workbook-") or label.startswith("circle-workbook-") or label.startswith("similarity-workbook-"):
+        elif label.startswith("triangle-workbook-") or label.startswith("circle-workbook-") or label.startswith("similarity-workbook-") or label.startswith("transformation-workbook-"):
             page.locator("#pwQuestionList article").first.wait_for(timeout=18000)
             check(page.locator("#pwQuestionList article").count()==20, "workbook must have 20 open-ended exercises")
             check(page.locator("#pwSolutionList details").count()==20, "workbook must have 20 complete end-of-book solutions")
