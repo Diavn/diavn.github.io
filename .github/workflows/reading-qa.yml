@@ -22,6 +22,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Check 57 concept nodes and every theory-linked mathematics assessment
+        run: python truongchuyen/tests/verify_maths_knowledge_atlas.py
       - name: Independently cross-check all 24 advanced geometry source questions (G01–G24)
         run: python truongchuyen/tests/verify_geometry_c01_c03.py
       - name: Verify forty original angle-bisector, Stewart, Ceva and Menelaus assessment questions
