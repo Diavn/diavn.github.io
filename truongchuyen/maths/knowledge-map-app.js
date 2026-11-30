@@ -16,7 +16,7 @@ document.getElementById("en").setAttribute("aria-pressed",lang==="en"?"true":"fa
 d.levels.forEach(function(l){var opt=level.querySelector('option[value="'+l.id+'"]');opt.textContent="Level "+l.id+" · "+(lang==="vi"?l.nameVi:l.nameEn);});
 
 var q=search.value.toLowerCase().trim();
-var a=d.concepts.filter(function(c){return (grade.value==="all"||c.grades.indexOf(+grade.value)>=0)&&(level.value==="all"||c.level===+level.value)&&(!q||(c.code+" "+c.titleEn+" "+c.titleVi+" "+(c.sourceNotes||[]).join(" ")).toLowerCase().indexOf(q)>=0);});
+var a=d.concepts.filter(function(c){return (grade.value==="all"||c.grades.indexOf(+grade.value)>=0)&&(level.value==="all"||c.level===+level.value)&&(!q||(c.code+" "+c.titleEn+" "+c.titleVi+" "+(c.aliasCodes||[]).join(" ")+" "+(c.sourceNotes||[]).join(" ")).toLowerCase().indexOf(q)>=0);});
 var g={};a.forEach(function(c){(g[c.level]||(g[c.level]=[])).push(c);});
 var lev=Object.keys(g),n=Math.max(1,...lev.map(function(k){return g[k].length;}));
 svg.setAttribute("viewBox","0 0 1450 "+(120+n*96));
@@ -40,7 +40,8 @@ var alignedAssessment={
 "GEO-CIRC-BAS-01":"A01-C02-S1","GEO-CIRC-PTOLEMY-01":"A01-C02-S1",
 "GEO-COORD-01":"A01-C06-S2","GEO-TRANS-ROT-01":"A01-C06-S2"};
 document.getElementById("kmCards").innerHTML=a.map(function(c){
- var theory=c.lessonRef?"./foundations-reader.html?id="+c.lessonRef.slice(0,7)+"#"+c.lessonRef:"";
+ var child=(c.aliasCodes||[]).find(function(code){return code.toLowerCase()===q;});
+ var theory=c.lessonRef?"./foundations-reader.html?id="+c.lessonRef.slice(0,7)+"#"+(child||c.lessonRef):"";
  var test=alignedAssessment[c.code]?"./assessments.html?part="+alignedAssessment[c.code]+"&lang="+lang:"";
  var practice=alignedWorkbook[c.code]?"./triangle-workbook.html?part="+alignedWorkbook[c.code]+"&lang="+lang:"";
  var status=c.status==="online"?(lang==="vi"?"Đã có bài đọc":"Online chapter"):(lang==="vi"?"Bản đồ / chưa có toàn văn":"Curriculum map / pending");
