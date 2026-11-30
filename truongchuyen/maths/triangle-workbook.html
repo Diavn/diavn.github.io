@@ -38,6 +38,11 @@ body{background:#f7f6f1;color:var(--ink)}.pw-shell{max-width:1060px;margin:0 aut
 #pwQuestions,#pwSolutions{scroll-margin-top:22px}.pw-pdf{display:flex;gap:12px;flex-wrap:wrap}
 .pw-pdf a{border:1px solid #a3c1b6;border-radius:7px;padding:7px 13px;text-decoration:none;background:#fff;color:#205e57;font-weight:650}
 .pw-empty{padding:16px;background:white;border:1px solid #ddd;border-radius:9px}
+@media screen{
+.pw-shell,.pw-section,.pw-ex,.pw-sol,.pw-theory{min-width:0;max-width:100%;overflow-wrap:anywhere}
+.pw-ex mjx-container[jax="SVG"],.pw-sol mjx-container[jax="SVG"],.pw-theory mjx-container[jax="SVG"]{max-width:100%!important;overflow-x:auto;overflow-y:hidden}
+.pw-sol div{max-width:100%;overflow-wrap:anywhere}
+}
 @media(max-width:620px){.pw-hero{padding:23px 17px}.pw-shell{padding:18px 12px 60px}.pw-ex,.pw-sol{padding:14px}.pw-controls{padding:12px}.pw-controls label{width:100%}}
 @media print{.pw-controls,.pw-theory-return,.pw-steps,.pw-pdf,header,footer{display:none!important}body{background:white}.pw-shell{max-width:100%;padding:0}.pw-sol{break-inside:avoid}.pw-sol div{display:block!important}}
 </style>
