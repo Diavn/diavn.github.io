@@ -1,6 +1,6 @@
-/* V-TALENT original bilingual foundations with theorem-level source references. */
+/* Original bilingual Olympiad foundations, with theory codes and domain checks. */
 window.VTALENT_FOUNDATIONS={
-  "edition": "C02-S3 source-linked full theory · 2026-11-30",
+  "edition": "A01-C03-S2 homothety/rotation deep theory · 2026-12-01",
   "status": "Author-source grounded mathematics chapters with explicit theorem conditions and known independent verification limits.",
   "chapters": [
     {
@@ -2152,7 +2152,89 @@ window.VTALENT_FOUNDATIONS={
           "titleVi": "Phép vị tự và phép quay",
           "en": "A homothety of signed ratio k centred at O maps the vector OP to OP′=k·OP. Negative k reverses the ray from O, while the area scale remains k². A counterclockwise 90° rotation about the origin takes (x,y) to (−y,x); for a rotation about centre C, translate by −C, rotate, then translate back. Rotations preserve lengths, angles, area and orientation; reflections reverse orientation.",
           "vi": "Phép vị tự tâm O, tỉ số đại số k, biến vectơ OP thành OP′=k·OP. Khi k âm, tia từ tâm bị đảo hướng, nhưng hệ số diện tích vẫn là k². Phép quay 90° ngược chiều kim đồng hồ quanh gốc biến (x,y) thành (−y,x); để quay quanh tâm C bất kỳ, trừ tọa độ C, quay vectơ hiệu rồi cộng C trở lại. Phép quay bảo toàn độ dài, góc, diện tích và định hướng; phép đối xứng trục đảo định hướng.",
-          "math": "\\[\n\\overrightarrow{OP'}=k\\overrightarrow{OP},\\quad\n(x,y)\\xmapsto{90^\\circ\\ \\mathrm{CCW}}(-y,x),\\quad\n\\begin{pmatrix}x'\\\\y'\\end{pmatrix}\n=\\begin{pmatrix}\\cos\\theta&-\\sin\\theta\\\\\\sin\\theta&\\cos\\theta\\end{pmatrix}\n\\begin{pmatrix}x\\\\y\\end{pmatrix}.\n\\]"
+          "math": "\\[\n\\overrightarrow{OP'}=k\\overrightarrow{OP},\\quad\n(x,y)\\xmapsto{90^\\circ\\ \\mathrm{CCW}}(-y,x),\\quad\n\\begin{pmatrix}x'\\\\y'\\end{pmatrix}\n=\\begin{pmatrix}\\cos\\theta&-\\sin\\theta\\\\\\sin\\theta&\\cos\\theta\\end{pmatrix}\n\\begin{pmatrix}x\\\\y\\end{pmatrix}.\n\\]",
+          "detailedTheory": [
+            {
+              "code": "GEO-TRF-HOM-01",
+              "titleEn": "Signed homothety and the centre of similarity",
+              "titleVi": "Phép vị tự có dấu và tâm vị tự",
+              "en": "For a fixed centre O and nonzero real factor k, the homothety sends X to X′ satisfying the directed vector equation OX′=k·OX. In coordinates H_{O,k}(X)=O+k(X−O). If k>0, X and X′ lie on the same ray; if k<0 they lie on opposite rays. A factor k=0 collapses the plane to O and is not a similarity. Both sign and reference centre must be included in a proof.",
+              "vi": "Với tâm cố định O và tỉ số thực k khác 0, phép vị tự gửi X tới X′ thỏa phương trình vectơ có hướng OX′=k·OX. Theo tọa độ H_{O,k}(X)=O+k(X−O). Nếu k>0, X và X′ cùng tia; nếu k<0, chúng ở hai tia đối nhau. Khi k=0, cả mặt phẳng co vào O nên không còn là phép đồng dạng. Khi chứng minh phải nêu rõ dấu và tâm.",
+              "math": "\\[H_{O,k}(X)=O+k(X-O),\\qquad k\\in\\mathbb R\\setminus\\{0\\}.\\]",
+              "readingHintEn": "Does a negative factor reverse the orientation of a triangle in the plane? Verify using a determinant, not a picture.",
+              "readingHintVi": "Tỉ số âm có đảo định hướng của một tam giác trên mặt phẳng không? Hãy kiểm tra bằng định thức thay vì nhìn hình."
+            },
+            {
+              "code": "GEO-TRF-SCALE-01",
+              "titleEn": "Length, area, lines and circles under homothety",
+              "titleVi": "Độ dài, diện tích, đường thẳng và đường tròn qua phép vị tự",
+              "en": "A homothety with nonzero ratio k multiplies distances and radii by |k|, areas by k², and maps any line not passing through O to a parallel line. Every line through O is mapped onto itself. A circle with centre C and radius R goes to the circle with centre H(C) and radius |k|R. In the Euclidean plane the orientation determinant k² is positive even for k<0; hence do not confuse a negative homothety with reflection.",
+              "vi": "Phép vị tự tỉ số k≠0 nhân độ dài và bán kính với |k|, diện tích với k², biến đường thẳng không qua O thành đường thẳng song song, còn đường thẳng qua O thành chính nó. Đường tròn tâm C bán kính R biến thành đường tròn tâm H(C), bán kính |k|R. Trong mặt phẳng, định thức k² dương ngay cả khi k<0; không được nhầm vị tự âm với đối xứng trục.",
+              "math": "\\[A'B'=|k|AB,\\qquad S'=k^2S,\\qquad R'=|k|R.\\]",
+              "readingHintEn": "If k=−2, are the image and original polygons oppositely oriented or identically oriented?",
+              "readingHintVi": "Với k=−2, đa giác ảnh có định hướng ngược hay cùng với đa giác gốc?"
+            },
+            {
+              "code": "GEO-TRF-MID-01",
+              "titleEn": "Midpoint and intercept theorems as homotheties",
+              "titleVi": "Đường trung bình và Ta-lét dưới góc nhìn phép vị tự",
+              "en": "Let M and N be the midpoints of AB and AC of a nondegenerate triangle ABC. The homothety H_{A,1/2} maps B to M and C to N, so MN is parallel to BC and MN=BC/2. The converse can be reasoned via uniqueness of line intersections, not by assuming midpoint ratios beforehand. This illustrates a useful strategy: search for one shared centre mapping a known segment to a smaller parallel segment.",
+              "vi": "Gọi M,N lần lượt là trung điểm của AB,AC trong tam giác ABC không suy biến. Phép vị tự H_{A,1/2} biến B thành M và C thành N nên MN song song BC và MN=BC/2. Chiều đảo phải chứng minh bằng tính duy nhất của giao điểm, không được giả định trước tỉ số trung điểm. Chiến lược hữu ích: tìm tâm chung biến một đoạn đã biết thành đoạn song song nhỏ hơn.",
+              "math": "\\[\\overrightarrow{AM}=\\tfrac12\\overrightarrow{AB},\\qquad\\overrightarrow{AN}=\\tfrac12\\overrightarrow{AC}\\implies MN=\\tfrac12 BC.\\]",
+              "readingHintEn": "How could you identify the centre of homothety if only two corresponding parallel segments are drawn?",
+              "readingHintVi": "Nếu chỉ có hai đoạn thẳng song song tương ứng, làm sao tìm được tâm vị tự?"
+            },
+            {
+              "code": "GEO-TRF-ROT-01",
+              "titleEn": "Rotations about an arbitrary centre",
+              "titleVi": "Phép quay quanh một tâm bất kỳ",
+              "en": "A positive angle means counterclockwise rotation. The image of X under a rotation through θ about C is C+Rθ(X−C), where Rθ is the usual 2×2 orthogonal matrix with determinant +1. A +90° turn takes a vector (x,y) to (−y,x); a −90° turn takes it to (y,−x). Rotating the coordinates of X without subtracting C first generally gives the wrong point when C is not the origin.",
+              "vi": "Quy ước góc dương là quay ngược chiều kim đồng hồ. Phép quay góc θ quanh C biến X thành C+Rθ(X−C), với ma trận Rθ trực giao và có định thức +1. Quay +90° biến (x,y) thành (−y,x), quay −90° biến thành (y,−x). Nếu tâm C không ở gốc tọa độ, quay trực tiếp X mà không trừ C sẽ cho ảnh sai.",
+              "math": "\\[R_\\theta=\\begin{pmatrix}\\cos\\theta&-\\sin\\theta\\\\\\sin\\theta&\\cos\\theta\\end{pmatrix},\\qquad X'=C+R_\\theta(X-C).\\]",
+              "readingHintEn": "Check rotation by +90° around C=(1,2) for X=(4,2); is the result (1,5) or (−2,4)?",
+              "readingHintVi": "Kiểm tra quay +90° quanh C=(1,2) với X=(4,2); ảnh là (1,5) hay (−2,4)?"
+            },
+            {
+              "code": "GEO-TRF-INV-01",
+              "titleEn": "Invariants, orientation and inverses of rotations",
+              "titleVi": "Đại lượng bất biến, định hướng và phép quay ngược",
+              "en": "Each rotation preserves distances, directed angles, unsigned area, and planar orientation because RθᵀRθ=I and det(Rθ)=1. Its inverse is rotation about the same centre through −θ. A rotation through 180° is a half-turn, which is also the homothety with ratio −1 about that centre. A reflection also preserves distances but reverses orientation, so length data alone cannot identify the transformation.",
+              "vi": "Mỗi phép quay bảo toàn khoảng cách, góc có hướng, diện tích thông thường và định hướng do RθᵀRθ=I, det(Rθ)=1. Phép nghịch đảo là quay quanh cùng tâm góc −θ. Quay 180° (đối xứng tâm) chính là vị tự tỉ số −1 quanh tâm đó. Phép đối xứng trục cũng bảo toàn độ dài nhưng đảo định hướng; vì vậy chỉ dựa vào độ dài sẽ không phân biệt được.",
+              "math": "\\[R_\\theta^{\\mathsf T}R_\\theta=I,\\quad\\det R_\\theta=1,\\quad R_\\theta^{-1}=R_{-\\theta}.\\]",
+              "readingHintEn": "Construct a pair of congruent triangles with opposite orientations; why cannot a rotation alone map the first to the second with listed corresponding vertices?",
+              "readingHintVi": "Dựng hai tam giác bằng nhau nhưng có định hướng ngược; vì sao một phép quay không thể biến tam giác thứ nhất thành thứ hai theo đúng thứ tự đỉnh?"
+            },
+            {
+              "code": "GEO-TRF-COMP-01",
+              "titleEn": "Compositions: rotations, half-turns and translation",
+              "titleVi": "Phép hợp: quay, đối xứng tâm và tịnh tiến",
+              "en": "Two rotations through α and β about the same centre compose to the rotation through α+β. If T_U and T_V are half-turns about distinct centres U,V and T_V is performed after T_U, then the composition sends X to X+2(V−U): a translation, not in general a rotation about a finite centre. For a rotation followed by a homothety with the same centre, the combined complex multiplier is k e^{iθ}; its length factor is |k| and area factor is k².",
+              "vi": "Hai phép quay cùng tâm góc α và β hợp thành phép quay góc α+β. Nếu T_U và T_V là hai phép đối xứng tâm khác nhau và thực hiện T_V sau T_U thì hợp thành phép tịnh tiến X↦X+2(V−U), nói chung không phải phép quay quanh tâm hữu hạn. Quay rồi vị tự đồng tâm có thể biểu diễn bằng hệ số phức k e^{iθ}; hệ số độ dài là |k| và diện tích là k².",
+              "math": "\\[T_V(T_U(X))=2V-(2U-X)=X+2(V-U).\\]",
+              "readingHintEn": "Why does reversing the order of the two half-turns reverse the translation vector?",
+              "readingHintVi": "Vì sao đảo thứ tự hai phép đối xứng tâm thì vectơ tịnh tiến đổi dấu?"
+            },
+            {
+              "code": "GEO-TRF-OLY-01",
+              "titleEn": "Olympiad method: 60° rotation and equilateral constructions",
+              "titleVi": "Chiến lược Olympic: quay 60° và dựng tam giác đều",
+              "en": "When a problem contains equilateral triangles or 60° angles, a well-chosen +60° or −60° rotation can make two apparently unrelated segments correspond. The full solution must specify the rotation centre, sign of the angle, image of each vertex, and proof of collinearity or length equality. Constructing an equilateral triangle is an auxiliary-line technique, not evidence that an arbitrary 60° configuration is already congruent.",
+              "vi": "Khi đề bài có tam giác đều hoặc góc 60°, phép quay +60° hay −60° quanh tâm thích hợp có thể biến các đoạn tưởng như không liên quan thành các đoạn tương ứng. Lời giải hoàn chỉnh phải chỉ rõ tâm, chiều quay, ảnh của từng đỉnh và chứng minh thẳng hàng hoặc bằng nhau. Dựng thêm tam giác đều là kỹ thuật phụ trợ, không phải bằng chứng rằng các hình có góc 60° bất kỳ đã bằng nhau.",
+              "math": "\\[|OA|=|OB|,\\quad \\angle AOB=60^\\circ\\quad\\Longrightarrow\\quad\\triangle OAB\\text{ equilateral}.\\]",
+              "readingHintEn": "Why are equal radii and the included 60° angle both indispensable for concluding equilateral?",
+              "readingHintVi": "Vì sao cả hai điều kiện bán kính bằng nhau và góc xen giữa 60° đều cần để kết luận tam giác đều?"
+            },
+            {
+              "code": "GEO-TRF-STEM-01",
+              "titleEn": "STEM applications: robot coordinates, CAD and map scale",
+              "titleVi": "Ứng dụng STEM: tọa độ robot, CAD và tỉ lệ bản đồ",
+              "en": "An ideal rigid robot movement can be modelled by X↦RθX+t: it preserves distances and areas. Resizing a CAD plan or map additionally introduces a nonzero homothety factor k, giving X↦kRθX+t. A negative k is equivalent to a positive scale |k| plus an extra half-turn, not a reflection. In a practical model, state the units, the coordinate frame, and whether deformation/calibration errors are ignored; otherwise the geometry cannot validate the engineering approximation.",
+              "vi": "Một chuyển động robot cứng lý tưởng được mô hình bởi X↦RθX+t: bảo toàn khoảng cách và diện tích. Phóng to/thu nhỏ bản vẽ CAD hay bản đồ cần thêm hệ số vị tự k khác 0, thành X↦kRθX+t. Tỉ số k âm tương đương độ phóng |k| và quay thêm 180°, không phải đối xứng trục. Trong mô hình thực phải nêu đơn vị, hệ trục tọa độ và việc bỏ qua biến dạng/sai số hiệu chuẩn; hình học đúng không đủ chứng minh mô hình kỹ thuật chính xác.",
+              "math": "\\[X_{\\mathrm{image}}=kR_\\theta X+t,\\qquad \\mathrm{length\\ factor}=|k|,\\quad \\mathrm{area\\ factor}=k^2.\\]",
+              "readingHintEn": "If a drawing is enlarged by 150%, what happens to lengths and areas? What else must be checked before using a robot map?",
+              "readingHintVi": "Nếu bản vẽ phóng lên 150% thì độ dài và diện tích thay đổi thế nào? Cần kiểm tra thêm gì trước khi dùng bản đồ cho robot?"
+            }
+          ]
         },
         {
           "id": "A01-C03-S3",
