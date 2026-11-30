@@ -95,7 +95,7 @@ def prepare_figures(text, filename):
         subprocess.run(["rsvg-convert","-f","pdf","-o",str(dest),str(src)],check=True)
         return "<p>FIGTOKEN"+stem+"</p><p>"+cap[1]+"</p>"
     converted=re.sub(r"<figure\b[^>]*>[\s\S]*?</figure>",replace,text)
-    assert counter==text.count("<figure "),filename
+    assert counter==len(re.findall(r"<figure\b[^>]*>",text)),filename
     return converted
 def fmt(s):
     # Retain authored LaTeX expressions; escape only surrounding prose.
