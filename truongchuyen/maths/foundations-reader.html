@@ -63,6 +63,9 @@ function render(){
    if(record.id==="A01-C02" && l.id==="A01-C02-S3"){
      html+='<div class="actions"><a class="action" href="./circle-workbook.html?part=A01-C02-S3&lang='+lang+'">'+tr("20 bài tự luận hình học đường tròn + lời giải cuối phần","20 worked circle-geometry problems and complete end solutions")+' →</a></div>';
    }
+   if(record.id==="A01-C02" && l.id==="A01-C02-S3"){
+      html+='<div class="actions"><a class="action" href="./circle-advanced-proofs.html?lang='+lang+'">'+tr("20 thử thách chứng minh và ứng dụng STEM (bản nâng cao)","20 advanced proofs and STEM application challenges")+' →</a></div>';
+   }
    if(record.id==="A01-C01" && (l.id==="A01-C01-S2"||l.id==="A01-C01-S3")){
      html+='<div class="actions"><a class="action" href="./triangle-workbook.html?part='+encodeURIComponent(l.id)+'&lang='+lang+'">'+tr("20 bài chứng minh tự luận + lời giải cuối phần","20 open proof problems + complete end solutions")+' →</a></div>';
    }
