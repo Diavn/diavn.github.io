@@ -1,4 +1,4 @@
-/* Source-aware 57-node Grade/Level curriculum atlas with deeper 7-code C02-S3 map. */
+/* Stable top-level concept atlas with theorem-level aliases. */
 window.VTALENT_KNOWLEDGE_GRAPH={
   "edition": "2026-11-29 v0.1",
   "editorialPolicy": "Grade bands are recommendations, not placement decisions. Third-party material is concept-mapped, not reproduced. 'online' means supporting author-written teaching content is present, not externally reviewed.",
@@ -224,7 +224,16 @@ window.VTALENT_KNOWLEDGE_GRAPH={
         "Mathematical Olympiad Series Vol. 8, ch. 14 (cross-reference)"
       ],
       "status": "online",
-      "links": []
+      "links": [],
+      "aliasCodes": [
+        "GEO-SIM-CRIT-01",
+        "GEO-SIM-INTERCEPT-01",
+        "GEO-SIM-SCALE-01",
+        "GEO-SIM-AREA-01",
+        "GEO-SIM-ALT-01",
+        "GEO-SIM-HOM-01",
+        "GEO-SIM-STEM-01"
+      ]
     },
     {
       "code": "GEO-PYTH-01",
