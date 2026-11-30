@@ -1,4 +1,4 @@
-/* Original bilingual V-TALENT Olympiad theory and source-aligned item definitions. */
+/* V-TALENT original bilingual foundations with theorem-level source references. */
 window.VTALENT_FOUNDATIONS={
   "edition": "C02-S3 source-linked full theory · 2026-11-30",
   "status": "Author-source grounded mathematics chapters with explicit theorem conditions and known independent verification limits.",
@@ -2068,7 +2068,79 @@ window.VTALENT_FOUNDATIONS={
           "titleVi": "Đồng dạng và quy luật tỉ lệ",
           "en": "Triangles are similar when corresponding angles match. A positive similarity factor k multiplies lengths and perimeter by k, but area by k². If D lies on AB, E lies on AC and DE is parallel to BC, triangles ADE and ABC are similar; the scale factor is AD/AB=AE/AC=DE/BC. This formula applies to corresponding sides in the indicated order. A negative signed homothety factor reverses the direction of radius vectors, but the resulting length factor is |k| and the area factor is k². Do not treat a negative area as a consequence of a negative homothety.",
           "vi": "Hai tam giác đồng dạng khi các góc tương ứng bằng nhau. Tỉ số đồng dạng k>0 làm độ dài và chu vi nhân với k, còn diện tích nhân với k². Nếu D nằm trên AB, E nằm trên AC và DE song song BC thì hai tam giác ADE và ABC đồng dạng, hệ số tỉ lệ k=AD/AB=AE/AC=DE/BC. Cần xác định đúng các cạnh tương ứng. Phép vị tự với tỉ số có dấu k<0 làm đảo hướng vectơ bán kính, nhưng hệ số tỉ lệ độ dài là |k| và hệ số diện tích là k². Không suy ra diện tích âm từ tỉ số vị tự âm.",
-          "math": "\\[\n\\frac{AD}{AB}=\\frac{AE}{AC}=\\frac{DE}{BC}=k,\\qquad\n\\frac{[ADE]}{[ABC]}=k^2.\n\\]"
+          "math": "\\[\n\\frac{AD}{AB}=\\frac{AE}{AC}=\\frac{DE}{BC}=k,\\qquad\n\\frac{[ADE]}{[ABC]}=k^2.\n\\]",
+          "detailedTheory": [
+            {
+              "code": "GEO-SIM-CRIT-01",
+              "titleEn": "The AA, SAS and SSS similarity criteria",
+              "titleVi": "Ba tiêu chuẩn đồng dạng AA, SAS và SSS",
+              "en": "Two nondegenerate triangles are similar if (AA) two pairs of corresponding angles agree, (SAS) two pairs of corresponding positive side lengths are proportional and the included angles agree, or (SSS) all three pairs of corresponding sides are proportional. Correspondence must be stated: for ABC~DEF we require AB/DE=BC/EF=CA/FD. Naming vertices in the wrong order can produce a false conclusion.",
+              "vi": "Hai tam giác không suy biến đồng dạng nếu (AA) hai cặp góc tương ứng bằng nhau, (SAS) hai cặp cạnh tương ứng dương tỉ lệ và góc xen giữa bằng nhau, hoặc (SSS) cả ba cặp cạnh tương ứng tỉ lệ. Phải nêu đúng thứ tự đỉnh: với ABC~DEF, cần AB/DE=BC/EF=CA/FD. Ghi sai thứ tự đỉnh có thể dẫn đến kết luận sai.",
+              "math": "\\[\\triangle ABC\\sim\\triangle DEF\\implies\\frac{AB}{DE}=\\frac{BC}{EF}=\\frac{CA}{FD}.\\]",
+              "readingHintEn": "Can two triangles have equal areas but fail to be similar?",
+              "readingHintVi": "Hai tam giác có diện tích bằng nhau có nhất thiết đồng dạng không?"
+            },
+            {
+              "code": "GEO-SIM-INTERCEPT-01",
+              "titleEn": "Intercept theorem and its converse",
+              "titleVi": "Định lý Thales và định lý đảo",
+              "en": "Let D lie strictly between A and B, and E lie strictly between A and C in a nondegenerate triangle ABC. If DE is parallel to BC, AA similarity gives AD/AB=AE/AC=DE/BC. Conversely, if AD/AB=AE/AC, then DE is parallel to BC, provided D and E lie on the specified interior rays. For example, AB=15, AC=20, AD=6 implies AE=8 when DE is parallel to BC.",
+              "vi": "Cho D nằm trong đoạn AB và E nằm trong đoạn AC của tam giác ABC không suy biến. Nếu DE song song BC, từ đồng dạng AA suy ra AD/AB=AE/AC=DE/BC. Ngược lại, nếu AD/AB=AE/AC và D,E nằm trên đúng các tia trong thì DE song song BC. Ví dụ AB=15, AC=20, AD=6 cho AE=8 khi DE song song BC.",
+              "math": "\\[DE\\parallel BC\\iff\\frac{AD}{AB}=\\frac{AE}{AC},\\quad D\\in AB,\\ E\\in AC.\\]",
+              "readingHintEn": "Why are the point-order assumptions essential to the converse?",
+              "readingHintVi": "Vì sao phải nêu điều kiện vị trí điểm trong chiều đảo?"
+            },
+            {
+              "code": "GEO-SIM-SCALE-01",
+              "titleEn": "Length, perimeter and area scale differently",
+              "titleVi": "Độ dài, chu vi và diện tích có quy luật tỉ lệ khác nhau",
+              "en": "For similar plane figures with positive length-scale factor k, every corresponding length and the perimeter multiply by k, whereas area multiplies by k². Conversely, the ratio of positive corresponding lengths is the square root of the area ratio. It is incorrect to multiply area by k or to take the area ratio as the linear ratio. For three-dimensional similar solids, volume scales as k³, an extension rather than the defining fact for planar similarity.",
+              "vi": "Với hai hình phẳng đồng dạng có hệ số chiều dài k>0, mọi độ dài tương ứng và chu vi được nhân k, còn diện tích được nhân k². Ngược lại, tỉ số độ dài dương bằng căn bậc hai của tỉ số diện tích. Không được lấy tỉ số diện tích làm tỉ số độ dài. Với vật thể đồng dạng ba chiều, thể tích nhân k³; đây là mở rộng ngoài hình phẳng.",
+              "math": "\\[\\frac{P'}{P}=k,\\qquad\\frac{S'}{S}=k^2,\\qquad\\frac{V'}{V}=k^3.\\]",
+              "readingHintEn": "Why does doubling a triangle's sides produce four times the area rather than twice the area?",
+              "readingHintVi": "Vì sao tăng gấp đôi cạnh tam giác làm diện tích tăng gấp bốn?"
+            },
+            {
+              "code": "GEO-SIM-AREA-01",
+              "titleEn": "Nested triangles and equal-altitude area ratios",
+              "titleVi": "Tam giác lồng nhau và tỉ số diện tích cùng chiều cao",
+              "en": "If DE is parallel to BC in triangle ABC with D in AB and E in AC, then area(ADE)/area(ABC)=(AD/AB)². The intervening trapezoid has area(ABC)−area(ADE). By contrast, two triangles sharing the same altitude to a common baseline have area ratio equal to the ratio of their bases, not the square. Identifying the correct type of comparison is essential.",
+              "vi": "Nếu DE song song BC, D thuộc AB và E thuộc AC, thì diện tích(ADE)/diện tích(ABC)=(AD/AB)². Hình thang giữa hai đáy có diện tích bằng diện tích(ABC)−diện tích(ADE). Ngược lại, hai tam giác có cùng chiều cao đến cùng một đường thẳng đáy thì tỉ số diện tích bằng tỉ số hai đáy, không phải bình phương. Phải phân biệt hai tình huống.",
+              "math": "\\[\\frac{[ADE]}{[ABC]}=\\left(\\frac{AD}{AB}\\right)^2,\\qquad \\frac{[PAB]}{[PAC]}=\\frac{AB}{AC}\\ \\text{if altitudes agree}.\\]",
+              "readingHintEn": "Can an area ratio be linear in some geometric settings and quadratic in others?",
+              "readingHintVi": "Khi nào tỉ số diện tích là tỉ số tuyến tính và khi nào là bình phương?"
+            },
+            {
+              "code": "GEO-SIM-ALT-01",
+              "titleEn": "The right-triangle altitude and geometric-mean identities",
+              "titleVi": "Đường cao tam giác vuông và các hệ thức trung bình nhân",
+              "en": "In right triangle ABC with right angle A, let AH be the perpendicular to hypotenuse BC. The three triangles ABC, ABH and ACH are similar by AA. Writing BH=m, HC=n, BC=m+n, we obtain AH²=mn, AB²=BC·BH and AC²=BC·HC. The altitude and the two legs are positive; the foot H lies inside BC for a nondegenerate right triangle. These identities often avoid trigonometric computation.",
+              "vi": "Trong tam giác ABC vuông tại A, đường cao AH xuống cạnh huyền BC. Ba tam giác ABC, ABH và ACH đồng dạng theo AA. Đặt BH=m, HC=n và BC=m+n, suy ra AH²=mn, AB²=BC·BH, AC²=BC·HC. Các đoạn dương và H nằm trong BC khi tam giác không suy biến. Các hệ thức giúp giải nhanh nhiều bài không cần lượng giác.",
+              "math": "\\[AH^2=BH\\cdot HC,\\qquad AB^2=BH\\cdot BC,\\qquad AC^2=HC\\cdot BC.\\]",
+              "readingHintEn": "Derive AH²=BH·HC using matching sides in the two smaller triangles.",
+              "readingHintVi": "Chứng minh AH²=BH·HC qua hai tam giác nhỏ đồng dạng."
+            },
+            {
+              "code": "GEO-SIM-HOM-01",
+              "titleEn": "Signed homothety and a crucial sign distinction",
+              "titleVi": "Phép vị tự có dấu và lưu ý quan trọng về dấu",
+              "en": "A homothety of signed factor t centred at O sends P to P' with vector OP'=t·OP. Its positive length factor is |t|, its area factor t², and its orientation in the plane is preserved for nonzero t because the determinant of tI is t²>0. If t<0, each radius vector reverses direction, but polygon area does not become negative. For a full treatment of rotations and compositions, proceed to A01-C03-S2.",
+              "vi": "Phép vị tự tâm O tỉ số có dấu t biến P thành P' với vectơ OP'=t·OP. Hệ số độ dài dương là |t|, hệ số diện tích là t², và định hướng phẳng vẫn được giữ với t khác 0 vì định thức của tI là t²>0. Khi t<0, vectơ bán kính đảo chiều nhưng diện tích đa giác không âm. Phép quay và phép hợp thành được học tiếp trong A01-C03-S2.",
+              "math": "\\[\\overrightarrow{OP'}=t\\overrightarrow{OP},\\quad\\text{length factor}=|t|,\\quad\\text{area factor}=t^2.\\]",
+              "readingHintEn": "Does multiplying both coordinate axes by −1 reverse the clockwise order of vertices?",
+              "readingHintVi": "Khi nhân đồng thời hai tọa độ với −1, chiều định hướng đa giác có đổi không?"
+            },
+            {
+              "code": "GEO-SIM-STEM-01",
+              "titleEn": "Transfer to cartography, images and scale models",
+              "titleVi": "Ứng dụng trong bản đồ, ảnh và mô hình tỉ lệ",
+              "en": "A map scale 1:N means one map unit represents N real-world units of the same dimension. A 7 cm feature on a 1:500 map corresponds to 3500 cm or 35 m; an area on that map has scale 1:N², not 1:N. For image enlargement or a physical prototype, express a linear scale before using any area or volume conversion. Real engineering tolerances, distortions and perspective can break exact similarity.",
+              "vi": "Tỉ lệ bản đồ 1:N nghĩa là một đơn vị trên bản đồ tương ứng N đơn vị thực tế cùng thứ nguyên. Đoạn dài 7 cm trên bản đồ 1:500 ứng với 3500 cm hay 35 m; diện tích có tỉ lệ 1:N², không phải 1:N. Khi phóng ảnh hoặc chế tạo mô hình, luôn xác định tỉ lệ chiều dài trước khi suy ra diện tích, thể tích. Sai số chế tạo, méo ảnh và phối cảnh có thể khiến phép đồng dạng chỉ gần đúng.",
+              "math": "\\[\\text{real length}=N\\times\\text{map length},\\qquad \\text{area factor}=N^2.\\]",
+              "readingHintEn": "Why does a photograph taken with perspective distortion generally fail to be a single global similarity?",
+              "readingHintVi": "Vì sao ảnh phối cảnh thường không tuân theo một hệ số đồng dạng chung trên toàn ảnh?"
+            }
+          ]
         },
         {
           "id": "A01-C03-S2",
