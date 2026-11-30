@@ -195,7 +195,7 @@ def run_case(browser, label: str, target: str, device: str, viewport: tuple[int,
             page.locator("#kmGrade").select_option("all")
             page.locator("#kmSearch").fill("GEO-TRI-STEW-01")
             check(page.locator("#kmCards article").count()==1, "concept-code lookup failed")
-            check(page.locator("#kmCards a[href*='A01-C01-S2']").count()==1, "missing concept-to-theory link")
+            check(page.locator("#kmCards a[href*='foundations-reader.html'][href*='A01-C01-S2']").count()==1, "missing concept-to-theory link")
             page.locator("#en").click()
             check(page.locator("html").get_attribute("lang")=="en", "knowledge-map language switch failed")
             check(horizontal_overflow(page)<=4, "knowledge map horizontal overflow outside its scroll container")
