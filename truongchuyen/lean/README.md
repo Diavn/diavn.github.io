@@ -1,0 +1,7 @@
+# VTalent LEAN EduOS — staging review
+2026-12-01. This branch does not modify production contact forms or endpoints.
+Catalog seed: 25 proposed course/service records mapping all 15 current service codes, sourced from the existing Junior, Mathematics, Physics, Singapore and contact pages. All entries are CATALOGUED / INQUIRY_ONLY, not confirmed classes. The preview is read-only; no personal data, prices, teachers, room details or payments.
+## Integration contract
+Preserve the existing CRM 29-column registration schema and registration identifiers. Add explicit course_id and purpose via a versioned adapter; requests with resource parameter remain resource inquiries, not enrollment. Existing services remain coarse categories. Keep private admin course/class records authoritative; publish only approved public fields. Do not expose the master spreadsheet or private file IDs. No public catalog edits are payment authorization.
+## Gates
+Before cutover, inspect the current Apps Script backend and create isolated synthetic staging. Configure approved class, fee, teacher, schedule and payment instructions privately. Verify capacity and teacher/room conflicts; use a locked recoverable journal, unique payment references, verified bank receipts, idempotent enrollment and outbox. Test duplicate requests, last seat contention, crash recovery, late/mismatched payments, changed offers, email failures, access control, restore and rollback. Proof is not confirmation of funds. Do not enable live emails, payments or enrollment until owner-approved production gates pass.
