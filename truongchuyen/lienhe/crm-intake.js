@@ -1,7 +1,9 @@
 /* V-TALENT CRM V2.1. Disabled until the Apps Script endpoint has passed deployment tests. */
 (() => {
   'use strict';
-  const ENDPOINT = ''; // Controlled cutover: paste deployed /exec URL here.
+  const ENDPOINT = 'https://script.google.com/macros/s/AKfycbzdOb6elKRL7DSVh8qmEZyDIfSXw6HNPkzji4hJFaUn31MvPd7aMpJ54W7kDIXVlFIKZw/exec';
+  const ENABLED = false; // Activate only after end-to-end POST and legacy writer reconciliation.
+  if (!ENABLED) return;
   if (!/^https:\/\/script\.google\.com\/macros\/s\/[A-Za-z0-9_-]+\/exec$/.test(ENDPOINT)) return;
   const init = () => {
     const f = document.getElementById('contact-form');
