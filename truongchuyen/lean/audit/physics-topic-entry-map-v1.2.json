@@ -1,0 +1,3104 @@
+{
+  "schema_version": "1.0",
+  "source_blob": "d8e5b3eb94acf62656e662facc80cdeabf209601",
+  "tree": "0ea46af452df7b9271110a3c8962ebe0dc5275cc",
+  "note": "Extracted display entries, not equivalent to distinct modules or prerequisite nodes. Only strong-tag codes treated as explicit; others retain source position. Link existence only; no anchor/content validation or publication approval.",
+  "entries": [
+    {
+      "source_position": 1,
+      "source_code": "OLY-01",
+      "source_title": "Chọn hệ quy chiếu / Frames",
+      "links": [
+        {
+          "href": "./topic-phy104.html?lang=vi#OLY-01-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy104.html?lang=en#OLY-01-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 2,
+      "source_code": "OLY-02",
+      "source_title": "Bảo toàn / Conservation",
+      "links": [
+        {
+          "href": "./topic-phy104.html?lang=vi#OLY-02-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy104.html?lang=en#OLY-02-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 3,
+      "source_code": "OLY-03",
+      "source_title": "Vô thứ nguyên / Scaling",
+      "links": [
+        {
+          "href": "./topic-phy209-a.html?lang=vi#OLY-03-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy209-a.html?lang=en#OLY-03-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 4,
+      "source_code": "OLY-04",
+      "source_title": "Cực trị / Optimization",
+      "links": [
+        {
+          "href": "./topic-phy209-a.html?lang=vi#OLY-04-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy209-a.html?lang=en#OLY-04-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 5,
+      "source_code": "OLY-05",
+      "source_title": "Ràng buộc / Constraints",
+      "links": [
+        {
+          "href": "./topic-phy209-a.html?lang=vi#OLY-05-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy209-a.html?lang=en#OLY-05-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 6,
+      "source_code": "OLY-06",
+      "source_title": "Xấp xỉ / Asymptotics",
+      "links": [
+        {
+          "href": "./topic-phy209-b.html?lang=vi#OLY-06-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy209-b.html?lang=en#OLY-06-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 7,
+      "source_code": "OLY-07",
+      "source_title": "Ổn định / Stability",
+      "links": [
+        {
+          "href": "./topic-phy209-b.html?lang=vi#OLY-07-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy209-b.html?lang=en#OLY-07-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 8,
+      "source_code": "OLY-08",
+      "source_title": "Bài toán ngược / Inverse problems",
+      "links": [
+        {
+          "href": "./topic-phy209-b.html?lang=vi#OLY-08-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy209-b.html?lang=en#OLY-08-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 9,
+      "source_code": "OLY-09",
+      "source_title": "Thực nghiệm / Experiment",
+      "links": [
+        {
+          "href": "./topic-phy209-b.html?lang=vi#OLY-09-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy209-b.html?lang=en#OLY-09-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 10,
+      "source_code": "OLY-10",
+      "source_title": "Kiểm chứng / Validation",
+      "links": [
+        {
+          "href": "./topic-phy209-b.html?lang=vi#OLY-10-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy209-b.html?lang=en#OLY-10-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 11,
+      "source_code": "MTH-04",
+      "source_title": "Constrained optimization",
+      "links": [
+        {
+          "href": "./topic-phy201-a.html?lang=vi#MTH-04-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy201-a.html?lang=en#MTH-04-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 12,
+      "source_code": "MTH-05",
+      "source_title": "Phase space",
+      "links": [
+        {
+          "href": "./topic-phy201-b.html?lang=vi#MTH-05-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy201-b.html?lang=en#MTH-05-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 13,
+      "source_code": "MTH-06",
+      "source_title": "Eigenmodes",
+      "links": [
+        {
+          "href": "./topic-phy201-c.html?lang=vi#MTH-06-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy201-c.html?lang=en#MTH-06-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 14,
+      "source_code": "MTH-07",
+      "source_title": "Stationary action",
+      "links": [
+        {
+          "href": "./topic-phy201-a.html?lang=vi#MTH-07-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy201-a.html?lang=en#MTH-07-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 15,
+      "source_code": "MTH-08",
+      "source_title": "Sensitivity",
+      "links": [
+        {
+          "href": "./topic-phy201-c.html?lang=vi#MTH-08-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy201-c.html?lang=en#MTH-08-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 16,
+      "source_code": "KIN-02",
+      "source_title": "Curvature",
+      "links": [
+        {
+          "href": "./topic-phy102-a.html?lang=vi#KIN-02-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy102-a.html?lang=en#KIN-02-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 17,
+      "source_code": "DYN-08",
+      "source_title": "Generalized coordinates",
+      "links": [
+        {
+          "href": "./topic-phy202-a.html?lang=vi#DYN-08-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy202-a.html?lang=en#DYN-08-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 18,
+      "source_code": "DYN-09",
+      "source_title": "Bifurcation",
+      "links": [
+        {
+          "href": "./topic-phy202-a.html?lang=vi#DYN-09-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy202-a.html?lang=en#DYN-09-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 19,
+      "source_code": "MTH-01",
+      "source_title": "Dimensions",
+      "links": [
+        {
+          "href": "./topic-phy101-a.html?lang=vi#MTH-01-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy101-a.html?lang=en#MTH-01-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 20,
+      "source_code": "MTH-02",
+      "source_title": "Dominant balance",
+      "links": [
+        {
+          "href": "./topic-phy201-a.html?lang=vi#MTH-02-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy201-a.html?lang=en#MTH-02-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 21,
+      "source_code": "MTH-03",
+      "source_title": "Rotating vectors",
+      "links": [
+        {
+          "href": "./topic-phy201-b.html?lang=vi#MTH-03-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy201-b.html?lang=en#MTH-03-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 22,
+      "source_code": "KIN-01",
+      "source_title": "Reachability",
+      "links": [
+        {
+          "href": "./topic-phy102-a.html?lang=vi#KIN-01-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy102-a.html?lang=en#KIN-01-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 23,
+      "source_code": "DYN-06",
+      "source_title": "Sliding/tipping",
+      "links": [
+        {
+          "href": "./topic-phy102-b.html?lang=vi#DYN-06-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy102-b.html?lang=en#DYN-06-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 24,
+      "source_code": "DYN-07",
+      "source_title": "Unilateral contact",
+      "links": [
+        {
+          "href": "./topic-phy202-a.html?lang=vi#DYN-07-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy202-a.html?lang=en#DYN-07-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 25,
+      "source_code": "EXP-01",
+      "source_title": "Calibration",
+      "links": [
+        {
+          "href": "./topic-phy105.html?lang=vi#EXP-01-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy105.html?lang=en#EXP-01-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 26,
+      "source_code": "EXP-02",
+      "source_title": "Covariance",
+      "links": [
+        {
+          "href": "./topic-phy208-a.html?lang=vi#EXP-02-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy208-a.html?lang=en#EXP-02-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 27,
+      "source_code": "EXP-03",
+      "source_title": "Regression",
+      "links": [
+        {
+          "href": "./topic-phy208-a.html?lang=vi#EXP-03-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy208-a.html?lang=en#EXP-03-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 28,
+      "source_code": "EXP-04",
+      "source_title": "Model discrimination",
+      "links": [
+        {
+          "href": "./topic-phy208-b.html?lang=vi#EXP-04-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy208-b.html?lang=en#EXP-04-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 29,
+      "source_code": "EXP-05",
+      "source_title": "Pendulum experiment",
+      "links": [
+        {
+          "href": "./topic-phy208-b.html?lang=vi#EXP-05-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy208-b.html?lang=en#EXP-05-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 30,
+      "source_code": "COM-01",
+      "source_title": "Euler–Verlet",
+      "links": [
+        {
+          "href": "./topic-phy210-a.html?lang=vi#COM-01-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy210-a.html?lang=en#COM-01-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 31,
+      "source_code": "COM-02",
+      "source_title": "RK4",
+      "links": [
+        {
+          "href": "./topic-phy210-a.html?lang=vi#COM-02-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy210-a.html?lang=en#COM-02-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 32,
+      "source_code": "COM-03",
+      "source_title": "Monte Carlo",
+      "links": [
+        {
+          "href": "./topic-phy210-a.html?lang=vi#COM-03-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy210-a.html?lang=en#COM-03-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 33,
+      "source_code": "COM-04",
+      "source_title": "Inverse problems",
+      "links": [
+        {
+          "href": "./topic-phy210-a.html?lang=vi#COM-04-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy210-a.html?lang=en#COM-04-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 34,
+      "source_code": "RES-01",
+      "source_title": "Research evidence",
+      "links": [
+        {
+          "href": "./topic-phy210-b.html?lang=vi#RES-01-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy210-b.html?lang=en#RES-01-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 35,
+      "source_code": "REL-01",
+      "source_title": "Lorentz",
+      "links": [
+        {
+          "href": "./topic-phy206-a.html?lang=vi#REL-01-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy206-a.html?lang=en#REL-01-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 36,
+      "source_code": "REL-02",
+      "source_title": "Energy–momentum",
+      "links": [
+        {
+          "href": "./topic-phy206-a.html?lang=vi#REL-02-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy206-a.html?lang=en#REL-02-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 37,
+      "source_code": "QUA-01",
+      "source_title": "Photon",
+      "links": [
+        {
+          "href": "./topic-phy206-b.html?lang=vi#QUA-01-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy206-b.html?lang=en#QUA-01-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 38,
+      "source_code": "QUA-02",
+      "source_title": "Uncertainty",
+      "links": [
+        {
+          "href": "./topic-phy206-b.html?lang=vi#QUA-02-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy206-b.html?lang=en#QUA-02-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 39,
+      "source_code": "QUA-03",
+      "source_title": "Schrödinger",
+      "links": [
+        {
+          "href": "./topic-phy206-b.html?lang=vi#QUA-03-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy206-b.html?lang=en#QUA-03-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 40,
+      "source_code": "QUA-04",
+      "source_title": "Tunnelling",
+      "links": [
+        {
+          "href": "./topic-phy206-b.html?lang=vi#QUA-04-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy206-b.html?lang=en#QUA-04-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 41,
+      "source_code": "QUA-05",
+      "source_title": "Atomic spectra",
+      "links": [
+        {
+          "href": "./topic-phy206-b.html?lang=vi#QUA-05-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy206-b.html?lang=en#QUA-05-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 42,
+      "source_code": "MAT-01",
+      "source_title": "Phonon",
+      "links": [
+        {
+          "href": "./topic-phy207-a.html?lang=vi#MAT-01-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy207-a.html?lang=en#MAT-01-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 43,
+      "source_code": "MAT-02",
+      "source_title": "Fermi–Dirac",
+      "links": [
+        {
+          "href": "./topic-phy207-a.html?lang=vi#MAT-02-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy207-a.html?lang=en#MAT-02-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 44,
+      "source_code": "SEM-01",
+      "source_title": "p–n junction",
+      "links": [
+        {
+          "href": "./topic-phy207-b.html?lang=vi#SEM-01-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy207-b.html?lang=en#SEM-01-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 45,
+      "source_code": "NUC-01",
+      "source_title": "Decay",
+      "links": [
+        {
+          "href": "./topic-phy207-c.html?lang=vi#NUC-01-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy207-c.html?lang=en#NUC-01-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 46,
+      "source_code": "NUC-02",
+      "source_title": "Binding energy",
+      "links": [
+        {
+          "href": "./topic-phy207-c.html?lang=vi#NUC-02-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy207-c.html?lang=en#NUC-02-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 47,
+      "source_code": "OPT-01",
+      "source_title": "Fermat/Snell",
+      "links": [
+        {
+          "href": "./topic-phy103-c.html?lang=vi#OPT-01-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy103-c.html?lang=en#OPT-01-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 48,
+      "source_code": "OPT-02",
+      "source_title": "Thin lenses",
+      "links": [
+        {
+          "href": "./topic-phy103-c.html?lang=vi#OPT-02-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy103-c.html?lang=en#OPT-02-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 49,
+      "source_code": "OPT-03",
+      "source_title": "ABCD",
+      "links": [
+        {
+          "href": "./topic-phy205-c.html?lang=vi#OPT-03-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy205-c.html?lang=en#OPT-03-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 50,
+      "source_code": "OPT-04",
+      "source_title": "GRIN",
+      "links": [
+        {
+          "href": "./topic-phy205-c.html?lang=vi#OPT-04-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy205-c.html?lang=en#OPT-04-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 51,
+      "source_code": "OPT-05",
+      "source_title": "Interference",
+      "links": [
+        {
+          "href": "./topic-phy205-d.html?lang=vi#OPT-05-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy205-d.html?lang=en#OPT-05-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 52,
+      "source_code": "OPT-06",
+      "source_title": "Diffraction",
+      "links": [
+        {
+          "href": "./topic-phy205-d.html?lang=vi#OPT-06-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy205-d.html?lang=en#OPT-06-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 53,
+      "source_code": "OPT-07",
+      "source_title": "Polarization",
+      "links": [
+        {
+          "href": "./topic-phy205-d.html?lang=vi#OPT-07-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy205-d.html?lang=en#OPT-07-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 54,
+      "source_code": "OPT-08",
+      "source_title": "Resolution",
+      "links": [
+        {
+          "href": "./topic-phy205-d.html?lang=vi#OPT-08-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy205-d.html?lang=en#OPT-08-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 55,
+      "source_code": "OPT-09",
+      "source_title": "Fourier optics",
+      "links": [
+        {
+          "href": "./topic-phy205-d.html?lang=vi#OPT-09-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy205-d.html?lang=en#OPT-09-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 56,
+      "source_code": "OSC-01",
+      "source_title": "SHM",
+      "links": [
+        {
+          "href": "./topic-phy205-a.html?lang=vi#OSC-01-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy205-a.html?lang=en#OSC-01-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 57,
+      "source_code": "OSC-02",
+      "source_title": "Con lắc / Pendula",
+      "links": [
+        {
+          "href": "./topic-phy205-a.html?lang=vi#OSC-02-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy205-a.html?lang=en#OSC-02-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 58,
+      "source_code": "OSC-03",
+      "source_title": "Tắt dần, cưỡng bức / Damping and forcing",
+      "links": [
+        {
+          "href": "./topic-phy205-a.html?lang=vi#OSC-03-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy205-a.html?lang=en#OSC-03-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 59,
+      "source_code": "OSC-04",
+      "source_title": "Mode chuẩn / Normal modes",
+      "links": [
+        {
+          "href": "./topic-phy205-a.html?lang=vi#OSC-04-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy205-a.html?lang=en#OSC-04-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 60,
+      "source_code": "WAV-01",
+      "source_title": "Sóng truyền / Traveling waves",
+      "links": [
+        {
+          "href": "./topic-phy205-b.html?lang=vi#WAV-01-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy205-b.html?lang=en#WAV-01-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 61,
+      "source_code": "WAV-02",
+      "source_title": "Sóng dừng / Standing waves",
+      "links": [
+        {
+          "href": "./topic-phy205-b.html?lang=vi#WAV-02-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy205-b.html?lang=en#WAV-02-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 62,
+      "source_code": "WAV-03",
+      "source_title": "Tán sắc / Dispersion",
+      "links": [
+        {
+          "href": "./topic-phy205-b.html?lang=vi#WAV-03-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy205-b.html?lang=en#WAV-03-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 63,
+      "source_code": "WAV-04",
+      "source_title": "Âm học / Acoustics",
+      "links": [
+        {
+          "href": "./topic-phy205-b.html?lang=vi#WAV-04-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy205-b.html?lang=en#WAV-04-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 64,
+      "source_code": "WAV-05",
+      "source_title": "Fourier",
+      "links": [
+        {
+          "href": "./topic-phy205-b.html?lang=vi#WAV-05-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy205-b.html?lang=en#WAV-05-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 65,
+      "source_code": "EMG-01",
+      "source_title": "Lorentz",
+      "links": [
+        {
+          "href": "./topic-phy204-c.html?lang=vi#EMG-01-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy204-c.html?lang=en#EMG-01-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 66,
+      "source_code": "EMG-02",
+      "source_title": "Biot–Savart",
+      "links": [
+        {
+          "href": "./topic-phy204-c.html?lang=vi#EMG-02-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy204-c.html?lang=en#EMG-02-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 67,
+      "source_code": "EMG-03",
+      "source_title": "Ampère",
+      "links": [
+        {
+          "href": "./topic-phy204-c.html?lang=vi#EMG-03-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy204-c.html?lang=en#EMG-03-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 68,
+      "source_code": "EMG-04",
+      "source_title": "Faraday–Lenz",
+      "links": [
+        {
+          "href": "./topic-phy204-d.html?lang=vi#EMG-04-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy204-d.html?lang=en#EMG-04-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 69,
+      "source_code": "EMG-05",
+      "source_title": "Tự cảm, hỗ cảm / Inductance",
+      "links": [
+        {
+          "href": "./topic-phy204-d.html?lang=vi#EMG-05-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy204-d.html?lang=en#EMG-05-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 70,
+      "source_code": "EMG-06",
+      "source_title": "RL",
+      "links": [
+        {
+          "href": "./topic-phy204-d.html?lang=vi#EMG-06-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy204-d.html?lang=en#EMG-06-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 71,
+      "source_code": "EMG-07",
+      "source_title": "LC, RLC",
+      "links": [
+        {
+          "href": "./topic-phy204-e.html?lang=vi#EMG-07-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy204-e.html?lang=en#EMG-07-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 72,
+      "source_code": "EMG-08",
+      "source_title": "AC, cộng hưởng / Resonance",
+      "links": [
+        {
+          "href": "./topic-phy204-e.html?lang=vi#EMG-08-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy204-e.html?lang=en#EMG-08-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 73,
+      "source_code": "EMG-09",
+      "source_title": "Maxwell",
+      "links": [
+        {
+          "href": "./topic-phy204-e.html?lang=vi#EMG-09-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy204-e.html?lang=en#EMG-09-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 74,
+      "source_code": "ELE-01",
+      "source_title": "Coulomb",
+      "links": [
+        {
+          "href": "./topic-phy204-a.html?lang=vi#ELE-01-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy204-a.html?lang=en#ELE-01-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 75,
+      "source_code": "ELE-02",
+      "source_title": "Điện trường / Electric field",
+      "links": [
+        {
+          "href": "./topic-phy204-a.html?lang=vi#ELE-02-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy204-a.html?lang=en#ELE-02-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 76,
+      "source_code": "ELE-03",
+      "source_title": "Gauss",
+      "links": [
+        {
+          "href": "./topic-phy204-a.html?lang=vi#ELE-03-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy204-a.html?lang=en#ELE-03-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 77,
+      "source_code": "ELE-04",
+      "source_title": "Điện thế / Potential",
+      "links": [
+        {
+          "href": "./topic-phy204-a.html?lang=vi#ELE-04-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy204-a.html?lang=en#ELE-04-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 78,
+      "source_code": "ELE-05",
+      "source_title": "Tụ điện / Capacitors",
+      "links": [
+        {
+          "href": "./topic-phy204-b.html?lang=vi#ELE-05-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy204-b.html?lang=en#ELE-05-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 79,
+      "source_code": "ELE-06",
+      "source_title": "Dòng điện / Current",
+      "links": [
+        {
+          "href": "./topic-phy103-b.html?lang=vi#ELE-06-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy103-b.html?lang=en#ELE-06-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 80,
+      "source_code": "ELE-07",
+      "source_title": "Kirchhoff",
+      "links": [
+        {
+          "href": "./topic-phy204-b.html?lang=vi#ELE-07-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy204-b.html?lang=en#ELE-07-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 81,
+      "source_code": "ELE-08",
+      "source_title": "RC",
+      "links": [
+        {
+          "href": "./topic-phy204-b.html?lang=vi#ELE-08-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy204-b.html?lang=en#ELE-08-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 82,
+      "source_code": "FLU-01",
+      "source_title": "Thủy tĩnh / Hydrostatics",
+      "links": [
+        {
+          "href": "./topic-phy102-c.html?lang=vi#FLU-01-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy102-c.html?lang=en#FLU-01-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 83,
+      "source_code": "FLU-02",
+      "source_title": "Lực nổi / Buoyancy",
+      "links": [
+        {
+          "href": "./topic-phy202-f.html?lang=vi#FLU-02-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy202-f.html?lang=en#FLU-02-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 84,
+      "source_code": "FLU-03",
+      "source_title": "Bernoulli",
+      "links": [
+        {
+          "href": "./topic-phy202-f.html?lang=vi#FLU-03-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy202-f.html?lang=en#FLU-03-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 85,
+      "source_code": "FLU-04",
+      "source_title": "Độ nhớt / Viscosity",
+      "links": [
+        {
+          "href": "./topic-phy202-f.html?lang=vi#FLU-04-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy202-f.html?lang=en#FLU-04-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 86,
+      "source_code": "THM-01",
+      "source_title": "Nhiệt độ và nhiệt lượng / Heat",
+      "links": [
+        {
+          "href": "./topic-phy103-a.html?lang=vi#THM-01-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy103-a.html?lang=en#THM-01-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 87,
+      "source_code": "THM-02",
+      "source_title": "Khí lý tưởng / Ideal gases",
+      "links": [
+        {
+          "href": "./topic-phy203-a.html?lang=vi#THM-02-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy203-a.html?lang=en#THM-02-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 88,
+      "source_code": "THM-03",
+      "source_title": "Nguyên lý I / First law",
+      "links": [
+        {
+          "href": "./topic-phy203-b.html?lang=vi#THM-03-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy203-b.html?lang=en#THM-03-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 89,
+      "source_code": "THM-04",
+      "source_title": "Chu trình / Cycles",
+      "links": [
+        {
+          "href": "./topic-phy203-b.html?lang=vi#THM-04-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy203-b.html?lang=en#THM-04-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 90,
+      "source_code": "THM-05",
+      "source_title": "Entropy",
+      "links": [
+        {
+          "href": "./topic-phy203-c.html?lang=vi#THM-05-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy203-c.html?lang=en#THM-05-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 91,
+      "source_code": "ENE-01",
+      "source_title": "Công và công suất / Work and power",
+      "links": [
+        {
+          "href": "./topic-phy102-d.html?lang=vi#ENE-01-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy102-d.html?lang=en#ENE-01-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 92,
+      "source_code": "ENE-02",
+      "source_title": "Động năng và thế năng / Kinetic and potential energy",
+      "links": [
+        {
+          "href": "./topic-phy102-d.html?lang=vi#ENE-02-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy102-d.html?lang=en#ENE-02-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 93,
+      "source_code": "ENE-03",
+      "source_title": "Bảo toàn cơ năng / Mechanical energy",
+      "links": [
+        {
+          "href": "./topic-phy202-c.html?lang=vi#ENE-03-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy202-c.html?lang=en#ENE-03-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 94,
+      "source_code": "MOM-01",
+      "source_title": "Khối tâm và xung lượng / Center of mass and impulse",
+      "links": [
+        {
+          "href": "./topic-phy202-b.html?lang=vi#MOM-01-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy202-b.html?lang=en#MOM-01-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 95,
+      "source_code": "MOM-02",
+      "source_title": "Va chạm / Collisions",
+      "links": [
+        {
+          "href": "./topic-phy202-b.html?lang=vi#MOM-02-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy202-b.html?lang=en#MOM-02-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 96,
+      "source_code": "MOM-03",
+      "source_title": "Hệ biến đổi khối lượng / Variable mass",
+      "links": [
+        {
+          "href": "./topic-phy202-b.html?lang=vi#MOM-03-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy202-b.html?lang=en#MOM-03-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 97,
+      "source_code": "ROT-01",
+      "source_title": "Động học quay / Rotational kinematics",
+      "links": [
+        {
+          "href": "./topic-phy202-d.html?lang=vi#ROT-01-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy202-d.html?lang=en#ROT-01-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 98,
+      "source_code": "ROT-02",
+      "source_title": "Moment quán tính / Inertia",
+      "links": [
+        {
+          "href": "./topic-phy202-d.html?lang=vi#ROT-02-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy202-d.html?lang=en#ROT-02-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 99,
+      "source_code": "ROT-03",
+      "source_title": "Moment lực và lăn / Torque and rolling",
+      "links": [
+        {
+          "href": "./topic-phy202-d.html?lang=vi#ROT-03-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy202-d.html?lang=en#ROT-03-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 100,
+      "source_code": "ROT-04",
+      "source_title": "Moment động lượng / Angular momentum",
+      "links": [
+        {
+          "href": "./topic-phy202-d.html?lang=vi#ROT-04-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy202-d.html?lang=en#ROT-04-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 101,
+      "source_code": "GRV-01",
+      "source_title": "Trường hấp dẫn / Gravitational field",
+      "links": [
+        {
+          "href": "./topic-phy202-e.html?lang=vi#GRV-01-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy202-e.html?lang=en#GRV-01-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 102,
+      "source_code": "GRV-02",
+      "source_title": "Quỹ đạo Kepler / Keplerian orbits",
+      "links": [
+        {
+          "href": "./topic-phy202-e.html?lang=vi#GRV-02-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy202-e.html?lang=en#GRV-02-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 103,
+      "source_code": "GRV-03",
+      "source_title": "Thế năng hiệu dụng / Effective potential",
+      "links": [
+        {
+          "href": "./topic-phy202-e.html?lang=vi#GRV-03-vi",
+          "label": "VI",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy202-e.html?lang=en#GRV-03-en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 104,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy101-a.html?lang=vi",
+          "label": "PHY101-A · Đơn vị, tỉ lệ và đại số",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy101-a.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 105,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy101-b.html?lang=vi",
+          "label": "PHY101-B · Hình học, lượng giác và đồ thị",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy101-b.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 106,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy102-a.html?lang=vi",
+          "label": "PHY102-A · Chuyển động và vận tốc tương đối",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy102-a.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 107,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy102-b.html?lang=vi",
+          "label": "PHY102-B · Lực và cân bằng",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy102-b.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 108,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy102-c.html?lang=vi",
+          "label": "PHY102-C · Áp suất và lực nổi",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy102-c.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 109,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy102-d.html?lang=vi",
+          "label": "PHY102-D · Công và năng lượng",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy102-d.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 110,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy103-a.html?lang=vi",
+          "label": "PHY103-A · Nhiệt và nhiệt lượng",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy103-a.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 111,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy103-a.html?lang=vi",
+          "label": "PHY103-A · Nhiệt và nhiệt lượng",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy103-a.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 112,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy103-b.html?lang=vi",
+          "label": "PHY103-B · Mạch điện một chiều",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy103-b.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 113,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy103-c.html?lang=vi",
+          "label": "PHY103-C · Quang hình học",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy103-c.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 114,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy103-d.html?lang=vi",
+          "label": "PHY103-D · Từ học, âm và sóng",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy103-d.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 115,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy102-d.html?lang=vi",
+          "label": "PHY102-D · Công và năng lượng",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy102-d.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 116,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy101-b.html?lang=vi",
+          "label": "PHY101-B · Hình học, lượng giác và đồ thị",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy101-b.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 117,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy201-a.html?lang=vi",
+          "label": "PHY201-A · Vector, giải tích và xấp xỉ",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy201-a.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 118,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy102-a.html?lang=vi",
+          "label": "PHY102-A · Chuyển động và vận tốc tương đối",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy102-a.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 119,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy202-a.html?lang=vi",
+          "label": "PHY202-A · Động lực học Newton",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy202-a.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 120,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy202-b.html?lang=vi",
+          "label": "PHY202-B · Động lượng và va chạm",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy202-b.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 121,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy202-c.html?lang=vi",
+          "label": "PHY202-C · Năng lượng và lực thế",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy202-c.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 122,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy202-d.html?lang=vi",
+          "label": "PHY202-D · Chuyển động quay vật rắn",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy202-d.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 123,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy202-e.html?lang=vi",
+          "label": "PHY202-E · Hấp dẫn và quỹ đạo",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy202-e.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 124,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy202-f.html?lang=vi",
+          "label": "PHY202-F · Cơ học chất lưu",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy202-f.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 125,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy208-a.html?lang=vi",
+          "label": "PHY208-A · Đo lường và bất định",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy208-a.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 126,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy201-b.html?lang=vi",
+          "label": "PHY201-B · Phương trình vi phân và số phức",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy201-b.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 127,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy205-a.html?lang=vi",
+          "label": "PHY205-A · Dao động và hệ ghép",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy205-a.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 128,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy205-b.html?lang=vi",
+          "label": "PHY205-B · Sóng cơ",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy205-b.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 129,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy204-a.html?lang=vi",
+          "label": "PHY204-A · Tĩnh điện",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy204-a.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 130,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy204-b.html?lang=vi",
+          "label": "PHY204-B · Mạng điện DC và tụ điện",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy204-b.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 131,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy204-c.html?lang=vi",
+          "label": "PHY204-C · Từ trường và hạt tích điện",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy204-c.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 132,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy204-d.html?lang=vi",
+          "label": "PHY204-D · Cảm ứng điện từ",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy204-d.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 133,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy204-e.html?lang=vi",
+          "label": "PHY204-E · Điện xoay chiều và sóng điện từ",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy204-e.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 134,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy203-a.html?lang=vi",
+          "label": "PHY203-A · Khí lý tưởng và động học phân tử",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy203-a.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 135,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy203-b.html?lang=vi",
+          "label": "PHY203-B · Quá trình nhiệt động",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy203-b.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 136,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy203-c.html?lang=vi",
+          "label": "PHY203-C · Entropy và vật lý thống kê",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy203-c.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 137,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy205-c.html?lang=vi",
+          "label": "PHY205-C · Quang hình học nâng cao",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy205-c.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 138,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy205-d.html?lang=vi",
+          "label": "PHY205-D · Quang sóng",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy205-d.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 139,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy206-a.html?lang=vi",
+          "label": "PHY206-A · Tương đối hẹp",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy206-a.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 140,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy206-b.html?lang=vi",
+          "label": "PHY206-B · Lượng tử và nguyên tử",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy206-b.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 141,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy207-a.html?lang=vi",
+          "label": "PHY207-A · Chất rắn và vật liệu",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy207-a.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 142,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy207-b.html?lang=vi",
+          "label": "PHY207-B · Bán dẫn",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy207-b.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 143,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy207-c.html?lang=vi",
+          "label": "PHY207-C · Hạt nhân và hạt cơ bản",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy207-c.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 144,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy201-a.html?lang=vi",
+          "label": "PHY201-A · Vector, giải tích và xấp xỉ",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy201-a.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 145,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy201-b.html?lang=vi",
+          "label": "PHY201-B · Phương trình vi phân và số phức",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy201-b.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 146,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy201-c.html?lang=vi",
+          "label": "PHY201-C · Đại số tuyến tính, xác suất và tính toán",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy201-c.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 147,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy202-a.html?lang=vi",
+          "label": "PHY202-A · Động lực học Newton",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy202-a.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 148,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy202-b.html?lang=vi",
+          "label": "PHY202-B · Động lượng và va chạm",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy202-b.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 149,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy202-c.html?lang=vi",
+          "label": "PHY202-C · Năng lượng và lực thế",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy202-c.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 150,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy202-d.html?lang=vi",
+          "label": "PHY202-D · Chuyển động quay vật rắn",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy202-d.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 151,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy202-e.html?lang=vi",
+          "label": "PHY202-E · Hấp dẫn và quỹ đạo",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy202-e.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 152,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy202-f.html?lang=vi",
+          "label": "PHY202-F · Cơ học chất lưu",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy202-f.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 153,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy203-b.html?lang=vi",
+          "label": "PHY203-B · Quá trình nhiệt động",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy203-b.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 154,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy203-c.html?lang=vi",
+          "label": "PHY203-C · Entropy và vật lý thống kê",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy203-c.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 155,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy204-b.html?lang=vi",
+          "label": "PHY204-B · Mạng điện DC và tụ điện",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy204-b.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 156,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy204-d.html?lang=vi",
+          "label": "PHY204-D · Cảm ứng điện từ",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy204-d.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 157,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy205-a.html?lang=vi",
+          "label": "PHY205-A · Dao động và hệ ghép",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy205-a.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 158,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy205-d.html?lang=vi",
+          "label": "PHY205-D · Quang sóng",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy205-d.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 159,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy208-b.html?lang=vi",
+          "label": "PHY208-B · Thực nghiệm Olympic",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy208-b.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 160,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy209-a.html?lang=vi",
+          "label": "PHY209-A · Giải toán VPhO",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy209-a.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 161,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy201-c.html?lang=vi",
+          "label": "PHY201-C · Đại số tuyến tính, xác suất và tính toán",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy201-c.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 162,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy202-c.html?lang=vi",
+          "label": "PHY202-C · Năng lượng và lực thế",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy202-c.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 163,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy202-e.html?lang=vi",
+          "label": "PHY202-E · Hấp dẫn và quỹ đạo",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy202-e.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 164,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy203-c.html?lang=vi",
+          "label": "PHY203-C · Entropy và vật lý thống kê",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy203-c.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 165,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy204-e.html?lang=vi",
+          "label": "PHY204-E · Điện xoay chiều và sóng điện từ",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy204-e.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 166,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy205-d.html?lang=vi",
+          "label": "PHY205-D · Quang sóng",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy205-d.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 167,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy206-a.html?lang=vi",
+          "label": "PHY206-A · Tương đối hẹp",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy206-a.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 168,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy206-b.html?lang=vi",
+          "label": "PHY206-B · Lượng tử và nguyên tử",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy206-b.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 169,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy208-b.html?lang=vi",
+          "label": "PHY208-B · Thực nghiệm Olympic",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy208-b.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 170,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy210-a.html?lang=vi",
+          "label": "PHY210-A · Vật lý tính toán",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy210-a.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 171,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy210-b.html?lang=vi",
+          "label": "PHY210-B · Dự án nghiên cứu",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy210-b.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "source_position": 172,
+      "source_code": null,
+      "source_title": null,
+      "links": [
+        {
+          "href": "./topic-phy209-b.html?lang=vi",
+          "label": "PHY209-B · Olympic quốc tế",
+          "file_exists": true
+        },
+        {
+          "href": "./topic-phy209-b.html?lang=en",
+          "label": "EN",
+          "file_exists": true
+        }
+      ],
+      "review_status": "PENDING"
+    }
+  ]
+}
