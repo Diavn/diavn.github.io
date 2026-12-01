@@ -1,0 +1,283 @@
+{
+  "schema_version": "1.0.0",
+  "status": "STAGING",
+  "as_of": "2026-12-01",
+  "note": "Proposed course split grounded in main website and existing CRM services. No approved classes, prices, teachers or offers; legacy service codes preserved. This is a seed, not a live catalog.",
+  "courses": [
+    {
+      "id": "JUN-12",
+      "programme": "Junior",
+      "legacy_service_code": "MATH-OLYMPIAD",
+      "title_vi": "Toán khám phá lớp 1–2",
+      "title_en": "Junior Mathematics Grades 1–2",
+      "source_path": "/truongchuyen/maths/vtalent-junior/",
+      "type": "course",
+      "status": "CATALOGUED",
+      "registration_mode": "INQUIRY_ONLY"
+    },
+    {
+      "id": "MAT-L1",
+      "programme": "Mathematics",
+      "legacy_service_code": "MATH-SPECIAL",
+      "title_vi": "Math Explorers — lớp 4–5",
+      "title_en": "Math Explorers — Grades 4–5",
+      "source_path": "/truongchuyen/maths/#levels",
+      "type": "course",
+      "status": "CATALOGUED",
+      "registration_mode": "INQUIRY_ONLY"
+    },
+    {
+      "id": "MAT-L2",
+      "programme": "Mathematics",
+      "legacy_service_code": "MATH-SPECIAL",
+      "title_vi": "Math Builders — lớp 6–7",
+      "title_en": "Math Builders — Grades 6–7",
+      "source_path": "/truongchuyen/maths/#levels",
+      "type": "course",
+      "status": "CATALOGUED",
+      "registration_mode": "INQUIRY_ONLY"
+    },
+    {
+      "id": "MAT-L3",
+      "programme": "Mathematics",
+      "legacy_service_code": "MATH-SPECIAL",
+      "title_vi": "Math Challengers — lớp 8–9",
+      "title_en": "Math Challengers — Grades 8–9",
+      "source_path": "/truongchuyen/maths/#levels",
+      "type": "course",
+      "status": "CATALOGUED",
+      "registration_mode": "INQUIRY_ONLY"
+    },
+    {
+      "id": "MAT-L4",
+      "programme": "Mathematics",
+      "legacy_service_code": "MATH-SPECIAL",
+      "title_vi": "Olympiad Scholars — lớp 10–12",
+      "title_en": "Olympiad Scholars — Grades 10–12",
+      "source_path": "/truongchuyen/maths/#levels",
+      "type": "course",
+      "status": "CATALOGUED",
+      "registration_mode": "INQUIRY_ONLY"
+    },
+    {
+      "id": "MAT-OLY",
+      "programme": "Mathematics",
+      "legacy_service_code": "MATH-OLYMPIAD",
+      "title_vi": "Toán HSG & Olympic",
+      "title_en": "Mathematical Olympiads",
+      "source_path": "/truongchuyen/maths/series-v727/",
+      "type": "course",
+      "status": "CATALOGUED",
+      "registration_mode": "INQUIRY_ONLY"
+    },
+    {
+      "id": "PHY-L1",
+      "programme": "Physics",
+      "legacy_service_code": "PHYSICS-SPECIAL",
+      "title_vi": "Vật lý nền tảng lớp 8–9",
+      "title_en": "Physics Foundation Grades 8–9",
+      "source_path": "/truongchuyen/physics.html",
+      "type": "course",
+      "status": "CATALOGUED",
+      "registration_mode": "INQUIRY_ONLY"
+    },
+    {
+      "id": "PHY-L2",
+      "programme": "Physics",
+      "legacy_service_code": "PHYSICS-SPECIAL",
+      "title_vi": "Vật lý nâng cao & Olympic",
+      "title_en": "Advanced Physics & Olympiads",
+      "source_path": "/truongchuyen/physics.html",
+      "type": "course",
+      "status": "CATALOGUED",
+      "registration_mode": "INQUIRY_ONLY"
+    },
+    {
+      "id": "SG-SEC1",
+      "programme": "Singapore",
+      "legacy_service_code": "SINGAPORE-MATH",
+      "title_vi": "Toán Singapore Sec 1",
+      "title_en": "Singapore Mathematics Sec 1",
+      "source_path": "/truongchuyen/Singapore/Scholarship/",
+      "type": "course",
+      "status": "CATALOGUED",
+      "registration_mode": "INQUIRY_ONLY"
+    },
+    {
+      "id": "SG-SEC2",
+      "programme": "Singapore",
+      "legacy_service_code": "SINGAPORE-MATH",
+      "title_vi": "Toán Singapore Sec 2",
+      "title_en": "Singapore Mathematics Sec 2",
+      "source_path": "/truongchuyen/Singapore/Scholarship/",
+      "type": "course",
+      "status": "CATALOGUED",
+      "registration_mode": "INQUIRY_ONLY"
+    },
+    {
+      "id": "SG-SEC3",
+      "programme": "Singapore",
+      "legacy_service_code": "SINGAPORE-MATH",
+      "title_vi": "Toán Singapore Sec 3",
+      "title_en": "Singapore Mathematics Sec 3",
+      "source_path": "/truongchuyen/Singapore/Scholarship/",
+      "type": "course",
+      "status": "CATALOGUED",
+      "registration_mode": "INQUIRY_ONLY"
+    },
+    {
+      "id": "SG-INT",
+      "programme": "Singapore",
+      "legacy_service_code": "SINGAPORE-MATH",
+      "title_vi": "Ôn học bổng chuyên sâu",
+      "title_en": "Scholarship Intensive",
+      "source_path": "/truongchuyen/Singapore/#classes",
+      "type": "course",
+      "status": "CATALOGUED",
+      "registration_mode": "INQUIRY_ONLY"
+    },
+    {
+      "id": "IB-MAT",
+      "programme": "International",
+      "legacy_service_code": "IB-MATH",
+      "title_vi": "IB Mathematics",
+      "title_en": "IB Mathematics",
+      "source_path": "/truongchuyen/lienhe/?service=IB-MATH#inquiry",
+      "type": "course",
+      "status": "CATALOGUED",
+      "registration_mode": "INQUIRY_ONLY"
+    },
+    {
+      "id": "IB-PHY",
+      "programme": "International",
+      "legacy_service_code": "IB-PHYSICS",
+      "title_vi": "IB Physics",
+      "title_en": "IB Physics",
+      "source_path": "/truongchuyen/lienhe/?service=IB-PHYSICS#inquiry",
+      "type": "course",
+      "status": "CATALOGUED",
+      "registration_mode": "INQUIRY_ONLY"
+    },
+    {
+      "id": "AL-MAT",
+      "programme": "International",
+      "legacy_service_code": "ALEVEL-MATH",
+      "title_vi": "A-Level Mathematics",
+      "title_en": "A-Level Mathematics",
+      "source_path": "/truongchuyen/lienhe/?service=ALEVEL-MATH#inquiry",
+      "type": "course",
+      "status": "CATALOGUED",
+      "registration_mode": "INQUIRY_ONLY"
+    },
+    {
+      "id": "AL-FM",
+      "programme": "International",
+      "legacy_service_code": "ALEVEL-MATH",
+      "title_vi": "A-Level Further Mathematics",
+      "title_en": "A-Level Further Mathematics",
+      "source_path": "/truongchuyen/lienhe/?service=ALEVEL-MATH#inquiry",
+      "type": "course",
+      "status": "CATALOGUED",
+      "registration_mode": "INQUIRY_ONLY"
+    },
+    {
+      "id": "AL-PHY",
+      "programme": "International",
+      "legacy_service_code": "ALEVEL-PHYSICS",
+      "title_vi": "A-Level Physics",
+      "title_en": "A-Level Physics",
+      "source_path": "/truongchuyen/lienhe/?service=ALEVEL-PHYSICS#inquiry",
+      "type": "course",
+      "status": "CATALOGUED",
+      "registration_mode": "INQUIRY_ONLY"
+    },
+    {
+      "id": "IG-MAT",
+      "programme": "International",
+      "legacy_service_code": "IGCSE",
+      "title_vi": "IGCSE Mathematics",
+      "title_en": "IGCSE Mathematics",
+      "source_path": "/truongchuyen/lienhe/?service=IGCSE#inquiry",
+      "type": "course",
+      "status": "CATALOGUED",
+      "registration_mode": "INQUIRY_ONLY"
+    },
+    {
+      "id": "IG-PHY",
+      "programme": "International",
+      "legacy_service_code": "IGCSE",
+      "title_vi": "IGCSE Physics",
+      "title_en": "IGCSE Physics",
+      "source_path": "/truongchuyen/lienhe/?service=IGCSE#inquiry",
+      "type": "course",
+      "status": "CATALOGUED",
+      "registration_mode": "INQUIRY_ONLY"
+    },
+    {
+      "id": "ADV-11",
+      "programme": "Advising",
+      "legacy_service_code": "COACHING",
+      "title_vi": "Tư vấn lộ trình 1–1",
+      "title_en": "Individual Pathway Coaching",
+      "source_path": "/truongchuyen/lienhe/?service=COACHING#inquiry",
+      "type": "advising",
+      "status": "CATALOGUED",
+      "registration_mode": "INQUIRY_ONLY"
+    },
+    {
+      "id": "SG-SCH",
+      "programme": "Singapore",
+      "legacy_service_code": "SG-SCHOOL",
+      "title_vi": "Tư vấn hồ sơ Singapore phổ thông",
+      "title_en": "Singapore School Applications",
+      "source_path": "/truongchuyen/Singapore/",
+      "type": "advising",
+      "status": "CATALOGUED",
+      "registration_mode": "INQUIRY_ONLY"
+    },
+    {
+      "id": "SG-UNI",
+      "programme": "Singapore",
+      "legacy_service_code": "SG-UNI",
+      "title_vi": "Tư vấn hồ sơ đại học Singapore",
+      "title_en": "Singapore University Applications",
+      "source_path": "/truongchuyen/Singapore/",
+      "type": "advising",
+      "status": "CATALOGUED",
+      "registration_mode": "INQUIRY_ONLY"
+    },
+    {
+      "id": "TCH-MEN",
+      "programme": "Teacher Academy",
+      "legacy_service_code": "TEACHER-MATH-EN",
+      "title_vi": "Tập huấn dạy Toán tiếng Anh",
+      "title_en": "Teaching Mathematics in English",
+      "source_path": "/truongchuyen/lienhe/?service=TEACHER-MATH-EN#inquiry",
+      "type": "workshop",
+      "status": "CATALOGUED",
+      "registration_mode": "INQUIRY_ONLY"
+    },
+    {
+      "id": "RES-MEN",
+      "programme": "Research",
+      "legacy_service_code": "STUDENT-RESEARCH",
+      "title_vi": "Cố vấn nghiên cứu khoa học",
+      "title_en": "Student Research Mentoring",
+      "source_path": "/truongchuyen/lienhe/?service=STUDENT-RESEARCH#inquiry",
+      "type": "mentoring",
+      "status": "CATALOGUED",
+      "registration_mode": "INQUIRY_ONLY"
+    },
+    {
+      "id": "SUP-OTH",
+      "programme": "Support",
+      "legacy_service_code": "OTHER",
+      "title_vi": "Hỗ trợ học thuật khác",
+      "title_en": "Other Academic Support",
+      "source_path": "/truongchuyen/lienhe/?service=OTHER#inquiry",
+      "type": "advising",
+      "status": "CATALOGUED",
+      "registration_mode": "INQUIRY_ONLY"
+    }
+  ]
+}
