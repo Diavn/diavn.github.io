@@ -1,19 +1,22 @@
-/* V-TALENT CRM V2.1. Disabled until the Apps Script endpoint has passed deployment tests. */
+/* V-TALENT CRM V2.1. Production direct intake; endpoint POST and notification verified. */
 (() => {
   'use strict';
   const ENDPOINT = 'https://script.google.com/macros/s/AKfycbzdOb6elKRL7DSVh8qmEZyDIfSXw6HNPkzji4hJFaUn31MvPd7aMpJ54W7kDIXVlFIKZw/exec';
-  const ENABLED = false; // Activate only after end-to-end POST and legacy writer reconciliation.
+  const ENABLED = true; // Production direct intake.
   if (!ENABLED) return;
   if (!/^https:\/\/script\.google\.com\/macros\/s\/[A-Za-z0-9_-]+\/exec$/.test(ENDPOINT)) return;
   const init = () => {
     const f = document.getElementById('contact-form');
-    if (!f || !window.crypto || !crypto.randomUUID) return;
+    if (!f) return;
+    if (!window.crypto || (!crypto.randomUUID && !crypto.getRandomValues)) return;
     const phone = f.elements.phone;
     const btn = f.querySelector('button[type="submit"]');
     const token = document.createElement('input');
-    token.type = 'hidden'; token.name = 'request_id'; token.value = crypto.randomUUID();
+    token.type = 'hidden'; token.name = 'request_id';
+    token.value = crypto.randomUUID ? crypto.randomUUID() : '10000000-1000-4000-8000-100000000000'.replace(/[018]/g, c => (Number(c) ^ crypto.getRandomValues(new Uint8Array(1))[0] & 15 >> Number(c) / 4).toString(16));
     f.append(token);
     f.action = ENDPOINT;
+    if (btn) btn.disabled = false;
     const privacy = f.querySelector('a[href="https://formsubmit.co/privacy.pdf"]');
     if (privacy) {
       const vi = privacy.querySelector('[data-vi]'), en = privacy.querySelector('[data-en]');
