@@ -32,3 +32,33 @@ document.addEventListener("DOMContentLoaded", () => {
     if(url.pathname===page && !url.hash) a.setAttribute("aria-current","page");
   });
 });
+
+
+// V-TALENT: canonical inquiry destination (including legacy and dynamically generated links).
+(() => {
+  if (location.pathname.startsWith('/truongchuyen/lienhe/')) return;
+  const rewrite = a => {
+    const raw=a.getAttribute('href'); if(!raw) return;
+    let u; try {u=new URL(raw,location.href)} catch {return}
+    const legacy=u.origin===location.origin && u.pathname.match(/^\/truongchuyen\/(maths\/classes|physics\/classes|Singapore\/contact)\/(?:index\.html)?$/i);
+    const central=u.origin===location.origin && /^\/truongchuyen\/lienhe\/(?:index\.html)?$/.test(u.pathname);
+    const mail=u.protocol==='mailto:' && /^(minhtuan\.dang@gmail\.com|tuandang@vnu\.edu\.vn)$/i.test(u.pathname);
+    if(!legacy&&!central&&!mail) return;
+    if(mail && !/liên hệ|tư vấn|hỏi|đăng ký|contact|inquiry|ask|email|guidance|support/i.test(a.textContent)) return;
+    const p=location.pathname, origin=legacy?legacy[1]:p;
+    const service=/maths/i.test(origin)?'MATH-SPECIAL':/physics/i.test(origin)?'PHYSICS-SPECIAL':/Singapore/i.test(origin)?'SINGAPORE-MATH':'';
+    const v=new URL('/truongchuyen/lienhe/',location.origin);
+    const lang=document.documentElement.lang==='en'?'en':'vi';
+    v.searchParams.set('lang',lang);
+    if(u.searchParams.get('service')||service)v.searchParams.set('service',u.searchParams.get('service')||service);
+    const topic=u.searchParams.get('topic');
+    if(topic&&/^[A-Za-z0-9_-]{1,60}$/.test(topic))v.searchParams.set('topic',topic);
+    v.hash='inquiry';
+    if(a.href!==v.href)a.href=v.href;
+  };
+  const scan=()=>document.querySelectorAll('a[href]').forEach(rewrite);
+  document.addEventListener('DOMContentLoaded',scan);
+  if(document.readyState!=='loading')scan();
+  document.addEventListener('click',e=>{const a=e.target.closest?.('a[href]');if(a)rewrite(a)},true);
+  document.addEventListener('physics-language',scan);
+})();
