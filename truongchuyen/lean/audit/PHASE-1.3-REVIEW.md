@@ -1,0 +1,5 @@
+# Phase 1.3 — Library review and Teacher Studio foundation
+
+Staging only. library.html and library-review.js read the existing academic-source-map-v1.2.json (154 entries). Search by code/title, filter by course/domain, paginate and toggle VI/EN labels. The interface links existing HTML readers/maps only; no private PDFs, answer keys, Drive IDs, learner records or new permissions. Source entries are review candidates; noindex is not security. 10 mock DOM checks passed: total, pagination, next, filter, language state, search, Junior EN/VI links, empty result. Actual browser, links/anchors, accessibility and release review remain pending.
+
+Teacher Studio is initially a private operational workflow (Drive folder permissions, approved teachers, pinned kit version, staged practice/independent/delayed-transfer release, rubric, feedback). Teacher kits and controlled assessments remain outside public Git. No accounts, payments, emails or live pupil data created. Production CRM remains unchanged. Independent subject and language review, teacher rehearsal, access denial/revocation, restore drill and guardian consent must precede a real pilot.
