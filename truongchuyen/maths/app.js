@@ -132,7 +132,7 @@ function renderQuiz(){
 function grade(e){
  e.preventDefault();let score=0;
  const out=current.map((q,i)=>{const el=document.getElementById("a"+i),raw=el.value.trim(),val=Number(raw),ok=raw!==""&&Number.isFinite(val)&&Math.abs(val-q.answer)<1e-9;if(ok)score++;return '<li><strong>'+q.id+': '+(ok?t("Đúng","Correct"):t("Cần xem lại","Review"))+'</strong> — '+t("Đáp án","Answer")+': '+q.answer+'. '+q["ex"+(language==="vi"?"vi":"en")]+'</li>';});
- document.getElementById("feedback").innerHTML='<div class="result"><h3>'+t("Kết quả","Result")+': '+score+'/20</h3><p>'+t("Kết quả chỉ dùng để định hướng luyện tập; đáp án được kiểm tra trên thiết bị.","Results are formative; answers are graded locally.")+'</p><ol>'+out.join("")+'</ol><p><a href="./classes/index.html?topic=L'+(activeTest+1)+'&lang='+language+'">'+t("Hỏi giáo viên về bài khó","Ask a teacher about a difficult question")+'</a></p></div>';
+ document.getElementById("feedback").innerHTML='<div class="result"><h3>'+t("Kết quả","Result")+': '+score+'/20</h3><p>'+t("Kết quả chỉ dùng để định hướng luyện tập; đáp án được kiểm tra trên thiết bị.","Results are formative; answers are graded locally.")+'</p><ol>'+out.join("")+'</ol><p><a href="/truongchuyen/lienhe/?service=MATH-SPECIAL&topic=L'+(activeTest+1)+'&lang='+language+'#inquiry">'+t("Hỏi giáo viên về bài khó","Ask a teacher about a difficult question")+'</a></p></div>';
  document.getElementById("feedback").scrollIntoView({behavior:"smooth"});
 }
 document.getElementById("vi").addEventListener("click",()=>{language="vi";localize();renderLevels();renderBooks();renderQuiz();});
