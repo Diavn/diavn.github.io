@@ -12,3 +12,5 @@ V1.1: 0606 (2025–27 assessment reference), official IB resource catalogue and 
 V1.1.1: 12 original bilingual starter units (6 mathematics, 6 sciences/physics), 36 worked example/practice tasks and 12 inquiry prompts. Enrichment units, not an IB-prescribed sequence. Corrected three missing English translations. Shared CSS and central contact, no learner data stored. Static source checked; full browser/learning validation remains pending.
 
 Resource governance: ib-resource-register.html records 10 source/resource groups and edition/access status. No third-party archive mirrored. On migration retain rights metadata and use authorized private storage only. Campus images are remote; independent archive remains pending.
+
+V1.1.2A: MYP-M02 and MYP-P02 expanded with 5 theory strands, 5 examples, 12 practice tasks, STEM inquiry, 3 transfer tasks without public answers, formative rubric and local SVG lab per chapter. Ten other units remain starter lessons. PDF/LaTeX editions delivered privately to owner; no teacher keys or sources uploaded. No learner data, no backend changes. Production browser verification pending.
