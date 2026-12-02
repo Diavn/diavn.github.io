@@ -1,0 +1,53 @@
+{
+  "schema_version": "proposal-0.1",
+  "date": "2026-12-02",
+  "previous": "math-academic-excellence-g57.json",
+  "status": "REVIEW_HOLD_NOT_RELEASE_ALLOWLIST",
+  "owner_requirement": "Stepwise solution formatting applies to all future Mathematics, Physics, Singapore, IB/Cambridge, Teaching Studio and Learning Intelligence explanatory feedback; retrospective migration pending.",
+  "standard": {
+    "version": "1.0",
+    "rules": [
+      "separate assumptions and method-selection rationale",
+      "one nontrivial transformation per displayed row; align relation signs",
+      "explain validity and units; state conditions and final result",
+      "keep step and display together where feasible; do not shrink font for page count",
+      "shared symbolic source VI/EN; verify bilingual prose independently",
+      "independent attempt before hints and solution; keep protected keys private"
+    ]
+  },
+  "implemented_candidates": [
+    {
+      "code": "XG-07",
+      "version": "1.1.0",
+      "examples": 3,
+      "exercise_solutions": 8,
+      "pages_per_language": 11,
+      "steps_per_language": 40
+    },
+    {
+      "code": "TS01",
+      "version": "1.1.0",
+      "public_worked_derivations": 2,
+      "pages_per_language": 3,
+      "steps_per_language": 10
+    }
+  ],
+  "qa": {
+    "pdf_count": 4,
+    "html_count": 4,
+    "tex_count": 4,
+    "pages": 28,
+    "aligned_blocks_per_language": 41,
+    "steps_per_language": 50,
+    "internal_checks": 17,
+    "layout_warnings": 0
+  },
+  "pending": [
+    "retrospective conversion of all remaining XG/G.5 and other branch assets",
+    "teacher-held assessment answer formatting",
+    "independent proof and pedagogical review",
+    "browser and rights review",
+    "production registry and controlled publication"
+  ],
+  "preservation": "Existing IDs, versions, files and permissions unchanged. No source or protected items published."
+}
