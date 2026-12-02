@@ -1,0 +1,114 @@
+{
+  "schema_version": "proposal-0.1",
+  "status": "STAGING_REVIEW_ONLY_NOT_RELEASE_ALLOWLIST",
+  "audit_date": "2026-12-02",
+  "source_audit": "math-unification-g51.json",
+  "units": [
+    {
+      "unit_ref": "G52-U01",
+      "knowledge_id": "COMB-EXTREM-01",
+      "owner": "GRAPH-G05",
+      "prerequisites": [
+        "COMB-GRAPH-01",
+        "ALG-INEQ-01"
+      ],
+      "lessons": [
+        "GRAPH-G05",
+        "ADV-COMB-06",
+        "XG-01"
+      ],
+      "families": [
+        {
+          "members": [
+            "ADV-COMB-06.1",
+            "G05.01"
+          ],
+          "relation": "same_evidence_family",
+          "preferred": "G05.01"
+        },
+        {
+          "members": [
+            "G05.05",
+            "XG-01.05"
+          ],
+          "relation": "alternative_method_of",
+          "preferred": "G05.05"
+        }
+      ],
+      "revision_candidate": "XG-01.05@v1.1.0",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "unit_ref": "G52-U02",
+      "knowledge_id": "COMB-RECUR-01",
+      "owner": "SEQ-02B",
+      "prerequisites": [
+        "ALG-SEQ-01",
+        "COMB-COUNT-01",
+        "PROOF-IND-01"
+      ],
+      "lessons": [
+        "SEQ-02B",
+        "ADV-COMB-01",
+        "ADV-COMB-02",
+        "XG-02"
+      ],
+      "families": [
+        {
+          "members": [
+            "ADV-COMB-02.3",
+            "SEQ-02B:5.1"
+          ],
+          "relation": "alternative_method_of",
+          "preferred": "SEQ-02B:5.1"
+        },
+        {
+          "members": [
+            "ADV-COMB-01.4",
+            "XG-02.01"
+          ],
+          "relation": "specialization_of",
+          "preferred": "ADV-COMB-01.4"
+        }
+      ],
+      "revision_candidate": "XG-02.01@v1.1.0",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "unit_ref": "G52-U03",
+      "knowledge_id": "GEO-TRANS-ROT-01",
+      "owner": "A01-C03-S2",
+      "prerequisites": [
+        "GEO-SIM-01",
+        "GEO-COORD-01"
+      ],
+      "lessons": [
+        "A01-C03-S1",
+        "A01-C03-S2",
+        "XG-05"
+      ],
+      "families": [
+        {
+          "members": [
+            "C03-S1-E19",
+            "C03-S2-E09"
+          ],
+          "relation": "same_evidence_family",
+          "preferred": "C03-S2-E09"
+        }
+      ],
+      "revision_candidate": null,
+      "status": "PROPOSED_NOT_APPROVED"
+    }
+  ],
+  "assessment_hold": [
+    "A01-C03-S2",
+    "A01-C05-S1"
+  ],
+  "notes": [
+    "Unit refs and practice labels are audit-local, not official IDs.",
+    "Proposed revision versions are not live versions.",
+    "Three bilingual units drafted locally from shared Markdown, PDFs not deployed.",
+    "G47 registry and permissions unchanged."
+  ]
+}
