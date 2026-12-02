@@ -18,7 +18,7 @@ GROUPS = {
 }
 PREAMBLE = r"""\documentclass[11pt,a4paper]{article}
 \usepackage[margin=22mm,headheight=15pt]{geometry}
-\usepackage{fontspec,amsmath,amssymb,unicode-math,graphicx,float,xcolor,booktabs,longtable,array,hyperref,xurl,fancyhdr}
+\usepackage{fontspec,amsmath,amssymb,unicode-math,graphicx,float,xcolor,booktabs,longtable,array,hyperref,xurl,fancyhdr,titlesec}
 \setmainfont{DejaVu Serif}
 \setsansfont{DejaVu Sans}
 \setmathfont{latinmodern-math.otf}
@@ -26,8 +26,12 @@ PREAMBLE = r"""\documentclass[11pt,a4paper]{article}
 \floatplacement{figure}{H}
 \definecolor{accent}{HTML}{285F56}
 \hypersetup{colorlinks=true,linkcolor=accent,urlcolor=accent}
-\pagestyle{fancy}\fancyhf{}\lhead{V-TALENT 2045}\rhead{G.3.5D.1}\cfoot{\thepage}
-\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\pagestyle{fancy}\fancyhf{}\lhead{V-TALENT 2045}\rhead{G.3.5D.2}\cfoot{\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{3pt}
+\titlespacing*{\section}{0pt}{16pt}{6pt}
+\titlespacing*{\subsection}{0pt}{9pt}{3pt}
+\titlespacing*{\subsubsection}{0pt}{6pt}{2pt}
+\raggedbottom
 \setlength{\emergencystretch}{3em}
 \providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
 \providecommand{\pandocbounded}[1]{#1}
@@ -37,7 +41,15 @@ PREAMBLE = r"""\documentclass[11pt,a4paper]{article}
 def run(cmd, **kwargs):
     return subprocess.run(cmd,check=True,text=True,capture_output=True,**kwargs).stdout
 def convert(fragment):
-    return run(["pandoc","-f","html+tex_math_dollars+tex_math_single_backslash","-t","latex","--wrap=none"],input=fragment)
+    result=run(["pandoc","-f","html+tex_math_dollars+tex_math_single_backslash","-t","latex","--wrap=none"],input=fragment)
+    # Allow line breaks after commas in the unspaced text-only induction example.
+    # This changes typography only, not mathematical values.
+    result=result.replace("12=3·4,13=2·4+5,14=4+2·5,15=3·5", "12=3·4, 13=2·4+5, 14=4+2·5, 15=3·5")
+    # Add discretionary breaks in long plain-text symbolic chains; leave TeX math intact.
+    chunks=re.split(r"(\\\[[\s\S]*?\\\]|\\\([\s\S]*?\\\))",result)
+    for i in range(0,len(chunks),2):
+        chunks[i]=re.sub(r"(?<=[0-9₀-₉A-Za-z)])[,;](?=[0-9₀-₉A-Za-z])",lambda m:m.group()+r"\allowbreak{}",chunks[i])
+    return "".join(chunks)
 def h(tag,s):
     return "<"+tag+">"+html.escape(s)+"</"+tag+">"
 def parse(stem,lang,build):
@@ -89,7 +101,7 @@ def parse(stem,lang,build):
         prompt=item.decode_contents()
         if not BeautifulSoup(prompt,"html.parser").get_text(strip=True) or not BeautifulSoup(answer,"html.parser").get_text(strip=True):
             raise ValueError(path+" empty "+pid)
-        questions.append(h("h3","Q-"+pid)+h("p",level)+prompt)
+        questions.append(h("h3","Q-"+pid+(" · "+level.split(" · ",1)[1] if " · " in level else ""))+prompt)
         answers.append(h("h3","S-"+pid)+answer)
     practice.replace_with(BeautifulSoup("".join(questions),"html.parser"))
     for node in article.select("nav,label,textarea,script,button"): node.decompose()
@@ -142,13 +154,14 @@ def main():
             notice=("Review candidate; reconstructed from audited HTML. Interactive labs remain online. Independent mathematical and bilingual review pending." if lang=="en" else "Bản ứng viên để rà soát; tái dựng từ HTML đã kiểm kê. Phòng thực hành tương tác ở bản trực tuyến. Chưa thẩm định toán học và song ngữ độc lập.")
             intro=convert(h("h1",name)+h("p",author)+h("p",notice)+h("p","Snapshot: "+SNAPSHOT)+h("p",str(expected)+" problem IDs"))
             tex=build/(slug+"-"+lang+".tex")
-            tex.write_text(PREAMBLE+(r"\renewcommand{\figurename}{Hình}"+"\n" if lang=="vi" else "")+intro+"\n"+r"\clearpage"+"\n"+("\n"+r"\clearpage"+"\n").join(chapter_tex)+"\n"+r"\clearpage"+"\n"+convert(h("h1","Complete solutions" if lang=="en" else "Lời giải toàn tập"))+"\n".join(solution_tex)+"\n"+r"\end{document}",encoding="utf-8")
+            tex.write_text(PREAMBLE+(r"\renewcommand{\figurename}{Hình}"+"\n" if lang=="vi" else "")+intro+"\n"+r"\clearpage"+"\n"+("\n"+r"\bigskip"+"\n").join(chapter_tex)+"\n"+r"\clearpage"+"\n"+convert(h("h1","Complete solutions" if lang=="en" else "Lời giải toàn tập"))+"\n".join(solution_tex)+"\n"+r"\end{document}",encoding="utf-8")
             for attempt in range(2):
                 proc=subprocess.run(["xelatex","-interaction=nonstopmode","-halt-on-error",tex.name],cwd=build,text=True,capture_output=True)
                 if proc.returncode: raise RuntimeError(proc.stdout[-8000:])
             log=tex.with_suffix(".log").read_text(errors="replace")
             if "Missing character:" in log: raise RuntimeError(tex.name+" missing character; review font coverage")
             overfull=len(re.findall(r"Overfull \\[hv]box",log))
+            (out/(tex.stem+"-layout-warnings.txt")).write_text("\n".join(re.findall(r"Overfull[^\n]*(?:\n[^\n]*){0,2}",log)),encoding="utf-8")
             pdf=out/tex.with_suffix(".pdf").name
             pdf.write_bytes(tex.with_suffix(".pdf").read_bytes())
             extracted=run(["pdftotext","-layout",str(pdf),"-"])
