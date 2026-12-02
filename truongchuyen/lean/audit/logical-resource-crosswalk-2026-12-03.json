@@ -1,0 +1,2427 @@
+{
+  "snapshot_commit": "c52730c37c04c581cb7a48bc5d19e3992c3b5261",
+  "source_map_sha": "6f63b5bf492be6137bfc4ae8bc4e21316213bff3",
+  "source_map_ref": "2009e90c59267199366321ecddf44d42fd85fe31",
+  "stats": {
+    "rows": 1102,
+    "html": 553,
+    "pdf": 549,
+    "linked": 761,
+    "linkedPDF": 461,
+    "priority": 74,
+    "logical": 154,
+    "withReference": 113,
+    "missingLogical": 0,
+    "missingLiteral": 0
+  },
+  "scope": "Ten literal href sources only, no dynamic links, anchor testing or content/rights equivalence. Inventory is not an access catalogue. TeX and private locators excluded.",
+  "sources": [
+    {
+      "path": "truongchuyen/index.html",
+      "sha": "61565b52cfe799a453f111868c69d2caf8f1e809"
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/index.html",
+      "sha": "ee03c506efd958834628e952c52bfb578eae8533"
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/publication-register.html",
+      "sha": "085fa14ae9743dc5a30ac723634527eac6fdf244"
+    },
+    {
+      "path": "truongchuyen/physics-pdf-library.html",
+      "sha": "a909f090bf5ce51c1fad2aa672b63e3e7bacecb1"
+    },
+    {
+      "path": "truongchuyen/physics/physics-pdf-library.html",
+      "sha": "e8184b960f0d0b7baf59af8dbd243bd51fc4e548"
+    },
+    {
+      "path": "truongchuyen/physics/physics-integrated-olympiad-v725f.html",
+      "sha": "f58ffe29a393ded64f60d6a704319cc59fc7e52c"
+    },
+    {
+      "path": "truongchuyen/physics/physics-integrated-olympiad-v725g.html",
+      "sha": "a98847d6c237a2e613409688074369e560c18e29"
+    },
+    {
+      "path": "truongchuyen/Singapore/Scholarship/library/index.html",
+      "sha": "681915718dd5bf9eb50df0192f479b035924f25a"
+    },
+    {
+      "path": "truongchuyen/maths/vtalent-junior/index.html",
+      "sha": "636b2e4bab20912fb229dbac7306a50834a81b39"
+    },
+    {
+      "path": "truongchuyen/maths/vtalent-junior/index-EN.html",
+      "sha": "ed1192b57b09a4b5f1c308b08ebef7db2a37fdba"
+    }
+  ],
+  "logical": [
+    {
+      "id": "MATH:NUM-OPS-01",
+      "domain": "Mathematics",
+      "course": "MAT-L1",
+      "vi": "Cảm nhận số và số học",
+      "en": "Number sense and arithmetic",
+      "paths": [],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:ALG-PAT-01",
+      "domain": "Mathematics",
+      "course": "MAT-L1",
+      "vi": "Quy luật và tư duy hàm",
+      "en": "Patterns and functional thinking",
+      "paths": [],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:GEO-ANG-01",
+      "domain": "Mathematics",
+      "course": "MAT-L1",
+      "vi": "Góc và đường thẳng song song",
+      "en": "Angles and parallel lines",
+      "paths": [],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:GEO-AREA-01",
+      "domain": "Mathematics",
+      "course": "MAT-L1",
+      "vi": "Chu vi và diện tích",
+      "en": "Perimeter and area",
+      "paths": [],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:GEO-TRI-BASE-01",
+      "domain": "Mathematics",
+      "course": "MAT-L1",
+      "vi": "Tam giác và dựng hình",
+      "en": "Triangles and constructions",
+      "paths": [],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:PROOF-LOG-01",
+      "domain": "Mathematics",
+      "course": "MAT-L1",
+      "vi": "Thói quen chứng minh",
+      "en": "Logical proof habits",
+      "paths": [],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:RAT-RATIO-01",
+      "domain": "Mathematics",
+      "course": "MAT-L2",
+      "vi": "Tỉ số và tỉ lệ",
+      "en": "Ratio and proportionality",
+      "paths": [],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:GEO-SIM-01",
+      "domain": "Mathematics",
+      "course": "MAT-L2",
+      "vi": "Đồng dạng và tỉ số",
+      "en": "Similarity and scale",
+      "paths": [
+        {
+          "path": "truongchuyen/maths/foundations-reader.html?id=A01-C03#A01-C03-S1",
+          "exists": true,
+          "sha": "0c38b4cc9a4c28bd2932b1ddc4bad888d59adf1a"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:GEO-PYTH-01",
+      "domain": "Mathematics",
+      "course": "MAT-L2",
+      "vi": "Pythagoras và hệ thức lượng",
+      "en": "Pythagoras and metric geometry",
+      "paths": [
+        {
+          "path": "truongchuyen/maths/foundations-reader.html?id=A01-C01#A01-C01-S1",
+          "exists": true,
+          "sha": "0c38b4cc9a4c28bd2932b1ddc4bad888d59adf1a"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:GEO-AREA-RATIO-01",
+      "domain": "Mathematics",
+      "course": "MAT-L2",
+      "vi": "Tỉ số diện tích và chiều cao",
+      "en": "Equal-altitude area ratios",
+      "paths": [
+        {
+          "path": "truongchuyen/maths/foundations-reader.html?id=A01-C01#A01-C01-S3",
+          "exists": true,
+          "sha": "0c38b4cc9a4c28bd2932b1ddc4bad888d59adf1a"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:GEO-CIRC-BAS-01",
+      "domain": "Mathematics",
+      "course": "MAT-L2",
+      "vi": "Cơ bản về đường tròn",
+      "en": "Circle fundamentals",
+      "paths": [
+        {
+          "path": "truongchuyen/maths/foundations-reader.html?id=A01-C02#A01-C02-S1",
+          "exists": true,
+          "sha": "0c38b4cc9a4c28bd2932b1ddc4bad888d59adf1a"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:GEO-TRI-MED-01",
+      "domain": "Mathematics",
+      "course": "MAT-L3",
+      "vi": "Trung tuyến và trọng tâm",
+      "en": "Medians and centroid",
+      "paths": [
+        {
+          "path": "truongchuyen/maths/foundations-reader.html?id=A01-C01#A01-C01-S2",
+          "exists": true,
+          "sha": "0c38b4cc9a4c28bd2932b1ddc4bad888d59adf1a"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:GEO-TRI-BIS-01",
+      "domain": "Mathematics",
+      "course": "MAT-L3",
+      "vi": "Định lý phân giác trong",
+      "en": "Internal angle bisector theorem",
+      "paths": [
+        {
+          "path": "truongchuyen/maths/foundations-reader.html?id=A01-C01#A01-C01-S2",
+          "exists": true,
+          "sha": "0c38b4cc9a4c28bd2932b1ddc4bad888d59adf1a"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:GEO-TRI-STEW-01",
+      "domain": "Mathematics",
+      "course": "MAT-L3",
+      "vi": "Định lý Stewart",
+      "en": "Stewart's theorem",
+      "paths": [
+        {
+          "path": "truongchuyen/maths/foundations-reader.html?id=A01-C01#A01-C01-S2",
+          "exists": true,
+          "sha": "0c38b4cc9a4c28bd2932b1ddc4bad888d59adf1a"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:GEO-TRI-CENT-01",
+      "domain": "Mathematics",
+      "course": "MAT-L3",
+      "vi": "Trọng tâm và diện tích",
+      "en": "Centroid area partitions",
+      "paths": [
+        {
+          "path": "truongchuyen/maths/foundations-reader.html?id=A01-C01#A01-C01-S2",
+          "exists": true,
+          "sha": "0c38b4cc9a4c28bd2932b1ddc4bad888d59adf1a"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:GEO-TRI-AREA-01",
+      "domain": "Mathematics",
+      "course": "MAT-L3",
+      "vi": "Tỉ số diện tích và tọa độ barycentric",
+      "en": "Area-barycentric ratios",
+      "paths": [
+        {
+          "path": "truongchuyen/maths/foundations-reader.html?id=A01-C01#A01-C01-S3",
+          "exists": true,
+          "sha": "0c38b4cc9a4c28bd2932b1ddc4bad888d59adf1a"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:GEO-TRI-CEVA-01",
+      "domain": "Mathematics",
+      "course": "MAT-L3",
+      "vi": "Ceva và đồng quy",
+      "en": "Ceva and concurrence",
+      "paths": [
+        {
+          "path": "truongchuyen/maths/foundations-reader.html?id=A01-C01#A01-C01-S3",
+          "exists": true,
+          "sha": "0c38b4cc9a4c28bd2932b1ddc4bad888d59adf1a"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:GEO-TRI-MEN-01",
+      "domain": "Mathematics",
+      "course": "MAT-L3",
+      "vi": "Menelaus và đường cắt",
+      "en": "Menelaus and transversals",
+      "paths": [
+        {
+          "path": "truongchuyen/maths/foundations-reader.html?id=A01-C01#A01-C01-S3",
+          "exists": true,
+          "sha": "0c38b4cc9a4c28bd2932b1ddc4bad888d59adf1a"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:GEO-TRI-EXTBIS-01",
+      "domain": "Mathematics",
+      "course": "MAT-L4",
+      "vi": "Phân giác ngoài",
+      "en": "External angle bisectors",
+      "paths": [
+        {
+          "path": "truongchuyen/maths/foundations-reader.html?id=A01-C01#A01-C01-S2",
+          "exists": true,
+          "sha": "0c38b4cc9a4c28bd2932b1ddc4bad888d59adf1a"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:GEO-TRI-STRAT-01",
+      "domain": "Mathematics",
+      "course": "MAT-L4",
+      "vi": "Lựa chọn chiến lược chứng minh",
+      "en": "Proof strategy selection",
+      "paths": [
+        {
+          "path": "truongchuyen/maths/foundations-reader.html?id=A01-C01#A01-C01-S3",
+          "exists": true,
+          "sha": "0c38b4cc9a4c28bd2932b1ddc4bad888d59adf1a"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:GEO-CIRC-POWER-01",
+      "domain": "Mathematics",
+      "course": "MAT-L4",
+      "vi": "Phương tích có hướng",
+      "en": "Signed power of a point",
+      "paths": [
+        {
+          "path": "truongchuyen/maths/foundations-reader.html?id=A01-C02#A01-C02-S2",
+          "exists": true,
+          "sha": "0c38b4cc9a4c28bd2932b1ddc4bad888d59adf1a"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:GEO-CIRC-PTOLEMY-01",
+      "domain": "Mathematics",
+      "course": "MAT-L4",
+      "vi": "Ptolemy và tứ giác nội tiếp",
+      "en": "Ptolemy and cyclic quadrilaterals",
+      "paths": [
+        {
+          "path": "truongchuyen/maths/foundations-reader.html?id=A01-C02#A01-C02-S1",
+          "exists": true,
+          "sha": "0c38b4cc9a4c28bd2932b1ddc4bad888d59adf1a"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:GEO-TRANS-ROT-01",
+      "domain": "Mathematics",
+      "course": "MAT-L4",
+      "vi": "Phép quay và vị tự",
+      "en": "Rotations and homotheties",
+      "paths": [
+        {
+          "path": "truongchuyen/maths/foundations-reader.html?id=A01-C03#A01-C03-S2",
+          "exists": true,
+          "sha": "0c38b4cc9a4c28bd2932b1ddc4bad888d59adf1a"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:GEO-CIRC-SPIRAL-01",
+      "domain": "Mathematics",
+      "course": "MAT-L4",
+      "vi": "Đồng dạng xoắn ốc và cấu hình điều hòa",
+      "en": "Spiral similarity and harmonic configurations",
+      "paths": [],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:GEO-CIRC-RAD-01",
+      "domain": "Mathematics",
+      "course": "MAT-L4",
+      "vi": "Trục đẳng phương và nhiều đường tròn",
+      "en": "Radical axis and multi-circle power",
+      "paths": [],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:GEO-VMO-2026-05",
+      "domain": "Mathematics",
+      "course": "MAT-L4",
+      "vi": "Lộ trình hình học VMO 2026",
+      "en": "VMO 2026 geometry pathway",
+      "paths": [],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:GEO-TST-2026-GEO",
+      "domain": "Mathematics",
+      "course": "MAT-L4",
+      "vi": "Lộ trình hình học TST 2026",
+      "en": "Vietnam TST 2026 geometry pathway",
+      "paths": [],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:NUM-DIV-01",
+      "domain": "Mathematics",
+      "course": "MAT-L1",
+      "vi": "Chia hết và ước số",
+      "en": "Divisibility and factors",
+      "paths": [],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:COMB-COUNT-01",
+      "domain": "Mathematics",
+      "course": "MAT-L1",
+      "vi": "Quy tắc cộng và nhân",
+      "en": "Sum and product counting rules",
+      "paths": [],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:COMB-PIGEON-01",
+      "domain": "Mathematics",
+      "course": "MAT-L1",
+      "vi": "Nguyên lý Dirichlet",
+      "en": "Pigeonhole principle",
+      "paths": [],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:ALG-SEQ-01",
+      "domain": "Mathematics",
+      "course": "MAT-L1",
+      "vi": "Quy luật dãy số đơn giản",
+      "en": "Patterns and simple sequences",
+      "paths": [],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:PROOF-COUNTER-01",
+      "domain": "Mathematics",
+      "course": "MAT-L1",
+      "vi": "Ví dụ và phản ví dụ",
+      "en": "Examples versus proofs",
+      "paths": [],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:GEO-SYMM-01",
+      "domain": "Mathematics",
+      "course": "MAT-L1",
+      "vi": "Đối xứng và phản xạ",
+      "en": "Symmetry and reflections",
+      "paths": [],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:NUM-PRIME-01",
+      "domain": "Mathematics",
+      "course": "MAT-L2",
+      "vi": "Phân tích nguyên tố và ƯCLN",
+      "en": "Prime decomposition and gcd",
+      "paths": [],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:NUM-MOD-01",
+      "domain": "Mathematics",
+      "course": "MAT-L2",
+      "vi": "Số học đồng dư",
+      "en": "Modular arithmetic",
+      "paths": [],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:ALG-FACT-01",
+      "domain": "Mathematics",
+      "course": "MAT-L2",
+      "vi": "Phân tích đa thức",
+      "en": "Algebraic factorisation",
+      "paths": [],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:ALG-EQN-01",
+      "domain": "Mathematics",
+      "course": "MAT-L2",
+      "vi": "Phương trình và hệ phương trình",
+      "en": "Linear equations and systems",
+      "paths": [],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:GEO-CONGR-01",
+      "domain": "Mathematics",
+      "course": "MAT-L2",
+      "vi": "Các trường hợp bằng nhau và dựng hình",
+      "en": "Congruence criteria and constructions",
+      "paths": [],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:GEO-MID-01",
+      "domain": "Mathematics",
+      "course": "MAT-L2",
+      "vi": "Định lý đường trung bình",
+      "en": "Midpoint theorem",
+      "paths": [],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:COMB-GRAPH-01",
+      "domain": "Mathematics",
+      "course": "MAT-L2",
+      "vi": "Đỉnh và cạnh của đồ thị",
+      "en": "Graph vertices and edges",
+      "paths": [],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:PROOF-IND-01",
+      "domain": "Mathematics",
+      "course": "MAT-L2",
+      "vi": "Quy nạp toán học",
+      "en": "Mathematical induction",
+      "paths": [],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:COMB-BINOM-01",
+      "domain": "Mathematics",
+      "course": "MAT-L2",
+      "vi": "Chỉnh hợp và tổ hợp",
+      "en": "Permutations and combinations",
+      "paths": [],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:ALG-POLY-01",
+      "domain": "Mathematics",
+      "course": "MAT-L3",
+      "vi": "Đa thức và hằng đẳng thức",
+      "en": "Polynomials and identities",
+      "paths": [],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:ALG-INEQ-01",
+      "domain": "Mathematics",
+      "course": "MAT-L3",
+      "vi": "BĐT AM–GM, Cauchy và dấu bằng",
+      "en": "AM–GM, Cauchy and equality",
+      "paths": [],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:NUM-DIO-01",
+      "domain": "Mathematics",
+      "course": "MAT-L3",
+      "vi": "Phương trình nghiệm nguyên",
+      "en": "Diophantine equations",
+      "paths": [],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:COMB-INV-01",
+      "domain": "Mathematics",
+      "course": "MAT-L3",
+      "vi": "Bất biến và tô màu",
+      "en": "Invariants and colouring",
+      "paths": [],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:ALG-FUNC-01",
+      "domain": "Mathematics",
+      "course": "MAT-L3",
+      "vi": "Hàm số và tính đơn điệu",
+      "en": "Functions and monotonicity",
+      "paths": [],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:GEO-COORD-01",
+      "domain": "Mathematics",
+      "course": "MAT-L3",
+      "vi": "Chứng minh hình học tọa độ",
+      "en": "Coordinate triangle proofs",
+      "paths": [],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:COMB-RECUR-01",
+      "domain": "Mathematics",
+      "course": "MAT-L3",
+      "vi": "Truy hồi và dãy phát sinh",
+      "en": "Recurrences and generating sequences",
+      "paths": [],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:ALG-INEQ-ADV-01",
+      "domain": "Mathematics",
+      "course": "MAT-L4",
+      "vi": "Thiết kế chứng minh bất đẳng thức",
+      "en": "Competition inequality design",
+      "paths": [],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:COMB-EXTREM-01",
+      "domain": "Mathematics",
+      "course": "MAT-L4",
+      "vi": "Cực trị và đếm hai cách",
+      "en": "Extremal and double counting",
+      "paths": [],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:COMB-GENFUN-01",
+      "domain": "Mathematics",
+      "course": "MAT-L4",
+      "vi": "Hàm sinh",
+      "en": "Generating functions",
+      "paths": [],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:NUM-ADV-01",
+      "domain": "Mathematics",
+      "course": "MAT-L4",
+      "vi": "Đồng dư nâng cao và số mũ p-adic",
+      "en": "Advanced modular and valuations",
+      "paths": [],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:GEO-TRI-OLY-01",
+      "domain": "Mathematics",
+      "course": "MAT-L4",
+      "vi": "Phép biến đổi tam giác trong Olympic",
+      "en": "Triangle transformations for olympiads",
+      "paths": [],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:GEO-CIRC-EULER-01",
+      "domain": "Mathematics",
+      "course": "MAT-L4",
+      "vi": "Đường thẳng Euler và đường tròn 9 điểm",
+      "en": "Euler line and nine-point circle",
+      "paths": [],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:PROOF-DESIGN-01",
+      "domain": "Mathematics",
+      "course": "MAT-L4",
+      "vi": "Thiết kế chứng minh và phản ví dụ",
+      "en": "Proof engineering and counterexamples",
+      "paths": [],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "MATH:OLY-TST-TRANSFER-01",
+      "domain": "Mathematics",
+      "course": "MAT-L4",
+      "vi": "Chuyển giao TST/IMO",
+      "en": "International selection transfer",
+      "paths": [],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "SG:S1-C01",
+      "domain": "Singapore",
+      "course": "SG-SEC1",
+      "vi": "Cấu trúc số",
+      "en": "Number structure",
+      "paths": [
+        {
+          "path": "truongchuyen/Singapore/Scholarship/library/S1-C01.html",
+          "exists": true,
+          "sha": "bce499be26c51dee3ff087589b35e5c2f3f1355a"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "SG:S1-C02",
+      "domain": "Singapore",
+      "course": "SG-SEC1",
+      "vi": "Số thực, phân số và ước lượng",
+      "en": "Real numbers, fractions and estimation",
+      "paths": [
+        {
+          "path": "truongchuyen/Singapore/Scholarship/library/S1-C02.html",
+          "exists": true,
+          "sha": "02ce16606fc950f48f45bd1df87c100546d8bc57"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "SG:S1-C03",
+      "domain": "Singapore",
+      "course": "SG-SEC1",
+      "vi": "Tỉ số, tỉ lệ và mô hình nhiều bước",
+      "en": "Ratio, proportion and multi-stage models",
+      "paths": [
+        {
+          "path": "truongchuyen/Singapore/Scholarship/library/S1-C03.html",
+          "exists": true,
+          "sha": "e0ced84b510bc7e4f0ca2cd543f94b109074c321"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "SG:S1-C04",
+      "domain": "Singapore",
+      "course": "SG-SEC1",
+      "vi": "Phần trăm và đại lượng tham chiếu",
+      "en": "Percentage and changing reference quantities",
+      "paths": [
+        {
+          "path": "truongchuyen/Singapore/Scholarship/library/S1-C04.html",
+          "exists": true,
+          "sha": "a8765c26444b9217f68298709e3021b271987a8e"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "SG:S1-C05",
+      "domain": "Singapore",
+      "course": "SG-SEC1",
+      "vi": "Tốc độ và mô hình nhiều giai đoạn",
+      "en": "Rates, speed and multi-stage models",
+      "paths": [
+        {
+          "path": "truongchuyen/Singapore/Scholarship/library/S1-C05.html",
+          "exists": true,
+          "sha": "0d899e046f08e1375c51f53f59fe38c129e9f8bf"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "SG:S1-C06",
+      "domain": "Singapore",
+      "course": "SG-SEC1",
+      "vi": "Tư duy và cấu trúc đại số",
+      "en": "Algebraic thinking and structures",
+      "paths": [
+        {
+          "path": "truongchuyen/Singapore/Scholarship/library/S1-C06.html",
+          "exists": true,
+          "sha": "e859be1acf076a91f2af7af05f9831731e2aa4e5"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "SG:S1-C07",
+      "domain": "Singapore",
+      "course": "SG-SEC1",
+      "vi": "Phương trình, dãy số và mô hình hóa",
+      "en": "Equations, sequences and mathematical modelling",
+      "paths": [
+        {
+          "path": "truongchuyen/Singapore/Scholarship/library/S1-C07.html",
+          "exists": true,
+          "sha": "3750eb64b6afd8078fc2ff89bf32c702ed542e04"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "SG:S1-C08",
+      "domain": "Singapore",
+      "course": "SG-SEC1",
+      "vi": "Tọa độ, đồ thị và hình học",
+      "en": "Coordinates, graphs and geometric reasoning",
+      "paths": [
+        {
+          "path": "truongchuyen/Singapore/Scholarship/library/S1-C08.html",
+          "exists": true,
+          "sha": "627dfe343003e0c18035f138804104fc63170c58"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "SG:S1-C09",
+      "domain": "Singapore",
+      "course": "SG-SEC1",
+      "vi": "Góc, đa giác và chứng minh",
+      "en": "Angles, polygons and visual proof",
+      "paths": [
+        {
+          "path": "truongchuyen/Singapore/Scholarship/library/S1-C09.html",
+          "exists": true,
+          "sha": "08b8bc09b1cebab0d2debe7f932eba9e7b40bfe6"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "SG:S1-C10",
+      "domain": "Singapore",
+      "course": "SG-SEC1",
+      "vi": "Đo lường và tư duy không gian",
+      "en": "Advanced mensuration and spatial reasoning",
+      "paths": [
+        {
+          "path": "truongchuyen/Singapore/Scholarship/library/S1-C10.html",
+          "exists": true,
+          "sha": "32ea25b6836104f7a208c17122b53e86f73667f6"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "SG:S1-C11",
+      "domain": "Singapore",
+      "course": "SG-SEC1",
+      "vi": "Thống kê và hiểu dữ liệu",
+      "en": "Statistics and data literacy",
+      "paths": [
+        {
+          "path": "truongchuyen/Singapore/Scholarship/library/S1-C11.html",
+          "exists": true,
+          "sha": "a19bbd5ac4cbd7685936093a405789e0328a0889"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "SG:S1-C12",
+      "domain": "Singapore",
+      "course": "SG-SEC1",
+      "vi": "Kỹ thuật đếm và tư duy Olympic",
+      "en": "Counting techniques and Olympiad reasoning",
+      "paths": [
+        {
+          "path": "truongchuyen/Singapore/Scholarship/library/S1-C12.html",
+          "exists": true,
+          "sha": "72f8fed56f6ecfc1affe2f2ab3bfbb70424b879f"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "SG:S2-C01",
+      "domain": "Singapore",
+      "course": "SG-SEC2",
+      "vi": "Cấu trúc đại số và hằng đẳng thức",
+      "en": "Algebraic structures, expansion and identities",
+      "paths": [
+        {
+          "path": "truongchuyen/Singapore/Scholarship/library/S2-C01.html",
+          "exists": true,
+          "sha": "2f54d92e28155a428b2219f4ab6f5bd43f8d34c9"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "SG:S2-C02",
+      "domain": "Singapore",
+      "course": "SG-SEC2",
+      "vi": "Phân tích nhân tử, phân thức và công thức",
+      "en": "Factorisation, algebraic fractions and formulae",
+      "paths": [
+        {
+          "path": "truongchuyen/Singapore/Scholarship/library/S2-C02.html",
+          "exists": true,
+          "sha": "d8d2506a12eedd14d52bb8b1621cdebb87b329cf"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "SG:S2-C03",
+      "domain": "Singapore",
+      "course": "SG-SEC2",
+      "vi": "Hệ phương trình và mô hình hóa",
+      "en": "Simultaneous equations and mathematical modelling",
+      "paths": [
+        {
+          "path": "truongchuyen/Singapore/Scholarship/library/S2-C03.html",
+          "exists": true,
+          "sha": "0e75dde2eb9ef9e50348fb19a0ed209bbe7fea1e"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "SG:S2-C04",
+      "domain": "Singapore",
+      "course": "SG-SEC2",
+      "vi": "Bất phương trình, miền nghiệm và tối ưu nguyên",
+      "en": "Inequalities, feasible regions and integer optimisation",
+      "paths": [
+        {
+          "path": "truongchuyen/Singapore/Scholarship/library/S2-C04.html",
+          "exists": true,
+          "sha": "69aba318722dc6673228f38e46d6300a0f74dfec"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "SG:S2-C05",
+      "domain": "Singapore",
+      "course": "SG-SEC2",
+      "vi": "Phương trình và đồ thị bậc hai",
+      "en": "Quadratic equations, functions and graphs",
+      "paths": [
+        {
+          "path": "truongchuyen/Singapore/Scholarship/library/S2-C05.html",
+          "exists": true,
+          "sha": "0ae53c78091caf803b8d01dcc6a4ee3341587b40"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "SG:S2-C06",
+      "domain": "Singapore",
+      "course": "SG-SEC2",
+      "vi": "Tỉ lệ thuận, nghịch và kết hợp",
+      "en": "Direct, inverse and combined proportion",
+      "paths": [
+        {
+          "path": "truongchuyen/Singapore/Scholarship/library/S2-C06.html",
+          "exists": true,
+          "sha": "11daee8d121bd56570555c54ed1ef62153ee297b"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "SG:S2-C07",
+      "domain": "Singapore",
+      "course": "SG-SEC2",
+      "vi": "Bằng nhau, đồng dạng và chứng minh hình học",
+      "en": "Congruence, similarity and geometric proof",
+      "paths": [
+        {
+          "path": "truongchuyen/Singapore/Scholarship/library/S2-C07.html",
+          "exists": true,
+          "sha": "63819434ce06895cb8714c0614ab871dffee8dcc"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "SG:S2-C08",
+      "domain": "Singapore",
+      "course": "SG-SEC2",
+      "vi": "Pythagoras và hình học nâng cao",
+      "en": "Pythagoras and advanced geometry",
+      "paths": [
+        {
+          "path": "truongchuyen/Singapore/Scholarship/library/S2-C08.html",
+          "exists": true,
+          "sha": "cc028c2a3f647dab456bb57039e1ca3106a02179"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "SG:S2-C09",
+      "domain": "Singapore",
+      "course": "SG-SEC2",
+      "vi": "Lượng giác và mô hình hóa",
+      "en": "Trigonometry and mathematical modelling",
+      "paths": [
+        {
+          "path": "truongchuyen/Singapore/Scholarship/library/S2-C09.html",
+          "exists": true,
+          "sha": "e9c35a1b1a3773262f34768529c81ad917eed2e5"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "SG:S2-C10",
+      "domain": "Singapore",
+      "course": "SG-SEC2",
+      "vi": "Đo lường nâng cao và hình không gian",
+      "en": "Advanced mensuration and solid geometry",
+      "paths": [
+        {
+          "path": "truongchuyen/Singapore/Scholarship/library/S2-C10.html",
+          "exists": true,
+          "sha": "fd1b2c19ae528fce9e82d78e42a059eff9d4d709"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "SG:S2-C11",
+      "domain": "Singapore",
+      "course": "SG-SEC2",
+      "vi": "Thống kê và xác suất",
+      "en": "Statistics and probability",
+      "paths": [
+        {
+          "path": "truongchuyen/Singapore/Scholarship/library/S2-C11.html",
+          "exists": true,
+          "sha": "7ee6800b10ae5aa696128a37a3b9691cc8a0f660"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "SG:S2-C12",
+      "domain": "Singapore",
+      "course": "SG-SEC2",
+      "vi": "Đếm, số học và chuyển giao học bổng",
+      "en": "Counting, number theory and scholarship transfer",
+      "paths": [
+        {
+          "path": "truongchuyen/Singapore/Scholarship/library/S2-C12.html",
+          "exists": true,
+          "sha": "ed3ed55b0f7b909dd62dd1e5c28cfb4a3863bd60"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "SG:S3-C01",
+      "domain": "Singapore",
+      "course": "SG-SEC3",
+      "vi": "Lũy thừa, dạng chuẩn và căn thức",
+      "en": "Indices, standard form and surds",
+      "paths": [
+        {
+          "path": "truongchuyen/Singapore/Scholarship/library/S3-C01.html",
+          "exists": true,
+          "sha": "a78077b898c7579e5e9bc7870874a2938159724d"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "SG:S3-C02",
+      "domain": "Singapore",
+      "course": "SG-SEC3",
+      "vi": "Cấu trúc và phương trình đại số nâng cao",
+      "en": "Advanced algebraic structures and equations",
+      "paths": [
+        {
+          "path": "truongchuyen/Singapore/Scholarship/library/S3-C02.html",
+          "exists": true,
+          "sha": "961af8bd0388a63182d7946271568fe3e330a1d2"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "SG:S3-C03",
+      "domain": "Singapore",
+      "course": "SG-SEC3",
+      "vi": "Hàm số, đồ thị bậc hai và tham số",
+      "en": "Functions, quadratic graphs and parameters",
+      "paths": [
+        {
+          "path": "truongchuyen/Singapore/Scholarship/library/S3-C03.html",
+          "exists": true,
+          "sha": "cf695d4c571ee2bea5f53e2ec800d535ff2f6fb3"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "SG:S3-C04",
+      "domain": "Singapore",
+      "course": "SG-SEC3",
+      "vi": "Bất đẳng thức, chứng minh và tối ưu",
+      "en": "Inequalities, proof and optimisation",
+      "paths": [
+        {
+          "path": "truongchuyen/Singapore/Scholarship/library/S3-C04.html",
+          "exists": true,
+          "sha": "b9d206b9a3c4131ab70e3beabcba0e9ba022ec12"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "SG:S3-C05",
+      "domain": "Singapore",
+      "course": "SG-SEC3",
+      "vi": "Hình học tọa độ",
+      "en": "Coordinate geometry",
+      "paths": [
+        {
+          "path": "truongchuyen/Singapore/Scholarship/library/S3-C05.html",
+          "exists": true,
+          "sha": "5e8c657d332bdb3c6f7d12812c71b10714586571"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "SG:S3-C06",
+      "domain": "Singapore",
+      "course": "SG-SEC3",
+      "vi": "Đồng dạng nâng cao và chứng minh hình học",
+      "en": "Advanced similarity and geometric proof",
+      "paths": [
+        {
+          "path": "truongchuyen/Singapore/Scholarship/library/S3-C06.html",
+          "exists": true,
+          "sha": "79e88961cf1fbf145638b7a97bdfe19ffbb1d78c"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "SG:S3-C07",
+      "domain": "Singapore",
+      "course": "SG-SEC3",
+      "vi": "Lượng giác nâng cao và mô hình hóa",
+      "en": "Advanced trigonometry and mathematical modelling",
+      "paths": [
+        {
+          "path": "truongchuyen/Singapore/Scholarship/library/S3-C07.html",
+          "exists": true,
+          "sha": "1149af1cc3bbd19cdd92cb69afd949ade152ccdc"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "SG:S3-C08",
+      "domain": "Singapore",
+      "course": "SG-SEC3",
+      "vi": "Hình học đường tròn và đường phụ",
+      "en": "Circle geometry and auxiliary constructions",
+      "paths": [
+        {
+          "path": "truongchuyen/Singapore/Scholarship/library/S3-C08.html",
+          "exists": true,
+          "sha": "2cdf37afe8bfef757405ea4a8a7d4105b7eb2727"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "SG:S3-C09",
+      "domain": "Singapore",
+      "course": "SG-SEC3",
+      "vi": "Đo lường và hình không gian nâng cao",
+      "en": "Advanced mensuration and spatial geometry",
+      "paths": [
+        {
+          "path": "truongchuyen/Singapore/Scholarship/library/S3-C09.html",
+          "exists": true,
+          "sha": "9bd99899ad5179f7808f01f707dedd981bfec588"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "SG:S3-C10",
+      "domain": "Singapore",
+      "course": "SG-SEC3",
+      "vi": "Thống kê, phân tích dữ liệu và xác suất",
+      "en": "Statistics, data analysis and probability",
+      "paths": [
+        {
+          "path": "truongchuyen/Singapore/Scholarship/library/S3-C10.html",
+          "exists": true,
+          "sha": "7f8c284065788d67a8bafe86af358bf91e26bf34"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "SG:S3-C11",
+      "domain": "Singapore",
+      "course": "SG-SEC3",
+      "vi": "Tổ hợp và xác suất nâng cao",
+      "en": "Advanced combinatorics and probability",
+      "paths": [
+        {
+          "path": "truongchuyen/Singapore/Scholarship/library/S3-C11.html",
+          "exists": true,
+          "sha": "bf6c210ac2d1f40277a32b71e324b6aface511fd"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "SG:S3-C12",
+      "domain": "Singapore",
+      "course": "SG-SEC3",
+      "vi": "Số học và kỹ thuật Olympic",
+      "en": "Number theory and Olympiad techniques",
+      "paths": [
+        {
+          "path": "truongchuyen/Singapore/Scholarship/library/S3-C12.html",
+          "exists": true,
+          "sha": "ba4304863cf1be5f4a49b61d872d4ab600e3bb1c"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "SG:S3-C13",
+      "domain": "Singapore",
+      "course": "SG-SEC3",
+      "vi": "Giải toán học bổng tích hợp",
+      "en": "Integrated scholarship problem solving",
+      "paths": [
+        {
+          "path": "truongchuyen/Singapore/Scholarship/library/S3-C13.html",
+          "exists": true,
+          "sha": "d62dc2d76a6f780e805453c5ee6485592b94f400"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "JUN:C01",
+      "domain": "Junior",
+      "course": "JUN-12",
+      "vi": "Đếm và sắp xếp",
+      "en": "Counting and organising",
+      "paths": [
+        {
+          "path": "truongchuyen/maths/vtalent-junior/c01-VIE.html",
+          "exists": true,
+          "sha": "fed07f6946dea79e0a214391e2469afa23a4d830"
+        },
+        {
+          "path": "truongchuyen/maths/vtalent-junior/c01-EN.html",
+          "exists": true,
+          "sha": "c8e80b39d4eeb5eb1b937933400c7c4b4302539e"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "JUN:C02",
+      "domain": "Junior",
+      "course": "JUN-12",
+      "vi": "Chữ số và giá trị theo hàng",
+      "en": "Digits and place value",
+      "paths": [
+        {
+          "path": "truongchuyen/maths/vtalent-junior/c02-VIE.html",
+          "exists": true,
+          "sha": "8bc6ed88500705bc63063641a246e062bde87aae"
+        },
+        {
+          "path": "truongchuyen/maths/vtalent-junior/c02-EN.html",
+          "exists": true,
+          "sha": "2ffcc9762355dc284db21e32342aff776d80854c"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "JUN:C03",
+      "domain": "Junior",
+      "course": "JUN-12",
+      "vi": "So sánh và sắp thứ tự",
+      "en": "Comparing and ordering",
+      "paths": [
+        {
+          "path": "truongchuyen/maths/vtalent-junior/c03-VIE.html",
+          "exists": true,
+          "sha": "e2f9ec30eb19034c3b04f0c5d0c5c03f0da0bf6b"
+        },
+        {
+          "path": "truongchuyen/maths/vtalent-junior/c03-EN.html",
+          "exists": true,
+          "sha": "2d5ff67ffbabef70f37eef863b3b7bdc0d6b950e"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "JUN:C04",
+      "domain": "Junior",
+      "course": "JUN-12",
+      "vi": "Cộng và trừ",
+      "en": "Addition and subtraction",
+      "paths": [
+        {
+          "path": "truongchuyen/maths/vtalent-junior/c04-VIE.html",
+          "exists": true,
+          "sha": "4634b2ece9e9feaa57b81f53ca01509533a5f23d"
+        },
+        {
+          "path": "truongchuyen/maths/vtalent-junior/c04-EN.html",
+          "exists": true,
+          "sha": "ac683d19511d93f2f921bdd7ceeceb11c323e45e"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "JUN:C05",
+      "domain": "Junior",
+      "course": "JUN-12",
+      "vi": "Nhóm bằng nhau và chia đều",
+      "en": "Equal groups and fair sharing",
+      "paths": [
+        {
+          "path": "truongchuyen/maths/vtalent-junior/c05-VIE.html",
+          "exists": true,
+          "sha": "722eade3c9509988dc388db22ebabbc6b112c7b0"
+        },
+        {
+          "path": "truongchuyen/maths/vtalent-junior/c05-EN.html",
+          "exists": true,
+          "sha": "b19b9d75e7d644d1db9608f0685f9b704e4d6273"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "JUN:C06",
+      "domain": "Junior",
+      "course": "JUN-12",
+      "vi": "Hình phẳng, hình khối và phép biến hình",
+      "en": "Shapes, solids and transformations",
+      "paths": [
+        {
+          "path": "truongchuyen/maths/vtalent-junior/c06-VIE.html",
+          "exists": true,
+          "sha": "d7d55ba446b95593f2cc8153c8cbacafc3377278"
+        },
+        {
+          "path": "truongchuyen/maths/vtalent-junior/c06-EN.html",
+          "exists": true,
+          "sha": "afefe0a8b761b6810255a1f92eca6bd5bde1f408"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "JUN:C07",
+      "domain": "Junior",
+      "course": "JUN-12",
+      "vi": "Vị trí, thứ tự và đường đi rô-bốt",
+      "en": "Position, order and robot routes",
+      "paths": [
+        {
+          "path": "truongchuyen/maths/vtalent-junior/c07-VIE.html",
+          "exists": true,
+          "sha": "c120450d7eb1aabadee3486541b1e996188ae80b"
+        },
+        {
+          "path": "truongchuyen/maths/vtalent-junior/c07-EN.html",
+          "exists": true,
+          "sha": "ac5e72a8d4df0cabddb1fe7ebce996025ba1acbc"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "JUN:C08",
+      "domain": "Junior",
+      "course": "JUN-12",
+      "vi": "Đếm hình và khối bị che",
+      "en": "Counting shapes and hidden blocks",
+      "paths": [
+        {
+          "path": "truongchuyen/maths/vtalent-junior/c08-VIE.html",
+          "exists": true,
+          "sha": "8a80f69949c8f0a9735b4a66729721c55c88e9e1"
+        },
+        {
+          "path": "truongchuyen/maths/vtalent-junior/c08-EN.html",
+          "exists": true,
+          "sha": "eb7c1970ac35cf92e83a35cc3d6b2241250547cd"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "JUN:C09",
+      "domain": "Junior",
+      "course": "JUN-12",
+      "vi": "Quy luật và thuật toán",
+      "en": "Patterns and algorithms",
+      "paths": [
+        {
+          "path": "truongchuyen/maths/vtalent-junior/c09-VIE.html",
+          "exists": true,
+          "sha": "1fdd04ae4a9b001b8262f388d2d55e995497a8c0"
+        },
+        {
+          "path": "truongchuyen/maths/vtalent-junior/c09-EN.html",
+          "exists": true,
+          "sha": "602c3bedff7a7db51478139bd15a0c514834d887"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "JUN:C10",
+      "domain": "Junior",
+      "course": "JUN-12",
+      "vi": "Thời gian, đồng hồ và lịch",
+      "en": "Time, clocks and calendars",
+      "paths": [
+        {
+          "path": "truongchuyen/maths/vtalent-junior/c10-VIE.html",
+          "exists": true,
+          "sha": "8c5ff16381bbdd9c976a8064704a96ce3f84f8b9"
+        },
+        {
+          "path": "truongchuyen/maths/vtalent-junior/c10-EN.html",
+          "exists": true,
+          "sha": "d8794967df1c033bf4d8c6edb3c1039a4e8cdd83"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "JUN:C11",
+      "domain": "Junior",
+      "course": "JUN-12",
+      "vi": "Tuổi, sự thay đổi và điều bất biến",
+      "en": "Age, change and invariance",
+      "paths": [
+        {
+          "path": "truongchuyen/maths/vtalent-junior/c11-VIE.html",
+          "exists": true,
+          "sha": "020f33dae004b3e88eb40cc0b0ada59aa0b9152c"
+        },
+        {
+          "path": "truongchuyen/maths/vtalent-junior/c11-EN.html",
+          "exists": true,
+          "sha": "fd6c12c5c333b222b21a65ac86c5c0d0ebbdbd07"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "JUN:C12",
+      "domain": "Junior",
+      "course": "JUN-12",
+      "vi": "Khoảng cách đều, trồng cây và điểm đầu cuối",
+      "en": "Equal spacing, trees and boundaries",
+      "paths": [
+        {
+          "path": "truongchuyen/maths/vtalent-junior/c12-VIE.html",
+          "exists": true,
+          "sha": "f1cd74cadbd4e3404bc1a3f5e4d75348faf35a72"
+        },
+        {
+          "path": "truongchuyen/maths/vtalent-junior/c12-EN.html",
+          "exists": true,
+          "sha": "447423bb298374a583d56f14fe23d939cd538f9a"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "JUN:C13",
+      "domain": "Junior",
+      "course": "JUN-12",
+      "vi": "Cân bằng, so sánh và thay thế",
+      "en": "Balance, comparison and substitution",
+      "paths": [
+        {
+          "path": "truongchuyen/maths/vtalent-junior/c13-VIE.html",
+          "exists": true,
+          "sha": "1b7fc7836bfeb495ace5dd42af86b2d21a897e64"
+        },
+        {
+          "path": "truongchuyen/maths/vtalent-junior/c13-EN.html",
+          "exists": true,
+          "sha": "11e309c2823e86de93c0da9a7ac07e5a89222345"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "JUN:C14",
+      "domain": "Junior",
+      "course": "JUN-12",
+      "vi": "Logic, bằng chứng và thám tử toán học",
+      "en": "Logic, evidence and mathematical detective work",
+      "paths": [
+        {
+          "path": "truongchuyen/maths/vtalent-junior/c14-VIE.html",
+          "exists": true,
+          "sha": "961a50f693055a113641a918af47c16c7c1452dc"
+        },
+        {
+          "path": "truongchuyen/maths/vtalent-junior/c14-EN.html",
+          "exists": true,
+          "sha": "cb279f92545d10b8c7c1c152c978b02dc92d4e7c"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "JUN:C15",
+      "domain": "Junior",
+      "course": "JUN-12",
+      "vi": "Trạm thử thách A",
+      "en": "Exploration checkpoint A",
+      "paths": [
+        {
+          "path": "truongchuyen/maths/vtalent-junior/c15-VIE.html",
+          "exists": true,
+          "sha": "f7ac65112bb0ebad6e9f9715f35dbbd1733ac5b6"
+        },
+        {
+          "path": "truongchuyen/maths/vtalent-junior/c15-EN.html",
+          "exists": true,
+          "sha": "93aa28412abdaea0f46d9a51225dad8d366ebbf9"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "JUN:C16",
+      "domain": "Junior",
+      "course": "JUN-12",
+      "vi": "Trạm thử thách Olympic B",
+      "en": "Olympiad reasoning checkpoint B",
+      "paths": [
+        {
+          "path": "truongchuyen/maths/vtalent-junior/c16-VIE.html",
+          "exists": true,
+          "sha": "478efe8bfc3e42e18b5b2892a88edb655dcaf05c"
+        },
+        {
+          "path": "truongchuyen/maths/vtalent-junior/c16-EN.html",
+          "exists": true,
+          "sha": "876ff737e132e5af4aefaaab7993d9fe44f31c1f"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "PHY:PHY101-A",
+      "domain": "Physics",
+      "course": "PHY-L1",
+      "vi": "Đơn vị, tỉ lệ và đại số",
+      "en": "Units, scaling and algebra",
+      "paths": [
+        {
+          "path": "truongchuyen/physics/topic-phy101-a.html",
+          "exists": true,
+          "sha": "796a31abd635fb3c2609a79283852d16df207f5c"
+        },
+        {
+          "path": "truongchuyen/physics/physics-math-level1-v51.html",
+          "exists": true,
+          "sha": "129f9e8158a4d537efa68a695b2681eb7f8ba0eb"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "PHY:PHY101-B",
+      "domain": "Physics",
+      "course": "PHY-L1",
+      "vi": "Hình học, lượng giác và đồ thị",
+      "en": "Geometry, trigonometry and graphs",
+      "paths": [
+        {
+          "path": "truongchuyen/physics/topic-phy101-b.html",
+          "exists": true,
+          "sha": "6e249ebfa550d79ce9a8d69547551ce62253c4ac"
+        },
+        {
+          "path": "truongchuyen/physics/physics-math-level1-v51.html",
+          "exists": true,
+          "sha": "129f9e8158a4d537efa68a695b2681eb7f8ba0eb"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "PHY:PHY102-A",
+      "domain": "Physics",
+      "course": "PHY-L1",
+      "vi": "Chuyển động và vận tốc tương đối",
+      "en": "Motion and relative velocity",
+      "paths": [
+        {
+          "path": "truongchuyen/physics/topic-phy102-a.html",
+          "exists": true,
+          "sha": "637ce26457f599954ccd68ebf5ce64434b5e7967"
+        },
+        {
+          "path": "truongchuyen/physics/physics-mechanics-level1-v52.html",
+          "exists": true,
+          "sha": "08ee1f4d73cd1a46001dce512c3cd1db6c2ce93c"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "PHY:PHY102-B",
+      "domain": "Physics",
+      "course": "PHY-L1",
+      "vi": "Lực và cân bằng",
+      "en": "Forces and equilibrium",
+      "paths": [
+        {
+          "path": "truongchuyen/physics/topic-phy102-b.html",
+          "exists": true,
+          "sha": "52c07c110e6d23f2f1d48d2aeaec3e160c2f18a3"
+        },
+        {
+          "path": "truongchuyen/physics/physics-mechanics-level1-v52.html",
+          "exists": true,
+          "sha": "08ee1f4d73cd1a46001dce512c3cd1db6c2ce93c"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "PHY:PHY102-C",
+      "domain": "Physics",
+      "course": "PHY-L1",
+      "vi": "Áp suất và lực nổi",
+      "en": "Pressure and buoyancy",
+      "paths": [
+        {
+          "path": "truongchuyen/physics/topic-phy102-c.html",
+          "exists": true,
+          "sha": "e934ccd95a50fea242bcc856967f4aa7f2e0eac9"
+        },
+        {
+          "path": "truongchuyen/physics/physics-thermal-level2-v55.html",
+          "exists": true,
+          "sha": "f5fbb6b101c3c8f3700a84648ea1b22dd8e7df45"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "PHY:PHY102-D",
+      "domain": "Physics",
+      "course": "PHY-L1",
+      "vi": "Công và năng lượng",
+      "en": "Work and energy",
+      "paths": [
+        {
+          "path": "truongchuyen/physics/topic-phy102-d.html",
+          "exists": true,
+          "sha": "9c30e982d82ceea0177a50749b84e86f6ba5fc2c"
+        },
+        {
+          "path": "truongchuyen/physics/physics-mechanics-level1-v52.html",
+          "exists": true,
+          "sha": "08ee1f4d73cd1a46001dce512c3cd1db6c2ce93c"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "PHY:PHY103-A",
+      "domain": "Physics",
+      "course": "PHY-L1",
+      "vi": "Nhiệt và nhiệt lượng",
+      "en": "Heat and calorimetry",
+      "paths": [
+        {
+          "path": "truongchuyen/physics/topic-phy103-a.html",
+          "exists": true,
+          "sha": "eacc6d3464ce6190993e628cdaf01e8583e6f5bb"
+        },
+        {
+          "path": "truongchuyen/physics/physics-thermal-level2-v55.html",
+          "exists": true,
+          "sha": "f5fbb6b101c3c8f3700a84648ea1b22dd8e7df45"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "PHY:PHY103-B",
+      "domain": "Physics",
+      "course": "PHY-L1",
+      "vi": "Mạch điện một chiều",
+      "en": "DC circuits",
+      "paths": [
+        {
+          "path": "truongchuyen/physics/topic-phy103-b.html",
+          "exists": true,
+          "sha": "2a2ad242ff8af14a6eeddd35252121b88941cc2a"
+        },
+        {
+          "path": "truongchuyen/physics/physics-electromagnetism-v56.html",
+          "exists": true,
+          "sha": "3710bf3000043b1ffbfce94968edf4bc3f172247"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "PHY:PHY103-C",
+      "domain": "Physics",
+      "course": "PHY-L1",
+      "vi": "Quang hình học",
+      "en": "Geometrical optics",
+      "paths": [
+        {
+          "path": "truongchuyen/physics/topic-phy103-c.html",
+          "exists": true,
+          "sha": "501f3817760f0a83d713ea47279232c9586fc4ff"
+        },
+        {
+          "path": "truongchuyen/physics/physics-waves-optics-v57.html",
+          "exists": true,
+          "sha": "c618ad48fbd616f7e677473d4509cdcbe41a980e"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "PHY:PHY103-D",
+      "domain": "Physics",
+      "course": "PHY-L1",
+      "vi": "Từ học, âm và sóng",
+      "en": "Magnetism, sound and waves",
+      "paths": [
+        {
+          "path": "truongchuyen/physics/topic-phy103-d.html",
+          "exists": true,
+          "sha": "bf7b4267143a667be58642fedf6a5642220f2a12"
+        },
+        {
+          "path": "truongchuyen/physics/physics-waves-optics-v57.html",
+          "exists": true,
+          "sha": "c618ad48fbd616f7e677473d4509cdcbe41a980e"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "PHY:PHY104",
+      "domain": "Physics",
+      "course": "PHY-L1",
+      "vi": "Luyện thi vào chuyên Lý",
+      "en": "Specialized entrance preparation",
+      "paths": [
+        {
+          "path": "truongchuyen/physics/topic-phy104.html",
+          "exists": true,
+          "sha": "af5b65690c0f81d181d9f22ebdb00368a24b828e"
+        },
+        {
+          "path": "truongchuyen/physics/physics-olympiad-compendium-v59.html",
+          "exists": true,
+          "sha": "41f6a744935c4adcd4330db6158e32f36ce0d22a"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "PHY:PHY105",
+      "domain": "Physics",
+      "course": "PHY-L1",
+      "vi": "Thực nghiệm nền tảng",
+      "en": "Foundation laboratory",
+      "paths": [
+        {
+          "path": "truongchuyen/physics/topic-phy105.html",
+          "exists": true,
+          "sha": "4a551185bac2470c067b42a6c2aeebe2b39ee2bb"
+        },
+        {
+          "path": "truongchuyen/physics/physics-modern-experimental-v58.html",
+          "exists": true,
+          "sha": "e27d1035f9cf0fe5bf2fa469b0ea8fb61669ce58"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "PHY:PHY201-A",
+      "domain": "Physics",
+      "course": "PHY-L2",
+      "vi": "Vector, giải tích và xấp xỉ",
+      "en": "Vectors, calculus and approximation",
+      "paths": [
+        {
+          "path": "truongchuyen/physics/topic-phy201-a.html",
+          "exists": true,
+          "sha": "fc026fa27fb06cfbf33f05258838fb1155ace589"
+        },
+        {
+          "path": "truongchuyen/physics/physics-math-level2-v53.html",
+          "exists": true,
+          "sha": "3796030f47e7f4fa124a5f607292c0626e50bbcf"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "PHY:PHY201-B",
+      "domain": "Physics",
+      "course": "PHY-L2",
+      "vi": "Phương trình vi phân và số phức",
+      "en": "ODEs and complex numbers",
+      "paths": [
+        {
+          "path": "truongchuyen/physics/topic-phy201-b.html",
+          "exists": true,
+          "sha": "3fe956b3c2f6d4c204467151d0f755d38ad6adee"
+        },
+        {
+          "path": "truongchuyen/physics/physics-math-level2-v53.html",
+          "exists": true,
+          "sha": "3796030f47e7f4fa124a5f607292c0626e50bbcf"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "PHY:PHY201-C",
+      "domain": "Physics",
+      "course": "PHY-L2",
+      "vi": "Đại số tuyến tính, xác suất và tính toán",
+      "en": "Linear algebra, probability and numerics",
+      "paths": [
+        {
+          "path": "truongchuyen/physics/topic-phy201-c.html",
+          "exists": true,
+          "sha": "fdb3191af8cf8b5dc15fe0e2131e493dafcb912e"
+        },
+        {
+          "path": "truongchuyen/physics/physics-math-level2-v53.html",
+          "exists": true,
+          "sha": "3796030f47e7f4fa124a5f607292c0626e50bbcf"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "PHY:PHY202-A",
+      "domain": "Physics",
+      "course": "PHY-L2",
+      "vi": "Động lực học Newton",
+      "en": "Newtonian dynamics",
+      "paths": [
+        {
+          "path": "truongchuyen/physics/topic-phy202-a.html",
+          "exists": true,
+          "sha": "248dd25abde8bbd26aa34e5d88dc89d7c8b02aa5"
+        },
+        {
+          "path": "truongchuyen/physics/physics-mechanics-level2-v54.html",
+          "exists": true,
+          "sha": "0d26645ea06deaedf4c2157cbdddd1f45b8c2070"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "PHY:PHY202-B",
+      "domain": "Physics",
+      "course": "PHY-L2",
+      "vi": "Động lượng và va chạm",
+      "en": "Momentum and collisions",
+      "paths": [
+        {
+          "path": "truongchuyen/physics/topic-phy202-b.html",
+          "exists": true,
+          "sha": "d2ad39db1f30d993082e18cc7bb011cec0775978"
+        },
+        {
+          "path": "truongchuyen/physics/physics-mechanics-level2-v54.html",
+          "exists": true,
+          "sha": "0d26645ea06deaedf4c2157cbdddd1f45b8c2070"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "PHY:PHY202-C",
+      "domain": "Physics",
+      "course": "PHY-L2",
+      "vi": "Năng lượng và lực thế",
+      "en": "Energy and conservative forces",
+      "paths": [
+        {
+          "path": "truongchuyen/physics/topic-phy202-c.html",
+          "exists": true,
+          "sha": "4b5c68997e1c2b11e8be8bf317bbe0f6244bba3a"
+        },
+        {
+          "path": "truongchuyen/physics/physics-mechanics-level2-v54.html",
+          "exists": true,
+          "sha": "0d26645ea06deaedf4c2157cbdddd1f45b8c2070"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "PHY:PHY202-D",
+      "domain": "Physics",
+      "course": "PHY-L2",
+      "vi": "Chuyển động quay vật rắn",
+      "en": "Rigid-body rotation",
+      "paths": [
+        {
+          "path": "truongchuyen/physics/topic-phy202-d.html",
+          "exists": true,
+          "sha": "b87080e3624e25a176350e549ac56985960536e6"
+        },
+        {
+          "path": "truongchuyen/physics/physics-mechanics-level2-v54.html",
+          "exists": true,
+          "sha": "0d26645ea06deaedf4c2157cbdddd1f45b8c2070"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "PHY:PHY202-E",
+      "domain": "Physics",
+      "course": "PHY-L2",
+      "vi": "Hấp dẫn và quỹ đạo",
+      "en": "Gravitation and orbits",
+      "paths": [
+        {
+          "path": "truongchuyen/physics/topic-phy202-e.html",
+          "exists": true,
+          "sha": "a26c4dee32339956bd0fbad3ffa6172e2586884c"
+        },
+        {
+          "path": "truongchuyen/physics/physics-mechanics-level2-v54.html",
+          "exists": true,
+          "sha": "0d26645ea06deaedf4c2157cbdddd1f45b8c2070"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "PHY:PHY202-F",
+      "domain": "Physics",
+      "course": "PHY-L2",
+      "vi": "Cơ học chất lưu",
+      "en": "Fluid mechanics",
+      "paths": [
+        {
+          "path": "truongchuyen/physics/topic-phy202-f.html",
+          "exists": true,
+          "sha": "838444b4c9cc03c202327e0932a0076b31f82d73"
+        },
+        {
+          "path": "truongchuyen/physics/physics-thermal-level2-v55.html",
+          "exists": true,
+          "sha": "f5fbb6b101c3c8f3700a84648ea1b22dd8e7df45"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "PHY:PHY203-A",
+      "domain": "Physics",
+      "course": "PHY-L2",
+      "vi": "Khí lý tưởng và động học phân tử",
+      "en": "Ideal gases and kinetic theory",
+      "paths": [
+        {
+          "path": "truongchuyen/physics/topic-phy203-a.html",
+          "exists": true,
+          "sha": "aa066e884f19a00508e595eb5767d97c4f16073d"
+        },
+        {
+          "path": "truongchuyen/physics/physics-thermal-level2-v55.html",
+          "exists": true,
+          "sha": "f5fbb6b101c3c8f3700a84648ea1b22dd8e7df45"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "PHY:PHY203-B",
+      "domain": "Physics",
+      "course": "PHY-L2",
+      "vi": "Quá trình nhiệt động",
+      "en": "Thermodynamic processes",
+      "paths": [
+        {
+          "path": "truongchuyen/physics/topic-phy203-b.html",
+          "exists": true,
+          "sha": "2f344c4eba222636ac61997e81538ad7263bd413"
+        },
+        {
+          "path": "truongchuyen/physics/physics-thermal-level2-v55.html",
+          "exists": true,
+          "sha": "f5fbb6b101c3c8f3700a84648ea1b22dd8e7df45"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "PHY:PHY203-C",
+      "domain": "Physics",
+      "course": "PHY-L2",
+      "vi": "Entropy và vật lý thống kê",
+      "en": "Entropy and statistical physics",
+      "paths": [
+        {
+          "path": "truongchuyen/physics/topic-phy203-c.html",
+          "exists": true,
+          "sha": "707db7980bfbb6a3e78b37de7dfc93ae7ce8d6f7"
+        },
+        {
+          "path": "truongchuyen/physics/physics-thermal-level2-v55.html",
+          "exists": true,
+          "sha": "f5fbb6b101c3c8f3700a84648ea1b22dd8e7df45"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "PHY:PHY204-A",
+      "domain": "Physics",
+      "course": "PHY-L2",
+      "vi": "Tĩnh điện",
+      "en": "Electrostatics",
+      "paths": [
+        {
+          "path": "truongchuyen/physics/topic-phy204-a.html",
+          "exists": true,
+          "sha": "31d359a6500060bab3723cf5f644627cc2a7d3f8"
+        },
+        {
+          "path": "truongchuyen/physics/physics-electromagnetism-v56.html",
+          "exists": true,
+          "sha": "3710bf3000043b1ffbfce94968edf4bc3f172247"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "PHY:PHY204-B",
+      "domain": "Physics",
+      "course": "PHY-L2",
+      "vi": "Mạng điện DC và tụ điện",
+      "en": "DC networks and capacitors",
+      "paths": [
+        {
+          "path": "truongchuyen/physics/topic-phy204-b.html",
+          "exists": true,
+          "sha": "a3bedd16ab4dcae652462063a4b416afe8a35a1a"
+        },
+        {
+          "path": "truongchuyen/physics/physics-electromagnetism-v56.html",
+          "exists": true,
+          "sha": "3710bf3000043b1ffbfce94968edf4bc3f172247"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "PHY:PHY204-C",
+      "domain": "Physics",
+      "course": "PHY-L2",
+      "vi": "Từ trường và hạt tích điện",
+      "en": "Magnetic fields and particles",
+      "paths": [
+        {
+          "path": "truongchuyen/physics/topic-phy204-c.html",
+          "exists": true,
+          "sha": "1e33fef1d550ddaff3b6e712402551da43e5645d"
+        },
+        {
+          "path": "truongchuyen/physics/physics-electromagnetism-v56.html",
+          "exists": true,
+          "sha": "3710bf3000043b1ffbfce94968edf4bc3f172247"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "PHY:PHY204-D",
+      "domain": "Physics",
+      "course": "PHY-L2",
+      "vi": "Cảm ứng điện từ",
+      "en": "Electromagnetic induction",
+      "paths": [
+        {
+          "path": "truongchuyen/physics/topic-phy204-d.html",
+          "exists": true,
+          "sha": "c9119ec1f81eb2c0194d9a9dd2c021c84ed0a3f2"
+        },
+        {
+          "path": "truongchuyen/physics/physics-electromagnetism-v56.html",
+          "exists": true,
+          "sha": "3710bf3000043b1ffbfce94968edf4bc3f172247"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "PHY:PHY204-E",
+      "domain": "Physics",
+      "course": "PHY-L2",
+      "vi": "Điện xoay chiều và sóng điện từ",
+      "en": "AC and electromagnetic waves",
+      "paths": [
+        {
+          "path": "truongchuyen/physics/topic-phy204-e.html",
+          "exists": true,
+          "sha": "99351c597ce335c485fcdb3fe1927f96c7feccfb"
+        },
+        {
+          "path": "truongchuyen/physics/physics-electromagnetism-v56.html",
+          "exists": true,
+          "sha": "3710bf3000043b1ffbfce94968edf4bc3f172247"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "PHY:PHY205-A",
+      "domain": "Physics",
+      "course": "PHY-L2",
+      "vi": "Dao động và hệ ghép",
+      "en": "Oscillations and coupled systems",
+      "paths": [
+        {
+          "path": "truongchuyen/physics/topic-phy205-a.html",
+          "exists": true,
+          "sha": "c31d0be8f46156dc703c0446a47d0204dad6e05e"
+        },
+        {
+          "path": "truongchuyen/physics/physics-waves-optics-v57.html",
+          "exists": true,
+          "sha": "c618ad48fbd616f7e677473d4509cdcbe41a980e"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "PHY:PHY205-B",
+      "domain": "Physics",
+      "course": "PHY-L2",
+      "vi": "Sóng cơ",
+      "en": "Mechanical waves",
+      "paths": [
+        {
+          "path": "truongchuyen/physics/topic-phy205-b.html",
+          "exists": true,
+          "sha": "14c870dd78cd9cf1571fd1246d010648fb5614e8"
+        },
+        {
+          "path": "truongchuyen/physics/physics-waves-optics-v57.html",
+          "exists": true,
+          "sha": "c618ad48fbd616f7e677473d4509cdcbe41a980e"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "PHY:PHY205-C",
+      "domain": "Physics",
+      "course": "PHY-L2",
+      "vi": "Quang hình học nâng cao",
+      "en": "Advanced ray optics",
+      "paths": [
+        {
+          "path": "truongchuyen/physics/topic-phy205-c.html",
+          "exists": true,
+          "sha": "6d913d1a78991175d3b6539ea5ef77d0124374cc"
+        },
+        {
+          "path": "truongchuyen/physics/physics-waves-optics-v57.html",
+          "exists": true,
+          "sha": "c618ad48fbd616f7e677473d4509cdcbe41a980e"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "PHY:PHY205-D",
+      "domain": "Physics",
+      "course": "PHY-L2",
+      "vi": "Quang sóng",
+      "en": "Wave optics",
+      "paths": [
+        {
+          "path": "truongchuyen/physics/topic-phy205-d.html",
+          "exists": true,
+          "sha": "c991af6ef7da48a426a95002a5e3b31d2db61f34"
+        },
+        {
+          "path": "truongchuyen/physics/physics-waves-optics-v57.html",
+          "exists": true,
+          "sha": "c618ad48fbd616f7e677473d4509cdcbe41a980e"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "PHY:PHY206-A",
+      "domain": "Physics",
+      "course": "PHY-L2",
+      "vi": "Tương đối hẹp",
+      "en": "Special relativity",
+      "paths": [
+        {
+          "path": "truongchuyen/physics/topic-phy206-a.html",
+          "exists": true,
+          "sha": "53a1fc670b0f5abeb3b230eb5b16292599345fdb"
+        },
+        {
+          "path": "truongchuyen/physics/physics-modern-experimental-v58.html",
+          "exists": true,
+          "sha": "e27d1035f9cf0fe5bf2fa469b0ea8fb61669ce58"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "PHY:PHY206-B",
+      "domain": "Physics",
+      "course": "PHY-L2",
+      "vi": "Lượng tử và nguyên tử",
+      "en": "Quantum and atomic physics",
+      "paths": [
+        {
+          "path": "truongchuyen/physics/topic-phy206-b.html",
+          "exists": true,
+          "sha": "1a94ae3954070d7a3bd76ff2fdb18a9b07229557"
+        },
+        {
+          "path": "truongchuyen/physics/physics-modern-experimental-v58.html",
+          "exists": true,
+          "sha": "e27d1035f9cf0fe5bf2fa469b0ea8fb61669ce58"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "PHY:PHY207-A",
+      "domain": "Physics",
+      "course": "PHY-L2",
+      "vi": "Chất rắn và vật liệu",
+      "en": "Solid state and materials",
+      "paths": [
+        {
+          "path": "truongchuyen/physics/topic-phy207-a.html",
+          "exists": true,
+          "sha": "846a0bad110dfc8b3835fa528a34ecb8306f80c4"
+        },
+        {
+          "path": "truongchuyen/physics/physics-modern-experimental-v58.html",
+          "exists": true,
+          "sha": "e27d1035f9cf0fe5bf2fa469b0ea8fb61669ce58"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "PHY:PHY207-B",
+      "domain": "Physics",
+      "course": "PHY-L2",
+      "vi": "Bán dẫn",
+      "en": "Semiconductors",
+      "paths": [
+        {
+          "path": "truongchuyen/physics/topic-phy207-b.html",
+          "exists": true,
+          "sha": "c658e3b87807d0bca36c0ee6a40b723caa1e94b0"
+        },
+        {
+          "path": "truongchuyen/physics/physics-modern-experimental-v58.html",
+          "exists": true,
+          "sha": "e27d1035f9cf0fe5bf2fa469b0ea8fb61669ce58"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "PHY:PHY207-C",
+      "domain": "Physics",
+      "course": "PHY-L2",
+      "vi": "Hạt nhân và hạt cơ bản",
+      "en": "Nuclear and particle physics",
+      "paths": [
+        {
+          "path": "truongchuyen/physics/topic-phy207-c.html",
+          "exists": true,
+          "sha": "e97615e93a8a975e852c6f32288bc9bcb61c9250"
+        },
+        {
+          "path": "truongchuyen/physics/physics-modern-experimental-v58.html",
+          "exists": true,
+          "sha": "e27d1035f9cf0fe5bf2fa469b0ea8fb61669ce58"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "PHY:PHY208-A",
+      "domain": "Physics",
+      "course": "PHY-L2",
+      "vi": "Đo lường và bất định",
+      "en": "Measurement and uncertainty",
+      "paths": [
+        {
+          "path": "truongchuyen/physics/topic-phy208-a.html",
+          "exists": true,
+          "sha": "16eacf145ae2fefac5ff223d67961e40408c6605"
+        },
+        {
+          "path": "truongchuyen/physics/physics-modern-experimental-v58.html",
+          "exists": true,
+          "sha": "e27d1035f9cf0fe5bf2fa469b0ea8fb61669ce58"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "PHY:PHY208-B",
+      "domain": "Physics",
+      "course": "PHY-L2",
+      "vi": "Thực nghiệm Olympic",
+      "en": "Olympiad experiments",
+      "paths": [
+        {
+          "path": "truongchuyen/physics/topic-phy208-b.html",
+          "exists": true,
+          "sha": "62d2906d98804d6b2f8b30fd2211bb73d36a5be2"
+        },
+        {
+          "path": "truongchuyen/physics/physics-modern-experimental-v58.html",
+          "exists": true,
+          "sha": "e27d1035f9cf0fe5bf2fa469b0ea8fb61669ce58"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "PHY:PHY209-A",
+      "domain": "Physics",
+      "course": "PHY-L2",
+      "vi": "Giải toán VPhO",
+      "en": "VPhO problem solving",
+      "paths": [
+        {
+          "path": "truongchuyen/physics/topic-phy209-a.html",
+          "exists": true,
+          "sha": "e609a25c079a71dd0cf741cbd86356833dca40db"
+        },
+        {
+          "path": "truongchuyen/physics/physics-olympiad-compendium-v59.html",
+          "exists": true,
+          "sha": "41f6a744935c4adcd4330db6158e32f36ce0d22a"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "PHY:PHY209-B",
+      "domain": "Physics",
+      "course": "PHY-L2",
+      "vi": "Olympic quốc tế",
+      "en": "International Olympiads",
+      "paths": [
+        {
+          "path": "truongchuyen/physics/topic-phy209-b.html",
+          "exists": true,
+          "sha": "791f149472a555bb7cc7383f52ec84196b116144"
+        },
+        {
+          "path": "truongchuyen/physics/physics-olympiad-compendium-v59.html",
+          "exists": true,
+          "sha": "41f6a744935c4adcd4330db6158e32f36ce0d22a"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "PHY:PHY210-A",
+      "domain": "Physics",
+      "course": "PHY-L2",
+      "vi": "Vật lý tính toán",
+      "en": "Computational physics",
+      "paths": [
+        {
+          "path": "truongchuyen/physics/topic-phy210-a.html",
+          "exists": true,
+          "sha": "be680f68d56690f65804ea0789c8330d46a45baa"
+        },
+        {
+          "path": "truongchuyen/physics/physics-modern-experimental-v58.html",
+          "exists": true,
+          "sha": "e27d1035f9cf0fe5bf2fa469b0ea8fb61669ce58"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    },
+    {
+      "id": "PHY:PHY210-B",
+      "domain": "Physics",
+      "course": "PHY-L2",
+      "vi": "Dự án nghiên cứu",
+      "en": "Research projects",
+      "paths": [
+        {
+          "path": "truongchuyen/physics/topic-phy210-b.html",
+          "exists": true,
+          "sha": "8c68108b266b61901f8b1ba36ce42e393efa72fc"
+        },
+        {
+          "path": "truongchuyen/physics/physics-modern-experimental-v58.html",
+          "exists": true,
+          "sha": "e27d1035f9cf0fe5bf2fa469b0ea8fb61669ce58"
+        }
+      ],
+      "review": "REFERENCE_MAPPING_ONLY"
+    }
+  ],
+  "missing": []
+}
