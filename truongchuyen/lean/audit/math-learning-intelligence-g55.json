@@ -1,0 +1,174 @@
+{
+  "schema_version": "proposal-0.1",
+  "status": "STAGING_REVIEW_ONLY_NOT_RELEASE_ALLOWLIST",
+  "audit_date": "2026-12-02",
+  "source_contract": "910070c0f088eafa1e822ee9728abebd4607bc38:truongchuyen/ops/platform-v1.2.md",
+  "canonical_units_source": "math-canonical-units-g53.json",
+  "problem_families_source": "math-problem-families-g54.json",
+  "graph_version": "G55-pilot-0.1",
+  "rule_version": "G55-rule-0.1",
+  "node_ids": [
+    "ALG-FUNC-01",
+    "ALG-INEQ-01",
+    "ALG-INEQ-ADV-01",
+    "ALG-SEQ-01",
+    "COMB-COUNT-01",
+    "COMB-EXTREM-01",
+    "COMB-GRAPH-01",
+    "COMB-RECUR-01",
+    "GEO-AREA-RATIO-01",
+    "GEO-COORD-01",
+    "GEO-SIM-01",
+    "GEO-TRANS-ROT-01",
+    "GEO-TRI-AREA-01",
+    "GEO-TRI-CEVA-01",
+    "GEO-TRI-MEN-01",
+    "NUM-DIO-01",
+    "NUM-MOD-01",
+    "NUM-PRIME-01",
+    "PROOF-IND-01"
+  ],
+  "prerequisite_edges": [
+    {
+      "source": "COMB-GRAPH-01",
+      "target": "COMB-EXTREM-01",
+      "type": "prerequisite",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "source": "ALG-INEQ-01",
+      "target": "COMB-EXTREM-01",
+      "type": "prerequisite",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "source": "ALG-SEQ-01",
+      "target": "COMB-RECUR-01",
+      "type": "prerequisite",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "source": "COMB-COUNT-01",
+      "target": "COMB-RECUR-01",
+      "type": "prerequisite",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "source": "PROOF-IND-01",
+      "target": "COMB-RECUR-01",
+      "type": "prerequisite",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "source": "GEO-SIM-01",
+      "target": "GEO-TRANS-ROT-01",
+      "type": "prerequisite",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "source": "GEO-COORD-01",
+      "target": "GEO-TRANS-ROT-01",
+      "type": "prerequisite",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "source": "NUM-PRIME-01",
+      "target": "NUM-DIO-01",
+      "type": "prerequisite",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "source": "NUM-MOD-01",
+      "target": "NUM-DIO-01",
+      "type": "prerequisite",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "source": "ALG-INEQ-01",
+      "target": "ALG-INEQ-ADV-01",
+      "type": "prerequisite",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "source": "ALG-FUNC-01",
+      "target": "ALG-INEQ-ADV-01",
+      "type": "prerequisite",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "source": "GEO-AREA-RATIO-01",
+      "target": "GEO-TRI-CEVA-01",
+      "type": "prerequisite",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "source": "GEO-TRI-AREA-01",
+      "target": "GEO-TRI-CEVA-01",
+      "type": "prerequisite",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "source": "NUM-PRIME-01",
+      "target": "NUM-MOD-01",
+      "type": "prerequisite",
+      "status": "PROPOSED_NOT_APPROVED",
+      "note": "bounded pilot sequencing"
+    }
+  ],
+  "competency_crosswalk_status": "DESCRIPTIVE_NOT_SCORE_CONVERSION",
+  "competency_crosswalk": {
+    "C1": [
+      "MC01"
+    ],
+    "C2": [
+      "MC06",
+      "MC02"
+    ],
+    "C3": [
+      "MC02",
+      "MC08"
+    ],
+    "C4": [
+      "MC03",
+      "MC07"
+    ],
+    "C5": [
+      "MC04"
+    ],
+    "C6": [
+      "MC05",
+      "MC08"
+    ]
+  },
+  "pilot": {
+    "nodes": [
+      {
+        "knowledge_id": "NUM-PRIME-01",
+        "competency_id": "C1",
+        "tasks": 3
+      },
+      {
+        "knowledge_id": "NUM-MOD-01",
+        "competency_id": "C1",
+        "tasks": 3
+      },
+      {
+        "knowledge_id": "NUM-DIO-01",
+        "competency_id": "C4",
+        "tasks": 3
+      }
+    ],
+    "total_tasks": 9,
+    "scale": "0–3 task-specific anchors; missing is not zero",
+    "eligibility": "first encounter per proposed evidence family; unassisted, no prior exposure, reviewed, scored, diagnostic or delayed unseen transfer",
+    "strong_rule": "at least three distinct eligible families, all scores >=2, one candidate transfer at 3; low score triggers review; all pilot ancestors must be strong before proposing next challenge",
+    "teacher_override": "required documented decision; not automated placement",
+    "validation": "13 synthetic scenarios, 4 invalid-input rejection checks, 8 arithmetic checks; no empirical validation",
+    "scope": "offline single-learner synthetic prototype, not API or auth implementation"
+  },
+  "notes": [
+    "No private item IDs, questions, solutions, attempts, or learner data committed.",
+    "Preserve V1.1 learner UUID and server-session authorization contract; no production import.",
+    "Candidate transfer tasks require exposure screening and separate delayed administration. Independence and difficulty remain unvalidated."
+  ]
+}
