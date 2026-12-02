@@ -1,0 +1,77 @@
+{
+  "schema_version": "proposal-0.1",
+  "date": "2026-12-03",
+  "previous": "math-integrated-academic-library-g57e.json",
+  "status": "PARTIAL_CONSOLIDATION_REVIEW_HOLD",
+  "inventory_snapshot": "010ab67908e6b5f72925181ea75e74ea84ad370f",
+  "inventory": {
+    "maths": {
+      "files": 402,
+      "pdf": 114,
+      "html": 247
+    },
+    "physics": {
+      "files": 512,
+      "pdf": 322,
+      "html": 169
+    },
+    "singapore_scholarship": {
+      "files": 61,
+      "pdf": 13,
+      "html": 48
+    },
+    "international_quocte": {
+      "files": 56,
+      "pdf": 0,
+      "html": 45
+    }
+  },
+  "private_build": {
+    "revised_titles": 7,
+    "new_pdfs": 14,
+    "new_pdf_pages": 105,
+    "retained_title": "XG-07@1.2.0",
+    "retained_pdfs": 2,
+    "retained_pages": 26,
+    "new_solution_readers": 14,
+    "original_ids_per_language": 55,
+    "revised_practice_tasks": 14,
+    "remaining_condensed_original_xg_practice": 33,
+    "internal_checks_passed": 66,
+    "package_files": 82,
+    "manifest_entries": 81,
+    "overfull_missing_character_warnings": 0
+  },
+  "public_changes": {
+    "maths": [
+      "XG-01",
+      "XG-02",
+      "XG-03",
+      "XG-04",
+      "XG-05",
+      "XG-06",
+      "XG-08"
+    ],
+    "other": [
+      "physics/physics-mechanics-foundations-v722.html",
+      "Singapore/Scholarship/library/S2-C05.html",
+      "quocte/quadratics.html"
+    ],
+    "main_commit": "e91a1f63b979077c3ddfaa3b5df6f9cbc311fb76",
+    "pages_run": 46949080769,
+    "pages_conclusion": "success",
+    "readback": "10 pages checked; 28 new bilingual XG solution disclosures"
+  },
+  "remaining": [
+    "33 original XG practice solutions and additional worked examples",
+    "legacy PDF/HTML semantic audit and migration beyond pilot",
+    "full-size layout review and browser testing",
+    "independent proof and translation review, classroom validation",
+    "18 historical candidate PDFs unrecovered",
+    "no production registry or diagnostic scoring changes"
+  ],
+  "notes": [
+    "New private PDFs not published. Non-XG updates are web-only, not mirrored PDF revisions. Singapore example text English with Vietnamese notes. Local readers are solution supplements, not full PDF equivalents.",
+    "No protected assessment content, learner data or private source committed."
+  ]
+}
