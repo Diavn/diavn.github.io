@@ -1,0 +1,81 @@
+{
+  "schema_version": "proposal-0.1",
+  "date": "2026-12-03",
+  "previous": "math-parallel-deep-foundations-g57d.json",
+  "status": "PARTIAL_INTEGRATION_REVIEW_HOLD",
+  "inventory_snapshot": "c9c7a5e4d6251bb18aba5b276f898d0431684a63",
+  "inventory": {
+    "maths": {
+      "files": 402,
+      "pdf": 114,
+      "html": 247
+    },
+    "physics": {
+      "files": 512,
+      "pdf": 322,
+      "html": 169
+    },
+    "singapore_scholarship": {
+      "files": 61,
+      "pdf": 13,
+      "html": 48
+    },
+    "international": "separately managed quocte/; not counted"
+  },
+  "private_build": {
+    "units": 24,
+    "full_xg_integrated": [
+      "XG-01",
+      "XG-02",
+      "XG-03",
+      "XG-04",
+      "XG-05",
+      "XG-06",
+      "XG-07",
+      "XG-08"
+    ],
+    "standalone_extensions": 16,
+    "pdf": 48,
+    "tex": 48,
+    "html_extension_readers": 48,
+    "pages": 182,
+    "xg_original_ids_per_language": 55,
+    "task_label_checks": 192,
+    "html_solution_disclosures": 96,
+    "figure_path_failures_fixed": 22,
+    "final_compile_failures": 0,
+    "overfull_missing_character_warnings": 0
+  },
+  "public_changes": [
+    {
+      "path": "truongchuyen/maths/series-v727/learn/xg-07.html",
+      "commit": "7feae3c172325e7f603306dc5c6d1410fad5844c",
+      "status": "MAIN_COMMITTED",
+      "note": "clarify independent dice; all eight existing practice solutions expanded bilingually; no new protected tasks"
+    },
+    {
+      "path": "truongchuyen/academic-excellence.html",
+      "commit": "dbe895b9a59c873827225ed9c901f3fa5868d67c",
+      "status": "MAIN_COMMITTED",
+      "note": "28 links verified in Git tree; navigation only"
+    },
+    {
+      "path": "truongchuyen/index.html",
+      "commit": "2dd3469147ca40131e2fdc511d5197354c15fd41",
+      "status": "MAIN_COMMITTED"
+    }
+  ],
+  "publication_gate": "new PDF/source/extension HTML private; main contains only existing lesson editorial correction and navigation",
+  "remaining": [
+    "comprehensive mathematical proof audit and stepwise migration of legacy problems",
+    "merge non-XG extensions into actual parent textbooks when sources recovered",
+    "complete full PDF and HTML structural/semantic audit incl. quocte",
+    "full-size visual review, browser test, independent expert and classroom review",
+    "18 historical PDF candidates missing; production registry and access controls unchanged"
+  ],
+  "notes": [
+    "No new production UUIDs; no overwrites of earlier PDFs, no private source or assessment data committed.",
+    "PDF integrated XG includes original body and expansion; HTML extension links to existing base, is not full parity.",
+    "Build validation structural only; no independent reviewer approval."
+  ]
+}
