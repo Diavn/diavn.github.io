@@ -1,0 +1,226 @@
+{
+  "schema_version": "1.0",
+  "status": "STAGING_MAPPING_ONLY_NOT_PUBLICATION_ALLOWLIST",
+  "as_of": "2026-12-02",
+  "contract": "RESOURCE-REGISTRY-CONTRACT.md",
+  "main_snapshot": "e2f49091268d1fdfe9e0e4af46cf7acf48806e41",
+  "notes": [
+    "Preserve existing course and knowledge IDs; XG IDs are existing lesson codes.",
+    "MAT-XG filename prefix and initial v1.0.0 are proposed naming conventions, not resource IDs.",
+    "No private registry identifiers, storage references, source files, access grants or learner evidence in this projection.",
+    "All mappings are proposed; online reading exists in main as abridged candidate, not released PDF parity.",
+    "G.4.4 appends XG-05; no existing mapping modified; local full-text HTML and PDF share source; main online edition is abridged.",
+    "G.4.5 appends XG-06; local full HTML and PDF share source; public reader abridged; proposed alignment only.",
+    "G.4.6 appends XG-07; dedicated probability/statistics nodes absent in inspected atlas and proposed for review, not assigned official IDs. Public reader abridged.",
+    "G.4.7 appends XG-08; all prior modules preserved; existing atlas IDs; public reader abridged."
+  ],
+  "modules": [
+    {
+      "lesson_id": "XG-01",
+      "course_ids": [
+        "MAT-L3",
+        "MAT-L4",
+        "MAT-OLY"
+      ],
+      "knowledge_ids": [
+        "COMB-GRAPH-01",
+        "COMB-EXTREM-01",
+        "ALG-INEQ-01"
+      ],
+      "title_vi": "Cấu trúc cực trị và tối ưu mạng",
+      "title_en": "Extremal Structure and Network Optimization",
+      "problem_count": 5,
+      "online_vi": "/truongchuyen/maths/series-v727/learn/xg-01.html#vi",
+      "online_en": "/truongchuyen/maths/series-v727/learn/xg-01.html#en",
+      "review_state": "PROPOSED_NOT_APPROVED",
+      "pdf_release": "NOT_DEPLOYED",
+      "use_role": "reading"
+    },
+    {
+      "lesson_id": "XG-02",
+      "course_ids": [
+        "MAT-L3",
+        "MAT-L4",
+        "MAT-OLY"
+      ],
+      "knowledge_ids": [
+        "COMB-RECUR-01",
+        "PROOF-IND-01",
+        "COMB-GRAPH-01"
+      ],
+      "title_vi": "Từ truy hồi đến quy hoạch động",
+      "title_en": "From Recurrences to Dynamic Programming",
+      "problem_count": 6,
+      "online_vi": "/truongchuyen/maths/series-v727/learn/xg-02.html#vi",
+      "online_en": "/truongchuyen/maths/series-v727/learn/xg-02.html#en",
+      "review_state": "PROPOSED_NOT_APPROVED",
+      "pdf_release": "NOT_DEPLOYED",
+      "use_role": "reading"
+    },
+    {
+      "lesson_id": "XG-03",
+      "course_ids": [
+        "MAT-L3",
+        "MAT-L4",
+        "MAT-OLY"
+      ],
+      "knowledge_ids": [
+        "NUM-PRIME-01",
+        "NUM-MOD-01",
+        "NUM-ADV-01"
+      ],
+      "title_vi": "Số học modular và mật mã học",
+      "title_en": "Modular Arithmetic and Cryptography",
+      "problem_count": 7,
+      "online_vi": "/truongchuyen/maths/series-v727/learn/xg-03.html#vi",
+      "online_en": "/truongchuyen/maths/series-v727/learn/xg-03.html#en",
+      "review_state": "PROPOSED_NOT_APPROVED",
+      "pdf_release": "NOT_DEPLOYED",
+      "use_role": "reading"
+    },
+    {
+      "lesson_id": "XG-04",
+      "course_ids": [
+        "MAT-L3",
+        "MAT-L4",
+        "MAT-OLY"
+      ],
+      "knowledge_ids": [
+        "ALG-INEQ-01",
+        "ALG-INEQ-ADV-01",
+        "ALG-FUNC-01",
+        "ALG-EQN-01",
+        "PROOF-COUNTER-01"
+      ],
+      "title_vi": "Bất đẳng thức, tối ưu và toán học của AI",
+      "title_en": "Inequalities, Optimization and the Mathematics of AI",
+      "problem_count": 7,
+      "online_vi": "/truongchuyen/maths/series-v727/learn/xg-04.html#vi",
+      "online_en": "/truongchuyen/maths/series-v727/learn/xg-04.html#en",
+      "review_state": "PROPOSED_NOT_APPROVED",
+      "pdf_release": "NOT_DEPLOYED",
+      "use_role": "reading"
+    },
+    {
+      "lesson_id": "XG-05",
+      "course_ids": [
+        "MAT-L3",
+        "MAT-L4",
+        "MAT-OLY"
+      ],
+      "knowledge_ids": [
+        "GEO-SIM-01",
+        "GEO-TRANS-ROT-01",
+        "GEO-COORD-01",
+        "GEO-PYTH-01",
+        "ALG-EQN-01"
+      ],
+      "title_vi": "Hình học, robotics và thị giác máy tính",
+      "title_en": "Geometry, Robotics and Computer Vision",
+      "problem_count": 7,
+      "online_vi": "/truongchuyen/maths/series-v727/learn/xg-05.html#vi",
+      "online_en": "/truongchuyen/maths/series-v727/learn/xg-05.html#en",
+      "review_state": "PROPOSED_NOT_APPROVED",
+      "pdf_release": "NOT_DEPLOYED",
+      "use_role": "reading"
+    },
+    {
+      "lesson_id": "XG-06",
+      "course_ids": [
+        "MAT-L3",
+        "MAT-L4",
+        "MAT-OLY"
+      ],
+      "knowledge_ids": [
+        "ALG-SEQ-01",
+        "COMB-RECUR-01",
+        "PROOF-IND-01",
+        "ALG-FUNC-01",
+        "PROOF-COUNTER-01"
+      ],
+      "title_vi": "Dãy số, hệ động lực và mô hình khoa học",
+      "title_en": "Sequences, Dynamical Systems and Scientific Modelling",
+      "problem_count": 7,
+      "online_vi": "/truongchuyen/maths/series-v727/learn/xg-06.html#vi",
+      "online_en": "/truongchuyen/maths/series-v727/learn/xg-06.html#en",
+      "review_state": "PROPOSED_NOT_APPROVED",
+      "pdf_release": "NOT_DEPLOYED",
+      "use_role": "reading"
+    },
+    {
+      "lesson_id": "XG-07",
+      "course_ids": [
+        "MAT-L3",
+        "MAT-L4",
+        "MAT-OLY"
+      ],
+      "knowledge_ids": [
+        "COMB-COUNT-01",
+        "COMB-BINOM-01",
+        "PROOF-COUNTER-01",
+        "ALG-INEQ-01"
+      ],
+      "title_vi": "Xác suất, suy luận Bayes và khoa học dữ liệu",
+      "title_en": "Probability, Bayesian Reasoning and Data Science",
+      "problem_count": 8,
+      "online_vi": "/truongchuyen/maths/series-v727/learn/xg-07.html#vi",
+      "online_en": "/truongchuyen/maths/series-v727/learn/xg-07.html#en",
+      "review_state": "PROPOSED_NOT_APPROVED",
+      "pdf_release": "NOT_DEPLOYED",
+      "use_role": "reading"
+    },
+    {
+      "lesson_id": "XG-08",
+      "course_ids": [
+        "MAT-L3",
+        "MAT-L4",
+        "MAT-OLY"
+      ],
+      "knowledge_ids": [
+        "COMB-GRAPH-01",
+        "COMB-RECUR-01",
+        "COMB-BINOM-01",
+        "ALG-INEQ-01",
+        "PROOF-COUNTER-01"
+      ],
+      "title_vi": "Toán học của hệ thống phức hợp và động lực mạng",
+      "title_en": "Mathematics of Complex Systems and Network Dynamics",
+      "problem_count": 8,
+      "online_vi": "/truongchuyen/maths/series-v727/learn/xg-08.html#vi",
+      "online_en": "/truongchuyen/maths/series-v727/learn/xg-08.html#en",
+      "review_state": "PROPOSED_NOT_APPROVED",
+      "pdf_release": "NOT_DEPLOYED",
+      "use_role": "reading"
+    }
+  ],
+  "proposed_knowledge_nodes": [
+    {
+      "label": "Conditional probability and Bayes",
+      "prerequisites": [
+        "COMB-COUNT-01",
+        "COMB-BINOM-01"
+      ]
+    },
+    {
+      "label": "Expectation, variance and concentration",
+      "prerequisites": [
+        "COMB-COUNT-01",
+        "ALG-INEQ-01"
+      ]
+    },
+    {
+      "label": "Statistical testing and multiplicity",
+      "prerequisites": [
+        "COMB-BINOM-01",
+        "PROOF-COUNTER-01"
+      ]
+    },
+    {
+      "label": "Decision loss and validation",
+      "prerequisites": [
+        "ALG-INEQ-01",
+        "PROOF-COUNTER-01"
+      ]
+    }
+  ]
+}
