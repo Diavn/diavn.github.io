@@ -1,0 +1,206 @@
+{
+  "schema_version": "proposal-0.1",
+  "date": "2026-12-02",
+  "previous": "math-parallel-academic-deepening-g57c.json",
+  "status": "REVIEW_HOLD_NOT_RELEASE_ALLOWLIST",
+  "snapshot": "b28b891e29a6b9da87d8bb893bbf90ab69b9fa86",
+  "scope": {
+    "units": 13,
+    "practice_tasks": 26,
+    "combined_reasoning_pages": 54,
+    "workbook_pages": 26,
+    "chapter_pdf_extracts": 26,
+    "step_labels_per_language": 42,
+    "aligned_blocks_per_language": 68,
+    "solution_math_rows_per_language": 172,
+    "figures": 7,
+    "internal_checks": 35,
+    "layout_warnings": 0,
+    "package_files": 112
+  },
+  "units": [
+    {
+      "unit_ref": "G57D-U01",
+      "source": "NUM-03",
+      "branch": "Mathematics",
+      "knowledge_ids": [
+        "NUM-PRIME-01",
+        "NUM-ADV-01"
+      ],
+      "relation": "proposed_topic_alignment",
+      "status": "INTERNAL_REVIEW_CANDIDATE",
+      "use_role": "practice",
+      "assessment_policy": "NOT_SECURE_DIAGNOSTIC"
+    },
+    {
+      "unit_ref": "G57D-U02",
+      "source": "ADV-ALG-04",
+      "branch": "Mathematics/statistics enrichment",
+      "knowledge_ids": [
+        "ALG-INEQ-01"
+      ],
+      "relation": "proposed_topic_alignment",
+      "status": "INTERNAL_REVIEW_CANDIDATE",
+      "use_role": "practice",
+      "assessment_policy": "NOT_SECURE_DIAGNOSTIC"
+    },
+    {
+      "unit_ref": "G57D-U03",
+      "source": "ADV-ALG-06",
+      "branch": "Mathematics",
+      "knowledge_ids": [
+        "ALG-FUNC-01",
+        "PROOF-COUNTER-01"
+      ],
+      "relation": "proposed_topic_alignment",
+      "status": "INTERNAL_REVIEW_CANDIDATE",
+      "use_role": "practice",
+      "assessment_policy": "NOT_SECURE_DIAGNOSTIC"
+    },
+    {
+      "unit_ref": "G57D-U04",
+      "source": "A01-C02-S3",
+      "branch": "Mathematics",
+      "knowledge_ids": [
+        "GEO-CIRC-POWER-01",
+        "GEO-CIRC-BAS-01"
+      ],
+      "relation": "proposed_topic_alignment",
+      "status": "INTERNAL_REVIEW_CANDIDATE",
+      "use_role": "practice",
+      "assessment_policy": "NOT_SECURE_DIAGNOSTIC"
+    },
+    {
+      "unit_ref": "G57D-U05",
+      "source": "V03",
+      "branch": "Physics mechanics",
+      "knowledge_ids": [
+        "ALG-INEQ-01"
+      ],
+      "relation": "proposed_topic_alignment",
+      "status": "INTERNAL_REVIEW_CANDIDATE",
+      "use_role": "practice",
+      "assessment_policy": "NOT_SECURE_DIAGNOSTIC"
+    },
+    {
+      "unit_ref": "G57D-U06",
+      "source": "PHY203-B",
+      "branch": "Physics thermal",
+      "knowledge_ids": [],
+      "relation": "proposed_topic_alignment",
+      "status": "INTERNAL_REVIEW_CANDIDATE",
+      "use_role": "practice",
+      "assessment_policy": "NOT_SECURE_DIAGNOSTIC"
+    },
+    {
+      "unit_ref": "G57D-U07",
+      "source": "PHY103-B",
+      "branch": "Physics electricity",
+      "knowledge_ids": [
+        "ALG-FUNC-01",
+        "ALG-INEQ-01"
+      ],
+      "relation": "proposed_topic_alignment",
+      "status": "INTERNAL_REVIEW_CANDIDATE",
+      "use_role": "practice",
+      "assessment_policy": "NOT_SECURE_DIAGNOSTIC"
+    },
+    {
+      "unit_ref": "G57D-U08",
+      "source": "ACO-X01",
+      "branch": "Physics waves/acoustics",
+      "knowledge_ids": [
+        "ALG-FUNC-01"
+      ],
+      "relation": "proposed_topic_alignment",
+      "status": "INTERNAL_REVIEW_CANDIDATE",
+      "use_role": "practice",
+      "assessment_policy": "NOT_SECURE_DIAGNOSTIC"
+    },
+    {
+      "unit_ref": "G57D-U09",
+      "source": "PHY103-C",
+      "branch": "Physics optics",
+      "knowledge_ids": [
+        "GEO-SIM-01",
+        "ALG-INEQ-01"
+      ],
+      "relation": "proposed_topic_alignment",
+      "status": "INTERNAL_REVIEW_CANDIDATE",
+      "use_role": "practice",
+      "assessment_policy": "NOT_SECURE_DIAGNOSTIC"
+    },
+    {
+      "unit_ref": "G57D-U10",
+      "source": "PHY206-B / QUA-01",
+      "branch": "Physics modern",
+      "knowledge_ids": [
+        "ALG-FUNC-01",
+        "PROOF-COUNTER-01"
+      ],
+      "relation": "proposed_topic_alignment",
+      "status": "INTERNAL_REVIEW_CANDIDATE",
+      "use_role": "practice",
+      "assessment_policy": "NOT_SECURE_DIAGNOSTIC"
+    },
+    {
+      "unit_ref": "G57D-U11",
+      "source": "S1-C05",
+      "branch": "Singapore Secondary 1",
+      "knowledge_ids": [
+        "NUM-OPS-01",
+        "ALG-SEQ-01"
+      ],
+      "relation": "proposed_topic_alignment",
+      "status": "INTERNAL_REVIEW_CANDIDATE",
+      "use_role": "practice",
+      "assessment_policy": "NOT_SECURE_DIAGNOSTIC"
+    },
+    {
+      "unit_ref": "G57D-U12",
+      "source": "S2-C05",
+      "branch": "Singapore Secondary 2 / international enrichment",
+      "knowledge_ids": [
+        "ALG-FUNC-01"
+      ],
+      "relation": "proposed_topic_alignment",
+      "status": "INTERNAL_REVIEW_CANDIDATE",
+      "use_role": "practice",
+      "assessment_policy": "NOT_SECURE_DIAGNOSTIC"
+    },
+    {
+      "unit_ref": "G57D-U13",
+      "source": "S3-C11",
+      "branch": "Singapore Secondary 3 / international enrichment",
+      "knowledge_ids": [
+        "COMB-COUNT-01",
+        "COMB-BINOM-01"
+      ],
+      "relation": "proposed_topic_alignment",
+      "status": "INTERNAL_REVIEW_CANDIDATE",
+      "use_role": "practice",
+      "assessment_policy": "NOT_SECURE_DIAGNOSTIC"
+    }
+  ],
+  "verified_atlas_ids": [
+    "NUM-PRIME-01",
+    "NUM-ADV-01",
+    "ALG-INEQ-01",
+    "ALG-FUNC-01",
+    "PROOF-COUNTER-01",
+    "GEO-CIRC-POWER-01",
+    "GEO-CIRC-BAS-01",
+    "GEO-SIM-01",
+    "NUM-OPS-01",
+    "ALG-SEQ-01",
+    "COMB-COUNT-01",
+    "COMB-BINOM-01"
+  ],
+  "teaching_studio": "50-minute reusable lesson plus 13 topic-specific cues and evidence descriptors, no learner records",
+  "notes": [
+    "All 26 tasks are authored practice extensions; no official contest or curriculum equivalence claims. International pathway uses supplementary algebra/statistics/physics links, no syllabus re-verification in this round.",
+    "No new official knowledge IDs, resources or user records; no changes to production rules, permissions or published materials.",
+    "All content, TeX, PDF, HTML and source manifest retained in local review package. Chapter PDFs are extracts; standalone TeX not independently compiled.",
+    "Review gates remain: mathematical/translation review, full browser and rights/access check, independent review, classroom pilot. The 18 historical PDF candidates remain unrecovered."
+  ]
+}
