@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "status": "STAGING_REVIEW_ONLY_NOT_RELEASE_ALLOWLIST",
+  "as_of": "2026-12-02",
+  "main_snapshot": "c4ee2dabb8bc7f01db1580adc7153fb98a77487d",
+  "scope": {
+    "maths_files": 402,
+    "pdfs": 114,
+    "html": 247,
+    "tex": 8,
+    "git_blob_duplicate_groups": 3,
+    "private_archive": "G47",
+    "registered_resources": 40,
+    "sha256_pass": 40,
+    "unique_resource_ids": 40,
+    "academic_mappings": 56,
+    "dangling_mappings": 0,
+    "xg_ids_present_both_pdf_languages": 55,
+    "baseline_ids_extracted": 117,
+    "english_prompt_screening_count": 172,
+    "lexical_candidate_count": 6,
+    "lexical_threshold": 0.32,
+    "min_shared_tokens": 5
+  },
+  "decisions": [
+    {
+      "id": "G51-01",
+      "kind": "BYTE_IDENTITY",
+      "refs": [
+        "VTalent_Maths_Assessment_A01-C03-S2_EN.pdf",
+        "VTalent_Maths_Assessment_A01-C05-S1_EN.pdf",
+        "VTalent_Maths_Assessment_A01-C03-S2_VIE.pdf",
+        "VTalent_Maths_Assessment_A01-C05-S1_VIE.pdf"
+      ],
+      "action": "HOLD_FOR_PURPOSE_RECONCILIATION",
+      "blob_en": "ec27f0af87b105a2c94564143d20ce50a8818695",
+      "blob_vi": "4a73d839bd3d1f97905204eacde01da3b9a2ac2b"
+    },
+    {
+      "id": "G51-02",
+      "kind": "BYTE_IDENTITY",
+      "refs": [
+        "vtalent-junior/index.html",
+        "vtalent-junior/index-VIE.html"
+      ],
+      "action": "PROPOSE_KEEP_COMPATIBILITY_ALIAS"
+    },
+    {
+      "id": "G51-03",
+      "kind": "SAME_TASK",
+      "refs": [
+        "ADV-COMB-06.1",
+        "G05.01"
+      ],
+      "action": "PROPOSE_SHARED_EVIDENCE_FAMILY",
+      "preferred": "G05.01"
+    },
+    {
+      "id": "G51-04",
+      "kind": "SAME_RESULT_ALTERNATIVE_PROOF",
+      "refs": [
+        "G05.05",
+        "XG-01.05"
+      ],
+      "action": "PROPOSE_MULTIPLE_PROOFS_AND_NEAR_EXTREMAL_REVISION_R1"
+    },
+    {
+      "id": "G51-05",
+      "kind": "SAME_TASK",
+      "refs": [
+        "C03-S1-E19",
+        "C03-S2-E09"
+      ],
+      "action": "PROPOSE_SHARED_EVIDENCE_FAMILY",
+      "preferred": "C03-S2-E09"
+    },
+    {
+      "id": "G51-06",
+      "kind": "SPECIALIZATION",
+      "refs": [
+        "ADV-COMB-01.4",
+        "XG-02.01"
+      ],
+      "action": "PROPOSE_PERIODIC_SCHEDULING_REVISION_R2"
+    },
+    {
+      "id": "G51-07",
+      "kind": "SAME_RECURRENCE_ALTERNATIVE_METHOD",
+      "refs": [
+        "ADV-COMB-02.3",
+        "SEQ-02B:5.1"
+      ],
+      "action": "PROPOSE_ONE_DUAL_METHOD_TASK"
+    },
+    {
+      "id": "G51-12",
+      "kind": "TRANSFER_FAMILY",
+      "refs": [
+        "XG-04.07",
+        "XG-06.07",
+        "XG-08.08"
+      ],
+      "action": "KEEP_DISTINCT_CONTEXTS_REVIEW_EVIDENCE_DEPENDENCE"
+    }
+  ],
+  "proposed_relations": [
+    "canonical_owner",
+    "prerequisite",
+    "specialization_of",
+    "alternative_method_of",
+    "transfer_of",
+    "same_evidence_family"
+  ],
+  "limitations": [
+    "No production imports, deletions, permission changes or identifier changes.",
+    "Lexical heuristic is not semantic validation; targeted expert review remains pending.",
+    "18 historical candidate PDFs missing; full content of 402 files and all 342 baseline IDs not yet reviewed.",
+    "Local audit package is private; no textbook files or private UUID registry published."
+  ]
+}
