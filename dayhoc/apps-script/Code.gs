@@ -25,7 +25,7 @@ function unique_(rows,label) {
 }
 function day_(v) {
   if(v instanceof Date && !isNaN(v.getTime())) return Utilities.formatDate(v,TZ,'yyyy-MM-dd');
-  const x=String(v||'');return /^\d{4}-\d{2}-\d{2}$/.test(x)?x:'';
+  const x=String(v||'');if(!/^\d{4}-\d{2}-\d{2}$/.test(x))return '';const d=new Date(x+'T00:00:00Z');return Number.isFinite(d.getTime())&&d.toISOString().slice(0,10)===x?x:'';
 }
 function safe_(v) {return typeof v==='string' && /^[=+\-@\t\r]/.test(v) ? "'"+v : v;}
 function db_(ss) {
@@ -45,8 +45,9 @@ function roster_(d,s) {
   return [...d.enrollments.entries()].filter(([id,x])=>String(x[2])===s.classId && x[6]==='ACTIVE' && day_(x[3]) && day_(x[3])<=s.date && (!day_(x[4]) || day_(x[4])>=s.date)).map(([id,x])=>{
     const st=d.students.get(String(x[1])); if(!st || st[5]!=='ACTIVE' || !st[1]) throw Error('Hồ sơ học sinh chưa hợp lệ.');
     const packages=[...d.packages.entries()].filter(([pid,p])=>String(p[1])===id && day_(p[2]) && day_(p[2])<=s.date && Number.isInteger(p[4]) && p[4]>0 && typeof p[10]==='number' && p[10]>=0 && !['KIỂM TRA','TRÙNG MÃ','CHƯA CHỐT','VƯỢT GÓI'].includes(p[12])).map(([pid])=>pid);
+    const remaining=Object.fromEntries(packages.map(pid=>[pid,d.packages.get(pid)[10]]));
     const origins=d.history.filter(h=>h.enrollmentId===id && h.check==='OK' && ['AE','AU'].includes(h.status) && h.date<s.date && !d.history.some(m=>m.enrollmentId===id && m.origin===h.sessionId && m.status==='MU')).map(h=>({id:h.sessionId,date:h.date,charge:h.charge}));
-    return {enrollmentId:id,name:String(st[1]),packages,origins,existing:d.history.some(h=>h.sessionId===s.id && h.enrollmentId===id)};
+    return {enrollmentId:id,name:String(st[1]),packages,remaining,origins,existing:d.history.some(h=>h.sessionId===s.id && h.enrollmentId===id)};
   });
 }
 function doGet() {actor_(false);return HtmlService.createHtmlOutputFromFile('Index').setTitle('DayHoc · Điểm danh nội bộ');}
@@ -66,6 +67,7 @@ function validateBatch_(session, roster, history, entries) {
     seen.add(e.enrollmentId);
     if (!r.packages.includes(e.packageId)) throw Error("Gói đăng ký không hợp lệ.");
     if (!["P","AE","AU","MU","PD"].includes(e.status) || ![0,1].includes(e.charge) || (e.status === "PD" && e.charge !== 0)) throw Error("Trạng thái hoặc khấu trừ không hợp lệ.");
+    if(e.charge===1&&(!r.remaining||!Number.isInteger(r.remaining[e.packageId])||r.remaining[e.packageId]<1))throw Error('Gói đã hết buổi hoặc chưa xác định số dư.');
     const origin = e.origin || "";
     if (e.status === "MU") {
       const prior = history.filter(h => h.sessionId === origin && h.enrollmentId === e.enrollmentId && h.check === "OK" && ["AE","AU"].includes(h.status));
@@ -97,6 +99,11 @@ function exportParentReport(studentId) {
     const es=[...d.enrollments.entries()].filter(([eid,e])=>String(e[1])===id);
     const eids=new Set(es.map(([eid])=>eid));
     const pkgs=[...d.packages.entries()].filter(([pid,p])=>eids.has(String(p[1])));
+    if(!es.length||!pkgs.length||es.some(([eid,e])=>e[6]!=='ACTIVE'))throw Error('Chưa có đăng ký/gói hoặc cần đối soát lịch sử trạng thái.');
+    const ai=auditInputs14_(d),today=Utilities.formatDate(new Date(),TZ,'yyyy-MM-dd');
+    const warnings=audit14_(ai.sessions,ai.enrollments.filter(e=>eids.has(e.id)),d.history,'1900-01-01',today);
+    if(warnings.some(w=>w.type!=='TWO_ABSENCES'))throw Error('Còn buổi thiếu điểm danh hoặc ngày đăng ký chưa hợp lệ.');
+    if(pkgs.some(([pid,p])=>!day_(p[2])||!Number.isInteger(p[4])||p[4]<1||typeof p[10]!=='number'))throw Error('Cần xác minh ngày bắt đầu và số buổi đăng ký.');
     if(d.history.some(h=>eids.has(h.enrollmentId) && (h.check!=='OK' || h.status==='PD')) || pkgs.some(([pid,p])=>['KIỂM TRA','TRÙNG MÃ','CHƯA CHỐT','VƯỢT GÓI'].includes(p[12]))) throw Error('Cần đối soát các bản ghi trước khi xuất.');
     const report=SpreadsheetApp.create('DayHoc Report — '+id);
     const file=DriveApp.getFileById(report.getId());file.setSharing(DriveApp.Access.PRIVATE,DriveApp.Permission.NONE);
