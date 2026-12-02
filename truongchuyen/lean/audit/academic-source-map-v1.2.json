@@ -1,0 +1,2228 @@
+{
+  "schema_version": "1.0",
+  "snapshot_tree": "0bff47088cb1d147287f8777c256aa18e6b94bea",
+  "status": "DRAFT_SOURCE_MAP",
+  "sources": [
+    {
+      "path": "truongchuyen/maths/knowledge-data.js",
+      "git_blob_sha": "52ccd8fc8eb5ff9d44b15831a6c7dea51545d074"
+    },
+    {
+      "path": "truongchuyen/maths/chapter-catalog.js",
+      "git_blob_sha": "f9ec56fd68427ec8da0b4cc539f70132c189dae1"
+    },
+    {
+      "path": "truongchuyen/Singapore/Scholarship/index.html",
+      "git_blob_sha": "4cbaa45144a510c35f1519c575135f2668c03897"
+    },
+    {
+      "path": "truongchuyen/maths/vtalent-junior/index.html",
+      "git_blob_sha": "636b2e4bab20912fb229dbac7306a50834a81b39"
+    },
+    {
+      "path": "truongchuyen/maths/vtalent-junior/index-EN.html",
+      "git_blob_sha": "ed1192b57b09a4b5f1c308b08ebef7db2a37fdba"
+    },
+    {
+      "path": "truongchuyen/physics/physics-curriculum.html",
+      "git_blob_sha": "8166d7132425a7b3b82cc37c0a5d77624f5d6e88"
+    },
+    {
+      "path": "truongchuyen/physics/physics-knowledge-map-v723w.html",
+      "git_blob_sha": "d8e5b3eb94acf62656e662facc80cdeabf209601"
+    }
+  ],
+  "note": "Source-derived IDs, labels, prerequisite edges and reader path candidates; course assignments by source grade level only. No new prerequisite claims, translation equivalence, anchor checks or rights approval. Not a public resource allowlist.",
+  "math": {
+    "edition": "2026-11-29 v0.1",
+    "nodes": [
+      {
+        "knowledge_id": "MATH:NUM-OPS-01",
+        "source_code": "NUM-OPS-01",
+        "title_vi": "Cảm nhận số và số học",
+        "title_en": "Number sense and arithmetic",
+        "level": 1,
+        "prerequisite_ids": [],
+        "aliases": [],
+        "lesson_ref": null,
+        "chapter_ref": null,
+        "course_candidate": "MAT-L1",
+        "source_status": "curriculum_map",
+        "reader_path": null,
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:ALG-PAT-01",
+        "source_code": "ALG-PAT-01",
+        "title_vi": "Quy luật và tư duy hàm",
+        "title_en": "Patterns and functional thinking",
+        "level": 1,
+        "prerequisite_ids": [
+          "MATH:NUM-OPS-01"
+        ],
+        "aliases": [],
+        "lesson_ref": null,
+        "chapter_ref": null,
+        "course_candidate": "MAT-L1",
+        "source_status": "curriculum_map",
+        "reader_path": null,
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:GEO-ANG-01",
+        "source_code": "GEO-ANG-01",
+        "title_vi": "Góc và đường thẳng song song",
+        "title_en": "Angles and parallel lines",
+        "level": 1,
+        "prerequisite_ids": [],
+        "aliases": [],
+        "lesson_ref": null,
+        "chapter_ref": null,
+        "course_candidate": "MAT-L1",
+        "source_status": "curriculum_map",
+        "reader_path": null,
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:GEO-AREA-01",
+        "source_code": "GEO-AREA-01",
+        "title_vi": "Chu vi và diện tích",
+        "title_en": "Perimeter and area",
+        "level": 1,
+        "prerequisite_ids": [
+          "MATH:NUM-OPS-01",
+          "MATH:GEO-ANG-01"
+        ],
+        "aliases": [],
+        "lesson_ref": null,
+        "chapter_ref": null,
+        "course_candidate": "MAT-L1",
+        "source_status": "curriculum_map",
+        "reader_path": null,
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:GEO-TRI-BASE-01",
+        "source_code": "GEO-TRI-BASE-01",
+        "title_vi": "Tam giác và dựng hình",
+        "title_en": "Triangles and constructions",
+        "level": 1,
+        "prerequisite_ids": [
+          "MATH:GEO-ANG-01",
+          "MATH:GEO-AREA-01"
+        ],
+        "aliases": [],
+        "lesson_ref": null,
+        "chapter_ref": null,
+        "course_candidate": "MAT-L1",
+        "source_status": "curriculum_map",
+        "reader_path": null,
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:PROOF-LOG-01",
+        "source_code": "PROOF-LOG-01",
+        "title_vi": "Thói quen chứng minh",
+        "title_en": "Logical proof habits",
+        "level": 1,
+        "prerequisite_ids": [
+          "MATH:ALG-PAT-01",
+          "MATH:GEO-TRI-BASE-01"
+        ],
+        "aliases": [],
+        "lesson_ref": null,
+        "chapter_ref": null,
+        "course_candidate": "MAT-L1",
+        "source_status": "curriculum_map",
+        "reader_path": null,
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:RAT-RATIO-01",
+        "source_code": "RAT-RATIO-01",
+        "title_vi": "Tỉ số và tỉ lệ",
+        "title_en": "Ratio and proportionality",
+        "level": 2,
+        "prerequisite_ids": [
+          "MATH:NUM-OPS-01"
+        ],
+        "aliases": [],
+        "lesson_ref": null,
+        "chapter_ref": null,
+        "course_candidate": "MAT-L2",
+        "source_status": "curriculum_map",
+        "reader_path": null,
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:GEO-SIM-01",
+        "source_code": "GEO-SIM-01",
+        "title_vi": "Đồng dạng và tỉ số",
+        "title_en": "Similarity and scale",
+        "level": 2,
+        "prerequisite_ids": [
+          "MATH:GEO-TRI-BASE-01",
+          "MATH:RAT-RATIO-01"
+        ],
+        "aliases": [
+          "GEO-SIM-CRIT-01",
+          "GEO-SIM-INTERCEPT-01",
+          "GEO-SIM-SCALE-01",
+          "GEO-SIM-AREA-01",
+          "GEO-SIM-ALT-01",
+          "GEO-SIM-HOM-01",
+          "GEO-SIM-STEM-01",
+          "GEO-TRF-HOM-01",
+          "GEO-TRF-SCALE-01",
+          "GEO-TRF-MID-01",
+          "GEO-TRF-ROT-01",
+          "GEO-TRF-INV-01",
+          "GEO-TRF-COMP-01",
+          "GEO-TRF-OLY-01",
+          "GEO-TRF-STEM-01"
+        ],
+        "lesson_ref": "A01-C03-S1",
+        "chapter_ref": "A01-C03",
+        "course_candidate": "MAT-L2",
+        "source_status": "online",
+        "reader_path": "truongchuyen/maths/foundations-reader.html?id=A01-C03#A01-C03-S1",
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:GEO-PYTH-01",
+        "source_code": "GEO-PYTH-01",
+        "title_vi": "Pythagoras và hệ thức lượng",
+        "title_en": "Pythagoras and metric geometry",
+        "level": 2,
+        "prerequisite_ids": [
+          "MATH:GEO-TRI-BASE-01"
+        ],
+        "aliases": [],
+        "lesson_ref": "A01-C01-S1",
+        "chapter_ref": "A01-C01",
+        "course_candidate": "MAT-L2",
+        "source_status": "online",
+        "reader_path": "truongchuyen/maths/foundations-reader.html?id=A01-C01#A01-C01-S1",
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:GEO-AREA-RATIO-01",
+        "source_code": "GEO-AREA-RATIO-01",
+        "title_vi": "Tỉ số diện tích và chiều cao",
+        "title_en": "Equal-altitude area ratios",
+        "level": 2,
+        "prerequisite_ids": [
+          "MATH:GEO-AREA-01",
+          "MATH:RAT-RATIO-01"
+        ],
+        "aliases": [],
+        "lesson_ref": "A01-C01-S3",
+        "chapter_ref": "A01-C01",
+        "course_candidate": "MAT-L2",
+        "source_status": "online",
+        "reader_path": "truongchuyen/maths/foundations-reader.html?id=A01-C01#A01-C01-S3",
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:GEO-CIRC-BAS-01",
+        "source_code": "GEO-CIRC-BAS-01",
+        "title_vi": "Cơ bản về đường tròn",
+        "title_en": "Circle fundamentals",
+        "level": 2,
+        "prerequisite_ids": [
+          "MATH:GEO-ANG-01",
+          "MATH:GEO-TRI-BASE-01"
+        ],
+        "aliases": [
+          "GEO-CIRC-CHORD-01",
+          "GEO-CIRC-CHORD-MON-01",
+          "GEO-CIRC-TANGENT-01",
+          "GEO-CIRC-CHORD-ANGLE-01",
+          "GEO-CIRC-SEGMENT-01",
+          "GEO-CIRC-SEGMENT-RAD-01",
+          "GEO-CIRC-STEM-01"
+        ],
+        "lesson_ref": "A01-C02-S1",
+        "chapter_ref": "A01-C02",
+        "course_candidate": "MAT-L2",
+        "source_status": "online",
+        "reader_path": "truongchuyen/maths/foundations-reader.html?id=A01-C02#A01-C02-S1",
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:GEO-TRI-MED-01",
+        "source_code": "GEO-TRI-MED-01",
+        "title_vi": "Trung tuyến và trọng tâm",
+        "title_en": "Medians and centroid",
+        "level": 3,
+        "prerequisite_ids": [
+          "MATH:GEO-PYTH-01",
+          "MATH:GEO-AREA-RATIO-01"
+        ],
+        "aliases": [],
+        "lesson_ref": "A01-C01-S2",
+        "chapter_ref": "A01-C01",
+        "course_candidate": "MAT-L3",
+        "source_status": "online",
+        "reader_path": "truongchuyen/maths/foundations-reader.html?id=A01-C01#A01-C01-S2",
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:GEO-TRI-BIS-01",
+        "source_code": "GEO-TRI-BIS-01",
+        "title_vi": "Định lý phân giác trong",
+        "title_en": "Internal angle bisector theorem",
+        "level": 3,
+        "prerequisite_ids": [
+          "MATH:RAT-RATIO-01",
+          "MATH:GEO-TRI-BASE-01"
+        ],
+        "aliases": [],
+        "lesson_ref": "A01-C01-S2",
+        "chapter_ref": "A01-C01",
+        "course_candidate": "MAT-L3",
+        "source_status": "online",
+        "reader_path": "truongchuyen/maths/foundations-reader.html?id=A01-C01#A01-C01-S2",
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:GEO-TRI-STEW-01",
+        "source_code": "GEO-TRI-STEW-01",
+        "title_vi": "Định lý Stewart",
+        "title_en": "Stewart's theorem",
+        "level": 3,
+        "prerequisite_ids": [
+          "MATH:GEO-PYTH-01",
+          "MATH:GEO-TRI-MED-01"
+        ],
+        "aliases": [],
+        "lesson_ref": "A01-C01-S2",
+        "chapter_ref": "A01-C01",
+        "course_candidate": "MAT-L3",
+        "source_status": "online",
+        "reader_path": "truongchuyen/maths/foundations-reader.html?id=A01-C01#A01-C01-S2",
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:GEO-TRI-CENT-01",
+        "source_code": "GEO-TRI-CENT-01",
+        "title_vi": "Trọng tâm và diện tích",
+        "title_en": "Centroid area partitions",
+        "level": 3,
+        "prerequisite_ids": [
+          "MATH:GEO-TRI-MED-01",
+          "MATH:GEO-AREA-RATIO-01"
+        ],
+        "aliases": [],
+        "lesson_ref": "A01-C01-S2",
+        "chapter_ref": "A01-C01",
+        "course_candidate": "MAT-L3",
+        "source_status": "online",
+        "reader_path": "truongchuyen/maths/foundations-reader.html?id=A01-C01#A01-C01-S2",
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:GEO-TRI-AREA-01",
+        "source_code": "GEO-TRI-AREA-01",
+        "title_vi": "Tỉ số diện tích và tọa độ barycentric",
+        "title_en": "Area-barycentric ratios",
+        "level": 3,
+        "prerequisite_ids": [
+          "MATH:GEO-AREA-RATIO-01",
+          "MATH:GEO-TRI-CENT-01"
+        ],
+        "aliases": [],
+        "lesson_ref": "A01-C01-S3",
+        "chapter_ref": "A01-C01",
+        "course_candidate": "MAT-L3",
+        "source_status": "online",
+        "reader_path": "truongchuyen/maths/foundations-reader.html?id=A01-C01#A01-C01-S3",
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:GEO-TRI-CEVA-01",
+        "source_code": "GEO-TRI-CEVA-01",
+        "title_vi": "Ceva và đồng quy",
+        "title_en": "Ceva and concurrence",
+        "level": 3,
+        "prerequisite_ids": [
+          "MATH:GEO-TRI-AREA-01",
+          "MATH:GEO-TRI-BIS-01"
+        ],
+        "aliases": [],
+        "lesson_ref": "A01-C01-S3",
+        "chapter_ref": "A01-C01",
+        "course_candidate": "MAT-L3",
+        "source_status": "online",
+        "reader_path": "truongchuyen/maths/foundations-reader.html?id=A01-C01#A01-C01-S3",
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:GEO-TRI-MEN-01",
+        "source_code": "GEO-TRI-MEN-01",
+        "title_vi": "Menelaus và đường cắt",
+        "title_en": "Menelaus and transversals",
+        "level": 3,
+        "prerequisite_ids": [
+          "MATH:GEO-TRI-AREA-01",
+          "MATH:GEO-SIM-01"
+        ],
+        "aliases": [],
+        "lesson_ref": "A01-C01-S3",
+        "chapter_ref": "A01-C01",
+        "course_candidate": "MAT-L3",
+        "source_status": "online",
+        "reader_path": "truongchuyen/maths/foundations-reader.html?id=A01-C01#A01-C01-S3",
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:GEO-TRI-EXTBIS-01",
+        "source_code": "GEO-TRI-EXTBIS-01",
+        "title_vi": "Phân giác ngoài",
+        "title_en": "External angle bisectors",
+        "level": 4,
+        "prerequisite_ids": [
+          "MATH:GEO-TRI-BIS-01",
+          "MATH:GEO-TRI-MEN-01"
+        ],
+        "aliases": [],
+        "lesson_ref": "A01-C01-S2",
+        "chapter_ref": "A01-C01",
+        "course_candidate": "MAT-L4",
+        "source_status": "online",
+        "reader_path": "truongchuyen/maths/foundations-reader.html?id=A01-C01#A01-C01-S2",
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:GEO-TRI-STRAT-01",
+        "source_code": "GEO-TRI-STRAT-01",
+        "title_vi": "Lựa chọn chiến lược chứng minh",
+        "title_en": "Proof strategy selection",
+        "level": 4,
+        "prerequisite_ids": [
+          "MATH:GEO-TRI-STEW-01",
+          "MATH:GEO-TRI-CEVA-01",
+          "MATH:GEO-TRI-MEN-01"
+        ],
+        "aliases": [],
+        "lesson_ref": "A01-C01-S3",
+        "chapter_ref": "A01-C01",
+        "course_candidate": "MAT-L4",
+        "source_status": "online",
+        "reader_path": "truongchuyen/maths/foundations-reader.html?id=A01-C01#A01-C01-S3",
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:GEO-CIRC-POWER-01",
+        "source_code": "GEO-CIRC-POWER-01",
+        "title_vi": "Phương tích có hướng",
+        "title_en": "Signed power of a point",
+        "level": 4,
+        "prerequisite_ids": [
+          "MATH:GEO-CIRC-BAS-01",
+          "MATH:GEO-PYTH-01"
+        ],
+        "aliases": [
+          "GEO-CIRC-POW-SIGN-01",
+          "GEO-CIRC-POW-CHORD-01",
+          "GEO-CIRC-POW-SEC-01",
+          "GEO-CIRC-POW-TAN-01",
+          "GEO-CIRC-POW-VIETE-01",
+          "GEO-CIRC-POW-RAD-01"
+        ],
+        "lesson_ref": "A01-C02-S2",
+        "chapter_ref": "A01-C02",
+        "course_candidate": "MAT-L4",
+        "source_status": "online",
+        "reader_path": "truongchuyen/maths/foundations-reader.html?id=A01-C02#A01-C02-S2",
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:GEO-CIRC-PTOLEMY-01",
+        "source_code": "GEO-CIRC-PTOLEMY-01",
+        "title_vi": "Ptolemy và tứ giác nội tiếp",
+        "title_en": "Ptolemy and cyclic quadrilaterals",
+        "level": 4,
+        "prerequisite_ids": [
+          "MATH:GEO-CIRC-BAS-01",
+          "MATH:GEO-SIM-01"
+        ],
+        "aliases": [],
+        "lesson_ref": "A01-C02-S1",
+        "chapter_ref": "A01-C02",
+        "course_candidate": "MAT-L4",
+        "source_status": "online",
+        "reader_path": "truongchuyen/maths/foundations-reader.html?id=A01-C02#A01-C02-S1",
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:GEO-TRANS-ROT-01",
+        "source_code": "GEO-TRANS-ROT-01",
+        "title_vi": "Phép quay và vị tự",
+        "title_en": "Rotations and homotheties",
+        "level": 4,
+        "prerequisite_ids": [
+          "MATH:GEO-SIM-01",
+          "MATH:GEO-PYTH-01"
+        ],
+        "aliases": [],
+        "lesson_ref": "A01-C03-S2",
+        "chapter_ref": "A01-C03",
+        "course_candidate": "MAT-L4",
+        "source_status": "online",
+        "reader_path": "truongchuyen/maths/foundations-reader.html?id=A01-C03#A01-C03-S2",
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:GEO-CIRC-SPIRAL-01",
+        "source_code": "GEO-CIRC-SPIRAL-01",
+        "title_vi": "Đồng dạng xoắn ốc và cấu hình điều hòa",
+        "title_en": "Spiral similarity and harmonic configurations",
+        "level": 4,
+        "prerequisite_ids": [
+          "MATH:GEO-CIRC-POWER-01",
+          "MATH:GEO-TRANS-ROT-01",
+          "MATH:GEO-CIRC-PTOLEMY-01"
+        ],
+        "aliases": [],
+        "lesson_ref": null,
+        "chapter_ref": null,
+        "course_candidate": "MAT-L4",
+        "source_status": "outline",
+        "reader_path": null,
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:GEO-CIRC-RAD-01",
+        "source_code": "GEO-CIRC-RAD-01",
+        "title_vi": "Trục đẳng phương và nhiều đường tròn",
+        "title_en": "Radical axis and multi-circle power",
+        "level": 4,
+        "prerequisite_ids": [
+          "MATH:GEO-CIRC-POWER-01"
+        ],
+        "aliases": [],
+        "lesson_ref": null,
+        "chapter_ref": null,
+        "course_candidate": "MAT-L4",
+        "source_status": "outline",
+        "reader_path": null,
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:GEO-VMO-2026-05",
+        "source_code": "GEO-VMO-2026-05",
+        "title_vi": "Lộ trình hình học VMO 2026",
+        "title_en": "VMO 2026 geometry pathway",
+        "level": 4,
+        "prerequisite_ids": [
+          "MATH:GEO-CIRC-SPIRAL-01",
+          "MATH:GEO-CIRC-RAD-01"
+        ],
+        "aliases": [],
+        "lesson_ref": null,
+        "chapter_ref": null,
+        "course_candidate": "MAT-L4",
+        "source_status": "source_index",
+        "reader_path": null,
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:GEO-TST-2026-GEO",
+        "source_code": "GEO-TST-2026-GEO",
+        "title_vi": "Lộ trình hình học TST 2026",
+        "title_en": "Vietnam TST 2026 geometry pathway",
+        "level": 4,
+        "prerequisite_ids": [
+          "MATH:GEO-TRI-STRAT-01",
+          "MATH:GEO-CIRC-SPIRAL-01"
+        ],
+        "aliases": [],
+        "lesson_ref": null,
+        "chapter_ref": null,
+        "course_candidate": "MAT-L4",
+        "source_status": "source_index",
+        "reader_path": null,
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:NUM-DIV-01",
+        "source_code": "NUM-DIV-01",
+        "title_vi": "Chia hết và ước số",
+        "title_en": "Divisibility and factors",
+        "level": 1,
+        "prerequisite_ids": [
+          "MATH:NUM-OPS-01"
+        ],
+        "aliases": [],
+        "lesson_ref": null,
+        "chapter_ref": null,
+        "course_candidate": "MAT-L1",
+        "source_status": "curriculum_map",
+        "reader_path": null,
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:COMB-COUNT-01",
+        "source_code": "COMB-COUNT-01",
+        "title_vi": "Quy tắc cộng và nhân",
+        "title_en": "Sum and product counting rules",
+        "level": 1,
+        "prerequisite_ids": [
+          "MATH:NUM-OPS-01"
+        ],
+        "aliases": [],
+        "lesson_ref": null,
+        "chapter_ref": null,
+        "course_candidate": "MAT-L1",
+        "source_status": "curriculum_map",
+        "reader_path": null,
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:COMB-PIGEON-01",
+        "source_code": "COMB-PIGEON-01",
+        "title_vi": "Nguyên lý Dirichlet",
+        "title_en": "Pigeonhole principle",
+        "level": 1,
+        "prerequisite_ids": [
+          "MATH:COMB-COUNT-01"
+        ],
+        "aliases": [],
+        "lesson_ref": null,
+        "chapter_ref": null,
+        "course_candidate": "MAT-L1",
+        "source_status": "curriculum_map",
+        "reader_path": null,
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:ALG-SEQ-01",
+        "source_code": "ALG-SEQ-01",
+        "title_vi": "Quy luật dãy số đơn giản",
+        "title_en": "Patterns and simple sequences",
+        "level": 1,
+        "prerequisite_ids": [
+          "MATH:ALG-PAT-01"
+        ],
+        "aliases": [],
+        "lesson_ref": null,
+        "chapter_ref": null,
+        "course_candidate": "MAT-L1",
+        "source_status": "curriculum_map",
+        "reader_path": null,
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:PROOF-COUNTER-01",
+        "source_code": "PROOF-COUNTER-01",
+        "title_vi": "Ví dụ và phản ví dụ",
+        "title_en": "Examples versus proofs",
+        "level": 1,
+        "prerequisite_ids": [
+          "MATH:PROOF-LOG-01"
+        ],
+        "aliases": [],
+        "lesson_ref": null,
+        "chapter_ref": null,
+        "course_candidate": "MAT-L1",
+        "source_status": "curriculum_map",
+        "reader_path": null,
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:GEO-SYMM-01",
+        "source_code": "GEO-SYMM-01",
+        "title_vi": "Đối xứng và phản xạ",
+        "title_en": "Symmetry and reflections",
+        "level": 1,
+        "prerequisite_ids": [
+          "MATH:GEO-TRI-BASE-01"
+        ],
+        "aliases": [],
+        "lesson_ref": null,
+        "chapter_ref": null,
+        "course_candidate": "MAT-L1",
+        "source_status": "curriculum_map",
+        "reader_path": null,
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:NUM-PRIME-01",
+        "source_code": "NUM-PRIME-01",
+        "title_vi": "Phân tích nguyên tố và ƯCLN",
+        "title_en": "Prime decomposition and gcd",
+        "level": 2,
+        "prerequisite_ids": [
+          "MATH:NUM-DIV-01"
+        ],
+        "aliases": [],
+        "lesson_ref": null,
+        "chapter_ref": null,
+        "course_candidate": "MAT-L2",
+        "source_status": "curriculum_map",
+        "reader_path": null,
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:NUM-MOD-01",
+        "source_code": "NUM-MOD-01",
+        "title_vi": "Số học đồng dư",
+        "title_en": "Modular arithmetic",
+        "level": 2,
+        "prerequisite_ids": [
+          "MATH:NUM-PRIME-01"
+        ],
+        "aliases": [],
+        "lesson_ref": null,
+        "chapter_ref": null,
+        "course_candidate": "MAT-L2",
+        "source_status": "curriculum_map",
+        "reader_path": null,
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:ALG-FACT-01",
+        "source_code": "ALG-FACT-01",
+        "title_vi": "Phân tích đa thức",
+        "title_en": "Algebraic factorisation",
+        "level": 2,
+        "prerequisite_ids": [
+          "MATH:ALG-PAT-01"
+        ],
+        "aliases": [],
+        "lesson_ref": null,
+        "chapter_ref": null,
+        "course_candidate": "MAT-L2",
+        "source_status": "curriculum_map",
+        "reader_path": null,
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:ALG-EQN-01",
+        "source_code": "ALG-EQN-01",
+        "title_vi": "Phương trình và hệ phương trình",
+        "title_en": "Linear equations and systems",
+        "level": 2,
+        "prerequisite_ids": [
+          "MATH:ALG-FACT-01"
+        ],
+        "aliases": [],
+        "lesson_ref": null,
+        "chapter_ref": null,
+        "course_candidate": "MAT-L2",
+        "source_status": "curriculum_map",
+        "reader_path": null,
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:GEO-CONGR-01",
+        "source_code": "GEO-CONGR-01",
+        "title_vi": "Các trường hợp bằng nhau và dựng hình",
+        "title_en": "Congruence criteria and constructions",
+        "level": 2,
+        "prerequisite_ids": [
+          "MATH:GEO-TRI-BASE-01"
+        ],
+        "aliases": [],
+        "lesson_ref": null,
+        "chapter_ref": null,
+        "course_candidate": "MAT-L2",
+        "source_status": "curriculum_map",
+        "reader_path": null,
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:GEO-MID-01",
+        "source_code": "GEO-MID-01",
+        "title_vi": "Định lý đường trung bình",
+        "title_en": "Midpoint theorem",
+        "level": 2,
+        "prerequisite_ids": [
+          "MATH:GEO-CONGR-01",
+          "MATH:RAT-RATIO-01"
+        ],
+        "aliases": [],
+        "lesson_ref": null,
+        "chapter_ref": null,
+        "course_candidate": "MAT-L2",
+        "source_status": "curriculum_map",
+        "reader_path": null,
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:COMB-GRAPH-01",
+        "source_code": "COMB-GRAPH-01",
+        "title_vi": "Đỉnh và cạnh của đồ thị",
+        "title_en": "Graph vertices and edges",
+        "level": 2,
+        "prerequisite_ids": [
+          "MATH:COMB-COUNT-01"
+        ],
+        "aliases": [],
+        "lesson_ref": null,
+        "chapter_ref": null,
+        "course_candidate": "MAT-L2",
+        "source_status": "curriculum_map",
+        "reader_path": null,
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:PROOF-IND-01",
+        "source_code": "PROOF-IND-01",
+        "title_vi": "Quy nạp toán học",
+        "title_en": "Mathematical induction",
+        "level": 2,
+        "prerequisite_ids": [
+          "MATH:PROOF-COUNTER-01",
+          "MATH:ALG-SEQ-01"
+        ],
+        "aliases": [],
+        "lesson_ref": null,
+        "chapter_ref": null,
+        "course_candidate": "MAT-L2",
+        "source_status": "curriculum_map",
+        "reader_path": null,
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:COMB-BINOM-01",
+        "source_code": "COMB-BINOM-01",
+        "title_vi": "Chỉnh hợp và tổ hợp",
+        "title_en": "Permutations and combinations",
+        "level": 2,
+        "prerequisite_ids": [
+          "MATH:COMB-COUNT-01"
+        ],
+        "aliases": [],
+        "lesson_ref": null,
+        "chapter_ref": null,
+        "course_candidate": "MAT-L2",
+        "source_status": "curriculum_map",
+        "reader_path": null,
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:ALG-POLY-01",
+        "source_code": "ALG-POLY-01",
+        "title_vi": "Đa thức và hằng đẳng thức",
+        "title_en": "Polynomials and identities",
+        "level": 3,
+        "prerequisite_ids": [
+          "MATH:ALG-FACT-01"
+        ],
+        "aliases": [],
+        "lesson_ref": null,
+        "chapter_ref": null,
+        "course_candidate": "MAT-L3",
+        "source_status": "curriculum_map",
+        "reader_path": null,
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:ALG-INEQ-01",
+        "source_code": "ALG-INEQ-01",
+        "title_vi": "BĐT AM–GM, Cauchy và dấu bằng",
+        "title_en": "AM–GM, Cauchy and equality",
+        "level": 3,
+        "prerequisite_ids": [
+          "MATH:ALG-FACT-01"
+        ],
+        "aliases": [],
+        "lesson_ref": null,
+        "chapter_ref": null,
+        "course_candidate": "MAT-L3",
+        "source_status": "curriculum_map",
+        "reader_path": null,
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:NUM-DIO-01",
+        "source_code": "NUM-DIO-01",
+        "title_vi": "Phương trình nghiệm nguyên",
+        "title_en": "Diophantine equations",
+        "level": 3,
+        "prerequisite_ids": [
+          "MATH:NUM-MOD-01",
+          "MATH:ALG-EQN-01"
+        ],
+        "aliases": [],
+        "lesson_ref": null,
+        "chapter_ref": null,
+        "course_candidate": "MAT-L3",
+        "source_status": "curriculum_map",
+        "reader_path": null,
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:COMB-INV-01",
+        "source_code": "COMB-INV-01",
+        "title_vi": "Bất biến và tô màu",
+        "title_en": "Invariants and colouring",
+        "level": 3,
+        "prerequisite_ids": [
+          "MATH:NUM-MOD-01",
+          "MATH:COMB-GRAPH-01"
+        ],
+        "aliases": [],
+        "lesson_ref": null,
+        "chapter_ref": null,
+        "course_candidate": "MAT-L3",
+        "source_status": "curriculum_map",
+        "reader_path": null,
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:ALG-FUNC-01",
+        "source_code": "ALG-FUNC-01",
+        "title_vi": "Hàm số và tính đơn điệu",
+        "title_en": "Functions and monotonicity",
+        "level": 3,
+        "prerequisite_ids": [
+          "MATH:ALG-EQN-01"
+        ],
+        "aliases": [],
+        "lesson_ref": null,
+        "chapter_ref": null,
+        "course_candidate": "MAT-L3",
+        "source_status": "curriculum_map",
+        "reader_path": null,
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:GEO-COORD-01",
+        "source_code": "GEO-COORD-01",
+        "title_vi": "Chứng minh hình học tọa độ",
+        "title_en": "Coordinate triangle proofs",
+        "level": 3,
+        "prerequisite_ids": [
+          "MATH:GEO-PYTH-01",
+          "MATH:ALG-EQN-01"
+        ],
+        "aliases": [],
+        "lesson_ref": null,
+        "chapter_ref": null,
+        "course_candidate": "MAT-L3",
+        "source_status": "curriculum_map",
+        "reader_path": null,
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:COMB-RECUR-01",
+        "source_code": "COMB-RECUR-01",
+        "title_vi": "Truy hồi và dãy phát sinh",
+        "title_en": "Recurrences and generating sequences",
+        "level": 3,
+        "prerequisite_ids": [
+          "MATH:PROOF-IND-01",
+          "MATH:COMB-BINOM-01"
+        ],
+        "aliases": [],
+        "lesson_ref": null,
+        "chapter_ref": null,
+        "course_candidate": "MAT-L3",
+        "source_status": "curriculum_map",
+        "reader_path": null,
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:ALG-INEQ-ADV-01",
+        "source_code": "ALG-INEQ-ADV-01",
+        "title_vi": "Thiết kế chứng minh bất đẳng thức",
+        "title_en": "Competition inequality design",
+        "level": 4,
+        "prerequisite_ids": [
+          "MATH:ALG-INEQ-01",
+          "MATH:ALG-FUNC-01"
+        ],
+        "aliases": [],
+        "lesson_ref": null,
+        "chapter_ref": null,
+        "course_candidate": "MAT-L4",
+        "source_status": "curriculum_map",
+        "reader_path": null,
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:COMB-EXTREM-01",
+        "source_code": "COMB-EXTREM-01",
+        "title_vi": "Cực trị và đếm hai cách",
+        "title_en": "Extremal and double counting",
+        "level": 4,
+        "prerequisite_ids": [
+          "MATH:COMB-INV-01",
+          "MATH:COMB-BINOM-01"
+        ],
+        "aliases": [],
+        "lesson_ref": null,
+        "chapter_ref": null,
+        "course_candidate": "MAT-L4",
+        "source_status": "curriculum_map",
+        "reader_path": null,
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:COMB-GENFUN-01",
+        "source_code": "COMB-GENFUN-01",
+        "title_vi": "Hàm sinh",
+        "title_en": "Generating functions",
+        "level": 4,
+        "prerequisite_ids": [
+          "MATH:COMB-RECUR-01"
+        ],
+        "aliases": [],
+        "lesson_ref": null,
+        "chapter_ref": null,
+        "course_candidate": "MAT-L4",
+        "source_status": "curriculum_map",
+        "reader_path": null,
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:NUM-ADV-01",
+        "source_code": "NUM-ADV-01",
+        "title_vi": "Đồng dư nâng cao và số mũ p-adic",
+        "title_en": "Advanced modular and valuations",
+        "level": 4,
+        "prerequisite_ids": [
+          "MATH:NUM-MOD-01",
+          "MATH:NUM-DIO-01"
+        ],
+        "aliases": [],
+        "lesson_ref": null,
+        "chapter_ref": null,
+        "course_candidate": "MAT-L4",
+        "source_status": "curriculum_map",
+        "reader_path": null,
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:GEO-TRI-OLY-01",
+        "source_code": "GEO-TRI-OLY-01",
+        "title_vi": "Phép biến đổi tam giác trong Olympic",
+        "title_en": "Triangle transformations for olympiads",
+        "level": 4,
+        "prerequisite_ids": [
+          "MATH:GEO-TRI-STEW-01",
+          "MATH:GEO-TRI-CEVA-01"
+        ],
+        "aliases": [],
+        "lesson_ref": null,
+        "chapter_ref": null,
+        "course_candidate": "MAT-L4",
+        "source_status": "curriculum_map",
+        "reader_path": null,
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:GEO-CIRC-EULER-01",
+        "source_code": "GEO-CIRC-EULER-01",
+        "title_vi": "Đường thẳng Euler và đường tròn 9 điểm",
+        "title_en": "Euler line and nine-point circle",
+        "level": 4,
+        "prerequisite_ids": [
+          "MATH:GEO-TRI-CENT-01",
+          "MATH:GEO-CIRC-BAS-01"
+        ],
+        "aliases": [],
+        "lesson_ref": null,
+        "chapter_ref": null,
+        "course_candidate": "MAT-L4",
+        "source_status": "curriculum_map",
+        "reader_path": null,
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:PROOF-DESIGN-01",
+        "source_code": "PROOF-DESIGN-01",
+        "title_vi": "Thiết kế chứng minh và phản ví dụ",
+        "title_en": "Proof engineering and counterexamples",
+        "level": 4,
+        "prerequisite_ids": [
+          "MATH:PROOF-IND-01",
+          "MATH:GEO-TRI-STRAT-01"
+        ],
+        "aliases": [],
+        "lesson_ref": null,
+        "chapter_ref": null,
+        "course_candidate": "MAT-L4",
+        "source_status": "curriculum_map",
+        "reader_path": null,
+        "review_status": "PENDING"
+      },
+      {
+        "knowledge_id": "MATH:OLY-TST-TRANSFER-01",
+        "source_code": "OLY-TST-TRANSFER-01",
+        "title_vi": "Chuyển giao TST/IMO",
+        "title_en": "International selection transfer",
+        "level": 4,
+        "prerequisite_ids": [
+          "MATH:GEO-CIRC-SPIRAL-01",
+          "MATH:PROOF-DESIGN-01"
+        ],
+        "aliases": [],
+        "lesson_ref": null,
+        "chapter_ref": null,
+        "course_candidate": "MAT-L4",
+        "source_status": "curriculum_map",
+        "reader_path": null,
+        "review_status": "PENDING"
+      }
+    ]
+  },
+  "singapore": [
+    {
+      "lesson_id": "SG:S1-C01",
+      "source_code": "S1-C01",
+      "course_id": "SG-SEC1",
+      "title_vi": "Cấu trúc số",
+      "title_en": "Number structure",
+      "reader_path": "truongchuyen/Singapore/Scholarship/library/S1-C01.html",
+      "language_status": "BILINGUAL_INDEX_LABELS_ONLY",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "SG:S1-C02",
+      "source_code": "S1-C02",
+      "course_id": "SG-SEC1",
+      "title_vi": "Số thực, phân số và ước lượng",
+      "title_en": "Real numbers, fractions and estimation",
+      "reader_path": "truongchuyen/Singapore/Scholarship/library/S1-C02.html",
+      "language_status": "BILINGUAL_INDEX_LABELS_ONLY",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "SG:S1-C03",
+      "source_code": "S1-C03",
+      "course_id": "SG-SEC1",
+      "title_vi": "Tỉ số, tỉ lệ và mô hình nhiều bước",
+      "title_en": "Ratio, proportion and multi-stage models",
+      "reader_path": "truongchuyen/Singapore/Scholarship/library/S1-C03.html",
+      "language_status": "BILINGUAL_INDEX_LABELS_ONLY",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "SG:S1-C04",
+      "source_code": "S1-C04",
+      "course_id": "SG-SEC1",
+      "title_vi": "Phần trăm và đại lượng tham chiếu",
+      "title_en": "Percentage and changing reference quantities",
+      "reader_path": "truongchuyen/Singapore/Scholarship/library/S1-C04.html",
+      "language_status": "BILINGUAL_INDEX_LABELS_ONLY",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "SG:S1-C05",
+      "source_code": "S1-C05",
+      "course_id": "SG-SEC1",
+      "title_vi": "Tốc độ và mô hình nhiều giai đoạn",
+      "title_en": "Rates, speed and multi-stage models",
+      "reader_path": "truongchuyen/Singapore/Scholarship/library/S1-C05.html",
+      "language_status": "BILINGUAL_INDEX_LABELS_ONLY",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "SG:S1-C06",
+      "source_code": "S1-C06",
+      "course_id": "SG-SEC1",
+      "title_vi": "Tư duy và cấu trúc đại số",
+      "title_en": "Algebraic thinking and structures",
+      "reader_path": "truongchuyen/Singapore/Scholarship/library/S1-C06.html",
+      "language_status": "BILINGUAL_INDEX_LABELS_ONLY",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "SG:S1-C07",
+      "source_code": "S1-C07",
+      "course_id": "SG-SEC1",
+      "title_vi": "Phương trình, dãy số và mô hình hóa",
+      "title_en": "Equations, sequences and mathematical modelling",
+      "reader_path": "truongchuyen/Singapore/Scholarship/library/S1-C07.html",
+      "language_status": "BILINGUAL_INDEX_LABELS_ONLY",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "SG:S1-C08",
+      "source_code": "S1-C08",
+      "course_id": "SG-SEC1",
+      "title_vi": "Tọa độ, đồ thị và hình học",
+      "title_en": "Coordinates, graphs and geometric reasoning",
+      "reader_path": "truongchuyen/Singapore/Scholarship/library/S1-C08.html",
+      "language_status": "BILINGUAL_INDEX_LABELS_ONLY",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "SG:S1-C09",
+      "source_code": "S1-C09",
+      "course_id": "SG-SEC1",
+      "title_vi": "Góc, đa giác và chứng minh",
+      "title_en": "Angles, polygons and visual proof",
+      "reader_path": "truongchuyen/Singapore/Scholarship/library/S1-C09.html",
+      "language_status": "BILINGUAL_INDEX_LABELS_ONLY",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "SG:S1-C10",
+      "source_code": "S1-C10",
+      "course_id": "SG-SEC1",
+      "title_vi": "Đo lường và tư duy không gian",
+      "title_en": "Advanced mensuration and spatial reasoning",
+      "reader_path": "truongchuyen/Singapore/Scholarship/library/S1-C10.html",
+      "language_status": "BILINGUAL_INDEX_LABELS_ONLY",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "SG:S1-C11",
+      "source_code": "S1-C11",
+      "course_id": "SG-SEC1",
+      "title_vi": "Thống kê và hiểu dữ liệu",
+      "title_en": "Statistics and data literacy",
+      "reader_path": "truongchuyen/Singapore/Scholarship/library/S1-C11.html",
+      "language_status": "BILINGUAL_INDEX_LABELS_ONLY",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "SG:S1-C12",
+      "source_code": "S1-C12",
+      "course_id": "SG-SEC1",
+      "title_vi": "Kỹ thuật đếm và tư duy Olympic",
+      "title_en": "Counting techniques and Olympiad reasoning",
+      "reader_path": "truongchuyen/Singapore/Scholarship/library/S1-C12.html",
+      "language_status": "BILINGUAL_INDEX_LABELS_ONLY",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "SG:S2-C01",
+      "source_code": "S2-C01",
+      "course_id": "SG-SEC2",
+      "title_vi": "Cấu trúc đại số và hằng đẳng thức",
+      "title_en": "Algebraic structures, expansion and identities",
+      "reader_path": "truongchuyen/Singapore/Scholarship/library/S2-C01.html",
+      "language_status": "BILINGUAL_INDEX_LABELS_ONLY",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "SG:S2-C02",
+      "source_code": "S2-C02",
+      "course_id": "SG-SEC2",
+      "title_vi": "Phân tích nhân tử, phân thức và công thức",
+      "title_en": "Factorisation, algebraic fractions and formulae",
+      "reader_path": "truongchuyen/Singapore/Scholarship/library/S2-C02.html",
+      "language_status": "BILINGUAL_INDEX_LABELS_ONLY",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "SG:S2-C03",
+      "source_code": "S2-C03",
+      "course_id": "SG-SEC2",
+      "title_vi": "Hệ phương trình và mô hình hóa",
+      "title_en": "Simultaneous equations and mathematical modelling",
+      "reader_path": "truongchuyen/Singapore/Scholarship/library/S2-C03.html",
+      "language_status": "BILINGUAL_INDEX_LABELS_ONLY",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "SG:S2-C04",
+      "source_code": "S2-C04",
+      "course_id": "SG-SEC2",
+      "title_vi": "Bất phương trình, miền nghiệm và tối ưu nguyên",
+      "title_en": "Inequalities, feasible regions and integer optimisation",
+      "reader_path": "truongchuyen/Singapore/Scholarship/library/S2-C04.html",
+      "language_status": "BILINGUAL_INDEX_LABELS_ONLY",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "SG:S2-C05",
+      "source_code": "S2-C05",
+      "course_id": "SG-SEC2",
+      "title_vi": "Phương trình và đồ thị bậc hai",
+      "title_en": "Quadratic equations, functions and graphs",
+      "reader_path": "truongchuyen/Singapore/Scholarship/library/S2-C05.html",
+      "language_status": "BILINGUAL_INDEX_LABELS_ONLY",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "SG:S2-C06",
+      "source_code": "S2-C06",
+      "course_id": "SG-SEC2",
+      "title_vi": "Tỉ lệ thuận, nghịch và kết hợp",
+      "title_en": "Direct, inverse and combined proportion",
+      "reader_path": "truongchuyen/Singapore/Scholarship/library/S2-C06.html",
+      "language_status": "BILINGUAL_INDEX_LABELS_ONLY",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "SG:S2-C07",
+      "source_code": "S2-C07",
+      "course_id": "SG-SEC2",
+      "title_vi": "Bằng nhau, đồng dạng và chứng minh hình học",
+      "title_en": "Congruence, similarity and geometric proof",
+      "reader_path": "truongchuyen/Singapore/Scholarship/library/S2-C07.html",
+      "language_status": "BILINGUAL_INDEX_LABELS_ONLY",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "SG:S2-C08",
+      "source_code": "S2-C08",
+      "course_id": "SG-SEC2",
+      "title_vi": "Pythagoras và hình học nâng cao",
+      "title_en": "Pythagoras and advanced geometry",
+      "reader_path": "truongchuyen/Singapore/Scholarship/library/S2-C08.html",
+      "language_status": "BILINGUAL_INDEX_LABELS_ONLY",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "SG:S2-C09",
+      "source_code": "S2-C09",
+      "course_id": "SG-SEC2",
+      "title_vi": "Lượng giác và mô hình hóa",
+      "title_en": "Trigonometry and mathematical modelling",
+      "reader_path": "truongchuyen/Singapore/Scholarship/library/S2-C09.html",
+      "language_status": "BILINGUAL_INDEX_LABELS_ONLY",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "SG:S2-C10",
+      "source_code": "S2-C10",
+      "course_id": "SG-SEC2",
+      "title_vi": "Đo lường nâng cao và hình không gian",
+      "title_en": "Advanced mensuration and solid geometry",
+      "reader_path": "truongchuyen/Singapore/Scholarship/library/S2-C10.html",
+      "language_status": "BILINGUAL_INDEX_LABELS_ONLY",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "SG:S2-C11",
+      "source_code": "S2-C11",
+      "course_id": "SG-SEC2",
+      "title_vi": "Thống kê và xác suất",
+      "title_en": "Statistics and probability",
+      "reader_path": "truongchuyen/Singapore/Scholarship/library/S2-C11.html",
+      "language_status": "BILINGUAL_INDEX_LABELS_ONLY",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "SG:S2-C12",
+      "source_code": "S2-C12",
+      "course_id": "SG-SEC2",
+      "title_vi": "Đếm, số học và chuyển giao học bổng",
+      "title_en": "Counting, number theory and scholarship transfer",
+      "reader_path": "truongchuyen/Singapore/Scholarship/library/S2-C12.html",
+      "language_status": "BILINGUAL_INDEX_LABELS_ONLY",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "SG:S3-C01",
+      "source_code": "S3-C01",
+      "course_id": "SG-SEC3",
+      "title_vi": "Lũy thừa, dạng chuẩn và căn thức",
+      "title_en": "Indices, standard form and surds",
+      "reader_path": "truongchuyen/Singapore/Scholarship/library/S3-C01.html",
+      "language_status": "BILINGUAL_INDEX_LABELS_ONLY",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "SG:S3-C02",
+      "source_code": "S3-C02",
+      "course_id": "SG-SEC3",
+      "title_vi": "Cấu trúc và phương trình đại số nâng cao",
+      "title_en": "Advanced algebraic structures and equations",
+      "reader_path": "truongchuyen/Singapore/Scholarship/library/S3-C02.html",
+      "language_status": "BILINGUAL_INDEX_LABELS_ONLY",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "SG:S3-C03",
+      "source_code": "S3-C03",
+      "course_id": "SG-SEC3",
+      "title_vi": "Hàm số, đồ thị bậc hai và tham số",
+      "title_en": "Functions, quadratic graphs and parameters",
+      "reader_path": "truongchuyen/Singapore/Scholarship/library/S3-C03.html",
+      "language_status": "BILINGUAL_INDEX_LABELS_ONLY",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "SG:S3-C04",
+      "source_code": "S3-C04",
+      "course_id": "SG-SEC3",
+      "title_vi": "Bất đẳng thức, chứng minh và tối ưu",
+      "title_en": "Inequalities, proof and optimisation",
+      "reader_path": "truongchuyen/Singapore/Scholarship/library/S3-C04.html",
+      "language_status": "BILINGUAL_INDEX_LABELS_ONLY",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "SG:S3-C05",
+      "source_code": "S3-C05",
+      "course_id": "SG-SEC3",
+      "title_vi": "Hình học tọa độ",
+      "title_en": "Coordinate geometry",
+      "reader_path": "truongchuyen/Singapore/Scholarship/library/S3-C05.html",
+      "language_status": "BILINGUAL_INDEX_LABELS_ONLY",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "SG:S3-C06",
+      "source_code": "S3-C06",
+      "course_id": "SG-SEC3",
+      "title_vi": "Đồng dạng nâng cao và chứng minh hình học",
+      "title_en": "Advanced similarity and geometric proof",
+      "reader_path": "truongchuyen/Singapore/Scholarship/library/S3-C06.html",
+      "language_status": "BILINGUAL_INDEX_LABELS_ONLY",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "SG:S3-C07",
+      "source_code": "S3-C07",
+      "course_id": "SG-SEC3",
+      "title_vi": "Lượng giác nâng cao và mô hình hóa",
+      "title_en": "Advanced trigonometry and mathematical modelling",
+      "reader_path": "truongchuyen/Singapore/Scholarship/library/S3-C07.html",
+      "language_status": "BILINGUAL_INDEX_LABELS_ONLY",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "SG:S3-C08",
+      "source_code": "S3-C08",
+      "course_id": "SG-SEC3",
+      "title_vi": "Hình học đường tròn và đường phụ",
+      "title_en": "Circle geometry and auxiliary constructions",
+      "reader_path": "truongchuyen/Singapore/Scholarship/library/S3-C08.html",
+      "language_status": "BILINGUAL_INDEX_LABELS_ONLY",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "SG:S3-C09",
+      "source_code": "S3-C09",
+      "course_id": "SG-SEC3",
+      "title_vi": "Đo lường và hình không gian nâng cao",
+      "title_en": "Advanced mensuration and spatial geometry",
+      "reader_path": "truongchuyen/Singapore/Scholarship/library/S3-C09.html",
+      "language_status": "BILINGUAL_INDEX_LABELS_ONLY",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "SG:S3-C10",
+      "source_code": "S3-C10",
+      "course_id": "SG-SEC3",
+      "title_vi": "Thống kê, phân tích dữ liệu và xác suất",
+      "title_en": "Statistics, data analysis and probability",
+      "reader_path": "truongchuyen/Singapore/Scholarship/library/S3-C10.html",
+      "language_status": "BILINGUAL_INDEX_LABELS_ONLY",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "SG:S3-C11",
+      "source_code": "S3-C11",
+      "course_id": "SG-SEC3",
+      "title_vi": "Tổ hợp và xác suất nâng cao",
+      "title_en": "Advanced combinatorics and probability",
+      "reader_path": "truongchuyen/Singapore/Scholarship/library/S3-C11.html",
+      "language_status": "BILINGUAL_INDEX_LABELS_ONLY",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "SG:S3-C12",
+      "source_code": "S3-C12",
+      "course_id": "SG-SEC3",
+      "title_vi": "Số học và kỹ thuật Olympic",
+      "title_en": "Number theory and Olympiad techniques",
+      "reader_path": "truongchuyen/Singapore/Scholarship/library/S3-C12.html",
+      "language_status": "BILINGUAL_INDEX_LABELS_ONLY",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "SG:S3-C13",
+      "source_code": "S3-C13",
+      "course_id": "SG-SEC3",
+      "title_vi": "Giải toán học bổng tích hợp",
+      "title_en": "Integrated scholarship problem solving",
+      "reader_path": "truongchuyen/Singapore/Scholarship/library/S3-C13.html",
+      "language_status": "BILINGUAL_INDEX_LABELS_ONLY",
+      "review_status": "PENDING"
+    }
+  ],
+  "junior": [
+    {
+      "lesson_id": "JUN:C01",
+      "source_code": "C01",
+      "course_id": "JUN-12",
+      "title_vi": "Đếm và sắp xếp",
+      "title_en": "Counting and organising",
+      "reader_vi": "truongchuyen/maths/vtalent-junior/c01-VIE.html",
+      "reader_en": "truongchuyen/maths/vtalent-junior/c01-EN.html",
+      "kind": "CHAPTER",
+      "language_status": "PAIR_CANDIDATE",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "JUN:C02",
+      "source_code": "C02",
+      "course_id": "JUN-12",
+      "title_vi": "Chữ số và giá trị theo hàng",
+      "title_en": "Digits and place value",
+      "reader_vi": "truongchuyen/maths/vtalent-junior/c02-VIE.html",
+      "reader_en": "truongchuyen/maths/vtalent-junior/c02-EN.html",
+      "kind": "CHAPTER",
+      "language_status": "PAIR_CANDIDATE",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "JUN:C03",
+      "source_code": "C03",
+      "course_id": "JUN-12",
+      "title_vi": "So sánh và sắp thứ tự",
+      "title_en": "Comparing and ordering",
+      "reader_vi": "truongchuyen/maths/vtalent-junior/c03-VIE.html",
+      "reader_en": "truongchuyen/maths/vtalent-junior/c03-EN.html",
+      "kind": "CHAPTER",
+      "language_status": "PAIR_CANDIDATE",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "JUN:C04",
+      "source_code": "C04",
+      "course_id": "JUN-12",
+      "title_vi": "Cộng và trừ",
+      "title_en": "Addition and subtraction",
+      "reader_vi": "truongchuyen/maths/vtalent-junior/c04-VIE.html",
+      "reader_en": "truongchuyen/maths/vtalent-junior/c04-EN.html",
+      "kind": "CHAPTER",
+      "language_status": "PAIR_CANDIDATE",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "JUN:C05",
+      "source_code": "C05",
+      "course_id": "JUN-12",
+      "title_vi": "Nhóm bằng nhau và chia đều",
+      "title_en": "Equal groups and fair sharing",
+      "reader_vi": "truongchuyen/maths/vtalent-junior/c05-VIE.html",
+      "reader_en": "truongchuyen/maths/vtalent-junior/c05-EN.html",
+      "kind": "CHAPTER",
+      "language_status": "PAIR_CANDIDATE",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "JUN:C06",
+      "source_code": "C06",
+      "course_id": "JUN-12",
+      "title_vi": "Hình phẳng, hình khối và phép biến hình",
+      "title_en": "Shapes, solids and transformations",
+      "reader_vi": "truongchuyen/maths/vtalent-junior/c06-VIE.html",
+      "reader_en": "truongchuyen/maths/vtalent-junior/c06-EN.html",
+      "kind": "CHAPTER",
+      "language_status": "PAIR_CANDIDATE",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "JUN:C07",
+      "source_code": "C07",
+      "course_id": "JUN-12",
+      "title_vi": "Vị trí, thứ tự và đường đi rô-bốt",
+      "title_en": "Position, order and robot routes",
+      "reader_vi": "truongchuyen/maths/vtalent-junior/c07-VIE.html",
+      "reader_en": "truongchuyen/maths/vtalent-junior/c07-EN.html",
+      "kind": "CHAPTER",
+      "language_status": "PAIR_CANDIDATE",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "JUN:C08",
+      "source_code": "C08",
+      "course_id": "JUN-12",
+      "title_vi": "Đếm hình và khối bị che",
+      "title_en": "Counting shapes and hidden blocks",
+      "reader_vi": "truongchuyen/maths/vtalent-junior/c08-VIE.html",
+      "reader_en": "truongchuyen/maths/vtalent-junior/c08-EN.html",
+      "kind": "CHAPTER",
+      "language_status": "PAIR_CANDIDATE",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "JUN:C09",
+      "source_code": "C09",
+      "course_id": "JUN-12",
+      "title_vi": "Quy luật và thuật toán",
+      "title_en": "Patterns and algorithms",
+      "reader_vi": "truongchuyen/maths/vtalent-junior/c09-VIE.html",
+      "reader_en": "truongchuyen/maths/vtalent-junior/c09-EN.html",
+      "kind": "CHAPTER",
+      "language_status": "PAIR_CANDIDATE",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "JUN:C10",
+      "source_code": "C10",
+      "course_id": "JUN-12",
+      "title_vi": "Thời gian, đồng hồ và lịch",
+      "title_en": "Time, clocks and calendars",
+      "reader_vi": "truongchuyen/maths/vtalent-junior/c10-VIE.html",
+      "reader_en": "truongchuyen/maths/vtalent-junior/c10-EN.html",
+      "kind": "CHAPTER",
+      "language_status": "PAIR_CANDIDATE",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "JUN:C11",
+      "source_code": "C11",
+      "course_id": "JUN-12",
+      "title_vi": "Tuổi, sự thay đổi và điều bất biến",
+      "title_en": "Age, change and invariance",
+      "reader_vi": "truongchuyen/maths/vtalent-junior/c11-VIE.html",
+      "reader_en": "truongchuyen/maths/vtalent-junior/c11-EN.html",
+      "kind": "CHAPTER",
+      "language_status": "PAIR_CANDIDATE",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "JUN:C12",
+      "source_code": "C12",
+      "course_id": "JUN-12",
+      "title_vi": "Khoảng cách đều, trồng cây và điểm đầu cuối",
+      "title_en": "Equal spacing, trees and boundaries",
+      "reader_vi": "truongchuyen/maths/vtalent-junior/c12-VIE.html",
+      "reader_en": "truongchuyen/maths/vtalent-junior/c12-EN.html",
+      "kind": "CHAPTER",
+      "language_status": "PAIR_CANDIDATE",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "JUN:C13",
+      "source_code": "C13",
+      "course_id": "JUN-12",
+      "title_vi": "Cân bằng, so sánh và thay thế",
+      "title_en": "Balance, comparison and substitution",
+      "reader_vi": "truongchuyen/maths/vtalent-junior/c13-VIE.html",
+      "reader_en": "truongchuyen/maths/vtalent-junior/c13-EN.html",
+      "kind": "CHAPTER",
+      "language_status": "PAIR_CANDIDATE",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "JUN:C14",
+      "source_code": "C14",
+      "course_id": "JUN-12",
+      "title_vi": "Logic, bằng chứng và thám tử toán học",
+      "title_en": "Logic, evidence and mathematical detective work",
+      "reader_vi": "truongchuyen/maths/vtalent-junior/c14-VIE.html",
+      "reader_en": "truongchuyen/maths/vtalent-junior/c14-EN.html",
+      "kind": "CHAPTER",
+      "language_status": "PAIR_CANDIDATE",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "JUN:C15",
+      "source_code": "C15",
+      "course_id": "JUN-12",
+      "title_vi": "Trạm thử thách A",
+      "title_en": "Exploration checkpoint A",
+      "reader_vi": "truongchuyen/maths/vtalent-junior/c15-VIE.html",
+      "reader_en": "truongchuyen/maths/vtalent-junior/c15-EN.html",
+      "kind": "CHALLENGE",
+      "language_status": "PAIR_CANDIDATE",
+      "review_status": "PENDING"
+    },
+    {
+      "lesson_id": "JUN:C16",
+      "source_code": "C16",
+      "course_id": "JUN-12",
+      "title_vi": "Trạm thử thách Olympic B",
+      "title_en": "Olympiad reasoning checkpoint B",
+      "reader_vi": "truongchuyen/maths/vtalent-junior/c16-VIE.html",
+      "reader_en": "truongchuyen/maths/vtalent-junior/c16-EN.html",
+      "kind": "CHALLENGE",
+      "language_status": "PAIR_CANDIDATE",
+      "review_status": "PENDING"
+    }
+  ],
+  "physics": {
+    "edition": "7.2.2",
+    "modules": [
+      {
+        "module_id": "PHY:PHY101-A",
+        "source_code": "PHY101-A",
+        "level": 1,
+        "title_vi": "Đơn vị, tỉ lệ và đại số",
+        "title_en": "Units, scaling and algebra",
+        "course_candidate": "PHY-L1",
+        "prerequisite_text": "Basic fractions, powers of ten and equations",
+        "topic_path": "truongchuyen/physics/topic-phy101-a.html",
+        "learning_path": "truongchuyen/physics/physics-math-level1-v51.html",
+        "source_review_status": "expanded_original_draft_not_independently_reviewed",
+        "review_status": "PENDING"
+      },
+      {
+        "module_id": "PHY:PHY101-B",
+        "source_code": "PHY101-B",
+        "level": 1,
+        "title_vi": "Hình học, lượng giác và đồ thị",
+        "title_en": "Geometry, trigonometry and graphs",
+        "course_candidate": "PHY-L1",
+        "prerequisite_text": "PHY101-A and basic geometry",
+        "topic_path": "truongchuyen/physics/topic-phy101-b.html",
+        "learning_path": "truongchuyen/physics/physics-math-level1-v51.html",
+        "source_review_status": "expanded_original_draft_not_independently_reviewed",
+        "review_status": "PENDING"
+      },
+      {
+        "module_id": "PHY:PHY102-A",
+        "source_code": "PHY102-A",
+        "level": 1,
+        "title_vi": "Chuyển động và vận tốc tương đối",
+        "title_en": "Motion and relative velocity",
+        "course_candidate": "PHY-L1",
+        "prerequisite_text": "PHY101-A / PHY101-B as needed",
+        "topic_path": "truongchuyen/physics/topic-phy102-a.html",
+        "learning_path": "truongchuyen/physics/physics-mechanics-level1-v52.html",
+        "source_review_status": "companion_draft_not_independently_reviewed",
+        "review_status": "PENDING"
+      },
+      {
+        "module_id": "PHY:PHY102-B",
+        "source_code": "PHY102-B",
+        "level": 1,
+        "title_vi": "Lực và cân bằng",
+        "title_en": "Forces and equilibrium",
+        "course_candidate": "PHY-L1",
+        "prerequisite_text": "PHY101-A / PHY101-B as needed",
+        "topic_path": "truongchuyen/physics/topic-phy102-b.html",
+        "learning_path": "truongchuyen/physics/physics-mechanics-level1-v52.html",
+        "source_review_status": "companion_draft_not_independently_reviewed",
+        "review_status": "PENDING"
+      },
+      {
+        "module_id": "PHY:PHY102-C",
+        "source_code": "PHY102-C",
+        "level": 1,
+        "title_vi": "Áp suất và lực nổi",
+        "title_en": "Pressure and buoyancy",
+        "course_candidate": "PHY-L1",
+        "prerequisite_text": "PHY101-A / PHY101-B as needed",
+        "topic_path": "truongchuyen/physics/topic-phy102-c.html",
+        "learning_path": "truongchuyen/physics/physics-thermal-level2-v55.html",
+        "source_review_status": "illustrated_draft_not_independently_reviewed",
+        "review_status": "PENDING"
+      },
+      {
+        "module_id": "PHY:PHY102-D",
+        "source_code": "PHY102-D",
+        "level": 1,
+        "title_vi": "Công và năng lượng",
+        "title_en": "Work and energy",
+        "course_candidate": "PHY-L1",
+        "prerequisite_text": "PHY101-A / PHY101-B as needed",
+        "topic_path": "truongchuyen/physics/topic-phy102-d.html",
+        "learning_path": "truongchuyen/physics/physics-mechanics-level1-v52.html",
+        "source_review_status": "companion_draft_not_independently_reviewed",
+        "review_status": "PENDING"
+      },
+      {
+        "module_id": "PHY:PHY103-A",
+        "source_code": "PHY103-A",
+        "level": 1,
+        "title_vi": "Nhiệt và nhiệt lượng",
+        "title_en": "Heat and calorimetry",
+        "course_candidate": "PHY-L1",
+        "prerequisite_text": "PHY101-A / PHY101-B as needed",
+        "topic_path": "truongchuyen/physics/topic-phy103-a.html",
+        "learning_path": "truongchuyen/physics/physics-thermal-level2-v55.html",
+        "source_review_status": "illustrated_draft_not_independently_reviewed",
+        "review_status": "PENDING"
+      },
+      {
+        "module_id": "PHY:PHY103-B",
+        "source_code": "PHY103-B",
+        "level": 1,
+        "title_vi": "Mạch điện một chiều",
+        "title_en": "DC circuits",
+        "course_candidate": "PHY-L1",
+        "prerequisite_text": "PHY101-A / PHY101-B as needed",
+        "topic_path": "truongchuyen/physics/topic-phy103-b.html",
+        "learning_path": "truongchuyen/physics/physics-electromagnetism-v56.html",
+        "source_review_status": "illustrated_draft_not_independently_reviewed",
+        "review_status": "PENDING"
+      },
+      {
+        "module_id": "PHY:PHY103-C",
+        "source_code": "PHY103-C",
+        "level": 1,
+        "title_vi": "Quang hình học",
+        "title_en": "Geometrical optics",
+        "course_candidate": "PHY-L1",
+        "prerequisite_text": "PHY101-A / PHY101-B as needed",
+        "topic_path": "truongchuyen/physics/topic-phy103-c.html",
+        "learning_path": "truongchuyen/physics/physics-waves-optics-v57.html",
+        "source_review_status": "illustrated_draft_not_independently_reviewed",
+        "review_status": "PENDING"
+      },
+      {
+        "module_id": "PHY:PHY103-D",
+        "source_code": "PHY103-D",
+        "level": 1,
+        "title_vi": "Từ học, âm và sóng",
+        "title_en": "Magnetism, sound and waves",
+        "course_candidate": "PHY-L1",
+        "prerequisite_text": "PHY101-A / PHY101-B as needed",
+        "topic_path": "truongchuyen/physics/topic-phy103-d.html",
+        "learning_path": "truongchuyen/physics/physics-waves-optics-v57.html",
+        "source_review_status": "illustrated_draft_not_independently_reviewed",
+        "review_status": "PENDING"
+      },
+      {
+        "module_id": "PHY:PHY104",
+        "source_code": "PHY104",
+        "level": 1,
+        "title_vi": "Luyện thi vào chuyên Lý",
+        "title_en": "Specialized entrance preparation",
+        "course_candidate": "PHY-L1",
+        "prerequisite_text": "PHY101-A / PHY101-B as needed",
+        "topic_path": "truongchuyen/physics/topic-phy104.html",
+        "learning_path": "truongchuyen/physics/physics-olympiad-compendium-v59.html",
+        "source_review_status": "illustrated_draft_not_independently_reviewed",
+        "review_status": "PENDING"
+      },
+      {
+        "module_id": "PHY:PHY105",
+        "source_code": "PHY105",
+        "level": 1,
+        "title_vi": "Thực nghiệm nền tảng",
+        "title_en": "Foundation laboratory",
+        "course_candidate": "PHY-L1",
+        "prerequisite_text": "PHY101-A / PHY101-B as needed",
+        "topic_path": "truongchuyen/physics/topic-phy105.html",
+        "learning_path": "truongchuyen/physics/physics-modern-experimental-v58.html",
+        "source_review_status": "illustrated_draft_not_independently_reviewed",
+        "review_status": "PENDING"
+      },
+      {
+        "module_id": "PHY:PHY201-A",
+        "source_code": "PHY201-A",
+        "level": 2,
+        "title_vi": "Vector, giải tích và xấp xỉ",
+        "title_en": "Vectors, calculus and approximation",
+        "course_candidate": "PHY-L2",
+        "prerequisite_text": "PHY101-A; secondary algebra and trigonometry",
+        "topic_path": "truongchuyen/physics/topic-phy201-a.html",
+        "learning_path": "truongchuyen/physics/physics-math-level2-v53.html",
+        "source_review_status": "expanded_original_draft_not_independently_reviewed",
+        "review_status": "PENDING"
+      },
+      {
+        "module_id": "PHY:PHY201-B",
+        "source_code": "PHY201-B",
+        "level": 2,
+        "title_vi": "Phương trình vi phân và số phức",
+        "title_en": "ODEs and complex numbers",
+        "course_candidate": "PHY-L2",
+        "prerequisite_text": "PHY201-A and secondary trigonometry",
+        "topic_path": "truongchuyen/physics/topic-phy201-b.html",
+        "learning_path": "truongchuyen/physics/physics-math-level2-v53.html",
+        "source_review_status": "expanded_original_draft_not_independently_reviewed",
+        "review_status": "PENDING"
+      },
+      {
+        "module_id": "PHY:PHY201-C",
+        "source_code": "PHY201-C",
+        "level": 2,
+        "title_vi": "Đại số tuyến tính, xác suất và tính toán",
+        "title_en": "Linear algebra, probability and numerics",
+        "course_candidate": "PHY-L2",
+        "prerequisite_text": "PHY201-A and relevant Level 1 foundations; sequence within subject",
+        "topic_path": "truongchuyen/physics/topic-phy201-c.html",
+        "learning_path": "truongchuyen/physics/physics-math-level2-v53.html",
+        "source_review_status": "expanded_original_draft_not_independently_reviewed",
+        "review_status": "PENDING"
+      },
+      {
+        "module_id": "PHY:PHY202-A",
+        "source_code": "PHY202-A",
+        "level": 2,
+        "title_vi": "Động lực học Newton",
+        "title_en": "Newtonian dynamics",
+        "course_candidate": "PHY-L2",
+        "prerequisite_text": "PHY201-A and relevant Level 1 foundations; sequence within subject",
+        "topic_path": "truongchuyen/physics/topic-phy202-a.html",
+        "learning_path": "truongchuyen/physics/physics-mechanics-level2-v54.html",
+        "source_review_status": "illustrated_draft_not_independently_reviewed",
+        "review_status": "PENDING"
+      },
+      {
+        "module_id": "PHY:PHY202-B",
+        "source_code": "PHY202-B",
+        "level": 2,
+        "title_vi": "Động lượng và va chạm",
+        "title_en": "Momentum and collisions",
+        "course_candidate": "PHY-L2",
+        "prerequisite_text": "PHY201-A and relevant Level 1 foundations; sequence within subject",
+        "topic_path": "truongchuyen/physics/topic-phy202-b.html",
+        "learning_path": "truongchuyen/physics/physics-mechanics-level2-v54.html",
+        "source_review_status": "illustrated_draft_not_independently_reviewed",
+        "review_status": "PENDING"
+      },
+      {
+        "module_id": "PHY:PHY202-C",
+        "source_code": "PHY202-C",
+        "level": 2,
+        "title_vi": "Năng lượng và lực thế",
+        "title_en": "Energy and conservative forces",
+        "course_candidate": "PHY-L2",
+        "prerequisite_text": "PHY201-A and relevant Level 1 foundations; sequence within subject",
+        "topic_path": "truongchuyen/physics/topic-phy202-c.html",
+        "learning_path": "truongchuyen/physics/physics-mechanics-level2-v54.html",
+        "source_review_status": "illustrated_draft_not_independently_reviewed",
+        "review_status": "PENDING"
+      },
+      {
+        "module_id": "PHY:PHY202-D",
+        "source_code": "PHY202-D",
+        "level": 2,
+        "title_vi": "Chuyển động quay vật rắn",
+        "title_en": "Rigid-body rotation",
+        "course_candidate": "PHY-L2",
+        "prerequisite_text": "PHY201-A and relevant Level 1 foundations; sequence within subject",
+        "topic_path": "truongchuyen/physics/topic-phy202-d.html",
+        "learning_path": "truongchuyen/physics/physics-mechanics-level2-v54.html",
+        "source_review_status": "illustrated_draft_not_independently_reviewed",
+        "review_status": "PENDING"
+      },
+      {
+        "module_id": "PHY:PHY202-E",
+        "source_code": "PHY202-E",
+        "level": 2,
+        "title_vi": "Hấp dẫn và quỹ đạo",
+        "title_en": "Gravitation and orbits",
+        "course_candidate": "PHY-L2",
+        "prerequisite_text": "PHY201-A and relevant Level 1 foundations; sequence within subject",
+        "topic_path": "truongchuyen/physics/topic-phy202-e.html",
+        "learning_path": "truongchuyen/physics/physics-mechanics-level2-v54.html",
+        "source_review_status": "illustrated_draft_not_independently_reviewed",
+        "review_status": "PENDING"
+      },
+      {
+        "module_id": "PHY:PHY202-F",
+        "source_code": "PHY202-F",
+        "level": 2,
+        "title_vi": "Cơ học chất lưu",
+        "title_en": "Fluid mechanics",
+        "course_candidate": "PHY-L2",
+        "prerequisite_text": "PHY201-A and relevant Level 1 foundations; sequence within subject",
+        "topic_path": "truongchuyen/physics/topic-phy202-f.html",
+        "learning_path": "truongchuyen/physics/physics-thermal-level2-v55.html",
+        "source_review_status": "illustrated_draft_not_independently_reviewed",
+        "review_status": "PENDING"
+      },
+      {
+        "module_id": "PHY:PHY203-A",
+        "source_code": "PHY203-A",
+        "level": 2,
+        "title_vi": "Khí lý tưởng và động học phân tử",
+        "title_en": "Ideal gases and kinetic theory",
+        "course_candidate": "PHY-L2",
+        "prerequisite_text": "PHY201-A and relevant Level 1 foundations; sequence within subject",
+        "topic_path": "truongchuyen/physics/topic-phy203-a.html",
+        "learning_path": "truongchuyen/physics/physics-thermal-level2-v55.html",
+        "source_review_status": "illustrated_draft_not_independently_reviewed",
+        "review_status": "PENDING"
+      },
+      {
+        "module_id": "PHY:PHY203-B",
+        "source_code": "PHY203-B",
+        "level": 2,
+        "title_vi": "Quá trình nhiệt động",
+        "title_en": "Thermodynamic processes",
+        "course_candidate": "PHY-L2",
+        "prerequisite_text": "PHY201-A and relevant Level 1 foundations; sequence within subject",
+        "topic_path": "truongchuyen/physics/topic-phy203-b.html",
+        "learning_path": "truongchuyen/physics/physics-thermal-level2-v55.html",
+        "source_review_status": "illustrated_draft_not_independently_reviewed",
+        "review_status": "PENDING"
+      },
+      {
+        "module_id": "PHY:PHY203-C",
+        "source_code": "PHY203-C",
+        "level": 2,
+        "title_vi": "Entropy và vật lý thống kê",
+        "title_en": "Entropy and statistical physics",
+        "course_candidate": "PHY-L2",
+        "prerequisite_text": "PHY201-A and relevant Level 1 foundations; sequence within subject",
+        "topic_path": "truongchuyen/physics/topic-phy203-c.html",
+        "learning_path": "truongchuyen/physics/physics-thermal-level2-v55.html",
+        "source_review_status": "illustrated_draft_not_independently_reviewed",
+        "review_status": "PENDING"
+      },
+      {
+        "module_id": "PHY:PHY204-A",
+        "source_code": "PHY204-A",
+        "level": 2,
+        "title_vi": "Tĩnh điện",
+        "title_en": "Electrostatics",
+        "course_candidate": "PHY-L2",
+        "prerequisite_text": "PHY201-A and relevant Level 1 foundations; sequence within subject",
+        "topic_path": "truongchuyen/physics/topic-phy204-a.html",
+        "learning_path": "truongchuyen/physics/physics-electromagnetism-v56.html",
+        "source_review_status": "illustrated_draft_not_independently_reviewed",
+        "review_status": "PENDING"
+      },
+      {
+        "module_id": "PHY:PHY204-B",
+        "source_code": "PHY204-B",
+        "level": 2,
+        "title_vi": "Mạng điện DC và tụ điện",
+        "title_en": "DC networks and capacitors",
+        "course_candidate": "PHY-L2",
+        "prerequisite_text": "PHY201-A and relevant Level 1 foundations; sequence within subject",
+        "topic_path": "truongchuyen/physics/topic-phy204-b.html",
+        "learning_path": "truongchuyen/physics/physics-electromagnetism-v56.html",
+        "source_review_status": "illustrated_draft_not_independently_reviewed",
+        "review_status": "PENDING"
+      },
+      {
+        "module_id": "PHY:PHY204-C",
+        "source_code": "PHY204-C",
+        "level": 2,
+        "title_vi": "Từ trường và hạt tích điện",
+        "title_en": "Magnetic fields and particles",
+        "course_candidate": "PHY-L2",
+        "prerequisite_text": "PHY201-A and relevant Level 1 foundations; sequence within subject",
+        "topic_path": "truongchuyen/physics/topic-phy204-c.html",
+        "learning_path": "truongchuyen/physics/physics-electromagnetism-v56.html",
+        "source_review_status": "illustrated_draft_not_independently_reviewed",
+        "review_status": "PENDING"
+      },
+      {
+        "module_id": "PHY:PHY204-D",
+        "source_code": "PHY204-D",
+        "level": 2,
+        "title_vi": "Cảm ứng điện từ",
+        "title_en": "Electromagnetic induction",
+        "course_candidate": "PHY-L2",
+        "prerequisite_text": "PHY201-A and relevant Level 1 foundations; sequence within subject",
+        "topic_path": "truongchuyen/physics/topic-phy204-d.html",
+        "learning_path": "truongchuyen/physics/physics-electromagnetism-v56.html",
+        "source_review_status": "illustrated_draft_not_independently_reviewed",
+        "review_status": "PENDING"
+      },
+      {
+        "module_id": "PHY:PHY204-E",
+        "source_code": "PHY204-E",
+        "level": 2,
+        "title_vi": "Điện xoay chiều và sóng điện từ",
+        "title_en": "AC and electromagnetic waves",
+        "course_candidate": "PHY-L2",
+        "prerequisite_text": "PHY201-A and relevant Level 1 foundations; sequence within subject",
+        "topic_path": "truongchuyen/physics/topic-phy204-e.html",
+        "learning_path": "truongchuyen/physics/physics-electromagnetism-v56.html",
+        "source_review_status": "illustrated_draft_not_independently_reviewed",
+        "review_status": "PENDING"
+      },
+      {
+        "module_id": "PHY:PHY205-A",
+        "source_code": "PHY205-A",
+        "level": 2,
+        "title_vi": "Dao động và hệ ghép",
+        "title_en": "Oscillations and coupled systems",
+        "course_candidate": "PHY-L2",
+        "prerequisite_text": "PHY201-A and relevant Level 1 foundations; sequence within subject",
+        "topic_path": "truongchuyen/physics/topic-phy205-a.html",
+        "learning_path": "truongchuyen/physics/physics-waves-optics-v57.html",
+        "source_review_status": "illustrated_draft_not_independently_reviewed",
+        "review_status": "PENDING"
+      },
+      {
+        "module_id": "PHY:PHY205-B",
+        "source_code": "PHY205-B",
+        "level": 2,
+        "title_vi": "Sóng cơ",
+        "title_en": "Mechanical waves",
+        "course_candidate": "PHY-L2",
+        "prerequisite_text": "PHY201-A and relevant Level 1 foundations; sequence within subject",
+        "topic_path": "truongchuyen/physics/topic-phy205-b.html",
+        "learning_path": "truongchuyen/physics/physics-waves-optics-v57.html",
+        "source_review_status": "illustrated_draft_not_independently_reviewed",
+        "review_status": "PENDING"
+      },
+      {
+        "module_id": "PHY:PHY205-C",
+        "source_code": "PHY205-C",
+        "level": 2,
+        "title_vi": "Quang hình học nâng cao",
+        "title_en": "Advanced ray optics",
+        "course_candidate": "PHY-L2",
+        "prerequisite_text": "PHY201-A and relevant Level 1 foundations; sequence within subject",
+        "topic_path": "truongchuyen/physics/topic-phy205-c.html",
+        "learning_path": "truongchuyen/physics/physics-waves-optics-v57.html",
+        "source_review_status": "illustrated_draft_not_independently_reviewed",
+        "review_status": "PENDING"
+      },
+      {
+        "module_id": "PHY:PHY205-D",
+        "source_code": "PHY205-D",
+        "level": 2,
+        "title_vi": "Quang sóng",
+        "title_en": "Wave optics",
+        "course_candidate": "PHY-L2",
+        "prerequisite_text": "PHY201-A and relevant Level 1 foundations; sequence within subject",
+        "topic_path": "truongchuyen/physics/topic-phy205-d.html",
+        "learning_path": "truongchuyen/physics/physics-waves-optics-v57.html",
+        "source_review_status": "illustrated_draft_not_independently_reviewed",
+        "review_status": "PENDING"
+      },
+      {
+        "module_id": "PHY:PHY206-A",
+        "source_code": "PHY206-A",
+        "level": 2,
+        "title_vi": "Tương đối hẹp",
+        "title_en": "Special relativity",
+        "course_candidate": "PHY-L2",
+        "prerequisite_text": "PHY201-A and relevant Level 1 foundations; sequence within subject",
+        "topic_path": "truongchuyen/physics/topic-phy206-a.html",
+        "learning_path": "truongchuyen/physics/physics-modern-experimental-v58.html",
+        "source_review_status": "illustrated_draft_not_independently_reviewed",
+        "review_status": "PENDING"
+      },
+      {
+        "module_id": "PHY:PHY206-B",
+        "source_code": "PHY206-B",
+        "level": 2,
+        "title_vi": "Lượng tử và nguyên tử",
+        "title_en": "Quantum and atomic physics",
+        "course_candidate": "PHY-L2",
+        "prerequisite_text": "PHY201-A and relevant Level 1 foundations; sequence within subject",
+        "topic_path": "truongchuyen/physics/topic-phy206-b.html",
+        "learning_path": "truongchuyen/physics/physics-modern-experimental-v58.html",
+        "source_review_status": "illustrated_draft_not_independently_reviewed",
+        "review_status": "PENDING"
+      },
+      {
+        "module_id": "PHY:PHY207-A",
+        "source_code": "PHY207-A",
+        "level": 2,
+        "title_vi": "Chất rắn và vật liệu",
+        "title_en": "Solid state and materials",
+        "course_candidate": "PHY-L2",
+        "prerequisite_text": "PHY201-A and relevant Level 1 foundations; sequence within subject",
+        "topic_path": "truongchuyen/physics/topic-phy207-a.html",
+        "learning_path": "truongchuyen/physics/physics-modern-experimental-v58.html",
+        "source_review_status": "illustrated_draft_not_independently_reviewed",
+        "review_status": "PENDING"
+      },
+      {
+        "module_id": "PHY:PHY207-B",
+        "source_code": "PHY207-B",
+        "level": 2,
+        "title_vi": "Bán dẫn",
+        "title_en": "Semiconductors",
+        "course_candidate": "PHY-L2",
+        "prerequisite_text": "Introductory bridge; PHY204-A/B/C; deeper study after PHY206-B and PHY207-A",
+        "topic_path": "truongchuyen/physics/topic-phy207-b.html",
+        "learning_path": "truongchuyen/physics/physics-modern-experimental-v58.html",
+        "source_review_status": "illustrated_draft_not_independently_reviewed",
+        "review_status": "PENDING"
+      },
+      {
+        "module_id": "PHY:PHY207-C",
+        "source_code": "PHY207-C",
+        "level": 2,
+        "title_vi": "Hạt nhân và hạt cơ bản",
+        "title_en": "Nuclear and particle physics",
+        "course_candidate": "PHY-L2",
+        "prerequisite_text": "PHY201-A and relevant Level 1 foundations; sequence within subject",
+        "topic_path": "truongchuyen/physics/topic-phy207-c.html",
+        "learning_path": "truongchuyen/physics/physics-modern-experimental-v58.html",
+        "source_review_status": "illustrated_draft_not_independently_reviewed",
+        "review_status": "PENDING"
+      },
+      {
+        "module_id": "PHY:PHY208-A",
+        "source_code": "PHY208-A",
+        "level": 2,
+        "title_vi": "Đo lường và bất định",
+        "title_en": "Measurement and uncertainty",
+        "course_candidate": "PHY-L2",
+        "prerequisite_text": "PHY201-A and relevant Level 1 foundations; sequence within subject",
+        "topic_path": "truongchuyen/physics/topic-phy208-a.html",
+        "learning_path": "truongchuyen/physics/physics-modern-experimental-v58.html",
+        "source_review_status": "illustrated_draft_not_independently_reviewed",
+        "review_status": "PENDING"
+      },
+      {
+        "module_id": "PHY:PHY208-B",
+        "source_code": "PHY208-B",
+        "level": 2,
+        "title_vi": "Thực nghiệm Olympic",
+        "title_en": "Olympiad experiments",
+        "course_candidate": "PHY-L2",
+        "prerequisite_text": "PHY201-A and relevant Level 1 foundations; sequence within subject",
+        "topic_path": "truongchuyen/physics/topic-phy208-b.html",
+        "learning_path": "truongchuyen/physics/physics-modern-experimental-v58.html",
+        "source_review_status": "illustrated_draft_not_independently_reviewed",
+        "review_status": "PENDING"
+      },
+      {
+        "module_id": "PHY:PHY209-A",
+        "source_code": "PHY209-A",
+        "level": 2,
+        "title_vi": "Giải toán VPhO",
+        "title_en": "VPhO problem solving",
+        "course_candidate": "PHY-L2",
+        "prerequisite_text": "PHY201-A and relevant Level 1 foundations; sequence within subject",
+        "topic_path": "truongchuyen/physics/topic-phy209-a.html",
+        "learning_path": "truongchuyen/physics/physics-olympiad-compendium-v59.html",
+        "source_review_status": "illustrated_draft_not_independently_reviewed",
+        "review_status": "PENDING"
+      },
+      {
+        "module_id": "PHY:PHY209-B",
+        "source_code": "PHY209-B",
+        "level": 2,
+        "title_vi": "Olympic quốc tế",
+        "title_en": "International Olympiads",
+        "course_candidate": "PHY-L2",
+        "prerequisite_text": "PHY201-A and relevant Level 1 foundations; sequence within subject",
+        "topic_path": "truongchuyen/physics/topic-phy209-b.html",
+        "learning_path": "truongchuyen/physics/physics-olympiad-compendium-v59.html",
+        "source_review_status": "illustrated_draft_not_independently_reviewed",
+        "review_status": "PENDING"
+      },
+      {
+        "module_id": "PHY:PHY210-A",
+        "source_code": "PHY210-A",
+        "level": 2,
+        "title_vi": "Vật lý tính toán",
+        "title_en": "Computational physics",
+        "course_candidate": "PHY-L2",
+        "prerequisite_text": "PHY201-A and relevant Level 1 foundations; sequence within subject",
+        "topic_path": "truongchuyen/physics/topic-phy210-a.html",
+        "learning_path": "truongchuyen/physics/physics-modern-experimental-v58.html",
+        "source_review_status": "illustrated_draft_not_independently_reviewed",
+        "review_status": "PENDING"
+      },
+      {
+        "module_id": "PHY:PHY210-B",
+        "source_code": "PHY210-B",
+        "level": 2,
+        "title_vi": "Dự án nghiên cứu",
+        "title_en": "Research projects",
+        "course_candidate": "PHY-L2",
+        "prerequisite_text": "PHY201-A and relevant Level 1 foundations; sequence within subject",
+        "topic_path": "truongchuyen/physics/topic-phy210-b.html",
+        "learning_path": "truongchuyen/physics/physics-modern-experimental-v58.html",
+        "source_review_status": "illustrated_draft_not_independently_reviewed",
+        "review_status": "PENDING"
+      }
+    ]
+  },
+  "validation": {
+    "math_dag": true,
+    "math_nodes": 57,
+    "math_edges": 91,
+    "math_reader_refs": 16,
+    "math_chapter_refs_in_catalog": 16,
+    "sg_chapters": 37,
+    "junior_entries": 16,
+    "physics_modules": 44,
+    "path_references": 173,
+    "missing_paths": []
+  }
+}

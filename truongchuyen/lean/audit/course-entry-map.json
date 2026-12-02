@@ -1,0 +1,233 @@
+{
+  "schema_version": "1.0",
+  "snapshot_tree": "2feacb369fd5e2e58d37631cacedc3bafc091d93",
+  "source": "catalog-seed.json",
+  "note": "Entry-point mapping only; not a verified lesson or knowledge mapping. No claims of availability, access rights or course completeness.",
+  "mappings": [
+    {
+      "course_id": "JUN-12",
+      "legacy_service_code": "MATH-OLYMPIAD",
+      "source_path": "/truongchuyen/maths/vtalent-junior/",
+      "git_path": "truongchuyen/maths/vtalent-junior/index.html",
+      "exists_in_snapshot": true,
+      "mapping_kind": "PROGRAMME_ENTRY",
+      "review_status": "PENDING_CONTENT_ALIGNMENT"
+    },
+    {
+      "course_id": "MAT-L1",
+      "legacy_service_code": "MATH-SPECIAL",
+      "source_path": "/truongchuyen/maths/#levels",
+      "git_path": "truongchuyen/maths/index.html",
+      "exists_in_snapshot": true,
+      "mapping_kind": "PROGRAMME_ENTRY",
+      "review_status": "PENDING_CONTENT_ALIGNMENT"
+    },
+    {
+      "course_id": "MAT-L2",
+      "legacy_service_code": "MATH-SPECIAL",
+      "source_path": "/truongchuyen/maths/#levels",
+      "git_path": "truongchuyen/maths/index.html",
+      "exists_in_snapshot": true,
+      "mapping_kind": "PROGRAMME_ENTRY",
+      "review_status": "PENDING_CONTENT_ALIGNMENT"
+    },
+    {
+      "course_id": "MAT-L3",
+      "legacy_service_code": "MATH-SPECIAL",
+      "source_path": "/truongchuyen/maths/#levels",
+      "git_path": "truongchuyen/maths/index.html",
+      "exists_in_snapshot": true,
+      "mapping_kind": "PROGRAMME_ENTRY",
+      "review_status": "PENDING_CONTENT_ALIGNMENT"
+    },
+    {
+      "course_id": "MAT-L4",
+      "legacy_service_code": "MATH-SPECIAL",
+      "source_path": "/truongchuyen/maths/#levels",
+      "git_path": "truongchuyen/maths/index.html",
+      "exists_in_snapshot": true,
+      "mapping_kind": "PROGRAMME_ENTRY",
+      "review_status": "PENDING_CONTENT_ALIGNMENT"
+    },
+    {
+      "course_id": "MAT-OLY",
+      "legacy_service_code": "MATH-OLYMPIAD",
+      "source_path": "/truongchuyen/maths/series-v727/",
+      "git_path": "truongchuyen/maths/series-v727/index.html",
+      "exists_in_snapshot": true,
+      "mapping_kind": "PROGRAMME_ENTRY",
+      "review_status": "PENDING_CONTENT_ALIGNMENT"
+    },
+    {
+      "course_id": "PHY-L1",
+      "legacy_service_code": "PHYSICS-SPECIAL",
+      "source_path": "/truongchuyen/physics.html",
+      "git_path": "truongchuyen/physics.html",
+      "exists_in_snapshot": true,
+      "mapping_kind": "PROGRAMME_ENTRY",
+      "review_status": "PENDING_CONTENT_ALIGNMENT"
+    },
+    {
+      "course_id": "PHY-L2",
+      "legacy_service_code": "PHYSICS-SPECIAL",
+      "source_path": "/truongchuyen/physics.html",
+      "git_path": "truongchuyen/physics.html",
+      "exists_in_snapshot": true,
+      "mapping_kind": "PROGRAMME_ENTRY",
+      "review_status": "PENDING_CONTENT_ALIGNMENT"
+    },
+    {
+      "course_id": "SG-SEC1",
+      "legacy_service_code": "SINGAPORE-MATH",
+      "source_path": "/truongchuyen/Singapore/Scholarship/",
+      "git_path": "truongchuyen/Singapore/Scholarship/index.html",
+      "exists_in_snapshot": true,
+      "mapping_kind": "PROGRAMME_ENTRY",
+      "review_status": "PENDING_CONTENT_ALIGNMENT"
+    },
+    {
+      "course_id": "SG-SEC2",
+      "legacy_service_code": "SINGAPORE-MATH",
+      "source_path": "/truongchuyen/Singapore/Scholarship/",
+      "git_path": "truongchuyen/Singapore/Scholarship/index.html",
+      "exists_in_snapshot": true,
+      "mapping_kind": "PROGRAMME_ENTRY",
+      "review_status": "PENDING_CONTENT_ALIGNMENT"
+    },
+    {
+      "course_id": "SG-SEC3",
+      "legacy_service_code": "SINGAPORE-MATH",
+      "source_path": "/truongchuyen/Singapore/Scholarship/",
+      "git_path": "truongchuyen/Singapore/Scholarship/index.html",
+      "exists_in_snapshot": true,
+      "mapping_kind": "PROGRAMME_ENTRY",
+      "review_status": "PENDING_CONTENT_ALIGNMENT"
+    },
+    {
+      "course_id": "SG-INT",
+      "legacy_service_code": "SINGAPORE-MATH",
+      "source_path": "/truongchuyen/Singapore/#classes",
+      "git_path": "truongchuyen/Singapore/index.html",
+      "exists_in_snapshot": true,
+      "mapping_kind": "PROGRAMME_ENTRY",
+      "review_status": "PENDING_CONTENT_ALIGNMENT"
+    },
+    {
+      "course_id": "IB-MAT",
+      "legacy_service_code": "IB-MATH",
+      "source_path": "/truongchuyen/lienhe/?service=IB-MATH#inquiry",
+      "git_path": "truongchuyen/lienhe/index.html",
+      "exists_in_snapshot": true,
+      "mapping_kind": "PROGRAMME_ENTRY",
+      "review_status": "PENDING_CONTENT_ALIGNMENT"
+    },
+    {
+      "course_id": "IB-PHY",
+      "legacy_service_code": "IB-PHYSICS",
+      "source_path": "/truongchuyen/lienhe/?service=IB-PHYSICS#inquiry",
+      "git_path": "truongchuyen/lienhe/index.html",
+      "exists_in_snapshot": true,
+      "mapping_kind": "PROGRAMME_ENTRY",
+      "review_status": "PENDING_CONTENT_ALIGNMENT"
+    },
+    {
+      "course_id": "AL-MAT",
+      "legacy_service_code": "ALEVEL-MATH",
+      "source_path": "/truongchuyen/lienhe/?service=ALEVEL-MATH#inquiry",
+      "git_path": "truongchuyen/lienhe/index.html",
+      "exists_in_snapshot": true,
+      "mapping_kind": "PROGRAMME_ENTRY",
+      "review_status": "PENDING_CONTENT_ALIGNMENT"
+    },
+    {
+      "course_id": "AL-FM",
+      "legacy_service_code": "ALEVEL-MATH",
+      "source_path": "/truongchuyen/lienhe/?service=ALEVEL-MATH#inquiry",
+      "git_path": "truongchuyen/lienhe/index.html",
+      "exists_in_snapshot": true,
+      "mapping_kind": "PROGRAMME_ENTRY",
+      "review_status": "PENDING_CONTENT_ALIGNMENT"
+    },
+    {
+      "course_id": "AL-PHY",
+      "legacy_service_code": "ALEVEL-PHYSICS",
+      "source_path": "/truongchuyen/lienhe/?service=ALEVEL-PHYSICS#inquiry",
+      "git_path": "truongchuyen/lienhe/index.html",
+      "exists_in_snapshot": true,
+      "mapping_kind": "PROGRAMME_ENTRY",
+      "review_status": "PENDING_CONTENT_ALIGNMENT"
+    },
+    {
+      "course_id": "IG-MAT",
+      "legacy_service_code": "IGCSE",
+      "source_path": "/truongchuyen/lienhe/?service=IGCSE#inquiry",
+      "git_path": "truongchuyen/lienhe/index.html",
+      "exists_in_snapshot": true,
+      "mapping_kind": "PROGRAMME_ENTRY",
+      "review_status": "PENDING_CONTENT_ALIGNMENT"
+    },
+    {
+      "course_id": "IG-PHY",
+      "legacy_service_code": "IGCSE",
+      "source_path": "/truongchuyen/lienhe/?service=IGCSE#inquiry",
+      "git_path": "truongchuyen/lienhe/index.html",
+      "exists_in_snapshot": true,
+      "mapping_kind": "PROGRAMME_ENTRY",
+      "review_status": "PENDING_CONTENT_ALIGNMENT"
+    },
+    {
+      "course_id": "ADV-11",
+      "legacy_service_code": "COACHING",
+      "source_path": "/truongchuyen/lienhe/?service=COACHING#inquiry",
+      "git_path": "truongchuyen/lienhe/index.html",
+      "exists_in_snapshot": true,
+      "mapping_kind": "SERVICE_ENTRY",
+      "review_status": "PENDING_CONTENT_ALIGNMENT"
+    },
+    {
+      "course_id": "SG-SCH",
+      "legacy_service_code": "SG-SCHOOL",
+      "source_path": "/truongchuyen/Singapore/",
+      "git_path": "truongchuyen/Singapore/index.html",
+      "exists_in_snapshot": true,
+      "mapping_kind": "SERVICE_ENTRY",
+      "review_status": "PENDING_CONTENT_ALIGNMENT"
+    },
+    {
+      "course_id": "SG-UNI",
+      "legacy_service_code": "SG-UNI",
+      "source_path": "/truongchuyen/Singapore/",
+      "git_path": "truongchuyen/Singapore/index.html",
+      "exists_in_snapshot": true,
+      "mapping_kind": "SERVICE_ENTRY",
+      "review_status": "PENDING_CONTENT_ALIGNMENT"
+    },
+    {
+      "course_id": "TCH-MEN",
+      "legacy_service_code": "TEACHER-MATH-EN",
+      "source_path": "/truongchuyen/lienhe/?service=TEACHER-MATH-EN#inquiry",
+      "git_path": "truongchuyen/lienhe/index.html",
+      "exists_in_snapshot": true,
+      "mapping_kind": "SERVICE_ENTRY",
+      "review_status": "PENDING_CONTENT_ALIGNMENT"
+    },
+    {
+      "course_id": "RES-MEN",
+      "legacy_service_code": "STUDENT-RESEARCH",
+      "source_path": "/truongchuyen/lienhe/?service=STUDENT-RESEARCH#inquiry",
+      "git_path": "truongchuyen/lienhe/index.html",
+      "exists_in_snapshot": true,
+      "mapping_kind": "SERVICE_ENTRY",
+      "review_status": "PENDING_CONTENT_ALIGNMENT"
+    },
+    {
+      "course_id": "SUP-OTH",
+      "legacy_service_code": "OTHER",
+      "source_path": "/truongchuyen/lienhe/?service=OTHER#inquiry",
+      "git_path": "truongchuyen/lienhe/index.html",
+      "exists_in_snapshot": true,
+      "mapping_kind": "SERVICE_ENTRY",
+      "review_status": "PENDING_CONTENT_ALIGNMENT"
+    }
+  ]
+}
