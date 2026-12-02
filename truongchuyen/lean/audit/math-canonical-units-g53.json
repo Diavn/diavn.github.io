@@ -1,0 +1,206 @@
+{
+  "schema_version": "proposal-0.1",
+  "status": "STAGING_REVIEW_ONLY_NOT_RELEASE_ALLOWLIST",
+  "audit_date": "2026-12-02",
+  "source_audit": "math-unification-g51.json",
+  "units": [
+    {
+      "unit_ref": "G52-U01",
+      "knowledge_id": "COMB-EXTREM-01",
+      "owner": "GRAPH-G05",
+      "prerequisites": [
+        "COMB-GRAPH-01",
+        "ALG-INEQ-01"
+      ],
+      "lessons": [
+        "GRAPH-G05",
+        "ADV-COMB-06",
+        "XG-01"
+      ],
+      "families": [
+        {
+          "members": [
+            "ADV-COMB-06.1",
+            "G05.01"
+          ],
+          "relation": "same_evidence_family",
+          "preferred": "G05.01"
+        },
+        {
+          "members": [
+            "G05.05",
+            "XG-01.05"
+          ],
+          "relation": "alternative_method_of",
+          "preferred": "G05.05"
+        }
+      ],
+      "revision_candidate": "XG-01.05@v1.1.0",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "unit_ref": "G52-U02",
+      "knowledge_id": "COMB-RECUR-01",
+      "owner": "SEQ-02B",
+      "prerequisites": [
+        "ALG-SEQ-01",
+        "COMB-COUNT-01",
+        "PROOF-IND-01"
+      ],
+      "lessons": [
+        "SEQ-02B",
+        "ADV-COMB-01",
+        "ADV-COMB-02",
+        "XG-02"
+      ],
+      "families": [
+        {
+          "members": [
+            "ADV-COMB-02.3",
+            "SEQ-02B:5.1"
+          ],
+          "relation": "alternative_method_of",
+          "preferred": "SEQ-02B:5.1"
+        },
+        {
+          "members": [
+            "ADV-COMB-01.4",
+            "XG-02.01"
+          ],
+          "relation": "specialization_of",
+          "preferred": "ADV-COMB-01.4"
+        }
+      ],
+      "revision_candidate": "XG-02.01@v1.1.0",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "unit_ref": "G52-U03",
+      "knowledge_id": "GEO-TRANS-ROT-01",
+      "owner": "A01-C03-S2",
+      "prerequisites": [
+        "GEO-SIM-01",
+        "GEO-COORD-01"
+      ],
+      "lessons": [
+        "A01-C03-S1",
+        "A01-C03-S2",
+        "XG-05"
+      ],
+      "families": [
+        {
+          "members": [
+            "C03-S1-E19",
+            "C03-S2-E09"
+          ],
+          "relation": "same_evidence_family",
+          "preferred": "C03-S2-E09"
+        }
+      ],
+      "revision_candidate": null,
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "unit_ref": "G53-U04",
+      "knowledge_id": "NUM-DIO-01",
+      "owner": "NUM-03 (proposed editorial link, not existing owner for NUM-DIO-01)",
+      "prerequisites": [
+        "NUM-PRIME-01",
+        "NUM-MOD-01"
+      ],
+      "lessons": [
+        "NUM-03",
+        "XG-03"
+      ],
+      "families": [
+        {
+          "members": [
+            "NUM-03.06",
+            "G53-U04-P2"
+          ],
+          "relation": "generalization_of",
+          "preferred": null
+        }
+      ],
+      "practice": [
+        "G53-U04-P1",
+        "G53-U04-P2",
+        "G53-U04-P3"
+      ],
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "unit_ref": "G53-U05",
+      "knowledge_id": "ALG-INEQ-ADV-01",
+      "owner": "ADV-ALG-04",
+      "prerequisites": [
+        "ALG-INEQ-01",
+        "ALG-FUNC-01"
+      ],
+      "lessons": [
+        "ADV-ALG-04",
+        "XG-04"
+      ],
+      "families": [
+        {
+          "members": [
+            "XG-04.06",
+            "G53-U05-P1"
+          ],
+          "relation": "generalization_of",
+          "preferred": null
+        }
+      ],
+      "practice": [
+        "G53-U05-P1",
+        "G53-U05-P2",
+        "G53-U05-P3"
+      ],
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "unit_ref": "G53-U06",
+      "knowledge_id": "GEO-TRI-CEVA-01",
+      "owner": "A01-C01-S3",
+      "prerequisites": [
+        "GEO-AREA-RATIO-01",
+        "GEO-TRI-AREA-01"
+      ],
+      "related_knowledge_ids": [
+        "GEO-TRI-MEN-01"
+      ],
+      "lessons": [
+        "A01-C01-S3",
+        "XG-05"
+      ],
+      "families": [
+        {
+          "members": [
+            "A01-C01-S3",
+            "G53-U06-P1"
+          ],
+          "relation": "boundary_case_extension",
+          "preferred": null
+        }
+      ],
+      "practice": [
+        "G53-U06-P1",
+        "G53-U06-P2",
+        "G53-U06-P3"
+      ],
+      "status": "PROPOSED_NOT_APPROVED"
+    }
+  ],
+  "assessment_hold": [
+    "A01-C03-S2",
+    "A01-C05-S1"
+  ],
+  "notes": [
+    "Unit refs and practice labels are audit-local, not official IDs.",
+    "Proposed revision versions are not live versions.",
+    "Three bilingual units drafted locally from shared Markdown, PDFs not deployed.",
+    "G47 registry and permissions unchanged.",
+    "G5.3 adds 3 audit-local units and 9 practice labels; G5.2 unchanged. Relation names generalization_of and boundary_case_extension are review proposals, not production schema. No new UUID or production resource imported."
+  ],
+  "source_previous": "math-canonical-units-g52.json"
+}
