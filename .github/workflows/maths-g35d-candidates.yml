@@ -1,0 +1,35 @@
+name: G.3.5D.1 mathematics candidate build
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/maths-g35d-candidates.yml'
+      - 'truongchuyen/tests/build_g35d_candidates.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: maths-g35d-review-candidates
+  cancel-in-progress: true
+jobs:
+  reconstruct:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch the audited source snapshot
+        run: git fetch --no-tags --depth=1 origin de8ef5acce0a99a3a683cffdf754cd46d8d22d5b
+      - name: Install typesetting and inspection dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq pandoc texlive-xetex texlive-latex-extra texlive-fonts-recommended fonts-dejavu-core poppler-utils python3-bs4 python3-cairosvg python3-pil
+      - name: Reconstruct and check eight bilingual PDF candidates
+        run: |
+          /usr/bin/python3 truongchuyen/tests/build_g35d_candidates.py --out "$RUNNER_TEMP/candidate-review" --build "$RUNNER_TEMP/private-source"
+      - name: Upload review PDFs, checksums, crosswalk and contact sheets only
+        uses: actions/upload-artifact@v4
+        with:
+          name: g35d1-review-candidates
+          path: ${{ runner.temp }}/candidate-review/
+          if-no-files-found: error
+          retention-days: 30
