@@ -1,0 +1,57 @@
+{
+  "schema_version": "proposal-0.1",
+  "status": "STAGING_REVIEW_ONLY_NOT_RELEASE_ALLOWLIST",
+  "audit_date": "2026-12-02",
+  "source_previous": "math-learning-intelligence-g55.json",
+  "build_revision": "G56-B01",
+  "pipeline": "Markdown per language and role -> Pandoc AST -> TeX/PDF and HTML",
+  "scope": {
+    "codes": [
+      "XG-06",
+      "XG-07",
+      "XG-08",
+      "G52",
+      "G53",
+      "G54",
+      "G55"
+    ],
+    "document_variants": 16,
+    "bilingual_pairs": 8,
+    "pages": 74,
+    "pdf": 16,
+    "html": 16,
+    "tex": 16,
+    "parsed_ast": 16,
+    "source_pdf_html_label_mentions_each": 194,
+    "distinct_problem_labels": 56,
+    "layout_warnings": 0,
+    "existing_g47_registry_sha256_verified": 40,
+    "existing_resource_id_references_in_private_crosswalk": 12,
+    "negative_tests": [
+      "source_hash",
+      "asset_hash",
+      "public_visibility"
+    ]
+  },
+  "historical_recovery": {
+    "original_missing_candidates": 18,
+    "retained_local_candidates": 8,
+    "layout_correction_run": 46844672564,
+    "artifact_id": 15585149148,
+    "workflow_status": "success",
+    "artifact_downloaded_this_turn": false
+  },
+  "release_gates": {
+    "production_registry_import": false,
+    "public_deployment": false,
+    "independent_review": false,
+    "semantic_translation_equivalence": false,
+    "browser_lab_verification": false
+  },
+  "notes": [
+    "All outputs and source kept in private local archive; no protected diagnostic content or IDs in this projection.",
+    "Original content version unchanged; changed output bytes require an approved immutable resource version; no UUID reassignment or overwrites.",
+    "G55 student and teacher manuscripts separate; not generated from a unified item bank. Existing interactive labs excluded from rebuild.",
+    "Sparse ending pages remain; XG-01–05 and historical candidates not migrated."
+  ]
+}
