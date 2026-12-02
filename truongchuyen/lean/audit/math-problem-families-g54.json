@@ -1,0 +1,126 @@
+{
+  "schema_version": "proposal-0.1",
+  "status": "STAGING_REVIEW_ONLY_NOT_RELEASE_ALLOWLIST",
+  "audit_date": "2026-12-02",
+  "canonical_units_source": "math-canonical-units-g53.json",
+  "preserved_unit_count": 6,
+  "problem_families": [
+    {
+      "family_ref": "G54-F01",
+      "unit_refs": [
+        "G52-U01"
+      ],
+      "knowledge_ids": [
+        "COMB-EXTREM-01",
+        "COMB-GRAPH-01"
+      ],
+      "lesson_refs": [
+        "XG-01",
+        "GRAPH-G05"
+      ],
+      "relation": "strengthening_of",
+      "tasks": [
+        {
+          "ref": "G54-F01-P1",
+          "skill": "universal_bound"
+        },
+        {
+          "ref": "G54-F01-P2",
+          "skill": "sharpness_construction"
+        },
+        {
+          "ref": "G54-F01-P3",
+          "skill": "necessary_conditions_and_counterexample"
+        }
+      ],
+      "status": "PROPOSED_NOT_APPROVED",
+      "evidence_policy": "family_cluster_not_independent_repeats",
+      "course_ids": [
+        "MAT-L4",
+        "MAT-OLY"
+      ],
+      "proposed_difficulty": "L4_PLUS_EDITORIAL_ONLY"
+    },
+    {
+      "family_ref": "G54-F02",
+      "unit_refs": [
+        "G52-U02"
+      ],
+      "knowledge_ids": [
+        "COMB-RECUR-01",
+        "COMB-BINOM-01",
+        "PROOF-IND-01"
+      ],
+      "lesson_refs": [
+        "XG-02",
+        "XG-08"
+      ],
+      "relation": "generalization_of",
+      "tasks": [
+        {
+          "ref": "G54-F02-P1",
+          "skill": "two_derivations"
+        },
+        {
+          "ref": "G54-F02-P2",
+          "skill": "algorithm_and_optimality"
+        },
+        {
+          "ref": "G54-F02-P3",
+          "skill": "probability_model_assumptions"
+        }
+      ],
+      "status": "PROPOSED_NOT_APPROVED",
+      "evidence_policy": "family_cluster_not_independent_repeats",
+      "course_ids": [
+        "MAT-L4",
+        "MAT-OLY"
+      ],
+      "proposed_difficulty": "L4_PLUS_EDITORIAL_ONLY"
+    },
+    {
+      "family_ref": "G54-F03",
+      "unit_refs": [
+        "G53-U04",
+        "G53-U05"
+      ],
+      "knowledge_ids": [
+        "NUM-DIO-01",
+        "ALG-INEQ-ADV-01",
+        "COMB-RECUR-01"
+      ],
+      "lesson_refs": [
+        "XG-02",
+        "XG-04"
+      ],
+      "relation": "domain_transfer_of",
+      "tasks": [
+        {
+          "ref": "G54-F03-P1",
+          "skill": "greedy_correctness_and_certificate"
+        },
+        {
+          "ref": "G54-F03-P2",
+          "skill": "integer_vs_continuous_optimisation"
+        },
+        {
+          "ref": "G54-F03-P3",
+          "skill": "counterexample_and_dynamic_programming"
+        }
+      ],
+      "status": "PROPOSED_NOT_APPROVED",
+      "evidence_policy": "family_cluster_not_independent_repeats",
+      "course_ids": [
+        "MAT-L4",
+        "MAT-OLY"
+      ],
+      "proposed_difficulty": "L4_PLUS_EDITORIAL_ONLY"
+    }
+  ],
+  "notes": [
+    "Family and task refs are editorial review identifiers, not production-issued IDs.",
+    "Skills are descriptive labels, not official competency IDs. Relation names are proposals.",
+    "PDF and source kept in private review package; no production import or public release.",
+    "Three tasks in a family share a mathematical mechanism; use independent transfer evidence before making proficiency claims."
+  ]
+}
