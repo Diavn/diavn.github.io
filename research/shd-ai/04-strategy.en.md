@@ -395,3 +395,51 @@ RT1/RT2: narrow claims if PGJ fails to improve held-out prediction beyond profes
 Minimal data schema: pseudonymous participant_id, site_id, form_id, case_family, variant, order, initial_decision, final_decision, verification_code, rationale, confidence_pre/post, rater_id, J1–J4, missing_reason, package, scoring_minutes, criterion_id, criterion_score. Separate identity keys; log model/version or use fixed simulated advice; no real pupil identifiers in AI; consent and ethics approval before collection. Reserve unseen confirmation cases. Use historical TMT2097 records only with adequate permissions and design; do not infer uncollected evidence.
 
 Direct comparators: [Aldighrir (2026)](https://doi.org/10.1038/s41598-026-65021-6), [Auditable assessment redesign (2026)](https://doi.org/10.1007/s44217-026-02403-y). These reduce novelty of scale creation or trace collection alone. V1.6 prioritises behavioural prediction, distinctions from PCK/AI literacy, case dependence and evidence cost. V1.7: expand independent families and pilot forms, administration, anchor examples, preregistration plan, data dictionary and clearly labelled synthetic-data pipeline. Expert review, empirical data, psychometric results, separate manuscript revisions and Registry updates remain outstanding. **CONTINUE – VALIDATE.**
+
+
+---
+
+## 22. Experimental protocols and benchmark task bank — V1.7 (3 December 2026)
+
+**Status:** development kit v0.2 and technical smoke test using synthetic data. No expert validation, preregistration, ethics approval or new empirical data. Builds on sections 19–21 without changing seven strands, 35 studies or three flagships.
+
+### 22.1. Benchmark blueprint and allocation
+
+| Family | Topic | Target cognitive operation |
+|---|---|---|
+| M | Fractions | Reasoning and comparison |
+| S | Floating and sinking | Fair-test design |
+| C | Scratch loops | Discover algorithmic regularities |
+| A | AI-assisted assessment | Infer competence from evidence |
+| D | Area | Analyse and restructure shapes |
+| E | Electric circuits | Diagnose causes |
+| F | Programming conditions | Test boundary cases |
+| G | Data | Explain outlier effects |
+
+Eight families × four variants = 32 development cases, not 32 independent tasks. Four balanced forms; each participant completes eight cases, one variant per family and two per Q1–Q4 condition. Allocate forms within sites, randomise order and record actual order. Q2 has appropriate instructional intent but cannot be used unchanged when content is wrong. Experts independently review accuracy, fit, difficulty and error subtlety; conduct cognitive interviews and pilot before locking. Goal/prerequisite reversals are separate development tasks. Do not publish confirmation cases or scoring keys.
+
+### 22.2. Administration and scoring
+
+<div class="viz"><div class="flow-node"><strong>Case and learner profile</strong><span>Goals, prerequisites, context</span></div><div class="flow-arrow">↓</div><div class="flow-node"><strong>Initial judgment</strong><span>Rationale and confidence</span></div><div class="flow-arrow">↓</div><div class="flow-node"><strong>Fixed simulated GenAI advice</strong><span>Justified acceptance / adaptation / rejection</span></div><div class="flow-arrow">↓</div><div class="flow-node"><strong>Final decision, design and learning check</strong><span>Independent J1–J4 ratings, retain pre-adjudication scores</span></div><div class="flow-arrow">↓</div><div class="flow-node"><strong>Held-out criterion I</strong><span>Novel microteaching, raters blinded to predictor scores</span></div></div>
+
+J1–J4 use the 0–3 rubric in section 21; NA is not zero. Illustrative anchors range from critical omissions to adaptive evidence-based decisions; justified acceptance is legitimate. Pilot 5–8 minutes per case, two sessions if needed. Independent criterion I is provisionally a novel 10–12-minute microteaching task after 1–2 weeks, scored on a separate 0–4 rubric for content accuracy, elicitation, adaptive feedback and learning checks. Timing and rubric remain provisional. Two raters, blind to identity/other scores where feasible; avoid predictor–criterion contamination.
+
+### 22.3. Research protocol and preregistration
+
+RT1 compares M0 (subject knowledge, PCK, AI literacy, evaluative judgement, experience if measured) with M1 adding PGJ. RT5 compares P (product), L (lean evidence) and F (full evidence) against independent I. A separate consented artefact/log study is necessary; F is not a gold standard. Primary metric held-out MAE, secondary R², scoring time, reliability and subgroup errors. RT2 tests correctness × fit and goal/prerequisite sensitivity using person–family multilevel models. Lock N, margins, missingness and analysis before confirmation based on pilot and power analysis. Prediction is not causation; nonsignificance is not equivalence.
+
+### 22.4. Entirely synthetic pipeline smoke test
+
+**Not student observations or evidence of PGJ efficacy.** Local technical test across three scenarios: 240 synthetic persons per scenario, eight synthetic sites, eight cases per person and two simulated raters (3,840 ratings per scenario). Parameters are assumed, not calibrated for Vietnam; P/L/F are simulated proxy features, not real artefact ratings. Ridge with within-fold preprocessing and leave-one-site-out evaluation; site leakage check. Weighted kappa by domain; checks on balanced forms and score ranges.
+
+| Assumed scenario | MAE P | MAE L | MAE F | Illustrative gate |
+|---|---:|---:|---:|---|
+| Incremental value | 11.288 | 7.767 | 7.837 | Pass |
+| Negligible improvement | 8.684 | 8.612 | 8.587 | Fail |
+| Full logs contain essential information | 15.598 | 14.245 | 8.559 | Fail |
+
+Illustrative gate: lower paired site-bootstrap bound for MAE(P)–MAE(L) > 1; upper bound for MAE(L)–MAE(F) < 1; mean savings at least five minutes relative to F. **Margins and times are hypothetical, not empirical thresholds.** Conditional bootstrap uses fixed fitted predictions without refitting and only eight synthetic clusters; not a confirmatory interval. The smoke test distinguishes adverse scenarios but does not establish validity, statistical power, causal effects or transfer to unseen case families. No G-study, CFA/IRT, DIF or empirical analysis performed.
+
+### 22.5. Deliverables and governance
+
+Local kit contains 32 development variants, four form allocations, Vietnamese protocol, scoring anchors, blank CSV templates for responses, ratings, criterion, packages, experts and baseline, data dictionary, case-generation code, simulation code and smoke-test results. Do not publish the full kit on the website; independent confirmation cases are not yet built and must be kept confidential by experts. Obtain ethics approval and consent; separate identity keys, minimise data, no real pupil identifiers in AI. Label and segregate synthetic data. Current pipeline is a smoke test, not automatic ingestion of real-data templates. **CONTINUE – PILOT:** V1.8 prioritises multi-site planning, manipulation checks, rubric review, sample-size simulation informed by pilot parameters and quality control. Separate manuscripts and Registry have not been updated.
