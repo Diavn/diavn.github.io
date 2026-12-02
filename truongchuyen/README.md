@@ -24,3 +24,6 @@ GitHub Pages phải được bật cho nhánh `main` từ `/(root)` để thư m
 Nội dung: TS. Đặng Minh Tuấn. Website sử dụng liên kết tới nguồn ngoài; người đọc cần kiểm tra bản quyền và điều kiện truy cập tại trang gốc.
 
 Ngày cập nhật: 12/11/2026.
+
+## IR-02 · Intelligent Reasoning Studio (2026-12-02)
+Additive interdisciplinary module: parameter identifiability vs model-family discrimination, bounded-error experiment design and slope sensitivity. Original tasks, H1–H4, L1–L6, public transfer, 90-minute teaching sequence and proposed cross-links. Baseline ed18dc2d571442a242afccc82842e547e8589bbb. No changes to backend, student data, previous PDF or assessment keys. Teacher editions and unpublished alternate are delivered separately. Internal mathematical checks only; independent review/classroom pilot and live browser verification pending.
