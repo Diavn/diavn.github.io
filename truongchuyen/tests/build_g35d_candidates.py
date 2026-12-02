@@ -4,6 +4,7 @@ No website deployment, and no TeX sources are committed or uploaded."""
 import argparse, csv, hashlib, html, re, subprocess
 from pathlib import Path
 from bs4 import BeautifulSoup
+from xml.etree import ElementTree as ET
 import cairosvg
 from PIL import Image, ImageOps, ImageDraw
 
@@ -20,7 +21,7 @@ PREAMBLE = r"""\documentclass[11pt,a4paper]{article}
 \usepackage{fontspec,amsmath,amssymb,unicode-math,graphicx,float,xcolor,booktabs,longtable,array,hyperref,xurl,fancyhdr}
 \setmainfont{DejaVu Serif}
 \setsansfont{DejaVu Sans}
-\setmathfont{Latin Modern Math}
+\setmathfont{latinmodern-math.otf}
 \setkeys{Gin}{width=.86\linewidth,keepaspectratio}
 \floatplacement{figure}{H}
 \definecolor{accent}{HTML}{285F56}
@@ -30,6 +31,7 @@ PREAMBLE = r"""\documentclass[11pt,a4paper]{article}
 \setlength{\emergencystretch}{3em}
 \providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
 \providecommand{\pandocbounded}[1]{#1}
+\setcounter{secnumdepth}{0}
 \begin{document}
 """
 def run(cmd, **kwargs):
@@ -49,11 +51,24 @@ def parse(stem,lang,build):
     if not practice: raise ValueError(path+" missing practice")
     # Keep vector figures in static form, including original captions.
     figures=0
-    for svg in article.select("svg"):
+    article_raw=re.search(r"<article\b[^>]*>[\s\S]*?</article>",raw,re.I).group()
+    original_svgs=re.findall(r"<svg\b[\s\S]*?</svg>",article_raw,re.I)
+    if len(original_svgs)!=len(article.select("svg")):
+        raise ValueError(path+" SVG count mismatch")
+    for svg, original in zip(article.select("svg"),original_svgs):
         figures+=1
-        svg["xmlns"]="http://www.w3.org/2000/svg"
+        root=ET.fromstring(original)
+        vb=root.attrib.get("viewBox")
+        if vb:
+            dims=re.split(r"[,\s]+",vb.strip())
+            root.set("width",dims[2])
+            root.set("height",dims[3])
+        if not root.tag.startswith("{"):
+            root.set("xmlns","http://www.w3.org/2000/svg")
+        else:
+            ET.register_namespace("","http://www.w3.org/2000/svg")
         dest=build/(stem+"-"+lang+"-figure-"+str(figures)+".pdf")
-        cairosvg.svg2pdf(bytestring=str(svg).encode(),write_to=str(dest))
+        cairosvg.svg2pdf(bytestring=ET.tostring(root),write_to=str(dest))
         img=soup.new_tag("img",src=dest.name)
         img["alt"]=svg.get("aria-label","")
         svg.replace_with(img)
@@ -127,7 +142,7 @@ def main():
             notice=("Review candidate; reconstructed from audited HTML. Interactive labs remain online. Independent mathematical and bilingual review pending." if lang=="en" else "Bản ứng viên để rà soát; tái dựng từ HTML đã kiểm kê. Phòng thực hành tương tác ở bản trực tuyến. Chưa thẩm định toán học và song ngữ độc lập.")
             intro=convert(h("h1",name)+h("p",author)+h("p",notice)+h("p","Snapshot: "+SNAPSHOT)+h("p",str(expected)+" problem IDs"))
             tex=build/(slug+"-"+lang+".tex")
-            tex.write_text(PREAMBLE+intro+"\n"+r"\clearpage"+"\n"+("\n"+r"\clearpage"+"\n").join(chapter_tex)+"\n"+r"\clearpage"+"\n"+convert(h("h1","Complete solutions" if lang=="en" else "Lời giải toàn tập"))+"\n".join(solution_tex)+"\n"+r"\end{document}",encoding="utf-8")
+            tex.write_text(PREAMBLE+(r"\renewcommand{\figurename}{Hình}"+"\n" if lang=="vi" else "")+intro+"\n"+r"\clearpage"+"\n"+("\n"+r"\clearpage"+"\n").join(chapter_tex)+"\n"+r"\clearpage"+"\n"+convert(h("h1","Complete solutions" if lang=="en" else "Lời giải toàn tập"))+"\n".join(solution_tex)+"\n"+r"\end{document}",encoding="utf-8")
             for attempt in range(2):
                 proc=subprocess.run(["xelatex","-interaction=nonstopmode","-halt-on-error",tex.name],cwd=build,text=True,capture_output=True)
                 if proc.returncode: raise RuntimeError(proc.stdout[-8000:])
