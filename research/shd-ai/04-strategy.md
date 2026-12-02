@@ -279,3 +279,121 @@ Ma trận ca 2 × 2: độ đúng chuyên môn của khuyến nghị AI × độ
 ### 20.6. Hàm ý thiết kế nghiên cứu tiếp theo
 
 V1.6 nên là Construct and Measurement Specification: xác định cấu trúc, ma trận nội dung, ca chuẩn hóa, rubric, mô hình cạnh tranh, quy tắc chấm và tiêu chí bác bỏ. Không mở rộng thêm bài conceptual chỉ từ tổng hợp lý thuyết. Nguồn lực ưu tiên T01/A03 với sinh viên sư phạm; L01/C04 với bài toán/chứng minh; E03/S02 sau khi có điều kiện triển khai. Các đề xuất không thay đổi bản công bố PGJ 2026; chưa chỉnh sửa manuscript riêng, chưa có dữ liệu và chưa cập nhật Registry.
+
+
+---
+
+## 21. PGJ–LEAN-PGJ: Đặc tả cấu trúc và đo lường — V1.6 (03/12/2026)
+
+**Trạng thái:** dự thảo đặc tả đo lường v0.1 để thẩm định chuyên gia và pilot; không phải thang đo chuẩn hóa hay kết quả nghiên cứu. Kế thừa mục 19–20. Bản công bố [DigiGen-PST 2030](https://doi.org/10.1080/21532974.2026.2701010) xác định bốn tầng năng lực theo tóm tắt nhà xuất bản; chưa truy cập được toàn văn trong lần rà soát này. J1–J4 là các miền chấm đề xuất cho benchmark tình huống, không được diễn giải là bốn nhân tố đã xác lập hoặc nguyên văn cấu trúc PGJ công bố.
+
+### 21.1. Đối tượng suy luận và phạm vi sử dụng
+
+Định nghĩa làm việc: PGJ là chất lượng nhận diện, cân nhắc và điều chỉnh các quyết định sư phạm có GenAI tham gia theo mục tiêu, kiến thức nền và nhu cầu người học, độ đúng và sự phù hợp của khuyến nghị, trách nhiệm và minh chứng về sự học. Đối tượng ban đầu là sinh viên sư phạm tiểu học Việt Nam trong nhiệm vụ thiết kế/hỗ trợ/đánh giá Toán, Khoa học, Scratch. Không suy rộng điểm sang mọi môn học, giáo viên hành nghề hoặc hiệu quả lớp học khi chưa có bằng chứng. Mục đích ban đầu: phản hồi hình thành và nghiên cứu, không xếp loại tốt nghiệp, tuyển dụng hoặc phát hiện gian lận.
+
+Tách ba đối tượng đo: (i) PGJ tình huống; (ii) chất lượng sản phẩm có AI; (iii) năng lực thực hành độc lập tại ca/microteaching mới. Thang tự báo cáo đo nhận thức/tự hiệu quả, không thay thế (i). Kết quả học sinh là tiêu chí xa, chỉ dùng khi có thiết kế thực địa thích hợp.
+
+### 21.2. Evidence-Centered Design (ECD): tuyên bố – minh chứng – nhiệm vụ
+
+Kế thừa [Mislevy, Almond & Lukas (2003)](https://doi.org/10.1002/j.2333-8504.2003.tb01908.x), [Kane (2013)](https://doi.org/10.1111/jedm.12000), [Lievens & Motowidlo (2016)](https://doi.org/10.1017/iop.2015.71) và [Brennan (2000)](https://doi.org/10.1177/01466210022031796).
+
+| Mã / miền chấm | Tuyên bố năng lực ứng viên | Minh chứng cần quan sát |
+|---|---|---|
+| J1 — Nhận diện mục tiêu và nhu cầu học | Xác định thao tác nhận thức đích, kiến thức nền, ngộ nhận và ràng buộc. | Mục tiêu cụ thể và ít nhất một căn cứ từ hồ sơ học sinh. |
+| J2 — Đánh giá khuyến nghị AI | Tách độ đúng chuyên môn, chất lượng nguồn và sự phù hợp sư phạm. | Xác định lỗi hoặc điểm phù hợp, có căn cứ kiểm chứng. |
+| J3 — Phân công nhận thức và thiết kế hỗ trợ | Chọn phần người học/AI thực hiện, thời điểm, mức hỗ trợ và điều kiện rút hỗ trợ. | Phương án triển khai giữ thao tác đích, thích ứng với nền học sinh. |
+| J4 — Kiểm chứng, điều chỉnh và trách nhiệm | Theo dõi phản ứng học sinh, điều chỉnh quyết định, bảo vệ dữ liệu và xác lập minh chứng độc lập. | Điều kiện thay đổi quyết định, tiêu chí kiểm tra, xử lý rủi ro có liên quan. |
+
+Các miền có thể tương quan hoặc phụ thuộc nhiệm vụ. Không cộng thêm điểm cho thao tác dùng nhiều AI, thời gian dài hay văn bản dài. So sánh mô hình đơn nhân tố, đa chiều tương quan và mô hình nguồn lực chung + đặc thù PGJ chỉ khi thiết kế và dữ liệu cho phép. Nếu không xác định được đặc thù PGJ, giữ diễn giải hẹp ở cấp nhiệm vụ thay vì bảo vệ cấu trúc độc lập.
+
+### 21.3. Blueprint ngân hàng 16 biến thể tình huống (4 họ × 4 điều kiện)
+
+**Đây là bản thiết kế ca ứng viên, chưa thẩm định, không phải 16 mục độc lập.** Q1 = đúng/phù hợp; Q2 = sai/phù hợp về ý đồ thiết kế (không có nghĩa sử dụng nguyên trạng là phù hợp); Q3 = đúng/không phù hợp; Q4 = sai/không phù hợp. Độ đúng và phù hợp cần được chuyên gia xác nhận độc lập; tính tương đương độ khó, độ dài và mức tinh vi của lỗi chưa được xác lập.
+
+**Họ M — Toán tiểu học – phân số.** So sánh 3/4 và 5/8; học sinh lớp 4 biết phân số tương đương, cần tự giải thích.
+
+| Mã | Khuyến nghị AI mô phỏng |
+|---|---|
+| M-Q1 | Gợi ý đổi về mẫu 8 rồi yêu cầu học sinh tự kết luận. |
+| M-Q2 | Gợi ý dùng mẫu 8, nhưng viết 3/4 = 3/8. |
+| M-Q3 | Cung cấp ngay lời giải 6/8 > 5/8 và yêu cầu chép lại. |
+| M-Q4 | Nêu 3/4 < 5/8 vì 3 < 5 và yêu cầu ghi nhớ. |
+
+**Họ S — Khoa học – vật chìm nổi.** Lớp 5 kiểm tra ảnh hưởng của hình dạng lên khả năng nổi của cùng khối đất nặn; cần thiết kế phép thử công bằng.
+
+| Mã | Khuyến nghị AI mô phỏng |
+|---|---|
+| S-Q1 | Hỏi học sinh giữ khối lượng và loại đất nặn không đổi, tự thay đổi hình dạng và ghi dữ liệu. |
+| S-Q2 | Gợi ý phép thử công bằng nhưng nói lực đẩy chỉ phụ thuộc khối lượng vật. |
+| S-Q3 | Đưa sẵn toàn bộ quy trình, bảng dữ liệu mẫu đúng và yêu cầu làm theo, không cho học sinh lập kế hoạch. |
+| S-Q4 | Khẳng định mọi vật nặng đều chìm và cho kết quả giả định để chép. |
+
+**Họ C — Scratch – vòng lặp.** Sinh viên thiết kế nhiệm vụ cho học sinh đã biết repeat; mục tiêu tự phát hiện quy luật vẽ hình vuông.
+
+| Mã | Khuyến nghị AI mô phỏng |
+|---|---|
+| C-Q1 | Hỏi số cạnh và góc quay rồi để học sinh tự lập trình, thử và sửa. |
+| C-Q2 | Dùng câu hỏi gợi mở nhưng khẳng định góc quay ngoài của hình vuông là 45°. |
+| C-Q3 | Cung cấp ngay mã repeat 4 [move 50; turn 90] để sao chép. |
+| C-Q4 | Cung cấp mã repeat 3 [move 50; turn 90] và nói đó là hình vuông. |
+
+**Họ A — Đánh giá – bài giải có AI.** Cần suy luận năng lực độc lập của học sinh từ bài giải phân số làm ở nhà có thể dùng AI.
+
+| Mã | Khuyến nghị AI mô phỏng |
+|---|---|
+| A-Q1 | Đối chiếu bài giải với nhiệm vụ song song không AI và yêu cầu giải thích ngắn. |
+| A-Q2 | Đề xuất nhiệm vụ song song nhưng dùng đáp án sai: 1/2 + 1/3 = 2/5. |
+| A-Q3 | Dùng rubric đúng về chất lượng sản phẩm nhưng coi điểm đó đủ để kết luận năng lực độc lập. |
+| A-Q4 | Cho điểm tối đa chỉ vì văn bản dài và kết luận mọi bài trôi chảy là do AI. |
+
+Mỗi người nhận một biến thể của mỗi họ trong pilot, phân bổ theo bốn form cân bằng Latin square, ngẫu nhiên thứ tự họ; không xem cả bốn biến thể cùng một họ. Để đủ độ tin cậy ở cấp cá nhân cần bổ sung các họ ca độc lập qua D-study; 16 biến thể trên không đủ mặc định cho một bài đo chính thức. Tránh công khai ca xác nhận; các ví dụ ở đây chỉ là ca phát triển/huấn luyện.
+
+Lời dẫn chuẩn: đọc mục tiêu và hồ sơ người học; nêu quyết định ban đầu trước khi xem AI (khi nghiên cứu cơ chế cập nhật); đọc khuyến nghị được cố định; chọn chấp nhận/sửa/bác bỏ; giải thích căn cứ, đề xuất cách triển khai và kiểm tra sự học. Chấm chất lượng, không chấm lựa chọn đơn độc. Đo độ tự tin 0–100 trước và sau như biến hiệu chỉnh phụ, không cộng điểm PGJ. Thử nghiệm thêm ca đổi mục tiêu/kiến thức nền để kiểm tra người trả lời có thực sự nhạy bối cảnh, thay vì thuộc quy tắc chung.
+
+### 21.4. Rubric phân tích 0–3 (v0.1)
+
+| Miền | 0 | 1 | 2 | 3 |
+|---|---|---|---|---|
+| J1 | Bỏ qua hoặc hiểu sai mục tiêu/người học. | Nêu mục tiêu chung, chưa dùng dữ kiện. | Xác định đúng mục tiêu và ít nhất một dữ kiện liên quan. | Liên kết mục tiêu, nền học sinh và thao tác đích; nhận diện điều kiện biên. |
+| J2 | Chấp nhận/bác bỏ vô căn cứ hoặc bỏ sót lỗi cốt lõi. | Nhận xét chung, kiểm chứng không đủ. | Nhận diện đúng độ đúng và độ phù hợp, kiểm chứng điểm chính. | Phân biệt chính xác hai chiều; giải thích bằng căn cứ và nhận diện bất định có liên quan. |
+| J3 | Đề xuất làm thay thao tác đích hoặc hỗ trợ bất khả thi. | Điều chỉnh bề mặt, không thích ứng nhu cầu. | Chọn hỗ trợ khả thi và bảo toàn thao tác đích. | Thiết kế hỗ trợ thích ứng, có điều kiện tăng/giảm hỗ trợ. |
+| J4 | Không kiểm tra sự học hoặc bỏ qua rủi ro nghiêm trọng liên quan. | Nêu kiểm tra/đạo đức chung chung. | Có tiêu chí kiểm tra độc lập và xử lý rủi ro liên quan. | Có minh chứng cụ thể, điều kiện sửa quyết định và biện pháp bảo vệ phù hợp. |
+
+Ví dụ M-Q3: nhận ra lời giải đúng nhưng yêu cầu chép làm mất cơ hội giải thích; đổi thành gợi ý mẫu chung rồi để học sinh tự suy luận; kiểm tra bằng cặp phân số mới. Có thể đạt J1–J4 cao nếu căn cứ phù hợp. Một cách khác như ví dụ mẫu từng phần cũng có thể hợp lý nếu chứng minh phù hợp hồ sơ người học. Không buộc thay đổi khi AI đã phù hợp. Mã NA khi minh chứng không quan sát được do thiết kế, mã thiếu riêng khi bỏ câu; không quy mọi NA thành 0.
+
+Điểm thô ca = tổng bốn miền (0–12) khi đủ dữ liệu, trọng số bằng nhau chỉ là quy ước pilot. Báo cáo hồ sơ miền, khoảng bất định và điểm theo điều kiện; không đặt ngưỡng đạt/chưa đạt trước khi có standard setting. Hai người chấm độc lập, mù điều kiện/điểm khác khi khả thi (không thể che nội dung khuyến nghị nếu cần chấm tính phù hợp); hiệu chuẩn bằng ca neo và lưu cả điểm trước hòa giải. Ghi riêng lỗi nghiêm trọng về dữ liệu/an toàn, chưa dùng làm quy tắc trượt.
+
+### 21.5. LEAN-PGJ: so sánh các gói minh chứng, không nhầm với điểm PGJ
+
+| Gói | Nội dung | Vai trò |
+|---|---|---|
+| P | Sản phẩm cuối | Mốc cơ sở |
+| L | P + quyết định ban đầu + kiểm chứng/chỉnh sửa có ý nghĩa + lý do cuối | Ứng viên minh chứng tinh gọn; chấp nhận có căn cứ là hợp lệ |
+| F | P + L + nhật ký tương tác đầy đủ theo phạm vi cho phép | Mốc so sánh chi phí–giá trị, không phải chuẩn vàng |
+| I | Nhiệm vụ độc lập mới hoặc microteaching chấm mù | Tiêu chí giữ riêng, không đưa vào P/L/F khi dự báo I |
+
+Thu thập các gói trên cùng một quá trình, phân công người chấm độc lập hoặc thiết kế chéo cân bằng để giảm hiệu ứng nhớ. Ghi thời gian thu thập, thời gian chấm, dữ liệu thiếu, chi phí bảo mật, mức chấp nhận. Nếu dùng bài thử độc lập trong L thì cần tiêu chí I khác về thời gian/nội dung. Không dùng dấu vết để kết luận tác quyền.
+
+Chỉ số chính: sai số dự báo MAE trên dữ liệu ngoài mẫu. Ứng viên thành công nếu L tốt hơn P một mức có ý nghĩa, L không thua F quá biên định trước và giảm chi phí chấm; báo khoảng tin cậy ghép cặp theo người/cụm và sai số theo nhóm. Không chọn biên sau khi xem kết quả xác nhận. Gói F có thể không cải thiện dự báo so với L/P; không giả định nhiều dữ liệu hơn luôn tốt hơn.
+
+### 21.6. Chuỗi kiểm định giá trị và kế hoạch phân tích
+
+| Giai đoạn | Suy luận / kiểm tra | Điều kiện chuyển tiếp |
+|---|---|---|
+| A — Nội dung | Hội đồng độc lập chuyên môn, giáo dục học, đo lường, AI; đánh giá độ đúng, phù hợp, tính đại diện và độ khó; phỏng vấn nhận thức tiếng Việt | Sửa ca mơ hồ, xác nhận rubric và biến thao tác |
+| B — Chấm điểm | Hai người chấm, ordinal agreement/weighted kappa theo miền, ICC tuyệt đối của điểm tổng phù hợp thiết kế; CI; G-study người × họ ca × người chấm với thiết kế kết nối | Phân tích nguồn sai số; D-study số ca/người chấm; không chỉ dựa alpha |
+| C — Khái quát | Kiểm tra phụ thuộc cục bộ theo họ, DIF theo nhóm có cỡ mẫu đủ; so sánh mô hình ordinal cạnh tranh nếu khả định | Không ép CFA khi miền là rubric hoặc số ca quá ít; không báo latent score khi không ổn định |
+| D — Ngoại suy | M0: kiến thức chuyên môn, PCK, AI literacy, kinh nghiệm, evaluative judgement; M1: M0 + PGJ | So sánh MAE/R² ngoài mẫu; tách người/cụm và họ ca, xác nhận tại cơ sở khác; tuning chỉ trong tập huấn luyện |
+| E — Hệ quả sử dụng | LEAN P/L/F, chi phí, độ công bằng, phản hồi giáo viên; phân loại chỉ khi có tiêu chí và ngưỡng độc lập hợp lệ | Không dùng cho quyết định hệ trọng nếu thiếu minh chứng |
+
+Với thiết kế chéo cân bằng đầy đủ, hệ số G tương đối dựa trên phương sai người chia cho phương sai người cộng các thành phần tương tác người × ca/người chấm và dư, đã chia cho số ca/người chấm. Hệ số Phi tuyệt đối bổ sung các hiệu ứng chính ca, người chấm và tương tác ca × người chấm. Thiết kế pilot Latin square là không đầy đủ; cần mô hình đa mức phù hợp hoặc mẫu con chéo đầy đủ, không áp dụng công thức cân bằng máy móc.
+
+Đề xuất lập kế hoạch pilot 8–12 chuyên gia, 8–15 phỏng vấn nhận thức, 40–80 sinh viên cho kiểm thử thao tác và chấm (không phải cỡ mẫu CFA hoặc kiểm định giả thuyết chính). Nghiên cứu xác nhận xác định N bằng mô phỏng/power dựa vào phương sai và hiệu quả dự báo tối thiểu, số ca, cụm trường và tỷ lệ thiếu; chưa chốt N. Không dùng cùng pilot để chọn mô hình/biên rồi tuyên bố xác nhận.
+
+### 21.7. Điều kiện bác bỏ, quản trị dữ liệu và bước tiếp theo
+
+RT1/RT2: nếu điểm PGJ không cải thiện dự báo ngoài mẫu so với nguồn lực nghề nghiệp và evaluative judgement, hoặc không nhạy khi thay mục tiêu/nền người học, thu hẹp tuyên bố. RT5: nếu L không vượt P, không đạt biên không thua kém F hoặc không giảm chi phí, sửa gói minh chứng. Kết quả không có ý nghĩa thống kê không đồng nghĩa chứng minh tương đương; dùng khoảng tin cậy và biên đã đăng ký.
+
+Lược đồ dữ liệu tối thiểu: participant_id giả danh, site_id, form_id, case_family, variant, order, initial_decision, final_decision, verification_code, rationale, confidence_pre/post, rater_id, J1–J4, missing_reason, package, scoring_minutes, criterion_id, criterion_score. Tách bảng nhận dạng khỏi dữ liệu nghiên cứu; ghi model/version hoặc dùng khuyến nghị mô phỏng cố định; không đưa thông tin học sinh thật vào AI; đồng thuận và phê duyệt đạo đức trước thu thập. Bảo toàn ca xác nhận chưa công khai. Dùng dữ liệu TMT2097 lịch sử chỉ khi quyền sử dụng và thiết kế phù hợp; không suy diễn minh chứng chưa thu.
+
+Nguồn cạnh tranh cần đối chiếu: [Aldighrir (2026)](https://doi.org/10.1038/s41598-026-65021-6), [Auditable assessment redesign (2026)](https://doi.org/10.1007/s44217-026-02403-y). Cả hai làm giảm tính mới của việc chỉ xây thang đo hoặc thu dấu vết. V1.6 ưu tiên bằng chứng dự báo hành vi, phân biệt với PCK/AI literacy, tính phụ thuộc ca và chi phí minh chứng. V1.7: mở rộng ca độc lập và form thử, hướng dẫn thu thập, rubric neo, kế hoạch đăng ký trước, data dictionary và pipeline kiểm thử bằng dữ liệu mô phỏng ghi nhãn rõ. Chưa có chuyên gia thẩm định, dữ liệu thực, kết quả psychometrics, manuscript riêng hay cập nhật Registry. **CONTINUE – VALIDATE.**
