@@ -137,3 +137,82 @@ One question can position the entire programme over the coming decade:
 > **How can education transform the growing intelligence of machines into the enduring development of human intelligence, agency, and potential?**
 
 This question encompasses PGJ without being limited to it, connects educational research with cognitive science, measurement, talent development and educational policy, and retains the humanistic purpose of the original interview.
+
+---
+
+## 19. Science of Learning × Human–AI Learning Design — 2 December 2026 update
+
+**Status: proposed theoretical and methodological integration (V1.4), not empirically validated.** This is a cross-cutting foundation for the seven existing strands, not an eighth strand or an established new theory. The 35 proposed studies and three flagships remain unchanged.
+
+### 19.1. Source and scope
+
+The presentation [Applying AI in Learning: Challenges and Opportunities from a Learning Design Perspective](https://www.canva.com/design/DAGoDwRvjHE/BM4AomPDFlIVI02i3us1eQ/view) motivates several themes: slides 13–20 on dependence and memory; 21–28 on thinking, cognitive load, desirable difficulties, illusions of understanding and metacognition; 29–35 on verification, bias and academic integrity; 36–45 on task design, differentiation, personalisation, feedback, creativity and responsible AI use; and 46–50 on human roles and skills. These themes were identified from an overview of 51 slides; small print, numerical claims and the original bibliography could not be fully verified. The principles, citations and hypotheses below are an independent synthesis, not a transcript or claims attributed verbatim to the presenter.
+
+### 19.2. Theory–mechanism–design–evidence matrix
+
+| Foundation | Mechanism and design technique | Observable PGJ decision | Validation evidence |
+|---|---|---|---|
+| Cognitive architecture and CLT — [Sweller et al., 2019](https://doi.org/10.1007/s10648-019-09465-5) | Reduce extraneous processing, manage complexity relative to prior knowledge; worked examples, completion problems, fading | Distinguish target operations from delegable ancillary operations | Solution quality, subjective effort, conceptual errors, transfer |
+| Retrieval and distributed practice — [Roediger & Karpicke, 2006](https://doi.org/10.1111/j.1467-9280.2006.01693.x); [Dunlosky et al., 2013](https://doi.org/10.1177/1529100612453266) | Unaided retrieval, spacing, conditional interleaving | Decide when answers are revealed and when retrieval precedes AI | Retention after 1–4 weeks and transfer, not only in-session scores |
+| Desirable difficulties and learning versus performance — [Soderstrom & Bjork, 2015](https://doi.org/10.1177/1745691615569000) | Calibrate challenge; avoid overload and substitution | Select sufficient hints; provide complete examples where novices lack prerequisites | Prior knowledge × assistance × delayed outcomes |
+| ICAP and generative sense-making — [Chi & Wylie, 2014](https://doi.org/10.1080/00461520.2014.965823); [Fiorella, 2023](https://doi.org/10.1007/s10648-023-09769-7) | Self-explanation, visualisation, prediction, counterexamples, constructive dialogue | Check whether the learner or AI performs the constructive operation | Coded explanations, reconstruction and novel problem transformations |
+| Productive failure and the assistance dilemma — [Sinha & Kapur, 2021](https://doi.org/10.3102/00346543211019105); [Koedinger & Aleven, 2007](https://doi.org/10.1007/s10648-007-9049-0) | Problem solving followed by consolidation; balance giving and withholding information | Select assistance timing, level and stopping rules | Productive errors, consolidation quality, transfer by prior knowledge |
+| Metacognition and self-regulation — [Koriat & Bjork, 2005](https://doi.org/10.1037/0278-7393.31.2.187); [CLT–SRL synthesis](https://doi.org/10.1007/s10648-020-09576-4) | Predict unaided performance before testing; calibration feedback | Recognise fluency-based illusions and require verification | Confidence–accuracy bias, discrimination, strategy adjustment |
+| Learning Design — [Biggs, 1996](https://doi.org/10.1007/BF00138871); [Laurillard, 2012 – Teaching as a Design Science](https://itali.uq.edu.au/teaching-guidance/principles-learning/guiding-theories-and-frameworks/teaching-frameworks-and-models) | Align outcomes, activities and assessment; acquisition, practice, discussion, inquiry, collaboration and production | Differentiate by purpose, not merely difficulty or Bloom labels | Outcome–activity–evidence mapping, enactment and learning |
+| Cognitive offloading and hybrid intelligence — [Risko & Gilbert, 2016](https://doi.org/10.1016/j.tics.2016.07.002); [Cukurova, 2025](https://doi.org/10.1111/bjet.13514) | Purposeful cognitive division of labour and complementary human–AI capability | Delegate ancillary work while preserving target operations; assess collaboration as well | Selected traces, decision quality, assisted and independent performance |
+| Assessment validity and evaluative judgement — [Kane, 2013](https://doi.org/10.1111/jedm.12000); [Bearman et al., 2024](https://eric.ed.gov/?id=EJ1438704) | Define intended capability and gather appropriate evidence | Avoid equating polished outputs with independent competence; recognise augmented competence | Scoring reliability, out-of-sample prediction, misclassification and fairness |
+
+Modern CLT does not treat germane load simply as a separate burden to maximise; it concerns allocation of limited cognitive resources to learning-relevant processing. Desirable difficulty is not maximal difficulty. Bloom's taxonomy classifies objectives, not an empirical rule about which cognitive levels AI may support. Interaction traces do not automatically demonstrate internal cognition and must be triangulated with performance.
+
+### 19.3. GenAI evidence and rival approaches (through 2 December 2026)
+
+| Study | Implication and boundary |
+|---|---|
+| [Bastani et al., 2025, PNAS](https://doi.org/10.1073/pnas.2422633122) and [Kestin et al., 2025, Scientific Reports](https://doi.org/10.1038/s41598-025-97652-6) | Assistance design matters; neither experiment establishes a universal long-term law |
+| [Fan et al., 2025, BJET](https://doi.org/10.1111/bjet.13544); [GenAI and SRL, Computers & Education](https://doi.org/10.1016/j.compedu.2025.105465) | Measure self-regulation and independent outcomes rather than treating perceived ease as competence |
+| [Meta-analysis of experimental studies, Educational Research Review, 2025](https://doi.org/10.1016/j.edurev.2025.100714); [STEM evidence and interpretational limits, 2026](https://doi.org/10.1007/s10462-026-11665-9) | Positive evidence exists, but results vary by design and outcome; erosion is not inevitable |
+| [Augmentation or Erosion?, Educational Psychology Review, 2026](https://doi.org/10.1007/s10648-026-10224-6); [Retrieval Interruption Framework, 2026](https://www.mdpi.com/2227-7102/16/8/1179) | Direct conceptual competitors on offloading and target-process preservation; independent-first advice alone is not novel |
+| [Yan, 2026](https://doi.org/10.3389/fpsyg.2026.1936522) | Independent judgment before AI advice has been tested with preservice teachers; examine authentic transfer, persistence and calibrated acceptance/rejection |
+| [Weidlich, 2026](https://doi.org/10.1080/02602938.2026.2734795); [Auditable assessment redesign, 2026](https://doi.org/10.1007/s44217-026-02403-y) | Assessment inference and process evidence are already studied; LEAN-PGJ should focus on out-of-sample incremental value, cost and misclassification |
+| [Teachers' GenAI professional competence scale, 2026](https://doi.org/10.1038/s41598-026-65021-6) | Pedagogical GenAI judgment appears in another scale; test construct distinctions, discriminant validity and behavioural prediction, not relabelling |
+
+This is a targeted integrative review, not a systematic review. Candidate novelty concerns jointly testing teacher judgment, design quality, learner cognitive activity and independent outcomes, while examining evidential diagnosticity at each link. The causal chain is not established.
+
+### 19.4. Integrating PGJ, LEAN-PGJ and SHD-AI
+
+<div class="viz"><div class="flow-grid"><div class="flow-node"><strong>PGJ</strong><span>Judge purpose, timing, assistance, verification and responsibility</span></div><div class="flow-node"><strong>Learning Design</strong><span>Allocate target cognitive operations between human and AI</span></div><div class="flow-node"><strong>Science of Learning</strong><span>Retrieval, explanation, reconstruction and self-regulation</span></div><div class="flow-node"><strong>SHD-AI</strong><span>Independent and augmented competence, transfer and equity</span></div></div><div class="flow-arrow">↓</div><div class="flow-node"><strong>LEAN-PGJ — cross-cutting evidence layer</strong><span>Initial decision · verification/revision · final rationale · independent transfer challenge</span></div><p class="caption">Hypothesised architecture; links require empirical testing and are not established causal effects.</p></div>
+
+PGJ remains a judgment component of DigiGen-PST 2030 ([Dang, 2026](https://doi.org/10.1080/21532974.2026.2701010)), not a replacement for disciplinary knowledge, PCK/TPACK or self-regulated learning. Learning Design instantiates decisions in tasks; Science of Learning supplies candidate mechanisms. LEAN-PGJ operationalises and tests parsimonious evidence, rather than becoming a validated scale simply by incorporating theory.
+
+**Candidate design protocol:** identify target competence → identify indispensable cognitive operations → allocate human/AI work relative to prior knowledge → choose assistance, timing and fading → verify and explain → assess independent and augmented capability according to intended outcomes → revise the design. The protocol is iterative and does not require every task to begin without AI.
+
+### 19.5. Mapping to the seven existing strands
+
+| Strand | Existing IDs | Design extension and primary outcomes |
+|---|---|---|
+| Learning sciences | L01–L05 | Attempt or study examples according to expertise; retrieval, self-explanation, proof reconstruction, delayed testing |
+| Assessment science | A01–A05 | Parallel assisted/unaided tasks; reliability, incremental evidence validity and misclassification |
+| Teacher education | T01–T05 | Authentic cases with subtly correct/incorrect AI advice; goals, learner diagnosis, assistance decisions and independent microteaching |
+| Creativity and talent | C01–C05 | Independent alternatives, AI critique and proof transformation; quality, diversity and responsiveness to fading |
+| Equity | E01–E05 | Distribution of opportunities for retrieval, feedback and higher-order thinking by prior knowledge, resources and language |
+| Relational pedagogy | H01–H05 | Human/AI feedback, agency and motivation; reinvestment of teacher time |
+| Agentic AI | S01–S05 | Error diagnosis, graduated hints, fading, overload detection and teacher escalation; assess learning rather than answer accuracy alone |
+
+### 19.6. Four falsifiable candidate predictions
+
+| ID | Prediction | Disconfirmation or competing explanation |
+|---|---|---|
+| LD1 | Preserving target cognitive operations improves delayed transfer relative to direct AI solutions with comparable time and content | No educationally meaningful benefit; effects explained by practice time or prior knowledge; novices may benefit more from worked examples |
+| LD2 | Scenario-based PGJ predicts design and enactment beyond PCK, AI literacy and experience | No out-of-sample incremental prediction or lack of distinction from PCK/AI literacy |
+| LD3 | Parsimonious process evidence partially restores the diagnosticity of AI-assisted artefacts | No improvement in prediction or classification on new samples; scoring cost exceeds benefit; unfair subgroup errors |
+| LD4 | Personalisation preserving opportunities to think reduces developmental disparities relative to direct assistance | No reduction or weaker learners fall behind; disparities explained by access, teacher or time on task |
+
+### 19.7. Priority experiments and minimal evidence
+
+**Study A — L01/L03/C04:** Randomised 2 × 2 design: early/late assistance × reconstruction/no reconstruction. Use equivalent content, time budgets and parallel tasks; stratify by prior knowledge. Primary outcome: unaided transfer at 2–4 weeks; secondary outcomes: retention, explanation, effort and assisted performance. Include a worked-example condition for novices if feasible. Preregister interaction tests, smallest educationally meaningful effects and fidelity checks.
+
+**Study B — T01/T03 + A02/A03:** Preservice teachers respond to primary mathematics/Scratch cases with valid or subtly misleading AI recommendations. Use behaviourally anchored rubrics and condition-blind raters. Compare product-only prediction of subsequent practice with models adding four LEAN-PGJ traces: (1) initial decision; (2) verification and a substantive revision; (3) rationale for accepting/rejecting advice; (4) independent response to a new case. If the new case is a criterion, keep it separate from predictors; if used as a predictor, obtain a later independent microteaching or case criterion. Compare reliability, prediction error, sensitivity/specificity at preregistered thresholds and scoring minutes. Control for PCK, AI literacy and prior knowledge. Traces are not definitive authorship evidence. Minimise, consent to and de-identify data collection.
+
+**Study C — E03/S02:** Pilot differentiated lower-secondary mathematics tutoring: controlled direct assistance versus diagnostic hints, self-explanation and fading; track actual learning opportunities and the distribution of independent outcomes by baseline knowledge. Randomise by classroom if deployed at classroom level and account for ICC in sample planning. Do not infer causal effects from cross-sectional PISA/TALIS.
+
+Proposed 2027 priority: develop the PGJ case bank and pilot Study B first, alongside a Study A pilot. Scale Study C only after feasibility, data access and ethics approval are established. Designs, hypotheses and priorities remain proposals; no new sample sizes, data or empirical results are claimed. **CONTINUE – REVISE:** integrate into existing studies rather than expanding the publication portfolio merely because additional theories have been identified.
