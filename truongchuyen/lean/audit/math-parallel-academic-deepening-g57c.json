@@ -1,0 +1,154 @@
+{
+  "schema_version": "proposal-0.1",
+  "date": "2026-12-02",
+  "previous": "math-stepwise-solutions-g57b.json",
+  "previous_status": "REVIEW_HOLD_NOT_RELEASE_ALLOWLIST",
+  "status": "REVIEW_HOLD_NOT_RELEASE_ALLOWLIST",
+  "scope": {
+    "units": 11,
+    "practice_tasks": 22,
+    "existing_XG_task_adaptations": 8,
+    "combined_reasoning_pdfs": 2,
+    "reasoning_pages": 46,
+    "workbooks": 2,
+    "workbook_pages": 22,
+    "chapter_pdf_extracts": 22,
+    "step_labels_per_language": 50,
+    "aligned_blocks_per_language": 61,
+    "solution_math_rows_per_language": 196,
+    "internal_checks": 23,
+    "schedule_parameter_combinations": 65,
+    "layout_warnings": 0
+  },
+  "units": [
+    {
+      "unit_ref": "G57C-U01",
+      "source": "XG-01",
+      "knowledge_ids": [
+        "COMB-EXTREM-01",
+        "COMB-GRAPH-01"
+      ],
+      "status": "PROPOSED_NOT_APPROVED",
+      "use_role": "practice",
+      "assessment_policy": "NOT_SECURE_DIAGNOSTIC"
+    },
+    {
+      "unit_ref": "G57C-U02",
+      "source": "XG-02",
+      "knowledge_ids": [
+        "COMB-RECUR-01",
+        "PROOF-IND-01"
+      ],
+      "status": "PROPOSED_NOT_APPROVED",
+      "use_role": "practice",
+      "assessment_policy": "NOT_SECURE_DIAGNOSTIC"
+    },
+    {
+      "unit_ref": "G57C-U03",
+      "source": "XG-03",
+      "knowledge_ids": [
+        "NUM-MOD-01",
+        "NUM-DIO-01"
+      ],
+      "status": "PROPOSED_NOT_APPROVED",
+      "use_role": "practice",
+      "assessment_policy": "NOT_SECURE_DIAGNOSTIC"
+    },
+    {
+      "unit_ref": "G57C-U04",
+      "source": "XG-04",
+      "knowledge_ids": [
+        "ALG-FUNC-01",
+        "ALG-INEQ-01"
+      ],
+      "status": "PROPOSED_NOT_APPROVED",
+      "use_role": "practice",
+      "assessment_policy": "NOT_SECURE_DIAGNOSTIC"
+    },
+    {
+      "unit_ref": "G57C-U05",
+      "source": "XG-05",
+      "knowledge_ids": [
+        "GEO-SIM-01",
+        "GEO-COORD-01"
+      ],
+      "status": "PROPOSED_NOT_APPROVED",
+      "use_role": "practice",
+      "assessment_policy": "NOT_SECURE_DIAGNOSTIC"
+    },
+    {
+      "unit_ref": "G57C-U06",
+      "source": "XG-06",
+      "knowledge_ids": [
+        "ALG-SEQ-01",
+        "COMB-RECUR-01"
+      ],
+      "status": "PROPOSED_NOT_APPROVED",
+      "use_role": "practice",
+      "assessment_policy": "NOT_SECURE_DIAGNOSTIC"
+    },
+    {
+      "unit_ref": "G57C-U07",
+      "source": "XG-07",
+      "knowledge_ids": [
+        "COMB-COUNT-01",
+        "COMB-BINOM-01",
+        "PROOF-COUNTER-01"
+      ],
+      "status": "PROPOSED_NOT_APPROVED",
+      "use_role": "practice",
+      "assessment_policy": "NOT_SECURE_DIAGNOSTIC"
+    },
+    {
+      "unit_ref": "G57C-U08",
+      "source": "XG-08",
+      "knowledge_ids": [
+        "COMB-GRAPH-01",
+        "ALG-SEQ-01"
+      ],
+      "status": "PROPOSED_NOT_APPROVED",
+      "use_role": "practice",
+      "assessment_policy": "NOT_SECURE_DIAGNOSTIC"
+    },
+    {
+      "unit_ref": "G57C-U09",
+      "source": "Singapore S1-C05 / TS01",
+      "knowledge_ids": [
+        "NUM-OPS-01",
+        "ALG-INEQ-01"
+      ],
+      "status": "PROPOSED_NOT_APPROVED",
+      "use_role": "practice",
+      "assessment_policy": "NOT_SECURE_DIAGNOSTIC"
+    },
+    {
+      "unit_ref": "G57C-U10",
+      "source": "Physics DIM-05 / TS01",
+      "knowledge_ids": [
+        "GEO-SIM-01",
+        "ALG-FUNC-01"
+      ],
+      "status": "PROPOSED_NOT_APPROVED",
+      "use_role": "practice",
+      "assessment_policy": "NOT_SECURE_DIAGNOSTIC"
+    },
+    {
+      "unit_ref": "G57C-U11",
+      "source": "International supplementary",
+      "knowledge_ids": [
+        "ALG-FUNC-01",
+        "PROOF-COUNTER-01"
+      ],
+      "status": "PROPOSED_NOT_APPROVED",
+      "use_role": "practice",
+      "assessment_policy": "NOT_SECURE_DIAGNOSTIC"
+    }
+  ],
+  "teaching_studio": "45-minute reusable script; 11 specific misconception/evidence records; no learner data",
+  "learning_intelligence": "formative evidence descriptors, no score conversion or API change",
+  "notes": [
+    "Atlas IDs checked against knowledge-data.js blob 52ccd8fc8eb5ff9d44b15831a6c7dea51545d074; cross-domain links are proposed, not syllabus coverage.",
+    "Supplements, not a complete migration of all existing XG problems. Preserve all legacy content and resource IDs.",
+    "Private PDF/TeX/HTML package held locally. No independent review, browser test, rights approval, production import or public release."
+  ]
+}
