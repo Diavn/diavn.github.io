@@ -10,3 +10,5 @@ Source review: 2026-12-02, official IB and Cambridge programme pages linked in c
 V1.1: 0606 (2025–27 assessment reference), official IB resource catalogue and licensed campus imagery. See ASSET-CREDITS.md. External photos remain a network dependency until local copies are archived. No third-party IB materials mirrored; copyright status must be cleared before ingest.
 
 V1.1.1: 12 original bilingual starter units (6 mathematics, 6 sciences/physics), 36 worked example/practice tasks and 12 inquiry prompts. Enrichment units, not an IB-prescribed sequence. Corrected three missing English translations. Shared CSS and central contact, no learner data stored. Static source checked; full browser/learning validation remains pending.
+
+Resource governance: ib-resource-register.html records 10 source/resource groups and edition/access status. No third-party archive mirrored. On migration retain rights metadata and use authorized private storage only. Campus images are remote; independent archive remains pending.

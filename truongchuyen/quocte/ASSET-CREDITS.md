@@ -4,3 +4,5 @@
 - University of Oxford — Mike Peel, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Radcliffe_Camera%2C_Oxford.jpg; licence https://creativecommons.org/licenses/by-sa/4.0/; display https://commons.wikimedia.org/wiki/Special:FilePath/Radcliffe_Camera%2C_Oxford.jpg?width=900. CSS crop/tint only.
 - University of Cambridge — Martinvl, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Kings_College_Cambridge_Chapel_from_the_river.jpg; licence https://creativecommons.org/licenses/by-sa/4.0/; display https://commons.wikimedia.org/wiki/Special:FilePath/Kings_College_Cambridge_Chapel_from_the_river.jpg?width=900. CSS crop/tint only.
 Remote images with local solid-colour fallback. For offline deployment, download licensed images to assets/ and replace URLs; retain attribution and licence, including share-alike for modified image files. No partnership implied.
+
+2026-12-02: author/licence metadata rechecked on Commons (Oxford via indexed source). Offline retrieval attempt failed because the execution environment could not resolve commons.wikimedia.org. No local image binary claimed. Retain original URLs and credits until a verified local archive is created.
