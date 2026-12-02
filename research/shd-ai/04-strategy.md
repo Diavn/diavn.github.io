@@ -397,3 +397,51 @@ RT1/RT2: nếu điểm PGJ không cải thiện dự báo ngoài mẫu so với 
 Lược đồ dữ liệu tối thiểu: participant_id giả danh, site_id, form_id, case_family, variant, order, initial_decision, final_decision, verification_code, rationale, confidence_pre/post, rater_id, J1–J4, missing_reason, package, scoring_minutes, criterion_id, criterion_score. Tách bảng nhận dạng khỏi dữ liệu nghiên cứu; ghi model/version hoặc dùng khuyến nghị mô phỏng cố định; không đưa thông tin học sinh thật vào AI; đồng thuận và phê duyệt đạo đức trước thu thập. Bảo toàn ca xác nhận chưa công khai. Dùng dữ liệu TMT2097 lịch sử chỉ khi quyền sử dụng và thiết kế phù hợp; không suy diễn minh chứng chưa thu.
 
 Nguồn cạnh tranh cần đối chiếu: [Aldighrir (2026)](https://doi.org/10.1038/s41598-026-65021-6), [Auditable assessment redesign (2026)](https://doi.org/10.1007/s44217-026-02403-y). Cả hai làm giảm tính mới của việc chỉ xây thang đo hoặc thu dấu vết. V1.6 ưu tiên bằng chứng dự báo hành vi, phân biệt với PCK/AI literacy, tính phụ thuộc ca và chi phí minh chứng. V1.7: mở rộng ca độc lập và form thử, hướng dẫn thu thập, rubric neo, kế hoạch đăng ký trước, data dictionary và pipeline kiểm thử bằng dữ liệu mô phỏng ghi nhãn rõ. Chưa có chuyên gia thẩm định, dữ liệu thực, kết quả psychometrics, manuscript riêng hay cập nhật Registry. **CONTINUE – VALIDATE.**
+
+
+---
+
+## 22. Giao thức thực nghiệm và ngân hàng benchmark — V1.7 (03/12/2026)
+
+**Trạng thái:** bộ công cụ phát triển v0.2 và kiểm thử kỹ thuật bằng dữ liệu mô phỏng. Chưa thẩm định chuyên gia, chưa đăng ký trước, chưa phê duyệt đạo đức, chưa thu dữ liệu mới. Kế thừa mục 19–21, không thay đổi 7 trụ cột, 35 đề tài và 3 flagship.
+
+### 22.1. Blueprint benchmark và phân bổ
+
+| Họ | Chủ đề | Hoạt động nhận thức đích |
+|---|---|---|
+| M | Phân số | Lập luận và so sánh |
+| S | Chìm nổi | Thiết kế phép thử công bằng |
+| C | Scratch, vòng lặp | Phát hiện quy luật thuật toán |
+| A | Đánh giá bài có AI | Suy luận năng lực từ minh chứng |
+| D | Diện tích | Phân tích, tái cấu trúc hình |
+| E | Mạch điện | Chẩn đoán nguyên nhân |
+| F | Điều kiện lập trình | Kiểm tra trường hợp biên |
+| G | Dữ liệu | Giải thích ảnh hưởng ngoại lệ |
+
+8 họ × 4 biến thể = 32 ca phát triển, không phải 32 nhiệm vụ độc lập. 4 form cân bằng; mỗi người làm 8 ca, một biến thể mỗi họ và hai ca mỗi điều kiện Q1–Q4. Phân bổ form trong cơ sở, ngẫu nhiên thứ tự, ghi thứ tự thực tế. Q2 chỉ phù hợp về ý đồ thiết kế, không phù hợp để sử dụng nguyên trạng nếu có lỗi chuyên môn. Đánh giá chuyên gia độc lập về độ đúng, phù hợp, độ khó và độ tinh vi của lỗi; phỏng vấn nhận thức và pilot trước khi khóa. Có ca đảo mục tiêu/kiến thức nền ở giai đoạn phát triển riêng. Không công bố ca xác nhận hoặc khóa chấm.
+
+### 22.2. Quy trình thực hiện và chấm
+
+<div class="viz"><div class="flow-node"><strong>Tình huống + hồ sơ học sinh</strong><span>Mục tiêu, kiến thức nền, điều kiện triển khai</span></div><div class="flow-arrow">↓</div><div class="flow-node"><strong>Quyết định ban đầu</strong><span>Ghi căn cứ và tự tin</span></div><div class="flow-arrow">↓</div><div class="flow-node"><strong>Khuyến nghị GenAI mô phỏng cố định</strong><span>Chấp nhận / sửa / bác bỏ có căn cứ</span></div><div class="flow-arrow">↓</div><div class="flow-node"><strong>Quyết định cuối + thiết kế + kiểm tra sự học</strong><span>Chấm độc lập J1–J4, lưu điểm trước hòa giải</span></div><div class="flow-arrow">↓</div><div class="flow-node"><strong>Tiêu chí I giữ riêng</strong><span>Microteaching mới, người chấm mù các điểm dự báo</span></div></div>
+
+Mỗi miền J1–J4 chấm 0–3 theo mục 21; NA không phải 0. Bài neo minh họa từ mức sai/bỏ sót tới có căn cứ và thích ứng; không phạt việc chấp nhận AI đúng và phù hợp. Thử 5–8 phút mỗi ca, chia hai phiên nếu cần; đây là thông số lập kế hoạch. Ca mới độc lập I dự kiến microteaching 10–12 phút, sau 1–2 tuần, với rubric riêng 0–4 cho độ đúng nội dung, làm bộc lộ suy nghĩ, phản hồi thích ứng, kiểm tra sự học. Mốc thời gian và rubric chưa xác nhận. Hai người chấm, mù danh tính/điểm khác khi khả thi; không dùng cùng minh chứng làm biến dự báo và kết quả.
+
+### 22.3. Giao thức nghiên cứu và đăng ký trước
+
+RT1: so M0 (kiến thức chuyên môn, PCK, AI literacy, evaluative judgement, kinh nghiệm nếu đo được) với M1 thêm PGJ. RT5: so sản phẩm P, minh chứng tinh gọn L, minh chứng đầy đủ F đối với tiêu chí độc lập I. Cần thực hiện nghiên cứu sản phẩm/nhật ký riêng có đồng thuận; F không phải chuẩn vàng. Chỉ số chính MAE ngoài mẫu, phụ R², thời gian chấm, độ tin cậy và sai số nhóm. RT2 kiểm tra độ đúng × phù hợp và nhạy với đổi mục tiêu/nền, mô hình đa mức người–họ ca. Cỡ mẫu, biên hiệu quả, tiêu chí thiếu và kế hoạch xử lý phải khóa trước xác nhận dựa trên pilot và power analysis. Không suy luận nhân quả từ dự báo, không dùng p>0,05 để tuyên bố tương đương.
+
+### 22.4. Kiểm thử pipeline bằng dữ liệu hoàn toàn mô phỏng
+
+**Không phải dữ liệu sinh viên hay bằng chứng hiệu quả PGJ.** Kiểm thử cục bộ với 3 kịch bản, mỗi kịch bản 240 người giả định, 8 cơ sở giả định, 8 ca/người, 2 người chấm mô phỏng. 3.840 lượt chấm mỗi kịch bản. Dữ liệu sinh từ tham số giả định, không hiệu chuẩn theo Việt Nam; P/L/F là biến đại diện được mô phỏng, không phải điểm chấm sản phẩm thật. Ridge với tiền xử lý trong fold, leave-one-site-out; kiểm tra rò rỉ cơ sở. Kappa trọng số theo miền; kiểm tra cấu trúc form và miền giá trị. 
+
+| Kịch bản giả định | MAE P | MAE L | MAE F | Kết quả cổng minh họa |
+|---|---:|---:|---:|---|
+| Có giá trị gia tăng | 11,288 | 7,767 | 7,837 | Đạt |
+| Không có lợi ích đáng kể | 8,684 | 8,612 | 8,587 | Không đạt |
+| Nhật ký đầy đủ chứa thông tin quan trọng | 15,598 | 14,245 | 8,559 | Không đạt |
+
+Cổng minh họa đòi hỏi cận dưới bootstrap ghép cặp theo cơ sở của MAE(P)–MAE(L) > 1; cận trên MAE(L)–MAE(F) < 1; tiết kiệm trung bình ít nhất 5 phút so với F. **Các biên và thời gian hoàn toàn giả định, không phải ngưỡng nghiên cứu thực.** Bootstrap có điều kiện trên dự báo đã fit, không refit và chỉ 8 cụm giả định; không dùng như khoảng tin cậy xác nhận. Kiểm thử phát hiện được kịch bản bất lợi, không chứng minh độ giá trị, độ mạnh thống kê, tác động hay khả năng chuyển giao họ ca mới. Chưa chạy G-study, CFA/IRT, DIF hoặc phân tích dữ liệu thực.
+
+### 22.5. Sản phẩm và quản trị
+
+Bộ công cụ cục bộ gồm ngân hàng 32 biến thể phát triển, phân bổ 4 form, giao thức tiếng Việt, rubric neo, mẫu CSV trả lời/chấm/tiêu chí/gói/chuyên gia/baseline, data dictionary, mã tạo ca, mã mô phỏng và các bảng kết quả kiểm thử. Không xuất bản toàn bộ gói lên web; bộ xác nhận độc lập chưa được xây dựng, cần chuyên gia giữ kín. Cần quyền dữ liệu và đồng thuận, khóa nhận dạng tách biệt, không đưa thông tin học sinh thật vào AI, không thu dữ liệu trước phê duyệt. Dữ liệu mô phỏng phải gắn nhãn, lưu tách biệt, không trộn dữ liệu thật. Pipeline hiện là smoke test; chưa tự động nạp biểu mẫu thật. **CONTINUE – PILOT:** V1.8 ưu tiên kế hoạch đa cơ sở, kiểm định thao tác, thẩm định rubric, mô phỏng cỡ mẫu với tham số pilot và quy trình kiểm soát chất lượng. Chưa sửa manuscript riêng hoặc cập nhật Registry.
