@@ -218,3 +218,64 @@ PGJ tiếp tục giữ vai trò cấu phần phán đoán trong DigiGen-PST 2030
 **Study C — E03/S02:** thí điểm thiết kế phân hóa trên gia sư Toán THCS: hỗ trợ đáp án trực tiếp có kiểm soát so với gợi ý chẩn đoán–tự giải thích–rút dần; theo dõi cơ hội thực hành thực tế và phân bố kết quả độc lập theo nền ban đầu. Ngẫu nhiên theo lớp nếu triển khai theo lớp; điều chỉnh ICC khi tính cỡ mẫu. Không sử dụng PISA/TALIS cắt ngang để khẳng định nhân quả.
 
 Ưu tiên năm 2027: hoàn thiện ngân hàng ca PGJ và thử nghiệm Study B trước; đồng thời pilot Study A. Study C chỉ mở rộng sau khi có bằng chứng khả thi, quyền dữ liệu và phê duyệt đạo đức. Mọi thiết kế, giả thuyết và thứ tự ưu tiên ở đây đều là đề xuất. Chưa có cỡ mẫu chính thức, dữ liệu mới hay kết quả thực nghiệm. **CONTINUE – REVISE:** tích hợp vào các nghiên cứu hiện có, không tăng số lượng bài báo chỉ vì có thêm nền tảng lý thuyết.
+
+
+---
+
+## 20. Nền tảng lý thuyết chuyên sâu và ma trận đối sánh — V1.5 (03/12/2026)
+
+**Trạng thái:** cập nhật tổng quan có định hướng và đề xuất kiểm chứng, không phải systematic review hoặc kết quả thực nghiệm. Kế thừa mục 19, giữ nguyên 7 trụ cột, 35 nghiên cứu và 3 flagship. Các nguồn mới được rà soát ngày 03/12/2026 qua trang nhà xuất bản, tóm tắt hoặc trích đoạn được lập chỉ mục; một số toàn văn không truy cập được. Không suy luận thứ tự ưu tiên học thuật chỉ từ ngày công bố.
+
+### 20.1. Định vị lại đóng góp: bốn cấp độ không đồng nhất
+
+| Cấp độ | Đối tượng | Giới hạn tuyên bố |
+|---|---|---|
+| Lý thuyết học tập | Người học, thao tác nhận thức, điều tiết | Không đặt tên mới cho phân tải, ICAP, khó khăn có ích hay augmentation–erosion |
+| PGJ | Phán đoán của giáo viên khi điều phối GenAI trong tình huống sư phạm | Khung đã công bố [Dang (2026)](https://doi.org/10.1080/21532974.2026.2701010); cần kiểm định phân biệt và dự báo hành vi |
+| LEAN-PGJ | Hiệu quả và chi phí của tập minh chứng | Giao thức nghiên cứu ứng viên, không phải thang đo chuẩn hóa |
+| SHD-AI | Phát triển năng lực, quyền tự chủ và công bằng | Chương trình nghiên cứu, không phải lý thuyết nhân quả đã xác nhận |
+
+### 20.2. Ma trận 10 nhóm lý thuyết và nghiên cứu cạnh tranh
+
+| Mã / nguồn | Nội dung đã tồn tại | Điều cần chứng minh khác biệt |
+|---|---|---|
+| R01 — [Blömeke et al. (2015)](https://doi.org/10.1027/2151-2604/a000194); [Sherin & van Es (2009)](https://doi.org/10.1177/0022487108328155) | Năng lực liên tục từ nguồn lực cá nhân đến nhận diện, diễn giải, quyết định và hành vi; professional vision. | PGJ không thay thế PCK hay năng lực tình huống; kiểm tra giá trị gia tăng khi chất lượng và tính phù hợp của AI thay đổi độc lập. |
+| R02 — [Lee & See (2004)](https://doi.org/10.1518/hfes.46.1.50_30392); [Buçinca et al. (2021)](https://doi.org/10.1145/3449287) | Niềm tin và mức phụ thuộc phù hợp; buộc suy nghĩ trước khi nhận tư vấn có thể giảm lệ thuộc sai. | Đo cả chấp nhận đúng và bác bỏ đúng; đối chứng quy trình suy nghĩ trước AI, không coi nó là phát minh PGJ. |
+| R03 — [Bearman et al. (2024)](https://doi.org/10.1080/02602938.2024.2335321) | Phán đoán chất lượng sản phẩm và quá trình có AI. | Phân biệt chất lượng sản phẩm với hậu quả sư phạm đối với học sinh: AI đúng kiến thức nhưng làm thay thao tác đích. |
+| R04 — [Aldighrir (2026)](https://doi.org/10.1038/s41598-026-65021-6) | Thang đo ba nhân tố gồm phán đoán, lãnh đạo đạo đức, agency; 648 giáo viên Saudi Arabia, EFA/CFA trên hai phân mẫu. | Dùng thang đối sánh khi có quyền; kiểm tra hành vi trên ca mới, không tuyên bố PGJ là cấu trúc chưa ai đo. |
+| R05 — [Preservice teachers’ professional judgement (2026)](https://doi.org/10.1007/s12564-026-10172-4); [Pedagogical decision-making (2026)](https://doi.org/10.1007/s13384-026-01039-z) | Nghiên cứu định tính về lý do lựa chọn, chỉnh sửa và sử dụng đề xuất GenAI trong thiết kế bài. | Không mới nếu chỉ mã hóa lý do. Thử ca chuẩn hóa với độ phù hợp biến thiên; kiểm tra dự báo microteaching độc lập. |
+| R06 — [Nakamura (2026)](https://doi.org/10.1007/s10648-026-10224-6) | Khung augmentation–erosion đã phân biệt thao tác ngoại vi/cấu thành mục tiêu, xét kiến thức nền, tái kiến tạo và dự đoán có thể kiểm tra. | Kế thừa thay vì đổi tên thành lý thuyết riêng. Kiểm tra liệu giáo viên nhận diện được thao tác đích và điều phối phù hợp với người học hay không. |
+| R07 — [SYNC perspective (2026)](https://doi.org/10.1038/s44271-026-00548-y); [Fan et al. (2025)](https://doi.org/10.1111/bjet.13544) | Điều tiết siêu nhận thức, phân tải và phát triển năng lực người–AI. | Đo tách biệt khả năng độc lập và hợp tác, độ hiệu chỉnh tự tin; kiểm tra tác động thiết kế của giáo viên vượt lên tự điều chỉnh của người học. |
+| R08 — [Kane (2013)](https://doi.org/10.1111/jedm.12000); [Weidlich (2026)](https://doi.org/10.1080/02602938.2026.2734795) | Lập luận giá trị đánh giá và các suy luận bị đe dọa trong điều kiện AI. | LEAN-PGJ cần lượng hóa hiệu quả minh chứng theo mục đích và điều kiện; không mặc định mọi điểm có AI đều vô giá trị. |
+| R09 — [Auditable assessment redesign (2026)](https://doi.org/10.1007/s44217-026-02403-y); [Enacted AI literacy (2026)](https://doi.org/10.1007/s11165-026-10360-7) | Minh chứng quá trình, microteaching và khả năng triển khai trong đào tạo giáo viên đã được nghiên cứu. | So sánh trực tiếp sản phẩm, audit trail đầy đủ, tập minh chứng tinh gọn và bài kiểm tra độc lập; đánh giá ngoài mẫu và chi phí. |
+| R10 — [Sweller et al. (2019)](https://doi.org/10.1007/s10648-019-09465-5); [Chi & Wylie (2014)](https://doi.org/10.1080/00461520.2014.965823); [Sinha & Kapur (2021)](https://doi.org/10.3102/00346543211019105) | Tải nhận thức, kiến tạo tri thức, hỗ trợ thích ứng và thất bại có ích. | Thực nghiệm phải phân biệt tác động thao tác đích, thời lượng, độ khó, kiến thức nền và loại hỗ trợ. |
+
+### 20.3. Điều chỉnh novelty trước các công bố năm 2026
+
+- **MERGE (L02/L03):** bảo toàn hoạt động nhận thức đích là nguyên tắc kế thừa, không phát triển thành cấu trúc mang tên mới độc lập với Nakamura (2026). So sánh các dự đoán về chuyên môn nền và tái kiến tạo với thực nghiệm.
+- **REVISE (T01/T02/T03):** phán đoán GenAI đã được nghiên cứu bằng cả thang tự báo cáo và phân tích quyết định. Trọng tâm ứng viên là giá trị dự báo gia tăng trên ca sư phạm mới, đặc biệt khi đúng kiến thức nhưng sai mục tiêu hoặc sai đối tượng.
+- **REVISE (A02/A03/A04):** minh chứng quá trình không còn là đóng góp đủ mới. Kiểm tra mức mất và phục hồi thông tin về năng lực, sai phân loại, chi phí và công bằng với tiêu chí độc lập.
+- **CONTINUE (E03/C04):** thiết kế kiểm định hội tụ sư phạm, phân bố cơ hội thực hành và hiểu biết tạo sinh; tính mới vẫn cần đối sánh corpus chuyên biệt.
+
+### 20.4. Mạng lưới khái niệm và giả thuyết phân biệt
+
+<div class="viz"><div class="flow-grid"><div class="flow-node"><strong>Nguồn lực cá nhân</strong><span>PCK, AI literacy, kinh nghiệm, năng lực tình huống</span></div><div class="flow-node"><strong>Điều kiện nhiệm vụ</strong><span>Mục tiêu, nền học sinh, độ đúng và độ phù hợp của AI</span></div></div><div class="flow-arrow">↓</div><div class="flow-node"><strong>Phán đoán PGJ trong tình huống</strong><span>Nhận diện vấn đề · cân nhắc · quyết định · kiểm chứng</span></div><div class="flow-arrow">↓</div><div class="flow-grid"><div class="flow-node"><strong>Thiết kế và triển khai</strong><span>Phân công nhận thức, hỗ trợ, rút giàn giáo</span></div><div class="flow-node"><strong>Minh chứng LEAN-PGJ</strong><span>Quan sát quyết định, dự báo tiêu chí ngoài mẫu</span></div></div><div class="flow-arrow">↓</div><div class="flow-node"><strong>Kết quả người học</strong><span>Năng lực độc lập, năng lực kết hợp AI, phân bố cơ hội</span></div><p class="caption">Sơ đồ giả thuyết; minh chứng là lớp đo lường, không phải tác nhân nhân quả. Có thể tồn tại tác động trực tiếp và biến nhiễu.</p></div>
+
+| ID | So sánh có khả năng phân biệt | Dự đoán và điều kiện bác bỏ |
+|---|---|---|
+| RT1 | PGJ so với PCK + AI literacy + năng lực tình huống | Điểm PGJ trên ca chuẩn hóa cải thiện dự báo microteaching mới; nếu không vượt ngưỡng hiệu quả đăng ký trước, thu hẹp cấu trúc |
+| RT2 | PGJ so với evaluative judgement và appropriate reliance | Khi đáp án AI đúng nội dung nhưng không phù hợp mục tiêu/nền học sinh, người có PGJ tốt chọn hỗ trợ phù hợp hơn; nếu không có giá trị gia tăng, mô hình giản lược được ưu tiên |
+| RT3 | Thiết kế theo PGJ so với hướng dẫn chung và cognitive forcing | Huấn luyện dựa trên ca thích ứng làm tăng chất lượng quyết định ở ca mới, không chỉ giảm chấp nhận AI; nếu chỉ tăng thời gian/giảm mọi chấp nhận, không đủ bằng chứng cho cơ chế đặc thù |
+| RT4 | Augmentation–erosion và SYNC | Không đặt giả thuyết đối nghịch giả tạo: thử tương tác giữa chuyên môn nền, thao tác đích, tái kiến tạo và hiệu chỉnh tự tin; nếu mô hình nền giải thích đầy đủ, không thêm cấu trúc |
+| RT5 | LEAN so với audit trail đầy đủ và sản phẩm đơn thuần | Tập minh chứng tinh gọn cải thiện dự báo ngoài mẫu so với sản phẩm, đạt biên không thua kém được định trước so với audit đầy đủ và giảm chi phí; nếu không, sửa giao thức |
+| RT6 | Hội tụ sản phẩm so với hội tụ cơ hội học tập | Đo đa dạng hoạt động nhận thức trong kế hoạch và triển khai thực; nếu tương đồng văn bản không dẫn đến thay đổi cơ hội thực hành thì không suy luận bất bình đẳng từ độ tương đồng |
+
+### 20.5. Thiết kế benchmark phân biệt phán đoán sư phạm
+
+Ma trận ca 2 × 2: độ đúng chuyên môn của khuyến nghị AI × độ phù hợp với mục tiêu/nền học sinh. Dùng các ca cân bằng, ngẫu nhiên thứ tự, chuyên gia độc lập xác lập đáp án/rubric và cho phép nhiều phương án hợp lý. Ví dụ: AI đề xuất ngay lời giải đúng của bài toán nhưng mục tiêu là tự hình thành chiến lược giải; với người mới chưa có kiến thức nền, ví dụ mẫu có thể lại phù hợp. Đo chấp nhận đúng, bác bỏ đúng, chất lượng điều chỉnh và lý do. Không chấm độ dài lý do hoặc số lần bác bỏ như năng lực.
+
+Đối sánh mô hình cơ sở gồm PCK, AI literacy, kinh nghiệm và chỉ báo evaluative judgement; thêm điểm PGJ tình huống. Tách ca huấn luyện khỏi ca kiểm tra, giữ nhóm/người học trong cùng fold, so sánh trên mẫu giữ lại hoặc cơ sở khác. Tiêu chí là microteaching hoặc nhiệm vụ thực hành mới chấm mù; không tái dùng minh chứng trong biến dự báo và kết quả. Kiểm tra độ tin cậy liên giám khảo và phương sai người–ca–người chấm, rồi mới quyết định CFA/IRT hoặc mô hình đa mức. Cỡ mẫu và biên hiệu quả xác lập qua pilot và power analysis, chưa ấn định.
+
+### 20.6. Hàm ý thiết kế nghiên cứu tiếp theo
+
+V1.6 nên là Construct and Measurement Specification: xác định cấu trúc, ma trận nội dung, ca chuẩn hóa, rubric, mô hình cạnh tranh, quy tắc chấm và tiêu chí bác bỏ. Không mở rộng thêm bài conceptual chỉ từ tổng hợp lý thuyết. Nguồn lực ưu tiên T01/A03 với sinh viên sư phạm; L01/C04 với bài toán/chứng minh; E03/S02 sau khi có điều kiện triển khai. Các đề xuất không thay đổi bản công bố PGJ 2026; chưa chỉnh sửa manuscript riêng, chưa có dữ liệu và chưa cập nhật Registry.
