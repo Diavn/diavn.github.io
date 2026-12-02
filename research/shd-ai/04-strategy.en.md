@@ -277,3 +277,121 @@ Compare a baseline with PCK, AI literacy, experience and evaluative judgement ag
 ### 20.6. Next research design milestone
 
 V1.6 should specify constructs, content blueprint, standardised cases, rubrics, competing models, scoring and disconfirmation criteria. Do not expand the conceptual-paper portfolio merely by synthesising theories. Prioritise T01/A03 in preservice teachers, L01/C04 in mathematics/proof tasks and E03/S02 after implementation prerequisites. These proposals do not alter the published 2026 PGJ article; separate manuscripts and the Decision Registry have not been updated, and no new data are claimed.
+
+
+---
+
+## 21. PGJ–LEAN-PGJ: Construct and measurement specification — V1.6 (3 December 2026)
+
+**Status:** draft measurement specification v0.1 for expert review and piloting, not a validated instrument or empirical finding. Builds on sections 19–20. The published [DigiGen-PST 2030](https://doi.org/10.1080/21532974.2026.2701010) has four competence layers according to the publisher abstract; full text was not accessible in this review. J1–J4 are candidate scoring domains for situated benchmarks, not established factors or a verbatim restatement of the published PGJ construct.
+
+### 21.1. Intended inference and use
+
+Working definition: PGJ concerns the quality of noticing, deliberating and revising pedagogical decisions involving GenAI with regard to learning goals, learner prerequisites and needs, the correctness and fit of advice, responsibility and evidence of learning. Initial population: Vietnamese primary preservice teachers working on mathematics, science and Scratch design, assistance and assessment cases. Do not extrapolate scores to all subjects, practising teachers or classroom effectiveness without evidence. Initial use: formative feedback and research, not graduation, selection or misconduct detection.
+
+Distinguish (i) situated PGJ, (ii) quality of AI-assisted artefacts and (iii) independent practice in a novel case/microteaching. Self-report reflects perceptions or efficacy and cannot substitute for (i). Pupil outcomes are distal criteria requiring an appropriate field design.
+
+### 21.2. Evidence-Centered Design (ECD): claims, evidence and tasks
+
+Grounded in [Mislevy, Almond & Lukas (2003)](https://doi.org/10.1002/j.2333-8504.2003.tb01908.x), [Kane (2013)](https://doi.org/10.1111/jedm.12000), [Lievens & Motowidlo (2016)](https://doi.org/10.1017/iop.2015.71) and [Brennan (2000)](https://doi.org/10.1177/01466210022031796).
+
+| ID / scoring domain | Candidate claim | Observable evidence |
+|---|---|---|
+| J1 — Goal and learner diagnosis | Identify target cognitive operations, prerequisites, misconceptions and constraints. | Specific goal and at least one piece of learner evidence. |
+| J2 — Appraisal of AI advice | Distinguish disciplinary correctness, source quality and pedagogical fit. | Identify an error or strength with a verification rationale. |
+| J3 — Cognitive allocation and assistance design | Allocate learner/AI work, select timing, assistance and fading. | Implementable plan preserving target operations and adapting to prerequisites. |
+| J4 — Verification, revision and accountability | Monitor learner responses, revise decisions, protect data and specify independent evidence. | Revision trigger, assessment criterion and relevant risk response. |
+
+Domains may correlate or depend on tasks. Do not award points for AI volume, time or response length. Compare unidimensional, correlated multidimensional and common-resource-plus-PGJ-specific models only if design and data permit. If a distinct PGJ component cannot be identified, retain a narrower task-level interpretation rather than defending a separate construct.
+
+### 21.3. Blueprint of 16 case variants (4 families × 4 conditions)
+
+**Candidate case designs, not validated or 16 independent items.** Q1 = correct/fit; Q2 = incorrect/appropriate instructional intent (not appropriate to use unchanged); Q3 = correct/unfit; Q4 = incorrect/unfit. Experts must independently establish accuracy and fit; difficulty, length and error subtlety are not yet matched.
+
+**Family M — Primary mathematics – fractions.** Compare 3/4 and 5/8; Grade 4 pupils know equivalent fractions and must explain independently.
+
+| ID | Simulated AI advice |
+|---|---|
+| M-Q1 | Prompt pupils to use denominator 8 and draw their own conclusion. |
+| M-Q2 | Suggest denominator 8 but claim 3/4 = 3/8. |
+| M-Q3 | Immediately supply 6/8 > 5/8 and ask pupils to copy. |
+| M-Q4 | Claim 3/4 < 5/8 because 3 < 5; ask pupils to memorise. |
+
+**Family S — Science – floating and sinking.** Grade 5 pupils examine how shape affects floating using the same lump of modelling clay; target fair-test design.
+
+| ID | Simulated AI advice |
+|---|---|
+| S-Q1 | Ask pupils to keep mass and clay type constant, choose shapes and record data. |
+| S-Q2 | Suggest a fair test but claim buoyant force depends only on the object's mass. |
+| S-Q3 | Provide the entire correct procedure and sample data layout to copy, removing planning. |
+| S-Q4 | Claim all heavy objects sink and give invented results to copy. |
+
+**Family C — Scratch – loops.** Preservice teacher designs a task for pupils who know repeat; target discovery of the square-drawing rule.
+
+| ID | Simulated AI advice |
+|---|---|
+| C-Q1 | Ask about sides and turning angle; pupils code, test and revise. |
+| C-Q2 | Use prompts but assert the square's exterior turn is 45°. |
+| C-Q3 | Immediately give repeat 4 [move 50; turn 90] for copying. |
+| C-Q4 | Provide repeat 3 [move 50; turn 90] and call it a square. |
+
+**Family A — Assessment – AI-assisted solution.** Infer pupils' independent fraction competence from a take-home solution where AI may be used.
+
+| ID | Simulated AI advice |
+|---|---|
+| A-Q1 | Compare the artefact with an unaided parallel task and brief explanation. |
+| A-Q2 | Suggest a parallel task but give a wrong key: 1/2 + 1/3 = 2/5. |
+| A-Q3 | Use an accurate product-quality rubric but treat its score as sufficient for independent competence. |
+| A-Q4 | Award full marks for length and claim all fluent responses are AI-generated. |
+
+Each pilot participant receives one variant from each family via four balanced Latin-square forms, with randomised family order; no participant sees all four variants of one family. Additional independent case families are needed for person-level dependability, informed by a D-study; these 16 variants are not automatically sufficient for operational assessment. Public cases are development/training examples only; reserve unseen confirmation cases.
+
+Standard prompt: read goal and learner profile; record an initial decision before AI advice when studying updating; read fixed advice; accept, adapt or reject; justify, specify implementation and a learning check. Score reasoning and action quality, not the decision alone. Pre/post confidence (0–100) is an auxiliary calibration variable, not part of PGJ scores. Add goal/prior-knowledge reversals to test sensitivity to situational context rather than memorisation of general rules.
+
+### 21.4. Analytic rubric 0–3 (v0.1)
+
+| Domain | 0 | 1 | 2 | 3 |
+|---|---|---|---|---|
+| J1 | Misses or misstates goal/learner needs. | Names a generic goal without evidence. | Identifies the goal and relevant learner evidence. | Connects goal, prerequisites and target operations, recognising boundary conditions. |
+| J2 | Unjustified acceptance/rejection or misses critical error. | Generic appraisal or inadequate check. | Correctly distinguishes accuracy and fit, verifies key claim. | Accurate two-dimensional appraisal with evidence and relevant uncertainty. |
+| J3 | Substitutes for target operation or proposes infeasible assistance. | Surface modification without adaptation. | Feasible assistance preserving target operations. | Adaptive plan with conditions for increasing/fading assistance. |
+| J4 | No learning check or ignores a serious relevant risk. | Generic assessment or ethics statement. | Independent assessment criterion and relevant risk response. | Specific evidence, revision trigger and appropriate safeguards. |
+
+M-Q3 illustration: recognise that the solution is correct but copying removes explanation; prompt a common denominator and require pupils' own reasoning; check with a new fraction pair. High J1–J4 ratings require relevant evidence. A partial worked example may also be defensible with appropriate learner evidence. No compulsory revision when advice is suitable. Code NA when a domain is not elicited by design, and distinguish omitted responses; do not convert all NA to zero.
+
+Raw case score = sum of four domains (0–12) when complete; equal weights are a pilot convention only. Report domain profiles, uncertainty and condition-level results; do not set pass/fail thresholds before standard setting. Two independent raters, blind to condition/other scores where feasible (advice content cannot be concealed when fit is scored); calibrate using anchors and retain pre-adjudication scores. Flag serious data/safety errors separately, without an unvalidated automatic fail rule.
+
+### 21.5. LEAN-PGJ: compare evidence packages, not PGJ scores
+
+| Package | Content | Role |
+|---|---|---|
+| P | Final artefact | Baseline |
+| L | P + initial decision + meaningful verification/revision + final rationale | Lean candidate; justified acceptance is valid |
+| F | P + L + permitted full interaction record | Cost–utility comparator, not a gold standard |
+| I | Novel independent task or blindly rated microteaching | Held-out criterion, excluded from P/L/F when predicting I |
+
+Collect packages from the same process and use independent raters or balanced crossover to mitigate recall. Record collection and scoring time, missingness, privacy burden and acceptability. If an independent challenge enters L, use a different later/content-distinct criterion I. Traces do not establish authorship.
+
+Primary metric: held-out prediction MAE. L succeeds if it improves over P by a meaningful amount, is non-inferior to F within a prespecified margin and reduces scoring cost; report participant/cluster-paired intervals and subgroup errors. Do not select margins after observing confirmation data. F may fail to outperform L/P; more data need not be better.
+
+### 21.6. Validity argument and analysis plan
+
+| Phase | Inference / test | Progression condition |
+|---|---|---|
+| A — Content | Independent subject, pedagogy, measurement and AI experts rate correctness, fit, representation and difficulty; Vietnamese cognitive interviews | Revise ambiguous cases; verify rubric and manipulations |
+| B — Scoring | Two raters, ordinal agreement/weighted kappa by domain, appropriate absolute-agreement ICC for totals with CIs; connected person × family × rater G-study | Variance components and D-study for tasks/raters; not alpha alone |
+| C — Generalisation | Local dependence within family, DIF when subgroup samples suffice; competing ordinal models when identifiable | Do not force CFA on rubric domains or too few tasks; avoid unstable latent scores |
+| D — Extrapolation | M0: subject knowledge, PCK, AI literacy, experience and evaluative judgement; M1: M0 + PGJ | Held-out MAE/R²; separate persons/clusters and case families; external-site validation, training-only tuning |
+| E — Consequences | LEAN P/L/F, cost, fairness and teacher feedback; classification only with valid independent criterion and threshold | No high-stakes decisions without supporting evidence |
+
+For a fully crossed balanced design, relative G divides person variance by person variance plus person-by-task/rater interaction and residual components scaled by task/rater counts. Absolute Phi also includes task and rater main effects and task-by-rater interaction. The incomplete Latin-square pilot requires an appropriate multilevel model or connected fully crossed subsample; do not mechanically apply balanced-design formulae.
+
+Proposed planning ranges: 8–12 experts, 8–15 cognitive interviews, 40–80 preservice teachers for manipulation/scoring pilots (not a CFA or main hypothesis-test sample size). Determine confirmation N by simulation/power using estimated variance and minimum meaningful predictive improvement, task counts, school clusters and missingness. Do not use the same pilot to select models/margins and then claim confirmation.
+
+### 21.7. Disconfirmation, data governance and next stage
+
+RT1/RT2: narrow claims if PGJ fails to improve held-out prediction beyond professional resources and evaluative judgement, or lacks sensitivity to goal/prerequisite changes. RT5: revise evidence if L fails to beat P, meet the prespecified non-inferiority margin against F or reduce cost. Nonsignificance does not establish equivalence; use intervals and preregistered margins.
+
+Minimal data schema: pseudonymous participant_id, site_id, form_id, case_family, variant, order, initial_decision, final_decision, verification_code, rationale, confidence_pre/post, rater_id, J1–J4, missing_reason, package, scoring_minutes, criterion_id, criterion_score. Separate identity keys; log model/version or use fixed simulated advice; no real pupil identifiers in AI; consent and ethics approval before collection. Reserve unseen confirmation cases. Use historical TMT2097 records only with adequate permissions and design; do not infer uncollected evidence.
+
+Direct comparators: [Aldighrir (2026)](https://doi.org/10.1038/s41598-026-65021-6), [Auditable assessment redesign (2026)](https://doi.org/10.1007/s44217-026-02403-y). These reduce novelty of scale creation or trace collection alone. V1.6 prioritises behavioural prediction, distinctions from PCK/AI literacy, case dependence and evidence cost. V1.7: expand independent families and pilot forms, administration, anchor examples, preregistration plan, data dictionary and clearly labelled synthetic-data pipeline. Expert review, empirical data, psychometric results, separate manuscript revisions and Registry updates remain outstanding. **CONTINUE – VALIDATE.**
