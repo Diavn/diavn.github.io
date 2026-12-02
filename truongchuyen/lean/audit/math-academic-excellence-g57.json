@@ -1,0 +1,99 @@
+{
+  "schema_version": "proposal-0.1",
+  "status": "REVIEW_HOLD_NOT_RELEASE_ALLOWLIST",
+  "date": "2026-12-02",
+  "main_snapshot": "ff1a7677b0979acbc2b8f2390a788471c2390291",
+  "previous": "math-unified-publishing-g56.json",
+  "master_prompt": "V-TALENT 2045 Master Operating Prompt V1.0 (owner-supplied; private source retained)",
+  "scope": {
+    "original_bilingual_asset_sets": 12,
+    "original_pdf_files_screened": 24,
+    "task_labels_present_both_languages": 88,
+    "scope_of_label_check": "STRUCTURAL_ONLY",
+    "review_axes": 12,
+    "blank_independent_review_rows": 144,
+    "findings": 16,
+    "corrected_candidate_pairs": [
+      "XG-05@1.0.1",
+      "XG-07@1.0.1"
+    ],
+    "new_pdf_files": 7,
+    "new_pdf_pages": 23,
+    "exact_arithmetic_checks": 7,
+    "teacher_studio": "TS01",
+    "new_publication": false
+  },
+  "key_findings": [
+    {
+      "ref": "G57-01",
+      "asset": "XG-07.01",
+      "severity": "MAJOR",
+      "status": "CORRECTION_CANDIDATE",
+      "issue": "Explicit independence of two fair dice needed; dependent marginals counterexample."
+    },
+    {
+      "ref": "G57-02",
+      "asset": "XG-05 T1",
+      "severity": "MAJOR",
+      "status": "CORRECTION_CANDIDATE",
+      "issue": "EN must qualify orientation-preserving isometries, consistent with VI."
+    },
+    {
+      "ref": "G57-12",
+      "severity": "RELEASE_HOLD",
+      "issue": "Offline G55 is not authorized production scorer, empirical calibration absent."
+    }
+  ],
+  "taxonomy": {
+    "course_level": "retain existing L1–L4",
+    "cognitive_demand_tier": "separate six-tier design field; proposal only",
+    "master_dimensions": "12 descriptive design dimensions; no score conversion to MC01–08 or C1–6",
+    "qa_scale": "0–4 reviewer rubric; unreviewed score blank"
+  },
+  "parallel_tracks": [
+    {
+      "branch": "Mathematics",
+      "decision": "REVISE",
+      "output": "correction candidates and review dossier"
+    },
+    {
+      "branch": "Physics",
+      "decision": "CONTINUE",
+      "output": "DIM-05 reuse in integrated teaching studio"
+    },
+    {
+      "branch": "Singapore Scholarship",
+      "decision": "CONTINUE",
+      "output": "S1-C05 reuse in integrated studio"
+    },
+    {
+      "branch": "IB/Cambridge",
+      "decision": "CONTINUE",
+      "output": "official version-window check only, enrichment not syllabus coverage"
+    },
+    {
+      "branch": "Teaching Studio",
+      "decision": "CONTINUE",
+      "output": "bilingual 60-minute lesson and teacher-held transfer pilot"
+    },
+    {
+      "branch": "Learning Intelligence",
+      "decision": "REVISE",
+      "output": "descriptive taxonomy mapping and assessment safeguards"
+    }
+  ],
+  "hold": [
+    "independent expert review",
+    "full proof and translation parity",
+    "actual classroom pilot",
+    "full-size layout and browser review",
+    "owner rights/backup approval",
+    "18 historical candidate PDFs unrecovered",
+    "duplicate assessment purposes unresolved",
+    "production import and authorization"
+  ],
+  "notes": [
+    "No source or protected diagnostic prompts, answers, learner data or private UUID committed.",
+    "No prior resources overwritten; no release or registry changes."
+  ]
+}
