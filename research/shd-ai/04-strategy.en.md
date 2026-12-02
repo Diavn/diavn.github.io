@@ -216,3 +216,64 @@ PGJ remains a judgment component of DigiGen-PST 2030 ([Dang, 2026](https://doi.o
 **Study C — E03/S02:** Pilot differentiated lower-secondary mathematics tutoring: controlled direct assistance versus diagnostic hints, self-explanation and fading; track actual learning opportunities and the distribution of independent outcomes by baseline knowledge. Randomise by classroom if deployed at classroom level and account for ICC in sample planning. Do not infer causal effects from cross-sectional PISA/TALIS.
 
 Proposed 2027 priority: develop the PGJ case bank and pilot Study B first, alongside a Study A pilot. Scale Study C only after feasibility, data access and ethics approval are established. Designs, hypotheses and priorities remain proposals; no new sample sizes, data or empirical results are claimed. **CONTINUE – REVISE:** integrate into existing studies rather than expanding the publication portfolio merely because additional theories have been identified.
+
+
+---
+
+## 20. Deep theoretical foundations and rival-theory matrix — V1.5 (3 December 2026)
+
+**Status:** targeted literature update and proposed tests, not a systematic review or empirical results. Builds on section 19 without changing the seven strands, 35 proposed studies or three flagships. New sources were checked on 3 December 2026 through publisher pages, abstracts or indexed extracts; several full texts were inaccessible. Publication dates alone do not establish intellectual priority.
+
+### 20.1. Distinguishing four levels of contribution
+
+| Level | Object | Claim boundary |
+|---|---|---|
+| Learning theory | Learners, cognitive operations and regulation | Do not rename offloading, ICAP, desirable difficulties or augmentation–erosion |
+| PGJ | Teachers' situated judgment in orchestrating GenAI | Published conceptual framework [Dang (2026)](https://doi.org/10.1080/21532974.2026.2701010); discriminant and predictive validity remain to be tested |
+| LEAN-PGJ | Utility and cost of a parsimonious evidence set | Candidate research protocol, not a standardised instrument |
+| SHD-AI | Capability, agency and equity | Research programme, not an established causal theory |
+
+### 20.2. Ten families of rivals and foundations
+
+| ID / source | Existing contribution | Distinctive claim to test |
+|---|---|---|
+| R01 — [Blömeke et al. (2015)](https://doi.org/10.1027/2151-2604/a000194); [Sherin & van Es (2009)](https://doi.org/10.1177/0022487108328155) | Competence continuum from dispositions to perception, interpretation, decisions and observed action; professional vision. | PGJ does not replace PCK or situated competence; test incremental prediction as AI correctness and pedagogical fit vary independently. |
+| R02 — [Lee & See (2004)](https://doi.org/10.1518/hfes.46.1.50_30392); [Buçinca et al. (2021)](https://doi.org/10.1145/3449287) | Trust and appropriate reliance; cognitive forcing can reduce erroneous reliance. | Measure appropriate acceptance and rejection; compare against cognitive forcing rather than treating independent-first as a PGJ invention. |
+| R03 — [Bearman et al. (2024)](https://doi.org/10.1080/02602938.2024.2335321) | Judging quality of AI-related products and processes. | Separate product quality from consequences for learners: correct AI content can still substitute for target operations. |
+| R04 — [Aldighrir (2026)](https://doi.org/10.1038/s41598-026-65021-6) | Three-factor self-report scale including judgment, ethical leadership and agency; 648 Saudi teachers, split-sample EFA/CFA. | Use as comparator subject to permissions; test behaviour on new cases rather than claiming judgment has never been measured. |
+| R05 — [Preservice teachers’ professional judgement (2026)](https://doi.org/10.1007/s12564-026-10172-4); [Pedagogical decision-making (2026)](https://doi.org/10.1007/s13384-026-01039-z) | Qualitative investigations of choices, revisions and reasons in GenAI lesson planning. | Coding rationales alone is not novel. Test standardised cases with manipulated fit and predict independent microteaching. |
+| R06 — [Nakamura (2026)](https://doi.org/10.1007/s10648-026-10224-6) | Augmentation–erosion distinguishes peripheral/constitutive operations, prior competence, reconstruction and testable propositions. | Adopt rather than rename as a new theory. Test whether teachers identify target operations and adapt assistance to learners. |
+| R07 — [SYNC perspective (2026)](https://doi.org/10.1038/s44271-026-00548-y); [Fan et al. (2025)](https://doi.org/10.1111/bjet.13544) | Metacognitive regulation, offloading and human–AI capability development. | Measure independent and collaborative competence separately, confidence calibration, and teacher-design effects beyond learner self-regulation. |
+| R08 — [Kane (2013)](https://doi.org/10.1111/jedm.12000); [Weidlich (2026)](https://doi.org/10.1080/02602938.2026.2734795) | Argument-based validity and inference-specific threats under AI conditions. | LEAN-PGJ must quantify evidence utility for specified purposes and conditions, not assume all AI-assisted scores are invalid. |
+| R09 — [Auditable assessment redesign (2026)](https://doi.org/10.1007/s44217-026-02403-y); [Enacted AI literacy (2026)](https://doi.org/10.1007/s11165-026-10360-7) | Process evidence, microteaching and implementation in teacher education have already been studied. | Compare product-only, full audit trail, lean evidence and independent testing; evaluate out-of-sample utility and cost. |
+| R10 — [Sweller et al. (2019)](https://doi.org/10.1007/s10648-019-09465-5); [Chi & Wylie (2014)](https://doi.org/10.1080/00461520.2014.965823); [Sinha & Kapur (2021)](https://doi.org/10.3102/00346543211019105) | Cognitive load, constructive engagement, adaptive guidance and productive failure. | Experiments must distinguish target operations from time, difficulty, prior knowledge and assistance type. |
+
+### 20.3. Revising novelty in light of 2026 work
+
+- **MERGE (L02/L03):** target-operation preservation is an inherited principle, not an independent new theory distinct from Nakamura (2026). Test predictions about prior competence and reconstruction.
+- **REVISE (T01/T02/T03):** GenAI judgment is already studied through self-report scales and decision-level qualitative analysis. Candidate contribution: incremental behavioural prediction in new cases, especially where advice is accurate but pedagogically unsuitable.
+- **REVISE (A02/A03/A04):** process evidence alone is insufficient novelty. Quantify loss and recovery of competence information, misclassification, cost and fairness using independent criteria.
+- **CONTINUE (E03/C04):** test pedagogical convergence, distribution of learning opportunities and generative understanding; novelty requires separate targeted reviews.
+
+### 20.4. Nomological network and discriminating predictions
+
+<div class="viz"><div class="flow-grid"><div class="flow-node"><strong>Personal resources</strong><span>PCK, AI literacy, experience, situated competence</span></div><div class="flow-node"><strong>Task conditions</strong><span>Goals, learner expertise, AI correctness and fit</span></div></div><div class="flow-arrow">↓</div><div class="flow-node"><strong>Situated PGJ</strong><span>Notice · deliberate · decide · verify</span></div><div class="flow-arrow">↓</div><div class="flow-grid"><div class="flow-node"><strong>Design and enactment</strong><span>Cognitive allocation, guidance, fading</span></div><div class="flow-node"><strong>LEAN-PGJ evidence</strong><span>Decision evidence and out-of-sample criterion prediction</span></div></div><div class="flow-arrow">↓</div><div class="flow-node"><strong>Learner outcomes</strong><span>Independent and augmented capability, distribution of opportunity</span></div><p class="caption">Hypothesised network; evidence is a measurement layer, not a causal agent. Direct paths and confounding may exist.</p></div>
+
+| ID | Discriminating comparison | Prediction and disconfirmation |
+|---|---|---|
+| RT1 | PGJ versus PCK + AI literacy + situated competence | Standardised PGJ cases improve prediction of new microteaching; narrow construct if improvement misses a preregistered meaningful threshold |
+| RT2 | PGJ versus evaluative judgement and appropriate reliance | When AI advice is accurate but ill-suited to the goal or learner, PGJ predicts better calibrated instructional choices; prefer simpler account if no incremental value |
+| RT3 | PGJ-oriented training versus general guidance and cognitive forcing | Case-based adaptive training improves decisions on novel cases, not merely reducing AI acceptance; time or blanket rejection alone cannot support a distinctive mechanism |
+| RT4 | Augmentation–erosion and SYNC | Avoid artificial opposition: test prior knowledge × target operation × reconstruction and confidence calibration; do not add a construct if established accounts suffice |
+| RT5 | Lean evidence versus full audit trail and product-only scoring | Lean evidence improves held-out prediction over products, meets preregistered non-inferiority to full audit and lowers cost; revise protocol if it fails |
+| RT6 | Product convergence versus convergence of learning opportunity | Measure diversity of cognitive opportunities in planned and enacted instruction; similar text alone cannot establish inequality |
+
+### 20.5. Discriminating pedagogical judgment benchmark
+
+A 2 × 2 case matrix varies AI content correctness and pedagogical fit to learning goals and learner expertise. Balance cases and randomise order; independent experts establish scoring anchors while allowing multiple defensible responses. Example: an immediate correct solution may undermine a goal of independent strategy generation but may suit a novice lacking prerequisites. Measure appropriate acceptance, rejection, substantive adaptation and rationale, not rationale length or rejection frequency.
+
+Compare a baseline with PCK, AI literacy, experience and evaluative judgement against a model adding situated PGJ. Separate training cases from test cases; keep participants/clusters together within validation folds; evaluate held-out or external-site prediction. Use independently rated new microteaching or practice as criterion, avoiding predictor–criterion contamination. Assess interrater reliability and person–case–rater variance before choosing CFA/IRT or multilevel models. Sample size and meaningful effect margins require pilot and power analysis; neither is fixed here.
+
+### 20.6. Next research design milestone
+
+V1.6 should specify constructs, content blueprint, standardised cases, rubrics, competing models, scoring and disconfirmation criteria. Do not expand the conceptual-paper portfolio merely by synthesising theories. Prioritise T01/A03 in preservice teachers, L01/C04 in mathematics/proof tasks and E03/S02 after implementation prerequisites. These proposals do not alter the published 2026 PGJ article; separate manuscripts and the Decision Registry have not been updated, and no new data are claimed.
