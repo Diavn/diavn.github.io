@@ -1,0 +1,47 @@
+/* V-TALENT G57K: semantic reading palette, based on AMC V1.0. */
+:root{
+ --vt-sem-ink:#21372f;
+ --vt-sem-theory:#eaf2ec;--vt-sem-theory-edge:#285f56;--vt-sem-theory-border:#cadfd0;
+ --vt-sem-question:#fff3da;--vt-sem-question-edge:#896320;--vt-sem-question-border:#e5d3a7;
+ --vt-sem-solution:#e8f0fa;--vt-sem-solution-edge:#335d85;--vt-sem-solution-border:#c5d6e8;
+ --vt-sem-key:#ede8f6;--vt-sem-key-edge:#635080;--vt-sem-key-border:#d7cce7;
+ --vt-sem-pitfall:#f9e8e5;--vt-sem-pitfall-edge:#984c40;--vt-sem-pitfall-border:#e4c8c2;
+}
+/* Established semantic roles only; never style all details or all notes. */
+:where(.pr-theory,.theory-box,.theory-block,.concept-card,.wrap .vt-reason){--sem-bg:var(--vt-sem-theory);--sem-edge:var(--vt-sem-theory-edge);--sem-border:var(--vt-sem-theory-border)}
+:where(.pr-question,.question-box,.problem-box,.practice-card,.lesson .practice>li,main .panel#practice article.problem,.wrap article.question){--sem-bg:var(--vt-sem-question);--sem-edge:var(--vt-sem-question-edge);--sem-border:var(--vt-sem-question-border)}
+:where(.pr-solution,.solutions,.zp-study-solution,.solution-box,.solution-block,.worked-solution,.lesson .practice>li>details,main .panel#practice article.problem>details,.wrap article.question>details){--sem-bg:var(--vt-sem-solution);--sem-edge:var(--vt-sem-solution-edge);--sem-border:var(--vt-sem-solution-border)}
+:where(.pr-keynote,.important-note,.key-note,.vt-key-note,.lesson .math-note,.wrap .vt-teacher){--sem-bg:var(--vt-sem-key);--sem-edge:var(--vt-sem-key-edge);--sem-border:var(--vt-sem-key-border)}
+:where(.pitfall,.warning-note){--sem-bg:var(--vt-sem-pitfall);--sem-edge:var(--vt-sem-pitfall-edge);--sem-border:var(--vt-sem-pitfall-border)}
+.wrap article.question>details.vt-hint{--sem-bg:var(--vt-sem-theory);--sem-edge:var(--vt-sem-theory-edge);--sem-border:var(--vt-sem-theory-border)}
+/* Apply the common palette on screen, including older reader style sheets. */
+@media screen{
+ .lesson .practice>li,main .panel#practice article.problem,.wrap article.question,
+ .lesson .practice>li>details,main .panel#practice article.problem>details,.wrap article.question>details,
+ .lesson :is(.math-note,.important-note,.key-note,.pitfall,.warning-note),main .panel .vt-key-note,.wrap :is(.vt-teacher,.vt-reason,.vt-key-note),
+ .pr-reading main :is(.pr-block,.solutions,details.pr-solution,.zp-study-solution,.important-note,.key-note,.pitfall,.warning-note),
+ .physics-page :is(.theory-box,.theory-block,.concept-card,.question-box,.problem-box,.practice-card,.solution-box,.solution-block,.worked-solution,.important-note,.key-note,.pitfall,.warning-note){background:var(--sem-bg)!important;color:var(--vt-sem-ink);border:1px solid var(--sem-border)!important;border-left:4px solid var(--sem-edge)!important;border-radius:6px;padding:clamp(10px,2vw,18px);margin-block:12px;min-width:0;max-width:100%;box-sizing:border-box}
+ .pr-reading .pr-key>span{background:var(--sem-bg)!important;border-left-color:var(--sem-edge)!important}
+ .pr-reading main .pr-block .pr-label{color:var(--sem-edge)!important}
+ /* Legacy bilingual XG headings/paragraphs; leave non-lesson controls alone. */
+ article.lesson:is(#vi,#en)>p:has(>strong:first-child):has(+details),
+ article.lesson:is(#vi,#en)>h3:has(+p+details),
+ article.lesson:is(#vi,#en)>h3:has(+p+details)+p{background:var(--vt-sem-question);color:var(--vt-sem-ink);border-left:4px solid var(--vt-sem-question-edge);padding:12px 16px;max-width:100%;box-sizing:border-box}
+ article.lesson:is(#vi,#en)>h3:has(+p+details){margin-bottom:0;border-radius:6px 6px 0 0;padding-bottom:4px}
+ article.lesson:is(#vi,#en)>h3:has(+p+details)+p{margin-top:0;border-radius:0 0 6px 6px;padding-top:4px}
+ article.lesson:is(#vi,#en)>p:has(+details):has(>strong:first-child){border-radius:6px}
+ article.lesson:is(#vi,#en)>p+details{background:var(--vt-sem-solution)!important;color:var(--vt-sem-ink);border:1px solid var(--vt-sem-solution-border)!important;border-left:4px solid var(--vt-sem-solution-edge)!important;border-radius:6px;padding:12px 16px;max-width:100%;box-sizing:border-box}
+ .lesson details>summary,main .panel#practice article.problem>details>summary,.wrap article.question>details>summary,.pr-reading main details.pr-solution>summary{color:var(--vt-sem-solution-edge)!important;font-weight:700;cursor:pointer}
+ .wrap article.question>details.vt-hint>summary{color:var(--vt-sem-theory-edge)!important}
+}
+.lesson .solution-check{border-top:1px solid var(--vt-sem-solution-border);padding-top:8px}
+.lesson summary:focus-visible,main .panel#practice article.problem summary:focus-visible,.wrap article.question summary:focus-visible,.pr-reading main summary:focus-visible{outline:3px solid #335d85;outline-offset:3px}
+:is(.lesson,.vt-reader,.pr-reading main,main .panel,.wrap article.question) :is(.wide-math,mjx-container[display=true],math[display=block],.stepwise-derivation,.stepwise-g57i,.stepwise-g57j){max-width:100%;overflow-x:auto;overflow-y:hidden;min-width:0}
+/* Explicit legend; role text stays visible without colour. */
+.vt-semantic-legend{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:8px;margin:12px 0}
+.vt-semantic-legend>span{padding:10px 12px;border:1px solid var(--sem-border);border-left:4px solid var(--sem-edge);background:var(--sem-bg);color:var(--vt-sem-ink);border-radius:5px;font-weight:650}
+.vt-semantic-legend .question-box,.vt-semantic-legend .solution-box,.vt-semantic-legend .key-note,.vt-semantic-legend .theory-box,.vt-semantic-legend .pitfall{margin:0}
+@media print{
+ .lesson :is(.practice>li,.math-note,.important-note,.key-note),main .panel#practice article.problem,.wrap article.question,.lesson details,main .panel#practice article.problem>details,.wrap article.question>details,main .panel .vt-key-note,.wrap :is(.vt-teacher,.vt-reason),.pr-reading main :is(.pr-block,.solutions,details.pr-solution,.zp-study-solution),.physics-page :is(.question-box,.solution-box,.important-note),.vt-semantic-legend>span{background:white!important;color:black!important;border-left:2px solid #555!important}
+ .lesson summary,.wrap article.question summary,main .panel#practice article.problem summary{break-after:avoid}
+}
