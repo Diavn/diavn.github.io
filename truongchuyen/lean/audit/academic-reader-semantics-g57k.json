@@ -1,0 +1,61 @@
+{
+  "schema_version": "proposal-0.1",
+  "date": "2026-12-04",
+  "previous": "math-deep-curriculum-g57j.json",
+  "status": "STYLE_ROLLOUT_INTERNAL_CHECKED",
+  "inventory": {
+    "snapshot": "6a991469cffbcfe1934d79ba8c46f114cf3b0e43",
+    "html_files": {
+      "maths": 270,
+      "physics": 169,
+      "singapore_scholarship": 51,
+      "international": 58
+    },
+    "total": 548,
+    "scope": "tree inventory only, not file-by-file visual audit"
+  },
+  "semantic_palette": {
+    "source": "maths/America/learning-boxes.css existing AMC V1.0",
+    "question": "#fff3da",
+    "solution": "#e8f0fa",
+    "important_note": "#ede8f6",
+    "theory_hint": "#eaf2ec",
+    "pitfall": "#f9e8e5",
+    "ink": "#21372f",
+    "minimum_label_contrast": 4.93,
+    "minimum_body_contrast": 10.58
+  },
+  "public_main": {
+    "commit": "b0db49d2ce472b03633749a895cb91a87cee3d60",
+    "pages_run": 47185105478,
+    "pages_conclusion": "success",
+    "shared_css": "truongchuyen/learning-semantics.css",
+    "shared_css_blob": "8b098ebc4fe155e5513c16eaf97aa750f731d4b0",
+    "adapter_stylesheets": 6,
+    "reader_scripts": 2,
+    "explicit_singapore_key_notes": 8,
+    "hub_legend": true,
+    "readback_pages": 27,
+    "original_xg_task_pairs": 55,
+    "selected_foundation_math_task_pairs": 38
+  },
+  "qa": {
+    "local_chromium_fixture_checks": 75,
+    "widths_px": [
+      360,
+      768,
+      1280
+    ],
+    "css_blob_matches_local_tested_bytes": true,
+    "scope": "representative known DOM patterns and CSS precedence; not actual live full-page test",
+    "existing_visual_qa_run": 47185108280,
+    "existing_visual_qa_state": "in_progress_at_check"
+  },
+  "remaining": [
+    "Audit each legacy reader and unclassified role; 548 HTML is inventory not coverage.",
+    "Check actual browser screenshots, long MathJax displays, lab controls, all language and paper settings.",
+    "Apply equivalent role labels to versioned PDF/LaTeX sources; do not overwrite approved PDFs.",
+    "Continue G57 academic content consolidation and independent review; no new theory or solved task authored in this style-focused cycle."
+  ],
+  "governance": "No new protected data, permissions, paid API, assessment keys or PDF release. Keep existing task register and bounded review gates."
+}
