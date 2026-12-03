@@ -18,8 +18,8 @@ States: QUEUED / IN_PROGRESS / DRAFT / INTERNAL_CHECKED / COMMITTED / DEPLOYED /
 | A1 | NT01–06 deep number theory | DEPLOYED | 610fa82f5e691139e1b781374ca422d5775af911; 18 units, six PDFs; internal checks, independent review pending |
 | A2-P1 | Number theory mastery and inverse problems | COMMITTED | bd3b980fad2debd2692be343cfef66e3a0290f28; 3 units, 6 tasks; PDF/TEX pending |
 | B-P1 | Logic, invariants, proof, extremal reasoning | COMMITTED | bd3b980fad2debd2692be343cfef66e3a0290f28; 9 units, 18 tasks; proof lab; PDF/TEX pending |
-| P1-QA | AMC-specific browser/structure/numeric checks | COMMITTED | dedicated CI checks; inspect actual run before claiming pass |
-| P1-PDF | Export VI/EN PDF and retain TEX privately for A2-P1/B-P1 | QUEUED | prioritize same-content parity and review |
+| P1-QA | AMC-specific browser/structure/numeric checks | INTERNAL_CHECKED | Actions run 47178594702 success; covers pilot structure, selected finite math checks and browser behavior; independent proof review pending |
+| P1-PDF | Export VI/EN PDF and retain TEX privately for A2-P1/B-P1 | IN_PROGRESS | Publication Bot compiles current HTML to candidate PDFs; inspect render evidence, archive private TEX and commit PDFs only after checks |
 | A2-P2 | NT01–06 mastery: fuller theorem proofs, mixed inverse/transfer tasks, assessment | QUEUED | compare prior tasks, do not repeat parameter-only variants |
 | B-P2 | Logic & proof: induction, extremal, invariants, necessary/sufficient conditions | QUEUED | age-appropriate depth and enrichment labels |
 | C | Quantitative reasoning, proportion, percentage, scaling | QUEUED | source scope check and three levels |
@@ -42,3 +42,5 @@ States: QUEUED / IN_PROGRESS / DRAFT / INTERNAL_CHECKED / COMMITTED / DEPLOYED /
 2. Complete actual artifacts in the current run; use local checks and source-grounded reasoning. Check mathematical proofs and finite computations, translation, HTML links, responsive reader, simulation boundaries. No private source/LaTeX/JSON/ZIP upload to public site.
 3. Publish only scoped original web content and approved compiled PDF with verifiable checks; use optimistic branch lease. If no permissions, return artifacts/diff and BLOCKED; do not claim commit.
 4. Check CI and deployment; record links and actual status. Do not wait indefinitely. Update register and summarize concrete changes, checks and unresolved errors. Do not fabricate progress if no new work completed.
+
+2026-12-04 internal review: AMC10 LP01 explicitly handles n=0 before prime factorization; LP03 distinguishes upper bounds for maximization and lower bounds for minimization. Both web languages updated before PDF export. No independent human review claimed.

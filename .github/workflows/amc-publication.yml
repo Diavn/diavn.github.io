@@ -1,0 +1,36 @@
+name: V-TALENT AMC Publication Bot
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'truongchuyen/maths/America/AMC*/logic/mastery.html'
+      - 'truongchuyen/tools/build_amc_mastery_pdf.py'
+      - '.github/workflows/amc-publication.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: vtalent-amc-publication
+  cancel-in-progress: true
+jobs:
+  build-candidates:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install XeLaTeX and renderer
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends texlive-xetex texlive-latex-extra fonts-dejavu poppler-utils
+      - name: Build six PDF candidates from current reviewed HTML
+        run: python3 truongchuyen/tools/build_amc_mastery_pdf.py
+      - name: Retain candidates and render evidence (no TEX)
+        uses: actions/upload-artifact@v4
+        with:
+          name: amc-mastery-proof-pdf-candidates
+          path: |
+            amc-publication/pdf/
+            amc-publication/qa/
+            amc-publication/public-html/
+          if-no-files-found: error
+          retention-days: 14
