@@ -495,3 +495,27 @@ Tại 20 × 40, ICC 0,08, kịch bản khiêm tốn đạt 24,9%; hai kịch b�
 Phân công người chấm nối kết giữa các cơ sở; hai người chấm mỗi ca, giữ điểm trước hòa giải; đội chấm I độc lập và mù điểm dự báo. Hiệu chuẩn bằng bài neo riêng, theo dõi drift và lưu nhật ký sai lệch. G-study/D-study theo thiết kế người–ca–người chấm; không áp dụng công thức cân bằng cho thiết kế thiếu. Kiểm tra cấu trúc, DIF hoặc bất biến đo lường khi mẫu/mô hình đủ điều kiện. Nếu tuyển 800 và tất cả hoàn thành 8 ca, hai người chấm, có 12.800 lượt chấm benchmark và 1.600 lượt chấm microteaching; giả định 5 và 12 phút/lượt tương ứng khoảng 1.387 giờ, chưa kể P/L/F. Đây là ước tính nguồn lực, không phải số đo.
 
 Bộ bổ sung V1.8 cục bộ chứa giao thức, mã mô phỏng, CSV kết quả, mẫu quản trị cơ sở và dòng người tham gia, hiệu chuẩn, nhật ký sai lệch, manifest, tham số pilot và kiểm tra cấu trúc CSV tương thích V1.7. Kiểm thử với fixture giả lập đã phát hiện điểm ngoài miền, khóa trùng, sai form và bản ghi chấm không có phản hồi. QC chưa tự động chấm hay chạy phân tích psychometrics; không phát hiện đầy đủ thông tin cá nhân trong văn bản tự do. Không công khai dữ liệu, không tự động loại bản ghi, không thu trước phê duyệt. **CONTINUE — PILOT FIRST:** V2.0 chỉ được coi là evidence-based khi có minh chứng thực tế được thẩm định, không phải do hoàn thành bộ công cụ hoặc mô phỏng. Chưa cập nhật Registry hay manuscript riêng.
+
+
+---
+
+## 24. Thẩm định chuyên gia, sẵn sàng pilot và đăng ký trước — V1.9 (03/12/2026)
+
+**Trạng thái: hồ sơ dự thảo; chưa có thẩm định độc lập, phê duyệt đạo đức, đăng ký trước hay dữ liệu mới.** Giữ nguyên 7 trụ cột, 35 hướng, 3 flagship.
+
+### 24.1. Rà soát công cụ
+Bản ứng viên v0.3 sửa 12 biến thể A/E/S trong 32 ca phát triển: bổ sung quy trình nổi/chìm, mô tả mạch điện và tách đúng đáp án toán khỏi phù hợp mục đích đánh giá. Bảo toàn v1.7 và nhật ký sửa. Mức độ lộ lỗi, độ khó và khả năng phân biệt hai chiều vẫn cần thẩm định; ca đổi bối cảnh cần thay từng yếu tố nếu muốn suy luận riêng. Nếu hai chiều không phân biệt được thì loại họ tương ứng khỏi phân tích 2 × 2.
+
+### 24.2. Thẩm định và quá trình trả lời
+Dự kiến 8–12 chuyên gia độc lập đọc ca che nhãn; đánh giá độ đúng và phù hợp ý đồ 0/1/chưa chắc, khả dụng nguyên trạng, độ rõ, đại diện, độ khó, độ tinh vi. Quy tắc ứng viên: đồng thuận nhãn ≥80%, I-CVI ≥0,78 với ít nhất sáu đánh giá hợp lệ; chỉ dùng để rà soát, không phải bằng chứng xác lập giá trị. Mọi lỗi an toàn, nội dung và thiếu kích thích phải sửa. Lưu bất đồng, vòng đọc lại. Dự kiến 8–15 phỏng vấn nhận thức hai vòng, không gợi đáp án; kiểm tra diễn đạt mục tiêu, dữ kiện người học, lý do quyết định và nhạy bối cảnh. Pilot 40–80 người ở 2–4 cơ sở chỉ sau phê duyệt. Tham chiếu [Testing Standards](https://ncme.org/resources/books/testing-standards/) và [Kane (2013)](https://doi.org/10.1111/jedm.12000).
+
+### 24.3. Đạo đức và quản trị
+Dự thảo thông tin, đồng thuận riêng cho benchmark, ghi âm, ghi hình, nhật ký AI và trích đoạn khử định danh. Người tuyển không quyết định điểm học phần; khóa định danh tách biệt, xác định lưu/xóa, quyền rút và xử lý sự cố. Không đưa thông tin nhận dạng lên chatbot công cộng. Rà soát với cơ sở theo [Luật 91/2025/QH15](https://congbao.chinhphu.vn/van-ban/luat-so-91-2025-qh15-45578.htm), hiệu lực 01/01/2026, và quy định hiện hành; chưa xác nhận tuân thủ.
+
+### 24.4. Đăng ký trước và xác nhận
+Bản dự thảo theo [OSF](https://help.osf.io/article/330-create-a-preregistration) tách pilot/phát triển khỏi xác nhận: RT1 dự báo gia tăng, RT2 nhạy với độ đúng/ý đồ, RT5 đồng thời gain, không thua kém và tiết kiệm thời gian. Khóa estimand, N, tiêu chí I, mô hình, biên, thiếu dữ liệu, kiểm định nhiều giả thuyết và phân tích công bằng trước mở dữ liệu xác nhận; không dùng biên mô phỏng. Blueprint 8 họ xác nhận mới vẫn UNAUTHORED; nhóm độc lập cần xây dựng, thẩm định và bảo mật, không chỉ đổi số/tên của ca công khai.
+
+### 24.5. Sản phẩm và cổng
+Gói cục bộ V1.9 có 18 tệp: ca gốc và ca sửa che nhãn, khóa điều phối riêng, nhật ký, phiếu chuyên gia/phỏng vấn, hồ sơ đạo đức, preregistration dự thảo, blueprint xác nhận, checklist và manifest SHA-256. Kiểm tra cấu trúc: 32 ca duy nhất, 12 biến thể sửa ứng viên, nhãn điều kiện không có trong bảng gửi chuyên gia. Mọi cổng còn OPEN. Không đăng khóa hoặc hồ sơ lên website. ZIP không phải kiểm soát truy cập.
+
+**CONTINUE — Expert review and approved pilot.** Chưa mời chuyên gia, chưa tuyển mẫu, chưa đăng ký trước, chưa sửa manuscript hoặc Registry. Không gọi V2.0 là evidence-based nếu chưa có minh chứng thực nghiệm độc lập.
