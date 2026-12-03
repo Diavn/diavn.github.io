@@ -79,3 +79,7 @@ header .site-brand{font:700 17px/1.35 Georgia,"Times New Roman",serif;flex:none;
 @media(max-width:1100px){.site-masthead .header-links{order:3;width:100%}}
 @media(max-width:640px){header .site-brand{font-size:14px;padding-left:8px;min-height:25px}.masthead-inner{padding:11px 14px;gap:8px}.site-masthead .header-links{display:flex!important;gap:5px 12px}.site-masthead .header-links a{font-size:11px}.site-masthead .language-switch a{font-size:9px}.academic-footer .footer-bottom{text-align:center}}
 @media(max-width:340px){header .site-brand{font-size:12px}}
+
+/* Compact public research agenda */
+.study-list{margin:20px 0 28px;border:1px solid var(--line);border-radius:6px;background:#fafcfc;padding:12px 16px}.study-list summary{cursor:pointer;color:var(--navy);font-weight:650;font-size:14px;line-height:1.5}.study-list summary:hover{color:var(--teal)}.study-list ul{margin:12px 0 0;padding-left:20px}.study-list li{margin:6px 0;font-size:14px}.study-list li strong{color:var(--teal)}.study-list summary:focus-visible{outline:2px solid var(--teal);outline-offset:4px}
+@media print{.study-list{break-inside:avoid}}
