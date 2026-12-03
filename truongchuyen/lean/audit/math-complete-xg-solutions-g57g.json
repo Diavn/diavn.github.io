@@ -1,0 +1,44 @@
+{
+  "schema_version": "proposal-0.1",
+  "date": "2026-12-03",
+  "previous": "math-curriculum-consolidation-g57f.json",
+  "status": "INTERNAL_REVIEW_CANDIDATE",
+  "scope": {
+    "original_xg_tasks": 55,
+    "new_stepwise_tasks": 33,
+    "prior_stepwise_tasks": 22,
+    "language_versions": 2,
+    "new_textbook_pdfs": 14,
+    "retained_xg07_pdfs": 2,
+    "new_pages": 124,
+    "retained_pages": 26,
+    "html_solution_readers": 16,
+    "html_solution_sections": 110,
+    "step_labels_total": 258,
+    "internal_checks": 134,
+    "package_files": 81,
+    "manifest_entries": 80,
+    "overfull_missing_character_warnings": 0
+  },
+  "public_main": {
+    "commit": "c1f7d4704830f17ab045bde13985e35c108f613e",
+    "pages": [
+      {
+        "id": 47018711677,
+        "status": "completed",
+        "conclusion": "success",
+        "sha": "c1f7d4704830f17ab045bde13985e35c108f613e"
+      }
+    ],
+    "all_eight_xg_pages_readback_verified": true,
+    "stepwise_disclosures_each_language": 55,
+    "scope": "33 remaining public original practice solutions expanded in seven existing pages; prior 22 retained; web is not byte-exact local HTML."
+  },
+  "review_hold": [
+    "Independent mathematical and bilingual review",
+    "Full-size final page and browser review",
+    "Full legacy curriculum migration and missing historical PDFs",
+    "No public private-source or candidate PDF release; no production registry changes"
+  ],
+  "note": "100% applies to original XG exercise solution formatting only. Existing theory and example sections retained; not full library validation."
+}
