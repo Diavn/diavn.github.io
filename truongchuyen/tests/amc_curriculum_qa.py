@@ -145,6 +145,34 @@ check('C1 finite sensitivity',Fraction(108,100)**3-1==Fraction(259712,1000000))
 check('C1 combined percentage',250*Fraction(112,100)*Fraction(90,100)==252)
 check('C1 design constraints',Fraction(3,2)**2*Fraction(3,10)==Fraction(675,1000) and 2*Fraction(3,2)**3==Fraction(675,100))
 check('C1 dimensional exponents',[(a,b) for a in range(-5,6) for b in range(-5,6) if a+2*b==0 and -b==1]==[(2,-1)])
+# C2 curriculum: weighted models; internal checks, not learner validation.
+C2_HASHES={
+  "AMC10_Weighted_Models_C2_EN.pdf": "e749c257e7f534493197825506d8aea603248882",
+  "AMC10_Weighted_Models_C2_VI.pdf": "643e6b0ab22ab8e4d93d16e22ab62f81c0a5cf7d",
+  "AMC12_Weighted_Models_C2_EN.pdf": "5e34640f5eeffc7b7abe2c52a7cbd21b87118314",
+  "AMC12_Weighted_Models_C2_VI.pdf": "94295bebfdaa1cb40f5930ec37323b6b4bb25d11",
+  "AMC8_Weighted_Models_C2_EN.pdf": "96eebfd2dfcf75829c986bc09eb121c97fcbff18",
+  "AMC8_Weighted_Models_C2_VI.pdf": "9460b2b63c0b5eb36fff4093ccdc27ef7a0a8bb6"
+}
+for level in (8,10,12):
+    p=AMC/f'AMC{level}/quantitative/weighted-models.html';x=scan(p)
+    check(f'C2 AMC{level} units and tasks',x.classes.get('vt-unit')==2 and x.classes.get('vt-task')==6)
+    check(f'C2 AMC{level} semantic boxes',all(x.classes.get(c,0)>=n for c,n in [('vt-theory',2),('vt-key',2),('vt-pitfall',2),('vt-question',6),('vt-solution',6)]))
+    check(f'C2 AMC{level} markup and links',x.lang['vi']==x.lang['en'] and x.lang['vi']>0 and len(x.ids)==len(set(x.ids)) and all(link_ok(p,u) for u in x.links))
+    for lang in ('VI','EN'):
+        pdf=p.parent/f'AMC{level}_Weighted_Models_C2_{lang}.pdf';data=pdf.read_bytes()
+        digest=hashlib.sha1(f'blob {len(data)}'.encode()+bytes([0])+data).hexdigest()
+        check(f'C2 AMC{level} {lang} reviewed PDF',data.startswith(b'%PDF-') and digest==C2_HASHES[pdf.name])
+for level in ('',8,10,12):
+    p=AMC/(f'AMC{level}/index.html' if level else 'index.html')
+    check(f'C2 hub {level or "all"} links',all(v in p.read_text(encoding='utf-8') for v in ['quantitative/weighted-models.html','weighted-models-lab.html']))
+p=AMC/'weighted-models-lab.html';x=scan(p)
+check('C2 lab controls and links',{'ma','mb','ca','cb','mean','initial','refill','f','steps','finalc','r1','r2','prediction','verdict','reset'}.issubset(x.ids) and all(link_ok(p,u) for u in x.links))
+check('C2 mixture balance',(300*Fraction(8,100)+200*Fraction(18,100))/500==Fraction(12,100))
+check('C2 repeated replacement',Fraction(1,10)+(Fraction(3,10)-Fraction(1,10))*Fraction(1,2)**2==Fraction(15,100))
+check('C2 discrete model warning',(204*Fraction(9,10)).denominator==5)
+check('C2 bounded optimization',min((4*a+5*b+8*c,a,b,c) for a in range(101) for b in range(51) for c in [100-a-b] if c>=0 and a+2*b+3*c==180)==(510,35,50,15))
+check('C2 deterministic bounds',500*Fraction(104,100)*Fraction(96,100)==Fraction(4992,10) and 500*Fraction(106,100)*Fraction(98,100)==Fraction(5194,10))
 if '--browser' in sys.argv:
     from playwright.sync_api import sync_playwright
     from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
@@ -228,6 +256,36 @@ if '--browser' in sys.argv:
             check(f'C1 lab {width} reset',page.locator('#volume').inner_text()=='8.0000×')
             check(f'C1 lab {width} overflow',page.evaluate('document.documentElement.scrollWidth<=innerWidth+2'))
             page.screenshot(path=str(OUT/f'c1-lab-{width}.png'),full_page=False)
+            for level in (8,10,12):
+                page.goto(base+f'AMC{level}/quantitative/weighted-models.html',wait_until='domcontentloaded')
+                page.locator('#en').click()
+                check(f'C2 AMC{level} {width} EN',page.locator('html').get_attribute('lang')=='en')
+                page.locator('.vt-solution summary').first.click()
+                check(f'C2 AMC{level} {width} solution',page.locator('.vt-solution').first.get_attribute('open') is not None)
+                page.locator('#focus').click()
+                check(f'C2 AMC{level} {width} focus',page.locator('.vt-wrap').evaluate("(e)=>e.classList.contains('vt-focus')"))
+                check(f'C2 AMC{level} {width} overflow',page.evaluate('document.documentElement.scrollWidth<=innerWidth+2'))
+                page.screenshot(path=str(OUT/f'c2-amc{level}-{width}.png'),full_page=False)
+            page.goto(base+'weighted-models-lab.html',wait_until='domcontentloaded')
+            page.locator('#en').click()
+            check(f'C2 lab {width} initial mean',page.locator('#mean').inner_text()=='12.0000')
+            check(f'C2 lab {width} repeated replacement',page.locator('#finalc').inner_text()=='15.0000')
+            check(f'C2 lab {width} prediction',page.locator('#prediction').inner_text()=='90.0000')
+            check(f'C2 lab {width} tolerance',page.locator('#verdict').inner_text()=='Within tolerance')
+            page.locator('#ma').fill('0');page.locator('#mb').fill('0')
+            check(f'C2 lab {width} undefined mean',page.locator('#mean').inner_text()=='—')
+            page.locator('#f').fill('100')
+            check(f'C2 lab {width} full replacement',page.locator('#finalc').inner_text()=='10.0000')
+            page.locator('#steps').fill('0')
+            check(f'C2 lab {width} zero steps',page.locator('#finalc').inner_text()=='30.0000')
+            page.locator('#r1').fill('-100')
+            check(f'C2 lab {width} zero factor',page.locator('#prediction').inner_text()=='0.0000')
+            page.locator('#reset').click()
+            check(f'C2 lab {width} reset',page.locator('#mean').inner_text()=='12.0000')
+            page.locator('#vi').click()
+            check(f'C2 lab {width} VI dynamic text',page.locator('#verdict').inner_text()=='Trong ngưỡng')
+            check(f'C2 lab {width} overflow',page.evaluate('document.documentElement.scrollWidth<=innerWidth+2'))
+            page.screenshot(path=str(OUT/f'c2-lab-{width}.png'),full_page=False)
             page.close()
         browser.close()
     server.shutdown()
