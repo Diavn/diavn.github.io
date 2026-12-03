@@ -1,0 +1,37 @@
+{
+  "schema_version": "proposal-0.1",
+  "date": "2026-12-03",
+  "previous": "math-foundations-integration-g57h.json",
+  "status": "INTERNAL_REVIEW_CANDIDATE",
+  "scope": {
+    "parent_lessons": [
+      "ADV-ALG-04",
+      "A01-C02-S3",
+      "PHY202-B",
+      "S1-C05",
+      "DP-M05A"
+    ],
+    "expanded_existing_tasks": 17,
+    "pdfs": 10,
+    "pages": 24,
+    "aligned_blocks_per_language": 44,
+    "figures": 2,
+    "internal_checks": 81,
+    "arithmetic_symbolic_spot_checks": 17,
+    "package_files": 67,
+    "manifest_entries": 66,
+    "layout_warnings": 0
+  },
+  "public_main": {
+    "commit": "f714dd003f4022553391f518076751b9bf4b37d5",
+    "pages_run": 47101108213,
+    "pages_conclusion": "success",
+    "readback_pages": 7,
+    "scope": "existing public lessons; editorial expansion of selected foundations and tasks"
+  },
+  "notes": [
+    "Initial write conflict resolved by refetching current files. No parent PDF replacement or private source publication.",
+    "Local PDF/HTML share symbolic source; public text is separately edited, not byte-identical.",
+    "No independent review, student validation, browser rendering test, production registry import or official syllabus claim."
+  ]
+}
