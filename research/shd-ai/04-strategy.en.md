@@ -443,3 +443,53 @@ Illustrative gate: lower paired site-bootstrap bound for MAE(P)–MAE(L) > 1; up
 ### 22.5. Deliverables and governance
 
 Local kit contains 32 development variants, four form allocations, Vietnamese protocol, scoring anchors, blank CSV templates for responses, ratings, criterion, packages, experts and baseline, data dictionary, case-generation code, simulation code and smoke-test results. Do not publish the full kit on the website; independent confirmation cases are not yet built and must be kept confidential by experts. Obtain ethics approval and consent; separate identity keys, minimise data, no real pupil identifiers in AI. Label and segregate synthetic data. Current pipeline is a smoke test, not automatic ingestion of real-data templates. **CONTINUE – PILOT:** V1.8 prioritises multi-site planning, manipulation checks, rubric review, sample-size simulation informed by pilot parameters and quality control. Separate manuscripts and Registry have not been updated.
+
+
+---
+
+## 23. Vietnamese multi-site validation programme — V1.8 (3 December 2026)
+
+**Status: draft design, planning simulation and structural data-QC test; no recruitment, ethics approval, preregistration or empirical results.** Seven strands, 35 proposed studies and three flagships remain unchanged.
+
+### 23.1. Objectives and progression gates
+
+Coordinate three objectives: (i) PGJ structure and dependability (T01/T02); (ii) prediction of independent practice beyond existing professional resources (T03/A02); (iii) LEAN-PGJ evidence efficiency (A03/A04). Do not assume three separate papers or infer causality from predictive data.
+
+| Phase | Proposed scope | Progression condition |
+|---|---|---|
+| G0 | Coordination, data agreements, ethics approval | No recruitment before approval |
+| G1 | 8–12 experts, 8–15 cognitive interviews | Verify content and response processes |
+| G2 | 40–80 preservice teachers across 2–4 candidate sites | Manipulation, rubric feasibility, pilot estimates and uncertainty |
+| G3 | Multi-site model development | Internal–external CV; lock algorithm, criterion and margins |
+| G4 | Independent validation sites | No refitting on validation outcomes; report precision and heterogeneity |
+| G5 | Unseen case families and sites | Broaden interpretations only when supported |
+
+Recruit across region, programme, technology conditions and cohort; document eligibility, invitations, consent and completion. Allocate F1–F4 within site/cohort and retain order. Voluntary samples are not nationally representative. No site participation has been confirmed. Public V1.7 cases are development-only; an independent team must develop, review and safeguard confirmation cases.
+
+### 23.2. Measurement and analysis
+
+RT1 compares M0 (subject knowledge, PCK, AI literacy, evaluative judgement and experience if measured) with M1 adding PGJ. RT2 tests accuracy, instructional intent and sensitivity to goals/prerequisites. RT5 uses the same held-out criterion I: absolute prediction loss e, gain = eP − eL, NI = eL − eF, cost = tF − tL. G4 evaluates models locked in G3 without refitting. Success requires the lower gain bound to exceed a meaningful improvement margin, upper NI bound below a non-inferiority margin and lower cost bound above a minimum saving. Preregister margins; simulation margins are not defaults. Report MAE, R², calibration, site/subgroup errors, collection/scoring time and governance burden. Nonsignificance is not equivalence.
+
+Sample size must reflect precision for the intended estimands rather than participants-per-variable rules. See [Riley et al. (2024)](https://doi.org/10.1136/bmj-2023-074821), [external validation for continuous outcomes](https://doi.org/10.1002/sim.8766) and [internal–external cross-validation](https://pubmed.ncbi.nlm.nih.gov/33836256/). Transfer methodological principles, not clinical-context assumptions.
+
+### 23.3. Simulation-based sample-size sensitivity
+
+**Entirely hypothetical, not Vietnamese observations or established power.** 105 combinations × 5,000 replications = 525,000 runs. Directly simulate three paired contrasts with fixed externally trained models, multivariate normal site random effects, 85% MCAR completion, contrast SDs 4/3 points on a 100-point scale and 8 minutes; contrast ICCs 0.02/0.08/0.15. Equal-weighted site means and bounds from two-sided 95% t intervals. Favourable scenario: gain = 2, NI = 0.25, cost = 12; illustrative margins 1, 1 and 5. Model-training uncertainty, criterion reliability, nonrandom missingness and CFA/IRT/DIF requirements are not simulated.
+
+| Sites × recruits/site | Total recruited | Joint gate probability ICC 0.02 | ICC 0.08 | ICC 0.15 |
+|---|---:|---:|---:|---:|
+| 6 × 40 | 240 | 38.0% | 13.4% | 6.6% |
+| 8 × 40 | 320 | 63.0% | 24.2% | 11.6% |
+| 12 × 40 | 480 | 90.2% | 48.7% | 25.9% |
+| 12 × 60 | 720 | 95.8% | 53.2% | 28.9% |
+| 16 × 40 | 640 | 97.8% | 68.2% | 40.2% |
+| 20 × 40 | 800 | 99.4% | 81.7% | 53.0% |
+| 24 × 40 | 960 | 99.9% | 90.5% | 64.8% |
+
+At 20 × 40, ICC 0.08, the modest-benefit scenario passes 24.9%; scenarios exactly at the improvement or non-inferiority margin pass 2.24% and 2.30%; the adverse scenario passes 0/5,000 replicates (not proof of zero true probability). N=800 is not a final target. Obtain pilot estimates, account for uncertainty and separately plan N for other aims. Narrow claims when independent-site recruitment is infeasible rather than enlarging a few sites.
+
+### 23.4. Calibration, feasibility and governance
+
+Use connected cross-site rater assignments; two independent raters per case, retain pre-adjudication scores; separate I raters blinded to predictor scores. Calibrate on separate anchors, monitor drift and log deviations. G/D-study according to person–task–rater design; do not apply balanced formulas to incomplete designs. Test structure, DIF and invariance only with adequate data and identifiable models. If all 800 recruits complete eight cases with two raters, 12,800 benchmark ratings and 1,600 microteaching ratings are required; assuming 5 and 12 minutes per rating respectively, about 1,387 hours before P/L/F scoring. These are resource assumptions, not observed times.
+
+A local V1.8 supplement includes protocol, simulation code and results, site/participant-flow templates, calibration, deviation logs, manifests, pilot estimates and structural CSV QC compatible with V1.7. Synthetic fixture tests detected out-of-range scores, duplicate keys, form mismatch and orphan ratings. QC does not score responses or perform psychometric analysis, and cannot reliably detect personal identifiers in free text. No public dataset, automatic exclusions or pre-approval collection. **CONTINUE — PILOT FIRST:** V2.0 may be labelled evidence-based only after real data and independent review, not completion of instruments or simulations. Separate manuscripts and Registry remain unchanged.
