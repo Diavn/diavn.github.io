@@ -519,3 +519,22 @@ Bản dự thảo theo [OSF](https://help.osf.io/article/330-create-a-preregistr
 Gói cục bộ V1.9 có 18 tệp: ca gốc và ca sửa che nhãn, khóa điều phối riêng, nhật ký, phiếu chuyên gia/phỏng vấn, hồ sơ đạo đức, preregistration dự thảo, blueprint xác nhận, checklist và manifest SHA-256. Kiểm tra cấu trúc: 32 ca duy nhất, 12 biến thể sửa ứng viên, nhãn điều kiện không có trong bảng gửi chuyên gia. Mọi cổng còn OPEN. Không đăng khóa hoặc hồ sơ lên website. ZIP không phải kiểm soát truy cập.
 
 **CONTINUE — Expert review and approved pilot.** Chưa mời chuyên gia, chưa tuyển mẫu, chưa đăng ký trước, chưa sửa manuscript hoặc Registry. Không gọi V2.0 là evidence-based nếu chưa có minh chứng thực nghiệm độc lập.
+
+
+---
+
+## 25. Chuẩn bị triển khai thẩm định độc lập — V1.9.1 (03/12/2026)
+
+**Trạng thái: đã đóng gói hồ sơ theo vai trò, chưa gửi, chưa có chuyên gia xác nhận, phản hồi, phê duyệt hoặc dữ liệu thực.** Không mở rộng lý thuyết, không nâng cấp V2.0.
+
+### 25.1. Hai vai trò chuyên gia
+Hội đồng đọc ca tiếng Việt chịu trách nhiệm thẩm định nội dung, ý đồ sư phạm, quá trình trả lời và rubric. Cố vấn quốc tế phản biện lý thuyết cạnh tranh, thiết kế dự báo, độ giá trị và giới hạn phương pháp; không tính ý kiến tư vấn thay thế cho đánh giá ca nếu thiếu chuyên môn ngôn ngữ/môn học hoặc không thực hiện thẩm định. Danh sách ứng viên và thư mời lưu riêng, không coi là thành viên đã tham gia. Không yêu cầu đồng thuận với giả thuyết, không hứa đồng tác giả hoặc thù lao chưa được duyệt.
+
+### 25.2. Phân bổ đọc mù nhãn
+Bản dự kiến gồm 12 vị trí chuyên gia × 16 ca = 192 lượt đánh giá, sáu lượt dự kiến mỗi ca trong 32 ca phát triển v0.3. Phân bổ cân bằng theo bốn khối hai họ; cần kiểm tra năng lực môn học, sư phạm và xung đột lợi ích trước khi gán người thực tế. Sáu lượt phân bổ không đồng nghĩa sáu đánh giá hợp lệ; nếu thiếu, bổ sung chuyên gia đủ chuyên môn trước hòa giải. Mỗi gói riêng có ca, biểu mẫu và hướng dẫn; không chứa khóa ứng viên. Vì ca phát triển từng công khai, che mã không bảo đảm mù hoàn toàn; hỏi về tiếp xúc trước. Không công bố khóa hoặc ca xác nhận.
+
+### 25.3. Quy trình tổng hợp
+Mã tổng hợp kiểm tra trùng khóa, phân công, miền giá trị và số đánh giá; tính đồng thuận với nhãn ứng viên trên số trả lời gồm cả uncertain, báo riêng số xác định và số không chắc. I-CVI độ rõ/đại diện dùng mẫu số đánh giá hợp lệ từng tiêu chí. Quy tắc rà soát ứng viên mục 24, chưa khóa: ít nhất sáu đánh giá xác định, đồng thuận từ 80%, I-CVI từ 0,78; bất đồng về nội dung, an toàn, thiếu kích thích phải được xem xét thủ công. Không tự động phê duyệt ca hoặc loại dữ liệu. Kiểm thử kỹ thuật với biểu mẫu trống và dữ liệu giả lập cho thấy phát hiện được trường hợp thiếu/không chắc, trùng, sai phân công và ngoài miền; không phải bằng chứng đồng thuận chuyên gia.
+
+### 25.4. Điều kiện tiếp theo
+Bộ cục bộ chứa 12 gói gửi riêng, bản tư vấn tiếng Anh, thư mời Việt–Anh, bảng phân công và theo dõi, mã tổng hợp, hồ sơ điều phối, manifest. Chỉ gửi gói phù hợp vai trò sau rà soát nội bộ và phê duyệt theo yêu cầu cơ sở; ZIP không phải cơ chế bảo mật. Thẩm định và pilot phải tuân thủ mục 24. Chưa có ca xác nhận độc lập, không tái sử dụng ca phát triển làm đề giữ kín. Giữ nguyên 7 trụ cột, 35 nghiên cứu, 3 flagship. **CONTINUE — thực hiện thẩm định; PAUSE mở rộng khung.** Chưa gửi thư, chưa đăng ký trước, chưa cập nhật Registry hoặc manuscript riêng.
