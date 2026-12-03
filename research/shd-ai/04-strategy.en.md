@@ -493,3 +493,27 @@ At 20 × 40, ICC 0.08, the modest-benefit scenario passes 24.9%; scenarios exact
 Use connected cross-site rater assignments; two independent raters per case, retain pre-adjudication scores; separate I raters blinded to predictor scores. Calibrate on separate anchors, monitor drift and log deviations. G/D-study according to person–task–rater design; do not apply balanced formulas to incomplete designs. Test structure, DIF and invariance only with adequate data and identifiable models. If all 800 recruits complete eight cases with two raters, 12,800 benchmark ratings and 1,600 microteaching ratings are required; assuming 5 and 12 minutes per rating respectively, about 1,387 hours before P/L/F scoring. These are resource assumptions, not observed times.
 
 A local V1.8 supplement includes protocol, simulation code and results, site/participant-flow templates, calibration, deviation logs, manifests, pilot estimates and structural CSV QC compatible with V1.7. Synthetic fixture tests detected out-of-range scores, duplicate keys, form mismatch and orphan ratings. QC does not score responses or perform psychometric analysis, and cannot reliably detect personal identifiers in free text. No public dataset, automatic exclusions or pre-approval collection. **CONTINUE — PILOT FIRST:** V2.0 may be labelled evidence-based only after real data and independent review, not completion of instruments or simulations. Separate manuscripts and Registry remain unchanged.
+
+
+---
+
+## 24. Expert review, pilot readiness and preregistration — V1.9 (3 December 2026)
+
+**Status: draft review dossier; no independent validation, ethics approval, preregistration or new data.** Seven strands, 35 studies and three flagships remain unchanged.
+
+### 24.1. Instrument audit
+Candidate v0.3 revises 12 of 32 development variants across A/E/S: complete floating/sinking procedure, circuit description and distinction between correct mathematics and assessment-purpose fit. Preserve V1.7 and revision history. Difficulty, error subtlety and axis separation require review; manipulate one context factor at a time when separate inferences are intended. Exclude any confounded family from the 2 × 2 analysis.
+
+### 24.2. Expert review and response processes
+Proposed 8–12 independent experts review label-blind cases: correctness and instructional intent (0/1/uncertain), usability unchanged, clarity, relevance, difficulty and error subtlety. Candidate screening rules: ≥80% label agreement and I-CVI ≥0.78 with at least six valid ratings; not proof of validity. Resolve all content, safety and stimulus problems, record disagreements and rereview. Proposed 8–15 cognitive interviews in two rounds probe goal interpretation, learner evidence, decisions and context sensitivity without supplying answers. Pilot 40–80 participants across 2–4 sites only after approval. See [Testing Standards](https://ncme.org/resources/books/testing-standards/) and [Kane (2013)](https://doi.org/10.1111/jedm.12000).
+
+### 24.3. Ethics and governance
+Draft separate consent for benchmarks, audio, video, AI logs and de-identified quotations. Recruiters do not determine grades. Separate linkage keys, specify retention, withdrawal and incident response; no identifying material in public chatbots. Institutional review against [Vietnam Personal Data Protection Law 91/2025/QH15](https://congbao.chinhphu.vn/van-ban/luat-so-91-2025-qh15-45578.htm), effective 1 January 2026, and applicable rules is required; compliance is not established.
+
+### 24.4. Preregistration and holdout
+Draft follows [OSF guidance](https://help.osf.io/article/330-create-a-preregistration); separate pilot/development from confirmation. RT1 incremental prediction, RT2 sensitivity to correctness and intent, RT5 joint gain, non-inferiority and time-saving conditions. Lock estimands, N, criterion I, models, margins, missingness, multiplicity and fairness before accessing confirmation outcomes; do not reuse simulation margins. Eight independent holdout family blueprints remain UNAUTHORED. Independent authors and reviewers must create and safeguard new cases rather than change names or numbers in public examples.
+
+### 24.5. Deliverables and gates
+Local V1.9 kit has 18 files: blinded original and revised cases, separate coordinator keys, revision log, expert/interview templates, ethics and preregistration drafts, holdout blueprint, gate checklist and SHA-256 manifest. Structural checks confirmed 32 unique cases, 12 candidate revisions and removal of condition labels from reviewer tables. All gates remain OPEN. Do not publish keys or the dossier; ZIP is not access control.
+
+**CONTINUE — Expert review and approved pilot.** No invitations, recruitment, preregistration, separate manuscript or Registry changes. V2.0 cannot be termed evidence-based without independent empirical evidence.
