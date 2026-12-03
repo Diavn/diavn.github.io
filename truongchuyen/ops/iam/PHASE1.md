@@ -35,3 +35,6 @@ See [PHASE1D.md](PHASE1D.md) for the current multi-enrollment contract and stand
 
 ## 2026-12-04 Phase 1E checkpoint
 See [PHASE1E.md](PHASE1E.md). Reused existing synthetic Drive canaries; added two owner-only parent fixtures, verified content and ACL. 18 pure policy assertions passed; no independent account grants, revocation, or Apps Script execution performed. Phase 1D live and Phase 1E live gates remain open. No private Drive IDs in Git.
+
+## Parallel vertical slice — 2026-12-04
+See [PARALLEL-PILOT.md](PARALLEL-PILOT.md). Five tracks advanced in staging; 23 synthetic checks passed across identity mapping, dry-run enrollment, scoped passport and next-task recommendation. Account Center static mock created. Real Google verification and production activation blocked by outstanding live acceptance gates; no production writes, no live SSO or ACL change.
