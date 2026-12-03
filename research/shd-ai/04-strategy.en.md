@@ -517,3 +517,22 @@ Draft follows [OSF guidance](https://help.osf.io/article/330-create-a-preregistr
 Local V1.9 kit has 18 files: blinded original and revised cases, separate coordinator keys, revision log, expert/interview templates, ethics and preregistration drafts, holdout blueprint, gate checklist and SHA-256 manifest. Structural checks confirmed 32 unique cases, 12 candidate revisions and removal of condition labels from reviewer tables. All gates remain OPEN. Do not publish keys or the dossier; ZIP is not access control.
 
 **CONTINUE — Expert review and approved pilot.** No invitations, recruitment, preregistration, separate manuscript or Registry changes. V2.0 cannot be termed evidence-based without independent empirical evidence.
+
+
+---
+
+## 25. Independent expert-review deployment preparation — V1.9.1 (3 December 2026)
+
+**Status: role-separated dossier prepared, not dispatched; no confirmed reviewers, responses, approvals or empirical data.** No framework expansion or V2.0 upgrade.
+
+### 25.1. Two expert roles
+Vietnamese-language case reviewers assess content, instructional intent, response processes and rubrics. International advisers critique rival theories, predictive design, validity and methodological limitations; advice does not count as case ratings without appropriate language/subject expertise and actual reviews. Candidate names and invitations are maintained privately; no participation is assumed. Do not seek agreement with hypotheses or promise authorship or unapproved compensation.
+
+### 25.2. Label-blind allocation
+Proposed 12 reviewer slots × 16 cases = 192 assignments, six planned reviews for each of the 32 v0.3 development variants. Balanced allocation uses four two-family blocks. Verify disciplinary and pedagogical competence and conflicts before assigning actual reviewers. Six assignments do not guarantee six valid ratings; add qualified reviewers if coverage is inadequate before adjudication. Each packet contains cases, rating template and instructions, but no candidate key. As development cases have been public, concealed labels do not guarantee complete blinding; record prior exposure. Do not publish keys or confirmation cases.
+
+### 25.3. Review aggregation
+The aggregation script checks duplicate keys, assignment, score ranges and coverage. Candidate-label agreement uses answered ratings including uncertain responses; report determinate and uncertain counts separately. Clarity/relevance I-CVI uses valid ratings for each criterion. Candidate screening rules from section 24 are not locked: at least six determinate ratings, agreement at least 80% and I-CVI at least 0.78. Content, safety and missing-stimulus disagreements require manual review. No automatic case approval or data exclusion. Technical tests with blank templates and synthetic fixtures detected missing/uncertain responses, duplicates, unassigned records and out-of-range scores; these are not empirical expert agreement.
+
+### 25.4. Next gate
+The local kit includes 12 separate reviewer packets, an English advisory brief, Vietnamese/English invitation drafts, allocation and tracking, aggregation code, coordinator files and manifest. Dispatch only role-appropriate packets after internal review and institutional approval where required; ZIP is not access control. Follow section 24 for review and pilot. Independent confirmation cases remain unauthored; do not reuse public development cases as a sealed holdout. Seven strands, 35 studies and three flagships remain unchanged. **CONTINUE — conduct expert review; PAUSE framework expansion.** No invitations, preregistration, Registry or separate manuscript updates.
