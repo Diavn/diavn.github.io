@@ -83,6 +83,44 @@ tri=[sum(1<<idx[e] for e in combinations(v,2)) for v in combinations(range(6),3)
 check('K6 Ramsey all 32768 colorings',all(any(mask&m in (0,m) for m in tri) for mask in range(1<<len(edges))))
 cycle={tuple(sorted((i,(i+1)%5))) for i in range(5)}
 check('K5 sharpness',all(0<sum(e in cycle for e in combinations(v,2))<3 for v in combinations(range(5),3)))
+# Pilot 02 structure, binary integrity, and independent arithmetic.
+from fractions import Fraction
+from itertools import product
+import hashlib
+P2_HASHES={
+ 'AMC10_Proof_Algorithms_P2_EN.pdf':'bc7be20baef93b28fd6a818919751f6eb0bf6846',
+ 'AMC10_Proof_Algorithms_P2_VI.pdf':'4401228eb3461e27e383a11f72ee90cef0c5fe3d',
+ 'AMC12_Proof_Algorithms_P2_EN.pdf':'560618cd21c13dd9f6934119a3bffe51a820030a',
+ 'AMC12_Proof_Algorithms_P2_VI.pdf':'7bfdf703f2557811e9d84b9c1866d9cc31fa0b9b',
+ 'AMC8_Proof_Algorithms_P2_EN.pdf':'a732e005601c4adf6ba6492b13a022a07a2cb7aa',
+ 'AMC8_Proof_Algorithms_P2_VI.pdf':'09d88eff29db7141245f416e78ea2524ef59b1d3'}
+for level in (8,10,12):
+    p=AMC/f'AMC{level}/logic/proof-algorithms.html';x=scan(p)
+    check(f'P2 AMC{level} two units and six tasks',x.classes.get('vt-unit')==2 and x.classes.get('vt-task')==6)
+    check(f'P2 AMC{level} semantic boxes',all(x.classes.get(c,0)>=n for c,n in [('vt-theory',2),('vt-key',2),('vt-pitfall',2),('vt-question',6),('vt-solution',6)]))
+    check(f'P2 AMC{level} bilingual markup',x.lang['vi']==x.lang['en'] and x.lang['vi']>0)
+    check(f'P2 AMC{level} unique ids and links',len(x.ids)==len(set(x.ids)) and all(link_ok(p,u) for u in x.links))
+    for lang in ('VI','EN'):
+        pdf=p.parent/f'AMC{level}_Proof_Algorithms_P2_{lang}.pdf';data=pdf.read_bytes()
+        digest=hashlib.sha1(f'blob {len(data)}'.encode()+bytes([0])+data).hexdigest()
+        check(f'P2 AMC{level} {lang} reviewed binary',data.startswith(b'%PDF-') and digest==P2_HASHES[pdf.name])
+for level in ('',8,10,12):
+    p=AMC/(f'AMC{level}/index.html' if level else 'index.html')
+    check(f'P2 hub {level or "all"} links',all(v in p.read_text(encoding='utf-8') for v in ['logic/proof-algorithms.html','reachability-lab.html']))
+p=AMC/'reachability-lab.html';x=scan(p)
+check('P2 lab controls and links',{'target','run','seed','cost','even','result','grid','trace','bound','err'}.issubset(x.ids) and all(link_ok(p,u) for u in x.links))
+def reachable_p2(sizes,N):
+    a=[True]+[False]*N
+    for t in range(1,N+1):a[t]=any(t>=s and a[t-s] for s in sizes)
+    return a
+for sizes,f in [([3,5],7),([4,7],17),([7,11],59),([4,7,9],10)]:
+    a=reachable_p2(sizes,180)
+    check(f'P2 bounded reachability {sizes}',not a[f] and all(a[f+1:]))
+check('P2 telescoping',sum(Fraction(1,k*(k+1)) for k in range(4,20))==Fraction(1,5))
+s58=[(x,y) for x in range(15) for y in range(15) if 4*x+6*y==58]
+check('P2 cost sensitivity',min((7*x+10*y,x,y) for x,y in s58)==(97,1,9) and min((7*x+11*y,x,y) for x,y in s58)==(102,13,1))
+for t,c in [(18,15),(20,15),(21,17),(22,18)]:
+    check(f'P2 brute force cost {t}',min(3*x+6*y+8*z for x,y,z in product(range(7),repeat=3) if 4*x+7*y+9*z==t)==c)
 if '--browser' in sys.argv:
     from playwright.sync_api import sync_playwright
     from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
@@ -117,6 +155,37 @@ if '--browser' in sys.argv:
             page.locator('#initial').fill('101010101010');page.locator('#load').click()
             check(f'lab {width} 12-bit overflow',page.evaluate('document.documentElement.scrollWidth<=innerWidth+2'))
             page.screenshot(path=str(OUT/f'proof-lab-{width}.png'),full_page=False)
+            for level in (8,10,12):
+                page.goto(base+f'AMC{level}/logic/proof-algorithms.html',wait_until='domcontentloaded')
+                page.locator('#en').click()
+                check(f'P2 AMC{level} {width} EN',page.locator('html').get_attribute('lang')=='en')
+                page.locator('.vt-solution summary').first.click()
+                check(f'P2 AMC{level} {width} solution',page.locator('.vt-solution').first.get_attribute('open') is not None)
+                page.locator('#focus').click()
+                check(f'P2 AMC{level} {width} focus',page.locator('.vt-wrap').evaluate("(e)=>e.classList.contains('vt-focus')"))
+                check(f'P2 AMC{level} {width} overflow',page.evaluate('document.documentElement.scrollWidth<=innerWidth+2'))
+                page.screenshot(path=str(OUT/f'p2-amc{level}-{width}.png'),full_page=False)
+            page.goto(base+'reachability-lab.html',wait_until='domcontentloaded')
+            page.locator('#en').click();page.locator('#cost').click()
+            check(f'P2 lab {width} cost21','Minimum cost: 17' in page.locator('#result').inner_text())
+            page.locator('#grid button').filter(has_text=__import__('re').compile(r'^18
+        browser.close()
+    server.shutdown()
+(OUT/'report.json').write_text(json.dumps(checks,indent=2))
+print(f'{sum(c["passed"] for c in checks)}/{len(checks)} checks passed; scope: pilot, not full curriculum')
+sys.exit(0 if all(c['passed'] for c in checks) else 1)
+)).click()
+            check(f'P2 lab {width} witness18','Cost: 15' in page.locator('#trace').inner_text())
+            page.locator('#seed').click()
+            check(f'P2 lab {width} Frobenius','7' in page.locator('#bound').inner_text())
+            page.locator('#even').click()
+            check(f'P2 lab {width} GCD restriction','No threshold exists' in page.locator('#bound').inner_text())
+            page.locator('#target').fill('181');page.locator('#run').click()
+            check(f'P2 lab {width} invalid target',bool(page.locator('#err').inner_text()))
+            page.locator('#target').fill('180');page.locator('#run').click()
+            check(f'P2 lab {width} 181 states',page.locator('#grid button').count()==181)
+            check(f'P2 lab {width} overflow',page.evaluate('document.documentElement.scrollWidth<=innerWidth+2'))
+            page.screenshot(path=str(OUT/f'p2-lab-{width}.png'),full_page=False)
             page.close()
         browser.close()
     server.shutdown()
