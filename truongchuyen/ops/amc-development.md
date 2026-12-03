@@ -16,10 +16,10 @@ States: QUEUED / IN_PROGRESS / DRAFT / INTERNAL_CHECKED / COMMITTED / DEPLOYED /
 | ID | Domain / deliverable | State | Evidence / next |
 |---|---|---|---|
 | A1 | NT01–06 deep number theory | DEPLOYED | 610fa82f5e691139e1b781374ca422d5775af911; 18 units, six PDFs; internal checks, independent review pending |
-| A2-P1 | Number theory mastery and inverse problems | COMMITTED | bd3b980fad2debd2692be343cfef66e3a0290f28; 3 units, 6 tasks; PDF/TEX pending |
-| B-P1 | Logic, invariants, proof, extremal reasoning | COMMITTED | bd3b980fad2debd2692be343cfef66e3a0290f28; 9 units, 18 tasks; proof lab; PDF/TEX pending |
+| A2-P1 | Number theory mastery and inverse problems | DEPLOYED | 3 units, 6 tasks; web deployed (47178591935); corrected proof material and PDF publication committed separately |
+| B-P1 | Logic, invariants, proof, extremal reasoning | DEPLOYED | 9 units, 18 tasks and lab; web deployed (47178591935); corrected proof material and PDF publication committed separately |
 | P1-QA | AMC-specific browser/structure/numeric checks | INTERNAL_CHECKED | Actions run 47178594702 success; covers pilot structure, selected finite math checks and browser behavior; independent proof review pending |
-| P1-PDF | Export VI/EN PDF and retain TEX privately for A2-P1/B-P1 | IN_PROGRESS | Publication Bot compiles current HTML to candidate PDFs; inspect render evidence, archive private TEX and commit PDFs only after checks |
+| P1-PDF | Export VI/EN PDF and retain TEX privately for A2-P1/B-P1 | COMMITTED | 6 local XeLaTeX PDFs / 42 pages; all 12 unit substantive bilingual fields matched checksums; render contact sheets reviewed; six Git blobs match; editable archive stored privately; public deployment pending |
 | A2-P2 | NT01–06 mastery: fuller theorem proofs, mixed inverse/transfer tasks, assessment | QUEUED | compare prior tasks, do not repeat parameter-only variants |
 | B-P2 | Logic & proof: induction, extremal, invariants, necessary/sufficient conditions | QUEUED | age-appropriate depth and enrichment labels |
 | C | Quantitative reasoning, proportion, percentage, scaling | QUEUED | source scope check and three levels |
@@ -44,3 +44,5 @@ States: QUEUED / IN_PROGRESS / DRAFT / INTERNAL_CHECKED / COMMITTED / DEPLOYED /
 4. Check CI and deployment; record links and actual status. Do not wait indefinitely. Update register and summarize concrete changes, checks and unresolved errors. Do not fabricate progress if no new work completed.
 
 2026-12-04 internal review: AMC10 LP01 explicitly handles n=0 before prime factorization; LP03 distinguishes upper bounds for maximization and lower bounds for minimization. Both web languages updated before PDF export. No independent human review claimed.
+
+2026-12-04 P1-PDF release: local print edition adds diagrams, answer space and reflection prompts without changing core lesson text. Source checkpoint 93a5e0b23179b3d8ab85bcc2eb340a75d1a4a599. Publication Bot is a separate candidate generator (not the reviewed print edition); never replace approved PDFs automatically. Next: inspect Pages/QA and candidate build outcome; A2-P2, then B-P2. No independent expert or classroom validation.
