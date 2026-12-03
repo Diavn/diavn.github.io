@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-04",
+  "checkpoint": "G.5.7M",
+  "status": "INTERNAL_REVIEW_CANDIDATE",
+  "base": "8ba883fd5dc89570416a9d674c347585fbdd0c9b",
+  "lesson_head": "67fecd6ccf2ea03d2bdc8e8620803452ed130750",
+  "scope": {
+    "chapters": [
+      "A01-C03-S1",
+      "A01-C03-S2"
+    ],
+    "original_tasks": 40,
+    "web_pages": 4,
+    "question_blocks_preserved": 80,
+    "stepwise_disclosures": 80,
+    "exact_vi_en_formula_pairs": 40,
+    "local_pdfs": 4,
+    "local_pages": 32,
+    "local_checks": 75,
+    "math_spot_check_groups": 18,
+    "formula_fingerprints_matched": 40,
+    "static_palette_minimum_ink_contrast": 10.576
+  },
+  "limits": [
+    "Draft PR only; no production merge or deployment. Parent PDFs unchanged.",
+    "No private LaTeX, ZIP, learner data or protected answers uploaded.",
+    "Local PDF prompts paraphrased, and FNV32 checks are noncryptographic. No full semantic equivalence claim.",
+    "Visual review at rendered thumbnail level, no actual browser/MathJax test. Independent review and classroom pilot pending.",
+    "Automation read returned 404; schedule state not independently verified this run. No automation changes."
+  ],
+  "next": "Review draft PR and consolidate into canonical parent editions after approval. Avoid duplicate work by existing non-AMC lane."
+}
