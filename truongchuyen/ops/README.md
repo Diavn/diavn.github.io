@@ -34,3 +34,5 @@ The mirror/bundle includes the entire repository, not only V-TALENT; keep it pri
 - [ ] Update ownership and verification status in operations log
 
 This is the operating standard, not a claim that all backup layers or migration tests are already complete.
+
+Academic non-AMC lane: [academic-development.md](academic-development.md). Shared semantic colors and staged QA; AMC lane unchanged.

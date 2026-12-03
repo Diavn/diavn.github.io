@@ -1,0 +1,12 @@
+/* V2.7 semantic instructional palette. Labels and borders complement color. */
+:root{--vt-q-bg:#fff3da;--vt-q-edge:#896320;--vt-s-bg:#e8f0fa;--vt-s-edge:#335d85;--vt-t-bg:#eaf2ec;--vt-t-edge:#285f56;--vt-k-bg:#ede8f6;--vt-k-edge:#635080;--vt-p-bg:#f9e8e5;--vt-p-edge:#984c40;--vt-l-bg:#e3f1f0;--vt-l-edge:#246a70;--vt-ink:#21372f}
+.vt-semantic{border:1px solid #d4dfd5;border-left:4px solid var(--vt-edge);background:var(--vt-fill);color:var(--vt-ink);padding:14px 18px;margin:12px 0;border-radius:5px;overflow-wrap:anywhere}
+.vt-semantic-q{--vt-fill:var(--vt-q-bg);--vt-edge:var(--vt-q-edge)}
+.vt-semantic-s{--vt-fill:var(--vt-s-bg);--vt-edge:var(--vt-s-edge)}
+.vt-semantic-t{--vt-fill:var(--vt-t-bg);--vt-edge:var(--vt-t-edge)}
+.vt-semantic-k{--vt-fill:var(--vt-k-bg);--vt-edge:var(--vt-k-edge)}
+.vt-semantic-p{--vt-fill:var(--vt-p-bg);--vt-edge:var(--vt-p-edge)}
+.vt-semantic-l{--vt-fill:var(--vt-l-bg);--vt-edge:var(--vt-l-edge)}
+.vt-semantic>summary{font-weight:700;cursor:pointer;color:var(--vt-edge)}
+.vt-semantic:focus-visible,summary:focus-visible{outline:3px solid #635080;outline-offset:3px}
+@media print{.vt-semantic{print-color-adjust:exact;-webkit-print-color-adjust:exact;border:1px solid #777;border-left-width:4px;break-inside:avoid}}

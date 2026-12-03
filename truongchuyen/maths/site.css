@@ -1,3 +1,4 @@
+@import url("../learning-colors.css");
 /* V-TALENT Mathematics -- design system aligned to ../style.css.
    Reuses the parent site's DM Sans, Playfair Display, cream/green/gold palette,
    navigation and spacing. Maths-specific components have m- prefixes. */
@@ -429,3 +430,6 @@
 .maths-site .m-theory-return{background:#E6F0E8;padding:8px 12px;border-left:3px solid #628773;border-radius:4px}
 .maths-site .m-theory-return a{color:#285e50;font-weight:700}
 @media(max-width:650px){.maths-site .m-km-scroller{max-height:590px}.maths-site .m-km-scroller svg{max-width:none}}
+
+/* V2.7 semantic colors */
+.maths-site{--study-theory:var(--vt-t-bg);--study-theory-edge:var(--vt-t-edge);--study-question:var(--vt-q-bg);--study-question-edge:var(--vt-q-edge);--study-solution:var(--vt-s-bg);--study-solution-edge:var(--vt-s-edge)}.maths-site .m-path-note,.maths-site .m-reader-hint{background:var(--vt-k-bg);border-left:4px solid var(--vt-k-edge)}

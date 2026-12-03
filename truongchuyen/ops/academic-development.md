@@ -1,0 +1,16 @@
+# V-TALENT Academic Development — non-AMC lane
+
+2026-12-04 baseline 6a991469cffbcfe1934d79ba8c46f114cf3b0e43. AMC8/10/12 remains in ops/amc-development.md and its existing automation. Backup/CRM outside this lane. Scope: International MYP/DP/Cambridge, Singapore scholarship, specialist Mathematics and Physics excluding AMC, Teaching Studio, Learning Intelligence (non-identifying evidence design only).
+
+## Semantic colors
+Question #FFF3DA, solution #E8F0FA, theory #EAF2EC, key note #EDE8F6, pitfall #F9E8E5, inquiry #E3F1F0; dark text, explicit labels and border, maintain warm reader options and print accessibility. Source: learning-colors.css; new LaTeX editions use same colors. Never reveal protected solutions by styling. Retain existing PDF editions; issue revision only after compiling and inspecting. Stylesheet change is not full visual audit.
+
+## Checkpoint and queue
+- V2.7 style batch: shared palette imported by International, selected Maths/Physics styles and legacy Singapore selectors. Browser QA and legacy PDF coverage still pending. Do not assume all pages styled.
+- V2.7A next: C.5 Doppler effect and D.1 gravitational fields (two original chapters max per run); check real current paths and duplicate content; Cambridge October 2026 version update comparison pending. 
+- V2.7B: Singapore counting/pigeonhole and constructive existence; specialist maths vector reasoning.
+- V2.8: D.2/D.3 electromagnetic fields; D.4 induction separately scoped; then nuclear/quantum/fusion, Cambridge IGCSE 0580/0606/0625, A-level 9709/9231/9702, complete DP AA/AI by cohort.
+- Cross-cutting P0: reconcile accessible PDF/TEX/HTML inventories, preserve earlier editions. P1: chapter-by-chapter academic review, six-component teacher/learner bundle, syllabus/allowed formula map, authorized public learner PDF only after review. P2 independent review/classroom validation (human gate).
+
+## Each run
+Read current main SHA, this register, relevant exact sources and active automation scope. Choose one bounded actionable batch (max two new chapters); resolve known QA before expansion. Original VI/EN content, rigorous derivations, worked examples explaining method choice and limits, graded exercises, full solutions separately, no-AI transfer, detailed lesson plans, delayed alternate kept private. Verify numerical examples and counterexamples, semantic color contrast, bilingual content, static links; compile PDF and inspect renders if tools permit; browser and CI status only when observed. Store private editable sources only in verified private location or provide downloads; no private scans/TEX/JSON/ZIP/keys or learner data on public site. Use expected SHA lease for approved scoped repository changes; if conflict refresh, never overwrite concurrent changes. Follow actual authorization: no external sending, payments, permission changes, backend, protected assessments or publication beyond authorized original learning pages. If blocked, record reason and select safe independent task; never claim completed artifacts not verified. Report real changes and limitations; update queue accurately, stop when no actionable work remains or user approval required. No fabricated counts, grades or effectiveness claims.
