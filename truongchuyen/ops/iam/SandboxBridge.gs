@@ -31,8 +31,9 @@ function iamPlanSandbox_(registrationId,studentId,classId,review){
  // Only synthetic IDs in this release. No PII returned or copied.
  if(!/^VT-9\d{3,}$/.test(registrationId)||!/^QA-/.test(studentId)||!/^QA-/.test(classId))throw Error('SYNTHETIC_ONLY');
  const students=iamRows_(d,'STUDENTS',['student_id','Họ tên đầy đủ','Trường','Khối','Chương trình','Trạng thái'],500);
- const enroll=iamRows_(d,'ENROLLMENTS',['enrollment_id','student_id','class_id'],500);
- if(students.filter(r=>r[0]===studentId&&r[5]==='ACTIVE').length!==1||enroll.filter(r=>r[1]===studentId&&r[2]===classId).length!==1)throw Error('TARGET_NOT_UNIQUE');
+ const enroll=iamRows_(d,'ENROLLMENTS',['enrollment_id','student_id','class_id','Ngày tham gia','Ngày kết thúc','Mục tiêu','Trạng thái'],500);
+ const classes=iamRows_(d,'CLASSES',['class_id','Tên lớp','Môn','Level','Lịch','Bắt đầu','Kết thúc dự kiến','Số buổi kế hoạch','Trạng thái'],500);
+ if(students.filter(r=>r[0]===studentId).length!==1||students.filter(r=>r[0]===studentId&&r[5]==='ACTIVE').length!==1||classes.filter(r=>r[0]===classId).length!==1||classes.filter(r=>r[0]===classId&&r[8]==='ACTIVE').length!==1||enroll.filter(r=>r[1]===studentId&&r[2]===classId).length!==1||enroll.filter(r=>r[1]===studentId&&r[2]===classId&&r[6]==='ACTIVE').length!==1)throw Error('TARGET_NOT_UNIQUE_OR_INACTIVE');
  const links=iamRows_(d,'IAM_LINKS',['registration_id','request_key','student_id','class_id','linked_at','actor'],500).map(r=>({registrationId:r[0],requestKey:r[1],studentId:r[2],classId:r[3]}));
  // review is supplied by owner in editor, not by public registration or client.
  return vtPlanIntake({registrationId:rr[0][0],requestKey:String(rr[0][15])},links,{...review,studentId,classId});
