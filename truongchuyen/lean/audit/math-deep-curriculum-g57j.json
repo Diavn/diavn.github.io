@@ -1,0 +1,39 @@
+{
+  "schema_version": "proposal-0.1",
+  "date": "2026-12-04",
+  "previous": "math-advanced-foundations-g57i.json",
+  "status": "INTERNAL_REVIEW_CANDIDATE",
+  "source_snapshot": "89c3aa77c9b3130d78d21a40c45ef9de11afaab5",
+  "scope": {
+    "parent_lessons": [
+      "A01-C01-S3",
+      "PHY202-D",
+      "PHY203-B",
+      "S3-C11",
+      "DP-M04A"
+    ],
+    "expanded_existing_tasks": 30,
+    "complete_original_practice_set": "A01-C01-S3 S3-Q01–20",
+    "bilingual_pdfs": 10,
+    "pages": 37,
+    "aligned_blocks_per_language": 72,
+    "figures": 2,
+    "internal_check_groups": 82,
+    "mathematical_check_groups": 31,
+    "exact_geometry_parameter_combinations": 25,
+    "package_files": 42,
+    "manifest_entries": 41,
+    "layout_warnings": 0
+  },
+  "public_main": {
+    "commit": "888fa9ba2bcda58b4aa9f91a010f90cca7bbccb0",
+    "pages_run": 47169524614,
+    "pages_conclusion": "success",
+    "readback_pages": 6
+  },
+  "notes": [
+    "All 20 original geometry solutions expanded, two rolling, two thermal, two Singapore and four IB examples. Private local candidate chapters are selected revisions, not complete parent book replacements. Local TeX/HTML equation blocks match; web edited separately.",
+    "No old PDF overwritten, no private sources or protected assessment content published, no production registry import or scoring changes.",
+    "Visual checks at thumbnail level; some ending pages sparse. No independent review, classroom validation, browser rendering test or official syllabus equivalence."
+  ]
+}
