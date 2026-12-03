@@ -1,0 +1,38 @@
+{
+  "schema_version": "proposal-0.1",
+  "date": "2026-12-03",
+  "previous": "math-complete-xg-solutions-g57g.json",
+  "status": "INTERNAL_REVIEW_CANDIDATE",
+  "scope": {
+    "parent_lessons": [
+      "NUM-03",
+      "ADV-ALG-06",
+      "PHY102-B",
+      "S2-C05",
+      "MYP-QUADRATICS"
+    ],
+    "expanded_existing_tasks": 16,
+    "bilingual_pdfs": 10,
+    "pages": 30,
+    "step_labels_per_language": 35,
+    "internal_checks": 99,
+    "readback_pages": 7
+  },
+  "public_main": {
+    "base": "c1f7d4704830f17ab045bde13985e35c108f613e",
+    "commit": "1bd613f4cef03542065ff42639324278899148fe",
+    "pages": [
+      {
+        "id": 47049853017,
+        "status": "completed",
+        "conclusion": "cancelled"
+      }
+    ],
+    "scope": "Editorial expansions of existing public theory and practice; no protected tasks or private sources."
+  },
+  "notes": [
+    "All 10 original NUM-03 and ADV-ALG-06 exercises expanded; two existing items each from PHY102-B, S2-C05 and MYP Quadratics. Singapore web English with Vietnamese notes.",
+    "Local chapters are revised selections, not complete replacement parent books. Local HTML generated from same symbolic source; online text is separately edited and not byte-identical.",
+    "No syllabus coverage claims, no new official IDs, no registry import, no independent review or calibrated diagnostic. Some ending pages sparse. Prior XG ZIP CRC checked."
+  ]
+}
