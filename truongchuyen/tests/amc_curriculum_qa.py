@@ -121,6 +121,30 @@ s58=[(x,y) for x in range(15) for y in range(15) if 4*x+6*y==58]
 check('P2 cost sensitivity',min((7*x+10*y,x,y) for x,y in s58)==(97,1,9) and min((7*x+11*y,x,y) for x,y in s58)==(102,13,1))
 for t,c in [(18,15),(20,15),(21,17),(22,18)]:
     check(f'P2 brute force cost {t}',min(3*x+6*y+8*z for x,y,z in product(range(7),repeat=3) if 4*x+7*y+9*z==t)==c)
+# C1 curriculum: structure, links, finite checks and reviewed PDF binaries.
+C1_HASHES={
+  "AMC10_Quantitative_Scaling_C1_EN.pdf": "c280e182473825384d5c6e523f4e10df07e9f644",
+  "AMC10_Quantitative_Scaling_C1_VI.pdf": "39785d53628f119b09853d5b7e69a3a36ab6478a",
+  "AMC12_Quantitative_Scaling_C1_EN.pdf": "60c332479fbdef1553c4c04417cf66198d15f891",
+  "AMC12_Quantitative_Scaling_C1_VI.pdf": "5af5e89c623ead1b4382f2e2ae144c3e8eba43d1",
+  "AMC8_Quantitative_Scaling_C1_EN.pdf": "c16fa6444e5ea5bcdc1d18786ac545676a2a8080",
+  "AMC8_Quantitative_Scaling_C1_VI.pdf": "53514169ef14021528ddadca6ee3c1a83e101f76"
+}
+for level in (8,10,12):
+    p=AMC/f'AMC{level}/quantitative/chapter.html';x=scan(p)
+    check(f'C1 AMC{level} units and tasks',x.classes.get('vt-unit')==2 and x.classes.get('vt-task')==6)
+    check(f'C1 AMC{level} semantic boxes',all(x.classes.get(c,0)>=n for c,n in [('vt-theory',2),('vt-key',2),('vt-pitfall',2),('vt-question',6),('vt-solution',6)]))
+    check(f'C1 AMC{level} markup and links',x.lang['vi']==x.lang['en'] and x.lang['vi']>0 and len(x.ids)==len(set(x.ids)) and all(link_ok(p,u) for u in x.links))
+    for lang in ('VI','EN'):
+        pdf=p.parent/f'AMC{level}_Quantitative_Scaling_C1_{lang}.pdf';data=pdf.read_bytes()
+        digest=hashlib.sha1(f'blob {len(data)}'.encode()+bytes([0])+data).hexdigest()
+        check(f'C1 AMC{level} {lang} reviewed PDF',data.startswith(b'%PDF-') and digest==C1_HASHES[pdf.name])
+p=AMC/'scaling-lab.html';x=scan(p)
+check('C1 lab controls and links',{'k','p','r','length','area','volume','sv','lumped','diffusion','exact','approx','error','reset'}.issubset(x.ids) and all(link_ok(p,u) for u in x.links))
+check('C1 finite sensitivity',Fraction(108,100)**3-1==Fraction(259712,1000000))
+check('C1 combined percentage',250*Fraction(112,100)*Fraction(90,100)==252)
+check('C1 design constraints',Fraction(3,2)**2*Fraction(3,10)==Fraction(675,1000) and 2*Fraction(3,2)**3==Fraction(675,100))
+check('C1 dimensional exponents',[(a,b) for a in range(-5,6) for b in range(-5,6) if a+2*b==0 and -b==1]==[(2,-1)])
 if '--browser' in sys.argv:
     from playwright.sync_api import sync_playwright
     from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
@@ -180,6 +204,30 @@ if '--browser' in sys.argv:
             check(f'P2 lab {width} 181 states',page.locator('#grid button').count()==181)
             check(f'P2 lab {width} overflow',page.evaluate('document.documentElement.scrollWidth<=innerWidth+2'))
             page.screenshot(path=str(OUT/f'p2-lab-{width}.png'),full_page=False)
+            for level in (8,10,12):
+                page.goto(base+f'AMC{level}/quantitative/chapter.html',wait_until='domcontentloaded')
+                page.locator('#en').click()
+                check(f'C1 AMC{level} {width} EN',page.locator('html').get_attribute('lang')=='en')
+                page.locator('.vt-solution summary').first.click()
+                check(f'C1 AMC{level} {width} solution',page.locator('.vt-solution').first.get_attribute('open') is not None)
+                page.locator('#focus').click()
+                check(f'C1 AMC{level} {width} focus',page.locator('.vt-wrap').evaluate("(e)=>e.classList.contains('vt-focus')"))
+                check(f'C1 AMC{level} {width} overflow',page.evaluate('document.documentElement.scrollWidth<=innerWidth+2'))
+                page.screenshot(path=str(OUT/f'c1-amc{level}-{width}.png'),full_page=False)
+            page.goto(base+'scaling-lab.html',wait_until='domcontentloaded')
+            page.locator('#en').click()
+            check(f'C1 lab {width} initial volume',page.locator('#volume').inner_text()=='8.0000×')
+            check(f'C1 lab {width} exact sensitivity',page.locator('#exact').inner_text()=='25.9712%')
+            page.locator('#k').fill('0.5')
+            check(f'C1 lab {width} lower k',page.locator('#volume').inner_text()=='0.1250×' and page.locator('#sv').inner_text()=='2.0000×')
+            page.locator('#k').fill('3')
+            check(f'C1 lab {width} upper k',page.locator('#volume').inner_text()=='27.0000×')
+            page.locator('#r').fill('0')
+            check(f'C1 lab {width} zero change',page.locator('#error').inner_text()=='0.0000')
+            page.locator('#reset').click()
+            check(f'C1 lab {width} reset',page.locator('#volume').inner_text()=='8.0000×')
+            check(f'C1 lab {width} overflow',page.evaluate('document.documentElement.scrollWidth<=innerWidth+2'))
+            page.screenshot(path=str(OUT/f'c1-lab-{width}.png'),full_page=False)
             page.close()
         browser.close()
     server.shutdown()
