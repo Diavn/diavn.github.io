@@ -32,3 +32,6 @@ No automation may deploy, merge main, share Drive, create real accounts, change 
 
 ## 2026-12-04 Phase 1D checkpoint
 See [PHASE1D.md](PHASE1D.md) for the current multi-enrollment contract and standalone owner rehearsal. The old one-to-one adapter and instructions above are historical staging artifacts, not the current installation route. CRM column P is Gmail message ID, NOT request UUID. 24 pure logic and 10 mocked adapter checks passed; live runtime/ACL gates remain open. Use only Phase1D-Bundle.gs in a new standalone sandbox project; do not deploy or run against production.
+
+## 2026-12-04 Phase 1E checkpoint
+See [PHASE1E.md](PHASE1E.md). Reused existing synthetic Drive canaries; added two owner-only parent fixtures, verified content and ACL. 18 pure policy assertions passed; no independent account grants, revocation, or Apps Script execution performed. Phase 1D live and Phase 1E live gates remain open. No private Drive IDs in Git.
