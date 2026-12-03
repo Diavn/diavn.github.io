@@ -1,0 +1,15 @@
+// Node regression test; synthetic data only. Tests pure policy, not Google Drive ACL.
+const fs=require('node:fs');const path=require('node:path');
+const mod={exports:{}};new Function('module',fs.readFileSync(path.join(__dirname,'PolicyV2.gs'),'utf8'))(mod);
+function cases1E(authorize){
+ const now=1000;
+ const grant=(role,action,targetType,targetId,patch={})=>({accountId:"QA-ACCOUNT",role,action,targetType,targetId,status:"ACTIVE",startsAt:0,expiresAt:2000,...patch});
+ const parent=grant("PARENT","report.read","STUDENT","QA-A"),parentB=grant("PARENT","report.read","STUDENT","QA-B"),fee=grant("PARENT","fee.read","STUDENT","QA-A"),teach=grant("TEACHER","class.read","CLASS","QA-MATH"),write=grant("TEACHER","attendance.write","CLASS","QA-MATH");
+ const ctx={identityVerified:true,account:{id:"QA-ACCOUNT",status:"ACTIVE"},roles:["PARENT","TEACHER"],grants:[parent,parentB,fee,teach,write],guardianLinks:[{accountId:"QA-ACCOUNT",studentId:"QA-A",status:"VERIFIED"},{accountId:"QA-ACCOUNT",studentId:"QA-B",status:"VERIFIED"}],assignments:[{accountId:"QA-ACCOUNT",classId:"QA-MATH",role:"TEACHER",status:"ACTIVE"}]};
+ const check=(c,action,type,id,t=now)=>authorize(c,action,{type,id},t);
+ const report=(c,id="QA-A")=>check(c,"report.read","STUDENT",id);
+ const result=[
+ ["Parent child A",report(ctx)],["Parent child B",report(ctx,"QA-B")],["Unrelated child",!report(ctx,"QA-C")],["Teacher assigned class read",check(ctx,"class.read","CLASS","QA-MATH")],["Teacher assigned class write",check(ctx,"attendance.write","CLASS","QA-MATH")],["Teacher other class denied",!check(ctx,"class.read","CLASS","QA-PHYS")],["Parent only cannot edit",!check({...ctx,roles:["PARENT"]},"attendance.write","CLASS","QA-MATH")],["Teacher only cannot read parent report",!report({...ctx,roles:["TEACHER"]})],["Revoked guardian A does not revoke B",!report({...ctx,guardianLinks:[{...ctx.guardianLinks[0],status:"REVOKED"},ctx.guardianLinks[1]]})&&report({...ctx,guardianLinks:[{...ctx.guardianLinks[0],status:"REVOKED"},ctx.guardianLinks[1]]},"QA-B")],["Revoked teacher assignment",!check({...ctx,assignments:[{...ctx.assignments[0],status:"REVOKED"}]},"class.read","CLASS","QA-MATH")],["Other account grant ignored",!report({...ctx,grants:[{...parent,accountId:"QA-OTHER"}]})],["Fee own child",check(ctx,"fee.read","STUDENT","QA-A")],["Fee other child requires explicit grant",!check(ctx,"fee.read","STUDENT","QA-B")],["Expired at boundary",!check(ctx,"report.read","STUDENT","QA-A",2000)],["Grant revoked",!report({...ctx,grants:[{...parent,status:"REVOKED"}]})],["Missing identity",!report({...ctx,identityVerified:false})],["Contradictory assignment",!check({...ctx,assignments:[ctx.assignments[0],{...ctx.assignments[0],status:"REVOKED"}]},"class.read","CLASS","QA-MATH")],["Account suspended",!report({...ctx,account:{...ctx.account,status:"SUSPENDED"}})]
+ ];return result;
+}
+const r=cases1E(mod.exports.vtScopedPolicy2);for(const [name,ok] of r)console.log((ok?'PASS ':'FAIL ')+name);console.log(r.filter(x=>x[1]).length+'/'+r.length);if(r.some(x=>!x[1]))process.exitCode=1;
