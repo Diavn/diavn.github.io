@@ -1,0 +1,42 @@
+name: V-TALENT AMC Curriculum QA Bot
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'truongchuyen/maths/America/**'
+      - 'truongchuyen/tests/amc_curriculum_qa.py'
+      - 'truongchuyen/ops/amc-development.md'
+      - '.github/workflows/amc-curriculum-qa.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '15 2 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: vtalent-amc-curriculum-qa
+  cancel-in-progress: true
+jobs:
+  curriculum-qa:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Structural and independent finite math checks
+        run: python truongchuyen/tests/amc_curriculum_qa.py
+      - name: Install browser
+        run: |
+          pip install playwright==1.57.0
+          python -m playwright install --with-deps chromium
+      - name: Test AMC readers and invariant laboratory
+        run: python truongchuyen/tests/amc_curriculum_qa.py --browser
+      - name: Retain evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: amc-qa
+          path: amc-qa-artifacts/
+          if-no-files-found: warn
+          retention-days: 14

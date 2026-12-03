@@ -1,0 +1,44 @@
+# V-TALENT AMC curriculum execution register
+Updated 2026-12-04. Public operational metadata only. No private source files or credentials.
+
+## Scope and release rules
+
+Three levels (8,10,12), eight shared domains. Source crosswalk: maths/America/source-map.html (85 chapter mappings across AMC8/10/12 editorial branch; not an item audit). The 18-volume AMC12 manuscript remains a comparison branch, not additional unique items. Current releases are original teaching content. Never mirror third-party scans or contest banks without permission; link to authorized archives. Maintain private authoring TEX and raw source archives; only approved compiled PDFs and HTML may be public. Never infer that client-side hidden solutions enforce authorization.
+
+Use one bounded batch at a time (three level variants or one targeted review). Read current main SHA, this register, relevant previous content and accessible sources before authoring. Stable item IDs, explicit prerequisites, derivations, assumptions, worked solutions, misconceptions, uncued transfer, bilingual equivalence, accessible semantic colors, and simulations when useful. Clearly distinguish contest preparation from enrichment. Preserve existing learning assets; add versioned files, merge only after item-level comparison. No claims of independent expert review or classroom validation without evidence.
+
+Roles (workflow stages, not independent models): source/provenance, curriculum, author, mathematics reviewer, bilingual editor, simulation, publication, security/QA. Author and reviewer must record distinct checks; computational tests supplement but do not prove every theorem. Max two correction passes per batch; then BLOCKED with reasons. Never use unapproved paid API or secrets. Never publish private content. Human approval required for bulk deletion, account/permission changes, restricted-source release and declarations of expert-reviewed status.
+
+States: QUEUED / IN_PROGRESS / DRAFT / INTERNAL_CHECKED / COMMITTED / DEPLOYED / INDEPENDENT_REVIEWED / CLASSROOM_VALIDATED / BLOCKED. Distinguish proof review, PDF build and browser QA. Update this register with commit and evidence; never infer success from file existence. For incomplete runs, record blocker and next bounded task. Stop when all registered tasks are reviewed or blocked; report remaining gaps rather than endlessly generating. No promise of full coverage until verified.
+
+## Batches (all three levels unless explicitly stated)
+
+| ID | Domain / deliverable | State | Evidence / next |
+|---|---|---|---|
+| A1 | NT01–06 deep number theory | DEPLOYED | 610fa82f5e691139e1b781374ca422d5775af911; 18 units, six PDFs; internal checks, independent review pending |
+| A2-P1 | Number theory mastery and inverse problems | COMMITTED | bd3b980fad2debd2692be343cfef66e3a0290f28; 3 units, 6 tasks; PDF/TEX pending |
+| B-P1 | Logic, invariants, proof, extremal reasoning | COMMITTED | bd3b980fad2debd2692be343cfef66e3a0290f28; 9 units, 18 tasks; proof lab; PDF/TEX pending |
+| P1-QA | AMC-specific browser/structure/numeric checks | COMMITTED | dedicated CI checks; inspect actual run before claiming pass |
+| P1-PDF | Export VI/EN PDF and retain TEX privately for A2-P1/B-P1 | QUEUED | prioritize same-content parity and review |
+| A2-P2 | NT01–06 mastery: fuller theorem proofs, mixed inverse/transfer tasks, assessment | QUEUED | compare prior tasks, do not repeat parameter-only variants |
+| B-P2 | Logic & proof: induction, extremal, invariants, necessary/sufficient conditions | QUEUED | age-appropriate depth and enrichment labels |
+| C | Quantitative reasoning, proportion, percentage, scaling | QUEUED | source scope check and three levels |
+| D | Algebra, equations, inequalities, functions and sequences | QUEUED | unify existing chapters before expanding |
+| E | Geometry, similarity, coordinate and spatial reasoning | QUEUED | reuse verified geometry atlas; diagrams and proofs |
+| F | Combinatorics, probability, data, algorithms | QUEUED | compare existing counting series |
+| G | Integrated research, modeling, decision and transfer | QUEUED | clearly label enrichment and model assumptions |
+| S8 | AMC8 30 chapters + 10 practice tests item/source coverage audit | QUEUED | private sources required; source rights not granted by possession |
+| S10 | AMC10 28 chapters source coverage audit | QUEUED | retain errata and verify actual scans before claims |
+| S12 | AMC12 27-chapter editorial and 18-volume manuscript deduplication | QUEUED | stable IDs and source access required |
+| DIAG | Diagnostic, formative and independent transfer assessment | QUEUED | draft assessment; no validation claims |
+| STYLE | Retrofit old readers to semantic learning-box standard | QUEUED | scoped changes and regression tests |
+| ACCESS | Verify private source separation and server-enforced permissions | BLOCKED | needs actual authorized backend/role tests; never publish secrets |
+| EXPERT | Independent disciplinary review | BLOCKED | human reviewer evidence required |
+| PILOT | Learner classroom testing, ethics and refinement | BLOCKED | actual approved classroom data required |
+
+## Each execution
+
+1. Read this register and latest main SHA, Actions results, existing lesson paths. Choose earliest actionable task with dependency satisfied. If blocked on source or tools, report precise missing requirement and choose a safe independent task.
+2. Complete actual artifacts in the current run; use local checks and source-grounded reasoning. Check mathematical proofs and finite computations, translation, HTML links, responsive reader, simulation boundaries. No private source/LaTeX/JSON/ZIP upload to public site.
+3. Publish only scoped original web content and approved compiled PDF with verifiable checks; use optimistic branch lease. If no permissions, return artifacts/diff and BLOCKED; do not claim commit.
+4. Check CI and deployment; record links and actual status. Do not wait indefinitely. Update register and summarize concrete changes, checks and unresolved errors. Do not fabricate progress if no new work completed.
