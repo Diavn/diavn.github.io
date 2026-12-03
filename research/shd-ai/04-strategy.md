@@ -445,3 +445,53 @@ Cổng minh họa đòi hỏi cận dưới bootstrap ghép cặp theo cơ sở 
 ### 22.5. Sản phẩm và quản trị
 
 Bộ công cụ cục bộ gồm ngân hàng 32 biến thể phát triển, phân bổ 4 form, giao thức tiếng Việt, rubric neo, mẫu CSV trả lời/chấm/tiêu chí/gói/chuyên gia/baseline, data dictionary, mã tạo ca, mã mô phỏng và các bảng kết quả kiểm thử. Không xuất bản toàn bộ gói lên web; bộ xác nhận độc lập chưa được xây dựng, cần chuyên gia giữ kín. Cần quyền dữ liệu và đồng thuận, khóa nhận dạng tách biệt, không đưa thông tin học sinh thật vào AI, không thu dữ liệu trước phê duyệt. Dữ liệu mô phỏng phải gắn nhãn, lưu tách biệt, không trộn dữ liệu thật. Pipeline hiện là smoke test; chưa tự động nạp biểu mẫu thật. **CONTINUE – PILOT:** V1.8 ưu tiên kế hoạch đa cơ sở, kiểm định thao tác, thẩm định rubric, mô phỏng cỡ mẫu với tham số pilot và quy trình kiểm soát chất lượng. Chưa sửa manuscript riêng hoặc cập nhật Registry.
+
+
+---
+
+## 23. Chương trình kiểm định đa cơ sở tại Việt Nam — V1.8 (03/12/2026)
+
+**Trạng thái: dự thảo thiết kế, mô phỏng lập kế hoạch và kiểm thử cấu trúc dữ liệu; chưa tuyển mẫu, chưa phê duyệt đạo đức, chưa đăng ký trước, chưa có kết quả thực nghiệm.** Giữ nguyên 7 trụ cột, 35 hướng nghiên cứu và 3 flagship.
+
+### 23.1. Mục tiêu và các cổng triển khai
+
+Phối hợp ba mục tiêu: (i) cấu trúc và độ tin cậy PGJ (T01/T02); (ii) giá trị dự báo năng lực thực hành độc lập vượt các nguồn lực nghề nghiệp hiện hữu (T03/A02); (iii) hiệu quả minh chứng LEAN-PGJ (A03/A04). Không mặc định cần ba bài báo hoặc suy luận nhân quả từ dữ liệu dự báo.
+
+| Giai đoạn | Phạm vi dự kiến | Điều kiện chuyển tiếp |
+|---|---|---|
+| G0 | Điều phối, thỏa thuận dữ liệu, phê duyệt đạo đức | Không tuyển trước phê duyệt |
+| G1 | 8–12 chuyên gia, 8–15 phỏng vấn nhận thức | Xác nhận nội dung và quá trình trả lời |
+| G2 | 40–80 sinh viên ở 2–4 cơ sở dự kiến | Thao tác đúng, rubric khả thi, thông số pilot và bất định |
+| G3 | Phát triển mô hình tại nhiều cơ sở | Internal–external CV, khóa thuật toán/tiêu chí/biên |
+| G4 | Cơ sở xác nhận độc lập | Không refit theo kết quả xác nhận; báo độ chính xác và sai khác giữa cơ sở |
+| G5 | Họ ca và cơ sở mới | Mở rộng phạm vi diễn giải nếu có minh chứng |
+
+Chọn cơ sở theo vùng, chương trình, điều kiện công nghệ và đoàn hệ; ghi khung tuyển, số đủ điều kiện, mời, đồng thuận và hoàn thành. Phân bổ F1–F4 trong cơ sở/đoàn hệ, lưu thứ tự. Mẫu tự nguyện không đại diện quốc gia. Chưa có cơ sở nào được xác nhận tham gia. Bộ ca công khai V1.7 chỉ phục vụ phát triển; ngân hàng xác nhận mới cần nhóm độc lập xây dựng, thẩm định và giữ kín.
+
+### 23.2. Thiết kế đo lường và phân tích
+
+RT1 so M0 (kiến thức môn, PCK, AI literacy, evaluative judgement và kinh nghiệm nếu đo được) với M1 thêm PGJ. RT2 kiểm tra độ đúng, phù hợp ý đồ và nhạy với mục tiêu/kiến thức nền. RT5 dùng cùng tiêu chí I giữ riêng: sai số tuyệt đối e, gain = eP − eL, NI = eL − eF, cost = tF − tL. G4 dùng mô hình khóa từ G3, không chỉnh sửa theo mẫu xác nhận. Thành công khi cận dưới gain vượt mức cải thiện tối thiểu, cận trên NI nhỏ hơn biên không thua kém và cận dưới cost vượt mức tiết kiệm tối thiểu. Các biên phải đăng ký trước, không dùng biên mô phỏng làm chuẩn. Báo MAE, R², hiệu chỉnh dự báo, sai số từng cơ sở và nhóm, thời gian thu/chấm và gánh nặng quản trị. Không dùng p>0,05 để kết luận tương đương.
+
+Cỡ mẫu phải dựa trên độ chính xác của các estimand, không theo quy tắc số người/biến. Tham chiếu [Riley et al. (2024)](https://doi.org/10.1136/bmj-2023-074821), [external validation for continuous outcomes](https://doi.org/10.1002/sim.8766) và [internal–external cross-validation](https://pubmed.ncbi.nlm.nih.gov/33836256/). Vận dụng nguyên lý phương pháp, không đồng nhất bối cảnh giáo dục với lâm sàng.
+
+### 23.3. Phân tích độ nhạy cỡ mẫu bằng mô phỏng
+
+**Hoàn toàn giả định, không phải dữ liệu Việt Nam hay power đã xác lập.** 105 tổ hợp × 5.000 lần lặp = 525.000 lượt. Mô phỏng trực tiếp ba tương phản ghép cặp, với mô hình dự báo đã khóa, hiệu ứng ngẫu nhiên cơ sở đa chuẩn, hoàn thành MCAR 85%, SD tương phản 4/3 điểm (thang 100) và 8 phút; ICC tương phản 0,02/0,08/0,15. Trung bình cơ sở có trọng số bằng nhau; dùng cận t của CI hai phía 95%. Kịch bản thuận lợi giả định gain = 2, NI = 0,25, cost = 12; biên minh họa 1, 1 và 5. Chưa mô phỏng bất định huấn luyện mô hình, độ tin cậy tiêu chí, thiếu không ngẫu nhiên, nhu cầu CFA/IRT/DIF.
+
+| Cơ sở × người tuyển/cơ sở | Tổng tuyển | Xác suất qua cả ba cổng ở ICC 0,02 | ICC 0,08 | ICC 0,15 |
+|---|---:|---:|---:|---:|
+| 6 × 40 | 240 | 38,0% | 13,4% | 6,6% |
+| 8 × 40 | 320 | 63,0% | 24,2% | 11,6% |
+| 12 × 40 | 480 | 90,2% | 48,7% | 25,9% |
+| 12 × 60 | 720 | 95,8% | 53,2% | 28,9% |
+| 16 × 40 | 640 | 97,8% | 68,2% | 40,2% |
+| 20 × 40 | 800 | 99,4% | 81,7% | 53,0% |
+| 24 × 40 | 960 | 99,9% | 90,5% | 64,8% |
+
+Tại 20 × 40, ICC 0,08, kịch bản khiêm tốn đạt 24,9%; hai kịch bản đúng tại ngưỡng cải thiện hoặc không thua kém đạt 2,24% và 2,30%; bất lợi đạt 0/5.000 lần (không phải xác suất thật bằng 0). N=800 không phải cỡ mẫu chốt; cần tham số pilot, ước lượng độ bất định và tính riêng N cho các mục tiêu khác. Nếu không đủ số cơ sở, thu hẹp tuyên bố thay vì tăng số người tại vài trường.
+
+### 23.4. Hiệu chuẩn, khả thi và quản trị
+
+Phân công người chấm nối kết giữa các cơ sở; hai người chấm mỗi ca, giữ điểm trước hòa giải; đội chấm I độc lập và mù điểm dự báo. Hiệu chuẩn bằng bài neo riêng, theo dõi drift và lưu nhật ký sai lệch. G-study/D-study theo thiết kế người–ca–người chấm; không áp dụng công thức cân bằng cho thiết kế thiếu. Kiểm tra cấu trúc, DIF hoặc bất biến đo lường khi mẫu/mô hình đủ điều kiện. Nếu tuyển 800 và tất cả hoàn thành 8 ca, hai người chấm, có 12.800 lượt chấm benchmark và 1.600 lượt chấm microteaching; giả định 5 và 12 phút/lượt tương ứng khoảng 1.387 giờ, chưa kể P/L/F. Đây là ước tính nguồn lực, không phải số đo.
+
+Bộ bổ sung V1.8 cục bộ chứa giao thức, mã mô phỏng, CSV kết quả, mẫu quản trị cơ sở và dòng người tham gia, hiệu chuẩn, nhật ký sai lệch, manifest, tham số pilot và kiểm tra cấu trúc CSV tương thích V1.7. Kiểm thử với fixture giả lập đã phát hiện điểm ngoài miền, khóa trùng, sai form và bản ghi chấm không có phản hồi. QC chưa tự động chấm hay chạy phân tích psychometrics; không phát hiện đầy đủ thông tin cá nhân trong văn bản tự do. Không công khai dữ liệu, không tự động loại bản ghi, không thu trước phê duyệt. **CONTINUE — PILOT FIRST:** V2.0 chỉ được coi là evidence-based khi có minh chứng thực tế được thẩm định, không phải do hoàn thành bộ công cụ hoặc mô phỏng. Chưa cập nhật Registry hay manuscript riêng.
