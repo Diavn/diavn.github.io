@@ -29,3 +29,6 @@ Account registry: account_id, person_id, verified provider subject when actual S
 ## Work queue / stop rules
 A: code policy, link contract and synthetic adapter staged; 21 pure JS checks pass. B: independent regression review, malformed input and privilege escalation tests; inspect existing public form compatibility, no real submission. C: fixture creation and isolated Apps Script rehearsal require authorized runtime. D: owner-approved independent account ACL and direct-link tests. E: user-approved cutover and one class pilot. F: only then consider application SSO/API.
 No automation may deploy, merge main, share Drive, create real accounts, change production data or send messages without explicit owner approval. Existing AMC, academic and backup tasks remain unchanged. Do not perform duplicate work; report concrete evidence and stop at gate.
+
+## 2026-12-04 Phase 1D checkpoint
+See [PHASE1D.md](PHASE1D.md) for the current multi-enrollment contract and standalone owner rehearsal. The old one-to-one adapter and instructions above are historical staging artifacts, not the current installation route. CRM column P is Gmail message ID, NOT request UUID. 24 pure logic and 10 mocked adapter checks passed; live runtime/ACL gates remain open. Use only Phase1D-Bundle.gs in a new standalone sandbox project; do not deploy or run against production.
