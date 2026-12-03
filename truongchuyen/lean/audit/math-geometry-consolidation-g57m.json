@@ -26,7 +26,18 @@
     "No private LaTeX, ZIP, learner data or protected answers uploaded.",
     "Local PDF prompts paraphrased, and FNV32 checks are noncryptographic. No full semantic equivalence claim.",
     "Visual review at rendered thumbnail level, no actual browser/MathJax test. Independent review and classroom pilot pending.",
-    "Automation read returned 404; schedule state not independently verified this run. No automation changes."
+    "Initial automation get returned 404; alternative status lookup confirmed both enabled. No automation changes."
   ],
-  "next": "Review draft PR and consolidate into canonical parent editions after approval. Avoid duplicate work by existing non-AMC lane."
+  "next": "Review draft PR and consolidate into canonical parent editions after approval. Avoid duplicate work by existing non-AMC lane.",
+  "automation": {
+    "giang_phat_tai": {
+      "enabled": true,
+      "next": "2026-12-04T08:00:00+07:00"
+    },
+    "academic_builder": {
+      "enabled": true,
+      "next": "2026-12-04T03:14:00+07:00",
+      "last": "completed"
+    }
+  }
 }
