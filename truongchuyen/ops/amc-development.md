@@ -46,3 +46,5 @@ States: QUEUED / IN_PROGRESS / DRAFT / INTERNAL_CHECKED / COMMITTED / DEPLOYED /
 2026-12-04 internal review: AMC10 LP01 explicitly handles n=0 before prime factorization; LP03 distinguishes upper bounds for maximization and lower bounds for minimization. Both web languages updated before PDF export. No independent human review claimed.
 
 2026-12-04 P1-PDF release: local print edition adds diagrams, answer space and reflection prompts without changing core lesson text. Source checkpoint 93a5e0b23179b3d8ab85bcc2eb340a75d1a4a599. Publication Bot is a separate candidate generator (not the reviewed print edition); never replace approved PDFs automatically. Next: inspect Pages/QA and candidate build outcome; A2-P2, then B-P2. No independent expert or classroom validation.
+
+Publication Bot first run 47179505396 failed before content rendering: XeLaTeX hyperref requires pzdr.tfm, missing with --no-install-recommends. Added texlive-fonts-recommended and explicit kpsewhich preflight. Local released PDF files unaffected (7352bbee7474d9ad7688b7844bee03f523ee740a); candidate build must be verified separately. One correction pass used.
