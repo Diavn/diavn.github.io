@@ -38,3 +38,6 @@ See [PHASE1E.md](PHASE1E.md). Reused existing synthetic Drive canaries; added tw
 
 ## Parallel vertical slice — 2026-12-04
 See [PARALLEL-PILOT.md](PARALLEL-PILOT.md). Five tracks advanced in staging; 23 synthetic checks passed across identity mapping, dry-run enrollment, scoped passport and next-task recommendation. Account Center static mock created. Real Google verification and production activation blocked by outstanding live acceptance gates; no production writes, no live SSO or ACL change.
+
+## V2.1 checkpoint — 2026-12-04
+See [V21-READINESS.md](V21-READINESS.md) for exact source schema, scoped evidence release, proposed crosswalk and owner-gated production readiness. 29 synthetic checks passed; no actual Apps Script, Google sign-in, ACL tests or production enrollment. This queue is current; stop at human gates, preserve old source.
