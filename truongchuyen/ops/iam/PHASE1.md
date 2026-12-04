@@ -41,3 +41,6 @@ See [PARALLEL-PILOT.md](PARALLEL-PILOT.md). Five tracks advanced in staging; 23 
 
 ## V2.1 checkpoint — 2026-12-04
 See [V21-READINESS.md](V21-READINESS.md) for exact source schema, scoped evidence release, proposed crosswalk and owner-gated production readiness. 29 synthetic checks passed; no actual Apps Script, Google sign-in, ACL tests or production enrollment. This queue is current; stop at human gates, preserve old source.
+
+## V2.2 owner acceptance — 2026-12-05
+See [V22-OWNER-ACCEPTANCE.md](V22-OWNER-ACCEPTANCE.md). 91/91 persisted assertions rerun, 11/11 new mock-runtime checks. OwnerAcceptanceV22.gs supersedes separate manual setup bundles for a fresh standalone QA project. No live runtime or account ACL evidence; production remains blocked. Operations bot observed paused. Stop expansion at human gate.
