@@ -23,6 +23,10 @@ Chương trình kết nối khoa học học tập, khoa học nhận thức, đ
 
 Các nguyên tắc này không hàm ý rằng AI luôn làm suy giảm tư duy hoặc mọi nhiệm vụ đều phải bắt đầu không có AI. Giá trị của hỗ trợ phụ thuộc mục tiêu, kiến thức nền, cách triển khai và kết quả cần đo. Bằng chứng từ [Bastani et al. (2025)](https://doi.org/10.1073/pnas.2422633122) và [Kestin et al. (2025)](https://doi.org/10.1038/s41598-025-97652-6) gợi mở vai trò của thiết kế hỗ trợ; nghiên cứu [Fan et al. (2025)](https://doi.org/10.1111/bjet.13544) nhấn mạnh nhu cầu xem xét tự điều chỉnh học tập. Các kết quả này không thiết lập một quy luật chung cho mọi bối cảnh.
 
+### Cách đọc minh chứng
+
+Chương trình phân biệt nền tảng lý thuyết đã được nghiên cứu, kết quả thực nghiệm trong bối cảnh cụ thể và giả thuyết do SHD-AI đề xuất. Mỗi trụ cột dưới đây liên kết trực tiếp tới bài nghiên cứu gốc hoặc tổng quan học thuật và giải thích cách chuyển hóa minh chứng thành câu hỏi kiểm định. Liên kết dẫn tới DOI hoặc trang nhà xuất bản; quyền đọc toàn văn có thể khác nhau. Đây là tập tài liệu chọn lọc khởi đầu, không phải tổng quan hệ thống.
+
 ## 3. Kiến trúc nghiên cứu
 
 SHD-AI là chương trình nghiên cứu liên ngành, không phải một lý thuyết nhân quả đã được xác lập. Bảy trụ cột dưới đây nghiên cứu các cơ chế ở cấp người học, giáo viên, lớp học và hệ thống giáo dục.

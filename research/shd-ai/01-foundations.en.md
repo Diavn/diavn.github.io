@@ -23,6 +23,10 @@ The programme connects learning and cognitive sciences, educational measurement,
 
 These principles imply neither inevitable cognitive erosion nor a universal requirement to work without AI first. The value of assistance depends on goals, prior knowledge, implementation and intended outcomes. [Bastani et al. (2025)](https://doi.org/10.1073/pnas.2422633122) and [Kestin et al. (2025)](https://doi.org/10.1038/s41598-025-97652-6) motivate attention to assistance design; [Fan et al. (2025)](https://doi.org/10.1111/bjet.13544) motivates attention to self-regulated learning. These findings do not establish a universal law across contexts.
 
+### Reading the evidence
+
+This agenda distinguishes established theoretical foundations, empirical findings in specific settings and hypotheses proposed by SHD-AI. Each of the seven strands below links to original articles or scholarly reviews and explains how the evidence informs a testable research direction. The links lead to DOI or publisher records; full-text access may vary. This is a curated starting point, not a systematic review.
+
 ## 3. Research architecture
 
 SHD-AI is an interdisciplinary research programme, not an established causal theory. Its seven strands address mechanisms at learner, teacher, classroom and educational-system levels.
