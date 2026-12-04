@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-05",
+  "checkpoint": "G.5.7O",
+  "status": "INTERNAL_REVIEW_CANDIDATE",
+  "previous": "G.5.7N",
+  "main_observed": "7019a8722d1cf445eb69c58bbaf8820cfec5cc67",
+  "candidate_lesson_head": "254f434a5cf44fa40d7faaeaa234dceea8c9b22e",
+  "pr": 15,
+  "scope": {
+    "chapters": [
+      "A01-C03-S1",
+      "A01-C03-S2"
+    ],
+    "existing_pr_pages_updated": 4,
+    "original_item_blocks_preserved": 80,
+    "new_existing_worked_examples_synced": 2,
+    "new_existing_transfer_tasks_synced": 2,
+    "new_bilingual_formula_blocks_matched_to_local_tex_html": 8,
+    "total_closed_solution_disclosures": 88,
+    "local_g57n_archive_manifest_matches": 25,
+    "local_browser_cases_passed": 12,
+    "local_browser_widths": [
+      360,
+      768,
+      1280
+    ],
+    "local_math_displays_per_page": 25
+  },
+  "limits": [
+    "Browser test of local G57N in-memory DOM using installed MathJax SVG bundle; actual HTTP/file navigation blocked. Not a PR or production browser/CDN test.",
+    "No new PDFs or recompile; existing G57N private archive preserved. Only added public practice; no private D1 or source upload.",
+    "No production merge/deployment, no independent review or classroom validation. Full PR and master are not byte-identical."
+  ],
+  "next": "Review pending PR #15 rather than regenerate geometry. Complete actual PR browser/link QA and independent subject review, then owner-authorized parent book release. Preserve assigned AMC vs non-AMC ownership."
+}

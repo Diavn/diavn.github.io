@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-04",
+  "checkpoint": "G.5.7N",
+  "status": "INTERNAL_REVIEW_CANDIDATE",
+  "base": "8ba883fd5dc89570416a9d674c347585fbdd0c9b",
+  "previous_web_head": "affc5cb31d86ad1da91ea2db467b6469422058ed",
+  "source": "G57M private local archive; same existing 40 task IDs",
+  "local": {
+    "chapters": 2,
+    "learner_pdf": 4,
+    "teacher_pdf": 2,
+    "pages": 46,
+    "learner_pages": 38,
+    "teacher_pages": 8,
+    "old_items": 40,
+    "new_worked_examples": 2,
+    "new_formative_transfer": 2,
+    "private_delayed_tasks": 2,
+    "internal_checks": 47,
+    "new_math_check_groups": 9,
+    "package_files": 26
+  },
+  "release_gate": "No production merge. Local integrated books not identical to PR web; no independent review or browser MathJax check. Retain old parent PDFs.",
+  "automation": "Giang Phat Tai prompt updated and hourly schedule preserved; AMC lane only. Academic Builder unchanged. Local package not uploaded to public repo; future access must be checked. Do not regenerate the same geometry tasks while PR #15 pending.",
+  "next": "Reconcile integrated chapter with actual canonical parent books and matching web after review; non-AMC lane select independent eligible task."
+}
