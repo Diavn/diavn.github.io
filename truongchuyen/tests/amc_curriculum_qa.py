@@ -173,6 +173,32 @@ check('C2 repeated replacement',Fraction(1,10)+(Fraction(3,10)-Fraction(1,10))*F
 check('C2 discrete model warning',(204*Fraction(9,10)).denominator==5)
 check('C2 bounded optimization',min((4*a+5*b+8*c,a,b,c) for a in range(101) for b in range(51) for c in [100-a-b] if c>=0 and a+2*b+3*c==180)==(510,35,50,15))
 check('C2 deterministic bounds',500*Fraction(104,100)*Fraction(96,100)==Fraction(4992,10) and 500*Fraction(106,100)*Fraction(98,100)==Fraction(5194,10))
+# C3 curriculum: constrained optimization and deterministic uncertainty.
+C3_HASHES={
+  "AMC10_Optimization_Uncertainty_C3_EN.pdf": "2dde3c01119e357bd118ff64ff6154b35500dc65",
+  "AMC10_Optimization_Uncertainty_C3_VI.pdf": "470f66870f47a20c8b463feaa884b25772acee5a",
+  "AMC12_Optimization_Uncertainty_C3_EN.pdf": "ba78d8b28f7e4536bf5557a29ce9d638107a6b17",
+  "AMC12_Optimization_Uncertainty_C3_VI.pdf": "91b1b87cbbc97db24db414efee4ba9e8c0265dfe",
+  "AMC8_Optimization_Uncertainty_C3_EN.pdf": "05bf368b41b92ee705c6c9f747894500695dfab3",
+  "AMC8_Optimization_Uncertainty_C3_VI.pdf": "dc59ff1f353eb026e79b72af480235118536069b"
+}
+for level in (8,10,12):
+    p=AMC/f'AMC{level}/quantitative/optimization-uncertainty.html';x=scan(p)
+    check(f'C3 AMC{level} units and tasks',x.classes.get('vt-unit')==2 and x.classes.get('vt-task')==6)
+    check(f'C3 AMC{level} semantic boxes',all(x.classes.get(c,0)>=n for c,n in [('vt-theory',2),('vt-key',2),('vt-pitfall',2),('vt-question',6),('vt-solution',6)]))
+    check(f'C3 AMC{level} markup and links',x.lang['vi']==x.lang['en'] and x.lang['vi']>0 and len(x.ids)==len(set(x.ids)) and all(link_ok(p,u) for u in x.links))
+    for lang in ('VI','EN'):
+        pdf=p.parent/f'AMC{level}_Optimization_Uncertainty_C3_{lang}.pdf';data=pdf.read_bytes()
+        digest=hashlib.sha1(f'blob {len(data)}'.encode()+bytes([0])+data).hexdigest()
+        check(f'C3 AMC{level} {lang} reviewed PDF',data.startswith(b'%PDF-') and digest==C3_HASHES[pdf.name])
+for level in ('',8,10,12):
+    p=AMC/(f'AMC{level}/index.html' if level else 'index.html')
+    check(f'C3 hub {level or "all"} links',all(v in p.read_text(encoding='utf-8') for v in ['quantitative/optimization-uncertainty.html','decision-lab.html']))
+p=AMC/'decision-lab.html';x=scan(p)
+check('C3 lab controls and links',{'a','b','realopt','intopt','intplan','gap','dl','dw','limit','lower','upper','decision','h','x','worst','robustx','robustv','choose','reset'}.issubset(x.ids) and all(link_ok(p,u) for u in x.links))
+check('C3 finite integer optimum',max(5*x+4*y for x in range(8) for y in range(8) if 2*x+y<=7 and x+2*y<=7)==19)
+check('C3 area interval',Fraction(198,10)*Fraction(99,10)==Fraction(19602,100) and Fraction(202,10)*Fraction(101,10)==Fraction(20402,100))
+check('C3 robust certificate',max(min(20+3*Fraction(k,10),50-2*Fraction(k,10)) for k in range(101))==38)
 if '--browser' in sys.argv:
     from playwright.sync_api import sync_playwright
     from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
@@ -286,6 +312,38 @@ if '--browser' in sys.argv:
             check(f'C2 lab {width} VI dynamic text',page.locator('#verdict').inner_text()=='Trong ngưỡng')
             check(f'C2 lab {width} overflow',page.evaluate('document.documentElement.scrollWidth<=innerWidth+2'))
             page.screenshot(path=str(OUT/f'c2-lab-{width}.png'),full_page=False)
+            for level in (8,10,12):
+                page.goto(base+f'AMC{level}/quantitative/optimization-uncertainty.html',wait_until='domcontentloaded')
+                page.locator('#en').click()
+                check(f'C3 AMC{level} {width} EN',page.locator('html').get_attribute('lang')=='en')
+                page.locator('.vt-solution summary').first.click()
+                check(f'C3 AMC{level} {width} solution',page.locator('.vt-solution').first.get_attribute('open') is not None)
+                page.locator('#focus').click()
+                check(f'C3 AMC{level} {width} focus',page.locator('.vt-wrap').evaluate("(e)=>e.classList.contains('vt-focus')"))
+                check(f'C3 AMC{level} {width} overflow',page.evaluate('document.documentElement.scrollWidth<=innerWidth+2'))
+                page.screenshot(path=str(OUT/f'c3-amc{level}-{width}.png'),full_page=False)
+            page.goto(base+'decision-lab.html',wait_until='domcontentloaded')
+            page.locator('#en').click()
+            check(f'C3 lab {width} initial LP',page.locator('#realopt').inner_text()=='36.0000' and page.locator('#intopt').inner_text()=='36.0000')
+            page.locator('#a').fill('7');page.locator('#b').fill('7')
+            check(f'C3 lab {width} integer gap',page.locator('#realopt').inner_text()=='21.0000' and page.locator('#intopt').inner_text()=='19.0000')
+            page.locator('#a').fill('0')
+            check(f'C3 lab {width} zero resources',page.locator('#intopt').inner_text()=='0.0000')
+            check(f'C3 lab {width} initial interval',page.locator('#lower').inner_text()=='196.0200' and page.locator('#upper').inner_text()=='204.0200')
+            check(f'C3 lab {width} uncertain decision',page.locator('#decision').inner_text()=='Not guaranteed')
+            page.locator('#limit').fill('196')
+            check(f'C3 lab {width} guaranteed decision',page.locator('#decision').inner_text()=='Guaranteed')
+            page.locator('#limit').fill('205')
+            check(f'C3 lab {width} impossible decision',page.locator('#decision').inner_text()=='Impossible')
+            check(f'C3 lab {width} robust optimum',page.locator('#robustx').inner_text()=='6.0000' and page.locator('#robustv').inner_text()=='38.0000')
+            page.locator('#h').fill('10');page.locator('#choose').click()
+            check(f'C3 lab {width} boundary optimum',page.locator('#robustx').inner_text()=='0.0000' and page.locator('#worst').inner_text()=='10.0000')
+            page.locator('#reset').click()
+            check(f'C3 lab {width} reset',page.locator('#realopt').inner_text()=='36.0000')
+            page.locator('#vi').click()
+            check(f'C3 lab {width} VI',page.locator('#decision').inner_text()=='Chưa bảo đảm')
+            check(f'C3 lab {width} overflow',page.evaluate('document.documentElement.scrollWidth<=innerWidth+2'))
+            page.screenshot(path=str(OUT/f'c3-lab-{width}.png'),full_page=False)
             page.close()
         browser.close()
     server.shutdown()
