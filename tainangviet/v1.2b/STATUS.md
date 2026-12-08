@@ -13,3 +13,6 @@
 
 ## V1.2C — 2026-12-09
 Parent f6b3bded29a332c36dcfa115ffd012639005b2d2; main a870ffd645542f8c47ae988f106fee48f6237a10. Added bilingual energy and transient sensor simulations in labs.html, links in index/energy/microclimate. Nine internal JS logic cases passed; browser, accessibility audit, full PDFs and independent review pending. No merge. Next: correct legacy sensor flow diagram and complete bilingual chapters.
+
+## V1.2D — 2026-12-09
+Parent 25e8728df0392a98e594f55defef36c9d0dbbc98; main a870ffd645542f8c47ae988f106fee48f6237a10. Changed microclimate.html and STATUS.md only. Replaced misleading sequential radiation/convection diagram with signed heat exchange and signal distinction; added bilingual transient example and transfer task. Five internal arithmetic/static checks passed. No browser, independent review, PDF compilation or merge. Next: complete private bilingual chapters and reconcile atlas.
