@@ -5,3 +5,8 @@
 - VOL03/04 C01 previews only; next compile complete EN/VI PDF/TeX separately, assess mathematics and science, author exercises and full solutions, then expert review.
 - Draft PR #18; no merge in this turn. No student data, enrolment, fee claims, confirmed venue or partner.
 - QA next: browser accessibility, mobile, language persistence, link checks, correct SVG flow ordering, all existing image/diagram reconciliation. Preserve main and prior versions.
+
+## 2026-12-09 — V1.2B scientific diagram correction
+- Parent 248bf8d58445b17c99af44b81bb9156bf715744b; main a870ffd645542f8c47ae988f106fee48f6237a10.
+- Replaced linear goal diagram with closed feedback cycle in index and atlas; corrected energy diagram to parallel useful output and heat loss; added bilingual feasibility cases and simplified sensor heat balance.
+- Static checks: replacements present; arithmetic 0.12/0.04=3 K and 0.12/0.08=1.5 K. No browser or independent expert test. Full PDFs, legacy translations and remaining atlas still pending. No merge.
