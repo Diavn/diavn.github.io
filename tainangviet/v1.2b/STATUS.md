@@ -10,3 +10,6 @@
 - Parent 248bf8d58445b17c99af44b81bb9156bf715744b; main a870ffd645542f8c47ae988f106fee48f6237a10.
 - Replaced linear goal diagram with closed feedback cycle in index and atlas; corrected energy diagram to parallel useful output and heat loss; added bilingual feasibility cases and simplified sensor heat balance.
 - Static checks: replacements present; arithmetic 0.12/0.04=3 K and 0.12/0.08=1.5 K. No browser or independent expert test. Full PDFs, legacy translations and remaining atlas still pending. No merge.
+
+## V1.2C — 2026-12-09
+Parent f6b3bded29a332c36dcfa115ffd012639005b2d2; main a870ffd645542f8c47ae988f106fee48f6237a10. Added bilingual energy and transient sensor simulations in labs.html, links in index/energy/microclimate. Nine internal JS logic cases passed; browser, accessibility audit, full PDFs and independent review pending. No merge. Next: correct legacy sensor flow diagram and complete bilingual chapters.
