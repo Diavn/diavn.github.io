@@ -28,3 +28,6 @@ L03 and L04 now use the bilingual learning/studio layout established by L01/L02.
 
 ## V1.3F.3 teaching units
 L05 statistics and L06 computational thinking use the bilingual studio layout. Four original SVGs show paired data, differences, validation sequence and AI verification. Six of twelve foundational units are now bilingual; L07–L12 remain Vietnamese archives. Logic classification is a simulated teaching rule, not a health system. No student records or AI service integration.
+
+## V1.3F.4
+L07/L08 bilingual studio pages; library links eight of twelve units. Original conceptual SVGs; simulated data only, no confirmed facilities. Legacy archives retained.
