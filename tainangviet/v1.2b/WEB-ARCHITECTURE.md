@@ -37,3 +37,6 @@ L09 modelling and L10 reproducibility retain the bilingual six-section studio la
 
 ## V1.3F.6 teaching completion
 All 12 foundational lesson/studio adaptations are now bilingual draft HTML. L11 CER and L12 transfer/defence add four SVGs; final studio has a proposed 180-minute two-panel schedule, conditional on staffing and approval. Curriculum-alignment.html maps lessons to O1–O6, notes unresolved evidence gaps and release gates. No secure tasks, keys or personal records published.
+
+## V1.4A QA
+See QA-V14A.md for audited baseline, static checks, lab regression cases, design gap remedies and browser acceptance procedure. No merge or validation claim.
