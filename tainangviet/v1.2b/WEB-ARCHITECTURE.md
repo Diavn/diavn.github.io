@@ -40,3 +40,6 @@ All 12 foundational lesson/studio adaptations are now bilingual draft HTML. L11 
 
 ## V1.4A QA
 See QA-V14A.md for audited baseline, static checks, lab regression cases, design gap remedies and browser acceptance procedure. No merge or validation claim.
+
+## V1.4B
+See QA-V14B.md and qa/browser_acceptance.py. Corrected affine/overflow diagram in both L02 and V1.1 source, verified source/credit metadata, reduced browser fixture tests passed; real full-site acceptance remains pending.
