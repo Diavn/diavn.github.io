@@ -1,0 +1,21 @@
+# V-TALENT 2045 — Information architecture & Biosphere design V1.3D
+Date: 2026-12-09. Development preview only; PR #18.
+
+## Navigation
+Root `/tainangviet/` is the proposed bilingual portal. Existing V1.1 root is preserved as `overview-v11.html` (Vietnamese archive). Detailed bilingual route stays `v1.2b/` to avoid breaking existing links. Do not rename versioned URLs without redirects.
+- Home: audience paths, academic ecosystem, inquiry contact.
+- Programme: v1.2b/overview.html, eight sections I–VIII (condensed bilingual adaptation).
+- Learning pathways: v1.2b/pathways.html, six goal-directed steps, learner/mentor/parent entry, transfer example.
+- Library: v1.2b/library.html, four volumes, C01 registry, twelve V1.1 archive lessons and handbook/teaching/evidence links. Four C01 private bilingual PDF/TeX drafts, not public download links. Eight chapters per volume is a plan, not release status.
+- Visual atlas: v1.2b/diagrams.html; bilingual diagrams and conceptual covers.
+- Labs: v1.2b/labs.html, two current simulations plus clearly marked older VI archives.
+- Contact: verified front-end query contract from previous run (OTHER + TAINANGVIET), no backend or submission test. Do not collect sensitive child records.
+
+## Design tokens
+Forest #163e31; ink #22372d; ivory #f8f7ef; card #fffef9; accent gold #b99a5b. Per-page palettes: programme/atlas moss, library forest and muted ivory, pathways olive, energy blue-green, field leaf green, labs teal. Original abstract contour illustration is decorative, not a location photo. Avoid visual noise behind body text; white/ivory cards, visible focus, relative units, keyboard links, semantic headings and reduced-motion support. Proposed covers are SVG compositions, not published book editions. No third-party fonts or tracking.
+
+## Language
+VI/EN toggles visible text using paired spans; set document lang/title, aria-pressed, local preference, propagate lang query through new portal links, skip hash-only/archive links. Original archived documents not translated; mark VI or legacy. Diagram labels may remain bilingual simultaneously. No claim of comprehensive English translation.
+
+## Release gates
+Static checks: page links, IDs, language pairs, script syntax, core contrast samples. Remaining: real browser testing at mobile/desktop sizes, keyboard and screen-reader review, language switching and lab live behavior; external image/source/link audit; privacy and contact backend verification. No official enrolment, expert validation or site approval. No release to main without explicit release decision or verified gates. Keep private TeX/full keys off GitHub.
