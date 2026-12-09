@@ -19,3 +19,6 @@ VI/EN toggles visible text using paired spans; set document lang/title, aria-pre
 
 ## Release gates
 Static checks: page links, IDs, language pairs, script syntax, core contrast samples. Remaining: real browser testing at mobile/desktop sizes, keyboard and screen-reader review, language switching and lab live behavior; external image/source/link audit; privacy and contact backend verification. No official enrolment, expert validation or site approval. No release to main without explicit release decision or verified gates. Keep private TeX/full keys off GitHub.
+
+## V1.3E detailed bilingual content
+`programme.html`: seven sections, 12-week plan, 96-hour visual, six outcomes, tracks, staffing and governance. `assessment.html`: seven sections, eight-domain rubric, 45-minute blueprint, defence, reliability and data governance. `handbook.html`: seven sections, research protocol and data provenance. Each adapts the exact legacy source with links, preserves archive pages and notes small clarifications. Legacy 12 teaching plans and 12 learning units still need translation.
