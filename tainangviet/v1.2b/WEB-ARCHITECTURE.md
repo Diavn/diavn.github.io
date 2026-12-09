@@ -34,3 +34,6 @@ L07/L08 bilingual studio pages; library links eight of twelve units. Original co
 
 ## V1.3F.5 teaching units
 L09 modelling and L10 reproducibility retain the bilingual six-section studio layout. Four original SVGs cover development/holdout data, water balance, audit trail and rival explanations. L01–L10 now bilingual; L11–L12 remain VI archives. Publicly visible held-out observations demonstrate workflow only, not blinded assessment. All datasets simulated; no child records.
+
+## V1.3F.6 teaching completion
+All 12 foundational lesson/studio adaptations are now bilingual draft HTML. L11 CER and L12 transfer/defence add four SVGs; final studio has a proposed 180-minute two-panel schedule, conditional on staffing and approval. Curriculum-alignment.html maps lessons to O1–O6, notes unresolved evidence gaps and release gates. No secure tasks, keys or personal records published.
