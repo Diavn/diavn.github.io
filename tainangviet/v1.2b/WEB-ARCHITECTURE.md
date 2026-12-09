@@ -31,3 +31,6 @@ L05 statistics and L06 computational thinking use the bilingual studio layout. F
 
 ## V1.3F.4
 L07/L08 bilingual studio pages; library links eight of twelve units. Original conceptual SVGs; simulated data only, no confirmed facilities. Legacy archives retained.
+
+## V1.3F.5 teaching units
+L09 modelling and L10 reproducibility retain the bilingual six-section studio layout. Four original SVGs cover development/holdout data, water balance, audit trail and rival explanations. L01–L10 now bilingual; L11–L12 remain VI archives. Publicly visible held-out observations demonstrate workflow only, not blinded assessment. All datasets simulated; no child records.
