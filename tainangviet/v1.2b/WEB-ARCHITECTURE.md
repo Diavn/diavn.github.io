@@ -25,3 +25,6 @@ Static checks: page links, IDs, language pairs, script syntax, core contrast sam
 
 ## V1.3F.2 teaching units
 L03 and L04 now use the bilingual learning/studio layout established by L01/L02. New charts and controlled-cooling diagrams carry units and text alternatives. The library distinguishes four bilingual learning units from eight VI archives. Original V1.0/V1.1 resources remain unchanged.
+
+## V1.3F.3 teaching units
+L05 statistics and L06 computational thinking use the bilingual studio layout. Four original SVGs show paired data, differences, validation sequence and AI verification. Six of twelve foundational units are now bilingual; L07–L12 remain Vietnamese archives. Logic classification is a simulated teaching rule, not a health system. No student records or AI service integration.
