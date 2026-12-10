@@ -43,3 +43,6 @@ See QA-V14A.md for audited baseline, static checks, lab regression cases, design
 
 ## V1.4B
 See QA-V14B.md and qa/browser_acceptance.py. Corrected affine/overflow diagram in both L02 and V1.1 source, verified source/credit metadata, reduced browser fixture tests passed; real full-site acceptance remains pending.
+
+## V1.4C
+Six active client-only labs in labs.html; new anchor routes #paired #logic #prediction #water and linked lessons L05/L06/L09. New logic in academy-learning-labs.js. Read QA-V14C.md. Full-browser gate remains open.
