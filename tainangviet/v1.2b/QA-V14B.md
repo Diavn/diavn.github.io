@@ -1,0 +1,19 @@
+# V1.4B — Academic correction, source review and partial browser acceptance
+Date 2026-12-10 (Asia/Bangkok); baseline 8cccc5ed83d4ac6ec09a71be8bd258f46b2a7856; main a870ffd645542f8c47ae988f106fee48f6237a10. PR #18 remains draft.
+
+## Observed results
+- All three external science references on the active portal resolved in web retrieval: OpenStax University Physics 2 §9.5 Electrical Energy and Power; §1.6 Mechanisms of Heat Transfer; WMO-No. 8 guide landing page (includes Volume I Chapter 2 temperature measurement). These support background, not validation of the Academy-specific thermal model. Full WMO chapter not reviewed.
+- Wikimedia Commons source metadata verified: 272 weather solarpanel.JPG, Christianjhart1, CC0 1.0; Việt Hải, Cát Bà Island, Vietnam, 20240131 1211 4613.jpg, Jakub Hałun, CC BY 4.0, 31 January 2024. Existing source and licence credits correct. Replaced full-size archive image URLs with thumbnail URLs exposed by Commons source links (960 px); thumbnail fetch itself was inaccessible in web tool, so delivery remains unverified. Keep original source links and fallback; no local image bytes uploaded.
+- V1.1 chapter 02 had a marker off the actual intersection. V1.4B corrects both legacy and active L02 diagrams with a common coordinate transform. A=10+2t, B=4+4t give (3,16) unrestricted; with A overflow cap 15 and B adequate capacity, (2.75,15) is the capped model intersection; A reaches cap at 2.5 h. Previous active diagram showed only extrapolation. Prior versions remain recoverable in git history. No unrelated lesson changes.
+- Chromium 144.0.7559.96 available. Direct GitHub raw request failed DNS; browser HTTP loopback and an in-memory route test on a synthetic URL both failed ERR_BLOCKED_BY_ADMINISTRATOR. No further network attempts. Tested in an about:blank DOM fixture with exact language and lab JS copied from connector response, matched FNV-1a UTF-16 code-unit checksums/lengths (language 7b455de2/2173, lab c4ff8668/1637); ten number controls match source attribute values. 15 assertions each at 360, 768, 1440 px = 45/45 passed, including initial language, default energy/thermal, title/lang/visible spans, aria-pressed, contact URL, negative slope, infeasible, blank input, invalid translated output, nonzero bias, no-transition t95, invalid conductance and no page JS errors. This is actual Chromium execution of scripts in a reduced DOM, NOT browser acceptance of full site or CSS. No real reload, URL history, navigation, responsive layout, asset loading or keyboard audit verified.
+- Added read-only browser acceptance runner in tainangviet/qa/browser_acceptance.py to exercise 25 actual pages in both languages at three widths, follow navigation and run lab cases on a served checkout. It was authored and syntax-reviewed, not executed against full repository here. Run from repository root per script header; no contact submissions.
+
+## Remaining gates
+Full browser acceptance (including keyboard, visual screenshot review, storage-blocked behavior), full semantic bilingual and diagram review, archived links/images verification, secure T0/T2 and expert review, safeguarding and operational feasibility. Separate public development-preview publication from classroom readiness. No merge or public release. Decision REVISE.
+
+## Source URLs checked
+https://openstax.org/books/university-physics-volume-2/pages/9-5-electrical-energy-and-power
+https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer
+https://community.wmo.int/site/knowledge-hub/programmes-and-initiatives/instruments-and-methods-of-observation-programme-imop/guide-instruments-and-methods-of-observation-wmo-no-8
+https://commons.wikimedia.org/wiki/File:272_weather_solarpanel.JPG
+https://commons.wikimedia.org/wiki/File:Vi%E1%BB%87t_H%E1%BA%A3i,_C%C3%A1t_B%C3%A0_Island,_Vietnam,_20240131_1211_4613.jpg
