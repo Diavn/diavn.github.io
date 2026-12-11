@@ -1,0 +1,42 @@
+# Proposed workflow, NOT ACTIVE. Move to .github/workflows only with owner approval.
+name: Academy browser acceptance
+on:
+  pull_request:
+    paths:
+      - 'tainangviet/**'
+      - '.github/workflows/academy-browser-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  academy:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install playwright==1.57.0
+          python -m playwright install --with-deps chromium
+      - name: Read-only local browser acceptance
+        run: |
+          python -m http.server 8000 > /tmp/academy-http.log 2>&1 &
+          SERVER_PID=$!
+          trap 'kill "$SERVER_PID" || true' EXIT
+          for attempt in $(seq 1 20); do
+            if curl -fsS http://127.0.0.1:8000/tainangviet/ >/dev/null; then break; fi
+            sleep 1
+          done
+          curl -fsS http://127.0.0.1:8000/tainangviet/ >/dev/null
+          python tainangviet/qa/browser_acceptance.py --expected-commit "$(git rev-parse HEAD)"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: academy-browser-qa
+          path: |
+            vt-browser-report.json
+            vt-browser-screenshots/
+          if-no-files-found: warn
+          retention-days: 14

@@ -46,3 +46,6 @@ See QA-V14B.md and qa/browser_acceptance.py. Corrected affine/overflow diagram i
 
 ## V1.4C
 Six active client-only labs in labs.html; new anchor routes #paired #logic #prediction #water and linked lessons L05/L06/L09. New logic in academy-learning-labs.js. Read QA-V14C.md. Full-browser gate remains open.
+
+## V1.4D
+Expanded browser acceptance runner and retained reduced offline DOM evidence for four new labs. CI proposal under qa/ only, inactive; no shared workflow changes. See QA-V14D.md; release gate remains open.
