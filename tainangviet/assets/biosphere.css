@@ -9,3 +9,34 @@
 
 /* V1.4C learning labs */
 .academy-v13 .lab-index{padding:1rem;border:1px solid #d1dfd2;border-radius:8px;background:#fffef9}.academy-v13 .lab-index nav{gap:.6rem}.lab-panel{scroll-margin-top:1rem}.lab-input-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:.8rem}.lab-panel .lab-control label{font-size:.86rem}.lab-panel input,.lab-panel select{font:inherit;max-width:100%;width:100%;padding:.4rem;border:1px solid #719582;border-radius:4px;background:white;color:#22372d}.lab-panel button{margin:.8rem 0;min-height:44px;border:1px solid #315d50;background:#fffef9;color:#21483b;border-radius:5px}.lab-panel output{margin-top:1rem}.lab-panel td{min-width:105px}.lab-panel input:focus-visible,.lab-panel select:focus-visible,.lab-panel button:focus-visible{outline:3px solid #b38b45;outline-offset:3px}
+
+
+/* V2.0A Elegant Academic Identity — original CSS, no external imagery */
+.academy-v13{--forest:#102e25;--ink:#25312d;--cream:#f7f5ee;--accent:#c7b482;color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#f7f5ee}
+.academy-v13.theme-hub{--theme-color:#102e25;--theme-end:#254b39;background:#f7f5ee}
+.academy-v13 .academy-header,.academy-v13 .academy-footer{background:#102e25;color:#fff9ed}
+.academy-v13 .academy-header{padding-block:1.25rem}
+.academy-v13 .brand{letter-spacing:.1em;color:#fff9ed}
+.academy-v13 .brand small{letter-spacing:.025em;color:#d6c49a}
+.academy-v13 .hero{border-radius:4px;background-image:url('biosphere-contours.svg'),linear-gradient(125deg,var(--theme-color),var(--theme-end));padding:clamp(2rem,6vw,5.5rem)}
+.academy-v13.theme-hub .hero{min-height:clamp(340px,48vw,540px);display:flex;flex-direction:column;justify-content:center}
+.academy-v13 h1,.academy-v13 h2,.academy-v13 h3{font-family:Georgia,"Times New Roman",serif;font-weight:500;letter-spacing:-.025em}
+.academy-v13 .hero h1{font-size:clamp(2.3rem,5.5vw,4.5rem);line-height:1.14;max-width:21ch;overflow-wrap:break-word}
+.academy-v13 .hero .eyebrow{letter-spacing:.16em;font-size:.78rem;color:#f1dfb6}
+.academy-v13 .hero .btn{border:1px solid #d6c49a;color:#fff9ed;background:#102e25}
+.academy-v13 .hero .primary{background:#d6c49a;color:#102e25}
+.academy-v13 .btn,.academy-v13 .langbar button{min-height:44px}
+.academy-v13 section:not(.hero){padding-block:clamp(1.8rem,4vw,3.5rem)}
+.academy-v13 h2{color:#183c30;font-size:clamp(1.8rem,3.6vw,2.65rem);line-height:1.2}
+.academy-v13 .route-card{border-radius:4px;padding:clamp(1.15rem,2.5vw,2rem);box-shadow:none;border:1px solid #cbd6cb;border-top:3px solid #426e53;min-height:210px}
+.academy-v13 .route-card h3{font-size:1.55rem;color:#183c30}
+.academy-v13 .route-learn{background:#e4ede1;border-top-color:#426e53}
+.academy-v13 .route-teach{background:#e4ebef;border-top-color:#34647a}
+.academy-v13 .route-parent{background:#efe7d5;border-top-color:#8a733e}
+.academy-v13 .text-link{color:#214b38;text-decoration:underline;text-underline-offset:.25em}
+.academy-v13 .volume-cover{border-radius:0;border-bottom:3px solid #c7b482}
+.academy-v13 .note{border-left:2px solid #8a733e;background:#f1ecdf;color:#39463e;padding:1rem}
+.academy-v13 :is(a,button,input,select):focus-visible{outline:3px solid #76561b;outline-offset:3px}
+.academy-v13 :is(.hero,.academy-header,.academy-footer) :is(a,button):focus-visible{outline-color:#f5dfb2}
+@media(max-width:620px){.academy-v13.theme-hub .hero{min-height:0}.academy-v13 .hero{padding:1.5rem}.academy-v13 .hero h1{font-size:clamp(2rem,8vw,3rem)}.academy-v13 .hero-actions .btn{width:100%;text-align:center}.academy-v13 .route-card{min-height:0}}
+@media print{.academy-v13 .hero{background:white!important;color:#25312d!important}.academy-v13 .hero .eyebrow{color:#25312d!important}}
