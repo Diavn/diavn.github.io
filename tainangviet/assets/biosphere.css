@@ -40,3 +40,6 @@
 .academy-v13 :is(.hero,.academy-header,.academy-footer) :is(a,button):focus-visible{outline-color:#f5dfb2}
 @media(max-width:620px){.academy-v13.theme-hub .hero{min-height:0}.academy-v13 .hero{padding:1.5rem}.academy-v13 .hero h1{font-size:clamp(2rem,8vw,3rem)}.academy-v13 .hero-actions .btn{width:100%;text-align:center}.academy-v13 .route-card{min-height:0}}
 @media print{.academy-v13 .hero{background:white!important;color:#25312d!important}.academy-v13 .hero .eyebrow{color:#25312d!important}}
+
+/* V2.0 Academic Preview: release overview and transparent QA */
+.academy-v13 .release-overview{padding:clamp(1rem,3vw,2rem);border:1px solid #c8d8c7;border-radius:12px;background:#fffef9;margin-block:1.5rem}.academy-v13 .release-overview h2{margin-top:.4rem}.academy-v13 .release-metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,145px),1fr));gap:1rem}.academy-v13 .release-metrics article{border-left:2px solid #b99a5b;padding:.7rem .9rem;background:#f2f5ed}.academy-v13 .release-metrics strong{display:block;color:#163e31;font-size:clamp(1.6rem,4vw,2.3rem);font-weight:600;font-variant-numeric:tabular-nums}.academy-v13 .release-metrics p{margin:.25rem 0;font-size:.9rem}.academy-v13 .release-card{border-top:2px solid #719582}.academy-v13 .scroll[tabindex]:focus-visible{outline:3px solid #b38b45;outline-offset:3px}

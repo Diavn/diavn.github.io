@@ -67,3 +67,6 @@ Parent cb6a02e285c3f5ae0e350a7777cfd1931b56539a; main a870ffd645542f8c47ae988f10
 
 ## V1.4E — 2026-12-16
 Parent cbebabc8bc4e3ccf795e99b621097f39426a0955; observed main 0ea4e1b3134b7032eb74fd54dd3b5d50b5dfc5be; PR #18 still draft and reported mergeable, main ahead 11 commits from reported PR base, no Academy changes among 19 listed files. Clarified 0 vs NA, three-state independence decision, rater adjudication and complete-pair governance denominator/bounds in assessment, programme, L12. 44 synthetic reference checks passed. Added one-command local browser QA launcher and QA-V14E.md. Network DNS blocked; no full-site test, no CI activation, no merge, no new books. Stop feature expansion and execute full-site gate with accessible local checkout or explicitly authorized CI.
+
+## V2.0-RC1 — 2026-12-16
+Parent 40624b1548d9e85b41b8642ef316455022c77ac8; observed main 0ea4e1b3134b7032eb74fd54dd3b5d50b5dfc5be. Owner requested publication/release validation. Added bilingual release-validation page, root metric strip and updated lab description, library and assessment links; extended QA runner to 26 pages. Dedicated read-only Academy workflow added, no deployment or other workflow change. Full-site QA pending, no claim of WCAG/academic validation. No private assets or learner records.

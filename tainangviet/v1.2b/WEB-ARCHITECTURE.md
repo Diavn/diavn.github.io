@@ -52,3 +52,6 @@ Expanded browser acceptance runner and retained reduced offline DOM evidence for
 
 ## V1.4E
 Read QA-V14E.md for release reconciliation and operational rubric clarifications. Use qa/run_local_acceptance.py on a clean checkout for one-command read-only browser validation. CI example remains inactive; no root workflow change.
+
+## V2.0 academic preview release candidate
+Root links to bilingual release-validation.html; 26 active pages in browser runner. Dedicated Academy read-only workflow under .github/workflows, owner publication/QA request 2026-12-16. Other workflows untouched. Full site acceptance pending.
