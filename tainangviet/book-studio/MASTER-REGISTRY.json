@@ -9,7 +9,8 @@
     "internally_complete_new_standard": 0,
     "independent_reviewed": 0,
     "in_progress": 1,
-    "planned_not_started": 27
+    "planned_not_started": 27,
+    "integrated_compiled_drafts": 1
   },
   "sequence": [
     "VOL01-C02–C08 + integrated master",
@@ -51,21 +52,23 @@
       ],
       "driving_question": "Can one equation describe several different systems without becoming misleading?",
       "independent_transfer": "Build and test a piecewise stock-flow model in an unfamiliar physical or economic system.",
-      "status": "in_progress",
-      "source_version": "V2.1A Part A",
+      "status": "integrated_compiled_draft",
+      "source_version": "V2.1B A+B",
       "artifact_names": [
-        "VTalent_VOL01-C02_V21A_PartA_Private.zip"
+        "VTalent_VOL01-C02_V21A_PartA_Private.zip",
+        "VTalent_VOL01-C02_V21B_Integrated_Private.zip"
       ],
       "internal_completion": false,
       "external_review": "pending",
-      "next_action": "Continue Part B on variable rates, sensitivity and geometric feasible regions; integrate with Part A, then full chapter QA.",
+      "next_action": "Final chapter-level pedagogical review, add scaffolded prerequisites and verify integrated C02 against 12 design principles; then VOL01-C03. No external validation claimed.",
       "evidence": {
-        "pages_en": 5,
-        "pages_vi": 5,
-        "checks": 339,
-        "scope": "324 synthetic constant-rate grid cases, 13 numerical checks, 2 PDF page-count checks",
+        "pages_en": 11,
+        "pages_vi": 11,
+        "part_b_pages_each": 6,
+        "part_a_checks": 339,
+        "part_b_checks": 2396,
+        "scope": "720 event-time vs recurrence tests, 1445 non-expansive checks, 50 Riemann sum checks, 101 objective optimum checks, 56 interval extrema checks, 12 PDF/log checks, 12 example and exercise checks; exact rational reference tests and author review; private ZIP readback checksum matched",
         "private_package_uploaded": true,
-        "rendered_contact_sheets_inspected": true,
         "external_review": false
       }
     },

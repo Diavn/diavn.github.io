@@ -59,3 +59,6 @@ The JSON includes one driving question and independent transfer target per chapt
 
 ## V2.1A checkpoint
 VOL01-C02 Part A: actual EN/VI TeX and PDF (5 pages each), private ZIP stored; 339 programmatic checks passed. C02 remains in progress. Continue Part B; do not rewrite Part A. Four C01 originals preserved; none of the full chapters confirmed against new standard. 
+
+## V2.1B checkpoint
+VOL01-C02: integrated compiled draft, 11 pages per language; Part B 6 pages per language; 2396 new reference checks. Private package verified on Drive. Review still pending. No change to total planned chapters or recovered C01 counts.
