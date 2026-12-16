@@ -1,0 +1,341 @@
+{
+  "scope": "Reduced offline DOM fixture; exact JS, reconstructed inputs, no site CSS or navigation",
+  "baseline": "cb6a02e285c3f5ae0e350a7777cfd1931b56539a",
+  "checksum_fnv1a_utf16": "5d7a8886",
+  "script_length": 5054,
+  "browser": "144.0.7559.96",
+  "passed": 66,
+  "total": 66,
+  "checks": [
+    {
+      "viewport": 360,
+      "check": "paired default",
+      "pass": true
+    },
+    {
+      "viewport": 360,
+      "check": "paired missing",
+      "pass": true
+    },
+    {
+      "viewport": 360,
+      "check": "paired n=1",
+      "pass": true
+    },
+    {
+      "viewport": 360,
+      "check": "paired n=0",
+      "pass": true
+    },
+    {
+      "viewport": 360,
+      "check": "paired invalid",
+      "pass": true
+    },
+    {
+      "viewport": 360,
+      "check": "paired reset",
+      "pass": true
+    },
+    {
+      "viewport": 360,
+      "check": "logic boundary",
+      "pass": true
+    },
+    {
+      "viewport": 360,
+      "check": "logic AND",
+      "pass": true
+    },
+    {
+      "viewport": 360,
+      "check": "logic OR",
+      "pass": true
+    },
+    {
+      "viewport": 360,
+      "check": "logic invalid",
+      "pass": true
+    },
+    {
+      "viewport": 360,
+      "check": "logic missing",
+      "pass": true
+    },
+    {
+      "viewport": 360,
+      "check": "logic rejects hexadecimal",
+      "pass": true
+    },
+    {
+      "viewport": 360,
+      "check": "logic reset",
+      "pass": true
+    },
+    {
+      "viewport": 360,
+      "check": "prediction default",
+      "pass": true
+    },
+    {
+      "viewport": 360,
+      "check": "prediction missing",
+      "pass": true
+    },
+    {
+      "viewport": 360,
+      "check": "prediction reset",
+      "pass": true
+    },
+    {
+      "viewport": 360,
+      "check": "water default",
+      "pass": true
+    },
+    {
+      "viewport": 360,
+      "check": "water overflow",
+      "pass": true
+    },
+    {
+      "viewport": 360,
+      "check": "water invalid clears rows",
+      "pass": true
+    },
+    {
+      "viewport": 360,
+      "check": "localized invalid",
+      "pass": true
+    },
+    {
+      "viewport": 360,
+      "check": "water reset",
+      "pass": true
+    },
+    {
+      "viewport": 360,
+      "check": "no JS errors",
+      "pass": true
+    },
+    {
+      "viewport": 768,
+      "check": "paired default",
+      "pass": true
+    },
+    {
+      "viewport": 768,
+      "check": "paired missing",
+      "pass": true
+    },
+    {
+      "viewport": 768,
+      "check": "paired n=1",
+      "pass": true
+    },
+    {
+      "viewport": 768,
+      "check": "paired n=0",
+      "pass": true
+    },
+    {
+      "viewport": 768,
+      "check": "paired invalid",
+      "pass": true
+    },
+    {
+      "viewport": 768,
+      "check": "paired reset",
+      "pass": true
+    },
+    {
+      "viewport": 768,
+      "check": "logic boundary",
+      "pass": true
+    },
+    {
+      "viewport": 768,
+      "check": "logic AND",
+      "pass": true
+    },
+    {
+      "viewport": 768,
+      "check": "logic OR",
+      "pass": true
+    },
+    {
+      "viewport": 768,
+      "check": "logic invalid",
+      "pass": true
+    },
+    {
+      "viewport": 768,
+      "check": "logic missing",
+      "pass": true
+    },
+    {
+      "viewport": 768,
+      "check": "logic rejects hexadecimal",
+      "pass": true
+    },
+    {
+      "viewport": 768,
+      "check": "logic reset",
+      "pass": true
+    },
+    {
+      "viewport": 768,
+      "check": "prediction default",
+      "pass": true
+    },
+    {
+      "viewport": 768,
+      "check": "prediction missing",
+      "pass": true
+    },
+    {
+      "viewport": 768,
+      "check": "prediction reset",
+      "pass": true
+    },
+    {
+      "viewport": 768,
+      "check": "water default",
+      "pass": true
+    },
+    {
+      "viewport": 768,
+      "check": "water overflow",
+      "pass": true
+    },
+    {
+      "viewport": 768,
+      "check": "water invalid clears rows",
+      "pass": true
+    },
+    {
+      "viewport": 768,
+      "check": "localized invalid",
+      "pass": true
+    },
+    {
+      "viewport": 768,
+      "check": "water reset",
+      "pass": true
+    },
+    {
+      "viewport": 768,
+      "check": "no JS errors",
+      "pass": true
+    },
+    {
+      "viewport": 1440,
+      "check": "paired default",
+      "pass": true
+    },
+    {
+      "viewport": 1440,
+      "check": "paired missing",
+      "pass": true
+    },
+    {
+      "viewport": 1440,
+      "check": "paired n=1",
+      "pass": true
+    },
+    {
+      "viewport": 1440,
+      "check": "paired n=0",
+      "pass": true
+    },
+    {
+      "viewport": 1440,
+      "check": "paired invalid",
+      "pass": true
+    },
+    {
+      "viewport": 1440,
+      "check": "paired reset",
+      "pass": true
+    },
+    {
+      "viewport": 1440,
+      "check": "logic boundary",
+      "pass": true
+    },
+    {
+      "viewport": 1440,
+      "check": "logic AND",
+      "pass": true
+    },
+    {
+      "viewport": 1440,
+      "check": "logic OR",
+      "pass": true
+    },
+    {
+      "viewport": 1440,
+      "check": "logic invalid",
+      "pass": true
+    },
+    {
+      "viewport": 1440,
+      "check": "logic missing",
+      "pass": true
+    },
+    {
+      "viewport": 1440,
+      "check": "logic rejects hexadecimal",
+      "pass": true
+    },
+    {
+      "viewport": 1440,
+      "check": "logic reset",
+      "pass": true
+    },
+    {
+      "viewport": 1440,
+      "check": "prediction default",
+      "pass": true
+    },
+    {
+      "viewport": 1440,
+      "check": "prediction missing",
+      "pass": true
+    },
+    {
+      "viewport": 1440,
+      "check": "prediction reset",
+      "pass": true
+    },
+    {
+      "viewport": 1440,
+      "check": "water default",
+      "pass": true
+    },
+    {
+      "viewport": 1440,
+      "check": "water overflow",
+      "pass": true
+    },
+    {
+      "viewport": 1440,
+      "check": "water invalid clears rows",
+      "pass": true
+    },
+    {
+      "viewport": 1440,
+      "check": "localized invalid",
+      "pass": true
+    },
+    {
+      "viewport": 1440,
+      "check": "water reset",
+      "pass": true
+    },
+    {
+      "viewport": 1440,
+      "check": "no JS errors",
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+# V1.4C — Interactive learning laboratories
+Date: 2026-12-10. Parent 532cd973ae8feae0e428693331820567b0600c8c. Main a870ffd645542f8c47ae988f106fee48f6237a10.
+
+Four bilingual client-only labs added to existing two: paired statistics (L05), explicit decimal parsing and Boolean classifier (L06), MAE/RMSE and water balance (L09). Source teaching examples preserved. No AI service, network calls, storage or learner data. All fields editable; reset buttons restore examples. Missing, invalid and zero inputs kept distinct. Student tasks require prediction and explanation, not just answers. Existing energy and thermal scripts preserved.
+
+## Executed authoring-runtime tests
+- PASS: paired mean
+- PASS: paired SD
+- PASS: paired SE
+- PASS: paired median
+- PASS: missing pair
+- PASS: n=1
+- PASS: n=0
+- PASS: invalid number
+- PASS: negative contrast
+- PASS: logic 30/70/AND
+- PASS: logic 31/69/AND
+- PASS: logic 29/90/AND
+- PASS: logic 31/69/OR
+- PASS: logic 29/90/OR
+- PASS: logic 30//AND
+- PASS: logic 30/NA/AND
+- PASS: logic 30/150/OR
+- PASS: logic 30/-1/OR
+- PASS: logic NaN/70/AND
+- PASS: logic Infinity/70/OR
+- PASS: logic 0x20/70/AND
+- PASS: logic 29.999/70/AND
+- PASS: logic 30/100/AND
+- PASS: logic 30/0/AND
+- PASS: logic 30/70/XOR
+- PASS: logic  30 /70/AND
+- PASS: logic 30/69.999/AND
+- PASS: A MAE/RMSE
+- PASS: B MAE/RMSE
+- PASS: empty metrics
+- PASS: missing metric
+- PASS: length mismatch
+- PASS: perfect model
+- PASS: water default
+- PASS: water overflow
+- PASS: initial exceeds capacity
+- PASS: negative demand
+- PASS: zero capacity
+- PASS: zero demand
+- PASS: conservation 0/0/0/0
+- PASS: conservation 0/0/3/10
+- PASS: conservation 0/0/30/0
+- PASS: conservation 0/1/0/0
+- PASS: conservation 0/1/3/10
+- PASS: conservation 0/1/30/0
+- PASS: conservation 0/5/0/0
+- PASS: conservation 0/5/3/10
+- PASS: conservation 0/5/30/0
+- PASS: conservation 2/0/0/0
+- PASS: conservation 2/0/3/10
+- PASS: conservation 2/0/30/0
+- PASS: conservation 2/1/0/0
+- PASS: conservation 2/1/3/10
+- PASS: conservation 2/1/30/0
+- PASS: conservation 2/5/0/0
+- PASS: conservation 2/5/3/10
+- PASS: conservation 2/5/30/0
+- PASS: conservation 20/0/0/0
+- PASS: conservation 20/0/3/10
+- PASS: conservation 20/0/30/0
+- PASS: conservation 20/1/0/0
+- PASS: conservation 20/1/3/10
+- PASS: conservation 20/1/30/0
+- PASS: conservation 20/5/0/0
+- PASS: conservation 20/5/3/10
+- PASS: conservation 20/5/30/0
+- PASS: lab language count
+- PASS: lab unique IDs
+- PASS: L05 language count
+- PASS: L05 unique IDs
+- PASS: L06 language count
+- PASS: L06 unique IDs
+- PASS: L09 language count
+- PASS: L09 unique IDs
+
+74 checks passed including eight HTML structural checks. JS parsed in authoring runtime. These are not real-browser checks. Browser acceptance runner extended with nine assertions at each viewport for the new tools; not executed against actual site. Previous V1.4B browser blocker remains. No deployment, no independent review, no new PDFs. No claims of validated student competence. Next: full-site acceptance and review before release. Do not keep expanding features before fixing release blockers.
