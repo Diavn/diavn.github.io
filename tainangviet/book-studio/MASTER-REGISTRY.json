@@ -1,5 +1,5 @@
 {
-  "version": "V2.1-bootstrap",
+  "version": "V2.1A",
   "date": "2026-12-17",
   "scope": "Proposed 32-chapter architecture; not a completion claim",
   "source_baseline": "e15f9e3312964b667fc4c778263d4b38e936113d",
@@ -7,7 +7,9 @@
     "planned_total": 32,
     "recovered_drafts": 4,
     "internally_complete_new_standard": 0,
-    "independent_reviewed": 0
+    "independent_reviewed": 0,
+    "in_progress": 1,
+    "planned_not_started": 27
   },
   "sequence": [
     "VOL01-C02–C08 + integrated master",
@@ -49,12 +51,23 @@
       ],
       "driving_question": "Can one equation describe several different systems without becoming misleading?",
       "independent_transfer": "Build and test a piecewise stock-flow model in an unfamiliar physical or economic system.",
-      "status": "planned",
-      "source_version": null,
-      "artifact_names": [],
+      "status": "in_progress",
+      "source_version": "V2.1A Part A",
+      "artifact_names": [
+        "VTalent_VOL01-C02_V21A_PartA_Private.zip"
+      ],
       "internal_completion": false,
       "external_review": "pending",
-      "next_action": "Author deep C02; preserve source, compile and privately persist"
+      "next_action": "Continue Part B on variable rates, sensitivity and geometric feasible regions; integrate with Part A, then full chapter QA.",
+      "evidence": {
+        "pages_en": 5,
+        "pages_vi": 5,
+        "checks": 339,
+        "scope": "324 synthetic constant-rate grid cases, 13 numerical checks, 2 PDF page-count checks",
+        "private_package_uploaded": true,
+        "rendered_contact_sheets_inspected": true,
+        "external_review": false
+      }
     },
     {
       "id": "VOL01-C03",

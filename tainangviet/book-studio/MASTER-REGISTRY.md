@@ -7,7 +7,7 @@ Proposed titles; C01 originals recovered from two intact ZIPs, not re-authored. 
 | ID | Chapter (EN / VI) | Prerequisites | Status |
 |---|---|---|---|
 | VOL01-C01 | From patterns to proofs / Từ quy luật đến chứng minh | Entry | recovered_draft |
-| VOL01-C02 | Mathematical modelling, functions and inequalities / Mô hình hóa, hàm số và bất đẳng thức | VOL01-C01 | planned |
+| VOL01-C02 | Mathematical modelling, functions and inequalities / Mô hình hóa, hàm số và bất đẳng thức | VOL01-C01 | in_progress |
 | VOL01-C03 | Geometry, similarity and invariant structure / Hình học, đồng dạng và cấu trúc bất biến | VOL01-C01, VOL01-C02 | planned |
 | VOL01-C04 | Discrete structures, counting and networks / Cấu trúc rời rạc, đếm và mạng | VOL01-C01 | planned |
 | VOL01-C05 | Probability, conditional information and decisions / Xác suất, thông tin có điều kiện và quyết định | VOL01-C04 | planned |
@@ -56,3 +56,6 @@ Proposed titles; C01 originals recovered from two intact ZIPs, not re-authored. 
 
 ## Rules
 The JSON includes one driving question and independent transfer target per chapter. Prerequisites can be taught with a concise bridge when needed. Planned titles are provisional, C01 versions preserved. Book-completion status requires compiled and inspected bilingual masters, checked answers and provenance; human expert review remains separate.
+
+## V2.1A checkpoint
+VOL01-C02 Part A: actual EN/VI TeX and PDF (5 pages each), private ZIP stored; 339 programmatic checks passed. C02 remains in progress. Continue Part B; do not rewrite Part A. Four C01 originals preserved; none of the full chapters confirmed against new standard. 
