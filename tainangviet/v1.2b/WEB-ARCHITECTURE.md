@@ -49,3 +49,6 @@ Six active client-only labs in labs.html; new anchor routes #paired #logic #pred
 
 ## V1.4D
 Expanded browser acceptance runner and retained reduced offline DOM evidence for four new labs. CI proposal under qa/ only, inactive; no shared workflow changes. See QA-V14D.md; release gate remains open.
+
+## V1.4E
+Read QA-V14E.md for release reconciliation and operational rubric clarifications. Use qa/run_local_acceptance.py on a clean checkout for one-command read-only browser validation. CI example remains inactive; no root workflow change.
