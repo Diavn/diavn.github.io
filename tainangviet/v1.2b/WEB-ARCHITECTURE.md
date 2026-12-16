@@ -55,3 +55,6 @@ Read QA-V14E.md for release reconciliation and operational rubric clarifications
 
 ## V2.0 academic preview release candidate
 Root links to bilingual release-validation.html; 26 active pages in browser runner. Dedicated Academy read-only workflow under .github/workflows, owner publication/QA request 2026-12-16. Other workflows untouched. Full site acceptance pending.
+
+## V2.0 acceptance
+PR #18 merged and browser suite PASS (1036/1036) on identical Git tree, documented in QA-V20-ACCEPTANCE.md. Status-only follow-up; no CSS or JS changes. Retain developmental status and verify Pages delivery separately.

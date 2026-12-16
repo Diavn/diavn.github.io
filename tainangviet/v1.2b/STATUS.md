@@ -70,3 +70,6 @@ Parent cbebabc8bc4e3ccf795e99b621097f39426a0955; observed main 0ea4e1b3134b7032e
 
 ## V2.0-RC1 — 2026-12-16
 Parent 40624b1548d9e85b41b8642ef316455022c77ac8; observed main 0ea4e1b3134b7032eb74fd54dd3b5d50b5dfc5be. Owner requested publication/release validation. Added bilingual release-validation page, root metric strip and updated lab description, library and assessment links; extended QA runner to 26 pages. Dedicated read-only Academy workflow added, no deployment or other workflow change. Full-site QA pending, no claim of WCAG/academic validation. No private assets or learner records.
+
+## V2.0 — release acceptance confirmed 2026-12-16
+Merged PR #18 at 4d83501e48ba99ae9403e80677c4aa1b1b8482ae. CI run 49837353305 completed success, 1036/1036 full-site automated browser assertions, Chromium 143.0.7499.4. Exact tested checkout 5709060f3c8db4d9ecc71d6d6e4d5f0860c962af and merge share root tree c3041ef1d9b69fac7fb5e1e2e0856d5d4c4dddee. Artifact 17016844592 (report + screenshots, expiry 2026-12-30). Added QA-V20-ACCEPTANCE.md and updated root and release-validation status; no functional change. Public Pages retrieval unavailable; no WCAG certification, independent academic validation, enrolment, partner or site approval. Next: targeted C02 book authoring on new scoped draft branch from current main; retain publication gates and previous materials.
