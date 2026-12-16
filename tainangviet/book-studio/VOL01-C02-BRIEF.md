@@ -1,0 +1,10 @@
+# VOL01-C02 — Authoring brief (not a completed chapter)
+**Mathematical modelling, functions and inequalities / Mô hình hóa, hàm số và bất đẳng thức**
+
+Prerequisite: recovered C01 patterns, proofs and affine modelling. Reuse the conceptual bridge, do not duplicate C01 exercise sets. Driving question: when can the same mathematical structure explain distinct systems, and when does the analogy break?
+
+Core progression: state and rate -> conservation -> affine law with units -> feasible domain and inequality -> piecewise saturation/depletion -> comparison of assumptions -> parameter sensitivity -> nonconstant rates as discrete accumulation (optional bridge to C06). Compare graphical, algebraic and tabular representations. A boundary is a mathematical object AND a physical decision: excess demand after depletion is unmet, overflow is not disappearing mass; capped model requires explicit flow assumptions. Distinguish state variable, input, output, objective and constraint.
+
+Illustrative check (new example): storage S0=9 L, capacity 18 L, constant inflow 4 L/h, requested outflow 1 L/h, no other flows. S(t)=min(18,9+3t), t>=0. Reaches capacity at t=3 h. At t=5 h inflow=20 L, served=5 L, overflow=6 L, final=18 L, so 9+20=5+6+18. Change inflow to 0.5 L/h, requested outflow 2 L/h: depletion at 6 h; beyond that only 0.5 L/h can be served under simultaneous continuous-flow convention. Compare a battery model with power and energy units, avoiding an implied battery overflow model. Transfer: formulate and defend a piecewise model for a new system with one uncertain rate, verify a conservation identity, explain when the model fails. Advanced extension: derive the feasible region for two operating modes and show sensitivity to uncertain capacity; use a counterexample to unjustified extrapolation.
+
+Deliver a genuine complete chapter, not this brief: EN/VI LaTeX/PDF, original figures, rigorous examples, graded problems and full solutions, independent transfer, bibliography, mentor guide, checks and private storage. The brief may be revised based on the original C01.

@@ -1,0 +1,646 @@
+{
+  "version": "V2.1-bootstrap",
+  "date": "2026-12-17",
+  "scope": "Proposed 32-chapter architecture; not a completion claim",
+  "source_baseline": "e15f9e3312964b667fc4c778263d4b38e936113d",
+  "completion": {
+    "planned_total": 32,
+    "recovered_drafts": 4,
+    "internally_complete_new_standard": 0,
+    "independent_reviewed": 0
+  },
+  "sequence": [
+    "VOL01-C02–C08 + integrated master",
+    "VOL02-C02–C08 + integrated master",
+    "VOL03-C02–C08 + integrated master",
+    "VOL04-C02–C08 + integrated master",
+    "cross-volume audit"
+  ],
+  "chapters": [
+    {
+      "id": "VOL01-C01",
+      "volume_en": "Mathematical Discovery",
+      "volume_vi": "Khám phá toán học",
+      "title_en": "From patterns to proofs",
+      "title_vi": "Từ quy luật đến chứng minh",
+      "prerequisites": [],
+      "driving_question": "When does a pattern become a theorem?",
+      "independent_transfer": "Prove or refute a new numerical claim using an invariant or induction.",
+      "status": "recovered_draft",
+      "source_version": "V1.2A",
+      "artifact_names": [
+        "VTalent_VOL01-C01_V12A_EN.pdf",
+        "VTalent_VOL01-C01_V12A_EN.tex",
+        "VTalent_VOL01-C01_V12A_VI.pdf",
+        "VTalent_VOL01-C01_V12A_VI.tex"
+      ],
+      "internal_completion": false,
+      "external_review": "pending",
+      "next_action": "Integrate recovered original; assess against new standard without rewriting from scratch"
+    },
+    {
+      "id": "VOL01-C02",
+      "volume_en": "Mathematical Discovery",
+      "volume_vi": "Khám phá toán học",
+      "title_en": "Mathematical modelling, functions and inequalities",
+      "title_vi": "Mô hình hóa, hàm số và bất đẳng thức",
+      "prerequisites": [
+        "VOL01-C01"
+      ],
+      "driving_question": "Can one equation describe several different systems without becoming misleading?",
+      "independent_transfer": "Build and test a piecewise stock-flow model in an unfamiliar physical or economic system.",
+      "status": "planned",
+      "source_version": null,
+      "artifact_names": [],
+      "internal_completion": false,
+      "external_review": "pending",
+      "next_action": "Author deep C02; preserve source, compile and privately persist"
+    },
+    {
+      "id": "VOL01-C03",
+      "volume_en": "Mathematical Discovery",
+      "volume_vi": "Khám phá toán học",
+      "title_en": "Geometry, similarity and invariant structure",
+      "title_vi": "Hình học, đồng dạng và cấu trúc bất biến",
+      "prerequisites": [
+        "VOL01-C01",
+        "VOL01-C02"
+      ],
+      "driving_question": "What survives a change of scale or viewpoint?",
+      "independent_transfer": "Derive an inaccessible measurement and identify when similarity fails.",
+      "status": "planned",
+      "source_version": null,
+      "artifact_names": [],
+      "internal_completion": false,
+      "external_review": "pending",
+      "next_action": "Author after prerequisites"
+    },
+    {
+      "id": "VOL01-C04",
+      "volume_en": "Mathematical Discovery",
+      "volume_vi": "Khám phá toán học",
+      "title_en": "Discrete structures, counting and networks",
+      "title_vi": "Cấu trúc rời rạc, đếm và mạng",
+      "prerequisites": [
+        "VOL01-C01"
+      ],
+      "driving_question": "How can a local rule constrain an entire network?",
+      "independent_transfer": "Construct a counting argument or graph invariant for a new routing problem.",
+      "status": "planned",
+      "source_version": null,
+      "artifact_names": [],
+      "internal_completion": false,
+      "external_review": "pending",
+      "next_action": "Author after prerequisites"
+    },
+    {
+      "id": "VOL01-C05",
+      "volume_en": "Mathematical Discovery",
+      "volume_vi": "Khám phá toán học",
+      "title_en": "Probability, conditional information and decisions",
+      "title_vi": "Xác suất, thông tin có điều kiện và quyết định",
+      "prerequisites": [
+        "VOL01-C04"
+      ],
+      "driving_question": "Why can the same evidence change two rational beliefs differently?",
+      "independent_transfer": "Compare conditional predictions and base-rate effects in an unfamiliar scenario.",
+      "status": "planned",
+      "source_version": null,
+      "artifact_names": [],
+      "internal_completion": false,
+      "external_review": "pending",
+      "next_action": "Author after prerequisites"
+    },
+    {
+      "id": "VOL01-C06",
+      "volume_en": "Mathematical Discovery",
+      "volume_vi": "Khám phá toán học",
+      "title_en": "Change, accumulation and limiting processes",
+      "title_vi": "Biến thiên, tích lũy và giới hạn",
+      "prerequisites": [
+        "VOL01-C02",
+        "VOL01-C03"
+      ],
+      "driving_question": "How can infinitely fine steps describe finite change?",
+      "independent_transfer": "Use discrete sums and a justified limiting argument to estimate a new accumulated quantity.",
+      "status": "planned",
+      "source_version": null,
+      "artifact_names": [],
+      "internal_completion": false,
+      "external_review": "pending",
+      "next_action": "Author after prerequisites"
+    },
+    {
+      "id": "VOL01-C07",
+      "volume_en": "Mathematical Discovery",
+      "volume_vi": "Khám phá toán học",
+      "title_en": "Optimisation, trade-offs and robustness",
+      "title_vi": "Tối ưu, đánh đổi và độ vững",
+      "prerequisites": [
+        "VOL01-C02",
+        "VOL01-C05",
+        "VOL01-C06"
+      ],
+      "driving_question": "When is the best answer not a single number?",
+      "independent_transfer": "Compare feasible alternatives under uncertainty and defend a robust decision.",
+      "status": "planned",
+      "source_version": null,
+      "artifact_names": [],
+      "internal_completion": false,
+      "external_review": "pending",
+      "next_action": "Author after prerequisites"
+    },
+    {
+      "id": "VOL01-C08",
+      "volume_en": "Mathematical Discovery",
+      "volume_vi": "Khám phá toán học",
+      "title_en": "Mathematical synthesis and original inquiry",
+      "title_vi": "Tổng hợp toán học và khám phá độc lập",
+      "prerequisites": [
+        "VOL01-C03",
+        "VOL01-C04",
+        "VOL01-C05",
+        "VOL01-C06",
+        "VOL01-C07"
+      ],
+      "driving_question": "How do mathematicians turn unanswered questions into tractable investigations?",
+      "independent_transfer": "Formulate, test and revise an original conjecture; delimit what has been proved.",
+      "status": "planned",
+      "source_version": null,
+      "artifact_names": [],
+      "internal_completion": false,
+      "external_review": "pending",
+      "next_action": "Author after prerequisites"
+    },
+    {
+      "id": "VOL02-C01",
+      "volume_en": "Young Scientist",
+      "volume_vi": "Nhà khoa học trẻ",
+      "title_en": "Experimental design: measurement and causal reasoning",
+      "title_vi": "Thiết kế thực nghiệm: đo lường và suy luận nhân quả",
+      "prerequisites": [],
+      "driving_question": "What would distinguish a causal explanation from coincidence?",
+      "independent_transfer": "Design a fair comparison and identify confounding and independent units.",
+      "status": "recovered_draft",
+      "source_version": "V1.2A",
+      "artifact_names": [
+        "VTalent_VOL02-C01_V12A_EN.pdf",
+        "VTalent_VOL02-C01_V12A_EN.tex",
+        "VTalent_VOL02-C01_V12A_VI.pdf",
+        "VTalent_VOL02-C01_V12A_VI.tex"
+      ],
+      "internal_completion": false,
+      "external_review": "pending",
+      "next_action": "Integrate recovered original; assess against new standard without rewriting from scratch"
+    },
+    {
+      "id": "VOL02-C02",
+      "volume_en": "Young Scientist",
+      "volume_vi": "Nhà khoa học trẻ",
+      "title_en": "Measurement, uncertainty and scientific evidence",
+      "title_vi": "Đo lường, bất định và minh chứng khoa học",
+      "prerequisites": [
+        "VOL02-C01"
+      ],
+      "driving_question": "What does a measurement actually tell us?",
+      "independent_transfer": "Construct an uncertainty budget and defend the precision of a new measurement.",
+      "status": "planned",
+      "source_version": null,
+      "artifact_names": [],
+      "internal_completion": false,
+      "external_review": "pending",
+      "next_action": "Author after prerequisites"
+    },
+    {
+      "id": "VOL02-C03",
+      "volume_en": "Young Scientist",
+      "volume_vi": "Nhà khoa học trẻ",
+      "title_en": "Variation, distributions and sampling",
+      "title_vi": "Biến thiên, phân phối và lấy mẫu",
+      "prerequisites": [
+        "VOL02-C02",
+        "VOL01-C05"
+      ],
+      "driving_question": "Why can samples disagree even when the world is unchanged?",
+      "independent_transfer": "Use simulated sampling to distinguish individual variation from estimator uncertainty.",
+      "status": "planned",
+      "source_version": null,
+      "artifact_names": [],
+      "internal_completion": false,
+      "external_review": "pending",
+      "next_action": "Author after prerequisites"
+    },
+    {
+      "id": "VOL02-C04",
+      "volume_en": "Young Scientist",
+      "volume_vi": "Nhà khoa học trẻ",
+      "title_en": "Comparative inference and experimental evidence",
+      "title_vi": "Suy luận so sánh và minh chứng thực nghiệm",
+      "prerequisites": [
+        "VOL02-C01",
+        "VOL02-C03"
+      ],
+      "driving_question": "What makes a difference scientifically meaningful?",
+      "independent_transfer": "Interpret an effect with uncertainty, design limits and a meaningful threshold.",
+      "status": "planned",
+      "source_version": null,
+      "artifact_names": [],
+      "internal_completion": false,
+      "external_review": "pending",
+      "next_action": "Author after prerequisites"
+    },
+    {
+      "id": "VOL02-C05",
+      "volume_en": "Young Scientist",
+      "volume_vi": "Nhà khoa học trẻ",
+      "title_en": "Relationships, models and prediction",
+      "title_vi": "Quan hệ, mô hình và dự báo",
+      "prerequisites": [
+        "VOL02-C03",
+        "VOL01-C02"
+      ],
+      "driving_question": "When does a good fit stop being a useful prediction?",
+      "independent_transfer": "Compare predictions on unseen cases and diagnose a model failure.",
+      "status": "planned",
+      "source_version": null,
+      "artifact_names": [],
+      "internal_completion": false,
+      "external_review": "pending",
+      "next_action": "Author after prerequisites"
+    },
+    {
+      "id": "VOL02-C06",
+      "volume_en": "Young Scientist",
+      "volume_vi": "Nhà khoa học trẻ",
+      "title_en": "Causality, mechanisms and rival explanations",
+      "title_vi": "Nhân quả, cơ chế và giải thích cạnh tranh",
+      "prerequisites": [
+        "VOL02-C04",
+        "VOL02-C05"
+      ],
+      "driving_question": "Can the same observations support different causal stories?",
+      "independent_transfer": "Draw competing causal structures and design evidence to distinguish them.",
+      "status": "planned",
+      "source_version": null,
+      "artifact_names": [],
+      "internal_completion": false,
+      "external_review": "pending",
+      "next_action": "Author after prerequisites"
+    },
+    {
+      "id": "VOL02-C07",
+      "volume_en": "Young Scientist",
+      "volume_vi": "Nhà khoa học trẻ",
+      "title_en": "Reproducibility, integrity and AI verification",
+      "title_vi": "Tái lập, liêm chính và kiểm chứng AI",
+      "prerequisites": [
+        "VOL02-C05",
+        "VOL02-C06"
+      ],
+      "driving_question": "Could another investigator reproduce your conclusion?",
+      "independent_transfer": "Audit an unfamiliar claim, reconstruct its evidence chain and document revisions.",
+      "status": "planned",
+      "source_version": null,
+      "artifact_names": [],
+      "internal_completion": false,
+      "external_review": "pending",
+      "next_action": "Author after prerequisites"
+    },
+    {
+      "id": "VOL02-C08",
+      "volume_en": "Young Scientist",
+      "volume_vi": "Nhà khoa học trẻ",
+      "title_en": "Scientific argument and independent investigation",
+      "title_vi": "Lập luận khoa học và nghiên cứu độc lập",
+      "prerequisites": [
+        "VOL02-C02",
+        "VOL02-C04",
+        "VOL02-C06",
+        "VOL02-C07"
+      ],
+      "driving_question": "What would make you change your mind?",
+      "independent_transfer": "Complete a small safe inquiry with preregistered decision rules and a defended limitation.",
+      "status": "planned",
+      "source_version": null,
+      "artifact_names": [],
+      "internal_completion": false,
+      "external_review": "pending",
+      "next_action": "Author after prerequisites"
+    },
+    {
+      "id": "VOL03-C01",
+      "volume_en": "AI & Engineering",
+      "volume_vi": "AI và kỹ thuật",
+      "title_en": "Energy systems and engineering optimisation",
+      "title_vi": "Hệ thống năng lượng và tối ưu kỹ thuật",
+      "prerequisites": [],
+      "driving_question": "What limits the performance of a system with finite energy?",
+      "independent_transfer": "Find a feasible energy schedule and justify its assumptions.",
+      "status": "recovered_draft",
+      "source_version": "V1.2F",
+      "artifact_names": [
+        "VTalent_VOL03-C01_V12F_EN.pdf",
+        "VTalent_VOL03-C01_V12F_EN.tex",
+        "VTalent_VOL03-C01_V12F_VI.pdf",
+        "VTalent_VOL03-C01_V12F_VI.tex"
+      ],
+      "internal_completion": false,
+      "external_review": "pending",
+      "next_action": "Integrate recovered original; assess against new standard without rewriting from scratch"
+    },
+    {
+      "id": "VOL03-C02",
+      "volume_en": "AI & Engineering",
+      "volume_vi": "AI và kỹ thuật",
+      "title_en": "Algorithms, logic and computational thinking",
+      "title_vi": "Thuật toán, logic và tư duy tính toán",
+      "prerequisites": [
+        "VOL03-C01"
+      ],
+      "driving_question": "How can a simple rule fail at its boundary?",
+      "independent_transfer": "Implement or trace a decision algorithm and expose failure using test cases.",
+      "status": "planned",
+      "source_version": null,
+      "artifact_names": [],
+      "internal_completion": false,
+      "external_review": "pending",
+      "next_action": "Author after prerequisites"
+    },
+    {
+      "id": "VOL03-C03",
+      "volume_en": "AI & Engineering",
+      "volume_vi": "AI và kỹ thuật",
+      "title_en": "Representation, information and computation",
+      "title_vi": "Biểu diễn, thông tin và tính toán",
+      "prerequisites": [
+        "VOL03-C02",
+        "VOL01-C04"
+      ],
+      "driving_question": "How much can a representation tell us, and what does it hide?",
+      "independent_transfer": "Compare encodings and analyse errors or information loss in a novel task.",
+      "status": "planned",
+      "source_version": null,
+      "artifact_names": [],
+      "internal_completion": false,
+      "external_review": "pending",
+      "next_action": "Author after prerequisites"
+    },
+    {
+      "id": "VOL03-C04",
+      "volume_en": "AI & Engineering",
+      "volume_vi": "AI và kỹ thuật",
+      "title_en": "Sensors, feedback and control",
+      "title_vi": "Cảm biến, phản hồi và điều khiển",
+      "prerequisites": [
+        "VOL03-C01",
+        "VOL03-C02",
+        "VOL02-C02"
+      ],
+      "driving_question": "Why can a controller oscillate while trying to correct a system?",
+      "independent_transfer": "Simulate a safe feedback model and identify stability and measurement limits.",
+      "status": "planned",
+      "source_version": null,
+      "artifact_names": [],
+      "internal_completion": false,
+      "external_review": "pending",
+      "next_action": "Author after prerequisites"
+    },
+    {
+      "id": "VOL03-C05",
+      "volume_en": "AI & Engineering",
+      "volume_vi": "AI và kỹ thuật",
+      "title_en": "Data-driven models and generalisation",
+      "title_vi": "Mô hình dữ liệu và khái quát hóa",
+      "prerequisites": [
+        "VOL03-C03",
+        "VOL02-C05"
+      ],
+      "driving_question": "Why does success on yesterday's data fail tomorrow?",
+      "independent_transfer": "Compare held-out predictions and identify leakage or distribution shift.",
+      "status": "planned",
+      "source_version": null,
+      "artifact_names": [],
+      "internal_completion": false,
+      "external_review": "pending",
+      "next_action": "Author after prerequisites"
+    },
+    {
+      "id": "VOL03-C06",
+      "volume_en": "AI & Engineering",
+      "volume_vi": "AI và kỹ thuật",
+      "title_en": "Generative AI, verification and human judgment",
+      "title_vi": "AI tạo sinh, kiểm chứng và phán đoán con người",
+      "prerequisites": [
+        "VOL03-C02",
+        "VOL03-C05",
+        "VOL02-C07"
+      ],
+      "driving_question": "How can a plausible answer conceal a faulty argument?",
+      "independent_transfer": "Verify an unfamiliar AI-generated solution using independent reasoning and counterexamples.",
+      "status": "planned",
+      "source_version": null,
+      "artifact_names": [],
+      "internal_completion": false,
+      "external_review": "pending",
+      "next_action": "Author after prerequisites"
+    },
+    {
+      "id": "VOL03-C07",
+      "volume_en": "AI & Engineering",
+      "volume_vi": "AI và kỹ thuật",
+      "title_en": "Engineering design under constraints",
+      "title_vi": "Thiết kế kỹ thuật dưới ràng buộc",
+      "prerequisites": [
+        "VOL03-C01",
+        "VOL03-C04",
+        "VOL01-C07"
+      ],
+      "driving_question": "How do good designs change when the constraints change?",
+      "independent_transfer": "Revise a simulated prototype against unchanged criteria and justify trade-offs.",
+      "status": "planned",
+      "source_version": null,
+      "artifact_names": [],
+      "internal_completion": false,
+      "external_review": "pending",
+      "next_action": "Author after prerequisites"
+    },
+    {
+      "id": "VOL03-C08",
+      "volume_en": "AI & Engineering",
+      "volume_vi": "AI và kỹ thuật",
+      "title_en": "Responsible systems and independent engineering",
+      "title_vi": "Hệ thống có trách nhiệm và dự án kỹ thuật độc lập",
+      "prerequisites": [
+        "VOL03-C04",
+        "VOL03-C06",
+        "VOL03-C07"
+      ],
+      "driving_question": "What must be true before a design deserves trust?",
+      "independent_transfer": "Defend a safe simulated system using tests, limitations and failure modes.",
+      "status": "planned",
+      "source_version": null,
+      "artifact_names": [],
+      "internal_completion": false,
+      "external_review": "pending",
+      "next_action": "Author after prerequisites"
+    },
+    {
+      "id": "VOL04-C01",
+      "volume_en": "Living Laboratory",
+      "volume_vi": "Phòng thí nghiệm sống",
+      "title_en": "Environmental physics and microclimate field research",
+      "title_vi": "Vật lý môi trường và nghiên cứu vi khí hậu",
+      "prerequisites": [],
+      "driving_question": "When is a temperature reading a property of the sensor rather than the environment?",
+      "independent_transfer": "Design a matched observation and distinguish bias from a physical difference.",
+      "status": "recovered_draft",
+      "source_version": "V1.2F",
+      "artifact_names": [
+        "VTalent_VOL04-C01_V12F_EN.pdf",
+        "VTalent_VOL04-C01_V12F_EN.tex",
+        "VTalent_VOL04-C01_V12F_VI.pdf",
+        "VTalent_VOL04-C01_V12F_VI.tex"
+      ],
+      "internal_completion": false,
+      "external_review": "pending",
+      "next_action": "Integrate recovered original; assess against new standard without rewriting from scratch"
+    },
+    {
+      "id": "VOL04-C02",
+      "volume_en": "Living Laboratory",
+      "volume_vi": "Phòng thí nghiệm sống",
+      "title_en": "Water systems and environmental modelling",
+      "title_vi": "Hệ thống nước và mô hình môi trường",
+      "prerequisites": [
+        "VOL04-C01",
+        "VOL01-C02"
+      ],
+      "driving_question": "Why can total rainfall exceed demand while water still runs short?",
+      "independent_transfer": "Model a new storage system with overflow, shortage and conservation checks.",
+      "status": "planned",
+      "source_version": null,
+      "artifact_names": [],
+      "internal_completion": false,
+      "external_review": "pending",
+      "next_action": "Author after prerequisites"
+    },
+    {
+      "id": "VOL04-C03",
+      "volume_en": "Living Laboratory",
+      "volume_vi": "Phòng thí nghiệm sống",
+      "title_en": "Energy flows, climate and Earth systems",
+      "title_vi": "Dòng năng lượng, khí hậu và hệ Trái Đất",
+      "prerequisites": [
+        "VOL04-C01",
+        "VOL03-C01"
+      ],
+      "driving_question": "How can a local energy imbalance change a system?",
+      "independent_transfer": "Construct and critique an energy balance under explicit boundary assumptions.",
+      "status": "planned",
+      "source_version": null,
+      "artifact_names": [],
+      "internal_completion": false,
+      "external_review": "pending",
+      "next_action": "Author after prerequisites"
+    },
+    {
+      "id": "VOL04-C04",
+      "volume_en": "Living Laboratory",
+      "volume_vi": "Phòng thí nghiệm sống",
+      "title_en": "Ecology, populations and feedback",
+      "title_vi": "Sinh thái, quần thể và phản hồi",
+      "prerequisites": [
+        "VOL04-C02",
+        "VOL01-C06"
+      ],
+      "driving_question": "Why can growth slow or reverse without an external shock?",
+      "independent_transfer": "Compare simple population models and identify observations that distinguish them.",
+      "status": "planned",
+      "source_version": null,
+      "artifact_names": [],
+      "internal_completion": false,
+      "external_review": "pending",
+      "next_action": "Author after prerequisites"
+    },
+    {
+      "id": "VOL04-C05",
+      "volume_en": "Living Laboratory",
+      "volume_vi": "Phòng thí nghiệm sống",
+      "title_en": "Biodiversity, observation and sampling",
+      "title_vi": "Đa dạng sinh học, quan sát và lấy mẫu",
+      "prerequisites": [
+        "VOL04-C04",
+        "VOL02-C03"
+      ],
+      "driving_question": "What can a count of visible organisms fail to reveal?",
+      "independent_transfer": "Design a non-invasive simulated biodiversity survey and assess detection bias.",
+      "status": "planned",
+      "source_version": null,
+      "artifact_names": [],
+      "internal_completion": false,
+      "external_review": "pending",
+      "next_action": "Author after prerequisites"
+    },
+    {
+      "id": "VOL04-C06",
+      "volume_en": "Living Laboratory",
+      "volume_vi": "Phòng thí nghiệm sống",
+      "title_en": "Resources, cycles and sustainable decisions",
+      "title_vi": "Tài nguyên, chu trình và quyết định bền vững",
+      "prerequisites": [
+        "VOL04-C02",
+        "VOL04-C03",
+        "VOL01-C07"
+      ],
+      "driving_question": "Where do apparent environmental savings move the burden?",
+      "independent_transfer": "Compare scenarios with a transparent boundary and trade-off analysis.",
+      "status": "planned",
+      "source_version": null,
+      "artifact_names": [],
+      "internal_completion": false,
+      "external_review": "pending",
+      "next_action": "Author after prerequisites"
+    },
+    {
+      "id": "VOL04-C07",
+      "volume_en": "Living Laboratory",
+      "volume_vi": "Phòng thí nghiệm sống",
+      "title_en": "Environmental data, mapping and uncertainty",
+      "title_vi": "Dữ liệu môi trường, bản đồ và bất định",
+      "prerequisites": [
+        "VOL04-C05",
+        "VOL02-C05",
+        "VOL02-C07"
+      ],
+      "driving_question": "How can a map turn incomplete observations into a false impression?",
+      "independent_transfer": "Analyse synthetic spatial data and defend uncertainty and privacy constraints.",
+      "status": "planned",
+      "source_version": null,
+      "artifact_names": [],
+      "internal_completion": false,
+      "external_review": "pending",
+      "next_action": "Author after prerequisites"
+    },
+    {
+      "id": "VOL04-C08",
+      "volume_en": "Living Laboratory",
+      "volume_vi": "Phòng thí nghiệm sống",
+      "title_en": "Integrated living laboratory inquiry",
+      "title_vi": "Nghiên cứu tích hợp phòng thí nghiệm sống",
+      "prerequisites": [
+        "VOL04-C03",
+        "VOL04-C06",
+        "VOL04-C07",
+        "VOL02-C08"
+      ],
+      "driving_question": "How do we translate a local observation into a responsible intervention?",
+      "independent_transfer": "Propose and defend a safe local or simulated inquiry, with no unapproved fieldwork.",
+      "status": "planned",
+      "source_version": null,
+      "artifact_names": [],
+      "internal_completion": false,
+      "external_review": "pending",
+      "next_action": "Author after prerequisites"
+    }
+  ]
+}

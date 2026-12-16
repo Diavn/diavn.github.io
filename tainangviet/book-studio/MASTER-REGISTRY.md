@@ -1,0 +1,58 @@
+# Master chapter registry — V2.1
+
+Proposed titles; C01 originals recovered from two intact ZIPs, not re-authored. 32 planned; 4 recovered bilingual drafts; 0 certified against revised internal standard; 0 independently reviewed. Twelve foundational units are excluded. The machine-readable JSON is authoritative for progress; changes need versioned evidence. No private Drive IDs, source files, full keys or secure tests in public repository.
+
+## VOL01 — Mathematical Discovery / Khám phá toán học
+
+| ID | Chapter (EN / VI) | Prerequisites | Status |
+|---|---|---|---|
+| VOL01-C01 | From patterns to proofs / Từ quy luật đến chứng minh | Entry | recovered_draft |
+| VOL01-C02 | Mathematical modelling, functions and inequalities / Mô hình hóa, hàm số và bất đẳng thức | VOL01-C01 | planned |
+| VOL01-C03 | Geometry, similarity and invariant structure / Hình học, đồng dạng và cấu trúc bất biến | VOL01-C01, VOL01-C02 | planned |
+| VOL01-C04 | Discrete structures, counting and networks / Cấu trúc rời rạc, đếm và mạng | VOL01-C01 | planned |
+| VOL01-C05 | Probability, conditional information and decisions / Xác suất, thông tin có điều kiện và quyết định | VOL01-C04 | planned |
+| VOL01-C06 | Change, accumulation and limiting processes / Biến thiên, tích lũy và giới hạn | VOL01-C02, VOL01-C03 | planned |
+| VOL01-C07 | Optimisation, trade-offs and robustness / Tối ưu, đánh đổi và độ vững | VOL01-C02, VOL01-C05, VOL01-C06 | planned |
+| VOL01-C08 | Mathematical synthesis and original inquiry / Tổng hợp toán học và khám phá độc lập | VOL01-C03, VOL01-C04, VOL01-C05, VOL01-C06, VOL01-C07 | planned |
+
+## VOL02 — Young Scientist / Nhà khoa học trẻ
+
+| ID | Chapter (EN / VI) | Prerequisites | Status |
+|---|---|---|---|
+| VOL02-C01 | Experimental design: measurement and causal reasoning / Thiết kế thực nghiệm: đo lường và suy luận nhân quả | Entry | recovered_draft |
+| VOL02-C02 | Measurement, uncertainty and scientific evidence / Đo lường, bất định và minh chứng khoa học | VOL02-C01 | planned |
+| VOL02-C03 | Variation, distributions and sampling / Biến thiên, phân phối và lấy mẫu | VOL02-C02, VOL01-C05 | planned |
+| VOL02-C04 | Comparative inference and experimental evidence / Suy luận so sánh và minh chứng thực nghiệm | VOL02-C01, VOL02-C03 | planned |
+| VOL02-C05 | Relationships, models and prediction / Quan hệ, mô hình và dự báo | VOL02-C03, VOL01-C02 | planned |
+| VOL02-C06 | Causality, mechanisms and rival explanations / Nhân quả, cơ chế và giải thích cạnh tranh | VOL02-C04, VOL02-C05 | planned |
+| VOL02-C07 | Reproducibility, integrity and AI verification / Tái lập, liêm chính và kiểm chứng AI | VOL02-C05, VOL02-C06 | planned |
+| VOL02-C08 | Scientific argument and independent investigation / Lập luận khoa học và nghiên cứu độc lập | VOL02-C02, VOL02-C04, VOL02-C06, VOL02-C07 | planned |
+
+## VOL03 — AI & Engineering / AI và kỹ thuật
+
+| ID | Chapter (EN / VI) | Prerequisites | Status |
+|---|---|---|---|
+| VOL03-C01 | Energy systems and engineering optimisation / Hệ thống năng lượng và tối ưu kỹ thuật | Entry | recovered_draft |
+| VOL03-C02 | Algorithms, logic and computational thinking / Thuật toán, logic và tư duy tính toán | VOL03-C01 | planned |
+| VOL03-C03 | Representation, information and computation / Biểu diễn, thông tin và tính toán | VOL03-C02, VOL01-C04 | planned |
+| VOL03-C04 | Sensors, feedback and control / Cảm biến, phản hồi và điều khiển | VOL03-C01, VOL03-C02, VOL02-C02 | planned |
+| VOL03-C05 | Data-driven models and generalisation / Mô hình dữ liệu và khái quát hóa | VOL03-C03, VOL02-C05 | planned |
+| VOL03-C06 | Generative AI, verification and human judgment / AI tạo sinh, kiểm chứng và phán đoán con người | VOL03-C02, VOL03-C05, VOL02-C07 | planned |
+| VOL03-C07 | Engineering design under constraints / Thiết kế kỹ thuật dưới ràng buộc | VOL03-C01, VOL03-C04, VOL01-C07 | planned |
+| VOL03-C08 | Responsible systems and independent engineering / Hệ thống có trách nhiệm và dự án kỹ thuật độc lập | VOL03-C04, VOL03-C06, VOL03-C07 | planned |
+
+## VOL04 — Living Laboratory / Phòng thí nghiệm sống
+
+| ID | Chapter (EN / VI) | Prerequisites | Status |
+|---|---|---|---|
+| VOL04-C01 | Environmental physics and microclimate field research / Vật lý môi trường và nghiên cứu vi khí hậu | Entry | recovered_draft |
+| VOL04-C02 | Water systems and environmental modelling / Hệ thống nước và mô hình môi trường | VOL04-C01, VOL01-C02 | planned |
+| VOL04-C03 | Energy flows, climate and Earth systems / Dòng năng lượng, khí hậu và hệ Trái Đất | VOL04-C01, VOL03-C01 | planned |
+| VOL04-C04 | Ecology, populations and feedback / Sinh thái, quần thể và phản hồi | VOL04-C02, VOL01-C06 | planned |
+| VOL04-C05 | Biodiversity, observation and sampling / Đa dạng sinh học, quan sát và lấy mẫu | VOL04-C04, VOL02-C03 | planned |
+| VOL04-C06 | Resources, cycles and sustainable decisions / Tài nguyên, chu trình và quyết định bền vững | VOL04-C02, VOL04-C03, VOL01-C07 | planned |
+| VOL04-C07 | Environmental data, mapping and uncertainty / Dữ liệu môi trường, bản đồ và bất định | VOL04-C05, VOL02-C05, VOL02-C07 | planned |
+| VOL04-C08 | Integrated living laboratory inquiry / Nghiên cứu tích hợp phòng thí nghiệm sống | VOL04-C03, VOL04-C06, VOL04-C07, VOL02-C08 | planned |
+
+## Rules
+The JSON includes one driving question and independent transfer target per chapter. Prerequisites can be taught with a concise bridge when needed. Planned titles are provisional, C01 versions preserved. Book-completion status requires compiled and inspected bilingual masters, checked answers and provenance; human expert review remains separate.
