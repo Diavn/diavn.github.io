@@ -1,5 +1,5 @@
 # VOL01-C02 | The mathematics of change — Toán học của sự biến thiên
-**V2.1B · Integrated bilingual draft · Dr. Dang Minh Tuan / TS. Đặng Minh Tuấn**
+**V2.1C · Internally reviewed bilingual draft · Dr. Dang Minh Tuan / TS. Đặng Minh Tuấn**
 ## Big question / Câu hỏi lớn
 Can two systems with the same total inputs and demands end in different states? / Hai hệ có cùng tổng đầu vào và nhu cầu có thể kết thúc ở trạng thái khác nhau không?
 ### 1. History matters / Lịch sử có ý nghĩa
@@ -12,3 +12,6 @@ An intersection of half-planes represents feasible decisions. A linear objective
 A simulated system begins at 3 units with capacity 5. Compare adding 4 then requesting 4 with requesting 4 then adding 4. Draw both paths and account for overflow and unmet demand. / Hệ giả lập bắt đầu với 3 đơn vị, dung tích 5. So sánh cấp 4 rồi yêu cầu rút 4 với yêu cầu rút 4 rồi cấp 4. Vẽ hai đường đi, kiểm tra tràn và thiếu.
 Further reading: [OpenStax Elementary Algebra 2e §5.6](https://openstax.org/books/elementary-algebra-2e/pages/5-6-graphing-systems-of-linear-inequalities); [Calculus Volume 1 §5.1](https://openstax.org/books/calculus-volume-1/pages/5-1-approximating-areas).
 All cases are synthetic. Full solutions and editable sources remain private. Internal author checks do not establish learning effectiveness or external expert validation.
+
+## V2.1C learning bridge and reconstruction
+Start with units, affine models, induction, geometric area and feasible sets. Transfer the stock–flow structure to a computing queue; explicitly distinguish unused service capacity from lost demand, and ask when an external waiting list makes a second state necessary. The chapter includes a criterion-referenced mentor guide and optional advanced route. Full keys remain private. Independent review and classroom evidence pending.

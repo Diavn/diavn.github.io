@@ -6,11 +6,11 @@
   "completion": {
     "planned_total": 32,
     "recovered_drafts": 4,
-    "internally_complete_new_standard": 0,
+    "internally_complete_new_standard": 1,
     "independent_reviewed": 0,
-    "in_progress": 1,
+    "in_progress": 0,
     "planned_not_started": 27,
-    "integrated_compiled_drafts": 1
+    "integrated_compiled_drafts": 0
   },
   "sequence": [
     "VOL01-C02–C08 + integrated master",
@@ -52,24 +52,30 @@
       ],
       "driving_question": "Can one equation describe several different systems without becoming misleading?",
       "independent_transfer": "Build and test a piecewise stock-flow model in an unfamiliar physical or economic system.",
-      "status": "integrated_compiled_draft",
-      "source_version": "V2.1B A+B",
+      "status": "internal_QA_passed",
+      "source_version": "V2.1C reviewed",
       "artifact_names": [
         "VTalent_VOL01-C02_V21A_PartA_Private.zip",
-        "VTalent_VOL01-C02_V21B_Integrated_Private.zip"
+        "VTalent_VOL01-C02_V21B_Integrated_Private.zip",
+        "VTalent_VOL01-C02_V21C_Reviewed_Private.zip"
       ],
-      "internal_completion": false,
+      "internal_completion": true,
       "external_review": "pending",
-      "next_action": "Final chapter-level pedagogical review, add scaffolded prerequisites and verify integrated C02 against 12 design principles; then VOL01-C03. No external validation claimed.",
+      "next_action": "Preserve reviewed C02 for volume master; independent academic/translation and classroom review pending.",
       "evidence": {
-        "pages_en": 11,
-        "pages_vi": 11,
+        "pages_en": 15,
+        "pages_vi": 15,
         "part_b_pages_each": 6,
         "part_a_checks": 339,
         "part_b_checks": 2396,
         "scope": "720 event-time vs recurrence tests, 1445 non-expansive checks, 50 Riemann sum checks, 101 objective optimum checks, 56 interval extrema checks, 12 PDF/log checks, 12 example and exercise checks; exact rational reference tests and author review; private ZIP readback checksum matched",
         "private_package_uploaded": true,
-        "external_review": false
+        "external_review": false,
+        "revision_checks": 30,
+        "revision_scope": "22 reference calculation checks and 8 PDF/source/log checks; all 30 rendered pages reviewed as contact sheets; 12 design principles mapped in QA-V21C.md; 3 OpenStax sections verified; ZIP private upload and raw SHA256 readback verified",
+        "transfer_tasks": 3,
+        "prerequisite_tasks": 4,
+        "internal_review": "model-assisted; not human or empirical"
       }
     },
     {
@@ -89,7 +95,7 @@
       "artifact_names": [],
       "internal_completion": false,
       "external_review": "pending",
-      "next_action": "Author after prerequisites"
+      "next_action": "Author C03 Part A from brief: scaling, similarity, transformation, metric vs affine invariant, indirect measurement; develop proof and counterexamples."
     },
     {
       "id": "VOL01-C04",

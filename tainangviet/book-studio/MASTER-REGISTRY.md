@@ -62,3 +62,6 @@ VOL01-C02 Part A: actual EN/VI TeX and PDF (5 pages each), private ZIP stored; 3
 
 ## V2.1B checkpoint
 VOL01-C02: integrated compiled draft, 11 pages per language; Part B 6 pages per language; 2396 new reference checks. Private package verified on Drive. Review still pending. No change to total planned chapters or recovered C01 counts.
+
+## V2.1C checkpoint
+VOL01-C02: internal_QA_passed (chapter only), revised integrated EN/VI, 15 pages each; 30 new reference/document checks, 12 principle mapping. Four C01 recovered drafts remain unreviewed to revised standard. 1/32 internally completed; 4 recovered; 27 planned. No external validation. Next author VOL01-C03; see brief.
