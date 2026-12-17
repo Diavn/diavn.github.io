@@ -9,7 +9,7 @@ Proposed titles; C01 originals recovered from two intact ZIPs, not re-authored. 
 | VOL01-C01 | From patterns to proofs / Từ quy luật đến chứng minh | Entry | recovered_draft |
 | VOL01-C02 | Mathematical modelling, functions and inequalities / Mô hình hóa, hàm số và bất đẳng thức | VOL01-C01 | in_progress |
 | VOL01-C03 | Geometry, similarity and invariant structure / Hình học, đồng dạng và cấu trúc bất biến | VOL01-C01, VOL01-C02 | internal_QA_passed |
-| VOL01-C04 | Discrete structures, counting and networks / Cấu trúc rời rạc, đếm và mạng | VOL01-C01 | planned |
+| VOL01-C04 | Discrete structures, counting and networks / Cấu trúc rời rạc, đếm và mạng | VOL01-C01 | in_progress |
 | VOL01-C05 | Probability, conditional information and decisions / Xác suất, thông tin có điều kiện và quyết định | VOL01-C04 | planned |
 | VOL01-C06 | Change, accumulation and limiting processes / Biến thiên, tích lũy và giới hạn | VOL01-C02, VOL01-C03 | planned |
 | VOL01-C07 | Optimisation, trade-offs and robustness / Tối ưu, đánh đổi và độ vững | VOL01-C02, VOL01-C05, VOL01-C06 | planned |
@@ -71,3 +71,6 @@ VOL01-C03 compiled consolidated bilingual draft: 11 pages each, 8 worked example
 
 ## V2.2B checkpoint — 17 December 2026
 C03 canonical reviewed edition: 14 pages EN + 14 VI, 7 diagrams, 3 reconstruction tasks, 12,131 reference/document assertions (956 new). Internal QA passed, external review pending. Earlier scheduled Part A source comparison remains open; this edition directly revises V2.2A. Two internally completed chapters (C02/C03), four recovered C01 drafts, 26 planned. Next C04. No production release.
+
+## V2.3A checkpoint — 17 December 2026
+C04 Part A: 10 pages EN + 10 VI, 7 examples, 9 graded tasks, 5 diagrams, independent network reconstruction, 42,081 reference/document assertions. Private ZIP verified; Part B and full integration pending. Two internally completed, four recovered C01, one in progress, 25 planned. No production release.

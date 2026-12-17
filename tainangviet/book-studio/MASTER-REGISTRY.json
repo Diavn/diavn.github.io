@@ -8,8 +8,8 @@
     "recovered_drafts": 4,
     "internally_complete_new_standard": 2,
     "independent_reviewed": 0,
-    "in_progress": 0,
-    "planned_not_started": 26,
+    "in_progress": 1,
+    "planned_not_started": 25,
     "integrated_compiled_drafts": 0,
     "compiled_drafts": 0
   },
@@ -131,12 +131,29 @@
       ],
       "driving_question": "How can a local rule constrain an entire network?",
       "independent_transfer": "Construct a counting argument or graph invariant for a new routing problem.",
-      "status": "planned",
-      "source_version": null,
-      "artifact_names": [],
+      "status": "in_progress",
+      "source_version": "V2.3A Part A",
+      "artifact_names": [
+        "VTalent_VOL01-C04_V23A_PartA_Private.zip"
+      ],
       "internal_completion": false,
       "external_review": "pending",
-      "next_action": "Author C04 Part A from brief: counting via bijections, complement and double counting; paths, graphs, degree-sum invariant and boundary conditions; authentic transfer from counting to networks."
+      "next_action": "V2.3B Part B: lattice paths, dynamic programming with boundary conditions and blocked cells, Euler trail necessity and sufficiency proof; distinguish Hamiltonian and shortest path problems. Integrate A+B and review all 12 principles; preserve existing files.",
+      "evidence": {
+        "pages_en": 10,
+        "pages_vi": 10,
+        "worked_examples": 7,
+        "graded_tasks": 9,
+        "prerequisite_tasks": 4,
+        "transfer_tasks": 1,
+        "figures": 5,
+        "numbered_equations": 6,
+        "reference_checks": 42081,
+        "scope": "1100 graph degree sums, 1100 odd-degree parity, 33867 cut identities, 5325 insertion parity, 9 subset bijections, 45 binomial, 45 symmetry, 28 Pascal, 512 inclusion-exclusion, 32 named, 4 transfer, 14 document assertions; 20-page contact-sheet review; two source HTML pages checked",
+        "private_package_uploaded": true,
+        "private_raw_readback_sha256_matched": true,
+        "external_review": false
+      }
     },
     {
       "id": "VOL01-C05",
