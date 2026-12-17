@@ -26,7 +26,7 @@ def check(name,condition):
 def safe(name,fn):
     try: check(name,fn())
     except Exception as ex: checks.append({"check":name,"pass":False,"error":str(ex)})
-portal=["","v1.2b/overview.html","v1.2b/pathways.html","v1.2b/library.html","v1.2b/programme.html","v1.2b/assessment.html","v1.2b/handbook.html","v1.2b/diagrams.html","v1.2b/energy.html","v1.2b/microclimate.html","v1.2b/labs.html","v1.2b/curriculum-alignment.html"]+["v1.2b/lesson-%02d.html"%i for i in range(1,13)]+["v1.2b/index.html","v1.2b/release-validation.html"]
+portal=["","v1.2b/overview.html","v1.2b/pathways.html","v1.2b/library.html","v1.2b/programme.html","v1.2b/assessment.html","v1.2b/handbook.html","v1.2b/diagrams.html","v1.2b/energy.html","v1.2b/microclimate.html","v1.2b/labs.html","v1.2b/curriculum-alignment.html"]+["v1.2b/lesson-%02d.html"%i for i in range(1,13)]+["v1.2b/index.html","v1.2b/release-validation.html"]+["v1.2b/book-vol01-c02.html","v1.2b/book-vol01-c03.html","v1.2b/book-vol01-c04.html","v1.2b/book-vol01-c05.html"]
 with sync_playwright() as pw:
     browser=pw.chromium.launch()
     version=browser.version
