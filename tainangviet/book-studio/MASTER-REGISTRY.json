@@ -6,12 +6,12 @@
   "completion": {
     "planned_total": 32,
     "recovered_drafts": 4,
-    "internally_complete_new_standard": 1,
+    "internally_complete_new_standard": 2,
     "independent_reviewed": 0,
-    "in_progress": 1,
+    "in_progress": 0,
     "planned_not_started": 26,
     "integrated_compiled_drafts": 0,
-    "compiled_drafts": 1
+    "compiled_drafts": 0
   },
   "sequence": [
     "VOL01-C02–C08 + integrated master",
@@ -91,29 +91,33 @@
       ],
       "driving_question": "What survives a change of scale or viewpoint?",
       "independent_transfer": "Derive an inaccessible measurement and identify when similarity fails.",
-      "status": "compiled_draft",
-      "source_version": "V2.2A consolidated",
+      "status": "internal_QA_passed",
+      "source_version": "V2.2B reviewed",
       "artifact_names": [
-        "VTalent_VOL01-C03_V22A_Private.zip"
+        "VTalent_VOL01-C03_V22A_Private.zip",
+        "VTalent_VOL01-C03_V22B_Reviewed_Private.zip"
       ],
-      "internal_completion": false,
+      "internal_completion": true,
       "external_review": "pending",
-      "next_action": "V2.2B: recover and compare scheduled C03 Part A if accessible; review age-level scaffold, especially matrices and projective geometry; reconcile prior material, verify all 12 design principles, then final chapter gate. Do not restart C03.",
+      "next_action": "Preserve canonical reviewed C03. Compare prior scheduled Part A if recoverable; specialist, translation and classroom reviews pending.",
       "evidence": {
-        "pages_en": 11,
-        "pages_vi": 11,
+        "pages_en": 14,
+        "pages_vi": 14,
         "worked_examples": 8,
         "graded_tasks": 11,
         "prerequisite_tasks": 4,
-        "transfer_tasks": 2,
-        "figures": 5,
+        "transfer_tasks": 3,
+        "figures": 7,
         "numbered_equations": 8,
         "reference_checks": 11175,
         "scope": "10800 exact cross-ratio, 270 affine interpolation, 45 determinant, 48 worked/exercise arithmetic, 12 document checks; model-assisted reviews; final 22-page contact-sheet inspection; 3 source pages consulted",
         "private_package_uploaded": true,
         "private_raw_readback_sha256_matched": true,
         "external_review": false,
-        "provenance_gap": "Earlier scheduled C03 Part A source not retrieved in current container or Drive; this is a new consolidated draft based on approved brief and reported cross-ratio proof, not exact file integration."
+        "provenance_gap": "Earlier scheduled Part A not retrievable in this session; canonical V2.2B is revised directly from V2.2A, not exact reconciliation. Compare earlier Part A if recovered.",
+        "revision_reference_checks": 12131,
+        "revision_new_checks": 956,
+        "revision_scope": "Reran 11175 prior assertions with revised document expectations; 956 added exact reference checks. Two scaffold pages, novel T2, third transfer task, 12 principles mapped. XeLaTeX and contact sheets reviewed; private ZIP uploaded and raw checksum matched. Model-assisted internal review, not external validation."
       }
     },
     {
@@ -132,7 +136,7 @@
       "artifact_names": [],
       "internal_completion": false,
       "external_review": "pending",
-      "next_action": "Author after prerequisites"
+      "next_action": "Author C04 Part A from brief: counting via bijections, complement and double counting; paths, graphs, degree-sum invariant and boundary conditions; authentic transfer from counting to networks."
     },
     {
       "id": "VOL01-C05",

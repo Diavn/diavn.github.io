@@ -8,7 +8,7 @@ Proposed titles; C01 originals recovered from two intact ZIPs, not re-authored. 
 |---|---|---|---|
 | VOL01-C01 | From patterns to proofs / Từ quy luật đến chứng minh | Entry | recovered_draft |
 | VOL01-C02 | Mathematical modelling, functions and inequalities / Mô hình hóa, hàm số và bất đẳng thức | VOL01-C01 | in_progress |
-| VOL01-C03 | Geometry, similarity and invariant structure / Hình học, đồng dạng và cấu trúc bất biến | VOL01-C01, VOL01-C02 | compiled_draft |
+| VOL01-C03 | Geometry, similarity and invariant structure / Hình học, đồng dạng và cấu trúc bất biến | VOL01-C01, VOL01-C02 | internal_QA_passed |
 | VOL01-C04 | Discrete structures, counting and networks / Cấu trúc rời rạc, đếm và mạng | VOL01-C01 | planned |
 | VOL01-C05 | Probability, conditional information and decisions / Xác suất, thông tin có điều kiện và quyết định | VOL01-C04 | planned |
 | VOL01-C06 | Change, accumulation and limiting processes / Biến thiên, tích lũy và giới hạn | VOL01-C02, VOL01-C03 | planned |
@@ -68,3 +68,6 @@ VOL01-C02: internal_QA_passed (chapter only), revised integrated EN/VI, 15 pages
 
 ## V2.2A checkpoint — 17 December 2026
 VOL01-C03 compiled consolidated bilingual draft: 11 pages each, 8 worked examples, 11 graded tasks, 2 transfer tasks, 5 original diagrams. Private package verified on Drive; 11,175 reference/document assertions. Earlier scheduled Part A source not recovered in this session; do not represent this as exact integration. 1/32 internally complete (C02), four recovered C01 drafts, one compiled C03 draft, 26 planned. Final C03 gate remains pending; no production change.
+
+## V2.2B checkpoint — 17 December 2026
+C03 canonical reviewed edition: 14 pages EN + 14 VI, 7 diagrams, 3 reconstruction tasks, 12,131 reference/document assertions (956 new). Internal QA passed, external review pending. Earlier scheduled Part A source comparison remains open; this edition directly revises V2.2A. Two internally completed chapters (C02/C03), four recovered C01 drafts, 26 planned. Next C04. No production release.

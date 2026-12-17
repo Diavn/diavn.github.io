@@ -1,6 +1,6 @@
 # VOL01-C03 — The geometry of invariants / Hình học của những bất biến
 
-V2.2A · Consolidated bilingual draft / Bản thảo song ngữ · Dr. Dang Minh Tuan / TS. Đặng Minh Tuấn
+V2.2B · Internally reviewed bilingual draft / Bản thảo song ngữ đã rà soát nội bộ · Dr. Dang Minh Tuan / TS. Đặng Minh Tuấn
 
 ## Big question / Câu hỏi lớn
 What survives distortion? Why can differently sized objects make equal-sized camera images? / Điều gì còn nguyên khi hình bị biến dạng? Vì sao hai vật khác kích thước có thể cho ảnh dài bằng nhau?
@@ -20,3 +20,6 @@ Two markers have the same apparent width in an image. Can their real widths diff
 [OpenStax Elementary Algebra 2e §8.7](https://openstax.org/books/elementary-algebra-2e/pages/8-7-solve-proportion-and-similar-figure-applications) · [Foundations of Computer Vision §5.3.1](https://visionbook.mit.edu/imaging.html) · [Triggs, Cross-Ratios on the Projective Line](https://homepages.inf.ed.ac.uk/rbf/CVonline/LOCAL_COPIES/MOHR_TRIGGS/node27.html).
 
 Full editable sources, PDFs and answer keys remain in the private artifact store. No expert review or learning-effectiveness claim. / Nguồn chỉnh sửa, PDF và đáp án lưu riêng; chưa thẩm định chuyên gia, chưa có kết quả thực nghiệm.
+
+## V2.2B: representation and reconstruction / Biểu diễn và tái kiến tạo
+Build matrices from the images of unit directions; distinguish coordinate-chart failure from a singular transformation. An invertible projectivity may send a finite point to infinity without losing its inverse. Test the claim of equal spacing using previously unseen marker coordinates, then construct a rival world model. In a planar-image reconstruction task, compare a held-out marker prediction with an explicit deterministic error tolerance. / Dựng ma trận từ ảnh của vectơ đơn vị; phân biệt giới hạn biểu diễn và phép biến đổi suy biến. Kiểm tra giả thuyết cách đều bằng dữ liệu mới, dựng mô hình cạnh tranh. Dùng mốc ảnh chưa tham gia hiệu chuẩn để kiểm tra dự đoán theo cận sai số tất định. Full teaching keys remain private. No effectiveness or external validation claim.
