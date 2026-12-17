@@ -74,3 +74,6 @@ C03 canonical reviewed edition: 14 pages EN + 14 VI, 7 diagrams, 3 reconstructio
 
 ## V2.3A checkpoint — 17 December 2026
 C04 Part A: 10 pages EN + 10 VI, 7 examples, 9 graded tasks, 5 diagrams, independent network reconstruction, 42,081 reference/document assertions. Private ZIP verified; Part B and full integration pending. Two internally completed, four recovered C01, one in progress, 25 planned. No production release.
+
+## V2.3D checkpoint — 18 December 2026
+C04 integrated compiled draft: 16 pages per language, 11 worked examples, 16 graded tasks, 2 reconstruction tasks, 7 diagrams. Reran 42,081 prior checks on original Part A, plus 1,651 new assertions on V2.3D. Private ZIP verified. Scheduled V2.3B/C outputs reported but not recovered. Two reviewed chapters, four recovered C01 drafts, one integrated draft, 25 planned. Final internal review remains pending. No production change.

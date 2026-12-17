@@ -10,7 +10,7 @@
     "independent_reviewed": 0,
     "in_progress": 1,
     "planned_not_started": 25,
-    "integrated_compiled_drafts": 0,
+    "integrated_compiled_drafts": 1,
     "compiled_drafts": 0
   },
   "sequence": [
@@ -131,28 +131,33 @@
       ],
       "driving_question": "How can a local rule constrain an entire network?",
       "independent_transfer": "Construct a counting argument or graph invariant for a new routing problem.",
-      "status": "in_progress",
-      "source_version": "V2.3A Part A",
+      "status": "integrated_compiled_draft",
+      "source_version": "V2.3D A+B",
       "artifact_names": [
-        "VTalent_VOL01-C04_V23A_PartA_Private.zip"
+        "VTalent_VOL01-C04_V23A_PartA_Private.zip",
+        "VTalent_VOL01-C04_V23D_Integrated_Private.zip"
       ],
       "internal_completion": false,
       "external_review": "pending",
-      "next_action": "V2.3B Part B: lattice paths, dynamic programming with boundary conditions and blocked cells, Euler trail necessity and sufficiency proof; distinguish Hamiltonian and shortest path problems. Integrate A+B and review all 12 principles; preserve existing files.",
+      "next_action": "Targeted final C04 internal review: reconcile scheduled V2.3B/C if retrievable; full bilingual and age-level review, 12 principles, strengthen novelty of independent transfer. Then C05. Do not regenerate A/B.",
       "evidence": {
-        "pages_en": 10,
-        "pages_vi": 10,
-        "worked_examples": 7,
-        "graded_tasks": 9,
+        "pages_en": 16,
+        "pages_vi": 16,
+        "worked_examples": 11,
+        "graded_tasks": 16,
         "prerequisite_tasks": 4,
-        "transfer_tasks": 1,
-        "figures": 5,
-        "numbered_equations": 6,
+        "transfer_tasks": 2,
+        "figures": 7,
+        "numbered_equations": 9,
         "reference_checks": 42081,
         "scope": "1100 graph degree sums, 1100 odd-degree parity, 33867 cut identities, 5325 insertion parity, 9 subset bijections, 45 binomial, 45 symmetry, 28 Pascal, 512 inclusion-exclusion, 32 named, 4 transfer, 14 document assertions; 20-page contact-sheet review; two source HTML pages checked",
         "private_package_uploaded": true,
         "private_raw_readback_sha256_matched": true,
-        "external_review": false
+        "external_review": false,
+        "revision_reference_checks": 1651,
+        "prior_checks_rerun": 42081,
+        "revision_scope": "516 DP vs explicit enumeration, 16 closed-form, 1094 Euler criterion vs exhaustive unused-edge DFS, 6 named routes, 3 named trails, 2 cost, 14 document assertions; 32-page contact sheets, final page 16 rechecked; original Part A preserved; private Drive upload, raw readback and SHA256 matched",
+        "provenance_gap": "Scheduled V2.3B integrated ZIP and V2.3C QA increment reported but unavailable in current mounted files, Library search or Drive listing; V2.3D directly integrates verified Part A and newly authored Part B, not exact recovery of those outputs."
       }
     },
     {
