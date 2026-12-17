@@ -8,9 +8,10 @@
     "recovered_drafts": 4,
     "internally_complete_new_standard": 1,
     "independent_reviewed": 0,
-    "in_progress": 0,
-    "planned_not_started": 27,
-    "integrated_compiled_drafts": 0
+    "in_progress": 1,
+    "planned_not_started": 26,
+    "integrated_compiled_drafts": 0,
+    "compiled_drafts": 1
   },
   "sequence": [
     "VOL01-C02–C08 + integrated master",
@@ -90,12 +91,30 @@
       ],
       "driving_question": "What survives a change of scale or viewpoint?",
       "independent_transfer": "Derive an inaccessible measurement and identify when similarity fails.",
-      "status": "planned",
-      "source_version": null,
-      "artifact_names": [],
+      "status": "compiled_draft",
+      "source_version": "V2.2A consolidated",
+      "artifact_names": [
+        "VTalent_VOL01-C03_V22A_Private.zip"
+      ],
       "internal_completion": false,
       "external_review": "pending",
-      "next_action": "Author C03 Part A from brief: scaling, similarity, transformation, metric vs affine invariant, indirect measurement; develop proof and counterexamples."
+      "next_action": "V2.2B: recover and compare scheduled C03 Part A if accessible; review age-level scaffold, especially matrices and projective geometry; reconcile prior material, verify all 12 design principles, then final chapter gate. Do not restart C03.",
+      "evidence": {
+        "pages_en": 11,
+        "pages_vi": 11,
+        "worked_examples": 8,
+        "graded_tasks": 11,
+        "prerequisite_tasks": 4,
+        "transfer_tasks": 2,
+        "figures": 5,
+        "numbered_equations": 8,
+        "reference_checks": 11175,
+        "scope": "10800 exact cross-ratio, 270 affine interpolation, 45 determinant, 48 worked/exercise arithmetic, 12 document checks; model-assisted reviews; final 22-page contact-sheet inspection; 3 source pages consulted",
+        "private_package_uploaded": true,
+        "private_raw_readback_sha256_matched": true,
+        "external_review": false,
+        "provenance_gap": "Earlier scheduled C03 Part A source not retrieved in current container or Drive; this is a new consolidated draft based on approved brief and reported cross-ratio proof, not exact file integration."
+      }
     },
     {
       "id": "VOL01-C04",
