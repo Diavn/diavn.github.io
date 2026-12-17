@@ -9,7 +9,7 @@ Proposed titles; C01 originals recovered from two intact ZIPs, not re-authored. 
 | VOL01-C01 | From patterns to proofs / Từ quy luật đến chứng minh | Entry | recovered_draft |
 | VOL01-C02 | Mathematical modelling, functions and inequalities / Mô hình hóa, hàm số và bất đẳng thức | VOL01-C01 | in_progress |
 | VOL01-C03 | Geometry, similarity and invariant structure / Hình học, đồng dạng và cấu trúc bất biến | VOL01-C01, VOL01-C02 | internal_QA_passed |
-| VOL01-C04 | Discrete structures, counting and networks / Cấu trúc rời rạc, đếm và mạng | VOL01-C01 | in_progress |
+| VOL01-C04 | Discrete structures, counting and networks / Cấu trúc rời rạc, đếm và mạng | VOL01-C01 | internal_QA_passed |
 | VOL01-C05 | Probability, conditional information and decisions / Xác suất, thông tin có điều kiện và quyết định | VOL01-C04 | planned |
 | VOL01-C06 | Change, accumulation and limiting processes / Biến thiên, tích lũy và giới hạn | VOL01-C02, VOL01-C03 | planned |
 | VOL01-C07 | Optimisation, trade-offs and robustness / Tối ưu, đánh đổi và độ vững | VOL01-C02, VOL01-C05, VOL01-C06 | planned |
@@ -77,3 +77,6 @@ C04 Part A: 10 pages EN + 10 VI, 7 examples, 9 graded tasks, 5 diagrams, indepen
 
 ## V2.3D checkpoint — 18 December 2026
 C04 integrated compiled draft: 16 pages per language, 11 worked examples, 16 graded tasks, 2 reconstruction tasks, 7 diagrams. Reran 42,081 prior checks on original Part A, plus 1,651 new assertions on V2.3D. Private ZIP verified. Scheduled V2.3B/C outputs reported but not recovered. Two reviewed chapters, four recovered C01 drafts, one integrated draft, 25 planned. Final internal review remains pending. No production change.
+
+## V2.3E checkpoint — 18 December 2026
+C04 canonical internal review passed: 18 pages EN + 18 VI, 11 worked examples, 16 graded tasks, 3 transfer tasks (T2 near transfer), 8 diagrams. 1834 assertions (183 new). Three internally reviewed, four recovered, 25 planned; 126 pages in latest bilingual editions. Earlier scheduled V2.3B/C not recovered. External review pending. Next C05.
