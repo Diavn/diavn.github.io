@@ -8,8 +8,8 @@
     "recovered_drafts": 4,
     "internally_complete_new_standard": 3,
     "independent_reviewed": 0,
-    "in_progress": 0,
-    "planned_not_started": 25,
+    "in_progress": 1,
+    "planned_not_started": 24,
     "integrated_compiled_drafts": 0,
     "compiled_drafts": 0
   },
@@ -174,12 +174,29 @@
       ],
       "driving_question": "Why can the same evidence change two rational beliefs differently?",
       "independent_transfer": "Compare conditional predictions and base-rate effects in an unfamiliar scenario.",
-      "status": "planned",
-      "source_version": null,
-      "artifact_names": [],
+      "status": "in_progress",
+      "source_version": "V2.4A Part A",
+      "artifact_names": [
+        "VTalent_VOL01-C05_V24A_PartA_Private.zip"
+      ],
       "internal_completion": false,
       "external_review": "pending",
-      "next_action": "Author C05 Part A from brief: sample space and event probabilities, equiprobability assumptions, conditional probability, natural frequencies, Bayes rule, base rates, independence and counterexamples; original tasks and independent transfer."
+      "next_action": "V2.4B: exact Part A source read; derive expected loss and thresholds, sequential dependent evidence, robust interval decisions, calibration vs discrimination vs utility. Full solutions and new independent transfer; integrate A+B and review.",
+      "evidence": {
+        "pages_en": 10,
+        "pages_vi": 10,
+        "worked_examples": 7,
+        "graded_tasks": 12,
+        "prerequisite_tasks": 4,
+        "transfer_tasks": 1,
+        "figures": 5,
+        "numbered_equations": 7,
+        "reference_checks": 4772,
+        "scope": "1331 frequency normalisation,1331 Bayes vs counts,900 odds,1000 monotonicity,36 equal-marginal bounds,22 endpoint tables,39 named answers,101 mixture bounds,12 document assertions; both final PDFs compiled,20 page contact sheets reviewed, final bibliography pages checked; Drive upload and raw readback size verified; no external review",
+        "private_package_uploaded": true,
+        "private_raw_readback_sha256_matched": true,
+        "external_review": false
+      }
     },
     {
       "id": "VOL01-C06",
