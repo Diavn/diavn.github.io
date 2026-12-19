@@ -1,6 +1,6 @@
 {
   "version": "V2.1A",
-  "date": "2026-12-17",
+  "date": "2026-12-19",
   "scope": "Proposed 32-chapter architecture; not a completion claim",
   "source_baseline": "e15f9e3312964b667fc4c778263d4b38e936113d",
   "completion": {
@@ -10,8 +10,8 @@
     "independent_reviewed": 0,
     "in_progress": 1,
     "planned_not_started": 24,
-    "integrated_compiled_drafts": 0,
-    "compiled_drafts": 0
+    "integrated_compiled_drafts": 1,
+    "compiled_drafts": 1
   },
   "sequence": [
     "VOL01-C02–C08 + integrated master",
@@ -174,28 +174,31 @@
       ],
       "driving_question": "Why can the same evidence change two rational beliefs differently?",
       "independent_transfer": "Compare conditional predictions and base-rate effects in an unfamiliar scenario.",
-      "status": "in_progress",
-      "source_version": "V2.4A Part A",
+      "status": "integrated_compiled_draft",
+      "source_version": "V2.4B integrated",
       "artifact_names": [
-        "VTalent_VOL01-C05_V24A_PartA_Private.zip"
+        "VTalent_VOL01-C05_V24A_PartA_Private.zip",
+        "VTalent_VOL01-C05_V24B_Integrated_Private.zip"
       ],
       "internal_completion": false,
       "external_review": "pending",
-      "next_action": "V2.4B: exact Part A source read; derive expected loss and thresholds, sequential dependent evidence, robust interval decisions, calibration vs discrimination vs utility. Full solutions and new independent transfer; integrate A+B and review.",
+      "next_action": "V2.4C focused final editorial gate; prepare separate public answer-free reading preview after QA; review C01 before VOL01 master; then C06.",
       "evidence": {
-        "pages_en": 10,
-        "pages_vi": 10,
-        "worked_examples": 7,
-        "graded_tasks": 12,
+        "pages_en": 18,
+        "pages_vi": 18,
+        "worked_examples": 12,
+        "graded_tasks": 21,
         "prerequisite_tasks": 4,
-        "transfer_tasks": 1,
-        "figures": 5,
-        "numbered_equations": 7,
-        "reference_checks": 4772,
-        "scope": "1331 frequency normalisation,1331 Bayes vs counts,900 odds,1000 monotonicity,36 equal-marginal bounds,22 endpoint tables,39 named answers,101 mixture bounds,12 document assertions; both final PDFs compiled,20 page contact sheets reviewed, final bibliography pages checked; Drive upload and raw readback size verified; no external review",
+        "transfer_tasks": 2,
+        "figures": 9,
+        "numbered_equations": 12,
+        "reference_checks": 10219,
+        "prior_part_a_checks_rerun": 4772,
+        "scope": "2100 threshold,5625 sequential odds vs joint,729 interval bounds,1650 minimax endpoints,37 named computations,6 document and 72 page checks. 36 rendered pages inspected; two XeLaTeX passes. Prior V2.4A tests separately rerun. Private archive bytes and SHA256 matched Drive metadata. Model-assisted QA only; final editorial gate pending.",
         "private_package_uploaded": true,
-        "private_raw_readback_sha256_matched": true,
-        "external_review": false
+        "private_upload_sha256_verified": true,
+        "external_review": false,
+        "provenance_gap": "Scheduled C05 V2.4C–E reports not recovered in canonical inventory or Drive; not counted; compare if recovered."
       }
     },
     {
