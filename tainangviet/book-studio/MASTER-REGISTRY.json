@@ -8,10 +8,10 @@
     "recovered_drafts": 4,
     "internally_complete_new_standard": 4,
     "independent_reviewed": 0,
-    "in_progress": 1,
-    "planned_not_started": 23,
+    "in_progress": 2,
+    "planned_not_started": 22,
     "integrated_compiled_drafts": 1,
-    "compiled_drafts": 1
+    "compiled_drafts": 2
   },
   "sequence": [
     "VOL01-C02–C08 + integrated master",
@@ -275,12 +275,35 @@
       ],
       "driving_question": "When is the best answer not a single number?",
       "independent_transfer": "Compare feasible alternatives under uncertainty and defend a robust decision.",
-      "status": "planned",
-      "source_version": null,
-      "artifact_names": [],
+      "status": "compiled_draft",
+      "source_version": "V2.6A Part A",
+      "artifact_names": [
+        "VTalent_VOL01-C07_V26A_PartA_Private.zip",
+        "VTalent_VOL01-C07_V26A_PartA_EN.pdf",
+        "VTalent_VOL01-C07_V26A_PartA_VI.pdf",
+        "QA-V26A.md"
+      ],
       "internal_completion": false,
       "external_review": "pending",
-      "next_action": "Author after prerequisites"
+      "next_action": "Author Part B on interval probability, switching thresholds and coupled robust constraints; integrate with Part A; full editorial gate pending.",
+      "evidence": {
+        "pages_en": 7,
+        "pages_vi": 7,
+        "worked_examples": 6,
+        "graded_tasks": 9,
+        "prerequisite_tasks": 4,
+        "transfer_tasks": 1,
+        "figures": 2,
+        "reference_checks": 16334,
+        "controlled_transfer_pages_each": 1,
+        "mentor_key_pages_each": 1,
+        "scope": "511 finite epsilon recovery, 2304 efficient dominator, 4599 positive-weight, 4356 three-point condition, 4356 interval-equivalence, 190 sampling-budget, 18 named assertions. Six XeLaTeX PDFs, 18 rendered pages inspected as montages. Private Library ZIP raw readback byte matched; Drive upload blocked. Model-assisted partial review only.",
+        "private_package_uploaded": true,
+        "latest_private_store": "Private ChatGPT Library; exact raw readback verified",
+        "private_raw_readback_sha256_matched": true,
+        "latest_drive_upload_verified": false,
+        "external_review": false
+      }
     },
     {
       "id": "VOL01-C08",
