@@ -10,7 +10,7 @@
     "independent_reviewed": 0,
     "in_progress": 2,
     "planned_not_started": 23,
-    "integrated_compiled_drafts": 1,
+    "integrated_compiled_drafts": 2,
     "compiled_drafts": 2
   },
   "sequence": [
@@ -214,29 +214,37 @@
       "driving_question": "How can infinitely fine steps describe finite change?",
       "independent_transfer": "Use discrete sums and a justified limiting argument to estimate a new accumulated quantity.",
       "status": "in_progress",
-      "source_version": "V2.5A Part A compiled",
+      "source_version": "V2.5B integrated A+B compiled",
       "artifact_names": [
         "VTalent_VOL01-C06_V25A_PartA_Private.zip",
         "VTalent_VOL01-C06_V25A_PartA_EN.pdf",
         "VTalent_VOL01-C06_V25A_PartA_VI.pdf",
-        "QA-V25A.md"
+        "QA-V25A.md",
+        "VTalent_VOL01-C06_V25B_Integrated_Private.zip",
+        "VTalent_VOL01-C06_V25B_Integrated_EN.pdf",
+        "VTalent_VOL01-C06_V25B_Integrated_VI.pdf",
+        "QA-V25B.md"
       ],
       "internal_completion": false,
       "external_review": "pending",
-      "next_action": "Author Part B on fundamental theorem and nonuniform partitions, extend noisy sample inference, then integrate and independently review.",
+      "next_action": "Complete final editorial gate and canonical 12-principle map; separate mentor key from secure transfer task; recover private Drive upload when supported. Then C07. Review C01 before volume master.",
       "evidence": {
-        "pages_en": 10,
-        "pages_vi": 10,
-        "worked_examples": 7,
-        "graded_tasks": 12,
+        "pages_en": 16,
+        "pages_vi": 16,
+        "worked_examples": 10,
+        "graded_tasks": 20,
         "prerequisite_tasks": 4,
-        "transfer_tasks": 1,
-        "figures": 5,
+        "transfer_tasks": 2,
+        "figures": 8,
         "reference_checks": 41714,
-        "scope": "Exact-rational regression for derivatives, sums, trapezoids, 300 nonuniform simulated signals and sharp Lipschitz envelopes; two XeLaTeX passes, 20 pages visually inspected at montage scale. Private ZIP 1198863 bytes; SHA256 verified by Drive metadata. Partial chapter; not independent review or validated learning.",
+        "scope": "Integrated 32 pages; original Part A preserved; two XeLaTeX passes per language, all 32 pages inspected as montages; 250 exact-rational synthetic noisy signals, nonuniform partition bounds, sharp feasible noisy envelopes, named examples and transfer. Model-assisted scientific/editorial checks only; final editorial and design map pending.",
         "private_package_uploaded": true,
         "private_upload_sha256_verified": true,
-        "external_review": false
+        "external_review": false,
+        "part_b_reference_checks": 14516,
+        "part_a_rerun_checks": 41714,
+        "latest_private_store": "ChatGPT Library backup; raw readback byte-for-byte matched",
+        "latest_drive_upload_verified": false
       }
     },
     {
