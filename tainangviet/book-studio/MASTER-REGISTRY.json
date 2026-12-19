@@ -6,12 +6,12 @@
   "completion": {
     "planned_total": 32,
     "recovered_drafts": 4,
-    "internally_complete_new_standard": 5,
+    "internally_complete_new_standard": 6,
     "independent_reviewed": 0,
-    "in_progress": 2,
+    "in_progress": 1,
     "planned_not_started": 21,
-    "integrated_compiled_drafts": 2,
-    "compiled_drafts": 2
+    "integrated_compiled_drafts": 1,
+    "compiled_drafts": 1
   },
   "sequence": [
     "VOL01-C02–C08 + integrated master",
@@ -343,8 +343,8 @@
       ],
       "driving_question": "How do mathematicians turn unanswered questions into tractable investigations?",
       "independent_transfer": "Formulate, test and revise an original conjecture; delimit what has been proved.",
-      "status": "integrated_compiled_draft",
-      "source_version": "V2.7B integrated A+B",
+      "status": "internal_QA_passed",
+      "source_version": "V2.7C reviewed",
       "artifact_names": [
         "VTalent_VOL01-C08_V27A_PartA_Private.zip",
         "VTalent_VOL01-C08_V27A_PartA_EN.pdf",
@@ -357,21 +357,29 @@
         "VTalent_VOL01-C08_V27B_Integrated_Private.zip",
         "VTalent_VOL01-C08_V27B_Integrated_EN.pdf",
         "VTalent_VOL01-C08_V27B_Integrated_VI.pdf",
-        "QA-V27B.md"
+        "QA-V27B.md",
+        "VTalent_VOL01-C08_V27C_Reviewed_Private.zip",
+        "VTalent_VOL01-C08_V27C_Integrated_EN.pdf",
+        "VTalent_VOL01-C08_V27C_Integrated_VI.pdf",
+        "VTalent_VOL01-C08_V27C_Transfer_EN.pdf",
+        "VTalent_VOL01-C08_V27C_Transfer_VI.pdf",
+        "VTalent_VOL01-C08_V27C_Mentor_EN.pdf",
+        "VTalent_VOL01-C08_V27C_Mentor_VI.pdf",
+        "QA-V27C.md"
       ],
-      "internal_completion": false,
+      "internal_completion": true,
       "external_review": "pending",
-      "next_action": "Final 12-principle scientific/editorial audit; review C05 and recovered C01 before volume integration.",
+      "next_action": "Preserve reviewed V2.7C. Finish C05 and recovered C01 gates before integrated VOL01 master; independent expert, translation and classroom validation pending.",
       "evidence": {
-        "pages_en": 10,
-        "pages_vi": 10,
-        "worked_examples": 9,
-        "graded_tasks": 12,
+        "pages_en": 11,
+        "pages_vi": 11,
+        "worked_examples": 10,
+        "graded_tasks": 14,
         "prerequisite_tasks": 4,
-        "transfer_tasks": 2,
-        "figures": 2,
-        "controlled_transfer_pages_each": 2,
-        "mentor_key_pages_each": 2,
+        "transfer_tasks": 3,
+        "figures": 3,
+        "controlled_transfer_pages_each": 3,
+        "mentor_key_pages_each": 3,
         "reference_checks": 145319,
         "scope": "Two-erasure formula, nonconsecutive counterexample, one-surviving-interior parity theorem, real-valued boundary, exact dynamic programming and near-transfer task. 133888 exact-integer assertions and 145319 prior checks rerun. Six PDFs compiled twice; 28 pages inspected, rubric paragraph repaired and re-rendered. Private Library raw byte readback matched. Full chapter review pending; no external validation.",
         "private_package_uploaded": true,
@@ -380,7 +388,10 @@
         "latest_drive_upload_verified": false,
         "external_review": false,
         "part_b_checks": 133888,
-        "part_a_rerun_checks": 145319
+        "part_a_rerun_checks": 145319,
+        "revision_reference_checks": 44343,
+        "prior_checks_rerun": 279207,
+        "revision_scope": "Two-processor scheduling counterexample and exact lower-bound witness, two solved practice tasks, cross-context binary-label erasure transfer with separate mentor key and prompt-specific scoring, 12-principle map. Six PDFs compiled twice; 34 rendered pages visually inspected. 44,343 new exact finite tests; A 145,319 and B 133,888 rerun. Library ZIP upload and byte readback matched; Drive blocked. Model-assisted internal review, no independent expert or empirical validation."
       }
     },
     {
