@@ -1,6 +1,6 @@
 {
   "version": "V2.1A",
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "scope": "Proposed 32-chapter architecture; not a completion claim",
   "source_baseline": "e15f9e3312964b667fc4c778263d4b38e936113d",
   "completion": {
@@ -8,10 +8,10 @@
     "recovered_drafts": 4,
     "internally_complete_new_standard": 5,
     "independent_reviewed": 0,
-    "in_progress": 1,
-    "planned_not_started": 22,
+    "in_progress": 2,
+    "planned_not_started": 21,
     "integrated_compiled_drafts": 1,
-    "compiled_drafts": 1
+    "compiled_drafts": 2
   },
   "sequence": [
     "VOL01-C02–C08 + integrated master",
@@ -343,12 +343,39 @@
       ],
       "driving_question": "How do mathematicians turn unanswered questions into tractable investigations?",
       "independent_transfer": "Formulate, test and revise an original conjecture; delimit what has been proved.",
-      "status": "planned",
-      "source_version": null,
-      "artifact_names": [],
+      "status": "compiled_draft",
+      "source_version": "V2.7A Part A",
+      "artifact_names": [
+        "VTalent_VOL01-C08_V27A_PartA_Private.zip",
+        "VTalent_VOL01-C08_V27A_PartA_EN.pdf",
+        "VTalent_VOL01-C08_V27A_PartA_VI.pdf",
+        "VTalent_VOL01-C08_V27A_Transfer_EN.pdf",
+        "VTalent_VOL01-C08_V27A_Transfer_VI.pdf",
+        "VTalent_VOL01-C08_V27A_Mentor_EN.pdf",
+        "VTalent_VOL01-C08_V27A_Mentor_VI.pdf",
+        "QA-V27A.md"
+      ],
       "internal_completion": false,
       "external_review": "pending",
-      "next_action": "Author after prerequisites"
+      "next_action": "Develop Part B on two detected erasures and student-led conjecture testing; integrate and conduct full 12-principle review. C05 and C01 gates remain before volume integration.",
+      "evidence": {
+        "pages_en": 5,
+        "pages_vi": 5,
+        "worked_examples": 5,
+        "graded_tasks": 6,
+        "prerequisite_tasks": 4,
+        "transfer_tasks": 1,
+        "figures": 1,
+        "controlled_transfer_pages_each": 1,
+        "mentor_key_pages_each": 1,
+        "reference_checks": 145319,
+        "scope": "Exchange proof, exact one-erasure squared-gap objective, counterexample to equal spacing, three-gap parity optimum, alternate max-gap transfer. Finite exact integer/rational enumeration: 62985 merge, 87 balanced optima, 82160 triple identities, 78 triple optima, 9 named assertions. Six PDFs compiled twice, 14 pages visually inspected as montages. Private Library upload and raw readback byte matched; Drive upload blocked. Part A only; model-assisted checks, no external review or empirical validation.",
+        "private_package_uploaded": true,
+        "latest_private_store": "Private Library; raw readback byte matched",
+        "private_raw_readback_sha256_matched": true,
+        "latest_drive_upload_verified": false,
+        "external_review": false
+      }
     },
     {
       "id": "VOL02-C01",
