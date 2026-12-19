@@ -8,8 +8,9 @@ Latest confirmed private artifacts, excluding superseded versions. Full sources 
 | VOL01-C03 | VTalent_VOL01-C03_V22B_Reviewed_Private.zip | 14+14 | Internal QA passed |
 | VOL01-C04 | VTalent_VOL01-C04_V23E_Reviewed_Private.zip | 18+18 | Internal QA passed |
 | VOL01-C05 | VTalent_VOL01-C05_V24B_Integrated_Private.zip | 18+18 | Integrated A+B; final editorial gate pending |
+| VOL01-C06 | VTalent_VOL01-C06_V25A_PartA_Private.zip | 10+10 | Part A compiled; Part B and final QA pending |
 | VOL02-C01 | VTalent_V12A_Editable_Package.zip | 4+4 | Recovered draft |
 | VOL03-C01 | VTalent_V12F_Editable_Package.zip (shared with VOL04-C01) | 4+4 | Recovered draft |
 | VOL04-C01 | VTalent_V12F_Editable_Package.zip | 4+4 | Recovered draft |
 
-Total: 8/32 with materials (including integrated C05), 162 pages in latest bilingual chapter versions, 3/32 internally reviewed, 4 recovered, 1 in progress, 24 planned. Zero independent expert review. Scheduled V2.3B integrated archive and V2.3C QA increment not recovered; not counted. Historical releases remain preserved. Scheduled C05 V2.4C–E not recovered; not counted. Next C05 focused review; review C01 before volume integration. C05 new archive SHA256 matched private Drive metadata; 10,219 Part B checks and 4,772 baseline checks rerun separately.
+Total: 9/32 with materials (including integrated C05 and partial C06), 182 pages in latest bilingual chapter versions, 3/32 internally reviewed, 4 recovered, 2 in progress, 23 planned. Zero independent expert review. C06 V2.5A private archive SHA256 matches Drive metadata, 41,714 exact-rational assertions passed; 20 rendered pages inspected. C05 V2.4B remains canonical pending final editorial gate; scheduled C05 variants and review increments not durably recovered or counted. C03/C04 unrecovered scheduled variants remain uncounted. Next C06 Part B and final integrated QA; complete C05 editorial gate and review C01 before volume integration. No live release claim.
