@@ -8,10 +8,10 @@
     "recovered_drafts": 4,
     "internally_complete_new_standard": 3,
     "independent_reviewed": 0,
-    "in_progress": 1,
-    "planned_not_started": 24,
+    "in_progress": 2,
+    "planned_not_started": 23,
     "integrated_compiled_drafts": 1,
-    "compiled_drafts": 1
+    "compiled_drafts": 2
   },
   "sequence": [
     "VOL01-C02–C08 + integrated master",
@@ -182,7 +182,7 @@
       ],
       "internal_completion": false,
       "external_review": "pending",
-      "next_action": "V2.4C focused final editorial gate; prepare separate public answer-free reading preview after QA; review C01 before VOL01 master; then C06.",
+      "next_action": "Complete final editorial gate; compare scheduled minimax/VOI enhancement if durably recovered. C06 has started. Review C01 before VOL01 master.",
       "evidence": {
         "pages_en": 18,
         "pages_vi": 18,
@@ -213,12 +213,31 @@
       ],
       "driving_question": "How can infinitely fine steps describe finite change?",
       "independent_transfer": "Use discrete sums and a justified limiting argument to estimate a new accumulated quantity.",
-      "status": "planned",
-      "source_version": null,
-      "artifact_names": [],
+      "status": "in_progress",
+      "source_version": "V2.5A Part A compiled",
+      "artifact_names": [
+        "VTalent_VOL01-C06_V25A_PartA_Private.zip",
+        "VTalent_VOL01-C06_V25A_PartA_EN.pdf",
+        "VTalent_VOL01-C06_V25A_PartA_VI.pdf",
+        "QA-V25A.md"
+      ],
       "internal_completion": false,
       "external_review": "pending",
-      "next_action": "Author after prerequisites"
+      "next_action": "Author Part B on fundamental theorem and nonuniform partitions, extend noisy sample inference, then integrate and independently review.",
+      "evidence": {
+        "pages_en": 10,
+        "pages_vi": 10,
+        "worked_examples": 7,
+        "graded_tasks": 12,
+        "prerequisite_tasks": 4,
+        "transfer_tasks": 1,
+        "figures": 5,
+        "reference_checks": 41714,
+        "scope": "Exact-rational regression for derivatives, sums, trapezoids, 300 nonuniform simulated signals and sharp Lipschitz envelopes; two XeLaTeX passes, 20 pages visually inspected at montage scale. Private ZIP 1198863 bytes; SHA256 verified by Drive metadata. Partial chapter; not independent review or validated learning.",
+        "private_package_uploaded": true,
+        "private_upload_sha256_verified": true,
+        "external_review": false
+      }
     },
     {
       "id": "VOL01-C07",
