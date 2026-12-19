@@ -1,12 +1,12 @@
 # Master chapter registry — V2.1
 
-Proposed titles; C01 originals recovered from two intact ZIPs, not re-authored. 32 planned; 4 recovered bilingual drafts; 7 passed revised internal standard; 0 independently reviewed. Twelve foundational units are excluded. The machine-readable JSON is authoritative for progress; changes need versioned evidence. No private Drive IDs, source files, full keys or secure tests in public repository.
+Proposed titles; C01 originals recovered from two intact ZIPs, not re-authored. 32 planned; 3 recovered bilingual drafts; 8 passed revised internal standard; 0 independently reviewed. Twelve foundational units are excluded. The machine-readable JSON is authoritative for progress; changes need versioned evidence. No private Drive IDs, source files, full keys or secure tests in public repository.
 
 ## VOL01 — Mathematical Discovery / Khám phá toán học
 
 | ID | Chapter (EN / VI) | Prerequisites | Status |
 |---|---|---|---|
-| VOL01-C01 | From patterns to proofs / Từ quy luật đến chứng minh | Entry | recovered_draft |
+| VOL01-C01 | From patterns to proofs / Từ quy luật đến chứng minh | Entry | internal_QA_passed |
 | VOL01-C02 | Mathematical modelling, functions and inequalities / Mô hình hóa, hàm số và bất đẳng thức | VOL01-C01 | internal_QA_passed |
 | VOL01-C03 | Geometry, similarity and invariant structure / Hình học, đồng dạng và cấu trúc bất biến | VOL01-C01, VOL01-C02 | internal_QA_passed |
 | VOL01-C04 | Discrete structures, counting and networks / Cấu trúc rời rạc, đếm và mạng | VOL01-C01 | internal_QA_passed |
@@ -92,3 +92,7 @@ C07 Part A compiled: 7 EN + 7 VI teaching pages, 4 supplemental pages, six worke
 
 ## V2.4R checkpoint — 20 December 2026
 C05 final model-assisted review of exact V2.4B: 19 EN + 19 VI teaching pages; 12 separate assessment/mentor pages excluded. 15 examples, 24 graded tasks, three controlled transfers, nine diagrams. Selection-induced dependence, branchwise value of information, deterministic vs mixed minimax. Six PDFs compiled twice; 47,200 new exact and document checks, 10,219 prior assertions rerun; all 50 pages inspected, 12 principles mapped. Private Drive owner-only metadata and raw byte readback matched; Library backup readback matched; 22 manifest entries verified. Seven internally reviewed, four recovered, 21 planned; 246 latest bilingual teaching pages. C01 is the remaining Volume I chapter gate. C05 C–F earlier scheduled variants not recovered; no external validation or live release claim.
+
+
+## V2.8R checkpoint — 20 December 2026
+C01 reviewed directly from exact V1.2A; 7 EN + 7 VI pages, 4 supplemental pages, 143604 finite checks, 12 principles, private Drive and Library readback verified. All eight Volume I chapters meet the internal chapter gate; integrated master and external review pending.

@@ -3,7 +3,7 @@ Latest confirmed private artifacts, excluding superseded versions. Full sources 
 
 | Chapter | Latest verified archive | Pages EN+VI | State |
 |---|---|---:|---|
-| VOL01-C01 | VTalent_V12A_Editable_Package.zip (shared archive with VOL02-C01) | 4+4 | Recovered draft |
+| VOL01-C01 | VTalent_VOL01-C01_V28R_Reviewed_Private.zip | 7+7 | Internal QA passed; verified private Drive and Library |
 | VOL01-C02 | VTalent_VOL01-C02_V21C_Reviewed_Private.zip | 15+15 | Internal QA passed |
 | VOL01-C03 | VTalent_VOL01-C03_V22B_Reviewed_Private.zip | 14+14 | Internal QA passed |
 | VOL01-C04 | VTalent_VOL01-C04_V23E_Reviewed_Private.zip | 18+18 | Internal QA passed |
@@ -15,7 +15,7 @@ Latest confirmed private artifacts, excluding superseded versions. Full sources 
 | VOL03-C01 | VTalent_V12F_Editable_Package.zip (shared with VOL04-C01) | 4+4 | Recovered draft |
 | VOL04-C01 | VTalent_V12F_Editable_Package.zip | 4+4 | Recovered draft |
 
-Total: 11/32 with materials, 246 pages in latest bilingual chapter versions, 7/32 internally reviewed, 4 recovered, 0 in progress, 21 planned. Zero independent expert review. C06 V2.5A private archive SHA256 matches Drive metadata, 41,714 exact-rational assertions passed; 20 rendered pages inspected. C05 V2.4B preserved as source of V2.4R; unrecovered scheduled C05 variants not counted. C03/C04 unrecovered scheduled variants remain uncounted. C06 V2.5B adds FTC, nonuniform bounds and sharp noisy envelopes; 14,516 new exact-rational assertions and 41,714 prior assertions rerun. All 32 rendered pages reviewed as montages. V2.5B Library readback matched. V2.5C final model-assisted review adds two worked design examples, separates transfer forms/mentor keys (8 supplemental pages excluded from chapter totals), maps 12 principles and passes 2,773 new checks plus 56,230 rerun. All 40 pages inspected; private Drive owner-only metadata and raw byte readback matched. Next C07; complete C05 editorial gate and review C01 before volume integration. No live release claim.
+Total: 11/32 with materials, 252 pages in latest bilingual chapter versions, 8/32 internally reviewed, 3 recovered, 0 in progress, 21 planned. Zero independent expert review. C06 V2.5A private archive SHA256 matches Drive metadata, 41,714 exact-rational assertions passed; 20 rendered pages inspected. C05 V2.4B preserved as source of V2.4R; unrecovered scheduled C05 variants not counted. C03/C04 unrecovered scheduled variants remain uncounted. C06 V2.5B adds FTC, nonuniform bounds and sharp noisy envelopes; 14,516 new exact-rational assertions and 41,714 prior assertions rerun. All 32 rendered pages reviewed as montages. V2.5B Library readback matched. V2.5C final model-assisted review adds two worked design examples, separates transfer forms/mentor keys (8 supplemental pages excluded from chapter totals), maps 12 principles and passes 2,773 new checks plus 56,230 rerun. All 40 pages inspected; private Drive owner-only metadata and raw byte readback matched. Next C07; complete C05 editorial gate and review C01 before volume integration. No live release claim.
 
 C07 V2.6A: 7 EN + 7 VI teaching pages, 4 supplemental transfer/mentor pages excluded from inventory, six worked examples, nine exercises, two figures, four prerequisites, one controlled transfer; 16,334 exact rational reference assertions. All 18 rendered pages inspected as montages. Private Library raw readback byte matched. Drive upload blocked. Part B and full review pending; no live release claim.
 
@@ -32,3 +32,7 @@ C08 V2.7C: 11 EN + 11 VI teaching pages, 12 supplemental pages excluded; 10 exam
 
 ## V2.4R checkpoint — 20 December 2026
 C05 final model-assisted review of exact V2.4B: 19 EN + 19 VI teaching pages; 12 separate assessment/mentor pages excluded. 15 examples, 24 graded tasks, three controlled transfers, nine diagrams. Selection-induced dependence, branchwise value of information, deterministic vs mixed minimax. Six PDFs compiled twice; 47,200 new exact and document checks, 10,219 prior assertions rerun; all 50 pages inspected, 12 principles mapped. Private Drive owner-only metadata and raw byte readback matched; Library backup readback matched; 22 manifest entries verified. Seven internally reviewed, four recovered, 21 planned; 246 latest bilingual teaching pages. C01 is the remaining Volume I chapter gate. C05 C–F earlier scheduled variants not recovered; no external validation or live release claim.
+
+
+## V2.8R checkpoint — 20 December 2026
+C01 review of exact V1.2A: six worked examples, thirteen graded tasks, four prerequisites, one separate controlled transfer and mentor key, two figures. 14 teaching pages + 4 supplemental; 143604 finite reference assertions, all 18 pages inspected, 12 principles mapped. Both private Drive and Library raw readback matched and 21/21 manifest entries verified. Total 252 latest teaching pages, 11/32 with material, 8 internal QA, 3 recovered, 21 planned. All eight Volume I chapter gates met; integrated masters pending. PR28 held for scope and current tree checks; no live release claim.

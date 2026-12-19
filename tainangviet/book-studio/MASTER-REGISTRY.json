@@ -5,8 +5,8 @@
   "source_baseline": "e15f9e3312964b667fc4c778263d4b38e936113d",
   "completion": {
     "planned_total": 32,
-    "recovered_drafts": 4,
-    "internally_complete_new_standard": 7,
+    "recovered_drafts": 3,
+    "internally_complete_new_standard": 8,
     "independent_reviewed": 0,
     "in_progress": 0,
     "planned_not_started": 21,
@@ -30,17 +30,36 @@
       "prerequisites": [],
       "driving_question": "When does a pattern become a theorem?",
       "independent_transfer": "Prove or refute a new numerical claim using an invariant or induction.",
-      "status": "recovered_draft",
-      "source_version": "V1.2A",
+      "status": "internal_QA_passed",
+      "source_version": "V2.8R reviewed from V1.2A",
       "artifact_names": [
         "VTalent_VOL01-C01_V12A_EN.pdf",
         "VTalent_VOL01-C01_V12A_EN.tex",
         "VTalent_VOL01-C01_V12A_VI.pdf",
-        "VTalent_VOL01-C01_V12A_VI.tex"
+        "VTalent_VOL01-C01_V12A_VI.tex",
+        "VTalent_VOL01-C01_V28R_Reviewed_Private.zip"
       ],
-      "internal_completion": false,
+      "internal_completion": true,
       "external_review": "pending",
-      "next_action": "Integrate recovered original; assess against new standard without rewriting from scratch"
+      "next_action": "Preserve reviewed C01; verify all eight chapter sources and integrate Volume I bilingual master. Independent expert/translation and classroom validation pending.",
+      "evidence": {
+        "pages_en": 7,
+        "pages_vi": 7,
+        "supplemental_pages": 4,
+        "worked_examples": 6,
+        "graded_tasks": 13,
+        "prerequisite_tasks": 4,
+        "transfer_tasks": 1,
+        "figures": 2,
+        "reference_checks": 143604,
+        "design_principles_mapped": 12,
+        "rendered_pages_inspected": 18,
+        "private_package_uploaded": true,
+        "private_raw_readback_sha256_matched": true,
+        "private_drive_owner_only_verified": true,
+        "private_library_byte_readback": true,
+        "scope": "Exact V1.2A source recovered and revised, all original practice retained; new bounded reachability counterexample and congruence cycle proof, two worked examples, four solved exercises, independent panel transfer with separate mentor key, six PDFs compiled twice, all 18 rendered pages inspected, 21 manifest entries matched in both private stores. Internal model-assisted review only."
+      }
     },
     {
       "id": "VOL01-C02",
