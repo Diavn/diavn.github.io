@@ -11,7 +11,9 @@
     "in_progress": 0,
     "planned_not_started": 21,
     "integrated_compiled_drafts": 0,
-    "compiled_drafts": 0
+    "compiled_drafts": 0,
+    "integrated_volume_drafts": 1,
+    "final_volume_masters": 0
   },
   "sequence": [
     "VOL01-C02–C08 + integrated master",
@@ -41,7 +43,7 @@
       ],
       "internal_completion": true,
       "external_review": "pending",
-      "next_action": "Preserve reviewed C01; verify all eight chapter sources and integrate Volume I bilingual master. Independent expert/translation and classroom validation pending.",
+      "next_action": "Preserve chapter QA status; integrated Volume I V2.9A compiled; volume-level editorial and assessment gate pending. External validation pending.",
       "evidence": {
         "pages_en": 7,
         "pages_vi": 7,
@@ -81,7 +83,7 @@
       ],
       "internal_completion": true,
       "external_review": "pending",
-      "next_action": "Preserve reviewed C02 for volume master; independent academic/translation and classroom review pending.",
+      "next_action": "Preserve chapter QA status; integrated Volume I V2.9A compiled; volume-level editorial and assessment gate pending. External validation pending.",
       "evidence": {
         "pages_en": 15,
         "pages_vi": 15,
@@ -118,7 +120,7 @@
       ],
       "internal_completion": true,
       "external_review": "pending",
-      "next_action": "Preserve canonical reviewed C03. Compare prior scheduled Part A if recoverable; specialist, translation and classroom reviews pending.",
+      "next_action": "Preserve chapter QA status; integrated Volume I V2.9A compiled; volume-level editorial and assessment gate pending. External validation pending.",
       "evidence": {
         "pages_en": 14,
         "pages_vi": 14,
@@ -159,7 +161,7 @@
       ],
       "internal_completion": true,
       "external_review": "pending",
-      "next_action": "Preserve canonical V2.3E for VOL01 master; compare scheduled V2.3B/C if recovered without blocking. External academic, translation and classroom review pending.",
+      "next_action": "Preserve chapter QA status; integrated Volume I V2.9A compiled; volume-level editorial and assessment gate pending. External validation pending.",
       "evidence": {
         "pages_en": 18,
         "pages_vi": 18,
@@ -209,7 +211,7 @@
       ],
       "internal_completion": true,
       "external_review": "pending",
-      "next_action": "Preserve reviewed master; review recovered VOL01-C01 before volume integration. PR28 remains separate pending acceptance on current integrated tree.",
+      "next_action": "Preserve chapter QA status; integrated Volume I V2.9A compiled; volume-level editorial and assessment gate pending. External validation pending.",
       "evidence": {
         "pages_en": 19,
         "pages_vi": 19,
@@ -267,7 +269,7 @@
       ],
       "internal_completion": true,
       "external_review": "pending",
-      "next_action": "Preserve V2.5C for VOL01 master. Next author C07; C05 final review and C01 review still required before volume integration. Independent expert, translation and classroom validation pending.",
+      "next_action": "Preserve chapter QA status; integrated Volume I V2.9A compiled; volume-level editorial and assessment gate pending. External validation pending.",
       "evidence": {
         "pages_en": 16,
         "pages_vi": 16,
@@ -333,7 +335,7 @@
       ],
       "internal_completion": true,
       "external_review": "pending",
-      "next_action": "Preserve V2.6C; author C08 from verified prerequisites. C05 and C01 gates remain before volume integration. External academic, translation and classroom validation pending.",
+      "next_action": "Preserve chapter QA status; integrated Volume I V2.9A compiled; volume-level editorial and assessment gate pending. External validation pending.",
       "evidence": {
         "pages_en": 14,
         "pages_vi": 14,
@@ -401,7 +403,7 @@
       ],
       "internal_completion": true,
       "external_review": "pending",
-      "next_action": "Preserve reviewed V2.7C. Finish C05 and recovered C01 gates before integrated VOL01 master; independent expert, translation and classroom validation pending.",
+      "next_action": "Preserve chapter QA status; integrated Volume I V2.9A compiled; volume-level editorial and assessment gate pending. External validation pending.",
       "evidence": {
         "pages_en": 11,
         "pages_vi": 11,
@@ -896,5 +898,30 @@
       "external_review": "pending",
       "next_action": "Author after prerequisites"
     }
-  ]
+  ],
+  "volume_masters": {
+    "VOL01": {
+      "version": "V2.9A",
+      "status": "integrated_compiled_draft",
+      "chapter_count": 8,
+      "artifact_name": "VTalent_VOL01_V29A_Integrated_Master_Private.zip",
+      "pages_en": 120,
+      "pages_vi": 120,
+      "chapter_teaching_pages_each": 114,
+      "private_storage_verified": true,
+      "private_drive_owner_only_verified": true,
+      "private_drive_and_library_raw_readback": true,
+      "source_archive_count": 8,
+      "source_files": 16,
+      "latest_verifier_assertions_rerun": 271628,
+      "integration_checks": 725,
+      "visual_contact_sheet_pages": 240,
+      "internal_link_targets": 170,
+      "reading_directory_urls": 29,
+      "separate_assessment_and_mentor_pdfs": 20,
+      "independent_review": "pending",
+      "live_release": "not_verified",
+      "next_action": "Final editorial/assessment gate: C02–C04 formative tasks need separate unseen forms, notation and bibliography harmonisation, white-space polish. Then VOL02-C01 recovered-source review."
+    }
+  }
 }
