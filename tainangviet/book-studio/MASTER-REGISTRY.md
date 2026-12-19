@@ -1,6 +1,6 @@
 # Master chapter registry — V2.1
 
-Proposed titles; C01 originals recovered from two intact ZIPs, not re-authored. 32 planned; 4 recovered bilingual drafts; 0 certified against revised internal standard; 0 independently reviewed. Twelve foundational units are excluded. The machine-readable JSON is authoritative for progress; changes need versioned evidence. No private Drive IDs, source files, full keys or secure tests in public repository.
+Proposed titles; C01 originals recovered from two intact ZIPs, not re-authored. 32 planned; 4 recovered bilingual drafts; 7 passed revised internal standard; 0 independently reviewed. Twelve foundational units are excluded. The machine-readable JSON is authoritative for progress; changes need versioned evidence. No private Drive IDs, source files, full keys or secure tests in public repository.
 
 ## VOL01 — Mathematical Discovery / Khám phá toán học
 
@@ -10,10 +10,10 @@ Proposed titles; C01 originals recovered from two intact ZIPs, not re-authored. 
 | VOL01-C02 | Mathematical modelling, functions and inequalities / Mô hình hóa, hàm số và bất đẳng thức | VOL01-C01 | internal_QA_passed |
 | VOL01-C03 | Geometry, similarity and invariant structure / Hình học, đồng dạng và cấu trúc bất biến | VOL01-C01, VOL01-C02 | internal_QA_passed |
 | VOL01-C04 | Discrete structures, counting and networks / Cấu trúc rời rạc, đếm và mạng | VOL01-C01 | internal_QA_passed |
-| VOL01-C05 | Probability, conditional information and decisions / Xác suất, thông tin có điều kiện và quyết định | VOL01-C04 | integrated_compiled_draft |
+| VOL01-C05 | Probability, conditional information and decisions / Xác suất, thông tin có điều kiện và quyết định | VOL01-C04 | internal_QA_passed |
 | VOL01-C06 | Change, accumulation and limiting processes / Biến thiên, tích lũy và giới hạn | VOL01-C02, VOL01-C03 | internal_QA_passed |
-| VOL01-C07 | Optimisation, trade-offs and robustness / Tối ưu, đánh đổi và độ vững | VOL01-C02, VOL01-C05, VOL01-C06 | compiled_draft |
-| VOL01-C08 | Mathematical synthesis and original inquiry / Tổng hợp toán học và khám phá độc lập | VOL01-C03, VOL01-C04, VOL01-C05, VOL01-C06, VOL01-C07 | planned |
+| VOL01-C07 | Optimisation, trade-offs and robustness / Tối ưu, đánh đổi và độ vững | VOL01-C02, VOL01-C05, VOL01-C06 | internal_QA_passed |
+| VOL01-C08 | Mathematical synthesis and original inquiry / Tổng hợp toán học và khám phá độc lập | VOL01-C03, VOL01-C04, VOL01-C05, VOL01-C06, VOL01-C07 | internal_QA_passed |
 
 ## VOL02 — Young Scientist / Nhà khoa học trẻ
 
@@ -89,3 +89,6 @@ C06 reviewed chapter: 32 latest bilingual master pages, 8 supplemental assessmen
 
 ## V2.6A checkpoint — 19 December 2026
 C07 Part A compiled: 7 EN + 7 VI teaching pages, 4 supplemental pages, six worked examples, nine graded tasks, one separate transfer, 16,334 reference assertions; private Library byte readback verified. Drive upload blocked. Four internally reviewed, four recovered, two drafts in progress, 22 planned, 208 latest bilingual teaching pages. Part B pending. No production change.
+
+## V2.4R checkpoint — 20 December 2026
+C05 final model-assisted review of exact V2.4B: 19 EN + 19 VI teaching pages; 12 separate assessment/mentor pages excluded. 15 examples, 24 graded tasks, three controlled transfers, nine diagrams. Selection-induced dependence, branchwise value of information, deterministic vs mixed minimax. Six PDFs compiled twice; 47,200 new exact and document checks, 10,219 prior assertions rerun; all 50 pages inspected, 12 principles mapped. Private Drive owner-only metadata and raw byte readback matched; Library backup readback matched; 22 manifest entries verified. Seven internally reviewed, four recovered, 21 planned; 246 latest bilingual teaching pages. C01 is the remaining Volume I chapter gate. C05 C–F earlier scheduled variants not recovered; no external validation or live release claim.
