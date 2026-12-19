@@ -1,0 +1,1444 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>V-TALENT | Chapter 19</title><style>:root{color-scheme:light dark}body{font-family:system-ui,sans-serif;line-height:1.65;margin:auto;max-width:78ch;padding:1.25rem}header{border-bottom:2px solid #468d88;margin-bottom:1rem}h1,h2,h3{line-height:1.25}h1{font-size:1.9rem}h3{font-size:1.15rem;margin-top:2rem}button,summary{font:inherit;padding:.6rem;cursor:pointer}button[aria-pressed=true]{outline:2px solid #468d88}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #d48b2b}math[display=block]{display:block;overflow-x:auto;padding:.5rem 0}details{border:1px solid #888;padding:.75rem} [hidden]{display:none!important} @media(max-width:480px){body{padding:.8rem}h1{font-size:1.5rem}}</style></head><body><header><p>V-TALENT · IB Mathematics AI HL · V2.0.13</p><div role="group" aria-label="Language"><button type="button" data-select="en" aria-pressed="true">EN</button> <button type="button" data-select="vi" aria-pressed="false">VIE</button></div></header><main id="ch19"><section id="en" lang="en" data-language="en"><h1
+id="en-g-chapter-19-sampling-distributions-and-confidence-intervals">Chapter
+19 | Sampling distributions and confidence intervals</h1>
+<p><strong>V-TALENT 2045 • Mathematics AI HL • V2.0.13 • Dr. Dang Minh
+Tuan</strong></p>
+<h2 id="en-g-model-assumptions-and-scope">1. Model, assumptions and
+scope</h2>
+<p>SL bridge: population versus sample, random sampling and bias (4.1);
+normal probability (4.9). AHL 4.14–4.16: linear combinations, unbiased
+estimators, normal sample means, central limit theorem and intervals for
+a normal population mean. The covariance identity, derivation of
+unbiased variance and precision design below are enrichment. The 2029
+syllabus is a separate cohort. All scenarios and data here are original,
+hypothetical and not official exam questions.</p>
+<p>Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>X</mi><mn>1</mn></msub><mo>,</mo><mi>…</mi><mo>,</mo><msub><mi>X</mi><mi>n</mi></msub></mrow><annotation encoding="application/x-tex">X_1,\ldots,X_n</annotation></semantics></math>
+be independent identically distributed observations with mean
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math>,
+variance
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>σ</mi><mn>2</mn></msup><mo>&lt;</mo><mi>∞</mi></mrow><annotation encoding="application/x-tex">\sigma^2&lt;\infty</annotation></semantics></math>.
+The estimators are
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo>=</mo><mfrac><mn>1</mn><mi>n</mi></mfrac><mo>∑</mo><msub><mi>X</mi><mi>i</mi></msub><mo>,</mo><mspace width="2.0em"></mspace><msup><mi>S</mi><mn>2</mn></msup><mo>=</mo><mfrac><mn>1</mn><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></mfrac><mo>∑</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>X</mi><mi>i</mi></msub><mo>−</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mspace width="1.0em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo>≥</mo><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">\bar X=\frac{1}{n}\sum X_i,\qquad S^2=\frac{1}{n-1}\sum(X_i-\bar X)^2\quad(n\ge2).</annotation></semantics></math>
+For independent variables
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>=</mo><mo>∑</mo><msub><mi>a</mi><mi>i</mi></msub><msub><mi>X</mi><mi>i</mi></msub><mo>+</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">Y=\sum a_iX_i+b</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>Y</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mo>∑</mo><msub><mi>a</mi><mi>i</mi></msub><msub><mi>μ</mi><mi>i</mi></msub><mo>+</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">E(Y)=\sum a_i\mu_i+b</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>Var</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>Y</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mo>∑</mo><msubsup><mi>a</mi><mi>i</mi><mn>2</mn></msubsup><msubsup><mi>σ</mi><mi>i</mi><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">\operatorname{Var}(Y)=\sum a_i^2\sigma_i^2</annotation></semantics></math>.
+Expectation does not require independence. Units of variance are
+squared; standard deviation has the original units. If observations are
+mutually independent and normally distributed, the linear combination is
+normal.</p>
+<h3 id="en-g-why-the-standard-error-shrinks-enrichment-proof">Why the
+standard error shrinks (enrichment proof)</h3>
+<p>Linearity gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mrow><mo stretchy="true" form="prefix">(</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>μ</mi></mrow><annotation encoding="application/x-tex">E(\bar X)=\mu</annotation></semantics></math>.
+Independence gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>Var</mo><mrow><mo stretchy="true" form="prefix">(</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>n</mi><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><msup><mi>n</mi><mn>2</mn></msup><mo>=</mo><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mi>n</mi></mrow><annotation encoding="application/x-tex">\operatorname{Var}(\bar X)=n\sigma^2/n^2=\sigma^2/n</annotation></semantics></math>.
+Consequently
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>E</mi><mo>=</mo><mi>σ</mi><mi>/</mi><msqrt><mi>n</mi></msqrt></mrow><annotation encoding="application/x-tex">SE=\sigma/\sqrt n</annotation></semantics></math>.
+Quadrupling the sample size halves the standard error. For equal
+pairwise correlation
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math>,
+the more general covariance identity gives
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>Var</mo><mrow><mo stretchy="true" form="prefix">(</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mfrac><msup><mi>σ</mi><mn>2</mn></msup><mi>n</mi></mfrac><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mo>+</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>ρ</mi><mo stretchy="true" form="postfix">]</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">\operatorname{Var}(\bar X)=\frac{\sigma^2}{n}[1+(n-1)\rho].</annotation></semantics></math>
+The independent formula can fail: if all observations are copies of one
+random variable,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\rho=1</annotation></semantics></math>
+and the variance is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>σ</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\sigma^2</annotation></semantics></math>,
+no matter how many copies are taken. Valid equicorrelation requires
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>1</mn><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>≤</mo><mi>ρ</mi><mo>≤</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-1/(n-1)\le\rho\le1</annotation></semantics></math>
+for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>&gt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n&gt;1</annotation></semantics></math>.</p>
+<p>The identity
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∑</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>X</mi><mi>i</mi></msub><mo>−</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mo>∑</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>X</mi><mi>i</mi></msub><mo>−</mo><mi>μ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mi>n</mi><msup><mrow><mo stretchy="true" form="prefix">(</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo>−</mo><mi>μ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\sum(X_i-\bar X)^2=\sum(X_i-\mu)^2-n(\bar X-\mu)^2</annotation></semantics></math>
+yields expected numerator
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><msup><mi>σ</mi><mn>2</mn></msup><mo>−</mo><msup><mi>σ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">n\sigma^2-\sigma^2</annotation></semantics></math>.
+Thus
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>S</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msup><mi>σ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">E(S^2)=\sigma^2</annotation></semantics></math>.
+This proves unbiasedness of the variance, not of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math>.</p>
+<h3 id="en-g-choosing-a-sampling-model">Choosing a sampling model</h3>
+<p>For a normal population,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo>∼</mo><mi>N</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>μ</mi><mo>,</mo><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mi>n</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\bar X\sim N(\mu,\sigma^2/n)</annotation></semantics></math>
+exactly. For an independent sample from a nonnormal population with
+finite variance, the central limit theorem gives an approximation for
+large
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>;
+the required size depends on skew and tails. The 2021 guide treats
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>&gt;</mo><mn>30</mn></mrow><annotation encoding="application/x-tex">n&gt;30</annotation></semantics></math>
+as sufficient for CLT calculations in examinations, but this is not a
+universal scientific guarantee. A sample mean is not a new individual
+observation.</p>
+<p>For a normal population and independent sample, use the following
+two-sided interval for the population mean, with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>&lt;</mo><mi>C</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">0&lt;C&lt;1</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>=</mo><mn>1</mn><mo>−</mo><mi>C</mi></mrow><annotation encoding="application/x-tex">\alpha=1-C</annotation></semantics></math>:
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>x</mi><mo accent="true">‾</mo></mover><mo>±</mo><msub><mi>z</mi><mrow><mn>1</mn><mo>−</mo><mi>α</mi><mi>/</mi><mn>2</mn></mrow></msub><mfrac><mi>σ</mi><msqrt><mi>n</mi></msqrt></mfrac><mspace width="1.0em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mi>σ</mi><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> known</mtext></mrow><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo></mrow><annotation encoding="application/x-tex">\bar x\pm z_{1-\alpha/2}\frac{\sigma}{\sqrt n}\quad(\sigma\text{ known}),</annotation></semantics></math>
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>x</mi><mo accent="true">‾</mo></mover><mo>±</mo><msub><mi>t</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn><mo>,</mo><mn>1</mn><mo>−</mo><mi>α</mi><mi>/</mi><mn>2</mn></mrow></msub><mfrac><mi>s</mi><msqrt><mi>n</mi></msqrt></mfrac><mspace width="1.0em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mi>σ</mi><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> unknown</mtext></mrow><mo>,</mo><mspace width="0.222em"></mspace><mi>n</mi><mo>≥</mo><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">\bar x\pm t_{n-1,1-\alpha/2}\frac{s}{\sqrt n}\quad(\sigma\text{ unknown},\ n\ge2).</annotation></semantics></math>
+Here
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>
+uses denominator
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n-1</annotation></semantics></math>.
+A 95% method covers the fixed population mean in 95% of repeated samples
+under the assumptions; it does not assign a probability of 0.95 to a
+fixed mean after an interval is observed. Neither interval is a
+prediction interval for an individual, nor a cure for selection bias.
+For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n=1</annotation></semantics></math>
+the unknown-variance method is undefined. Check sampling design,
+normality (especially small samples), units and plausibility before
+interpreting a calculator output.</p>
+<h3
+id="en-g-correlation-feasibility-bias-and-precision-enrichment">Correlation
+feasibility, bias and precision (enrichment)</h3>
+<p>Write
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>ρ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>I</mi><mo>+</mo><mi>ρ</mi><mn>𝟏</mn><msup><mn>𝟏</mn><mi>T</mi></msup></mrow><annotation encoding="application/x-tex">R=(1-\rho)I+\rho\mathbf{1}\mathbf{1}^{T}</annotation></semantics></math>.
+On the direction
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>𝟏</mn><annotation encoding="application/x-tex">\mathbf{1}</annotation></semantics></math>
+its eigenvalue is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>+</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>ρ</mi></mrow><annotation encoding="application/x-tex">1+(n-1)\rho</annotation></semantics></math>;
+on every perpendicular direction it is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mi>ρ</mi></mrow><annotation encoding="application/x-tex">1-\rho</annotation></semantics></math>.
+A covariance matrix must be positive semidefinite, so for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>&gt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n&gt;1</annotation></semantics></math>
+the permissible range is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>1</mn><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>≤</mo><mi>ρ</mi><mo>≤</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-1/(n-1)\le\rho\le1</annotation></semantics></math>.
+This is also sufficient for a joint normal model, allowing singular
+boundaries. A fixed negative correlation cannot be extrapolated to
+arbitrarily large samples. An identical additive calibration offset
+cancels in a difference; a different offset need not. A shared fixed
+nonzero bias remains a bias in the mean, whereas a centred random shared
+offset adds variance.</p>
+<p>For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math>
+independent classes with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>
+pupils each, common marginal variance
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>σ</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\sigma^2</annotation></semantics></math>
+and within-class correlation
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math>,
+the variance of the grand mean is
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo>=</mo><mfrac><mrow><mi>K</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>m</mi><msup><mi>σ</mi><mn>2</mn></msup><mo>+</mo><mi>m</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>m</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>ρ</mi><msup><mi>σ</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">]</mo></mrow></mrow><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>K</mi><mi>m</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup></mfrac><mo>=</mo><mfrac><mrow><msup><mi>σ</mi><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mo>+</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>m</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>ρ</mi><mo stretchy="true" form="postfix">]</mo></mrow></mrow><mrow><mi>K</mi><mi>m</mi></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">V=\frac{K[m\sigma^2+m(m-1)\rho\sigma^2]}{(Km)^2}=\frac{\sigma^2[1+(m-1)\rho]}{Km}.</annotation></semantics></math>
+For fixed total
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mi>K</mi><mi>m</mi></mrow><annotation encoding="application/x-tex">N=Km</annotation></semantics></math>
+and positive
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math>,
+smaller clusters yield more precision under this model. They need not
+reduce cost or selection bias. This model needs equal class sizes and
+independent classes. At
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\rho=0</annotation></semantics></math>,
+it reduces to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">\sigma^2/N</annotation></semantics></math>.</p>
+<h2 id="en-g-worked-examples">2. Worked examples</h2>
+<h3 id="en-g-w1-ahl-independent-component-masses">W1 • AHL • Independent
+component masses</h3>
+<p>A kit contains two independently selected sensors each
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>40</mn><mo>,</mo><msup><mn>4</mn><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">N(40,4^2)</annotation></semantics></math>
+g and one independently selected casing
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>120</mn><mo>,</mo><msup><mn>5</mn><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">N(120,5^2)</annotation></semantics></math>
+g. Packaging adds exactly 8 g. Find the distribution and probability the
+kit exceeds 220 g. Explain how a shared calibration error changes the
+result.</p>
+<p><strong>Solution.</strong> Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><msub><mi>X</mi><mn>1</mn></msub><mo>+</mo><msub><mi>X</mi><mn>2</mn></msub><mo>+</mo><mi>Y</mi><mo>+</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">T=X_1+X_2+Y+8</annotation></semantics></math>.
+Its mean is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>40</mn><mo>+</mo><mn>40</mn><mo>+</mo><mn>120</mn><mo>+</mo><mn>8</mn><mo>=</mo><mn>208</mn></mrow><annotation encoding="application/x-tex">40+40+120+8=208</annotation></semantics></math>
+g and variance is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>16</mn><mo>+</mo><mn>16</mn><mo>+</mo><mn>25</mn><mo>=</mo><mn>57</mn></mrow><annotation encoding="application/x-tex">16+16+25=57</annotation></semantics></math>
+g<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mn>2</mn></msup><annotation encoding="application/x-tex">^2</annotation></semantics></math>.
+Therefore
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>∼</mo><mi>N</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>208</mn><mo>,</mo><mn>57</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">T\sim N(208,57)</annotation></semantics></math>,
+with SD
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>57</mn></msqrt><mo>=</mo><mn>7.55</mn></mrow><annotation encoding="application/x-tex">\sqrt{57}=7.55</annotation></semantics></math>
+g. The standardized threshold is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>12</mn><mi>/</mi><msqrt><mn>57</mn></msqrt><mo>=</mo><mn>1.589</mn></mrow><annotation encoding="application/x-tex">12/\sqrt{57}=1.589</annotation></semantics></math>;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>T</mi><mo>&gt;</mo><mn>220</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>1</mn><mo>−</mo><mi>Φ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>1.589</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>≈</mo><mn>0.0560</mn></mrow><annotation encoding="application/x-tex">P(T&gt;220)=1-\Phi(1.589)\approx0.0560</annotation></semantics></math>.
+Alternatively use the GDC normal upper tail with mean 208 and SD
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mn>57</mn></msqrt><annotation encoding="application/x-tex">\sqrt{57}</annotation></semantics></math>.
+Positive dependence due to a shared error adds covariance terms and
+generally raises variance here. Do not add standard deviations. The
+normal approximation permits negative masses mathematically, but those
+tails are negligible for these parameters; a real quality-control study
+should inspect the tails and calibration data.</p>
+<h3 id="en-g-w2-ahl-mean-versus-single-journey">W2 • AHL • Mean versus single
+journey</h3>
+<p>Independent journey times are normally distributed with mean 34 min
+and SD 6 min. For 16 journeys, find
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo>&lt;</mo><mn>31</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">P(\bar X&lt;31)</annotation></semantics></math>
+and compare with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>X</mi><mo>&lt;</mo><mn>31</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">P(X&lt;31)</annotation></semantics></math>.
+How many journeys reduce SE to at most 0.75 min?</p>
+<p><strong>Solution.</strong> The mean has SD
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6</mn><mi>/</mi><mn>4</mn><mo>=</mo><mn>1.5</mn></mrow><annotation encoding="application/x-tex">6/4=1.5</annotation></semantics></math>
+min, so the first probability is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Φ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>−</mi><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0.0228</mn></mrow><annotation encoding="application/x-tex">\Phi(-2)=0.0228</annotation></semantics></math>.
+For a single journey,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Φ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>−</mi><mn>0.5</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0.3085</mn></mrow><annotation encoding="application/x-tex">\Phi(-0.5)=0.3085</annotation></semantics></math>.
+Since
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6</mn><mi>/</mi><msqrt><mi>n</mi></msqrt><mo>≤</mo><mn>0.75</mn></mrow><annotation encoding="application/x-tex">6/\sqrt n\le0.75</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>≥</mo><mn>64</mn></mrow><annotation encoding="application/x-tex">n\ge64</annotation></semantics></math>;
+the integer boundary
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>64</mn><annotation encoding="application/x-tex">64</annotation></semantics></math>
+gives equality. A GDC normal CDF with different SDs provides an
+independent check. Rush-hour clustering would break independence. More
+trips recorded on the same day need not deliver the nominal
+precision.</p>
+<h3 id="en-g-w3-ahl-known-population-sd">W3 • AHL • Known population SD</h3>
+<p>A stable, validated sensor process has known SD 2.4 mm. A random
+independent sample of 36 readings from a normal population has mean 51.2
+mm. Construct a 95% interval for the population mean and assess whether
+the target 52 mm is compatible with it.</p>
+<p><strong>Solution.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>E</mi><mo>=</mo><mn>2.4</mn><mi>/</mi><mn>6</mn><mo>=</mo><mn>0.4</mn></mrow><annotation encoding="application/x-tex">SE=2.4/6=0.4</annotation></semantics></math>
+mm,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>z</mi><mo>*</mo></msup><mo>=</mo><mn>1.959964</mn></mrow><annotation encoding="application/x-tex">z^*=1.959964</annotation></semantics></math>,
+margin
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.783986</mn><annotation encoding="application/x-tex">0.783986</annotation></semantics></math>
+mm. Interval
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>50.416</mn><mo>,</mo><mn>51.984</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(50.416,51.984)</annotation></semantics></math>
+mm. 52 lies just outside using unrounded values; rounding to 52.0 before
+comparison can obscure this. A z-interval wizard gives the same bounds.
+This is evidence against a mean of exactly 52 at the corresponding
+two-sided 5% level, conditional on assumptions; it is not proof of a
+manufacturing defect or a prediction of individual readings. Recheck the
+externally known SD if the process has changed.</p>
+<h3 id="en-g-w4-ahl-unknown-population-sd">W4 • AHL • Unknown population
+SD</h3>
+<p>Ten independent laboratory measurements from a normal population have
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>x</mi><mo accent="true">‾</mo></mover><mo>=</mo><mn>18.6</mn></mrow><annotation encoding="application/x-tex">\bar x=18.6</annotation></semantics></math>
+mg,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mn>1.5</mn></mrow><annotation encoding="application/x-tex">s=1.5</annotation></semantics></math>
+mg. Find a 95% interval and compare to incorrectly substituting 1.96 for
+the critical value.</p>
+<p><strong>Solution.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mi>f</mi><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">df=9</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>t</mi><mo>*</mo></msup><mo>=</mo><mn>2.262157</mn></mrow><annotation encoding="application/x-tex">t^*=2.262157</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>E</mi><mo>=</mo><mn>1.5</mn><mi>/</mi><msqrt><mn>10</mn></msqrt><mo>=</mo><mn>0.474342</mn></mrow><annotation encoding="application/x-tex">SE=1.5/\sqrt{10}=0.474342</annotation></semantics></math>
+mg. Margin
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1.073</mn><annotation encoding="application/x-tex">1.073</annotation></semantics></math>
+mg; interval
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>17.527</mn><mo>,</mo><mn>19.673</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(17.527,19.673)</annotation></semantics></math>
+mg. The incorrect z margin would be
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.930</mn><annotation encoding="application/x-tex">0.930</annotation></semantics></math>
+mg, giving
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>17.670</mn><mo>,</mo><mn>19.530</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(17.670,19.530)</annotation></semantics></math>
+mg; the shorter interval ignores uncertainty in estimating SD. Use a
+one-sample t interval with summary statistics. Inspect a normal
+probability plot of the original readings where available. The observed
+interval is not designed to contain 95% of individual measurements.</p>
+<h3 id="en-g-w5-enrichment-precision-under-dependence-p3-style">W5 •
+Enrichment • Precision under dependence (P3-style)</h3>
+<p>A water monitoring programme needs a 95% interval with half-width at
+most 0.50 mg/L. Assume known marginal SD 3 mg/L and normal measurements.
+(a) Find the smallest independent sample size. (b) Suppose every pair of
+readings has correlation 0.04. Derive the limiting half-width as sample
+size grows and decide whether the target is attainable. (c) Propose a
+better sampling design.</p>
+<p><strong>Solution.</strong> (a)
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>≥</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1.959964</mn><mo>⋅</mo><mn>3</mn><mi>/</mi><mn>0.5</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>138.293</mn></mrow><annotation encoding="application/x-tex">n\ge(1.959964\cdot3/0.5)^2=138.293</annotation></semantics></math>,
+so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>139</mn></mrow><annotation encoding="application/x-tex">n=139</annotation></semantics></math>.
+Check 138 fails and 139 passes. (b) With joint normality, the exact
+half-width under known dependence is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>1.959964</mn><mo>⋅</mo><mn>3</mn><msqrt><mrow><mn>0.04</mn><mo>+</mo><mn>0.96</mn><mi>/</mi><mi>n</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">H(n)=1.959964\cdot3\sqrt{0.04+0.96/n}</annotation></semantics></math>.
+Its limit is 1.176 mg/L, exceeding 0.50. Hence no finite
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+works. Treating all readings as independent would yield false precision.
+(c) Sample independent days or sites, randomize times, and estimate
+within-cluster and between-cluster variability from a pilot.
+Independence must be justified, not assumed by counting rows. A useful
+generalization is the feasibility condition
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>&gt;</mo><msup><mi>z</mi><mo>*</mo></msup><mi>σ</mi><msqrt><mi>ρ</mi></msqrt></mrow><annotation encoding="application/x-tex">h&gt;z^*\sigma\sqrt\rho</annotation></semantics></math>
+for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>&lt;</mo><mi>ρ</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">0&lt;\rho&lt;1</annotation></semantics></math>;
+equality is unattainable at finite
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>.
+For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\rho=0</annotation></semantics></math>
+the independent design formula returns. These are model-based planning
+calculations, not evidence that the correlation is actually 0.04.</p>
+<h3 id="en-g-w6-ahl-two-parts-of-a-score">W6 • AHL • Two parts of a
+score</h3>
+<p>Independent scores
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mo>,</mo><mi>Y</mi></mrow><annotation encoding="application/x-tex">X,Y</annotation></semantics></math>
+have means 70, 80 and SDs 5, 10. Find the mean and SD of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><mn>0.6</mn><mi>X</mi><mo>+</mo><mn>0.4</mn><mi>Y</mi></mrow><annotation encoding="application/x-tex">S=0.6X+0.4Y</annotation></semantics></math>.</p>
+<p><strong>Solution.</strong> Linearity gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>S</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>42</mn><mo>+</mo><mn>32</mn><mo>=</mo><mn>74</mn></mrow><annotation encoding="application/x-tex">E(S)=42+32=74</annotation></semantics></math>.
+Scaling each deviation scales its square by the squared weight.
+Independence cancels the cross term, so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>S</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msup><mn>3</mn><mn>2</mn></msup><mo>+</mo><msup><mn>4</mn><mn>2</mn></msup><mo>=</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">\mathrm{Var}(S)=3^2+4^2=25</annotation></semantics></math>
+and the SD is 5. The weighted sum of SDs, 7, would require perfect
+positive correlation.</p>
+<h3 id="en-g-w7-enrichment-same-device-two-readings">W7 • Enrichment • Same
+device, two readings</h3>
+<p>Readings
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mo>,</mo><mi>Y</mi></mrow><annotation encoding="application/x-tex">X,Y</annotation></semantics></math>
+have SDs 4 and 3 mm and correlation 0.5. Compare the SD of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mo>−</mo><mi>Y</mi></mrow><annotation encoding="application/x-tex">X-Y</annotation></semantics></math>
+with the independent case.</p>
+<p><strong>Solution.</strong> Expanding the squared centred difference
+yields
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>X</mi><mo>−</mo><mi>Y</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>16</mn><mo>+</mo><mn>9</mn><mo>−</mo><mn>2</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>0.5</mn><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>4</mn><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>3</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">\mathrm{Var}(X-Y)=16+9-2(0.5)(4)(3)=13</annotation></semantics></math>.
+The SD is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>13</mn></msqrt><mo>≈</mo><mn>3.61</mn></mrow><annotation encoding="application/x-tex">\sqrt{13}\approx3.61</annotation></semantics></math>
+mm versus 5 mm under independence. An identical additive calibration
+offset cancels in a difference.</p>
+<h3 id="en-g-w8-ahl-a-batch-alarm">W8 • AHL • A batch alarm</h3>
+<p>Fill volumes are independent normal variables with mean 500 mL and SD
+8 mL. An alarm sounds if the mean of 16 bottles falls below 497 mL. Find
+its probability.</p>
+<p><strong>Solution.</strong> The mean has SD
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8</mn><mi>/</mi><msqrt><mn>16</mn></msqrt><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">8/\sqrt{16}=2</annotation></semantics></math>
+mL. Standardise to get
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo>&lt;</mo><mn>497</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>Φ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>−</mi><mn>1.5</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0.0668</mn></mrow><annotation encoding="application/x-tex">P(\bar X&lt;497)=\Phi(-1.5)=0.0668</annotation></semantics></math>.
+Check with the normal CDF using upper limit 497, mean 500 and SD 2.
+Entering 8 answers a single-bottle question.</p>
+<h3 id="en-g-w9-ahl-a-known-process-spread">W9 • AHL • A known process
+spread</h3>
+<p>A random sample of 64 independent normal measurements has mean 102 g.
+The population SD is 12 g. Estimate the mean with 95% confidence.</p>
+<p><strong>Solution.</strong> The middle 95% of a standard normal leaves
+0.025 in each tail. Thus
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo>=</mo><mn>1.960</mn></mrow><annotation encoding="application/x-tex">z=1.960</annotation></semantics></math>
+and the interval is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>102</mn><mo>±</mo><mn>1.960</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>12</mn><mi>/</mi><mn>8</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>99.06</mn><mo>,</mo><mn>104.94</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">102\pm1.960(12/8)=[99.06,104.94]</annotation></semantics></math>
+g. In repeated sampling about 95% of intervals built this way cover the
+fixed mean.</p>
+<h3 id="en-g-w10-ahl-paired-improvement">W10 • AHL • Paired improvement</h3>
+<p>Nine independently sampled pupils take two tests. Their normally
+distributed gains have sample mean 4 points and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">s=6</annotation></semantics></math>.
+Does a 95% interval rule out zero mean gain?</p>
+<p><strong>Solution.</strong> Use nine differences, one per pupil. With
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mi>f</mi><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">df=8</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>t</mi><mn>0.975</mn></msub><mo>=</mo><mn>2.306</mn></mrow><annotation encoding="application/x-tex">t_{0.975}=2.306</annotation></semantics></math>.
+The interval is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>±</mo><mn>2.306</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>6</mn><mi>/</mi><mn>3</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>≈</mo><mrow><mo stretchy="true" form="prefix">[</mo><mi>−</mi><mn>0.61</mn><mo>,</mo><mn>8.61</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">4\pm2.306(6/3)\approx[-0.61,8.61]</annotation></semantics></math>
+points. Zero remains plausible. The data also allow appreciable
+improvement, so a claim of no change is too strong.</p>
+<h2 id="en-g-calculator-laboratory">3. Calculator laboratory</h2>
+<p>Reproduce W3 and W4 using summary statistics. TI-Nspire CX II: Lists
+&amp; Spreadsheets or Calculator, Statistics → Confidence Intervals → z
+Interval / t Interval; choose Stats or summary input. Enter known
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math>
+for z, sample
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>
+for t, mean,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>,
+confidence level 0.95; read lower/upper bounds. Casio fx-CG50: STAT → F4
+(INTR) → F1 (Z) or F2 (t) → F1 (1-SAMPLE), select variable input, enter
+parameters, Execute/CALC. TI-84 Plus CE: STAT → TESTS → ZInterval or
+TInterval, Inpt: Stats, enter parameters, Calculate. Menu names may vary
+by OS; these workflows are document-checked, not hardware-tested.
+Compare W3 and W4 bounds with hand computation, retain unrounded
+intermediate values, and record the model assumptions alongside the
+result.</p>
+<h2 id="en-g-transfer-and-assessment">4. Transfer and assessment</h2>
+<p>Before using technology, state the target parameter, identify known
+versus estimated SD, write the distribution or interval formula and
+justify independence. After using technology, interpret bounds in
+context, test a limiting case, and name at least one threat to validity.
+A/B/C in the companion practice booklet are internal cognitive-demand
+categories, not IB grade cutoffs. A Grade 7-oriented response integrates
+mathematical accuracy with defensible modelling rather than relying on a
+calculator screenshot.</p>
+<p>Source: International Baccalaureate Organization (2019, updated
+2020), <em>Mathematics: applications and interpretation guide</em>,
+first assessment 2021, printed pp. 60–61, AHL 4.14–4.16. <a
+href="https://www.ibo.org/globalassets/new-structure/university-admission/pdfs/dp-mathematics-applications-and-interpretation-guide-en.pdf#page=66">Official
+guide</a>. Original worked examples; no historical exam question locator
+has been verified for this release.</p>
+<h1 id="en-q-chapter-19-independent-practice-and-solutions">Chapter 19 |
+Independent practice and solutions</h1>
+<p><strong>V-TALENT 2045 • Mathematics AI HL • V2.0.13 • Dr. Dang Minh
+Tuan</strong></p>
+<p>Attempt the questions before reading solutions. All tasks are
+original hypothetical scenarios. A = foundation, B = application, C =
+transfer/investigation; these are not IB grades. Unless explicitly
+stated, use the independent normal model when normality is given and
+retain full precision until the final step.</p>
+<h2 id="en-q-questions">Questions</h2>
+<h3 id="en-q-p1-a-unit-conversion-ahl">P1 • A • Unit conversion (AHL)</h3>
+<p>A temperature
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math>
+has mean 20 °C and SD 3 °C. Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>=</mo><mn>1.8</mn><mi>X</mi><mo>+</mo><mn>32</mn></mrow><annotation encoding="application/x-tex">Y=1.8X+32</annotation></semantics></math>
+in °F. Find the mean, variance and SD of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Y</mi><annotation encoding="application/x-tex">Y</annotation></semantics></math>.
+Explain why 32 is absent from the variance.</p>
+<h3 id="en-q-p2-a-independent-loads-ahl">P2 • A • Independent loads
+(AHL)</h3>
+<p>Two independent normal loads have means 30 and 45 kg and SDs 2 and 4
+kg. Find the distribution of their sum and the probability it exceeds 80
+kg.</p>
+<h3 id="en-q-p3-a-sample-mean-ahl">P3 • A • Sample mean (AHL)</h3>
+<p>A normal population of cable lengths has mean 12 m and SD 0.8 m. For
+25 independent observations, find the standard error and probability the
+sample mean is below 11.8 m. Is that the same as the fraction of
+individual cables below 11.8 m?</p>
+<h3 id="en-q-p4-a-unbiased-sample-variance-ahl">P4 • A • Unbiased sample
+variance (AHL)</h3>
+<p>Four observations of a hypothetical normal population are 7, 9, 10
+and 14 cm. Calculate the sample mean and the unbiased estimate of
+population variance. Compare with using denominator 4. Explain whether
+the observed estimate equals the unknown population variance.</p>
+<h3 id="en-q-p5-b-known-sd-interval-ahl">P5 • B • Known SD interval
+(AHL)</h3>
+<p>A calibration process produces normal independent readings. Known SD
+is 8 units; for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>64</mn></mrow><annotation encoding="application/x-tex">n=64</annotation></semantics></math>
+the mean is 102 units. Construct a 90% interval and decide whether it
+includes 100. Would a 99% interval include 100?</p>
+<h3 id="en-q-p6-b-unknown-sd-interval-ahl">P6 • B • Unknown SD interval
+(AHL)</h3>
+<p>A random independent sample of 16 normal observations of recovery
+time has mean 9.4 min and sample SD 2.0 min. Find the 95% t interval.
+Explain why using the normal critical value is not justified by the
+given information.</p>
+<h3 id="en-q-p7-b-clt-and-waiting-time-ahl">P7 • B • CLT and waiting time
+(AHL)</h3>
+<p>Independent waiting times have a right-skewed distribution with mean
+5 min and SD 4 min. For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">n=100</annotation></semantics></math>,
+approximate
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo>&gt;</mo><mn>5.6</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">P(\bar X&gt;5.6)</annotation></semantics></math>.
+State why the result is approximate and one situation in which it may
+fail despite the sample size.</p>
+<h3 id="en-q-p8-b-precision-design-enrichment">P8 • B • Precision design
+(enrichment)</h3>
+<p>For independent normal measurements with known SD 7 g, find the
+smallest integer sample size giving a 95% interval half-width of at most
+1.2 g. Compare the required size at 99% confidence. Explain the
+trade-off and check both integer boundaries.</p>
+<h3 id="en-q-p9-c-weighted-measurement-enrichment">P9 • C • Weighted
+measurement (enrichment)</h3>
+<p>Two independent unbiased normal instruments measure the same fixed
+length
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>θ</mi><annotation encoding="application/x-tex">\theta</annotation></semantics></math>
+with SDs 2 cm and 4 cm. Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Z</mi><mo>=</mo><mi>w</mi><mi>X</mi><mo>+</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>w</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>Y</mi></mrow><annotation encoding="application/x-tex">Z=wX+(1-w)Y</annotation></semantics></math>
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>≤</mo><mi>w</mi><mo>≤</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">0\le w\le1</annotation></semantics></math>.
+Show unbiasedness for any
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>w</mi><annotation encoding="application/x-tex">w</annotation></semantics></math>,
+determine the variance-minimizing
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>w</mi><annotation encoding="application/x-tex">w</annotation></semantics></math>
+without calculus by completing the square, and compare the optimal SD
+with an equal-weight average. What changes if the first instrument has a
+1 cm positive bias?</p>
+<h3 id="en-q-p10-c-clustered-observations-p3-style-enrichment">P10 • C •
+Clustered observations (P3-style enrichment)</h3>
+<p>A school records scores of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>40</mn></mrow><annotation encoding="application/x-tex">n=40</annotation></semantics></math>
+students from one class. In a hypothetical joint normal model each score
+has marginal SD 10 points and every distinct pair has correlation 0.10.
+(a) Derive the exact SE of the mean. (b) Compare the independent and
+dependence-adjusted 95% half-widths assuming the covariance structure is
+known. (c) Find the effective independent sample size defined by
+equating variances. (d) Can adding more students from the same class
+attain half-width 2 points? Propose a design and distinguish model-based
+precision from population representativeness.</p>
+<h3 id="en-q-p11-a-enrichment-copies-or-repeats">P11 • A • Enrichment •
+Copies or repeats?</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mo>,</mo><mi>Y</mi></mrow><annotation encoding="application/x-tex">X,Y</annotation></semantics></math>
+are independent with SD 2. Compare the SDs of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>X</mi></mrow><annotation encoding="application/x-tex">2X</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mo>+</mo><mi>Y</mi></mrow><annotation encoding="application/x-tex">X+Y</annotation></semantics></math>.</p>
+<h3 id="en-q-p12-a-enrichment-recover-correlation">P12 • A • Enrichment •
+Recover correlation</h3>
+<p>Two readings each have SD 5. Their difference has SD 4. Find
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math>.</p>
+<h3 id="en-q-p13-a-ahl-an-upper-tail">P13 • A • AHL • An upper tail</h3>
+<p>For 36 independent normal observations with mean 60 and SD 12, find
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo>&gt;</mo><mn>64</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">P(\bar X&gt;64)</annotation></semantics></math>.</p>
+<h3 id="en-q-p14-b-enrichment-precision-budget">P14 • B • Enrichment •
+Precision budget</h3>
+<p>For independent sampling at fixed known SD and confidence, how many
+observations halve the margin of error from a sample of 25?</p>
+<h3 id="en-q-p15-b-enrichment-minimum-sample">P15 • B • Enrichment • Minimum
+sample</h3>
+<p>Independent normal observations have known SD 9. Require a 95% margin
+of at most 2. Find the smallest
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>.</p>
+<h3 id="en-q-p16-b-ahl-read-an-interval-backwards">P16 • B • AHL • Read an
+interval backwards</h3>
+<p>A symmetric 95% normal interval is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>45.1</mn><mo>,</mo><mn>54.9</mn><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[45.1,54.9]</annotation></semantics></math>
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">n=16</annotation></semantics></math>.
+Recover the sample mean and known population SD.</p>
+<h3 id="en-q-p17-b-ahl-five-readings">P17 • B • AHL • Five readings</h3>
+<p>An independent normal sample is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8</mn><mo>,</mo><mn>9</mn><mo>,</mo><mn>10</mn><mo>,</mo><mn>11</mn><mo>,</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">8,9,10,11,12</annotation></semantics></math>.
+Construct a 95% interval for the mean with unknown variance.</p>
+<h3 id="en-q-p18-c-enrichment-a-classroom-trap">P18 • C • Enrichment • A
+classroom trap</h3>
+<p>In four independent classes of 25, each pupil has score SD 10. All
+pairs within a class have correlation 0.2. Find the SD of the grand
+mean.</p>
+<h3 id="en-q-p19-c-enrichment-design-a-weighted-estimate">P19 • C •
+Enrichment • Design a weighted estimate</h3>
+<p>Independent unbiased estimates
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>,</mo><mi>B</mi></mrow><annotation encoding="application/x-tex">A,B</annotation></semantics></math>
+of one mean have variances 4 and 9. Choose
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>w</mi><annotation encoding="application/x-tex">w</annotation></semantics></math>
+to minimise the variance of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mi>A</mi><mo>+</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>w</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>B</mi></mrow><annotation encoding="application/x-tex">wA+(1-w)B</annotation></semantics></math>.</p>
+<h3 id="en-q-p20-c-shared-calibration">P20 • C • Shared calibration</h3>
+<p>A sensor gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>X</mi><mi>i</mi></msub><mo>=</mo><mi>T</mi><mo>+</mo><mi>B</mi><mo>+</mo><msub><mi>E</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">X_i=T+B+E_i</annotation></semantics></math>.
+Independent centred errors
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>,</mo><msub><mi>E</mi><mn>1</mn></msub><mo>,</mo><mi>…</mi><mo>,</mo><msub><mi>E</mi><mi>n</mi></msub></mrow><annotation encoding="application/x-tex">B,E_1,\ldots,E_n</annotation></semantics></math>
+have SDs 2 for the shared offset and 6 for each reading error. Can
+averaging reach SD 2? Find the least
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+for SD at most 2.5.</p>
+<h3 id="en-q-p21-c-p3-style-enrichment-sampling-allocation">P21 • C •
+P3-style enrichment • Sampling allocation</h3>
+<p>A hypothetical school study can sample 100 pupils. Every score has SD
+10 points, within-class correlation 0.2, and different classes are
+independent. Compare designs 4 classes of 25 and 10 classes of 10.
+Derive a general formula for K equal classes of m pupils, give 95%
+margins if the covariance is known and the scores are jointly normal,
+and discuss whether greater precision guarantees representativeness.</p>
+<details><summary>Show solutions</summary><h2 id="en-s-full-solutions">Full solutions</h2>
+<h3 id="en-s-p1">P1</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>Y</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>1.8</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>20</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mn>32</mn><mo>=</mo><mn>68</mn></mrow><annotation encoding="application/x-tex">E(Y)=1.8(20)+32=68</annotation></semantics></math>
+°F. Variance
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><msup><mn>1.8</mn><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">(</mo><msup><mn>3</mn><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>29.16</mn></mrow><annotation encoding="application/x-tex">=1.8^2(3^2)=29.16</annotation></semantics></math>
+°F<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mn>2</mn></msup><annotation encoding="application/x-tex">^2</annotation></semantics></math>,
+SD
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>5.4</mn></mrow><annotation encoding="application/x-tex">=5.4</annotation></semantics></math>
+°F. Adding a fixed constant shifts all values equally, leaving
+deviations from their mean unchanged. Variance is not converted by
+multiplying by 1.8 alone.</p>
+<h3 id="en-s-p2">P2</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>∼</mo><mi>N</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>75</mn><mo>,</mo><mn>20</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">T\sim N(75,20)</annotation></semantics></math>,
+mean 75 kg, SD
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>20</mn></msqrt><mo>=</mo><mn>4.472</mn></mrow><annotation encoding="application/x-tex">\sqrt{20}=4.472</annotation></semantics></math>
+kg.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>T</mi><mo>&gt;</mo><mn>80</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>1</mn><mo>−</mo><mi>Φ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>5</mn><mi>/</mi><msqrt><mn>20</mn></msqrt><mo stretchy="true" form="postfix">)</mo></mrow><mo>≈</mo><mn>0.1318</mn></mrow><annotation encoding="application/x-tex">P(T&gt;80)=1-\Phi(5/\sqrt{20})\approx0.1318</annotation></semantics></math>.
+Check using a normal CDF with these parameters. If loads were dependent,
+covariance would be needed.</p>
+<h3 id="en-s-p3">P3</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>E</mi><mo>=</mo><mn>0.8</mn><mi>/</mi><mn>5</mn><mo>=</mo><mn>0.16</mn></mrow><annotation encoding="application/x-tex">SE=0.8/5=0.16</annotation></semantics></math>
+m.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo>&lt;</mo><mn>11.8</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>Φ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>−</mi><mn>1.25</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0.1056</mn></mrow><annotation encoding="application/x-tex">P(\bar X&lt;11.8)=\Phi(-1.25)=0.1056</annotation></semantics></math>.
+An individual cable has
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>X</mi><mo>&lt;</mo><mn>11.8</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>Φ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>−</mi><mn>0.25</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0.4013</mn></mrow><annotation encoding="application/x-tex">P(X&lt;11.8)=\Phi(-0.25)=0.4013</annotation></semantics></math>.
+The difference reflects the tighter sampling distribution, not a change
+to the underlying cables.</p>
+<h3 id="en-s-p4">P4</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>x</mi><mo accent="true">‾</mo></mover><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>7</mn><mo>+</mo><mn>9</mn><mo>+</mo><mn>10</mn><mo>+</mo><mn>14</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>4</mn><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">\bar x=(7+9+10+14)/4=10</annotation></semantics></math>
+cm. Squared deviations sum to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>9</mn><mo>+</mo><mn>1</mn><mo>+</mo><mn>0</mn><mo>+</mo><mn>16</mn><mo>=</mo><mn>26</mn></mrow><annotation encoding="application/x-tex">9+1+0+16=26</annotation></semantics></math>.
+Thus
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>s</mi><mn>2</mn></msup><mo>=</mo><mn>26</mn><mi>/</mi><mn>3</mn><mo>=</mo><mn>8.667</mn></mrow><annotation encoding="application/x-tex">s^2=26/3=8.667</annotation></semantics></math>
+cm<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mn>2</mn></msup><annotation encoding="application/x-tex">^2</annotation></semantics></math>,
+while division by 4 gives 6.5
+cm<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mn>2</mn></msup><annotation encoding="application/x-tex">^2</annotation></semantics></math>.
+The latter is smaller because estimating the mean removes one degree of
+freedom. Unbiased means equality in expectation over repeated samples,
+not equality for this sample.</p>
+<h3 id="en-s-p5">P5</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>E</mi><mo>=</mo><mn>8</mn><mi>/</mi><mn>8</mn><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">SE=8/8=1</annotation></semantics></math>
+unit; 90% uses
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>z</mi><mo>*</mo></msup><mo>=</mo><mn>1.644854</mn></mrow><annotation encoding="application/x-tex">z^*=1.644854</annotation></semantics></math>.
+Bounds
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>100.355</mn><mo>,</mo><mn>103.645</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(100.355,103.645)</annotation></semantics></math>;
+100 is outside. For 99%,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>z</mi><mo>*</mo></msup><mo>=</mo><mn>2.575829</mn></mrow><annotation encoding="application/x-tex">z^*=2.575829</annotation></semantics></math>;
+bounds
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>99.424</mn><mo>,</mo><mn>104.576</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(99.424,104.576)</annotation></semantics></math>,
+containing 100. A higher confidence level requires a wider interval at
+fixed sample size. Neither interval proves a particular mean is
+true.</p>
+<h3 id="en-s-p6">P6</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mi>f</mi><mo>=</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">df=15</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>E</mi><mo>=</mo><mn>2</mn><mi>/</mi><mn>4</mn><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">SE=2/4=0.5</annotation></semantics></math>
+min and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>t</mi><mo>*</mo></msup><mo>=</mo><mn>2.13145</mn></mrow><annotation encoding="application/x-tex">t^*=2.13145</annotation></semantics></math>.
+Hence margin 1.06572 min, bounds
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>8.334</mn><mo>,</mo><mn>10.466</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(8.334,10.466)</annotation></semantics></math>
+min. Enter mean 9.4, Sx 2, n 16, confidence .95 in the one-sample t
+wizard. The population SD is not known; substituting 1.96 produces an
+artificially narrow interval. Normality and independent sampling support
+the exact t model.</p>
+<h3 id="en-s-p7">P7</h3>
+<p>The CLT gives approximately
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo>∼</mo><mi>N</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>5</mn><mo>,</mo><mn>0.16</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\bar X\sim N(5,0.16)</annotation></semantics></math>
+with SE 0.4 min.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo>&gt;</mo><mn>5.6</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>≈</mo><mn>1</mn><mo>−</mo><mi>Φ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>1.5</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0.0668</mn></mrow><annotation encoding="application/x-tex">P(\bar X&gt;5.6)\approx1-\Phi(1.5)=0.0668</annotation></semantics></math>.
+The population is not normal, hence the sample-mean approximation is not
+generally exact. Extremely heavy tails, dependence between waiting
+times, or changes in the process may invalidate it. For example, if
+observations are exact duplicates, their mean has the original skewed
+distribution.</p>
+<h3 id="en-s-p8">P8</h3>
+<p>Solve
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>z</mi><mo>*</mo></msup><mn>7</mn><mi>/</mi><msqrt><mi>n</mi></msqrt><mo>≤</mo><mn>1.2</mn></mrow><annotation encoding="application/x-tex">z^*7/\sqrt n\le1.2</annotation></semantics></math>.
+At 95%,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1.959964</mn><mo>⋅</mo><mn>7</mn><mi>/</mi><mn>1.2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>130.716</mn></mrow><annotation encoding="application/x-tex">(1.959964\cdot7/1.2)^2=130.716</annotation></semantics></math>,
+so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>131</mn></mrow><annotation encoding="application/x-tex">n=131</annotation></semantics></math>.
+At 99%,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>2.575829</mn><mo>⋅</mo><mn>7</mn><mi>/</mi><mn>1.2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>225.771</mn></mrow><annotation encoding="application/x-tex">(2.575829\cdot7/1.2)^2=225.771</annotation></semantics></math>,
+so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>226</mn></mrow><annotation encoding="application/x-tex">n=226</annotation></semantics></math>.
+At
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>130</mn><mo>,</mo><mn>131</mn></mrow><annotation encoding="application/x-tex">n=130,131</annotation></semantics></math>
+half-widths are approximately 1.203 and 1.199 g; at 225,226 they are
+approximately 1.202 and 1.199 g. Increasing confidence raises sample
+cost at fixed precision; rounding down fails the specified
+constraint.</p>
+<h3 id="en-s-p9">P9</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>Z</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>w</mi><mi>θ</mi><mo>+</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>w</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>θ</mi><mo>=</mo><mi>θ</mi></mrow><annotation encoding="application/x-tex">E(Z)=w\theta+(1-w)\theta=\theta</annotation></semantics></math>.
+Independence gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>w</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>4</mn><msup><mi>w</mi><mn>2</mn></msup><mo>+</mo><mn>16</mn><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>w</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>20</mn><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>w</mi><mo>−</mo><mn>0.8</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>3.2</mn></mrow><annotation encoding="application/x-tex">V(w)=4w^2+16(1-w)^2=20(w-0.8)^2+3.2</annotation></semantics></math>.
+Minimum at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mo>=</mo><mn>0.8</mn></mrow><annotation encoding="application/x-tex">w=0.8</annotation></semantics></math>
+in the allowed domain; SD
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>3.2</mn></msqrt><mo>=</mo><mn>1.789</mn></mrow><annotation encoding="application/x-tex">\sqrt{3.2}=1.789</annotation></semantics></math>
+cm. Equal weights give variance 5 and SD
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>5</mn></msqrt><mo>=</mo><mn>2.236</mn></mrow><annotation encoding="application/x-tex">\sqrt5=2.236</annotation></semantics></math>
+cm. At the endpoints, SDs are 4 and 2 cm, both larger than the optimum.
+If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math>
+is biased by +1 cm,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>Z</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>θ</mi><mo>+</mo><mi>w</mi></mrow><annotation encoding="application/x-tex">E(Z)=\theta+w</annotation></semantics></math>,
+so at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mo>=</mo><mn>0.8</mn></mrow><annotation encoding="application/x-tex">w=0.8</annotation></semantics></math>
+bias is 0.8 cm. Optimal variance no longer means optimal estimation
+accuracy: mean squared error includes squared bias. A calibration
+correction or a revised loss model is needed.</p>
+<h3 id="en-s-p10">P10</h3>
+<ol type="a">
+<li>Covariance is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><msup><mi>σ</mi><mn>2</mn></msup><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">\rho\sigma^2=10</annotation></semantics></math>
+points<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mn>2</mn></msup><annotation encoding="application/x-tex">^2</annotation></semantics></math>.
+The variance of a sum contains 40 diagonal terms and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>40</mn><mo>⋅</mo><mn>39</mn></mrow><annotation encoding="application/x-tex">40\cdot39</annotation></semantics></math>
+off-diagonal terms; after division by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>40</mn><mn>2</mn></msup><annotation encoding="application/x-tex">40^2</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>E</mi><mo>=</mo><mn>10</mn><msqrt><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>39</mn><mo>⋅</mo><mn>0.10</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>40</mn></mrow></msqrt><mo>=</mo><mn>3.5</mn></mrow><annotation encoding="application/x-tex">SE=10\sqrt{(1+39\cdot0.10)/40}=3.5</annotation></semantics></math>
+points. (b) Independent SE
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>10</mn><mi>/</mi><msqrt><mn>40</mn></msqrt><mo>=</mo><mn>1.5811</mn></mrow><annotation encoding="application/x-tex">=10/\sqrt{40}=1.5811</annotation></semantics></math>
+and half-width 3.099; adjusted half-width
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.959964</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>3.5</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>6.860</mn></mrow><annotation encoding="application/x-tex">1.959964(3.5)=6.860</annotation></semantics></math>
+points. (c)
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mi>/</mi><msub><mi>n</mi><mrow><mi>e</mi><mi>f</mi><mi>f</mi></mrow></msub><mo>=</mo><mn>12.25</mn></mrow><annotation encoding="application/x-tex">100/n_{eff}=12.25</annotation></semantics></math>,
+hence
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>n</mi><mrow><mi>e</mi><mi>f</mi><mi>f</mi></mrow></msub><mo>=</mo><mn>40</mn><mi>/</mi><mn>4.9</mn><mo>=</mo><mn>8.163</mn></mrow><annotation encoding="application/x-tex">n_{eff}=40/4.9=8.163</annotation></semantics></math>.
+This is a variance-equivalent value, not a literal student count. (d)
+The limiting half-width is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.959964</mn><mo>⋅</mo><mn>10</mn><msqrt><mn>0.10</mn></msqrt><mo>=</mo><mn>6.198</mn><mo>&gt;</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">1.959964\cdot10\sqrt{0.10}=6.198&gt;2</annotation></semantics></math>,
+so no finite
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+meets the target in this model. Sample multiple independently selected
+classes and schools; account for clustering. Even an exact model-based
+interval for the sampled class process does not ensure that the selected
+class represents all students. Report the design and inspect sensitivity
+to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\rho=0</annotation></semantics></math>
+and plausible positive values.</li>
+</ol>
+<h3 id="en-s-p11">P11</h3>
+<p>Doubling one value doubles its SD to 4. Independent variances add,
+giving
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mrow><mn>4</mn><mo>+</mo><mn>4</mn></mrow></msqrt><mo>=</mo><mn>2</mn><msqrt><mn>2</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{4+4}=2\sqrt2</annotation></semantics></math>
+for the sum. A copied observation supplies no new information.</p>
+<h3 id="en-s-p12">P12</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>16</mn><mo>=</mo><mn>25</mn><mo>+</mo><mn>25</mn><mo>−</mo><mn>50</mn><mi>ρ</mi></mrow><annotation encoding="application/x-tex">16=25+25-50\rho</annotation></semantics></math>,
+hence
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mn>34</mn><mi>/</mi><mn>50</mn><mo>=</mo><mn>0.68</mn></mrow><annotation encoding="application/x-tex">\rho=34/50=0.68</annotation></semantics></math>.
+Positive correlation explains the smaller spread of differences.</p>
+<h3 id="en-s-p13">P13</h3>
+<p>The standard error is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>12</mn><mi>/</mi><mn>6</mn><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">12/6=2</annotation></semantics></math>.
+The cutoff is two standard errors above 60, giving
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mi>Φ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>≈</mo><mn>0.0228</mn></mrow><annotation encoding="application/x-tex">1-\Phi(2)\approx0.0228</annotation></semantics></math>.</p>
+<h3 id="en-s-p14">P14</h3>
+<p>The margin scales as
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><msqrt><mi>n</mi></msqrt></mrow><annotation encoding="application/x-tex">1/\sqrt n</annotation></semantics></math>.
+Solve
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mrow><mn>25</mn><mi>/</mi><mi>n</mi></mrow></msqrt><mo>=</mo><mn>1</mn><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">\sqrt{25/n}=1/2</annotation></semantics></math>
+to get
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">n=100</annotation></semantics></math>,
+or 75 additional observations.</p>
+<h3 id="en-s-p15">P15</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.96</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>9</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><msqrt><mi>n</mi></msqrt><mo>≤</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">1.96(9)/\sqrt n\le2</annotation></semantics></math>
+gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>≥</mo><mn>77.7924</mn></mrow><annotation encoding="application/x-tex">n\ge77.7924</annotation></semantics></math>.
+Round up to 78. At 77 the margin is approximately 2.010, above the
+limit.</p>
+<h3 id="en-s-p16">P16</h3>
+<p>The midpoint is 50 and half-width 4.9. Thus
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4.9</mn><mo>=</mo><mn>1.96</mn><mi>σ</mi><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">4.9=1.96\sigma/4</annotation></semantics></math>,
+giving
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>≈</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">\sigma\approx10</annotation></semantics></math>.</p>
+<h3 id="en-s-p17">P17</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>x</mi><mo accent="true">‾</mo></mover><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">\bar x=10</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>s</mi><mn>2</mn></msup><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>4</mn><mo>+</mo><mn>1</mn><mo>+</mo><mn>0</mn><mo>+</mo><mn>1</mn><mo>+</mo><mn>4</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>4</mn><mo>=</mo><mn>2.5</mn></mrow><annotation encoding="application/x-tex">s^2=(4+1+0+1+4)/4=2.5</annotation></semantics></math>.
+With four degrees of freedom the interval is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn><mo>±</mo><mn>2.7764</mn><msqrt><mrow><mn>2.5</mn><mi>/</mi><mn>5</mn></mrow></msqrt><mo>≈</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>8.04</mn><mo>,</mo><mn>11.96</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">10\pm2.7764\sqrt{2.5/5}\approx[8.04,11.96]</annotation></semantics></math>.</p>
+<h3 id="en-s-p18">P18</h3>
+<p>Each pupil contributes variance 100 and has 24 peers with covariance
+20 each. Summing over ordered pairs gives variance
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>100</mn><mo>+</mo><mn>24</mn><mo>⋅</mo><mn>20</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><msup><mn>100</mn><mn>2</mn></msup><mo>=</mo><mn>5.8</mn></mrow><annotation encoding="application/x-tex">100(100+24\cdot20)/100^2=5.8</annotation></semantics></math>
+for the mean. Its SD is 2.41, versus 1 if all pupils were
+independent.</p>
+<h3 id="en-s-p19">P19</h3>
+<p>The weights sum to one, preserving unbiasedness. Expand
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><msup><mi>w</mi><mn>2</mn></msup><mo>+</mo><mn>9</mn><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>w</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>13</mn><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>w</mi><mo>−</mo><mn>9</mn><mi>/</mi><mn>13</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>36</mn><mi>/</mi><mn>13</mn></mrow><annotation encoding="application/x-tex">4w^2+9(1-w)^2=13(w-9/13)^2+36/13</annotation></semantics></math>.
+The minimum is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>36</mn><mi>/</mi><mn>13</mn></mrow><annotation encoding="application/x-tex">36/13</annotation></semantics></math>
+at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mo>=</mo><mn>9</mn><mi>/</mi><mn>13</mn></mrow><annotation encoding="application/x-tex">w=9/13</annotation></semantics></math>.
+The more precise estimate gets greater weight.</p>
+<h3 id="en-s-p20">P20</h3>
+<p>For constant
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo>=</mo><mi>T</mi><mo>+</mo><mi>B</mi><mo>+</mo><mover><mi>E</mi><mo accent="true">‾</mo></mover></mrow><annotation encoding="application/x-tex">\bar X=T+B+\bar E</annotation></semantics></math>.
+Only the last variance shrinks, so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>4</mn><mo>+</mo><mn>36</mn><mi>/</mi><mi>n</mi><mo>&gt;</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">\mathrm{Var}(\bar X)=4+36/n&gt;4</annotation></semantics></math>.
+The target requires
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>36</mn><mi>/</mi><mi>n</mi><mo>≤</mo><mn>2.25</mn></mrow><annotation encoding="application/x-tex">36/n\le2.25</annotation></semantics></math>,
+hence
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>≥</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">n\ge16</annotation></semantics></math>.
+To go below 2, improve calibration.</p>
+<h3 id="en-s-p21">P21</h3>
+<p>Within each class there are
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>
+diagonal variance terms and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>m</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">m(m-1)</annotation></semantics></math>
+ordered covariance terms. Thus
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo>=</mo><msup><mi>σ</mi><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mo>+</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>m</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>ρ</mi><mo stretchy="true" form="postfix">]</mo></mrow><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>K</mi><mi>m</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">V=\sigma^2[1+(m-1)\rho]/(Km)</annotation></semantics></math>.
+The two variances are 5.8 and 2.8
+points<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mn>2</mn></msup><annotation encoding="application/x-tex">^2</annotation></semantics></math>,
+giving SE 2.408 and 1.673 points. Multiplying by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>z</mi><mn>.975</mn></msub><annotation encoding="application/x-tex">z_{.975}</annotation></semantics></math>
+yields margins 4.720 and 3.280 points. The second design is more precise
+under these assumptions, not automatically more representative or
+cheaper. At
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\rho=0</annotation></semantics></math>
+both designs agree; if class sizes differ, use actual weights and
+covariance structure.</p>
+</details></section><section id="vi" lang="vi" data-language="vi" hidden><h1 id="vi-g-chương-19-phân-phối-mẫu-và-khoảng-tin-cậy">Chương 19 | Phân phối
+mẫu và khoảng tin cậy</h1>
+<p><strong>V-TALENT 2045 • Toán AI HL • V2.0.13 • TS. Đặng Minh
+Tuấn</strong></p>
+<h2 id="vi-g-mô-hình-giả-định-và-phạm-vi">1. Mô hình, giả định và phạm
+vi</h2>
+<p>Cầu nối SL: tổng thể, mẫu, lấy mẫu ngẫu nhiên và thiên lệch (4.1);
+xác suất chuẩn (4.9). AHL 4.14–4.16: tổ hợp tuyến tính, ước lượng không
+chệch, phân phối trung bình mẫu, định lý giới hạn trung tâm và khoảng
+tin cậy cho trung bình tổng thể chuẩn. Công thức hiệp phương sai, chứng
+minh phương sai mẫu không chệch và thiết kế độ chính xác là phần mở
+rộng. Chương trình thi lần đầu 2029 được quản lý riêng. Tất cả tình
+huống và dữ liệu ở đây đều giả định, được biên soạn mới, không phải đề
+thi chính thức.</p>
+<p>Cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>X</mi><mn>1</mn></msub><mo>,</mo><mi>…</mi><mo>,</mo><msub><mi>X</mi><mi>n</mi></msub></mrow><annotation encoding="application/x-tex">X_1,\ldots,X_n</annotation></semantics></math>
+là các quan sát độc lập cùng phân phối, có trung bình
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math>,
+phương sai hữu hạn
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>σ</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\sigma^2</annotation></semantics></math>.
+Các ước lượng là
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo>=</mo><mfrac><mn>1</mn><mi>n</mi></mfrac><mo>∑</mo><msub><mi>X</mi><mi>i</mi></msub><mo>,</mo><mspace width="2.0em"></mspace><msup><mi>S</mi><mn>2</mn></msup><mo>=</mo><mfrac><mn>1</mn><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></mfrac><mo>∑</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>X</mi><mi>i</mi></msub><mo>−</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mspace width="1.0em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo>≥</mo><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">\bar X=\frac{1}{n}\sum X_i,\qquad S^2=\frac{1}{n-1}\sum(X_i-\bar X)^2\quad(n\ge2).</annotation></semantics></math>
+Với các biến độc lập,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>=</mo><mo>∑</mo><msub><mi>a</mi><mi>i</mi></msub><msub><mi>X</mi><mi>i</mi></msub><mo>+</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">Y=\sum a_iX_i+b</annotation></semantics></math>
+có
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>Y</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mo>∑</mo><msub><mi>a</mi><mi>i</mi></msub><msub><mi>μ</mi><mi>i</mi></msub><mo>+</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">E(Y)=\sum a_i\mu_i+b</annotation></semantics></math>
+và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>Var</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>Y</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mo>∑</mo><msubsup><mi>a</mi><mi>i</mi><mn>2</mn></msubsup><msubsup><mi>σ</mi><mi>i</mi><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">\operatorname{Var}(Y)=\sum a_i^2\sigma_i^2</annotation></semantics></math>.
+Tính tuyến tính của kỳ vọng không đòi hỏi độc lập. Đơn vị phương sai là
+bình phương đơn vị gốc; độ lệch chuẩn có đơn vị gốc. Tổ hợp tuyến tính
+của các biến chuẩn độc lập vẫn có phân phối chuẩn.</p>
+<h3 id="vi-g-vì-sao-sai-số-chuẩn-giảm-chứng-minh-mở-rộng">Vì sao sai số chuẩn
+giảm? (chứng minh mở rộng)</h3>
+<p>Tính tuyến tính cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mrow><mo stretchy="true" form="prefix">(</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>μ</mi></mrow><annotation encoding="application/x-tex">E(\bar X)=\mu</annotation></semantics></math>.
+Tính độc lập cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>Var</mo><mrow><mo stretchy="true" form="prefix">(</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>n</mi><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><msup><mi>n</mi><mn>2</mn></msup><mo>=</mo><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mi>n</mi></mrow><annotation encoding="application/x-tex">\operatorname{Var}(\bar X)=n\sigma^2/n^2=\sigma^2/n</annotation></semantics></math>.
+Suy ra
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>E</mi><mo>=</mo><mi>σ</mi><mi>/</mi><msqrt><mi>n</mi></msqrt></mrow><annotation encoding="application/x-tex">SE=\sigma/\sqrt n</annotation></semantics></math>.
+Tăng cỡ mẫu gấp bốn làm sai số chuẩn giảm một nửa. Khi mọi cặp có cùng
+tương quan
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math>,
+công thức hiệp phương sai tổng quát cho
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>Var</mo><mrow><mo stretchy="true" form="prefix">(</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mfrac><msup><mi>σ</mi><mn>2</mn></msup><mi>n</mi></mfrac><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mo>+</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>ρ</mi><mo stretchy="true" form="postfix">]</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">\operatorname{Var}(\bar X)=\frac{\sigma^2}{n}[1+(n-1)\rho].</annotation></semantics></math>
+Công thức độc lập có thể sai: nếu tất cả quan sát là bản sao của cùng
+một biến ngẫu nhiên thì
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\rho=1</annotation></semantics></math>
+và phương sai vẫn là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>σ</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\sigma^2</annotation></semantics></math>
+dù có bao nhiêu bản sao. Để ma trận tương quan đồng nhất hợp lệ, cần
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>1</mn><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>≤</mo><mi>ρ</mi><mo>≤</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-1/(n-1)\le\rho\le1</annotation></semantics></math>
+khi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>&gt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n&gt;1</annotation></semantics></math>.</p>
+<p>Đẳng thức
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∑</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>X</mi><mi>i</mi></msub><mo>−</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mo>∑</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>X</mi><mi>i</mi></msub><mo>−</mo><mi>μ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mi>n</mi><msup><mrow><mo stretchy="true" form="prefix">(</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo>−</mo><mi>μ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\sum(X_i-\bar X)^2=\sum(X_i-\mu)^2-n(\bar X-\mu)^2</annotation></semantics></math>
+cho kỳ vọng tử số
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><msup><mi>σ</mi><mn>2</mn></msup><mo>−</mo><msup><mi>σ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">n\sigma^2-\sigma^2</annotation></semantics></math>.
+Do đó
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>S</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msup><mi>σ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">E(S^2)=\sigma^2</annotation></semantics></math>.
+Đây là chứng minh tính không chệch của phương sai mẫu, không phải của
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math>.</p>
+<h3 id="vi-g-lựa-chọn-mô-hình-phân-phối-mẫu">Lựa chọn mô hình phân phối
+mẫu</h3>
+<p>Nếu tổng thể chuẩn thì
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo>∼</mo><mi>N</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>μ</mi><mo>,</mo><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mi>n</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\bar X\sim N(\mu,\sigma^2/n)</annotation></semantics></math>
+chính xác. Với mẫu độc lập từ tổng thể không chuẩn có phương sai hữu
+hạn, định lý giới hạn trung tâm cho xấp xỉ chuẩn khi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+lớn; cỡ mẫu cần thiết phụ thuộc độ lệch và đuôi phân phối. Guide 2021
+xem
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>&gt;</mo><mn>30</mn></mrow><annotation encoding="application/x-tex">n&gt;30</annotation></semantics></math>
+là đủ trong phép tính CLT ở kỳ thi, nhưng đây không phải bảo đảm phổ
+quát trong nghiên cứu thực tế. Trung bình mẫu không phải một quan sát cá
+thể mới.</p>
+<p>Với tổng thể chuẩn và mẫu độc lập, khoảng tin cậy hai phía cho trung
+bình tổng thể,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>&lt;</mo><mi>C</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">0&lt;C&lt;1</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>=</mo><mn>1</mn><mo>−</mo><mi>C</mi></mrow><annotation encoding="application/x-tex">\alpha=1-C</annotation></semantics></math>:
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>x</mi><mo accent="true">‾</mo></mover><mo>±</mo><msub><mi>z</mi><mrow><mn>1</mn><mo>−</mo><mi>α</mi><mi>/</mi><mn>2</mn></mrow></msub><mfrac><mi>σ</mi><msqrt><mi>n</mi></msqrt></mfrac><mspace width="1.0em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mi>σ</mi><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> đã biết</mtext></mrow><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo></mrow><annotation encoding="application/x-tex">\bar x\pm z_{1-\alpha/2}\frac{\sigma}{\sqrt n}\quad(\sigma\text{ đã biết}),</annotation></semantics></math>
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>x</mi><mo accent="true">‾</mo></mover><mo>±</mo><msub><mi>t</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn><mo>,</mo><mn>1</mn><mo>−</mo><mi>α</mi><mi>/</mi><mn>2</mn></mrow></msub><mfrac><mi>s</mi><msqrt><mi>n</mi></msqrt></mfrac><mspace width="1.0em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mi>σ</mi><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> chưa biết</mtext></mrow><mo>,</mo><mspace width="0.222em"></mspace><mi>n</mi><mo>≥</mo><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">\bar x\pm t_{n-1{,}1-\alpha/2}\frac{s}{\sqrt n}\quad(\sigma\text{ chưa biết},\ n\ge2).</annotation></semantics></math>
+Ở đây
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>
+dùng mẫu số
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n-1</annotation></semantics></math>.
+Phương pháp 95% tạo khoảng chứa trung bình tổng thể cố định trong 95%
+các mẫu lặp lại nếu giả định đúng; không gán xác suất 0,95 cho tham số
+cố định sau khi đã quan sát khoảng. Hai khoảng này không phải khoảng dự
+báo cho cá thể và không khắc phục thiên lệch chọn mẫu. Với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n=1</annotation></semantics></math>,
+phương pháp chưa biết phương sai không xác định. Kiểm tra thiết kế mẫu,
+tính chuẩn (đặc biệt mẫu nhỏ), đơn vị và tính hợp lý trước khi diễn giải
+kết quả GDC.</p>
+<h3 id="vi-g-điều-kiện-tương-quan-độ-chệch-và-độ-chính-xác-mở-rộng">Điều kiện
+tương quan, độ chệch và độ chính xác (mở rộng)</h3>
+<p>Viết
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>ρ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>I</mi><mo>+</mo><mi>ρ</mi><mn>𝟏</mn><msup><mn>𝟏</mn><mi>T</mi></msup></mrow><annotation encoding="application/x-tex">R=(1-\rho)I+\rho\mathbf{1}\mathbf{1}^{T}</annotation></semantics></math>.
+Theo hướng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>𝟏</mn><annotation encoding="application/x-tex">\mathbf{1}</annotation></semantics></math>,
+trị riêng là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>+</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>ρ</mi></mrow><annotation encoding="application/x-tex">1+(n-1)\rho</annotation></semantics></math>;
+theo mọi hướng vuông góc, trị riêng là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mi>ρ</mi></mrow><annotation encoding="application/x-tex">1-\rho</annotation></semantics></math>.
+Ma trận hiệp phương sai phải nửa xác định dương, do đó khi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>&gt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n&gt;1</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>1</mn><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>≤</mo><mi>ρ</mi><mo>≤</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-1/(n-1)\le\rho\le1</annotation></semantics></math>.
+Điều kiện này cũng đủ cho mô hình chuẩn đồng thời, kể cả hai biên suy
+biến. Không thể giữ tương quan âm cố định rồi cho cỡ mẫu tăng vô hạn. Độ
+lệch hiệu chuẩn cộng giống hệt nhau triệt tiêu khi lấy hiệu; độ lệch
+khác nhau thì không nhất thiết. Độ chệch chung cố định khác 0 vẫn là độ
+chệch của trung bình; sai số chung ngẫu nhiên có kỳ vọng 0 làm tăng
+phương sai.</p>
+<p>Với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math>
+lớp độc lập, mỗi lớp
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>
+học sinh, phương sai biên chung
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>σ</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\sigma^2</annotation></semantics></math>
+và tương quan trong lớp
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math>,
+phương sai trung bình chung là
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo>=</mo><mfrac><mrow><mi>K</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>m</mi><msup><mi>σ</mi><mn>2</mn></msup><mo>+</mo><mi>m</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>m</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>ρ</mi><msup><mi>σ</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">]</mo></mrow></mrow><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>K</mi><mi>m</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup></mfrac><mo>=</mo><mfrac><mrow><msup><mi>σ</mi><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mo>+</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>m</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>ρ</mi><mo stretchy="true" form="postfix">]</mo></mrow></mrow><mrow><mi>K</mi><mi>m</mi></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">V=\frac{K[m\sigma^2+m(m-1)\rho\sigma^2]}{(Km)^2}=\frac{\sigma^2[1+(m-1)\rho]}{Km}.</annotation></semantics></math>
+Với tổng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mi>K</mi><mi>m</mi></mrow><annotation encoding="application/x-tex">N=Km</annotation></semantics></math>
+cố định và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\rho&gt;0</annotation></semantics></math>,
+lớp nhỏ hơn cho độ chính xác cao hơn theo mô hình này, nhưng không nhất
+thiết giảm chi phí hoặc thiên lệch chọn mẫu. Mô hình đòi hỏi lớp có kích
+thước bằng nhau và độc lập. Khi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\rho=0</annotation></semantics></math>,
+công thức trở về
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">\sigma^2/N</annotation></semantics></math>.</p>
+<h2 id="vi-g-ví-dụ-có-lời-giải">2. Ví dụ có lời giải</h2>
+<h3 id="vi-g-w1-ahl-khối-lượng-linh-kiện-độc-lập">W1 • AHL • Khối lượng linh
+kiện độc lập</h3>
+<p>Một bộ thiết bị gồm hai cảm biến được chọn độc lập, mỗi cảm biến có
+khối lượng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>40</mn><mo>,</mo><msup><mn>4</mn><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">N(40,4^2)</annotation></semantics></math>
+g và một vỏ chọn độc lập có khối lượng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>120</mn><mo>,</mo><msup><mn>5</mn><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">N(120,5^2)</annotation></semantics></math>
+g. Bao bì nặng đúng 8 g. Tìm phân phối và xác suất tổng khối lượng vượt
+220 g. Giải thích ảnh hưởng của sai số hiệu chuẩn chung.</p>
+<p><strong>Lời giải.</strong> Đặt
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><msub><mi>X</mi><mn>1</mn></msub><mo>+</mo><msub><mi>X</mi><mn>2</mn></msub><mo>+</mo><mi>Y</mi><mo>+</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">T=X_1+X_2+Y+8</annotation></semantics></math>.
+Trung bình là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>40</mn><mo>+</mo><mn>40</mn><mo>+</mo><mn>120</mn><mo>+</mo><mn>8</mn><mo>=</mo><mn>208</mn></mrow><annotation encoding="application/x-tex">40+40+120+8=208</annotation></semantics></math>
+g, phương sai
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>16</mn><mo>+</mo><mn>16</mn><mo>+</mo><mn>25</mn><mo>=</mo><mn>57</mn></mrow><annotation encoding="application/x-tex">16+16+25=57</annotation></semantics></math>
+g<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mn>2</mn></msup><annotation encoding="application/x-tex">^2</annotation></semantics></math>.
+Suy ra
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>∼</mo><mi>N</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>208</mn><mo>,</mo><mn>57</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">T\sim N(208,57)</annotation></semantics></math>,
+SD
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>57</mn></msqrt><mo>=</mo><mn>7</mn><mo>,</mo><mn>55</mn></mrow><annotation encoding="application/x-tex">\sqrt{57}=7{,}55</annotation></semantics></math>
+g. Chuẩn hóa ngưỡng được
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>12</mn><mi>/</mi><msqrt><mn>57</mn></msqrt><mo>=</mo><mn>1</mn><mo>,</mo><mn>589</mn></mrow><annotation encoding="application/x-tex">12/\sqrt{57}=1{,}589</annotation></semantics></math>;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>T</mi><mo>&gt;</mo><mn>220</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>1</mn><mo>−</mo><mi>Φ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>,</mo><mn>589</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>≈</mo><mn>0</mn><mo>,</mo><mn>0560</mn></mrow><annotation encoding="application/x-tex">P(T&gt;220)=1-\Phi(1{,}589)\approx0{,}0560</annotation></semantics></math>.
+Có thể dùng xác suất đuôi trên của phân phối chuẩn trên GDC với trung
+bình 208 và SD
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mn>57</mn></msqrt><annotation encoding="application/x-tex">\sqrt{57}</annotation></semantics></math>.
+Sai số chung gây phụ thuộc dương, làm xuất hiện các số hạng hiệp phương
+sai và thường tăng phương sai ở đây. Không cộng trực tiếp độ lệch chuẩn.
+Mô hình chuẩn cho phép khối lượng âm về mặt toán học nhưng xác suất đó
+rất nhỏ với các tham số này; trong thực tế cần khảo sát đuôi phân phối
+và dữ liệu hiệu chuẩn.</p>
+<h3 id="vi-g-w2-ahl-trung-bình-và-một-chuyến-đi">W2 • AHL • Trung bình và một
+chuyến đi</h3>
+<p>Thời gian các chuyến đi độc lập có phân phối chuẩn, trung bình 34
+phút, SD 6 phút. Với 16 chuyến, tính
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo>&lt;</mo><mn>31</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">P(\bar X&lt;31)</annotation></semantics></math>
+và so với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>X</mi><mo>&lt;</mo><mn>31</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">P(X&lt;31)</annotation></semantics></math>.
+Cần bao nhiêu chuyến để SE không vượt 0,75 phút?</p>
+<p><strong>Lời giải.</strong> Trung bình mẫu có SD
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6</mn><mi>/</mi><mn>4</mn><mo>=</mo><mn>1</mn><mo>,</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">6/4=1{,}5</annotation></semantics></math>
+phút, nên xác suất thứ nhất là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Φ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>−</mi><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0</mn><mo>,</mo><mn>0228</mn></mrow><annotation encoding="application/x-tex">\Phi(-2)=0{,}0228</annotation></semantics></math>.
+Một chuyến có xác suất
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Φ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>−</mi><mn>0</mn><mo>,</mo><mn>5</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0</mn><mo>,</mo><mn>3085</mn></mrow><annotation encoding="application/x-tex">\Phi(-0{,}5)=0{,}3085</annotation></semantics></math>.
+Vì
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6</mn><mi>/</mi><msqrt><mi>n</mi></msqrt><mo>≤</mo><mn>0</mn><mo>,</mo><mn>75</mn></mrow><annotation encoding="application/x-tex">6/\sqrt n\le0{,}75</annotation></semantics></math>,
+suy ra
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>≥</mo><mn>64</mn></mrow><annotation encoding="application/x-tex">n\ge64</annotation></semantics></math>;
+tại biên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>64</mn></mrow><annotation encoding="application/x-tex">n=64</annotation></semantics></math>
+có dấu bằng. Có thể kiểm tra bằng normal CDF với hai SD khác nhau. Sự
+tập trung chuyến đi vào giờ cao điểm có thể phá vỡ tính độc lập; ghi
+thêm chuyến trong cùng ngày chưa chắc đạt độ chính xác danh nghĩa.</p>
+<h3 id="vi-g-w3-ahl-biết-độ-lệch-chuẩn-tổng-thể">W3 • AHL • Biết độ lệch
+chuẩn tổng thể</h3>
+<p>Một quy trình cảm biến ổn định, đã được kiểm chứng, có SD tổng thể
+2,4 mm. Mẫu ngẫu nhiên độc lập 36 số đo từ tổng thể chuẩn có trung bình
+51,2 mm. Lập khoảng tin cậy 95% cho trung bình tổng thể và xem mục tiêu
+52 mm có tương thích không.</p>
+<p><strong>Lời giải.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>E</mi><mo>=</mo><mn>2</mn><mo>,</mo><mn>4</mn><mi>/</mi><mn>6</mn><mo>=</mo><mn>0</mn><mo>,</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">SE=2{,}4/6=0{,}4</annotation></semantics></math>
+mm,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>z</mi><mo>*</mo></msup><mo>=</mo><mn>1</mn><mo>,</mo><mn>959964</mn></mrow><annotation encoding="application/x-tex">z^*=1{,}959964</annotation></semantics></math>,
+biên sai số 0,783986 mm. Khoảng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>50</mn><mo>,</mo><mn>416</mn><mo>;</mo><mn>51</mn><mo>,</mo><mn>984</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(50{,}416;51{,}984)</annotation></semantics></math>
+mm. Giá trị 52 nằm ngay ngoài khoảng khi dùng số chưa làm tròn; làm tròn
+thành 52,0 trước khi so sánh có thể che khuất kết luận. Chức năng
+z-interval cho cùng kết quả. Đây là bằng chứng chống lại giả thuyết
+trung bình đúng bằng 52 ở mức ý nghĩa hai phía 5% tương ứng, với điều
+kiện các giả định đúng; không phải chứng minh có lỗi sản xuất hay dự báo
+từng số đo. Cần kiểm tra lại SD đã biết nếu quy trình thay đổi.</p>
+<h3 id="vi-g-w4-ahl-chưa-biết-độ-lệch-chuẩn-tổng-thể">W4 • AHL • Chưa biết độ
+lệch chuẩn tổng thể</h3>
+<p>Mười phép đo phòng thí nghiệm độc lập từ tổng thể chuẩn có
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>x</mi><mo accent="true">‾</mo></mover><mo>=</mo><mn>18</mn><mo>,</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">\bar x=18{,}6</annotation></semantics></math>
+mg,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mn>1</mn><mo>,</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">s=1{,}5</annotation></semantics></math>
+mg. Tìm khoảng tin cậy 95% và so sánh với cách sai khi thay giá trị tới
+hạn bằng 1,96.</p>
+<p><strong>Lời giải.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mi>f</mi><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">df=9</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>t</mi><mo>*</mo></msup><mo>=</mo><mn>2</mn><mo>,</mo><mn>262157</mn></mrow><annotation encoding="application/x-tex">t^*=2{,}262157</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>E</mi><mo>=</mo><mn>1</mn><mo>,</mo><mn>5</mn><mi>/</mi><msqrt><mn>10</mn></msqrt><mo>=</mo><mn>0</mn><mo>,</mo><mn>474342</mn></mrow><annotation encoding="application/x-tex">SE=1{,}5/\sqrt{10}=0{,}474342</annotation></semantics></math>
+mg. Biên sai số 1,073 mg; khoảng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>17</mn><mo>,</mo><mn>527</mn><mo>;</mo><mn>19</mn><mo>,</mo><mn>673</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(17{,}527;19{,}673)</annotation></semantics></math>
+mg. Dùng z sai cho biên 0,930 mg và khoảng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>17</mn><mo>,</mo><mn>670</mn><mo>;</mo><mn>19</mn><mo>,</mo><mn>530</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(17{,}670;19{,}530)</annotation></semantics></math>
+mg; khoảng hẹp hơn bỏ qua sự bất định khi ước lượng SD. Dùng t-interval
+một mẫu từ thống kê tóm tắt. Nếu có số đo gốc, kiểm tra đồ thị xác suất
+chuẩn. Khoảng quan sát không được thiết kế để chứa 95% phép đo cá
+thể.</p>
+<h3 id="vi-g-w5-mở-rộng-độ-chính-xác-khi-có-phụ-thuộc-dạng-p3">W5 • Mở rộng •
+Độ chính xác khi có phụ thuộc (dạng P3)</h3>
+<p>Chương trình quan trắc nước cần khoảng 95% có nửa độ rộng không quá
+0,50 mg/L. Giả sử SD biên đã biết là 3 mg/L và số đo chuẩn. (a) Tìm cỡ
+mẫu độc lập nhỏ nhất. (b) Giả sử mọi cặp có tương quan 0,04. Tìm giới
+hạn nửa độ rộng khi cỡ mẫu tăng và xét tính khả thi. (c) Đề xuất thiết
+kế lấy mẫu tốt hơn.</p>
+<p><strong>Lời giải.</strong> (a)
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>≥</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>,</mo><mn>959964</mn><mo>⋅</mo><mn>3</mn><mi>/</mi><mn>0</mn><mo>,</mo><mn>5</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>138</mn><mo>,</mo><mn>293</mn></mrow><annotation encoding="application/x-tex">n\ge(1{,}959964\cdot3/0{,}5)^2=138{,}293</annotation></semantics></math>,
+nên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>139</mn></mrow><annotation encoding="application/x-tex">n=139</annotation></semantics></math>.
+Kiểm tra 138 không đạt còn 139 đạt. (b) Với phân phối chuẩn đồng thời và
+tương quan đã biết, nửa độ rộng chính xác là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>1</mn><mo>,</mo><mn>959964</mn><mo>⋅</mo><mn>3</mn><msqrt><mrow><mn>0</mn><mo>,</mo><mn>04</mn><mo>+</mo><mn>0</mn><mo>,</mo><mn>96</mn><mi>/</mi><mi>n</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">H(n)=1{,}959964\cdot3\sqrt{0{,}04+0{,}96/n}</annotation></semantics></math>.
+Giới hạn bằng 1,176 mg/L, lớn hơn 0,50. Vậy không có cỡ mẫu hữu hạn nào
+đạt. Giả định độc lập sai tạo ra độ chính xác giả. (c) Lấy mẫu ở các
+ngày hoặc địa điểm độc lập, ngẫu nhiên hóa thời điểm, dùng nghiên cứu
+pilot để ước lượng biến thiên trong cụm và giữa cụm. Tính độc lập phải
+được biện minh, không thể suy ra từ số dòng dữ liệu. Tổng quát, điều
+kiện khả thi là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>&gt;</mo><msup><mi>z</mi><mo>*</mo></msup><mi>σ</mi><msqrt><mi>ρ</mi></msqrt></mrow><annotation encoding="application/x-tex">h&gt;z^*\sigma\sqrt\rho</annotation></semantics></math>
+với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>&lt;</mo><mi>ρ</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">0&lt;\rho&lt;1</annotation></semantics></math>;
+dấu bằng không thể đạt với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+hữu hạn. Khi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\rho=0</annotation></semantics></math>,
+quay về công thức độc lập. Đây là phép tính thiết kế theo mô hình, không
+phải bằng chứng tương quan thật bằng 0,04.</p>
+<h3 id="vi-g-w6-ahl-hai-thành-phần-điểm">W6 • AHL • Hai thành phần điểm</h3>
+<p>Hai điểm độc lập
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mo>,</mo><mi>Y</mi></mrow><annotation encoding="application/x-tex">X,Y</annotation></semantics></math>
+có trung bình 70, 80 và độ lệch chuẩn 5, 10 tương ứng. Tìm trung bình và
+độ lệch chuẩn của
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><mn>0.6</mn><mi>X</mi><mo>+</mo><mn>0.4</mn><mi>Y</mi></mrow><annotation encoding="application/x-tex">S=0.6X+0.4Y</annotation></semantics></math>.</p>
+<p><strong>Lời giải.</strong> Tính tuyến tính cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>S</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>42</mn><mo>+</mo><mn>32</mn><mo>=</mo><mn>74</mn></mrow><annotation encoding="application/x-tex">E(S)=42+32=74</annotation></semantics></math>.
+Khi nhân độ lệch với trọng số, bình phương độ lệch được nhân với bình
+phương trọng số. Do độc lập, số hạng chéo có kỳ vọng bằng 0. Vậy
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>S</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msup><mn>3</mn><mn>2</mn></msup><mo>+</mo><msup><mn>4</mn><mn>2</mn></msup><mo>=</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">\mathrm{Var}(S)=3^2+4^2=25</annotation></semantics></math>,
+độ lệch chuẩn bằng 5. Kết quả 7 khi cộng các độ lệch chuẩn theo trọng số
+chỉ đúng nếu tương quan dương hoàn hảo.</p>
+<h3 id="vi-g-w7-mở-rộng-hai-lần-đo-trên-cùng-thiết-bị">W7 • Mở rộng • Hai lần
+đo trên cùng thiết bị</h3>
+<p>Hai số đo
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mo>,</mo><mi>Y</mi></mrow><annotation encoding="application/x-tex">X,Y</annotation></semantics></math>
+có độ lệch chuẩn 4 và 3 mm, hệ số tương quan 0.5. So sánh độ lệch chuẩn
+của
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mo>−</mo><mi>Y</mi></mrow><annotation encoding="application/x-tex">X-Y</annotation></semantics></math>
+với trường hợp độc lập.</p>
+<p><strong>Lời giải.</strong> Khai triển bình phương hiệu hai độ lệch so
+với trung bình cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>X</mi><mo>−</mo><mi>Y</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>16</mn><mo>+</mo><mn>9</mn><mo>−</mo><mn>2</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>0.5</mn><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>4</mn><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>3</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">\mathrm{Var}(X-Y)=16+9-2(0.5)(4)(3)=13</annotation></semantics></math>.
+Độ lệch chuẩn là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>13</mn></msqrt><mo>≈</mo><mn>3.61</mn></mrow><annotation encoding="application/x-tex">\sqrt{13}\approx3.61</annotation></semantics></math>
+mm so với 5 mm khi độc lập. Lấy hiệu loại bỏ độ lệch hiệu chuẩn cộng
+giống hệt nhau.</p>
+<h3 id="vi-g-w8-ahl-cảnh-báo-theo-lô">W8 • AHL • Cảnh báo theo lô</h3>
+<p>Thể tích rót vào từng chai độc lập, phân phối chuẩn với trung bình
+500 mL và độ lệch chuẩn 8 mL. Máy báo động nếu trung bình của 16 chai
+dưới 497 mL. Tính xác suất báo động.</p>
+<p><strong>Lời giải.</strong> Trung bình mẫu có độ lệch chuẩn
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8</mn><mi>/</mi><msqrt><mn>16</mn></msqrt><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">8/\sqrt{16}=2</annotation></semantics></math>
+mL. Chuẩn hóa cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo>&lt;</mo><mn>497</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>Φ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>−</mi><mn>1.5</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0.0668</mn></mrow><annotation encoding="application/x-tex">P(\bar X&lt;497)=\Phi(-1.5)=0.0668</annotation></semantics></math>.
+Kiểm tra bằng hàm phân phối tích lũy chuẩn với cận trên 497, trung bình
+500 và độ lệch chuẩn 2. Nhập 8 sẽ cho xác suất ứng với một chai.</p>
+<h3 id="vi-g-w9-ahl-biết-độ-lệch-chuẩn-của-quy-trình">W9 • AHL • Biết độ lệch
+chuẩn của quy trình</h3>
+<p>Mẫu ngẫu nhiên gồm 64 phép đo độc lập từ tổng thể chuẩn có trung bình
+102 g. Độ lệch chuẩn tổng thể là 12 g. Hãy ước lượng trung bình với độ
+tin cậy 95%.</p>
+<p><strong>Lời giải.</strong> Vùng giữa 95% của phân phối chuẩn tắc để
+lại xác suất 0.025 ở mỗi đuôi. Do đó
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo>=</mo><mn>1.960</mn></mrow><annotation encoding="application/x-tex">z=1.960</annotation></semantics></math>
+và khoảng ước lượng là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>102</mn><mo>±</mo><mn>1.960</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>12</mn><mi>/</mi><mn>8</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>99.06</mn><mo>,</mo><mn>104.94</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">102\pm1.960(12/8)=[99.06{,}104.94]</annotation></semantics></math>
+g. Khi lặp lại việc lấy mẫu, khoảng 95% số khoảng dựng theo cách này
+chứa trung bình tổng thể cố định.</p>
+<h3 id="vi-g-w10-ahl-mức-tăng-trong-từng-cặp">W10 • AHL • Mức tăng trong từng
+cặp</h3>
+<p>Chín học sinh được chọn ngẫu nhiên độc lập làm hai bài kiểm tra. Mức
+tăng điểm có phân phối chuẩn, trung bình mẫu 4 điểm và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">s=6</annotation></semantics></math>.
+Khoảng tin cậy 95% có loại trừ mức tăng trung bình bằng 0 không?</p>
+<p><strong>Lời giải.</strong> Dùng chín hiệu điểm, mỗi học sinh đóng góp
+một hiệu. Với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mi>f</mi><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">df=8</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>t</mi><mn>0.975</mn></msub><mo>=</mo><mn>2.306</mn></mrow><annotation encoding="application/x-tex">t_{0.975}=2.306</annotation></semantics></math>.
+Khoảng là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>±</mo><mn>2.306</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>6</mn><mi>/</mi><mn>3</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>≈</mo><mrow><mo stretchy="true" form="prefix">[</mo><mi>−</mi><mn>0.61</mn><mo>,</mo><mn>8.61</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">4\pm2.306(6/3)\approx[-0.61{,}8.61]</annotation></semantics></math>
+điểm. Giá trị 0 vẫn phù hợp với dữ liệu. Khoảng cũng chứa những mức tăng
+đáng kể nên chưa thể kết luận điểm không thay đổi.</p>
+<h2 id="vi-g-thực-hành-máy-tính-đồ-họa">3. Thực hành máy tính đồ họa</h2>
+<p>Tái lập W3, W4 bằng thống kê tóm tắt. TI-Nspire CX II: Lists &amp;
+Spreadsheets hoặc Calculator, Statistics → Confidence Intervals → z
+Interval / t Interval; chọn nhập thống kê tóm tắt. Nhập
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math>
+đã biết với z,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>
+mẫu với t, trung bình,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>,
+mức 0,95; đọc hai cận. Casio fx-CG50: STAT → F4 (INTR) → F1 (Z) hoặc F2
+(t) → F1 (1-SAMPLE), chọn nhập Variable, nhập tham số, Execute/CALC.
+TI-84 Plus CE: STAT → TESTS → ZInterval hoặc TInterval, Inpt: Stats,
+nhập tham số, Calculate. Tên menu có thể thay đổi theo hệ điều hành;
+hướng dẫn đã đối chiếu tài liệu, chưa kiểm tra máy thật. So sánh cận W3
+và W4 với phép tính tay, giữ số trung gian chưa làm tròn và ghi rõ giả
+định mô hình.</p>
+<h2 id="vi-g-vận-dụng-và-đánh-giá">4. Vận dụng và đánh giá</h2>
+<p>Trước khi dùng công nghệ, xác định tham số đích, phân biệt SD đã biết
+và SD ước lượng, viết phân phối hoặc công thức khoảng, biện minh tính
+độc lập. Sau khi dùng công nghệ, diễn giải cận theo ngữ cảnh, thử trường
+hợp biên, nêu ít nhất một nguy cơ ảnh hưởng giá trị suy luận. A/B/C
+trong bộ bài tập là mức độ yêu cầu tư duy nội bộ, không phải ngưỡng điểm
+IB. Bài làm hướng tới Grade 7 cần kết hợp tính toán chính xác và lập
+luận mô hình có căn cứ, thay vì chỉ chụp màn hình máy tính.</p>
+<p>Nguồn: International Baccalaureate Organization (2019, cập nhật
+2020), <em>Mathematics: applications and interpretation guide</em>, thi
+lần đầu 2021, trang in 60–61, AHL 4.14–4.16. <a
+href="https://www.ibo.org/globalassets/new-structure/university-admission/pdfs/dp-mathematics-applications-and-interpretation-guide-en.pdf#page=66">Guide
+chính thức</a>. Ví dụ được biên soạn mới; chưa xác minh mã câu hỏi đề
+thi lịch sử cho bản này.</p>
+<h1 id="vi-q-chương-19-bài-tập-độc-lập-và-lời-giải">Chương 19 | Bài tập độc
+lập và lời giải</h1>
+<p><strong>V-TALENT 2045 • Toán AI HL • V2.0.13 • TS. Đặng Minh
+Tuấn</strong></p>
+<p>Tự giải trước khi xem đáp án. Mọi bài toán là tình huống giả định
+được biên soạn mới. A = nền tảng, B = vận dụng, C = chuyển giao/điều
+tra; không phải ngưỡng điểm IB. Khi đề cho tính chuẩn, sử dụng mô hình
+chuẩn độc lập nếu không có giả định khác; giữ số chưa làm tròn đến bước
+cuối.</p>
+<h2 id="vi-q-đề-bài">Đề bài</h2>
+<h3 id="vi-q-p1-a-đổi-đơn-vị-ahl">P1 • A • Đổi đơn vị (AHL)</h3>
+<p>Nhiệt độ
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math>
+có trung bình 20 °C và SD 3 °C. Đặt
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>=</mo><mn>1</mn><mo>,</mo><mn>8</mn><mi>X</mi><mo>+</mo><mn>32</mn></mrow><annotation encoding="application/x-tex">Y=1{,}8X+32</annotation></semantics></math>
+theo °F. Tìm trung bình, phương sai và SD của
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Y</mi><annotation encoding="application/x-tex">Y</annotation></semantics></math>.
+Vì sao 32 không xuất hiện trong phương sai?</p>
+<h3 id="vi-q-p2-a-tải-trọng-độc-lập-ahl">P2 • A • Tải trọng độc lập
+(AHL)</h3>
+<p>Hai tải trọng chuẩn độc lập có trung bình 30 và 45 kg, SD 2 và 4 kg.
+Tìm phân phối tổng và xác suất tổng vượt 80 kg.</p>
+<h3 id="vi-q-p3-a-trung-bình-mẫu-ahl">P3 • A • Trung bình mẫu (AHL)</h3>
+<p>Tổng thể chiều dài dây cáp chuẩn có trung bình 12 m, SD 0,8 m. Với 25
+quan sát độc lập, tìm sai số chuẩn và xác suất trung bình mẫu dưới 11,8
+m. Xác suất này có bằng tỷ lệ dây cáp cá thể dưới 11,8 m không?</p>
+<h3 id="vi-q-p4-a-phương-sai-mẫu-không-chệch-ahl">P4 • A • Phương sai mẫu
+không chệch (AHL)</h3>
+<p>Bốn quan sát từ một tổng thể chuẩn giả định là 7, 9, 10 và 14 cm.
+Tính trung bình mẫu và ước lượng không chệch của phương sai tổng thể. So
+sánh khi chia cho 4. Ước lượng quan sát có nhất thiết bằng phương sai
+tổng thể chưa biết không?</p>
+<h3 id="vi-q-p5-b-khoảng-tin-cậy-khi-biết-sd-ahl">P5 • B • Khoảng tin cậy khi
+biết SD (AHL)</h3>
+<p>Quy trình hiệu chuẩn sinh số đo chuẩn độc lập. SD đã biết là 8 đơn
+vị; mẫu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>64</mn></mrow><annotation encoding="application/x-tex">n=64</annotation></semantics></math>
+có trung bình 102 đơn vị. Lập khoảng tin cậy 90% và xem có chứa 100
+không. Khoảng 99% có chứa 100 không?</p>
+<h3 id="vi-q-p6-b-khoảng-tin-cậy-khi-chưa-biết-sd-ahl">P6 • B • Khoảng tin
+cậy khi chưa biết SD (AHL)</h3>
+<p>Mẫu ngẫu nhiên độc lập 16 quan sát chuẩn về thời gian hồi phục có
+trung bình 9,4 phút và SD mẫu 2,0 phút. Tìm khoảng t 95%. Giải thích vì
+sao không thể dùng giá trị tới hạn chuẩn dựa trên thông tin đề bài.</p>
+<h3 id="vi-q-p7-b-clt-và-thời-gian-chờ-ahl">P7 • B • CLT và thời gian chờ
+(AHL)</h3>
+<p>Các thời gian chờ độc lập có phân phối lệch phải với trung bình 5
+phút, SD 4 phút. Với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">n=100</annotation></semantics></math>,
+xấp xỉ
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo>&gt;</mo><mn>5</mn><mo>,</mo><mn>6</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">P(\bar X&gt;5{,}6)</annotation></semantics></math>.
+Giải thích vì sao chỉ là xấp xỉ và nêu một tình huống có thể làm phép
+tính sai dù cỡ mẫu lớn.</p>
+<h3 id="vi-q-p8-b-thiết-kế-độ-chính-xác-mở-rộng">P8 • B • Thiết kế độ chính
+xác (mở rộng)</h3>
+<p>Với số đo chuẩn độc lập có SD đã biết 7 g, tìm cỡ mẫu nguyên nhỏ nhất
+sao cho nửa độ rộng khoảng 95% không quá 1,2 g. So sánh cỡ mẫu cần thiết
+ở mức 99%. Giải thích đánh đổi và kiểm tra hai biên số nguyên.</p>
+<h3 id="vi-q-p9-c-phép-đo-có-trọng-số-mở-rộng">P9 • C • Phép đo có trọng số
+(mở rộng)</h3>
+<p>Hai thiết bị đo chuẩn độc lập, không chệch, cùng đo chiều dài cố định
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>θ</mi><annotation encoding="application/x-tex">\theta</annotation></semantics></math>,
+có SD 2 cm và 4 cm. Đặt
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Z</mi><mo>=</mo><mi>w</mi><mi>X</mi><mo>+</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>w</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>Y</mi></mrow><annotation encoding="application/x-tex">Z=wX+(1-w)Y</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>≤</mo><mi>w</mi><mo>≤</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">0\le w\le1</annotation></semantics></math>.
+Chứng minh không chệch với mọi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>w</mi><annotation encoding="application/x-tex">w</annotation></semantics></math>,
+tìm trọng số làm phương sai nhỏ nhất bằng hoàn thành bình phương (không
+dùng đạo hàm), so sánh SD tối ưu với trung bình trọng số bằng nhau. Nếu
+thiết bị thứ nhất có độ chệch dương 1 cm thì điều gì thay đổi?</p>
+<h3 id="vi-q-p10-c-quan-sát-theo-cụm-mở-rộng-dạng-p3">P10 • C • Quan sát theo
+cụm (mở rộng dạng P3)</h3>
+<p>Một trường ghi điểm của
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>40</mn></mrow><annotation encoding="application/x-tex">n=40</annotation></semantics></math>
+học sinh cùng một lớp. Theo mô hình chuẩn đồng thời giả định, mỗi điểm
+có SD biên 10 điểm và mọi cặp khác nhau có tương quan 0,10. (a) Suy ra
+SE chính xác của trung bình. (b) So sánh nửa độ rộng khoảng 95% theo giả
+định độc lập và theo phụ thuộc đã biết. (c) Tìm cỡ mẫu độc lập hiệu dụng
+bằng cách đồng nhất phương sai. (d) Thêm học sinh cùng lớp có đạt nửa độ
+rộng 2 điểm không? Đề xuất thiết kế; phân biệt độ chính xác theo mô hình
+với tính đại diện tổng thể.</p>
+<h3 id="vi-q-p11-a-mở-rộng-sao-chép-hay-đo-lại">P11 • A • Mở rộng • Sao chép
+hay đo lại?</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mo>,</mo><mi>Y</mi></mrow><annotation encoding="application/x-tex">X,Y</annotation></semantics></math>
+độc lập và cùng có độ lệch chuẩn 2. So sánh độ lệch chuẩn của
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>X</mi></mrow><annotation encoding="application/x-tex">2X</annotation></semantics></math>
+và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mo>+</mo><mi>Y</mi></mrow><annotation encoding="application/x-tex">X+Y</annotation></semantics></math>.</p>
+<h3 id="vi-q-p12-a-mở-rộng-tìm-hệ-số-tương-quan">P12 • A • Mở rộng • Tìm hệ
+số tương quan</h3>
+<p>Hai số đo đều có độ lệch chuẩn 5. Hiệu có độ lệch chuẩn 4. Tìm
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math>.</p>
+<h3 id="vi-q-p13-a-ahl-đuôi-phải">P13 • A • AHL • Đuôi phải</h3>
+<p>Với 36 quan sát độc lập từ tổng thể chuẩn có trung bình 60 và độ lệch
+chuẩn 12, tính
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo>&gt;</mo><mn>64</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">P(\bar X&gt;64)</annotation></semantics></math>.</p>
+<h3 id="vi-q-p14-b-mở-rộng-chi-phí-tăng-độ-chính-xác">P14 • B • Mở rộng • Chi
+phí tăng độ chính xác</h3>
+<p>Khi lấy mẫu độc lập với độ lệch chuẩn đã biết và độ tin cậy cố định,
+cần bao nhiêu quan sát để giảm một nửa biên sai số so với mẫu 25?</p>
+<h3 id="vi-q-p15-b-mở-rộng-cỡ-mẫu-tối-thiểu">P15 • B • Mở rộng • Cỡ mẫu tối
+thiểu</h3>
+<p>Các quan sát chuẩn độc lập có độ lệch chuẩn đã biết bằng 9. Tìm
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+nhỏ nhất để biên sai số ở độ tin cậy 95% không quá 2.</p>
+<h3 id="vi-q-p16-b-ahl-suy-ngược-từ-khoảng-tin-cậy">P16 • B • AHL • Suy ngược
+từ khoảng tin cậy</h3>
+<p>Khoảng tin cậy chuẩn đối xứng 95% là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>45.1</mn><mo>,</mo><mn>54.9</mn><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[45.1{,}54.9]</annotation></semantics></math>
+với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">n=16</annotation></semantics></math>.
+Tìm trung bình mẫu và độ lệch chuẩn tổng thể đã dùng.</p>
+<h3 id="vi-q-p17-b-ahl-năm-số-đo">P17 • B • AHL • Năm số đo</h3>
+<p>Mẫu độc lập từ tổng thể chuẩn gồm
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8</mn><mo>,</mo><mn>9</mn><mo>,</mo><mn>10</mn><mo>,</mo><mn>11</mn><mo>,</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">8{,}9{,}10{,}11{,}12</annotation></semantics></math>.
+Lập khoảng tin cậy 95% cho trung bình khi chưa biết phương sai.</p>
+<h3 id="vi-q-p18-c-mở-rộng-bẫy-khi-lấy-mẫu-theo-lớp">P18 • C • Mở rộng • Bẫy
+khi lấy mẫu theo lớp</h3>
+<p>Có bốn lớp độc lập, mỗi lớp 25 học sinh. Điểm của mỗi em có độ lệch
+chuẩn 10. Mọi cặp trong cùng lớp có tương quan 0.2. Tìm độ lệch chuẩn
+của trung bình chung.</p>
+<h3 id="vi-q-p19-c-mở-rộng-thiết-kế-ước-lượng-có-trọng-số">P19 • C • Mở rộng
+• Thiết kế ước lượng có trọng số</h3>
+<p>Hai ước lượng không chệch độc lập
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>,</mo><mi>B</mi></mrow><annotation encoding="application/x-tex">A,B</annotation></semantics></math>
+của cùng một trung bình có phương sai 4 và 9. Chọn
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>w</mi><annotation encoding="application/x-tex">w</annotation></semantics></math>
+để phương sai của
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mi>A</mi><mo>+</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>w</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>B</mi></mrow><annotation encoding="application/x-tex">wA+(1-w)B</annotation></semantics></math>
+nhỏ nhất.</p>
+<h3 id="vi-q-p20-c-sai-số-hiệu-chuẩn-chung">P20 • C • Sai số hiệu chuẩn
+chung</h3>
+<p>Cảm biến cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>X</mi><mi>i</mi></msub><mo>=</mo><mi>T</mi><mo>+</mo><mi>B</mi><mo>+</mo><msub><mi>E</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">X_i=T+B+E_i</annotation></semantics></math>.
+Các sai số độc lập
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>,</mo><msub><mi>E</mi><mn>1</mn></msub><mo>,</mo><mi>…</mi><mo>,</mo><msub><mi>E</mi><mi>n</mi></msub></mrow><annotation encoding="application/x-tex">B,E_1,\ldots,E_n</annotation></semantics></math>
+có kỳ vọng 0. Độ lệch chuẩn của sai số chung là 2 và của mỗi sai số
+riêng là 6. Trung bình có thể đạt độ lệch chuẩn 2 không? Tìm
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+nhỏ nhất để độ lệch chuẩn không quá 2,5.</p>
+<h3 id="vi-q-p21-c-mở-rộng-dạng-p3-phân-bổ-mẫu">P21 • C • Mở rộng dạng P3 •
+Phân bổ mẫu</h3>
+<p>Một nghiên cứu trường học giả định lấy mẫu 100 học sinh. SD điểm của
+từng em là 10 điểm, tương quan trong lớp 0,2 và các lớp độc lập. So sánh
+phương án 4 lớp mỗi lớp 25 em với 10 lớp mỗi lớp 10 em. Suy ra công thức
+tổng quát với K lớp bằng nhau, mỗi lớp m em; tính biên sai số 95% nếu
+biết hiệp phương sai và các điểm có phân phối chuẩn đồng thời; thảo luận
+tính đại diện.</p>
+<details><summary>Xem lời giải</summary><h2 id="vi-s-lời-giải-chi-tiết">Lời giải chi tiết</h2>
+<h3 id="vi-s-p1">P1</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>Y</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>1</mn><mo>,</mo><mn>8</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>20</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mn>32</mn><mo>=</mo><mn>68</mn></mrow><annotation encoding="application/x-tex">E(Y)=1{,}8(20)+32=68</annotation></semantics></math>
+°F. Phương sai
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>1</mn><mo>,</mo><msup><mn>8</mn><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">(</mo><msup><mn>3</mn><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>29</mn><mo>,</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">=1{,}8^2(3^2)=29{,}16</annotation></semantics></math>
+°F<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mn>2</mn></msup><annotation encoding="application/x-tex">^2</annotation></semantics></math>,
+SD
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>5</mn><mo>,</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">=5{,}4</annotation></semantics></math>
+°F. Cộng hằng số dịch chuyển mọi giá trị như nhau, không làm thay đổi độ
+lệch so với trung bình. Không đổi đơn vị phương sai bằng cách chỉ nhân
+1,8.</p>
+<h3 id="vi-s-p2">P2</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>∼</mo><mi>N</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>75</mn><mo>,</mo><mn>20</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">T\sim N(75,20)</annotation></semantics></math>,
+trung bình 75 kg, SD
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>20</mn></msqrt><mo>=</mo><mn>4</mn><mo>,</mo><mn>472</mn></mrow><annotation encoding="application/x-tex">\sqrt{20}=4{,}472</annotation></semantics></math>
+kg.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>T</mi><mo>&gt;</mo><mn>80</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>1</mn><mo>−</mo><mi>Φ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>5</mn><mi>/</mi><msqrt><mn>20</mn></msqrt><mo stretchy="true" form="postfix">)</mo></mrow><mo>≈</mo><mn>0</mn><mo>,</mo><mn>1318</mn></mrow><annotation encoding="application/x-tex">P(T&gt;80)=1-\Phi(5/\sqrt{20})\approx0{,}1318</annotation></semantics></math>.
+Kiểm tra bằng normal CDF với các tham số này. Nếu tải trọng phụ thuộc,
+cần hiệp phương sai.</p>
+<h3 id="vi-s-p3">P3</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>E</mi><mo>=</mo><mn>0</mn><mo>,</mo><mn>8</mn><mi>/</mi><mn>5</mn><mo>=</mo><mn>0</mn><mo>,</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">SE=0{,}8/5=0{,}16</annotation></semantics></math>
+m.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo>&lt;</mo><mn>11</mn><mo>,</mo><mn>8</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>Φ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>−</mi><mn>1</mn><mo>,</mo><mn>25</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0</mn><mo>,</mo><mn>1056</mn></mrow><annotation encoding="application/x-tex">P(\bar X&lt;11{,}8)=\Phi(-1{,}25)=0{,}1056</annotation></semantics></math>.
+Dây cáp cá thể có
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>X</mi><mo>&lt;</mo><mn>11</mn><mo>,</mo><mn>8</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>Φ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>−</mi><mn>0</mn><mo>,</mo><mn>25</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0</mn><mo>,</mo><mn>4013</mn></mrow><annotation encoding="application/x-tex">P(X&lt;11{,}8)=\Phi(-0{,}25)=0{,}4013</annotation></semantics></math>.
+Khác biệt do phân phối trung bình mẫu tập trung hơn, không phải do thay
+đổi các dây cáp.</p>
+<h3 id="vi-s-p4">P4</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>x</mi><mo accent="true">‾</mo></mover><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>7</mn><mo>+</mo><mn>9</mn><mo>+</mo><mn>10</mn><mo>+</mo><mn>14</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>4</mn><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">\bar x=(7+9+10+14)/4=10</annotation></semantics></math>
+cm. Tổng bình phương độ lệch
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>9</mn><mo>+</mo><mn>1</mn><mo>+</mo><mn>0</mn><mo>+</mo><mn>16</mn><mo>=</mo><mn>26</mn></mrow><annotation encoding="application/x-tex">9+1+0+16=26</annotation></semantics></math>.
+Vậy
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>s</mi><mn>2</mn></msup><mo>=</mo><mn>26</mn><mi>/</mi><mn>3</mn><mo>=</mo><mn>8</mn><mo>,</mo><mn>667</mn></mrow><annotation encoding="application/x-tex">s^2=26/3=8{,}667</annotation></semantics></math>
+cm<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mn>2</mn></msup><annotation encoding="application/x-tex">^2</annotation></semantics></math>;
+chia 4 cho 6,5
+cm<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mn>2</mn></msup><annotation encoding="application/x-tex">^2</annotation></semantics></math>.
+Giá trị sau nhỏ hơn vì ước lượng trung bình làm mất một bậc tự do. Không
+chệch nghĩa là bằng nhau về kỳ vọng qua các mẫu lặp lại, không phải bằng
+nhau ở mẫu này.</p>
+<h3 id="vi-s-p5">P5</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>E</mi><mo>=</mo><mn>8</mn><mi>/</mi><mn>8</mn><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">SE=8/8=1</annotation></semantics></math>
+đơn vị; mức 90% dùng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>z</mi><mo>*</mo></msup><mo>=</mo><mn>1</mn><mo>,</mo><mn>644854</mn></mrow><annotation encoding="application/x-tex">z^*=1{,}644854</annotation></semantics></math>.
+Cận
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>100</mn><mo>,</mo><mn>355</mn><mo>;</mo><mn>103</mn><mo>,</mo><mn>645</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(100{,}355;103{,}645)</annotation></semantics></math>,
+không chứa 100. Mức 99% dùng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>z</mi><mo>*</mo></msup><mo>=</mo><mn>2</mn><mo>,</mo><mn>575829</mn></mrow><annotation encoding="application/x-tex">z^*=2{,}575829</annotation></semantics></math>;
+cận
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>99</mn><mo>,</mo><mn>424</mn><mo>;</mo><mn>104</mn><mo>,</mo><mn>576</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(99{,}424;104{,}576)</annotation></semantics></math>,
+chứa 100. Tăng độ tin cậy làm khoảng rộng hơn nếu giữ cỡ mẫu. Không
+khoảng nào chứng minh một giá trị trung bình là đúng.</p>
+<h3 id="vi-s-p6">P6</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mi>f</mi><mo>=</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">df=15</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>E</mi><mo>=</mo><mn>2</mn><mi>/</mi><mn>4</mn><mo>=</mo><mn>0</mn><mo>,</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">SE=2/4=0{,}5</annotation></semantics></math>
+phút,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>t</mi><mo>*</mo></msup><mo>=</mo><mn>2</mn><mo>,</mo><mn>13145</mn></mrow><annotation encoding="application/x-tex">t^*=2{,}13145</annotation></semantics></math>.
+Biên 1,06572 phút, khoảng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>8</mn><mo>,</mo><mn>334</mn><mo>;</mo><mn>10</mn><mo>,</mo><mn>466</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(8{,}334;10{,}466)</annotation></semantics></math>
+phút. Nhập trung bình 9,4, Sx 2, n 16, độ tin cậy 0,95 vào t-interval
+một mẫu. SD tổng thể chưa biết; thay bằng 1,96 tạo khoảng hẹp giả tạo.
+Tính chuẩn và lấy mẫu độc lập hỗ trợ mô hình t chính xác.</p>
+<h3 id="vi-s-p7">P7</h3>
+<p>CLT cho xấp xỉ
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo>∼</mo><mi>N</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>5</mn><mo>;</mo><mn>0</mn><mo>,</mo><mn>16</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\bar X\sim N(5;0,16)</annotation></semantics></math>
+với SE 0,4 phút.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo>&gt;</mo><mn>5</mn><mo>,</mo><mn>6</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>≈</mo><mn>1</mn><mo>−</mo><mi>Φ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>,</mo><mn>5</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0</mn><mo>,</mo><mn>0668</mn></mrow><annotation encoding="application/x-tex">P(\bar X&gt;5{,}6)\approx1-\Phi(1{,}5)=0{,}0668</annotation></semantics></math>.
+Tổng thể không chuẩn nên phân phối trung bình mẫu nói chung chỉ xấp xỉ
+chuẩn. Đuôi rất nặng, sự phụ thuộc giữa thời gian chờ hoặc quy trình
+thay đổi có thể làm xấp xỉ sai. Nếu mọi quan sát là bản sao hoàn toàn,
+trung bình vẫn có phân phối lệch gốc.</p>
+<h3 id="vi-s-p8">P8</h3>
+<p>Giải
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>z</mi><mo>*</mo></msup><mn>7</mn><mi>/</mi><msqrt><mi>n</mi></msqrt><mo>≤</mo><mn>1</mn><mo>,</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">z^*7/\sqrt n\le1{,}2</annotation></semantics></math>.
+Với 95%,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>,</mo><mn>959964</mn><mo>⋅</mo><mn>7</mn><mi>/</mi><mn>1</mn><mo>,</mo><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>130</mn><mo>,</mo><mn>716</mn></mrow><annotation encoding="application/x-tex">(1{,}959964\cdot7/1{,}2)^2=130{,}716</annotation></semantics></math>,
+nên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>131</mn></mrow><annotation encoding="application/x-tex">n=131</annotation></semantics></math>.
+Với 99%,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mo>,</mo><mn>575829</mn><mo>⋅</mo><mn>7</mn><mi>/</mi><mn>1</mn><mo>,</mo><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>225</mn><mo>,</mo><mn>771</mn></mrow><annotation encoding="application/x-tex">(2{,}575829\cdot7/1{,}2)^2=225{,}771</annotation></semantics></math>,
+nên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>226</mn></mrow><annotation encoding="application/x-tex">n=226</annotation></semantics></math>.
+Tại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>130</mn><mo>,</mo><mn>131</mn></mrow><annotation encoding="application/x-tex">n=130{,}131</annotation></semantics></math>,
+nửa độ rộng xấp xỉ 1,203 và 1,199 g; tại 225,226 xấp xỉ 1,202 và 1,199
+g. Tăng độ tin cậy làm tăng chi phí lấy mẫu nếu giữ độ chính xác; làm
+tròn xuống không đạt ràng buộc.</p>
+<h3 id="vi-s-p9">P9</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>Z</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>w</mi><mi>θ</mi><mo>+</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>w</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>θ</mi><mo>=</mo><mi>θ</mi></mrow><annotation encoding="application/x-tex">E(Z)=w\theta+(1-w)\theta=\theta</annotation></semantics></math>.
+Tính độc lập cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>w</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>4</mn><msup><mi>w</mi><mn>2</mn></msup><mo>+</mo><mn>16</mn><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>w</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>20</mn><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>w</mi><mo>−</mo><mn>0</mn><mo>,</mo><mn>8</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>3</mn><mo>,</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">V(w)=4w^2+16(1-w)^2=20(w-0{,}8)^2+3{,}2</annotation></semantics></math>.
+Nhỏ nhất tại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mo>=</mo><mn>0</mn><mo>,</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">w=0{,}8</annotation></semantics></math>
+thuộc miền cho phép; SD
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mrow><mn>3</mn><mo>,</mo><mn>2</mn></mrow></msqrt><mo>=</mo><mn>1</mn><mo>,</mo><mn>789</mn></mrow><annotation encoding="application/x-tex">\sqrt{3{,}2}=1{,}789</annotation></semantics></math>
+cm. Trọng số bằng nhau cho phương sai 5 và SD
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>5</mn></msqrt><mo>=</mo><mn>2</mn><mo>,</mo><mn>236</mn></mrow><annotation encoding="application/x-tex">\sqrt5=2{,}236</annotation></semantics></math>
+cm. Tại hai đầu mút, SD lần lượt 4 và 2 cm, đều lớn hơn tối ưu. Nếu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math>
+chệch +1 cm thì
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>Z</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>θ</mi><mo>+</mo><mi>w</mi></mrow><annotation encoding="application/x-tex">E(Z)=\theta+w</annotation></semantics></math>,
+tại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mo>=</mo><mn>0</mn><mo>,</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">w=0{,}8</annotation></semantics></math>
+độ chệch là 0,8 cm. Tối ưu phương sai không còn đồng nghĩa tối ưu độ
+chính xác ước lượng: sai số bình phương trung bình gồm cả bình phương độ
+chệch. Cần hiệu chuẩn hoặc điều chỉnh hàm mất mát.</p>
+<h3 id="vi-s-p10">P10</h3>
+<ol type="a">
+<li>Hiệp phương sai
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><msup><mi>σ</mi><mn>2</mn></msup><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">\rho\sigma^2=10</annotation></semantics></math>
+điểm<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mn>2</mn></msup><annotation encoding="application/x-tex">^2</annotation></semantics></math>.
+Phương sai tổng có 40 số hạng đường chéo và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>40</mn><mo>⋅</mo><mn>39</mn></mrow><annotation encoding="application/x-tex">40\cdot39</annotation></semantics></math>
+số hạng ngoài đường chéo; chia
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>40</mn><mn>2</mn></msup><annotation encoding="application/x-tex">40^2</annotation></semantics></math>,
+được
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>E</mi><mo>=</mo><mn>10</mn><msqrt><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>39</mn><mo>⋅</mo><mn>0</mn><mo>,</mo><mn>10</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>40</mn></mrow></msqrt><mo>=</mo><mn>3</mn><mo>,</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">SE=10\sqrt{(1+39\cdot0{,}10)/40}=3{,}5</annotation></semantics></math>
+điểm. (b) SE độc lập
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>10</mn><mi>/</mi><msqrt><mn>40</mn></msqrt><mo>=</mo><mn>1</mn><mo>,</mo><mn>5811</mn></mrow><annotation encoding="application/x-tex">=10/\sqrt{40}=1{,}5811</annotation></semantics></math>,
+nửa độ rộng 3,099; nửa độ rộng hiệu chỉnh
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>,</mo><mn>959964</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>3</mn><mo>,</mo><mn>5</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>6</mn><mo>,</mo><mn>860</mn></mrow><annotation encoding="application/x-tex">1{,}959964(3{,}5)=6{,}860</annotation></semantics></math>
+điểm. (c)
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mi>/</mi><msub><mi>n</mi><mrow><mi>e</mi><mi>f</mi><mi>f</mi></mrow></msub><mo>=</mo><mn>12</mn><mo>,</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">100/n_{eff}=12{,}25</annotation></semantics></math>,
+nên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>n</mi><mrow><mi>e</mi><mi>f</mi><mi>f</mi></mrow></msub><mo>=</mo><mn>40</mn><mi>/</mi><mn>4</mn><mo>,</mo><mn>9</mn><mo>=</mo><mn>8</mn><mo>,</mo><mn>163</mn></mrow><annotation encoding="application/x-tex">n_{eff}=40/4{,}9=8{,}163</annotation></semantics></math>.
+Đây là số tương đương về phương sai, không phải số học sinh thực tế. (d)
+Giới hạn nửa độ rộng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>,</mo><mn>959964</mn><mo>⋅</mo><mn>10</mn><msqrt><mrow><mn>0</mn><mo>,</mo><mn>10</mn></mrow></msqrt><mo>=</mo><mn>6</mn><mo>,</mo><mn>198</mn><mo>&gt;</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">1{,}959964\cdot10\sqrt{0{,}10}=6{,}198&gt;2</annotation></semantics></math>;
+không có
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+hữu hạn thỏa yêu cầu theo mô hình. Lấy mẫu nhiều lớp và trường độc lập,
+xử lý cấu trúc cụm. Khoảng chính xác theo mô hình lớp đang xét không bảo
+đảm lớp đại diện cho tất cả học sinh. Báo cáo thiết kế và kiểm tra độ
+nhạy với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\rho=0</annotation></semantics></math>
+và các giá trị dương hợp lý.</li>
+</ol>
+<h3 id="vi-s-p11">P11</h3>
+<p>Nhân đôi một quan sát làm độ lệch chuẩn tăng lên 4. Với hai quan sát
+độc lập, cộng phương sai cho độ lệch chuẩn của tổng là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mrow><mn>4</mn><mo>+</mo><mn>4</mn></mrow></msqrt><mo>=</mo><mn>2</mn><msqrt><mn>2</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{4+4}=2\sqrt2</annotation></semantics></math>.
+Bản sao không cung cấp thông tin mới.</p>
+<h3 id="vi-s-p12">P12</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>16</mn><mo>=</mo><mn>25</mn><mo>+</mo><mn>25</mn><mo>−</mo><mn>50</mn><mi>ρ</mi></mrow><annotation encoding="application/x-tex">16=25+25-50\rho</annotation></semantics></math>
+nên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mn>34</mn><mi>/</mi><mn>50</mn><mo>=</mo><mn>0.68</mn></mrow><annotation encoding="application/x-tex">\rho=34/50=0.68</annotation></semantics></math>.
+Tương quan dương giúp giải thích vì sao hiệu ít phân tán hơn.</p>
+<h3 id="vi-s-p13">P13</h3>
+<p>Sai số chuẩn bằng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>12</mn><mi>/</mi><mn>6</mn><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">12/6=2</annotation></semantics></math>.
+Ngưỡng cao hơn 60 hai sai số chuẩn nên xác suất bằng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mi>Φ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>≈</mo><mn>0.0228</mn></mrow><annotation encoding="application/x-tex">1-\Phi(2)\approx0.0228</annotation></semantics></math>.</p>
+<h3 id="vi-s-p14">P14</h3>
+<p>Biên sai số tỉ lệ với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><msqrt><mi>n</mi></msqrt></mrow><annotation encoding="application/x-tex">1/\sqrt n</annotation></semantics></math>.
+Giải
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mrow><mn>25</mn><mi>/</mi><mi>n</mi></mrow></msqrt><mo>=</mo><mn>1</mn><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">\sqrt{25/n}=1/2</annotation></semantics></math>
+được
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">n=100</annotation></semantics></math>,
+tức cần thêm 75 quan sát.</p>
+<h3 id="vi-s-p15">P15</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.96</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>9</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><msqrt><mi>n</mi></msqrt><mo>≤</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">1.96(9)/\sqrt n\le2</annotation></semantics></math>
+cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>≥</mo><mn>77.7924</mn></mrow><annotation encoding="application/x-tex">n\ge77.7924</annotation></semantics></math>.
+Làm tròn lên 78. Với 77 quan sát, biên sai số xấp xỉ 2.010, vượt giới
+hạn.</p>
+<h3 id="vi-s-p16">P16</h3>
+<p>Trung điểm là 50 và nửa độ rộng là 4.9. Do
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4.9</mn><mo>=</mo><mn>1.96</mn><mi>σ</mi><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">4.9=1.96\sigma/4</annotation></semantics></math>
+nên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>≈</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">\sigma\approx10</annotation></semantics></math>.</p>
+<h3 id="vi-s-p17">P17</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>x</mi><mo accent="true">‾</mo></mover><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">\bar x=10</annotation></semantics></math>
+và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>s</mi><mn>2</mn></msup><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>4</mn><mo>+</mo><mn>1</mn><mo>+</mo><mn>0</mn><mo>+</mo><mn>1</mn><mo>+</mo><mn>4</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>4</mn><mo>=</mo><mn>2.5</mn></mrow><annotation encoding="application/x-tex">s^2=(4+1+0+1+4)/4=2.5</annotation></semantics></math>.
+Với bốn bậc tự do, khoảng là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn><mo>±</mo><mn>2.7764</mn><msqrt><mrow><mn>2.5</mn><mi>/</mi><mn>5</mn></mrow></msqrt><mo>≈</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>8.04</mn><mo>,</mo><mn>11.96</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">10\pm2.7764\sqrt{2.5/5}\approx[8.04{,}11.96]</annotation></semantics></math>.</p>
+<h3 id="vi-s-p18">P18</h3>
+<p>Mỗi em đóng góp phương sai 100 và có 24 bạn cùng lớp với hiệp phương
+sai từng cặp là 20. Cộng theo cặp có thứ tự cho phương sai trung bình
+chung
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>100</mn><mo>+</mo><mn>24</mn><mo>⋅</mo><mn>20</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><msup><mn>100</mn><mn>2</mn></msup><mo>=</mo><mn>5.8</mn></mrow><annotation encoding="application/x-tex">100(100+24\cdot20)/100^2=5.8</annotation></semantics></math>.
+Độ lệch chuẩn là 2.41, so với 1 nếu tất cả độc lập.</p>
+<h3 id="vi-s-p19">P19</h3>
+<p>Tổng trọng số bằng 1 nên ước lượng vẫn không chệch. Ta có
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><msup><mi>w</mi><mn>2</mn></msup><mo>+</mo><mn>9</mn><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>w</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>13</mn><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>w</mi><mo>−</mo><mn>9</mn><mi>/</mi><mn>13</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>36</mn><mi>/</mi><mn>13</mn></mrow><annotation encoding="application/x-tex">4w^2+9(1-w)^2=13(w-9/13)^2+36/13</annotation></semantics></math>.
+Giá trị nhỏ nhất là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>36</mn><mi>/</mi><mn>13</mn></mrow><annotation encoding="application/x-tex">36/13</annotation></semantics></math>
+tại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mo>=</mo><mn>9</mn><mi>/</mi><mn>13</mn></mrow><annotation encoding="application/x-tex">w=9/13</annotation></semantics></math>.
+Ước lượng chính xác hơn được gán trọng số lớn hơn.</p>
+<h3 id="vi-s-p20">P20</h3>
+<p>Với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math>
+cố định,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo>=</mo><mi>T</mi><mo>+</mo><mi>B</mi><mo>+</mo><mover><mi>E</mi><mo accent="true">‾</mo></mover></mrow><annotation encoding="application/x-tex">\bar X=T+B+\bar E</annotation></semantics></math>.
+Chỉ phương sai của số hạng cuối giảm, nên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>4</mn><mo>+</mo><mn>36</mn><mi>/</mi><mi>n</mi><mo>&gt;</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">\mathrm{Var}(\bar X)=4+36/n&gt;4</annotation></semantics></math>.
+Điều kiện
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>36</mn><mi>/</mi><mi>n</mi><mo>≤</mo><mn>2.25</mn></mrow><annotation encoding="application/x-tex">36/n\le2.25</annotation></semantics></math>
+cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>≥</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">n\ge16</annotation></semantics></math>.
+Muốn xuống dưới 2 phải giảm sai số chung.</p>
+<h3 id="vi-s-p21">P21</h3>
+<p>Trong mỗi lớp có
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>
+số hạng phương sai và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>m</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">m(m-1)</annotation></semantics></math>
+số hạng hiệp phương sai có thứ tự. Vì vậy
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo>=</mo><msup><mi>σ</mi><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mo>+</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>m</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>ρ</mi><mo stretchy="true" form="postfix">]</mo></mrow><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>K</mi><mi>m</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">V=\sigma^2[1+(m-1)\rho]/(Km)</annotation></semantics></math>.
+Hai phương sai là 5,8 và 2,8
+điểm<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mn>2</mn></msup><annotation encoding="application/x-tex">^2</annotation></semantics></math>,
+cho SE 2,408 và 1,673 điểm. Nhân với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>z</mi><mn>.975</mn></msub><annotation encoding="application/x-tex">z_{.975}</annotation></semantics></math>
+cho biên sai số 4,720 và 3,280 điểm. Phương án thứ hai chính xác hơn
+theo giả định, nhưng không tự động đại diện hơn hoặc rẻ hơn. Khi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\rho=0</annotation></semantics></math>,
+hai phương án như nhau; nếu sĩ số khác nhau, dùng trọng số và cấu trúc
+hiệp phương sai thực tế.</p>
+</details></section><p><a href="https://www.ibo.org/globalassets/new-structure/university-admission/pdfs/dp-mathematics-applications-and-interpretation-guide-en.pdf">IB Mathematics AI guide (first assessment 2021)</a></p></main><script>document.querySelectorAll('[data-select]').forEach(b=>b.addEventListener('click',()=>{let l=b.dataset.select;document.documentElement.lang=l;document.querySelectorAll('[data-language]').forEach(s=>s.hidden=s.dataset.language!==l);document.querySelectorAll('[data-select]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));}));</script></body></html>
