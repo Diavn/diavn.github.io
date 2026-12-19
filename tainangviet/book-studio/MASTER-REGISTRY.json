@@ -10,7 +10,7 @@
     "independent_reviewed": 0,
     "in_progress": 2,
     "planned_not_started": 21,
-    "integrated_compiled_drafts": 1,
+    "integrated_compiled_drafts": 2,
     "compiled_drafts": 2
   },
   "sequence": [
@@ -343,8 +343,8 @@
       ],
       "driving_question": "How do mathematicians turn unanswered questions into tractable investigations?",
       "independent_transfer": "Formulate, test and revise an original conjecture; delimit what has been proved.",
-      "status": "compiled_draft",
-      "source_version": "V2.7A Part A",
+      "status": "integrated_compiled_draft",
+      "source_version": "V2.7B integrated A+B",
       "artifact_names": [
         "VTalent_VOL01-C08_V27A_PartA_Private.zip",
         "VTalent_VOL01-C08_V27A_PartA_EN.pdf",
@@ -353,28 +353,34 @@
         "VTalent_VOL01-C08_V27A_Transfer_VI.pdf",
         "VTalent_VOL01-C08_V27A_Mentor_EN.pdf",
         "VTalent_VOL01-C08_V27A_Mentor_VI.pdf",
-        "QA-V27A.md"
+        "QA-V27A.md",
+        "VTalent_VOL01-C08_V27B_Integrated_Private.zip",
+        "VTalent_VOL01-C08_V27B_Integrated_EN.pdf",
+        "VTalent_VOL01-C08_V27B_Integrated_VI.pdf",
+        "QA-V27B.md"
       ],
       "internal_completion": false,
       "external_review": "pending",
-      "next_action": "Develop Part B on two detected erasures and student-led conjecture testing; integrate and conduct full 12-principle review. C05 and C01 gates remain before volume integration.",
+      "next_action": "Final 12-principle scientific/editorial audit; review C05 and recovered C01 before volume integration.",
       "evidence": {
-        "pages_en": 5,
-        "pages_vi": 5,
-        "worked_examples": 5,
-        "graded_tasks": 6,
+        "pages_en": 10,
+        "pages_vi": 10,
+        "worked_examples": 9,
+        "graded_tasks": 12,
         "prerequisite_tasks": 4,
-        "transfer_tasks": 1,
-        "figures": 1,
-        "controlled_transfer_pages_each": 1,
-        "mentor_key_pages_each": 1,
+        "transfer_tasks": 2,
+        "figures": 2,
+        "controlled_transfer_pages_each": 2,
+        "mentor_key_pages_each": 2,
         "reference_checks": 145319,
-        "scope": "Exchange proof, exact one-erasure squared-gap objective, counterexample to equal spacing, three-gap parity optimum, alternate max-gap transfer. Finite exact integer/rational enumeration: 62985 merge, 87 balanced optima, 82160 triple identities, 78 triple optima, 9 named assertions. Six PDFs compiled twice, 14 pages visually inspected as montages. Private Library upload and raw readback byte matched; Drive upload blocked. Part A only; model-assisted checks, no external review or empirical validation.",
+        "scope": "Two-erasure formula, nonconsecutive counterexample, one-surviving-interior parity theorem, real-valued boundary, exact dynamic programming and near-transfer task. 133888 exact-integer assertions and 145319 prior checks rerun. Six PDFs compiled twice; 28 pages inspected, rubric paragraph repaired and re-rendered. Private Library raw byte readback matched. Full chapter review pending; no external validation.",
         "private_package_uploaded": true,
-        "latest_private_store": "Private Library; raw readback byte matched",
+        "latest_private_store": "Private Library; raw byte readback matched",
         "private_raw_readback_sha256_matched": true,
         "latest_drive_upload_verified": false,
-        "external_review": false
+        "external_review": false,
+        "part_b_checks": 133888,
+        "part_a_rerun_checks": 145319
       }
     },
     {
