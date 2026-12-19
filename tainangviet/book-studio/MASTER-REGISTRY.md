@@ -11,7 +11,7 @@ Proposed titles; C01 originals recovered from two intact ZIPs, not re-authored. 
 | VOL01-C03 | Geometry, similarity and invariant structure / Hình học, đồng dạng và cấu trúc bất biến | VOL01-C01, VOL01-C02 | internal_QA_passed |
 | VOL01-C04 | Discrete structures, counting and networks / Cấu trúc rời rạc, đếm và mạng | VOL01-C01 | internal_QA_passed |
 | VOL01-C05 | Probability, conditional information and decisions / Xác suất, thông tin có điều kiện và quyết định | VOL01-C04 | in_progress |
-| VOL01-C06 | Change, accumulation and limiting processes / Biến thiên, tích lũy và giới hạn | VOL01-C02, VOL01-C03 | planned |
+| VOL01-C06 | Change, accumulation and limiting processes / Biến thiên, tích lũy và giới hạn | VOL01-C02, VOL01-C03 | internal_QA_passed |
 | VOL01-C07 | Optimisation, trade-offs and robustness / Tối ưu, đánh đổi và độ vững | VOL01-C02, VOL01-C05, VOL01-C06 | planned |
 | VOL01-C08 | Mathematical synthesis and original inquiry / Tổng hợp toán học và khám phá độc lập | VOL01-C03, VOL01-C04, VOL01-C05, VOL01-C06, VOL01-C07 | planned |
 
@@ -83,3 +83,6 @@ C04 canonical internal review passed: 18 pages EN + 18 VI, 11 worked examples, 1
 
 ## V2.4A checkpoint — 18 December 2026
 C05 Part A compiled, 10 EN + 10 VI pages; 7 examples, 12 exercises, 5 diagrams, one transfer; 4772 reference/document checks. Private ZIP readback verified. 3 chapters internal QA, 4 recovered C01, C05 in progress, 24 planned; 146 latest bilingual pages. Part B and final review pending.
+
+## V2.5C checkpoint — 19 December 2026
+C06 reviewed chapter: 32 latest bilingual master pages, 8 supplemental assessment/mentor pages excluded from inventory. 12 examples, 20 graded exercises, two transfer forms; private Drive raw readback verified. Four internally reviewed chapters, four recovered, one integrated draft in progress (C05), 23 planned, 194 latest bilingual pages. Model-assisted only. Next C07, then master integration subject to C05/C01 gates.

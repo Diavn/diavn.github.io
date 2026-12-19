@@ -6,12 +6,12 @@
   "completion": {
     "planned_total": 32,
     "recovered_drafts": 4,
-    "internally_complete_new_standard": 3,
+    "internally_complete_new_standard": 4,
     "independent_reviewed": 0,
-    "in_progress": 2,
+    "in_progress": 1,
     "planned_not_started": 23,
-    "integrated_compiled_drafts": 2,
-    "compiled_drafts": 2
+    "integrated_compiled_drafts": 1,
+    "compiled_drafts": 1
   },
   "sequence": [
     "VOL01-C02–C08 + integrated master",
@@ -213,8 +213,8 @@
       ],
       "driving_question": "How can infinitely fine steps describe finite change?",
       "independent_transfer": "Use discrete sums and a justified limiting argument to estimate a new accumulated quantity.",
-      "status": "in_progress",
-      "source_version": "V2.5B integrated A+B compiled",
+      "status": "internal_QA_passed",
+      "source_version": "V2.5C reviewed",
       "artifact_names": [
         "VTalent_VOL01-C06_V25A_PartA_Private.zip",
         "VTalent_VOL01-C06_V25A_PartA_EN.pdf",
@@ -223,15 +223,23 @@
         "VTalent_VOL01-C06_V25B_Integrated_Private.zip",
         "VTalent_VOL01-C06_V25B_Integrated_EN.pdf",
         "VTalent_VOL01-C06_V25B_Integrated_VI.pdf",
-        "QA-V25B.md"
+        "QA-V25B.md",
+        "VTalent_VOL01-C06_V25C_Reviewed_Private.zip",
+        "VTalent_VOL01-C06_V25C_Master_EN.pdf",
+        "VTalent_VOL01-C06_V25C_Master_VI.pdf",
+        "VTalent_VOL01-C06_V25C_Transfer_EN.pdf",
+        "VTalent_VOL01-C06_V25C_Transfer_VI.pdf",
+        "VTalent_VOL01-C06_V25C_Mentor_EN.pdf",
+        "VTalent_VOL01-C06_V25C_Mentor_VI.pdf",
+        "QA-V25C.md"
       ],
-      "internal_completion": false,
+      "internal_completion": true,
       "external_review": "pending",
-      "next_action": "Complete final editorial gate and canonical 12-principle map; separate mentor key from secure transfer task; recover private Drive upload when supported. Then C07. Review C01 before volume master.",
+      "next_action": "Preserve V2.5C for VOL01 master. Next author C07; C05 final review and C01 review still required before volume integration. Independent expert, translation and classroom validation pending.",
       "evidence": {
         "pages_en": 16,
         "pages_vi": 16,
-        "worked_examples": 10,
+        "worked_examples": 12,
         "graded_tasks": 20,
         "prerequisite_tasks": 4,
         "transfer_tasks": 2,
@@ -243,8 +251,15 @@
         "external_review": false,
         "part_b_reference_checks": 14516,
         "part_a_rerun_checks": 41714,
-        "latest_private_store": "ChatGPT Library backup; raw readback byte-for-byte matched",
-        "latest_drive_upload_verified": false
+        "latest_private_store": "Private Google Drive (owner-only); exact raw readback verified",
+        "latest_drive_upload_verified": true,
+        "controlled_transfer_pages_each": 2,
+        "mentor_key_pages_each": 2,
+        "revision_reference_document_checks": 2773,
+        "prior_checks_rerun": 56230,
+        "revision_scope": "Two new worked design examples: sampling error-budget inversion and sharp nonnegative envelope. Transfer forms and mentor keys separated; nine prompt-specific evidence criteria. All 12 principles mapped against prior QA standard; six PDFs compiled, 40 rendered pages inspected. 2773 new exact-rational/reference and document checks, 56230 previous checks rerun. Private Drive upload, owner-only metadata and raw byte readback verified. Model-assisted internal review only.",
+        "private_raw_readback_sha256_matched": true,
+        "internal_review": "model-assisted; no independent human review or empirical validation"
       }
     },
     {
