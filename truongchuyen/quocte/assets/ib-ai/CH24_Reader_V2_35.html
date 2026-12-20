@@ -1,0 +1,576 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>V-TALENT CH24 • Integration under uncertainty</title><style>body{font:1.05rem/1.65 system-ui,sans-serif;background:#f7f8fa;color:#1c2532;margin:0}main,header{max-width:850px;margin:auto;padding:1.2rem}header{background:#eef2f5}h1,h2,h3{line-height:1.3;color:#17334b}button,summary{cursor:pointer;font:inherit}button{padding:.45rem .8rem;margin:.2rem;border:1px solid #576574;background:white;border-radius:4px}button[aria-pressed=true]{background:#17334b;color:white}button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #005fcc;outline-offset:3px}details{border:1px solid #aab6c1;padding:.65rem;margin:.5rem 0 1.25rem;background:white}math[display=block]{display:block;overflow-x:auto;padding:.5rem 0}p{overflow-wrap:anywhere}a{color:#0050a0}[hidden]{display:none!important}</style></head><body><header><strong>V-TALENT | CH24 · V2.0.35</strong><div role="group" aria-label="Language / Ngôn ngữ"><button id="b-en" lang="en" aria-pressed="true" onclick="setLang('en')">English</button><button id="b-vi" lang="vi" aria-pressed="false" onclick="setLang('vi')">Tiếng Việt</button></div></header><main><section id="en" lang="en"><h1>CH24 | Integration under
+uncertainty</h1>
+<p>V-TALENT • Dr. Tuan Minh Dang • V2.0.35 • 20 December 2026</p>
+<p><strong>Scope:</strong> 2021–November 2028: SL 5.5 (positive area,
+basic antiderivatives, technology for definite integrals), SL 5.8
+(equal-width trapezoids); AHL 5.11–5.13 (extended integration, signed
+areas and volumes, kinematics). Unequal panels, washers about shifted
+axes and all error theorems here are enrichment. IB’s 3 April 2026
+update removes trapezoidal area approximation from SL for first
+assessment 2029; retain it as enrichment, not 2029 SL exam preparation.
+E3/E4 are confirmed at topic level only; detailed 2029 question mapping
+is pending.</p>
+<h2>1. What is being accumulated?</h2>
+<p>For flow
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">f(t)</annotation></semantics></math>
+in L/min, the net change
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mo>=</mo><msubsup><mo>∫</mo><mi>a</mi><mi>b</mi></msubsup><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><mi>d</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">I=\int_a^b f(t)\,dt</annotation></semantics></math>
+is in L. Throughput is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mo>∫</mo><mi>a</mi><mi>b</mi></msubsup><mrow><mo stretchy="true" form="prefix">|</mo><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">|</mo></mrow><mspace width="0.167em"></mspace><mi>d</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">\int_a^b |f(t)|\,dt</annotation></semantics></math>,
+not
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">|</mo><mi>I</mi><mo stretchy="true" form="postfix">|</mo></mrow><annotation encoding="application/x-tex">|I|</annotation></semantics></math>.
+Split at sign changes; test initial/final storage and physical capacity.
+For a cross-section with outer radius
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math>
+and inner radius
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>≤</mo><mi>r</mi><mo>≤</mo><mi>R</mi></mrow><annotation encoding="application/x-tex">0\le r\le R</annotation></semantics></math>,
+volume is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>π</mi><msubsup><mo>∫</mo><mi>a</mi><mi>b</mi></msubsup><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>R</mi><mn>2</mn></msup><mo>−</mo><msup><mi>r</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><mi>d</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">\pi\int_a^b(R^2-r^2)\,dx</annotation></semantics></math>.
+Squaring the gap ignores the inner radius. These formulas assume the
+cross-sectional geometry is known; isolated radii do not identify the
+intervening shape.</p>
+<h2>2. A sharp
+bound for measured integrals (enrichment)</h2>
+<p>Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>∈</mo><msup><mi>C</mi><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">[</mo><mi>a</mi><mo>,</mo><mi>b</mi><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">f\in C^2[a,b]</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">|</mo><mi>f</mi><mi>″</mi><mo stretchy="true" form="postfix">|</mo></mrow><mo>≤</mo><mi>M</mi></mrow><annotation encoding="application/x-tex">|f&#39;&#39;|\le M</annotation></semantics></math>,
+with nodes
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><msub><mi>x</mi><mn>0</mn></msub><mo>&lt;</mo><mi>⋯</mi><mo>&lt;</mo><msub><mi>x</mi><mi>n</mi></msub><mo>=</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">a=x_0&lt;\cdots&lt;x_n=b</annotation></semantics></math>,
+widths
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>h</mi><mi>i</mi></msub><mo>=</mo><msub><mi>x</mi><mrow><mi>i</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>−</mo><msub><mi>x</mi><mi>i</mi></msub><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">h_i=x_{i+1}-x_i&gt;0</annotation></semantics></math>.
+Observe
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>w</mi><mi>i</mi></msub><mo>=</mo><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>x</mi><mi>i</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><msub><mi>δ</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">w_i=f(x_i)+\delta_i</annotation></semantics></math>
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">|</mo><msub><mi>δ</mi><mi>i</mi></msub><mo stretchy="true" form="postfix">|</mo></mrow><mo>≤</mo><msub><mi>e</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">|\delta_i|\le e_i</annotation></semantics></math>.
+The composite trapezoid estimate is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>w</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msubsup><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>0</mn></mrow><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msubsup><msub><mi>h</mi><mi>i</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>w</mi><mi>i</mi></msub><mo>+</mo><msub><mi>w</mi><mrow><mi>i</mi><mo>+</mo><mn>1</mn></mrow></msub><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">T(w)=\sum_{i=0}^{n-1}h_i(w_i+w_{i+1})/2</annotation></semantics></math>.
+Define positive weights
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ω</mi><mn>0</mn></msub><mo>=</mo><msub><mi>h</mi><mn>0</mn></msub><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">\omega_0=h_0/2</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ω</mi><mi>n</mi></msub><mo>=</mo><msub><mi>h</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msub><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">\omega_n=h_{n-1}/2</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ω</mi><mi>i</mi></msub><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>h</mi><mrow><mi>i</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><msub><mi>h</mi><mi>i</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">\omega_i=(h_{i-1}+h_i)/2</annotation></semantics></math>
+for interior nodes. Then</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">|</mo><mi>T</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>w</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>−</mo><mi>I</mi><mo stretchy="true" form="postfix">|</mo></mrow><mo>≤</mo><mfrac><mi>M</mi><mn>12</mn></mfrac><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>0</mn></mrow><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></munderover><msubsup><mi>h</mi><mi>i</mi><mn>3</mn></msubsup><mo>+</mo><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>0</mn></mrow><mi>n</mi></munderover><msub><mi>ω</mi><mi>i</mi></msub><msub><mi>e</mi><mi>i</mi></msub><mi>.</mi></mrow><annotation encoding="application/x-tex">|T(w)-I|\le \frac{M}{12}\sum_{i=0}^{n-1}h_i^3+\sum_{i=0}^n\omega_i e_i.</annotation></semantics></math></p>
+<p><strong>Proof.</strong> On a panel
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mi>u</mi><mo>,</mo><mi>v</mi><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[u,v]</annotation></semantics></math>,
+integrate by parts twice with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>−</mo><mi>u</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>v</mi><mo>−</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">K(x)=(x-u)(v-x)/2</annotation></semantics></math>,
+which vanishes at both endpoints and has
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mi>″</mi><mo>=</mo><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">K&#39;&#39;=-1</annotation></semantics></math>.
+This gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>f</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>−</mo><msubsup><mo>∫</mo><mi>u</mi><mi>v</mi></msubsup><mi>f</mi><mo>=</mo><msubsup><mo>∫</mo><mi>u</mi><mi>v</mi></msubsup><mi>K</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>f</mi><mi>″</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><mi>d</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">T(f)-\int_u^v f=\int_u^v K(x)f&#39;&#39;(x)\,dx</annotation></semantics></math>.
+Since
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">K\ge0</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mo>∫</mo><mi>u</mi><mi>v</mi></msubsup><mi>K</mi><mo>=</mo><msup><mi>h</mi><mn>3</mn></msup><mi>/</mi><mn>12</mn></mrow><annotation encoding="application/x-tex">\int_u^v K=h^3/12</annotation></semantics></math>,
+the panel error is bounded by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><msup><mi>h</mi><mn>3</mn></msup><mi>/</mi><mn>12</mn></mrow><annotation encoding="application/x-tex">Mh^3/12</annotation></semantics></math>.
+Sum the panels and add
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>w</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>−</mo><mi>T</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>f</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mo>∑</mo><msub><mi>ω</mi><mi>i</mi></msub><msub><mi>δ</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">T(w)-T(f)=\sum\omega_i\delta_i</annotation></semantics></math>.
+The triangle inequality gives the claim. Both signs of equality are
+attainable, over the class of functions and measurements, with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>±</mi><mi>M</mi><msup><mi>x</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">f(x)=\pm Mx^2/2</annotation></semantics></math>
+and all
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>δ</mi><mi>i</mi></msub><mo>=</mo><mi>±</mi><msub><mi>e</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">\delta_i=\pm e_i</annotation></semantics></math>
+of matching sign. This is a uniform worst-case bound, not necessarily
+sharp conditional on a particular observed table. If errors are
+constrained jointly, equality may fail.</p>
+<p>For equal widths and a common error cap
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>e</mi><annotation encoding="application/x-tex">e</annotation></semantics></math>,
+the bound becomes
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo>−</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>3</mn></msup><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>12</mn><msup><mi>n</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mi>e</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo>−</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">M(b-a)^3/(12n^2)+e(b-a)</annotation></semantics></math>.
+Increasing
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+reduces the curvature term but cannot remove the worst-case
+shared-direction sensor bias. For fixed
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+and a global
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math>,
+Jensen’s inequality for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>h</mi><mn>3</mn></msup><annotation encoding="application/x-tex">h^3</annotation></semantics></math>
+shows
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∑</mo><msubsup><mi>h</mi><mi>i</mi><mn>3</mn></msubsup><mo>≥</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo>−</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>3</mn></msup><mi>/</mi><msup><mi>n</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\sum h_i^3\ge (b-a)^3/n^2</annotation></semantics></math>;
+equality occurs at equal widths. Variable curvature bounds or unequal
+measurement errors can change the best design.</p>
+<h2>3. Why observations
+alone are insufficient</h2>
+<p>For any finite node set,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>g</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mi>c</mi><msubsup><mo>∏</mo><mrow><mi>i</mi><mo>=</mo><mn>0</mn></mrow><mi>n</mi></msubsup><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>−</mo><msub><mi>x</mi><mi>i</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">g(x)=f(x)+c\prod_{i=0}^n(x-x_i)^2</annotation></semantics></math>
+has the same samples. The polynomial product has strictly positive
+integral on a nondegenerate interval. By varying
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>
+the true integral can change arbitrarily, even while the samples remain
+fixed. A verified curvature bound, physical model or additional
+assumptions are essential. A fine mesh alone does not certify an error
+bound.</p>
+<h2>4. Worked examples</h2>
+<h3>E6 (B): A flow measurement
+certificate</h3>
+<p>On
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>0</mn><mo>,</mo><mn>6</mn><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[0,6]</annotation></semantics></math>
+min, suppose
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">|</mo><mi>f</mi><mi>″</mi><mo stretchy="true" form="postfix">|</mo></mrow><mo>≤</mo><mn>0.4</mn></mrow><annotation encoding="application/x-tex">|f&#39;&#39;|\le0.4</annotation></semantics></math>
+L/min<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mn>3</mn></msup><annotation encoding="application/x-tex">^3</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>=</mo><mn>0.1</mn></mrow><annotation encoding="application/x-tex">e=0.1</annotation></semantics></math>
+L/min and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">n=6</annotation></semantics></math>
+equal panels. The estimate is 24 L. Curvature contributes at most
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.4</mn><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>6</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>3</mn></msup><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>12</mn><mo>⋅</mo><mn>36</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0.2</mn></mrow><annotation encoding="application/x-tex">0.4(6)^3/(12\cdot36)=0.2</annotation></semantics></math>
+L; measurement contributes
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.6</mn><annotation encoding="application/x-tex">0.6</annotation></semantics></math>
+L. Thus
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>23.2</mn><mo>,</mo><mn>24.8</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">I\in[23.2,24.8]</annotation></semantics></math>
+L. A requirement of at least 23 L is certified, but 24 L is not. If
+tolerance is 0.65 L, solve
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>7.2</mn><mi>/</mi><msup><mi>n</mi><mn>2</mn></msup><mo>+</mo><mn>0.6</mn><mo>≤</mo><mn>0.65</mn></mrow><annotation encoding="application/x-tex">7.2/n^2+0.6\le0.65</annotation></semantics></math>,
+so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>≥</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">n\ge12</annotation></semantics></math>.
+A tolerance below 0.6 L cannot be certified by increasing
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+under this model.</p>
+<h3>E7 (B): Unequal panels</h3>
+<p>At
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">t=0,1,3</annotation></semantics></math>
+h observe powers 2, 4, 3 kW; caps are 0.1, 0.2, 0.1 kW. Take
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>=</mo><mn>0.6</mn></mrow><annotation encoding="application/x-tex">M=0.6</annotation></semantics></math>
+kW/h<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mn>2</mn></msup><annotation encoding="application/x-tex">^2</annotation></semantics></math>.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mn>3</mn><mo>+</mo><mn>7</mn><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">T=3+7=10</annotation></semantics></math>
+kWh. Weights are
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>0.5</mn><mo>,</mo><mn>1.5</mn><mo>,</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(0.5,1.5,1)</annotation></semantics></math>
+h; measurement term
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.45</mn><annotation encoding="application/x-tex">0.45</annotation></semantics></math>
+kWh; curvature term
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.6</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>8</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>12</mn><mo>=</mo><mn>0.45</mn></mrow><annotation encoding="application/x-tex">0.6(1+8)/12=0.45</annotation></semantics></math>
+kWh. Hence
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>9.1</mn><mo>,</mo><mn>10.9</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">I\in[9.1,10.9]</annotation></semantics></math>
+kWh. Equal-width formula is invalid for these readings.</p>
+<h3>E8 (C): Volume and radius
+uncertainty</h3>
+<p>A cylinder of length 4 m has measured radius 2 m with uniform cap
+0.05 m and constant true radius. Since volume increases in nonnegative
+radius, the exact interval is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">[</mo><mn>4</mn><mi>π</mi><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1.95</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>,</mo><mn>4</mn><mi>π</mi><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>2.05</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>15.21</mn><mi>π</mi><mo>,</mo><mn>16.81</mn><mi>π</mi><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">[4\pi(1.95)^2,4\pi(2.05)^2]=[15.21\pi,16.81\pi]</annotation></semantics></math>
+m<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mn>3</mn></msup><annotation encoding="application/x-tex">^3</annotation></semantics></math>.
+The first-order estimate
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>16</mn><mi>π</mi><mo>±</mo><mn>0.8</mn><mi>π</mi></mrow><annotation encoding="application/x-tex">16\pi\pm0.8\pi</annotation></semantics></math>
+omits the quadratic contribution
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.01</mn><mi>π</mi></mrow><annotation encoding="application/x-tex">0.01\pi</annotation></semantics></math>
+and misses the upper endpoint. Check by computing end radii rather than
+linearizing. If radius varies along the cylinder, a pointwise envelope
+is needed; a single radius reading is not enough.</p>
+<h2>5. GDC verification
+(proposed workflows)</h2>
+<p>TI-Nspire CX II: Calculator, numerical definite integral template;
+Lists &amp; Spreadsheet for nodes/values, calculate each panel
+separately and sum. Casio fx-CG50: RUN-MAT integration command or GRAPH
+integral; STAT lists for panel contributions. TI-84 Plus CE: MATH →
+fnInt for a defined function; STAT EDIT then evaluate successive panel
+expressions on home screen. Check
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mo>∫</mo><mn>0</mn><mn>1</mn></msubsup><msup><mi>x</mi><mn>2</mn></msup><mi>d</mi><mi>x</mi><mo>=</mo><mn>1</mn><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">\int_0^1 x^2dx=1/3</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mn>2</mn></msub><mo>=</mo><mn>3</mn><mi>/</mi><mn>8</mn></mrow><annotation encoding="application/x-tex">T_2=3/8</annotation></semantics></math>;
+for E7 calculate individual contributions 3 and 7. Menu wording depends
+on OS; hardware not tested. Numerical agreement does not establish a
+curvature bound.</p>
+<p><strong>Original learning material; no exam questions or locators
+reproduced.</strong> Sources: IB Mathematics AI guide (first assessment
+2021), pp. 65–66, 68; official 2029 update (3 April 2026); 2029 subject
+brief, E3–E4. A/B/C indicate local task demand, not IB grade
+boundaries.</p>
+<h1>CH24 | Independent
+practice and solutions</h1>
+<p>V-TALENT • V2.0.35 • English • All tasks below are enrichment, not
+official exam questions. A/B/C = local demand levels.</p>
+<h2>Questions</h2>
+<p><strong>P11 (A).</strong> A pump has rate
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>2</mn><mo>−</mo><mi>t</mi></mrow><annotation encoding="application/x-tex">r(t)=2-t</annotation></semantics></math>
+L/min for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>≤</mo><mi>t</mi><mo>≤</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">0\le t\le4</annotation></semantics></math>.
+Find net change and throughput. Initial storage is 1 L; show whether the
+model is physically feasible with capacity 2 L.</p>
+<details><summary>Show reasoning</summary><p><strong>P11.</strong> Antiderivative
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>t</mi><mo>−</mo><msup><mi>t</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">2t-t^2/2</annotation></semantics></math>;
+net change
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8</mn><mo>−</mo><mn>8</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">8-8=0</annotation></semantics></math>
+L. The zero at 2 splits inflow 2 L and outflow 2 L, throughput 4 L.
+Storage
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>+</mo><mn>2</mn><mi>t</mi><mo>−</mo><msup><mi>t</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">1+2t-t^2/2</annotation></semantics></math>
+has maximum 3 L at 2 and endpoints 1 L, hence the 2 L capacity is
+violated. Net change alone conceals the violation.</p>
+</details><p><strong>P12 (B).</strong> On
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>0</mn><mo>,</mo><mn>2</mn><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[0,2]</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">f(x)=3x^2+1</annotation></semantics></math>.
+Derive the exact trapezoid error for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+equal panels. Determine the least
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+for error at most
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.02</mn><annotation encoding="application/x-tex">0.02</annotation></semantics></math>.</p>
+<details><summary>Show reasoning</summary><p><strong>P12.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mi>″</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">f&#39;&#39;=6</annotation></semantics></math>.
+On each panel width
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>/</mi><mi>n</mi></mrow><annotation encoding="application/x-tex">2/n</annotation></semantics></math>,
+the quadratic attains the bound
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6</mn><msup><mi>h</mi><mn>3</mn></msup><mi>/</mi><mn>12</mn></mrow><annotation encoding="application/x-tex">6h^3/12</annotation></semantics></math>.
+Total
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>−</mo><mi>I</mi><mo>=</mo><mn>4</mn><mi>/</mi><msup><mi>n</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">T-I=4/n^2</annotation></semantics></math>
+(positive, convex);
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>n</mi><mn>2</mn></msup><mo>≥</mo><mn>200</mn></mrow><annotation encoding="application/x-tex">n^2\ge200</annotation></semantics></math>
+gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">n=15</annotation></semantics></math>.
+At 14 the error exceeds 0.02. Alternative check: expand the sum using
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∑</mo><msup><mi>k</mi><mn>2</mn></msup><mo>=</mo><mi>n</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo>+</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mi>n</mi><mo>+</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>6</mn></mrow><annotation encoding="application/x-tex">\sum k^2=n(n+1)(2n+1)/6</annotation></semantics></math>.</p>
+</details><p><strong>P13 (B).</strong> A 5 h survey has nodes at 0, 2 and 5 h,
+measured rates 4, 6, 5 units/h and caps 0.2, 0.1, 0.3 units/h. Suppose
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">|</mo><mi>f</mi><mi>″</mi><mo stretchy="true" form="postfix">|</mo></mrow><mo>≤</mo><mn>0.4</mn></mrow><annotation encoding="application/x-tex">|f&#39;&#39;|\le0.4</annotation></semantics></math>
+units/h<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mn>3</mn></msup><annotation encoding="application/x-tex">^3</annotation></semantics></math>.
+Compute a certified interval for the total. Would a minimum requirement
+of 25 units be guaranteed?</p>
+<details><summary>Show reasoning</summary><p><strong>P13.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mn>2</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>4</mn><mo>+</mo><mn>6</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>2</mn><mo>+</mo><mn>3</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>6</mn><mo>+</mo><mn>5</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>2</mn><mo>=</mo><mn>26.5</mn></mrow><annotation encoding="application/x-tex">T=2(4+6)/2+3(6+5)/2=26.5</annotation></semantics></math>.
+The node weights are 1, 2.5, 1.5 h. Measurement error
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>0.2</mn><mo>+</mo><mn>0.25</mn><mo>+</mo><mn>0.45</mn><mo>=</mo><mn>0.9</mn></mrow><annotation encoding="application/x-tex">=0.2+0.25+0.45=0.9</annotation></semantics></math>
+units. Curvature term
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>0.4</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>8</mn><mo>+</mo><mn>27</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>12</mn><mo>=</mo><mn>7</mn><mi>/</mi><mn>6</mn></mrow><annotation encoding="application/x-tex">=0.4(8+27)/12=7/6</annotation></semantics></math>
+units. Thus
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>26.5</mn><mo>−</mo><mn>31</mn><mi>/</mi><mn>15</mn><mo>,</mo><mn>26.5</mn><mo>+</mo><mn>31</mn><mi>/</mi><mn>15</mn><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>24.4333</mn><mi>…</mi><mo>,</mo><mn>28.5667</mn><mi>…</mi><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">I\in[26.5-31/15,26.5+31/15]=[24.4333\ldots,28.5667\ldots]</annotation></semantics></math>.
+The bound does not certify at least 25; it does not prove a shortfall
+either. Do not interpret this uniform bound as a probability
+statement.</p>
+</details><p><strong>P14 (C).</strong> A radius profile
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>1</mn><mo>+</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">r(x)=1+x</annotation></semantics></math>
+m for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>≤</mo><mi>x</mi><mo>≤</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">0\le x\le1</annotation></semantics></math>
+m has a pointwise error cap 0.1 m. Give the exact worst-case interval
+for volume assuming any continuous profile in the envelope is feasible.
+Compare with a first-order approximation.</p>
+<details><summary>Show reasoning</summary><p><strong>P14.</strong> The lower and upper profiles
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mo>±</mo></msub><mo>=</mo><mn>1</mn><mo>+</mo><mi>x</mi><mo>±</mo><mn>0.1</mn></mrow><annotation encoding="application/x-tex">r_\pm=1+x\pm0.1</annotation></semantics></math>
+are positive and feasible. Integrate
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>π</mi><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>x</mi><mo>±</mo><mn>0.1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\pi(1+x\pm0.1)^2</annotation></semantics></math>
+on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[0,1]</annotation></semantics></math>.
+Nominal volume is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>7</mn><mi>π</mi><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">7\pi/3</annotation></semantics></math>.
+The first-order radius contribution is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>±</mi><mn>0.3</mn><mi>π</mi></mrow><annotation encoding="application/x-tex">\pm0.3\pi</annotation></semantics></math>
+and the exact quadratic contribution is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.01</mn><mi>π</mi></mrow><annotation encoding="application/x-tex">0.01\pi</annotation></semantics></math>.
+The interval is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>7</mn><mi>/</mi><mn>3</mn><mo>−</mo><mn>0.3</mn><mo>+</mo><mn>0.01</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>π</mi><mo>,</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>7</mn><mi>/</mi><mn>3</mn><mo>+</mo><mn>0.3</mn><mo>+</mo><mn>0.01</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>π</mi><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[(7/3-0.3+0.01)\pi,(7/3+0.3+0.01)\pi]</annotation></semantics></math>
+m<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mn>3</mn></msup><annotation encoding="application/x-tex">^3</annotation></semantics></math>.
+The linear approximation misses the upper endpoint; the pointwise
+monotonicity proves sharpness. If errors are not arbitrary functions,
+re-evaluate the feasible set.</p>
+</details><p><strong>P15 (C, P3-style).</strong> A 4 h sensor has
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>=</mo><mn>0.75</mn></mrow><annotation encoding="application/x-tex">M=0.75</annotation></semantics></math>
+units/h<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mn>3</mn></msup><annotation encoding="application/x-tex">^3</annotation></semantics></math>,
+common cap
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>=</mo><mn>0.08</mn></mrow><annotation encoding="application/x-tex">e=0.08</annotation></semantics></math>
+units/h, and a target tolerance of 0.4 units. Find the least number of
+equal panels that guarantees it. Then examine a second sensor with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>=</mo><mn>0.12</mn></mrow><annotation encoding="application/x-tex">e=0.12</annotation></semantics></math>.
+Explain why comparing two different meshes cannot by itself validate the
+assumed
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math>.</p>
+<details><summary>Show reasoning</summary><p><strong>P15.</strong> The bound is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mi>/</mi><msup><mi>n</mi><mn>2</mn></msup><mo>+</mo><mn>0.32</mn></mrow><annotation encoding="application/x-tex">4/n^2+0.32</annotation></semantics></math>.
+To be at most 0.4,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>n</mi><mn>2</mn></msup><mo>≥</mo><mn>50</mn></mrow><annotation encoding="application/x-tex">n^2\ge50</annotation></semantics></math>
+so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">n=8</annotation></semantics></math>
+(7 fails). The second sensor floor is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>0.12</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0.48</mn></mrow><annotation encoding="application/x-tex">4(0.12)=0.48</annotation></semantics></math>,
+exceeding the target regardless of mesh. For any union of two finite
+node sets, a polynomial bump vanishing at all nodes can change the
+integral. Agreement of meshes does not bound curvature. Independently
+calibrate the sensor and justify curvature from physical constraints or
+independently sampled data; report sensitivity to larger
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math>.</p>
+</details></section><section id="vi" lang="vi" hidden><h1>CH24 | Tích phân trong
+điều kiện bất định</h1>
+<p>V-TALENT • TS. Đặng Minh Tuấn • V2.0.35 • 20/12/2026</p>
+<p><strong>Phạm vi:</strong> Chương trình 2021 đến 11/2028: SL 5.5 (diện
+tích dương, nguyên hàm cơ bản, tích phân xác định bằng công nghệ), SL
+5.8 (hình thang chia đều); AHL 5.11–5.13 (tích phân mở rộng, diện tích
+có dấu và thể tích, động học). Chia khoảng không đều, vành khăn quanh
+trục tịnh tiến và toàn bộ định lý sai số dưới đây là mở rộng. Thông báo
+IB ngày 03/04/2026 loại xấp xỉ diện tích bằng quy tắc hình thang khỏi SL
+từ kỳ thi 05/2029; giữ dưới dạng mở rộng, không dùng luyện thi SL 2029.
+E3/E4 mới được xác nhận ở cấp chủ đề; chưa kiểm phạm vi từng bài năm
+2029.</p>
+<h2>1. Đại lượng nào được tích
+lũy?</h2>
+<p>Với lưu lượng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">f(t)</annotation></semantics></math>
+tính bằng L/phút, độ biến thiên ròng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mo>=</mo><msubsup><mo>∫</mo><mi>a</mi><mi>b</mi></msubsup><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><mi>d</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">I=\int_a^b f(t)\,dt</annotation></semantics></math>
+có đơn vị L. Tổng lượng qua ống là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mo>∫</mo><mi>a</mi><mi>b</mi></msubsup><mrow><mo stretchy="true" form="prefix">|</mo><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">|</mo></mrow><mspace width="0.167em"></mspace><mi>d</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">\int_a^b |f(t)|\,dt</annotation></semantics></math>,
+không phải
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">|</mo><mi>I</mi><mo stretchy="true" form="postfix">|</mo></mrow><annotation encoding="application/x-tex">|I|</annotation></semantics></math>.
+Chia tại điểm đổi dấu; kiểm tra lượng nước ban đầu, cuối và sức chứa
+thực tế. Với tiết diện có bán kính ngoài
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math>
+và trong
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>≤</mo><mi>r</mi><mo>≤</mo><mi>R</mi></mrow><annotation encoding="application/x-tex">0\le r\le R</annotation></semantics></math>,
+thể tích là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>π</mi><msubsup><mo>∫</mo><mi>a</mi><mi>b</mi></msubsup><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>R</mi><mn>2</mn></msup><mo>−</mo><msup><mi>r</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><mi>d</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">\pi\int_a^b(R^2-r^2)\,dx</annotation></semantics></math>.
+Bình phương hiệu hai bán kính bỏ qua bán kính trong. Công thức giả định
+biết hình dạng tiết diện; các bán kính rời rạc không xác định được hình
+dạng giữa chúng.</p>
+<h2>2. Cận sắc của tích phân
+từ số đo (mở rộng)</h2>
+<p>Giả sử
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>∈</mo><msup><mi>C</mi><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">[</mo><mi>a</mi><mo>,</mo><mi>b</mi><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">f\in C^2[a,b]</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">|</mo><mi>f</mi><mi>″</mi><mo stretchy="true" form="postfix">|</mo></mrow><mo>≤</mo><mi>M</mi></mrow><annotation encoding="application/x-tex">|f&#39;&#39;|\le M</annotation></semantics></math>,
+các nút
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><msub><mi>x</mi><mn>0</mn></msub><mo>&lt;</mo><mi>⋯</mi><mo>&lt;</mo><msub><mi>x</mi><mi>n</mi></msub><mo>=</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">a=x_0&lt;\cdots&lt;x_n=b</annotation></semantics></math>,
+độ rộng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>h</mi><mi>i</mi></msub><mo>=</mo><msub><mi>x</mi><mrow><mi>i</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>−</mo><msub><mi>x</mi><mi>i</mi></msub><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">h_i=x_{i+1}-x_i&gt;0</annotation></semantics></math>.
+Quan sát
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>w</mi><mi>i</mi></msub><mo>=</mo><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>x</mi><mi>i</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><msub><mi>δ</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">w_i=f(x_i)+\delta_i</annotation></semantics></math>,
+với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">|</mo><msub><mi>δ</mi><mi>i</mi></msub><mo stretchy="true" form="postfix">|</mo></mrow><mo>≤</mo><msub><mi>e</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">|\delta_i|\le e_i</annotation></semantics></math>.
+Ước lượng hình thang ghép là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>w</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msubsup><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>0</mn></mrow><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msubsup><msub><mi>h</mi><mi>i</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>w</mi><mi>i</mi></msub><mo>+</mo><msub><mi>w</mi><mrow><mi>i</mi><mo>+</mo><mn>1</mn></mrow></msub><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">T(w)=\sum_{i=0}^{n-1}h_i(w_i+w_{i+1})/2</annotation></semantics></math>.
+Đặt trọng số dương
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ω</mi><mn>0</mn></msub><mo>=</mo><msub><mi>h</mi><mn>0</mn></msub><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">\omega_0=h_0/2</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ω</mi><mi>n</mi></msub><mo>=</mo><msub><mi>h</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msub><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">\omega_n=h_{n-1}/2</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ω</mi><mi>i</mi></msub><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>h</mi><mrow><mi>i</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><msub><mi>h</mi><mi>i</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">\omega_i=(h_{i-1}+h_i)/2</annotation></semantics></math>
+tại nút trong. Khi đó</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">|</mo><mi>T</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>w</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>−</mo><mi>I</mi><mo stretchy="true" form="postfix">|</mo></mrow><mo>≤</mo><mfrac><mi>M</mi><mn>12</mn></mfrac><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>0</mn></mrow><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></munderover><msubsup><mi>h</mi><mi>i</mi><mn>3</mn></msubsup><mo>+</mo><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>0</mn></mrow><mi>n</mi></munderover><msub><mi>ω</mi><mi>i</mi></msub><msub><mi>e</mi><mi>i</mi></msub><mi>.</mi></mrow><annotation encoding="application/x-tex">|T(w)-I|\le \frac{M}{12}\sum_{i=0}^{n-1}h_i^3+\sum_{i=0}^n\omega_i e_i.</annotation></semantics></math></p>
+<p><strong>Chứng minh.</strong> Trên khoảng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mi>u</mi><mo>,</mo><mi>v</mi><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[u,v]</annotation></semantics></math>,
+tích phân từng phần hai lần với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>−</mo><mi>u</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>v</mi><mo>−</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">K(x)=(x-u)(v-x)/2</annotation></semantics></math>,
+bằng không tại hai đầu mút và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mi>″</mi><mo>=</mo><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">K&#39;&#39;=-1</annotation></semantics></math>.
+Suy ra
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>f</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>−</mo><msubsup><mo>∫</mo><mi>u</mi><mi>v</mi></msubsup><mi>f</mi><mo>=</mo><msubsup><mo>∫</mo><mi>u</mi><mi>v</mi></msubsup><mi>K</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>f</mi><mi>″</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><mi>d</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">T(f)-\int_u^v f=\int_u^v K(x)f&#39;&#39;(x)\,dx</annotation></semantics></math>.
+Vì
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">K\ge0</annotation></semantics></math>
+và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mo>∫</mo><mi>u</mi><mi>v</mi></msubsup><mi>K</mi><mo>=</mo><msup><mi>h</mi><mn>3</mn></msup><mi>/</mi><mn>12</mn></mrow><annotation encoding="application/x-tex">\int_u^v K=h^3/12</annotation></semantics></math>,
+sai số mỗi khoảng không vượt
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><msup><mi>h</mi><mn>3</mn></msup><mi>/</mi><mn>12</mn></mrow><annotation encoding="application/x-tex">Mh^3/12</annotation></semantics></math>.
+Cộng các khoảng rồi cộng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>w</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>−</mo><mi>T</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>f</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mo>∑</mo><msub><mi>ω</mi><mi>i</mi></msub><msub><mi>δ</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">T(w)-T(f)=\sum\omega_i\delta_i</annotation></semantics></math>.
+Bất đẳng thức tam giác cho kết quả cần chứng minh. Hai dấu của đẳng thức
+đều đạt được trên lớp hàm và số đo bằng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>±</mi><mi>M</mi><msup><mi>x</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">f(x)=\pm Mx^2/2</annotation></semantics></math>
+và mọi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>δ</mi><mi>i</mi></msub><mo>=</mo><mi>±</mi><msub><mi>e</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">\delta_i=\pm e_i</annotation></semantics></math>
+cùng dấu. Đây là cận sắc đồng đều, không nhất thiết sắc khi đã cố định
+một bảng số đo cụ thể. Nếu sai số chịu ràng buộc chung, đẳng thức có thể
+không đạt được.</p>
+<p>Với lưới đều và cận sai số chung
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>e</mi><annotation encoding="application/x-tex">e</annotation></semantics></math>,
+cận trở thành
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo>−</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>3</mn></msup><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>12</mn><msup><mi>n</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mi>e</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo>−</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">M(b-a)^3/(12n^2)+e(b-a)</annotation></semantics></math>.
+Tăng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+làm giảm phần độ cong nhưng không loại bỏ sai lệch cảm biến cùng chiều
+trong trường hợp xấu nhất. Khi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math>
+cố định, bất đẳng thức Jensen cho hàm
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>h</mi><mn>3</mn></msup><annotation encoding="application/x-tex">h^3</annotation></semantics></math>
+suy ra
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∑</mo><msubsup><mi>h</mi><mi>i</mi><mn>3</mn></msubsup><mo>≥</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo>−</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>3</mn></msup><mi>/</mi><msup><mi>n</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\sum h_i^3\ge (b-a)^3/n^2</annotation></semantics></math>;
+đẳng thức tại lưới đều. Nếu cận độ cong biến thiên hoặc sai số đo không
+đều, thiết kế tối ưu có thể thay đổi.</p>
+<h2>3. Vì sao chỉ quan sát
+dữ liệu là chưa đủ?</h2>
+<p>Với tập nút hữu hạn bất kỳ, hàm
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>g</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mi>c</mi><msubsup><mo>∏</mo><mrow><mi>i</mi><mo>=</mo><mn>0</mn></mrow><mi>n</mi></msubsup><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>−</mo><msub><mi>x</mi><mi>i</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">g(x)=f(x)+c\prod_{i=0}^n(x-x_i)^2</annotation></semantics></math>
+có cùng số đo. Tích phân của tích đa thức dương nghiêm ngặt trên khoảng
+không suy biến. Thay đổi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>
+làm tích phân thực thay đổi tùy ý dù các mẫu không đổi. Cần xác minh cận
+độ cong, mô hình vật lý hoặc giả định bổ sung. Lưới dày tự nó không
+chứng nhận được cận sai số.</p>
+<h2>4. Ví dụ có lời giải</h2>
+<h3>E6 (B): Chứng nhận lượng nước</h3>
+<p>Trên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>0</mn><mo>,</mo><mn>6</mn><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[0,6]</annotation></semantics></math>
+phút, giả sử
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">|</mo><mi>f</mi><mi>″</mi><mo stretchy="true" form="postfix">|</mo></mrow><mo>≤</mo><mn>0</mn><mo>,</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">|f&#39;&#39;|\le0,4</annotation></semantics></math>
+L/phút<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mn>3</mn></msup><annotation encoding="application/x-tex">^3</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>=</mo><mn>0</mn><mo>,</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">e=0,1</annotation></semantics></math>
+L/phút và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">n=6</annotation></semantics></math>
+khoảng đều. Ước lượng là 24 L. Phần độ cong tối đa
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>,</mo><mn>4</mn><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>6</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>3</mn></msup><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>12</mn><mo>⋅</mo><mn>36</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0</mn><mo>,</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">0,4(6)^3/(12\cdot36)=0,2</annotation></semantics></math>
+L; phần đo là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>,</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">0,6</annotation></semantics></math>
+L. Do đó
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>23</mn><mo>,</mo><mn>2</mn><mo>;</mo><mn>24</mn><mo>,</mo><mn>8</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">I\in[23,2;24,8]</annotation></semantics></math>
+L. Chứng nhận được yêu cầu ít nhất 23 L, nhưng không phải 24 L. Nếu dung
+sai 0,65 L, giải
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>7</mn><mo>,</mo><mn>2</mn><mi>/</mi><msup><mi>n</mi><mn>2</mn></msup><mo>+</mo><mn>0</mn><mo>,</mo><mn>6</mn><mo>≤</mo><mn>0</mn><mo>,</mo><mn>65</mn></mrow><annotation encoding="application/x-tex">7,2/n^2+0,6\le0,65</annotation></semantics></math>
+được
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>≥</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">n\ge12</annotation></semantics></math>.
+Không thể chứng nhận dung sai dưới 0,6 L chỉ bằng cách tăng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+trong mô hình này.</p>
+<h3>E7 (B): Các khoảng không đều</h3>
+<p>Tại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">t=0,1,3</annotation></semantics></math>
+giờ đo công suất 2, 4, 3 kW; cận sai số 0,1; 0,2; 0,1 kW. Lấy
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>=</mo><mn>0</mn><mo>,</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">M=0,6</annotation></semantics></math>
+kW/giờ<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mn>2</mn></msup><annotation encoding="application/x-tex">^2</annotation></semantics></math>.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mn>3</mn><mo>+</mo><mn>7</mn><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">T=3+7=10</annotation></semantics></math>
+kWh. Trọng số là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>5</mn><mo>;</mo><mn>1</mn><mo>,</mo><mn>5</mn><mo>;</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(0,5;1,5;1)</annotation></semantics></math>
+giờ; phần đo
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>,</mo><mn>45</mn></mrow><annotation encoding="application/x-tex">0,45</annotation></semantics></math>
+kWh; phần độ cong
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>,</mo><mn>6</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>8</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>12</mn><mo>=</mo><mn>0</mn><mo>,</mo><mn>45</mn></mrow><annotation encoding="application/x-tex">0,6(1+8)/12=0,45</annotation></semantics></math>
+kWh. Vậy
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>9</mn><mo>,</mo><mn>1</mn><mo>;</mo><mn>10</mn><mo>,</mo><mn>9</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">I\in[9,1;10,9]</annotation></semantics></math>
+kWh. Không áp dụng công thức lưới đều cho bảng này.</p>
+<h3>E8 (C): Thể tích và bất định
+bán kính</h3>
+<p>Hình trụ dài 4 m có bán kính đo được 2 m, sai số tối đa 0,05 m, bán
+kính thực không đổi. Vì thể tích tăng theo bán kính không âm, khoảng
+đúng là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">[</mo><mn>4</mn><mi>π</mi><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>,</mo><mn>95</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>;</mo><mn>4</mn><mi>π</mi><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mo>,</mo><mn>05</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>15</mn><mo>,</mo><mn>21</mn><mi>π</mi><mo>;</mo><mn>16</mn><mo>,</mo><mn>81</mn><mi>π</mi><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">[4\pi(1,95)^2;4\pi(2,05)^2]=[15,21\pi;16,81\pi]</annotation></semantics></math>
+m<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mn>3</mn></msup><annotation encoding="application/x-tex">^3</annotation></semantics></math>.
+Xấp xỉ bậc nhất
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>16</mn><mi>π</mi><mo>±</mo><mn>0</mn><mo>,</mo><mn>8</mn><mi>π</mi></mrow><annotation encoding="application/x-tex">16\pi\pm0,8\pi</annotation></semantics></math>
+bỏ qua số hạng bậc hai
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>,</mo><mn>01</mn><mi>π</mi></mrow><annotation encoding="application/x-tex">0,01\pi</annotation></semantics></math>
+nên không chứa đầu mút trên. Kiểm tra trực tiếp tại hai bán kính biên.
+Nếu bán kính biến thiên theo trục, cần bao sai số tại mọi vị trí; một số
+đo bán kính là không đủ.</p>
+<h2>5. Kiểm chứng bằng GDC
+(quy trình đề xuất)</h2>
+<p>TI-Nspire CX II: Calculator, mẫu tích phân xác định bằng số; Lists
+&amp; Spreadsheet nhập nút/giá trị, tính riêng từng hình thang rồi cộng.
+Casio fx-CG50: RUN-MAT dùng lệnh tích phân hoặc GRAPH tích phân; STAT
+nhập danh sách đóng góp mỗi khoảng. TI-84 Plus CE: MATH, chọn fnInt với hàm
+đã xác định; STAT EDIT rồi tính từng biểu thức hình thang trên màn hình
+chính. Kiểm tra
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mo>∫</mo><mn>0</mn><mn>1</mn></msubsup><msup><mi>x</mi><mn>2</mn></msup><mi>d</mi><mi>x</mi><mo>=</mo><mn>1</mn><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">\int_0^1x^2dx=1/3</annotation></semantics></math>
+và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mn>2</mn></msub><mo>=</mo><mn>3</mn><mi>/</mi><mn>8</mn></mrow><annotation encoding="application/x-tex">T_2=3/8</annotation></semantics></math>;
+E7 có hai phần 3 và 7. Tên menu phụ thuộc hệ điều hành; chưa thử thiết
+bị thật. Kết quả số trùng khớp không chứng minh cận độ cong.</p>
+<p><strong>Học liệu tự biên soạn; không sao chép đề thi hoặc mã định vị
+đề.</strong> Nguồn: IB Mathematics AI guide (first assessment 2021), tr.
+65–66, 68; cập nhật chính thức 2029 ngày 03/04/2026; subject brief 2029,
+E3–E4. A/B/C là mức độ yêu cầu nội bộ, không phải ranh giới điểm IB.</p>
+<h1>CH24 | Bài tập độc lập và lời
+giải</h1>
+<p>V-TALENT • V2.0.35 • Tiếng Việt • Toàn bộ bài mới thuộc mở rộng,
+không phải đề thi chính thức. A/B/C = mức yêu cầu nội bộ.</p>
+<h2>Đề bài</h2>
+<p><strong>P11 (A).</strong> Bơm có lưu lượng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>2</mn><mo>−</mo><mi>t</mi></mrow><annotation encoding="application/x-tex">r(t)=2-t</annotation></semantics></math>
+L/phút với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>≤</mo><mi>t</mi><mo>≤</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">0\le t\le4</annotation></semantics></math>.
+Tìm độ biến thiên ròng và tổng lượng qua ống. Lượng ban đầu 1 L; kiểm
+tra tính khả thi nếu bể có sức chứa 2 L.</p>
+<details><summary>Xem lập luận</summary><p><strong>P11.</strong> Nguyên hàm
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>t</mi><mo>−</mo><msup><mi>t</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">2t-t^2/2</annotation></semantics></math>;
+biến thiên ròng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8</mn><mo>−</mo><mn>8</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">8-8=0</annotation></semantics></math>
+L. Nghiệm tại 2 chia phần vào 2 L và phần ra 2 L, tổng qua ống 4 L.
+Lượng nước
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>+</mo><mn>2</mn><mi>t</mi><mo>−</mo><msup><mi>t</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">1+2t-t^2/2</annotation></semantics></math>
+đạt cực đại 3 L tại 2, hai đầu mút 1 L; vi phạm sức chứa 2 L. Biến thiên
+ròng che khuất vi phạm.</p>
+</details><p><strong>P12 (B).</strong> Trên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>0</mn><mo>,</mo><mn>2</mn><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[0,2]</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">f(x)=3x^2+1</annotation></semantics></math>.
+Suy ra sai số chính xác của quy tắc hình thang với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+khoảng đều. Tìm
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+nhỏ nhất để sai số không quá 0,02.</p>
+<details><summary>Xem lập luận</summary><p><strong>P12.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mi>″</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">f&#39;&#39;=6</annotation></semantics></math>.
+Trên mỗi khoảng rộng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>/</mi><mi>n</mi></mrow><annotation encoding="application/x-tex">2/n</annotation></semantics></math>,
+hàm bậc hai đạt cận
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6</mn><msup><mi>h</mi><mn>3</mn></msup><mi>/</mi><mn>12</mn></mrow><annotation encoding="application/x-tex">6h^3/12</annotation></semantics></math>.
+Tổng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>−</mo><mi>I</mi><mo>=</mo><mn>4</mn><mi>/</mi><msup><mi>n</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">T-I=4/n^2</annotation></semantics></math>
+(dương do hàm lồi);
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>n</mi><mn>2</mn></msup><mo>≥</mo><mn>200</mn></mrow><annotation encoding="application/x-tex">n^2\ge200</annotation></semantics></math>
+cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">n=15</annotation></semantics></math>.
+Với 14, sai số lớn hơn 0,02. Cách khác: khai triển tổng với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∑</mo><msup><mi>k</mi><mn>2</mn></msup><mo>=</mo><mi>n</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo>+</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mi>n</mi><mo>+</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>6</mn></mrow><annotation encoding="application/x-tex">\sum k^2=n(n+1)(2n+1)/6</annotation></semantics></math>.</p>
+</details><p><strong>P13 (B).</strong> Khảo sát 5 giờ tại các nút 0, 2, 5 giờ; tốc
+độ đo được 4, 6, 5 đơn vị/giờ, cận sai số 0,2; 0,1; 0,3 đơn vị/giờ. Giả
+sử
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">|</mo><mi>f</mi><mi>″</mi><mo stretchy="true" form="postfix">|</mo></mrow><mo>≤</mo><mn>0</mn><mo>,</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">|f&#39;&#39;|\le0,4</annotation></semantics></math>
+đơn
+vị/giờ<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mn>3</mn></msup><annotation encoding="application/x-tex">^3</annotation></semantics></math>.
+Tìm khoảng chứng nhận cho tổng. Có bảo đảm tối thiểu 25 đơn vị
+không?</p>
+<details><summary>Xem lập luận</summary><p><strong>P13.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mn>2</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>4</mn><mo>+</mo><mn>6</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>2</mn><mo>+</mo><mn>3</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>6</mn><mo>+</mo><mn>5</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>2</mn><mo>=</mo><mn>26</mn><mo>,</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">T=2(4+6)/2+3(6+5)/2=26,5</annotation></semantics></math>.
+Trọng số nút là 1; 2,5; 1,5 giờ. Sai số đo
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>0</mn><mo>,</mo><mn>2</mn><mo>+</mo><mn>0</mn><mo>,</mo><mn>25</mn><mo>+</mo><mn>0</mn><mo>,</mo><mn>45</mn><mo>=</mo><mn>0</mn><mo>,</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">=0,2+0,25+0,45=0,9</annotation></semantics></math>
+đơn vị. Phần độ cong
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>0</mn><mo>,</mo><mn>4</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>8</mn><mo>+</mo><mn>27</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>12</mn><mo>=</mo><mn>7</mn><mi>/</mi><mn>6</mn></mrow><annotation encoding="application/x-tex">=0,4(8+27)/12=7/6</annotation></semantics></math>
+đơn vị. Vậy
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>26</mn><mo>,</mo><mn>5</mn><mo>−</mo><mn>31</mn><mi>/</mi><mn>15</mn><mo>;</mo><mn>26</mn><mo>,</mo><mn>5</mn><mo>+</mo><mn>31</mn><mi>/</mi><mn>15</mn><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>24</mn><mo>,</mo><mn>4333</mn><mi>…</mi><mo>;</mo><mn>28</mn><mo>,</mo><mn>5667</mn><mi>…</mi><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">I\in[26,5-31/15;26,5+31/15]=[24,4333\ldots;28,5667\ldots]</annotation></semantics></math>.
+Cận không chứng nhận tối thiểu 25, nhưng cũng không chứng minh thiếu
+hụt. Không diễn giải cận đồng đều như một phát biểu xác suất.</p>
+</details><p><strong>P14 (C).</strong> Bán kính danh nghĩa
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>1</mn><mo>+</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">r(x)=1+x</annotation></semantics></math>
+m với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>≤</mo><mi>x</mi><mo>≤</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">0\le x\le1</annotation></semantics></math>
+m, sai số tại mỗi điểm không quá 0,1 m. Tìm khoảng thể tích xấu nhất
+chính xác, giả sử mọi hàm bán kính liên tục trong bao đều khả thi. So
+sánh với xấp xỉ bậc nhất.</p>
+<details><summary>Xem lập luận</summary><p><strong>P14.</strong> Hai hàm biên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mo>±</mo></msub><mo>=</mo><mn>1</mn><mo>+</mo><mi>x</mi><mo>±</mo><mn>0</mn><mo>,</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">r_\pm=1+x\pm0,1</annotation></semantics></math>
+dương và khả thi. Tích phân
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>π</mi><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>x</mi><mo>±</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\pi(1+x\pm0,1)^2</annotation></semantics></math>
+trên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[0,1]</annotation></semantics></math>.
+Thể tích danh nghĩa
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>7</mn><mi>π</mi><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">7\pi/3</annotation></semantics></math>.
+Số hạng bậc nhất
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>±</mi><mn>0</mn><mo>,</mo><mn>3</mn><mi>π</mi></mrow><annotation encoding="application/x-tex">\pm0,3\pi</annotation></semantics></math>,
+số hạng bậc hai chính xác
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>,</mo><mn>01</mn><mi>π</mi></mrow><annotation encoding="application/x-tex">0,01\pi</annotation></semantics></math>.
+Khoảng là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>7</mn><mi>/</mi><mn>3</mn><mo>−</mo><mn>0</mn><mo>,</mo><mn>3</mn><mo>+</mo><mn>0</mn><mo>,</mo><mn>01</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>π</mi><mo>;</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>7</mn><mi>/</mi><mn>3</mn><mo>+</mo><mn>0</mn><mo>,</mo><mn>3</mn><mo>+</mo><mn>0</mn><mo>,</mo><mn>01</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>π</mi><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[(7/3-0,3+0,01)\pi;(7/3+0,3+0,01)\pi]</annotation></semantics></math>
+m<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mn>3</mn></msup><annotation encoding="application/x-tex">^3</annotation></semantics></math>.
+Xấp xỉ tuyến tính bỏ sót đầu mút trên; tính đơn điệu tại mỗi điểm chứng
+minh cận sắc. Nếu sai số không phải hàm tùy ý, xét lại tập khả thi.</p>
+</details><p><strong>P15 (C, kiểu P3).</strong> Cảm biến khảo sát 4 giờ có
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>=</mo><mn>0</mn><mo>,</mo><mn>75</mn></mrow><annotation encoding="application/x-tex">M=0,75</annotation></semantics></math>
+đơn
+vị/giờ<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mn>3</mn></msup><annotation encoding="application/x-tex">^3</annotation></semantics></math>,
+cận chung
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>=</mo><mn>0</mn><mo>,</mo><mn>08</mn></mrow><annotation encoding="application/x-tex">e=0,08</annotation></semantics></math>
+đơn vị/giờ, dung sai mục tiêu 0,4 đơn vị. Tìm số khoảng đều nhỏ nhất bảo
+đảm dung sai. Xét cảm biến thứ hai có
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>=</mo><mn>0</mn><mo>,</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">e=0,12</annotation></semantics></math>.
+Giải thích vì sao so sánh hai lưới không đủ để xác thực giả định
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math>.</p>
+<details><summary>Xem lập luận</summary><p><strong>P15.</strong> Cận là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mi>/</mi><msup><mi>n</mi><mn>2</mn></msup><mo>+</mo><mn>0</mn><mo>,</mo><mn>32</mn></mrow><annotation encoding="application/x-tex">4/n^2+0,32</annotation></semantics></math>.
+Để không quá 0,4, cần
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>n</mi><mn>2</mn></msup><mo>≥</mo><mn>50</mn></mrow><annotation encoding="application/x-tex">n^2\ge50</annotation></semantics></math>
+nên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">n=8</annotation></semantics></math>
+(7 không đạt). Cảm biến thứ hai có sàn sai số
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>12</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0</mn><mo>,</mo><mn>48</mn></mrow><annotation encoding="application/x-tex">4(0,12)=0,48</annotation></semantics></math>,
+vượt mục tiêu bất kể lưới. Với hợp của hai tập nút hữu hạn, một đa thức
+triệt tiêu tại mọi nút có thể làm đổi tích phân. Hai lưới cho kết quả
+giống nhau không chứng minh cận độ cong. Hiệu chuẩn cảm biến độc lập và
+biện minh cận độ cong bằng ràng buộc vật lý hoặc dữ liệu lấy mẫu độc
+lập; báo cáo độ nhạy nếu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math>
+lớn hơn.</p>
+</details></section><footer><p><a href="https://www.ibo.org/university-admission/latest-curriculum-updates/dp-mathematics-applications-and-interpretation-updates/">IB 2029 curriculum update</a> · <a href="https://www.ibo.org/globalassets/new-structure/university-admission/pdfs/dp-mathematics-applications-and-interpretation-guide-en.pdf">IB 2021 guide</a></p></footer></main><script>function setLang(l){document.documentElement.lang=l;for(const k of ['en','vi']){document.getElementById(k).hidden=k!==l;document.getElementById('b-'+k).setAttribute('aria-pressed',String(k===l));}}</script></body></html>

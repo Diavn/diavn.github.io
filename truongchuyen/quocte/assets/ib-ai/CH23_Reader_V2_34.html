@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>CH23 · Optimization | V-TALENT</title><style>*{box-sizing:border-box}body{margin:0;background:#faf9f5;color:#173a40;font:18px/1.65 Georgia,serif}main,header{width:min(92%,850px);margin:auto}header{padding:1rem 0;border-bottom:1px solid #aabcb6}h1,h2,button,summary{font-family:system-ui,sans-serif}h1{font-size:clamp(1.5rem,5vw,2.3rem);line-height:1.2}h2{font-size:1.3rem;line-height:1.35}button,summary{cursor:pointer}button{padding:.5rem .9rem;border:1px solid #42645f;border-radius:5px;background:#fff;color:#173a40;margin-right:.5rem}button[aria-pressed=true]{background:#174c49;color:white}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #a76000;outline-offset:3px}details{border:1px solid #aabcb6;padding:1rem;border-radius:6px}math[display=block]{max-width:100%;overflow-x:auto;padding:.5rem 0}code{overflow-wrap:anywhere}a{color:#174c49}main{padding-bottom:2rem}[hidden]{display:none!important}</style></head><body><header><a href="#main" id="skip">Skip to content</a><p>V-TALENT 2045 · CH23 · V2.0.34</p><button aria-pressed="true" id="ben" lang="en" type="button">English</button><button aria-pressed="false" id="bvi" lang="vi" type="button">Tiếng Việt</button></header><main id="main" tabindex="-1"><section id="en" lang="en"><h1 id="en-heading-0">CH23 | Optimization under
+uncertainty</h1>
+<p>V-TALENT 2045 · IB Mathematics AI · V2.0.34 supplement · 20 December
+2026</p>
+<h2 id="en-heading-1">Scope and learning goals</h2>
+<p>Through November 2028: stationary points and contextual optimization
+(SL 5.6–5.7); symbolic product/quotient/chain rules (AHL 5.9); second
+derivatives, concavity and inflection (AHL 5.10). In the existing
+chapter E3, E4, P4, P7, P8 and P10 use AHL methods; E5 and P2 use
+integer negative powers, which are SL 5.3; P6 uses the quotient rule as
+written (AHL 5.9), but
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mi>/</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>+</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>1</mn><mo>−</mo><mn>1</mn><mi>/</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>+</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">x/(1+x)=1-1/(1+x)</annotation></semantics></math>
+also admits a direct monotonicity argument without differentiation. For
+May 2029 onward, E1/E2/E4 are confirmed at topic level only. The regret
+investigation below is enrichment for both cohorts, not a prescribed
+examination technique.</p>
+<p>A decision is not simply a stationary point. First state a feasible
+domain, objective, units and uncertain quantities. Compare endpoints,
+nonsmooth points and stationary points; for open or unbounded domains
+inspect limits. For integer decisions compare feasible neighbours only
+after establishing monotonicity or convexity. The second derivative test
+is sufficient when its sign is strict, inconclusive when it
+vanishes.</p>
+<h2 id="en-heading-2">A
+constrained quadratic and two distinct objectives</h2>
+<p>A production plan chooses quantity
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>
+(normalized batches) in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">[</mo><mn>0</mn><mo>,</mo><mi>C</mi><mo form="postfix" stretchy="true">]</mo></mrow><annotation encoding="application/x-tex">[0,C]</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">C&gt;0</annotation></semantics></math>,
+before observing a demand parameter
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>∈</mo><mrow><mo form="prefix" stretchy="true">[</mo><mi>L</mi><mo>,</mo><mi>U</mi><mo form="postfix" stretchy="true">]</mo></mrow></mrow><annotation encoding="application/x-tex">a\in[L,U]</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>&lt;</mo><mi>L</mi><mo>&lt;</mo><mi>U</mi></mrow><annotation encoding="application/x-tex">0&lt;L&lt;U</annotation></semantics></math>.
+Monetary net benefit in normalized units is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mi>a</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>a</mi><mi>x</mi><mo>−</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">F_a(x)=ax-x^2</annotation></semantics></math>.
+The parameter interval is a deterministic set, not a probability
+distribution. Completing the square gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mi>a</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><mi>/</mi><mn>4</mn><mo>−</mo><msup><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo>−</mo><mi>a</mi><mi>/</mi><mn>2</mn><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">F_a(x)=a^2/4-(x-a/2)^2</annotation></semantics></math>.
+Consequently the unique optimum with known
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>
+is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>a</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mo>min</mo><mrow><mo form="prefix" stretchy="true">(</mo><mi>C</mi><mo>,</mo><mi>a</mi><mi>/</mi><mn>2</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">z(a)=\min(C,a/2)</annotation></semantics></math>
+and its value is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>a</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>a</mi><mi>z</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>a</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>−</mo><mi>z</mi><msup><mrow><mo form="prefix" stretchy="true">(</mo><mi>a</mi><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">V(a)=az(a)-z(a)^2</annotation></semantics></math>.</p>
+<p>The <strong>maximin</strong> decision maximizes the smallest benefit.
+Since
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x\ge0</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mi>a</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">F_a(x)</annotation></semantics></math>
+increases with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>
+(strictly for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&gt;0</annotation></semantics></math>),
+so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>min</mo><mi>a</mi></msub><msub><mi>F</mi><mi>a</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><msub><mi>F</mi><mi>L</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">\min_a F_a(x)=F_L(x)</annotation></semantics></math>.
+Thus
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mi>M</mi></msub><mo>=</mo><mi>z</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>L</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">x_M=z(L)</annotation></semantics></math>.
+This optimizes a guarantee, not regret. If the domain includes negative
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>,
+the monotonic argument fails: for example
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>8</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>−</mi><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>−</mi><mn>9</mn></mrow><annotation encoding="application/x-tex">F_8(-1)=-9</annotation></semantics></math>
+but
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>16</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>−</mi><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>−</mi><mn>17</mn></mrow><annotation encoding="application/x-tex">F_{16}(-1)=-17</annotation></semantics></math>.</p>
+<h2 id="en-heading-3">Theorem:
+minimax regret with a capacity constraint (enrichment)</h2>
+<p>Define regret
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mi>a</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>V</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>a</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>−</mo><msub><mi>F</mi><mi>a</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">R_a(x)=V(a)-F_a(x)</annotation></semantics></math>,
+the benefit foregone relative to the decision possible with full
+knowledge of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>.
+Then
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>max</mo><mrow><mi>a</mi><mo>∈</mo><mrow><mo form="prefix" stretchy="true">[</mo><mi>L</mi><mo>,</mo><mi>U</mi><mo form="postfix" stretchy="true">]</mo></mrow></mrow></msub><msub><mi>R</mi><mi>a</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mo>max</mo><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>R</mi><mi>L</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><msub><mi>R</mi><mi>U</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">\max_{a\in[L,U]}R_a(x)=\max(R_L(x),R_U(x))</annotation></semantics></math>.
+If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>L</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>z</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>U</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">z(L)=z(U)</annotation></semantics></math>
+the common optimum has zero regret. Otherwise the unique minimax-regret
+decision is</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mi>R</mi></msub><mo>=</mo><mfrac><mrow><mi>V</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>U</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>−</mo><mi>V</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>L</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><mrow><mi>U</mi><mo>−</mo><mi>L</mi></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">x_R=\frac{V(U)-V(L)}{U-L}.</annotation></semantics></math></p>
+<p><strong>Proof.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>a</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><msub><mo>max</mo><mrow><mn>0</mn><mo>≤</mo><mi>y</mi><mo>≤</mo><mi>C</mi></mrow></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>a</mi><mi>y</mi><mo>−</mo><msup><mi>y</mi><mn>2</mn></msup><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">V(a)=\max_{0\le y\le C}(ay-y^2)</annotation></semantics></math>
+is convex: the maximum of affine functions is convex (apply the
+convexity inequality to each affine function, then maximize).
+Subtracting the affine function
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>x</mi><mo>−</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">ax-x^2</annotation></semantics></math>
+preserves convexity in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>,
+so for any interior
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>−</mo><mi>λ</mi><mo form="postfix" stretchy="true">)</mo></mrow><mi>L</mi><mo>+</mo><mi>λ</mi><mi>U</mi></mrow><annotation encoding="application/x-tex">a=(1-\lambda)L+\lambda U</annotation></semantics></math>
+its regret is no larger than the maximum of the two endpoint regrets.
+Now
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mi>L</mi></msub><mo>−</mo><msub><mi>R</mi><mi>U</mi></msub><mo>=</mo><mi>V</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>L</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>−</mo><mi>V</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>U</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>+</mo><mrow><mo form="prefix" stretchy="true">(</mo><mi>U</mi><mo>−</mo><mi>L</mi><mo form="postfix" stretchy="true">)</mo></mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">R_L-R_U=V(L)-V(U)+(U-L)x</annotation></semantics></math>.
+At
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mi>z</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>L</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">x=z(L)</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mi>L</mi></msub><mo>=</mo><mn>0</mn><mo>≤</mo><msub><mi>R</mi><mi>U</mi></msub></mrow><annotation encoding="application/x-tex">R_L=0\le R_U</annotation></semantics></math>;
+at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>U</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">z(U)</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mi>U</mi></msub><mo>=</mo><mn>0</mn><mo>≤</mo><msub><mi>R</mi><mi>L</mi></msub></mrow><annotation encoding="application/x-tex">R_U=0\le R_L</annotation></semantics></math>.
+If distinct, strict inequalities follow from uniqueness, so the crossing
+lies between them. On that interval
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mi>U</mi></msub><annotation encoding="application/x-tex">R_U</annotation></semantics></math>
+strictly decreases to its own optimum and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mi>L</mi></msub><annotation encoding="application/x-tex">R_L</annotation></semantics></math>
+strictly increases from its optimum; the larger curve is minimized at
+their crossing. Outside the interval moving toward it decreases the
+larger regret. The proof also covers an optimum at the capacity
+boundary; it does not assume an interior stationary point of the regret
+envelope. If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mo>=</mo><mi>U</mi></mrow><annotation encoding="application/x-tex">L=U</annotation></semantics></math>,
+use
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>L</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">z(L)</annotation></semantics></math>
+instead of dividing by zero.</p>
+<p>If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>U</mi><mo>≤</mo><mn>2</mn><mi>C</mi></mrow><annotation encoding="application/x-tex">U\le2C</annotation></semantics></math>,
+both optima are interior or on the boundary and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mi>R</mi></msub><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mi>L</mi><mo>+</mo><mi>U</mi><mo form="postfix" stretchy="true">)</mo></mrow><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">x_R=(L+U)/4</annotation></semantics></math>.
+If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mo>&lt;</mo><mn>2</mn><mi>C</mi><mo>&lt;</mo><mi>U</mi></mrow><annotation encoding="application/x-tex">L&lt;2C&lt;U</annotation></semantics></math>,
+then
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>L</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><msup><mi>L</mi><mn>2</mn></msup><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">V(L)=L^2/4</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>U</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>U</mi><mi>C</mi><mo>−</mo><msup><mi>C</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">V(U)=UC-C^2</annotation></semantics></math>;
+use the capacity-aware formula, not the midpoint of the two clipped
+optima. If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>C</mi><mo>≤</mo><mi>L</mi></mrow><annotation encoding="application/x-tex">2C\le L</annotation></semantics></math>,
+all optima are
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math>.
+With a non-quadratic objective the crossing argument requires separate
+proof; endpoint uncertainty reduction relies on affine dependence on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>.</p>
+<h2 id="en-heading-4">E6 | Guarantee versus regret</h2>
+<p>Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">L=8</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>U</mi><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">U=16</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">C=6</annotation></semantics></math>.
+The known-parameter optima are 4 and 6;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>8</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">V(8)=16</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>16</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>60</mn></mrow><annotation encoding="application/x-tex">V(16)=60</annotation></semantics></math>.
+The worst-benefit plan is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mi>M</mi></msub><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x_M=4</annotation></semantics></math>
+with guaranteed benefit 16. The regret functions are
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mn>8</mn></msub><mo>=</mo><msup><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo>−</mo><mn>4</mn><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">R_8=(x-4)^2</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mn>16</mn></msub><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>16</mn><mi>x</mi><mo>+</mo><mn>60</mn></mrow><annotation encoding="application/x-tex">R_{16}=x^2-16x+60</annotation></semantics></math>.
+Their crossing is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mi>R</mi></msub><mo>=</mo><mn>44</mn><mi>/</mi><mn>8</mn><mo>=</mo><mn>5.5</mn></mrow><annotation encoding="application/x-tex">x_R=44/8=5.5</annotation></semantics></math>,
+within capacity. Both regrets are
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>2.25</mn><annotation encoding="application/x-tex">2.25</annotation></semantics></math>
+monetary units. Guaranteed benefit at 5.5 is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>44</mn><mo>−</mo><mn>30.25</mn><mo>=</mo><mn>13.75</mn></mrow><annotation encoding="application/x-tex">44-30.25=13.75</annotation></semantics></math>;
+at 4 the worst regret is 12. A nominal choice using
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">a=12</annotation></semantics></math>
+gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x=6</annotation></semantics></math>,
+worst regret 4. There is no universal best objective: the appropriate
+criterion depends on the decision-maker’s stated loss.</p>
+<h2 id="en-heading-5">E7 | Integer production</h2>
+<p>Keep the same scenario but require whole batches. The regret envelope
+decreases until 5.5 and increases afterwards; compare 5 and 6 (not just
+rounding 5.5). At 5 the regrets are 1 and 5; at 6 they are 4 and 0.
+Choose 6, with worst regret 4. A table over 0 through 6 is an
+independent check. All numbers are normalized monetary units, not
+empirical profits.</p>
+<h2 id="en-heading-6">E8 | Independent validation</h2>
+<p>Suppose the proposed quadratic model has
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>∈</mo><mrow><mo form="prefix" stretchy="true">[</mo><mn>8</mn><mo>,</mo><mn>16</mn><mo form="postfix" stretchy="true">]</mo></mrow></mrow><annotation encoding="application/x-tex">a\in[8,16]</annotation></semantics></math>
+and an independent trial at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x=3</annotation></semantics></math>
+yields benefit 41 with error at most 1 monetary unit. The predicted
+range is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">[</mo><mn>15</mn><mo>,</mo><mn>39</mn><mo form="postfix" stretchy="true">]</mo></mrow><annotation encoding="application/x-tex">[15,39]</annotation></semantics></math>;
+the observed interval
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">[</mo><mn>40</mn><mo>,</mo><mn>42</mn><mo form="postfix" stretchy="true">]</mo></mrow><annotation encoding="application/x-tex">[40,42]</annotation></semantics></math>
+is disjoint. No allowed parameter explains this observation, so reject
+the model/interval combination (not merely the selected decision). If
+the observed value were 39 with error 1, overlap would show
+compatibility, not prove the model true. More data or a revised model is
+needed; do not enlarge the interval solely to hide a discrepancy.</p>
+<h2 id="en-heading-7">GDC workflow
+(proposed; hardware not tested)</h2>
+<p>Enter Y1=(X−4)^2, Y2=X^2−16X+60, Y3=(Y1+Y2+abs(Y1−Y2))/2 on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>≤</mo><mi>X</mi><mo>≤</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">0\le X\le6</annotation></semantics></math>.
+Alternatively enter Y3=(
+(X−4)<sup>2+X</sup>2−16X+60+abs((X−4)<sup>2−(X</sup>2−16X+60)) )/2.
+Window X 0 to 6, Y 0 to 65. Find the crossing and check endpoints and
+table values. Use radians when returning to the trigonometric example
+P10. A graph alone does not prove a global result.</p>
+<ul>
+<li>TI-Nspire CX II: Graphs, enter the two expressions; Analyze Graph →
+Intersection, then use a table or evaluate Y3 at 5.5.</li>
+<li>Casio fx-CG50: GRAPH, enter Y1 and Y2; G-Solv → ISCT; use TABLE for
+endpoint and integer checks.</li>
+<li>TI-84 Plus CE: Y=, WINDOW, GRAPH; 2nd TRACE → intersect; use TABLE
+and evaluate Y3. Menu labels can vary by OS; do not assume device
+testing.</li>
+</ul>
+<h2 id="en-heading-8">Source and boundary notes</h2>
+<p>IB (2019, updated 2020), Mathematics: applications and interpretation
+guide, pp. 66–67, SL 5.6–5.7 and AHL 5.9–5.10. IB (2026), AI curriculum
+updates (3 April), and first-assessment-2029 subject brief, p. 3. Only
+broad topic continuity is verified. All supplement problems are original
+synthetic educational examples; no past-paper question or locator is
+reproduced. A/B/C labels in practice indicate learning demand, not
+official grade boundaries.</p>
+<h1 id="en-heading-9">CH23 | Independent
+practice and solutions</h1>
+<p>V-TALENT 2045 · V2.0.34 · Original enrichment · A/B/C are
+learning-demand levels</p>
+<h2 id="en-heading-10">Problems (attempt without
+solutions)</h2>
+<p><strong>P11 (A).</strong> On
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">[</mo><mn>0</mn><mo>,</mo><mn>10</mn><mo form="postfix" stretchy="true">]</mo></mrow><annotation encoding="application/x-tex">[0,10]</annotation></semantics></math>,
+maximize
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mi>a</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>a</mi><mi>x</mi><mo>−</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">F_a(x)=ax-x^2</annotation></semantics></math>
+for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">a=6</annotation></semantics></math>
+and 14. For uncertain
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>∈</mo><mrow><mo form="prefix" stretchy="true">[</mo><mn>6</mn><mo>,</mo><mn>14</mn><mo form="postfix" stretchy="true">]</mo></mrow></mrow><annotation encoding="application/x-tex">a\in[6,14]</annotation></semantics></math>,
+find maximin and minimax regret decisions and both guaranteed
+benefits.</p>
+<p><strong>P12 (B).</strong> Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">C=4</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>∈</mo><mrow><mo form="prefix" stretchy="true">[</mo><mn>4</mn><mo>,</mo><mn>12</mn><mo form="postfix" stretchy="true">]</mo></mrow></mrow><annotation encoding="application/x-tex">a\in[4,12]</annotation></semantics></math>.
+Find the exact minimax regret decision and its value. Compare with the
+midpoint of the clipped endpoint optima. Is midpoint always optimal?</p>
+<p><strong>P13 (B).</strong> Require integer
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>
+in P12. Find the optimal integer and explain why comparing its
+neighbouring candidates is enough. Compare guaranteed benefit with
+maximin.</p>
+<p><strong>P14 (C).</strong> Consider
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>G</mi><mi>a</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>x</mi><mo>−</mo><msup><mrow><mo form="prefix" stretchy="true">(</mo><mi>a</mi><mo>−</mo><mn>2</mn><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">G_a(x)=x-(a-2)^2</annotation></semantics></math>
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>∈</mo><mrow><mo form="prefix" stretchy="true">[</mo><mn>0</mn><mo>,</mo><mn>4</mn><mo form="postfix" stretchy="true">]</mo></mrow></mrow><annotation encoding="application/x-tex">a\in[0,4]</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo form="prefix" stretchy="true">[</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">]</mo></mrow></mrow><annotation encoding="application/x-tex">x\in[0,1]</annotation></semantics></math>.
+Is the worst benefit attained at the endpoints? Now give an example
+where the worst benefit is attained strictly inside the interval.
+Explain why checking endpoints requires an assumption about dependence
+on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>.</p>
+<p><strong>P15 (C, P3-style).</strong> A plan uses
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mi>a</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">F_a(x)</annotation></semantics></math>
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">C=5</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>∈</mo><mrow><mo form="prefix" stretchy="true">[</mo><mn>6</mn><mo>,</mo><mn>14</mn><mo form="postfix" stretchy="true">]</mo></mrow></mrow><annotation encoding="application/x-tex">a\in[6,14]</annotation></semantics></math>.
+(a) Derive the maximin and minimax regret plans. (b) At
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x=2</annotation></semantics></math>,
+an independent measurement is 25 monetary units with error at most 0.5.
+Restrict the parameter interval using this observation. (c) Recompute
+both plans. (d) Explain what additional evidence would challenge the
+model. Do not call the interval a confidence interval.</p>
+<details><summary>Show complete solutions</summary>
+<p><strong>P11.</strong> Completing the square gives known optima 3 and
+7, values 9 and 49. For nonnegative
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>,
+minimum benefit occurs at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">a=6</annotation></semantics></math>,
+so maximin chooses 3 and guarantees 9. Both optima are feasible; the
+regret crossing is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">(</mo><mn>49</mn><mo>−</mo><mn>9</mn><mo form="postfix" stretchy="true">)</mo></mrow><mi>/</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>14</mn><mo>−</mo><mn>6</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">(49-9)/(14-6)=5</annotation></semantics></math>.
+Regret is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mrow><mo form="prefix" stretchy="true">(</mo><mn>5</mn><mo>−</mo><mn>3</mn><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mrow><mo form="prefix" stretchy="true">(</mo><mn>5</mn><mo>−</mo><mn>7</mn><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">(5-3)^2=(5-7)^2=4</annotation></semantics></math>.
+Guaranteed benefit there is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>30</mn><mo>−</mo><mn>25</mn><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">30-25=5</annotation></semantics></math>.
+Check the endpoints of the feasible decision interval; neither gives a
+smaller worst regret. Values in normalized monetary units.</p>
+<p><strong>P12.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>4</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>2</mn><mo>,</mo><mi>V</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>4</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">z(4)=2,V(4)=4</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>12</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>4</mn><mo>,</mo><mi>V</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>12</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>32</mn></mrow><annotation encoding="application/x-tex">z(12)=4,V(12)=32</annotation></semantics></math>.
+Thus
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mi>R</mi></msub><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>32</mn><mo>−</mo><mn>4</mn><mo form="postfix" stretchy="true">)</mo></mrow><mi>/</mi><mn>8</mn><mo>=</mo><mn>3.5</mn></mrow><annotation encoding="application/x-tex">x_R=(32-4)/8=3.5</annotation></semantics></math>,
+between the two optima. Worst regret equals
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mn>4</mn></msub><mo>=</mo><msup><mrow><mo form="prefix" stretchy="true">(</mo><mn>3.5</mn><mo>−</mo><mn>2</mn><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>2.25</mn></mrow><annotation encoding="application/x-tex">R_4=(3.5-2)^2=2.25</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mn>12</mn></msub><mo>=</mo><mn>12.25</mn><mo>−</mo><mn>42</mn><mo>+</mo><mn>32</mn><mo>=</mo><mn>2.25</mn></mrow><annotation encoding="application/x-tex">R_{12}=12.25-42+32=2.25</annotation></semantics></math>.
+The clipped-optima midpoint is 3, giving regrets 1 and 5, hence is
+worse. Clipping changes the high-demand value function, so averaging
+clipped optima is not generally correct.</p>
+<p><strong>P13.</strong> The regret envelope decreases until 3.5 and
+increases after it. Compare 3 (worst regret 5) and 4 (worst regret 4).
+Choose 4; the guaranteed benefit is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mrow><mo form="prefix" stretchy="true">(</mo><mn>4</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>−</mo><msup><mn>4</mn><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">4(4)-4^2=0</annotation></semantics></math>.
+Maximin chooses 2 and guarantees
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">8-4=4</annotation></semantics></math>.
+Capacity is respected, and the two criteria give different
+decisions.</p>
+<p><strong>P14.</strong> At fixed
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>G</mi><mi>a</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>x</mi><mo>−</mo><msup><mrow><mo form="prefix" stretchy="true">(</mo><mi>a</mi><mo>−</mo><mn>2</mn><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">G_a(x)=x-(a-2)^2</annotation></semantics></math>
+has minimum
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x-4</annotation></semantics></math>
+at 0 and 4, maximum
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>
+at 2. For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mi>a</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>x</mi><mo>+</mo><msup><mrow><mo form="prefix" stretchy="true">(</mo><mi>a</mi><mo>−</mo><mn>2</mn><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">H_a(x)=x+(a-2)^2</annotation></semantics></math>,
+the minimum is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>
+at the interior point 2, whereas both endpoints yield
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>+</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x+4</annotation></semantics></math>.
+In the quadratic production model the benefit is affine in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>,
+so its minimum lies at an endpoint. Neither arbitrary nonlinear
+parameter dependence nor the endpoint rule for regret is automatically
+valid. Check the sign/convexity of the relevant function first.</p>
+<p><strong>P15.</strong> (a)
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>6</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">z(6)=3</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>6</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">V(6)=9</annotation></semantics></math>;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>14</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">z(14)=5</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>14</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>45</mn></mrow><annotation encoding="application/x-tex">V(14)=45</annotation></semantics></math>.
+Thus maximin chooses 3, minimax regret chooses
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">(</mo><mn>45</mn><mo>−</mo><mn>9</mn><mo form="postfix" stretchy="true">)</mo></mrow><mi>/</mi><mn>8</mn><mo>=</mo><mn>4.5</mn></mrow><annotation encoding="application/x-tex">(45-9)/8=4.5</annotation></semantics></math>.
+Regret
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>2.25</mn><annotation encoding="application/x-tex">2.25</annotation></semantics></math>
+at both extremes; guaranteed benefits 9 and 6.75. (b) At
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x=2</annotation></semantics></math>,
+benefit is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>a</mi><mo>−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">2a-4</annotation></semantics></math>.
+The measured range
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">[</mo><mn>24.5</mn><mo>,</mo><mn>25.5</mn><mo form="postfix" stretchy="true">]</mo></mrow><annotation encoding="application/x-tex">[24.5,25.5]</annotation></semantics></math>
+implies
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>∈</mo><mrow><mo form="prefix" stretchy="true">[</mo><mn>14.25</mn><mo>,</mo><mn>14.75</mn><mo form="postfix" stretchy="true">]</mo></mrow></mrow><annotation encoding="application/x-tex">a\in[14.25,14.75]</annotation></semantics></math>.
+Intersection with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">[</mo><mn>6</mn><mo>,</mo><mn>14</mn><mo form="postfix" stretchy="true">]</mo></mrow><annotation encoding="application/x-tex">[6,14]</annotation></semantics></math>
+is empty. (c) Neither revised decision is justified: the model/interval
+has been falsified by this observation under the stated error bound. Do
+not silently extend the interval. (d) Repeat measurements with
+independently calibrated errors at several production levels, then test
+whether each admissible interval for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>
+intersects a common set. For example a new observation at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=1</annotation></semantics></math>
+of 10±0.5 would imply
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>∈</mo><mrow><mo form="prefix" stretchy="true">[</mo><mn>10.5</mn><mo>,</mo><mn>11.5</mn><mo form="postfix" stretchy="true">]</mo></mrow></mrow><annotation encoding="application/x-tex">a\in[10.5,11.5]</annotation></semantics></math>,
+incompatible even with the first trial. Check measurement, structural
+assumptions and domain before fitting again. This is a deterministic
+feasibility test, not a statistical confidence interval.</p>
+</details></section><section hidden="" id="vi" lang="vi"><h1 id="vi-heading-0">CH23 | Tối ưu hóa
+trong điều kiện bất định</h1>
+<p>V-TALENT 2045 · IB Mathematics AI · Chuyên đề V2.0.34 ·
+20/12/2026</p>
+<h2 id="vi-heading-1">Phạm vi và mục tiêu học tập</h2>
+<p>Đến 11/2028: điểm dừng và tối ưu trong bối cảnh thực tiễn (SL
+5.6–5.7); quy tắc tích, thương, hàm hợp (AHL 5.9); đạo hàm cấp hai, tính
+lồi lõm và điểm uốn (AHL 5.10). Trong chương hiện có, E3, E4, P4, P7,
+P8, P10 dùng phương pháp AHL; E5 và P2 dùng đạo hàm lũy thừa nguyên âm
+thuộc SL 5.3; P6 dùng quy tắc thương (AHL 5.9) trong lời giải cũ, nhưng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mi>/</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>+</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>1</mn><mo>−</mo><mn>1</mn><mi>/</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>+</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">x/(1+x)=1-1/(1+x)</annotation></semantics></math>
+cho phép lập luận đơn điệu trực tiếp không cần đạo hàm. Từ 05/2029,
+E1/E2/E4 mới được xác nhận ở cấp chủ đề. Khảo sát tổn thất cơ hội dưới
+đây là mở rộng cho cả hai khóa thi, không phải kỹ thuật bắt buộc trong
+đề thi.</p>
+<p>Quyết định tối ưu không chỉ là tìm điểm dừng. Trước hết xác định miền
+khả thi, hàm mục tiêu, đơn vị và đại lượng bất định. So sánh đầu mút,
+điểm không khả vi và điểm dừng; với miền mở hoặc vô hạn cần xét giới
+hạn. Với quyết định nguyên, chỉ so sánh các số nguyên lân cận sau khi đã
+chứng minh tính đơn điệu hoặc tính lồi. Phép thử đạo hàm cấp hai có thể
+kết luận khi dấu nghiêm ngặt, nhưng không kết luận được khi đạo hàm cấp
+hai bằng 0.</p>
+<h2 id="vi-heading-2">Hàm bậc hai
+có ràng buộc và hai mục tiêu khác nhau</h2>
+<p>Một kế hoạch sản xuất chọn lượng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>
+(số lô đã chuẩn hóa) trong
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">[</mo><mn>0</mn><mo>,</mo><mi>C</mi><mo form="postfix" stretchy="true">]</mo></mrow><annotation encoding="application/x-tex">[0,C]</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">C&gt;0</annotation></semantics></math>,
+trước khi biết tham số nhu cầu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>∈</mo><mrow><mo form="prefix" stretchy="true">[</mo><mi>L</mi><mo>,</mo><mi>U</mi><mo form="postfix" stretchy="true">]</mo></mrow></mrow><annotation encoding="application/x-tex">a\in[L,U]</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>&lt;</mo><mi>L</mi><mo>&lt;</mo><mi>U</mi></mrow><annotation encoding="application/x-tex">0&lt;L&lt;U</annotation></semantics></math>.
+Lợi ích ròng theo đơn vị tiền chuẩn hóa là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mi>a</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>a</mi><mi>x</mi><mo>−</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">F_a(x)=ax-x^2</annotation></semantics></math>.
+Khoảng tham số là tập tất định, không phải phân phối xác suất. Hoàn
+thành bình phương:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mi>a</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><mi>/</mi><mn>4</mn><mo>−</mo><msup><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo>−</mo><mi>a</mi><mi>/</mi><mn>2</mn><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">F_a(x)=a^2/4-(x-a/2)^2</annotation></semantics></math>.
+Vì vậy nghiệm tối ưu duy nhất khi biết
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>
+là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>a</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mo>min</mo><mrow><mo form="prefix" stretchy="true">(</mo><mi>C</mi><mo>,</mo><mi>a</mi><mi>/</mi><mn>2</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">z(a)=\min(C,a/2)</annotation></semantics></math>
+và giá trị tối ưu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>a</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>a</mi><mi>z</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>a</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>−</mo><mi>z</mi><msup><mrow><mo form="prefix" stretchy="true">(</mo><mi>a</mi><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">V(a)=az(a)-z(a)^2</annotation></semantics></math>.</p>
+<p>Quyết định <strong>maximin</strong> tối đa hóa lợi ích nhỏ nhất. Vì
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x\ge0</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mi>a</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">F_a(x)</annotation></semantics></math>
+tăng theo
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>
+(tăng nghiêm ngặt nếu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&gt;0</annotation></semantics></math>),
+nên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>min</mo><mi>a</mi></msub><msub><mi>F</mi><mi>a</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><msub><mi>F</mi><mi>L</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">\min_a F_a(x)=F_L(x)</annotation></semantics></math>.
+Do đó
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mi>M</mi></msub><mo>=</mo><mi>z</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>L</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">x_M=z(L)</annotation></semantics></math>.
+Mục tiêu này tối ưu mức bảo đảm, không phải tổn thất cơ hội. Nếu miền
+chứa
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>
+âm, lập luận đơn điệu không còn đúng: chẳng hạn
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>8</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>−</mi><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>−</mi><mn>9</mn></mrow><annotation encoding="application/x-tex">F_8(-1)=-9</annotation></semantics></math>
+nhưng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>16</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>−</mi><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>−</mi><mn>17</mn></mrow><annotation encoding="application/x-tex">F_{16}(-1)=-17</annotation></semantics></math>.</p>
+<h2 id="vi-heading-3">Định
+lý: tối thiểu hóa tổn thất cơ hội lớn nhất có giới hạn năng lực (mở
+rộng)</h2>
+<p>Đặt
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mi>a</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>V</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>a</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>−</mo><msub><mi>F</mi><mi>a</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">R_a(x)=V(a)-F_a(x)</annotation></semantics></math>
+là lợi ích bị bỏ lỡ so với quyết định có thể thực hiện nếu biết trước
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>.
+Khi đó
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>max</mo><mrow><mi>a</mi><mo>∈</mo><mrow><mo form="prefix" stretchy="true">[</mo><mi>L</mi><mo>,</mo><mi>U</mi><mo form="postfix" stretchy="true">]</mo></mrow></mrow></msub><msub><mi>R</mi><mi>a</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mo>max</mo><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>R</mi><mi>L</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><msub><mi>R</mi><mi>U</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">\max_{a\in[L,U]}R_a(x)=\max(R_L(x),R_U(x))</annotation></semantics></math>.
+Nếu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>L</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>z</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>U</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">z(L)=z(U)</annotation></semantics></math>,
+nghiệm chung có tổn thất bằng 0. Nếu khác nhau, nghiệm minimax regret
+duy nhất là</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mi>R</mi></msub><mo>=</mo><mfrac><mrow><mi>V</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>U</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>−</mo><mi>V</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>L</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><mrow><mi>U</mi><mo>−</mo><mi>L</mi></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">x_R=\frac{V(U)-V(L)}{U-L}.</annotation></semantics></math></p>
+<p><strong>Chứng minh.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>a</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><msub><mo>max</mo><mrow><mn>0</mn><mo>≤</mo><mi>y</mi><mo>≤</mo><mi>C</mi></mrow></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>a</mi><mi>y</mi><mo>−</mo><msup><mi>y</mi><mn>2</mn></msup><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">V(a)=\max_{0\le y\le C}(ay-y^2)</annotation></semantics></math>
+là hàm lồi: giá trị lớn nhất của các hàm affine là hàm lồi (áp dụng bất
+đẳng thức lồi cho từng hàm rồi lấy giá trị lớn nhất). Trừ hàm affine
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>x</mi><mo>−</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">ax-x^2</annotation></semantics></math>
+vẫn bảo toàn tính lồi theo
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>.
+Do đó tại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>−</mo><mi>λ</mi><mo form="postfix" stretchy="true">)</mo></mrow><mi>L</mi><mo>+</mo><mi>λ</mi><mi>U</mi></mrow><annotation encoding="application/x-tex">a=(1-\lambda)L+\lambda U</annotation></semantics></math>
+bên trong khoảng, tổn thất không vượt quá giá trị lớn hơn của hai tổn
+thất tại biên. Tiếp theo,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mi>L</mi></msub><mo>−</mo><msub><mi>R</mi><mi>U</mi></msub><mo>=</mo><mi>V</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>L</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>−</mo><mi>V</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>U</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>+</mo><mrow><mo form="prefix" stretchy="true">(</mo><mi>U</mi><mo>−</mo><mi>L</mi><mo form="postfix" stretchy="true">)</mo></mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">R_L-R_U=V(L)-V(U)+(U-L)x</annotation></semantics></math>.
+Tại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mi>z</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>L</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">x=z(L)</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mi>L</mi></msub><mo>=</mo><mn>0</mn><mo>≤</mo><msub><mi>R</mi><mi>U</mi></msub></mrow><annotation encoding="application/x-tex">R_L=0\le R_U</annotation></semantics></math>;
+tại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>U</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">z(U)</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mi>U</mi></msub><mo>=</mo><mn>0</mn><mo>≤</mo><msub><mi>R</mi><mi>L</mi></msub></mrow><annotation encoding="application/x-tex">R_U=0\le R_L</annotation></semantics></math>.
+Nếu hai nghiệm khác nhau, các bất đẳng thức là nghiêm ngặt do tính duy
+nhất, nên giao điểm nằm giữa chúng. Trên đoạn đó
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mi>U</mi></msub><annotation encoding="application/x-tex">R_U</annotation></semantics></math>
+giảm nghiêm ngặt về nghiệm riêng, còn
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mi>L</mi></msub><annotation encoding="application/x-tex">R_L</annotation></semantics></math>
+tăng nghiêm ngặt từ nghiệm riêng; đường bao lớn hơn đạt cực tiểu tại
+giao điểm. Ngoài đoạn, dịch chuyển về đoạn làm giảm tổn thất lớn hơn.
+Chứng minh cũng đúng nếu nghiệm nằm trên biên năng lực; không giả định
+đường bao có đạo hàm bằng 0 tại nghiệm. Nếu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mo>=</mo><mi>U</mi></mrow><annotation encoding="application/x-tex">L=U</annotation></semantics></math>,
+dùng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>L</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">z(L)</annotation></semantics></math>
+thay vì chia cho 0.</p>
+<p>Nếu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>U</mi><mo>≤</mo><mn>2</mn><mi>C</mi></mrow><annotation encoding="application/x-tex">U\le2C</annotation></semantics></math>,
+cả hai nghiệm nằm trong miền hoặc trên biên và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mi>R</mi></msub><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mi>L</mi><mo>+</mo><mi>U</mi><mo form="postfix" stretchy="true">)</mo></mrow><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">x_R=(L+U)/4</annotation></semantics></math>.
+Nếu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mo>&lt;</mo><mn>2</mn><mi>C</mi><mo>&lt;</mo><mi>U</mi></mrow><annotation encoding="application/x-tex">L&lt;2C&lt;U</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>L</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><msup><mi>L</mi><mn>2</mn></msup><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">V(L)=L^2/4</annotation></semantics></math>
+và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>U</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>U</mi><mi>C</mi><mo>−</mo><msup><mi>C</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">V(U)=UC-C^2</annotation></semantics></math>;
+phải dùng công thức có xét năng lực, không lấy trung điểm của hai nghiệm
+đã cắt ngưỡng. Nếu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>C</mi><mo>≤</mo><mi>L</mi></mrow><annotation encoding="application/x-tex">2C\le L</annotation></semantics></math>,
+mọi nghiệm tối ưu đều là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math>.
+Với hàm mục tiêu khác bậc hai, cần chứng minh riêng lập luận giao điểm;
+việc giảm bất định về hai đầu mút dựa trên sự phụ thuộc affine vào
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>.</p>
+<h2 id="vi-heading-4">E6 | Mức bảo đảm và tổn thất
+cơ hội</h2>
+<p>Cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">L=8</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>U</mi><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">U=16</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">C=6</annotation></semantics></math>.
+Nghiệm khi biết tham số là 4 và 6;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>8</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">V(8)=16</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>16</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>60</mn></mrow><annotation encoding="application/x-tex">V(16)=60</annotation></semantics></math>.
+Kế hoạch tối ưu lợi ích xấu nhất là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mi>M</mi></msub><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x_M=4</annotation></semantics></math>,
+bảo đảm lợi ích 16. Hai hàm tổn thất là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mn>8</mn></msub><mo>=</mo><msup><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo>−</mo><mn>4</mn><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">R_8=(x-4)^2</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mn>16</mn></msub><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>16</mn><mi>x</mi><mo>+</mo><mn>60</mn></mrow><annotation encoding="application/x-tex">R_{16}=x^2-16x+60</annotation></semantics></math>.
+Giao điểm
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mi>R</mi></msub><mo>=</mo><mn>44</mn><mi>/</mi><mn>8</mn><mo>=</mo><mn>5.5</mn></mrow><annotation encoding="application/x-tex">x_R=44/8=5.5</annotation></semantics></math>
+thuộc miền khả thi. Cả hai tổn thất bằng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>2.25</mn><annotation encoding="application/x-tex">2.25</annotation></semantics></math>
+đơn vị tiền. Lợi ích bảo đảm tại 5.5 là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>44</mn><mo>−</mo><mn>30.25</mn><mo>=</mo><mn>13.75</mn></mrow><annotation encoding="application/x-tex">44-30.25=13.75</annotation></semantics></math>;
+tại 4, tổn thất lớn nhất bằng 12. Lựa chọn danh nghĩa
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">a=12</annotation></semantics></math>
+cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x=6</annotation></semantics></math>,
+tổn thất lớn nhất bằng 4. Không có mục tiêu tốt nhất phổ quát: tiêu chí
+phù hợp phụ thuộc vào tổn thất mà người ra quyết định xác định.</p>
+<h2 id="vi-heading-5">E7 | Sản xuất nguyên lô</h2>
+<p>Giữ tình huống trên nhưng chỉ chọn số lô nguyên. Đường bao tổn thất
+giảm đến 5.5 rồi tăng; so sánh 5 và 6 (không đơn thuần làm tròn 5.5).
+Tại 5, tổn thất là 1 và 5; tại 6, là 4 và 0. Chọn 6 với tổn thất lớn
+nhất bằng 4. Lập bảng từ 0 đến 6 để kiểm tra độc lập. Các số đều là đơn
+vị tiền chuẩn hóa, không phải lợi nhuận thực nghiệm.</p>
+<h2 id="vi-heading-6">E8 | Kiểm định độc lập</h2>
+<p>Giả sử mô hình bậc hai có
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>∈</mo><mrow><mo form="prefix" stretchy="true">[</mo><mn>8</mn><mo>,</mo><mn>16</mn><mo form="postfix" stretchy="true">]</mo></mrow></mrow><annotation encoding="application/x-tex">a\in[8,16]</annotation></semantics></math>
+và một thử nghiệm độc lập tại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x=3</annotation></semantics></math>
+cho lợi ích 41 với sai số không quá 1 đơn vị tiền. Miền dự báo là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">[</mo><mn>15</mn><mo>,</mo><mn>39</mn><mo form="postfix" stretchy="true">]</mo></mrow><annotation encoding="application/x-tex">[15,39]</annotation></semantics></math>;
+khoảng quan sát
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">[</mo><mn>40</mn><mo>,</mo><mn>42</mn><mo form="postfix" stretchy="true">]</mo></mrow><annotation encoding="application/x-tex">[40,42]</annotation></semantics></math>
+không giao nhau. Không tham số nào được phép giải thích quan sát này;
+cần bác bỏ tổ hợp mô hình và khoảng tham số (không chỉ phương án đã
+chọn). Nếu quan sát là 39 với sai số 1, sự giao nhau chỉ cho thấy tính
+tương thích, không chứng minh mô hình đúng. Cần dữ liệu bổ sung hoặc sửa
+mô hình; không nới khoảng chỉ để che lấp sai lệch.</p>
+<h2 id="vi-heading-7">GDC (quy trình đề
+xuất; chưa thử trên máy thật)</h2>
+<p>Nhập Y1=(X−4)^2, Y2=X^2−16X+60, Y3=(Y1+Y2+abs(Y1−Y2))/2 trên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>≤</mo><mi>X</mi><mo>≤</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">0\le X\le6</annotation></semantics></math>.
+Có thể nhập trực tiếp
+Y3=((X−4)<sup>2+X</sup>2−16X+60+abs((X−4)<sup>2−(X</sup>2−16X+60)))/2.
+Cửa sổ X từ 0 đến 6, Y từ 0 đến 65. Tìm giao điểm, kiểm tra đầu mút và
+bảng giá trị. Dùng radian khi quay lại bài lượng giác P10. Đồ thị không
+tự chứng minh kết quả toàn cục.</p>
+<ul>
+<li>TI-Nspire CX II: Graphs, nhập hai biểu thức; Analyze Graph →
+Intersection, sau đó dùng bảng hoặc tính Y3 tại 5.5.</li>
+<li>Casio fx-CG50: GRAPH, nhập Y1 và Y2; G-Solv → ISCT; TABLE để kiểm
+tra đầu mút và giá trị nguyên.</li>
+<li>TI-84 Plus CE: Y=, WINDOW, GRAPH; 2nd TRACE → intersect; dùng TABLE
+và tính Y3. Tên lệnh có thể khác theo hệ điều hành; chưa kiểm thử trên
+thiết bị thật.</li>
+</ul>
+<h2 id="vi-heading-8">Nguồn và giới hạn</h2>
+<p>IB (2019, cập nhật 2020), Mathematics: applications and
+interpretation guide, tr. 66–67, SL 5.6–5.7 và AHL 5.9–5.10. IB (2026),
+cập nhật chương trình AI (03/04), và subject brief kỳ thi đầu 2029, tr.
+3. Chỉ xác nhận sự tiếp nối ở cấp chủ đề. Toàn bộ bài bổ sung là ví dụ
+giáo dục tự biên soạn với dữ liệu giả định; không sao chép câu hỏi hay
+mã định vị đề thi. Nhãn A/B/C trong bài tập thể hiện mức yêu cầu tư duy,
+không phải ngưỡng điểm chính thức.</p>
+<h1 id="vi-heading-9">CH23 | Bài tập độc lập và lời
+giải</h1>
+<p>V-TALENT 2045 · V2.0.34 · Mở rộng tự biên soạn · A/B/C là mức yêu cầu
+tư duy</p>
+<h2 id="vi-heading-10">Bài tập (tự làm trước khi
+xem lời giải)</h2>
+<p><strong>P11 (A).</strong> Trên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">[</mo><mn>0</mn><mo>,</mo><mn>10</mn><mo form="postfix" stretchy="true">]</mo></mrow><annotation encoding="application/x-tex">[0,10]</annotation></semantics></math>,
+tối đa hóa
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mi>a</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>a</mi><mi>x</mi><mo>−</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">F_a(x)=ax-x^2</annotation></semantics></math>
+với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">a=6</annotation></semantics></math>
+và 14. Khi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>∈</mo><mrow><mo form="prefix" stretchy="true">[</mo><mn>6</mn><mo>,</mo><mn>14</mn><mo form="postfix" stretchy="true">]</mo></mrow></mrow><annotation encoding="application/x-tex">a\in[6,14]</annotation></semantics></math>
+bất định, tìm quyết định maximin, minimax regret và lợi ích bảo đảm của
+cả hai.</p>
+<p><strong>P12 (B).</strong> Cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">C=4</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>∈</mo><mrow><mo form="prefix" stretchy="true">[</mo><mn>4</mn><mo>,</mo><mn>12</mn><mo form="postfix" stretchy="true">]</mo></mrow></mrow><annotation encoding="application/x-tex">a\in[4,12]</annotation></semantics></math>.
+Tìm chính xác quyết định tối thiểu hóa tổn thất cơ hội lớn nhất và giá
+trị tương ứng. So sánh với trung điểm của hai nghiệm biên sau khi cắt
+ngưỡng. Trung điểm có luôn tối ưu không?</p>
+<p><strong>P13 (B).</strong> Yêu cầu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>
+nguyên trong P12. Tìm nghiệm nguyên tối ưu và giải thích vì sao chỉ cần
+so sánh hai ứng viên lân cận. So sánh lợi ích bảo đảm với maximin.</p>
+<p><strong>P14 (C).</strong> Xét
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>G</mi><mi>a</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>x</mi><mo>−</mo><msup><mrow><mo form="prefix" stretchy="true">(</mo><mi>a</mi><mo>−</mo><mn>2</mn><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">G_a(x)=x-(a-2)^2</annotation></semantics></math>
+với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>∈</mo><mrow><mo form="prefix" stretchy="true">[</mo><mn>0</mn><mo>,</mo><mn>4</mn><mo form="postfix" stretchy="true">]</mo></mrow></mrow><annotation encoding="application/x-tex">a\in[0,4]</annotation></semantics></math>
+và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo form="prefix" stretchy="true">[</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">]</mo></mrow></mrow><annotation encoding="application/x-tex">x\in[0,1]</annotation></semantics></math>.
+Lợi ích xấu nhất có đạt tại đầu mút không? Sau đó đưa ra ví dụ mà lợi
+ích xấu nhất đạt nghiêm ngặt bên trong khoảng. Giải thích vì sao kiểm
+tra đầu mút đòi hỏi giả định về sự phụ thuộc vào
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>.</p>
+<p><strong>P15 (C, dạng khảo sát P3).</strong> Kế hoạch dùng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mi>a</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">F_a(x)</annotation></semantics></math>
+với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">C=5</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>∈</mo><mrow><mo form="prefix" stretchy="true">[</mo><mn>6</mn><mo>,</mo><mn>14</mn><mo form="postfix" stretchy="true">]</mo></mrow></mrow><annotation encoding="application/x-tex">a\in[6,14]</annotation></semantics></math>.
+(a) Tìm quyết định maximin và minimax regret. (b) Tại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x=2</annotation></semantics></math>,
+phép đo độc lập cho 25 đơn vị tiền với sai số tối đa 0.5. Thu hẹp khoảng
+tham số từ quan sát này. (c) Tính lại hai quyết định. (d) Giải thích
+bằng chứng bổ sung nào có thể bác bỏ mô hình. Không gọi khoảng tham số
+là khoảng tin cậy.</p>
+<details><summary>Mở lời giải đầy đủ</summary>
+<p><strong>P11.</strong> Hoàn thành bình phương cho nghiệm khi biết tham
+số là 3 và 7, giá trị 9 và 49. Với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>
+không âm, lợi ích nhỏ nhất xảy ra tại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">a=6</annotation></semantics></math>,
+nên maximin chọn 3 và bảo đảm 9. Cả hai nghiệm đều khả thi; giao điểm
+tổn thất là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">(</mo><mn>49</mn><mo>−</mo><mn>9</mn><mo form="postfix" stretchy="true">)</mo></mrow><mi>/</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>14</mn><mo>−</mo><mn>6</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">(49-9)/(14-6)=5</annotation></semantics></math>.
+Tổn thất bằng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mrow><mo form="prefix" stretchy="true">(</mo><mn>5</mn><mo>−</mo><mn>3</mn><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mrow><mo form="prefix" stretchy="true">(</mo><mn>5</mn><mo>−</mo><mn>7</mn><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">(5-3)^2=(5-7)^2=4</annotation></semantics></math>.
+Lợi ích bảo đảm tại đó là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>30</mn><mo>−</mo><mn>25</mn><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">30-25=5</annotation></semantics></math>.
+Kiểm tra hai đầu mút miền quyết định; không đầu mút nào có tổn thất lớn
+nhất nhỏ hơn. Giá trị tính theo đơn vị tiền chuẩn hóa.</p>
+<p><strong>P12.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>4</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>2</mn><mo>,</mo><mi>V</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>4</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">z(4)=2,V(4)=4</annotation></semantics></math>
+và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>12</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>4</mn><mo>,</mo><mi>V</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>12</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>32</mn></mrow><annotation encoding="application/x-tex">z(12)=4,V(12)=32</annotation></semantics></math>.
+Suy ra
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mi>R</mi></msub><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>32</mn><mo>−</mo><mn>4</mn><mo form="postfix" stretchy="true">)</mo></mrow><mi>/</mi><mn>8</mn><mo>=</mo><mn>3.5</mn></mrow><annotation encoding="application/x-tex">x_R=(32-4)/8=3.5</annotation></semantics></math>,
+nằm giữa hai nghiệm. Tổn thất lớn nhất bằng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mn>4</mn></msub><mo>=</mo><msup><mrow><mo form="prefix" stretchy="true">(</mo><mn>3.5</mn><mo>−</mo><mn>2</mn><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>2.25</mn></mrow><annotation encoding="application/x-tex">R_4=(3.5-2)^2=2.25</annotation></semantics></math>
+và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mn>12</mn></msub><mo>=</mo><mn>12.25</mn><mo>−</mo><mn>42</mn><mo>+</mo><mn>32</mn><mo>=</mo><mn>2.25</mn></mrow><annotation encoding="application/x-tex">R_{12}=12.25-42+32=2.25</annotation></semantics></math>.
+Trung điểm hai nghiệm đã cắt ngưỡng là 3, cho tổn thất 1 và 5, lớn hơn.
+Cắt ngưỡng làm thay đổi hàm giá trị ở nhu cầu cao, do đó lấy trung bình
+hai nghiệm đã cắt không luôn đúng.</p>
+<p><strong>P13.</strong> Đường bao tổn thất giảm đến 3.5 rồi tăng. So
+sánh 3 (tổn thất lớn nhất 5) và 4 (tổn thất lớn nhất 4). Chọn 4; lợi ích
+bảo đảm là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mrow><mo form="prefix" stretchy="true">(</mo><mn>4</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>−</mo><msup><mn>4</mn><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">4(4)-4^2=0</annotation></semantics></math>.
+Maximin chọn 2 và bảo đảm
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">8-4=4</annotation></semantics></math>.
+Cả hai đáp ứng giới hạn năng lực, nhưng hai tiêu chí cho quyết định khác
+nhau.</p>
+<p><strong>P14.</strong> Với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>
+cố định,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>G</mi><mi>a</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>x</mi><mo>−</mo><msup><mrow><mo form="prefix" stretchy="true">(</mo><mi>a</mi><mo>−</mo><mn>2</mn><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">G_a(x)=x-(a-2)^2</annotation></semantics></math>
+đạt nhỏ nhất
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x-4</annotation></semantics></math>
+tại 0 và 4, lớn nhất
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>
+tại 2. Với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mi>a</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>x</mi><mo>+</mo><msup><mrow><mo form="prefix" stretchy="true">(</mo><mi>a</mi><mo>−</mo><mn>2</mn><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">H_a(x)=x+(a-2)^2</annotation></semantics></math>,
+giá trị nhỏ nhất
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>
+đạt ở điểm trong 2, trong khi cả hai đầu mút cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>+</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x+4</annotation></semantics></math>.
+Trong mô hình sản xuất bậc hai, lợi ích phụ thuộc affine vào
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>,
+nên giá trị nhỏ nhất đạt tại đầu mút. Quy tắc đầu mút không tự động đúng
+với phụ thuộc phi tuyến tùy ý, kể cả đối với tổn thất cơ hội. Trước hết
+phải kiểm tra dấu hoặc tính lồi của hàm liên quan.</p>
+<p><strong>P15.</strong> (a)
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>6</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">z(6)=3</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>6</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">V(6)=9</annotation></semantics></math>;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>14</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">z(14)=5</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>14</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>45</mn></mrow><annotation encoding="application/x-tex">V(14)=45</annotation></semantics></math>.
+Maximin chọn 3, minimax regret chọn
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">(</mo><mn>45</mn><mo>−</mo><mn>9</mn><mo form="postfix" stretchy="true">)</mo></mrow><mi>/</mi><mn>8</mn><mo>=</mo><mn>4.5</mn></mrow><annotation encoding="application/x-tex">(45-9)/8=4.5</annotation></semantics></math>.
+Tổn thất bằng 2.25 ở cả hai biên; lợi ích bảo đảm là 9 và 6.75. (b) Tại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x=2</annotation></semantics></math>,
+lợi ích là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>a</mi><mo>−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">2a-4</annotation></semantics></math>.
+Khoảng đo
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">[</mo><mn>24.5</mn><mo>,</mo><mn>25.5</mn><mo form="postfix" stretchy="true">]</mo></mrow><annotation encoding="application/x-tex">[24.5,25.5]</annotation></semantics></math>
+suy ra
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>∈</mo><mrow><mo form="prefix" stretchy="true">[</mo><mn>14.25</mn><mo>,</mo><mn>14.75</mn><mo form="postfix" stretchy="true">]</mo></mrow></mrow><annotation encoding="application/x-tex">a\in[14.25,14.75]</annotation></semantics></math>.
+Giao với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">[</mo><mn>6</mn><mo>,</mo><mn>14</mn><mo form="postfix" stretchy="true">]</mo></mrow><annotation encoding="application/x-tex">[6,14]</annotation></semantics></math>
+rỗng. (c) Không thể xác lập hai quyết định mới: quan sát đã bác bỏ tổ
+hợp mô hình và khoảng tham số dưới cận sai số đã cho. Không tự ý nới
+khoảng. (d) Lặp phép đo với sai số được hiệu chuẩn độc lập ở nhiều mức
+sản xuất, sau đó kiểm tra các khoảng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>
+suy ra có giao chung không. Ví dụ quan sát mới tại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=1</annotation></semantics></math>
+là 10±0.5 suy ra
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>∈</mo><mrow><mo form="prefix" stretchy="true">[</mo><mn>10.5</mn><mo>,</mo><mn>11.5</mn><mo form="postfix" stretchy="true">]</mo></mrow></mrow><annotation encoding="application/x-tex">a\in[10.5,11.5]</annotation></semantics></math>,
+không tương thích ngay cả với thử nghiệm đầu. Kiểm tra phép đo, giả định
+cấu trúc và miền trước khi khớp lại mô hình. Đây là kiểm tra khả thi tất
+định, không phải khoảng tin cậy thống kê.</p>
+</details></section></main><script>function lang(l){document.documentElement.lang=l;document.getElementById('en').hidden=l!=='en';document.getElementById('vi').hidden=l!=='vi';document.getElementById('ben').setAttribute('aria-pressed',String(l==='en'));document.getElementById('bvi').setAttribute('aria-pressed',String(l==='vi'));document.getElementById('skip').textContent=l==='en'?'Skip to content':'Đến nội dung';}document.getElementById('ben').onclick=()=>lang('en');document.getElementById('bvi').onclick=()=>lang('vi');</script></body></html>
