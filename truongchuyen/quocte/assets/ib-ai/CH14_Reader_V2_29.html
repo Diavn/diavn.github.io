@@ -1,0 +1,329 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CH14 | V-TALENT 2045</title><style>body{font:1.05rem/1.65 system-ui,sans-serif;margin:auto;padding:1rem;max-width:800px;color:#183b39;background:#fff}h1,h2{line-height:1.25}button,summary{font:inherit;cursor:pointer}button{padding:.55rem;background:white;border:2px solid #174c49;border-radius:.3rem;color:#174c49}button:focus-visible,summary:focus-visible{outline:3px solid #b35700}article{padding:.8rem;border:1px solid #a6b9b5;margin-block:1rem;border-radius:.4rem;overflow-wrap:anywhere}a{color:#174c49} [hidden]{display:none!important}</style><body><header><p>V-TALENT 2045 · IB Mathematics AI · V2.0.29</p><button id="language" type="button" aria-pressed="false">Tiếng Việt / English</button></header><main><h1><span lang="en" data-en>CH14 — Robust closest approach</span><span lang="vi" data-vi hidden>CH14 — Khoảng cách gần nhất với bất định</span></h1><h2><span lang="en" data-en>Scope and prerequisite</span><span lang="vi" data-vi hidden>Phạm vi và kiến thức nền</span></h2><p><span lang="en" data-en>HL vectors, lines and kinematics: AHL 3.10–3.13 (2021 guide, through November 2028). Vector product is removed from HL from May 2029; C4 Vectors remains at topic level. The following uncertainty results are enrichment in both cohorts. SL students may explore the distance graphs using elementary algebra. A/B/C denote increasing demand, not IB grades.</span><span lang="vi" data-vi hidden>Vectơ, đường thẳng và động học HL: AHL 3.10–3.13 (guide 2021, đến 11/2028). Tích có hướng bị loại khỏi HL từ 05/2029; C4 Vectơ vẫn có ở cấp chủ đề. Các kết quả về bất định dưới đây là mở rộng cho cả hai khóa. Học sinh SL có thể khảo sát đồ thị khoảng cách bằng đại số sơ cấp. A/B/C là mức độ yêu cầu, không phải điểm IB.</span></p><h2><span lang="en" data-en>Closest approach with uncertainty</span><span lang="vi" data-vi hidden>Khoảng cách gần nhất khi có bất định</span></h2><p><span lang="en" data-en>Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>p</mi><mo>+</mo><mi>t</mi><mi>v</mi></mrow><annotation encoding="application/x-tex">w(t)=p+tv</annotation></semantics></math>
+on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>0</mn><mo>,</mo><mi>T</mi><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[0,T]</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">T&gt;0</annotation></semantics></math>,
+with position in metres and velocity in m/s. For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">v\ne0</annotation></semantics></math>,
+complete the square:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>D</mi><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msup><mrow><mo stretchy="true" form="prefix">|</mo><mi>v</mi><mo stretchy="true" form="postfix">|</mo></mrow><mn>2</mn></msup><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>−</mo><msub><mi>t</mi><mo>*</mo></msub><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>+</mo><msup><mrow><mo stretchy="true" form="prefix">|</mo><mi>p</mi><mo stretchy="true" form="postfix">|</mo></mrow><mn>2</mn></msup><mo>−</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>p</mi><mo>⋅</mo><mi>v</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mi>/</mi><msup><mrow><mo stretchy="true" form="prefix">|</mo><mi>v</mi><mo stretchy="true" form="postfix">|</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">D^2(t)=|v|^2(t-t_*)^2+|p|^2-(p\cdot v)^2/|v|^2</annotation></semantics></math>,
+where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>t</mi><mo>*</mo></msub><mo>=</mo><mi>−</mi><mi>p</mi><mo>⋅</mo><mi>v</mi><mi>/</mi><msup><mrow><mo stretchy="true" form="prefix">|</mo><mi>v</mi><mo stretchy="true" form="postfix">|</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">t_*=-p\cdot v/|v|^2</annotation></semantics></math>.
+Clamp
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>t</mi><mo>*</mo></msub><annotation encoding="application/x-tex">t_*</annotation></semantics></math>
+to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>0</mn><mo>,</mo><mi>T</mi><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[0,T]</annotation></semantics></math>.
+If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">v=0</annotation></semantics></math>,
+all times minimize distance. Denote the nominal minimum by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>.</span><span lang="vi" data-vi hidden>Cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>p</mi><mo>+</mo><mi>t</mi><mi>v</mi></mrow><annotation encoding="application/x-tex">w(t)=p+tv</annotation></semantics></math>
+trên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>0</mn><mo>,</mo><mi>T</mi><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[0,T]</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">T&gt;0</annotation></semantics></math>,
+vị trí tính bằng mét, vận tốc bằng m/s. Khi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">v\ne0</annotation></semantics></math>,
+hoàn thành bình phương:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>D</mi><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msup><mrow><mo stretchy="true" form="prefix">|</mo><mi>v</mi><mo stretchy="true" form="postfix">|</mo></mrow><mn>2</mn></msup><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>−</mo><msub><mi>t</mi><mo>*</mo></msub><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>+</mo><msup><mrow><mo stretchy="true" form="prefix">|</mo><mi>p</mi><mo stretchy="true" form="postfix">|</mo></mrow><mn>2</mn></msup><mo>−</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>p</mi><mo>⋅</mo><mi>v</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mi>/</mi><msup><mrow><mo stretchy="true" form="prefix">|</mo><mi>v</mi><mo stretchy="true" form="postfix">|</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">D^2(t)=|v|^2(t-t_*)^2+|p|^2-(p\cdot v)^2/|v|^2</annotation></semantics></math>,
+với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>t</mi><mo>*</mo></msub><mo>=</mo><mi>−</mi><mi>p</mi><mo>⋅</mo><mi>v</mi><mi>/</mi><msup><mrow><mo stretchy="true" form="prefix">|</mo><mi>v</mi><mo stretchy="true" form="postfix">|</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">t_*=-p\cdot v/|v|^2</annotation></semantics></math>.
+Giới hạn
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>t</mi><mo>*</mo></msub><annotation encoding="application/x-tex">t_*</annotation></semantics></math>
+vào
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>0</mn><mo>,</mo><mi>T</mi><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[0,T]</annotation></semantics></math>.
+Nếu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">v=0</annotation></semantics></math>,
+mọi thời điểm đều đạt cực tiểu. Gọi khoảng cách nhỏ nhất danh nghĩa là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>.</span></p><h2><span lang="en" data-en>Theorem 1: sharp bound</span><span lang="vi" data-vi hidden>Định lý 1: cận sắc</span></h2><p><span lang="en" data-en>For a fixed but unknown position offset
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">|</mo><mi>a</mi><mo stretchy="true" form="postfix">|</mo></mrow><mo>≤</mo><mi>e</mi></mrow><annotation encoding="application/x-tex">|a|\le e</annotation></semantics></math>,
+the smallest possible minimum distance over all offsets is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>max</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><mi>m</mi><mo>−</mo><mi>e</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\max(0,m-e)</annotation></semantics></math>.
+Proof: the reverse triangle inequality gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">|</mo><mi>w</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mi>a</mi><mo stretchy="true" form="postfix">|</mo></mrow><mo>≥</mo><mrow><mo stretchy="true" form="prefix">|</mo><mi>w</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">|</mo></mrow><mo>−</mo><mi>e</mi><mo>≥</mo><mi>m</mi><mo>−</mo><mi>e</mi></mrow><annotation encoding="application/x-tex">|w(t)+a|\ge |w(t)|-e\ge m-e</annotation></semantics></math>.
+Choose a nominal minimizer
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>t</mi><mn>0</mn></msub><annotation encoding="application/x-tex">t_0</annotation></semantics></math>.
+If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">m&gt;0</annotation></semantics></math>,
+take
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mi>−</mi><mo>min</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>e</mi><mo>,</mo><mi>m</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>w</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>t</mi><mn>0</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mi>m</mi></mrow><annotation encoding="application/x-tex">a=-\min(e,m)w(t_0)/m</annotation></semantics></math>;
+if
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">m=0</annotation></semantics></math>,
+take
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a=0</annotation></semantics></math>.
+Equality follows. For a positive required clearance
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>,
+all allowed offsets satisfy the requirement exactly when
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>≥</mo><mi>s</mi><mo>+</mo><mi>e</mi></mrow><annotation encoding="application/x-tex">m\ge s+e</annotation></semantics></math>.
+This is a deterministic statement, not a confidence interval.</span><span lang="vi" data-vi hidden>Với độ lệch vị trí cố định nhưng chưa biết
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">|</mo><mi>a</mi><mo stretchy="true" form="postfix">|</mo></mrow><mo>≤</mo><mi>e</mi></mrow><annotation encoding="application/x-tex">|a|\le e</annotation></semantics></math>,
+giá trị nhỏ nhất có thể của khoảng cách cực tiểu trên mọi độ lệch là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>max</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><mi>m</mi><mo>−</mo><mi>e</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\max(0,m-e)</annotation></semantics></math>.
+Chứng minh: bất đẳng thức tam giác đảo cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">|</mo><mi>w</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mi>a</mi><mo stretchy="true" form="postfix">|</mo></mrow><mo>≥</mo><mrow><mo stretchy="true" form="prefix">|</mo><mi>w</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">|</mo></mrow><mo>−</mo><mi>e</mi><mo>≥</mo><mi>m</mi><mo>−</mo><mi>e</mi></mrow><annotation encoding="application/x-tex">|w(t)+a|\ge |w(t)|-e\ge m-e</annotation></semantics></math>.
+Chọn thời điểm cực tiểu danh nghĩa
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>t</mi><mn>0</mn></msub><annotation encoding="application/x-tex">t_0</annotation></semantics></math>.
+Nếu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">m&gt;0</annotation></semantics></math>,
+lấy
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mi>−</mi><mo>min</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>e</mi><mo>,</mo><mi>m</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>w</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>t</mi><mn>0</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mi>m</mi></mrow><annotation encoding="application/x-tex">a=-\min(e,m)w(t_0)/m</annotation></semantics></math>;
+nếu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">m=0</annotation></semantics></math>,
+lấy
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a=0</annotation></semantics></math>.
+Đạt dấu bằng. Với khoảng cách yêu cầu dương
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>,
+mọi độ lệch cho phép đều đạt yêu cầu khi và chỉ khi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>≥</mo><mi>s</mi><mo>+</mo><mi>e</mi></mrow><annotation encoding="application/x-tex">m\ge s+e</annotation></semantics></math>.
+Đây là mệnh đề tất định, không phải khoảng tin cậy.</span></p><h2><span lang="en" data-en>Theorem 2: uncertain velocity</span><span lang="vi" data-vi hidden>Định lý 2: vận tốc bất định</span></h2><p><span lang="en" data-en>Allow an additional fixed offset
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">|</mo><mi>b</mi><mo stretchy="true" form="postfix">|</mo></mrow><mo>≤</mo><mi>h</mi></mrow><annotation encoding="application/x-tex">|b|\le h</annotation></semantics></math>
+in velocity, independent of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>
+in the sense that every pair of offsets is admissible. At each
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t\ge0</annotation></semantics></math>
+the possible perturbations
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>+</mo><mi>t</mi><mi>b</mi></mrow><annotation encoding="application/x-tex">a+tb</annotation></semantics></math>
+fill a ball of radius
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>+</mo><mi>t</mi><mi>h</mi></mrow><annotation encoding="application/x-tex">e+th</annotation></semantics></math>
+(triangle inequality; allocate any vector along its direction between
+the two balls). Therefore the exact worst-case minimum is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>min</mo><mrow><mn>0</mn><mo>≤</mo><mi>t</mi><mo>≤</mo><mi>T</mi></mrow></msub><mo>max</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><mi>D</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>−</mo><mi>e</mi><mo>−</mo><mi>t</mi><mi>h</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\min_{0\le t\le T}\max(0,D(t)-e-th)</annotation></semantics></math>.
+A simpler sufficient bound is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>max</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><mi>m</mi><mo>−</mo><mi>e</mi><mo>−</mo><mi>T</mi><mi>h</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\max(0,m-e-Th)</annotation></semantics></math>,
+possibly conservative. The sharp time may differ from
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>t</mi><mn>0</mn></msub><annotation encoding="application/x-tex">t_0</annotation></semantics></math>.
+The result fails if the allowed offsets are constrained together or
+motion is not affine in time.</span><span lang="vi" data-vi hidden>Cho thêm độ lệch vận tốc cố định
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">|</mo><mi>b</mi><mo stretchy="true" form="postfix">|</mo></mrow><mo>≤</mo><mi>h</mi></mrow><annotation encoding="application/x-tex">|b|\le h</annotation></semantics></math>,
+độc lập với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>
+theo nghĩa mọi cặp độ lệch đều được phép. Tại mỗi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t\ge0</annotation></semantics></math>,
+các nhiễu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>+</mo><mi>t</mi><mi>b</mi></mrow><annotation encoding="application/x-tex">a+tb</annotation></semantics></math>
+lấp đầy hình cầu bán kính
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>+</mo><mi>t</mi><mi>h</mi></mrow><annotation encoding="application/x-tex">e+th</annotation></semantics></math>
+(bất đẳng thức tam giác; phân bổ vectơ theo hướng của nó giữa hai hình
+cầu). Do đó cực tiểu trường hợp xấu nhất chính xác là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>min</mo><mrow><mn>0</mn><mo>≤</mo><mi>t</mi><mo>≤</mo><mi>T</mi></mrow></msub><mo>max</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><mi>D</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>−</mo><mi>e</mi><mo>−</mo><mi>t</mi><mi>h</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\min_{0\le t\le T}\max(0,D(t)-e-th)</annotation></semantics></math>.
+Cận đủ đơn giản hơn là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>max</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><mi>m</mi><mo>−</mo><mi>e</mi><mo>−</mo><mi>T</mi><mi>h</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\max(0,m-e-Th)</annotation></semantics></math>,
+có thể quá bảo thủ. Thời điểm xấu nhất có thể khác
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>t</mi><mn>0</mn></msub><annotation encoding="application/x-tex">t_0</annotation></semantics></math>.
+Kết quả không còn bảo đảm nếu các độ lệch bị ràng buộc chung hoặc chuyển
+động không affine theo thời gian.</span></p><h2><span lang="en" data-en>Worked example 14.6 (B)</span><span lang="vi" data-vi hidden>Ví dụ 14.6 (B)</span></h2><p><span lang="en" data-en><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>6</mn><mo>,</mo><mn>8</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mi>t</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>−</mi><mn>2</mn><mo>,</mo><mi>−</mi><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">w(t)=(6,8)+t(-2,-1)</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>≤</mo><mi>t</mi><mo>≤</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">0\le t\le6</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">e=0.5</annotation></semantics></math>
+m.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>D</mi><mn>2</mn></msup><mo>=</mo><mn>5</mn><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>−</mo><mn>4</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">D^2=5(t-4)^2+20</annotation></semantics></math>;
+thus
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>=</mo><mn>2</mn><msqrt><mn>5</mn></msqrt></mrow><annotation encoding="application/x-tex">m=2\sqrt5</annotation></semantics></math>
+m at 4 s. Worst case is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><msqrt><mn>5</mn></msqrt><mo>−</mo><mn>0.5</mn><mo>≈</mo><mn>3.972</mn></mrow><annotation encoding="application/x-tex">2\sqrt5-0.5\approx3.972</annotation></semantics></math>
+m. A clearance of 4 m is not guaranteed. The offset
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>,</mo><mi>−</mi><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><msqrt><mn>5</mn></msqrt><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">a=(1,-2)/(2\sqrt5)</annotation></semantics></math>
+m has norm 0.5 and opposes
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>4</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>−</mi><mn>2</mn><mo>,</mo><mn>4</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">w(4)=(-2,4)</annotation></semantics></math>.
+Check the norm and resulting distance rather than treating every
+trajectory as a collision.</span><span lang="vi" data-vi hidden><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>6</mn><mo>,</mo><mn>8</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mi>t</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>−</mi><mn>2</mn><mo>,</mo><mi>−</mi><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">w(t)=(6,8)+t(-2,-1)</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>≤</mo><mi>t</mi><mo>≤</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">0\le t\le6</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">e=0.5</annotation></semantics></math>
+m.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>D</mi><mn>2</mn></msup><mo>=</mo><mn>5</mn><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>−</mo><mn>4</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">D^2=5(t-4)^2+20</annotation></semantics></math>;
+do đó
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>=</mo><mn>2</mn><msqrt><mn>5</mn></msqrt></mrow><annotation encoding="application/x-tex">m=2\sqrt5</annotation></semantics></math>
+m tại 4 s. Trường hợp xấu nhất là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><msqrt><mn>5</mn></msqrt><mo>−</mo><mn>0.5</mn><mo>≈</mo><mn>3.972</mn></mrow><annotation encoding="application/x-tex">2\sqrt5-0.5\approx3.972</annotation></semantics></math>
+m. Không bảo đảm khoảng cách 4 m. Độ lệch
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>,</mo><mi>−</mi><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><msqrt><mn>5</mn></msqrt><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">a=(1,-2)/(2\sqrt5)</annotation></semantics></math>
+m có chuẩn 0.5 và ngược hướng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>4</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>−</mi><mn>2</mn><mo>,</mo><mn>4</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">w(4)=(-2,4)</annotation></semantics></math>.
+Kiểm tra chuẩn và khoảng cách, không suy diễn mọi quỹ đạo đều va
+chạm.</span></p><h2><span lang="en" data-en>Worked example 14.7 (C)</span><span lang="vi" data-vi hidden>Ví dụ 14.7 (C)</span></h2><p><span lang="en" data-en><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>−</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">w(t)=(t-2,3)</annotation></semantics></math>
+m on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>0</mn><mo>,</mo><mn>4</mn><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[0,4]</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>=</mo><mn>0.2</mn></mrow><annotation encoding="application/x-tex">e=0.2</annotation></semantics></math>
+m,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>0.6</mn></mrow><annotation encoding="application/x-tex">h=0.6</annotation></semantics></math>
+m/s. Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>g</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msqrt><mrow><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>−</mo><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>9</mn></mrow></msqrt><mo>−</mo><mn>0.2</mn><mo>−</mo><mn>0.6</mn><mi>t</mi></mrow><annotation encoding="application/x-tex">g(t)=\sqrt{(t-2)^2+9}-0.2-0.6t</annotation></semantics></math>.
+The derivative vanishes at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mn>4.25</mn></mrow><annotation encoding="application/x-tex">t=4.25</annotation></semantics></math>,
+outside the interval;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>g</mi><annotation encoding="application/x-tex">g</annotation></semantics></math>
+decreases throughout
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>0</mn><mo>,</mo><mn>4</mn><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[0,4]</annotation></semantics></math>.
+Minimum
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>13</mn></msqrt><mo>−</mo><mn>2.6</mn><mo>≈</mo><mn>1.006</mn></mrow><annotation encoding="application/x-tex">\sqrt{13}-2.6\approx1.006</annotation></semantics></math>
+m occurs at 4 s, rather than nominal time 2 s. The simpler bound is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo>−</mo><mn>0.2</mn><mo>−</mo><mn>2.4</mn><mo>=</mo><mn>0.4</mn></mrow><annotation encoding="application/x-tex">3-0.2-2.4=0.4</annotation></semantics></math>
+m, which cannot certify a 1 m requirement although the sharp bound can.
+Check with a GDC graph and endpoints.</span><span lang="vi" data-vi hidden><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>−</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">w(t)=(t-2,3)</annotation></semantics></math>
+m trên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>0</mn><mo>,</mo><mn>4</mn><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[0,4]</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>=</mo><mn>0.2</mn></mrow><annotation encoding="application/x-tex">e=0.2</annotation></semantics></math>
+m,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>0.6</mn></mrow><annotation encoding="application/x-tex">h=0.6</annotation></semantics></math>
+m/s. Đặt
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>g</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msqrt><mrow><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>−</mo><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>9</mn></mrow></msqrt><mo>−</mo><mn>0.2</mn><mo>−</mo><mn>0.6</mn><mi>t</mi></mrow><annotation encoding="application/x-tex">g(t)=\sqrt{(t-2)^2+9}-0.2-0.6t</annotation></semantics></math>.
+Đạo hàm bằng không tại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mn>4.25</mn></mrow><annotation encoding="application/x-tex">t=4.25</annotation></semantics></math>,
+ngoài miền;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>g</mi><annotation encoding="application/x-tex">g</annotation></semantics></math>
+giảm trên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>0</mn><mo>,</mo><mn>4</mn><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[0,4]</annotation></semantics></math>.
+Cực tiểu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>13</mn></msqrt><mo>−</mo><mn>2.6</mn><mo>≈</mo><mn>1.006</mn></mrow><annotation encoding="application/x-tex">\sqrt{13}-2.6\approx1.006</annotation></semantics></math>
+m tại 4 s, khác thời điểm danh nghĩa 2 s. Cận đơn giản là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo>−</mo><mn>0.2</mn><mo>−</mo><mn>2.4</mn><mo>=</mo><mn>0.4</mn></mrow><annotation encoding="application/x-tex">3-0.2-2.4=0.4</annotation></semantics></math>
+m, không đủ để chứng nhận yêu cầu 1 m dù cận sắc cho phép. Kiểm bằng đồ
+thị GDC và hai đầu mút.</span></p><h2><span lang="en" data-en>GDC workflow and model checking</span><span lang="vi" data-vi hidden>Quy trình GDC và kiểm định mô hình</span></h2><p><span lang="en" data-en>Use radians where angles are present; define
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">D(t)</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>g</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">g(t)</annotation></semantics></math>
+as two real-valued functions. TI-Nspire CX II: Graphs, enter each
+function, set window, Analyze Graph / Minimum; Casio fx-CG50: GRAPH,
+enter Y1 and Y2, set V-Window, G-Solv / MIN; TI-84 Plus CE: Y=, WINDOW,
+2nd TRACE / minimum. Always compare endpoints manually; if the graph has
+a flat zero region, do not report a unique time. Menu names may vary by
+OS; no physical-device test. For validation, measure a new relative
+position at a held-out time. A residual norm above
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>+</mo><mi>t</mi><mi>h</mi></mrow><annotation encoding="application/x-tex">e+th</annotation></semantics></math>
+rules out the joint assumptions, but does not diagnose which assumption
+failed.</span><span lang="vi" data-vi hidden>Dùng radian nếu có góc; nhập
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">D(t)</annotation></semantics></math>
+và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>g</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">g(t)</annotation></semantics></math>
+như hai hàm thực. TI-Nspire CX II: Graphs, nhập hàm, đặt cửa sổ, Analyze
+Graph / Minimum; Casio fx-CG50: GRAPH, nhập Y1 và Y2, đặt V-Window,
+G-Solv / MIN; TI-84 Plus CE: Y=, WINDOW, 2nd TRACE / minimum. Luôn so
+sánh hai đầu mút bằng tay; nếu đồ thị có đoạn bằng không, không báo thời
+điểm duy nhất. Tên menu có thể khác theo OS; chưa thử máy thật. Để kiểm
+định, đo vị trí tương đối mới tại thời điểm giữ lại. Chuẩn phần dư vượt
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>+</mo><mi>t</mi><mi>h</mi></mrow><annotation encoding="application/x-tex">e+th</annotation></semantics></math>
+bác bỏ tổ hợp giả định, nhưng không xác định giả định nào sai.</span></p><h2><span lang="en" data-en>Independent practice</span><span lang="vi" data-vi hidden>Luyện tập độc lập</span></h2><article><h3>14.P11 (A)</h3><p><span lang="en" data-en><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>−</mo><mn>2</mn><mo>,</mo><mn>4</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">w(t)=(t-2,4)</annotation></semantics></math>
+m,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>≤</mo><mi>t</mi><mo>≤</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">0\le t\le3</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>=</mo><mn>0.25</mn></mrow><annotation encoding="application/x-tex">e=0.25</annotation></semantics></math>
+m. Find the sharp worst-case minimum and decide whether clearance 3.8 m
+is guaranteed.</span><span lang="vi" data-vi hidden><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>−</mo><mn>2</mn><mo>,</mo><mn>4</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">w(t)=(t-2,4)</annotation></semantics></math>
+m,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>≤</mo><mi>t</mi><mo>≤</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">0\le t\le3</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>=</mo><mn>0.25</mn></mrow><annotation encoding="application/x-tex">e=0.25</annotation></semantics></math>
+m. Tìm cực tiểu sắc trường hợp xấu nhất và quyết định có bảo đảm 3.8 m
+không.</span></p><details><summary><span lang="en" data-en>Show reasoning</span><span lang="vi" data-vi hidden>Mở lời giải</span></summary><p><span lang="en" data-en><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">m=4</annotation></semantics></math>
+m at 2 s. Theorem 1 gives 3.75 m, below 3.8 m. Offset
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><mi>−</mi><mn>0.25</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(0,-0.25)</annotation></semantics></math>
+attains it; no guarantee.</span><span lang="vi" data-vi hidden><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">m=4</annotation></semantics></math>
+m tại 2 s. Định lý 1 cho 3.75 m, nhỏ hơn 3.8 m. Độ lệch
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><mi>−</mi><mn>0.25</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(0,-0.25)</annotation></semantics></math>
+đạt cận; không bảo đảm.</span></p></details></article><article><h3>14.P12 (B)</h3><p><span lang="en" data-en><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>3</mn><mo>+</mo><mi>t</mi><mo>,</mo><mn>4</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">w(t)=(3+t,4)</annotation></semantics></math>
+m,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>≤</mo><mi>t</mi><mo>≤</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">0\le t\le2</annotation></semantics></math>.
+Find the largest position-offset radius that guarantees clearance at
+least 4 m.</span><span lang="vi" data-vi hidden><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>3</mn><mo>+</mo><mi>t</mi><mo>,</mo><mn>4</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">w(t)=(3+t,4)</annotation></semantics></math>
+m,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>≤</mo><mi>t</mi><mo>≤</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">0\le t\le2</annotation></semantics></math>.
+Tìm bán kính sai lệch vị trí lớn nhất để bảo đảm khoảng cách ít nhất 4
+m.</span></p><details><summary><span lang="en" data-en>Show reasoning</span><span lang="vi" data-vi hidden>Mở lời giải</span></summary><p><span lang="en" data-en><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>D</mi><mn>2</mn></msup><mo>=</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>3</mn><mo>+</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">D^2=(3+t)^2+16</annotation></semantics></math>
+increases on the interval;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">m=5</annotation></semantics></math>
+m at 0. Require
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mo>−</mo><mi>e</mi><mo>≥</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">5-e\ge4</annotation></semantics></math>,
+so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>≤</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">e\le1</annotation></semantics></math>
+m. The equality case is allowed. An offset opposite
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(3,4)</annotation></semantics></math>
+with norm above 1 (up to 5) violates the threshold.</span><span lang="vi" data-vi hidden><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>D</mi><mn>2</mn></msup><mo>=</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>3</mn><mo>+</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">D^2=(3+t)^2+16</annotation></semantics></math>
+tăng trên miền;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">m=5</annotation></semantics></math>
+m tại 0. Cần
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mo>−</mo><mi>e</mi><mo>≥</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">5-e\ge4</annotation></semantics></math>,
+nên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>≤</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">e\le1</annotation></semantics></math>
+m. Cho phép dấu bằng. Độ lệch ngược hướng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(3,4)</annotation></semantics></math>
+có chuẩn lớn hơn 1 (đến 5) vi phạm ngưỡng.</span></p></details></article><article><h3>14.P13 (B)</h3><p><span lang="en" data-en><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>,</mo><mn>3</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">w(t)=(t,3)</annotation></semantics></math>
+m on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>0</mn><mo>,</mo><mn>2</mn><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[0,2]</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>=</mo><mn>0.1</mn></mrow><annotation encoding="application/x-tex">e=0.1</annotation></semantics></math>
+m,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">h=0.5</annotation></semantics></math>
+m/s. A held-out relative position at 2 s is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>3.2</mn><mo>,</mo><mn>3.4</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(3.2,3.4)</annotation></semantics></math>
+m. Can this arise from the allowed offsets?</span><span lang="vi" data-vi hidden><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>,</mo><mn>3</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">w(t)=(t,3)</annotation></semantics></math>
+m trên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>0</mn><mo>,</mo><mn>2</mn><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[0,2]</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>=</mo><mn>0.1</mn></mrow><annotation encoding="application/x-tex">e=0.1</annotation></semantics></math>
+m,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">h=0.5</annotation></semantics></math>
+m/s. Vị trí tương đối giữ lại tại 2 s là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>3.2</mn><mo>,</mo><mn>3.4</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(3.2,3.4)</annotation></semantics></math>
+m. Có thể do các độ lệch cho phép không?</span></p><details><summary><span lang="en" data-en>Show reasoning</span><span lang="vi" data-vi hidden>Mở lời giải</span></summary><p><span lang="en" data-en>Residual
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>1.2</mn><mo>,</mo><mn>0.4</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(1.2,0.4)</annotation></semantics></math>
+has norm
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>1.6</mn></msqrt><mo>≈</mo><mn>1.265</mn></mrow><annotation encoding="application/x-tex">\sqrt{1.6}\approx1.265</annotation></semantics></math>
+m. Maximum allowed is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.1</mn><mo>+</mo><mn>2</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>0.5</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>1.1</mn></mrow><annotation encoding="application/x-tex">0.1+2(0.5)=1.1</annotation></semantics></math>
+m. No. This rules out the joint model including assumed measurement
+accuracy; it does not prove a specific cause.</span><span lang="vi" data-vi hidden>Phần dư
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>1.2</mn><mo>,</mo><mn>0.4</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(1.2,0.4)</annotation></semantics></math>
+có chuẩn
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>1.6</mn></msqrt><mo>≈</mo><mn>1.265</mn></mrow><annotation encoding="application/x-tex">\sqrt{1.6}\approx1.265</annotation></semantics></math>
+m. Cận cho phép là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.1</mn><mo>+</mo><mn>2</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>0.5</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>1.1</mn></mrow><annotation encoding="application/x-tex">0.1+2(0.5)=1.1</annotation></semantics></math>
+m. Không. Bác bỏ mô hình chung kể cả giả định độ chính xác đo; không
+chứng minh một nguyên nhân cụ thể.</span></p></details></article><article><h3>14.P14 (C, P3-style)</h3><p><span lang="en" data-en>Consider
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>−</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">w(t)=(t-1,2)</annotation></semantics></math>
+m on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>0</mn><mo>,</mo><mn>3</mn><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[0,3]</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">e=0</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>≤</mo><mi>h</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">0\le h&lt;1</annotation></semantics></math>.
+Derive the stationary time of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>−</mo><mi>h</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">D(t)-ht</annotation></semantics></math>
+and the value of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math>
+above which it is outside the interval. Give a formula for the sharp
+bound with clipping at zero.</span><span lang="vi" data-vi hidden>Xét
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>−</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">w(t)=(t-1,2)</annotation></semantics></math>
+m trên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>0</mn><mo>,</mo><mn>3</mn><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[0,3]</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">e=0</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>≤</mo><mi>h</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">0\le h&lt;1</annotation></semantics></math>.
+Suy ra thời điểm dừng của
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>−</mo><mi>h</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">D(t)-ht</annotation></semantics></math>
+và ngưỡng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math>
+khiến nó ra ngoài miền. Cho công thức cận sắc có chặn tại không.</span></p><details><summary><span lang="en" data-en>Show reasoning</span><span lang="vi" data-vi hidden>Mở lời giải</span></summary><p><span lang="en" data-en><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><msqrt><mrow><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>4</mn></mrow></msqrt><mo>=</mo><mi>h</mi></mrow><annotation encoding="application/x-tex">(t-1)/\sqrt{(t-1)^2+4}=h</annotation></semantics></math>
+implies
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>t</mi><mo>*</mo></msub><mo>=</mo><mn>1</mn><mo>+</mo><mn>2</mn><mi>h</mi><mi>/</mi><msqrt><mrow><mn>1</mn><mo>−</mo><msup><mi>h</mi><mn>2</mn></msup></mrow></msqrt></mrow><annotation encoding="application/x-tex">t_*=1+2h/\sqrt{1-h^2}</annotation></semantics></math>
+(nonnegative branch). The derivative increases, so clamp at 3. The
+threshold is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>1</mn><mi>/</mi><msqrt><mn>2</mn></msqrt></mrow><annotation encoding="application/x-tex">h=1/\sqrt2</annotation></semantics></math>.
+For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>≤</mo><mn>1</mn><mi>/</mi><msqrt><mn>2</mn></msqrt></mrow><annotation encoding="application/x-tex">h\le1/\sqrt2</annotation></semantics></math>,
+bound
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>max</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>2</mn><msqrt><mrow><mn>1</mn><mo>−</mo><msup><mi>h</mi><mn>2</mn></msup></mrow></msqrt><mo>−</mo><mi>h</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\max(0,2\sqrt{1-h^2}-h)</annotation></semantics></math>;
+above it,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>max</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><msqrt><mn>8</mn></msqrt><mo>−</mo><mn>3</mn><mi>h</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\max(0,\sqrt8-3h)</annotation></semantics></math>.
+Both branches agree at the threshold. At
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">h=0</annotation></semantics></math>
+recover 2 m. The zero clipping prevents negative distances.</span><span lang="vi" data-vi hidden><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><msqrt><mrow><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>4</mn></mrow></msqrt><mo>=</mo><mi>h</mi></mrow><annotation encoding="application/x-tex">(t-1)/\sqrt{(t-1)^2+4}=h</annotation></semantics></math>
+suy ra
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>t</mi><mo>*</mo></msub><mo>=</mo><mn>1</mn><mo>+</mo><mn>2</mn><mi>h</mi><mi>/</mi><msqrt><mrow><mn>1</mn><mo>−</mo><msup><mi>h</mi><mn>2</mn></msup></mrow></msqrt></mrow><annotation encoding="application/x-tex">t_*=1+2h/\sqrt{1-h^2}</annotation></semantics></math>
+(nhánh không âm). Đạo hàm tăng nên chặn tại 3. Ngưỡng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>1</mn><mi>/</mi><msqrt><mn>2</mn></msqrt></mrow><annotation encoding="application/x-tex">h=1/\sqrt2</annotation></semantics></math>.
+Khi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>≤</mo><mn>1</mn><mi>/</mi><msqrt><mn>2</mn></msqrt></mrow><annotation encoding="application/x-tex">h\le1/\sqrt2</annotation></semantics></math>,
+cận
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>max</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>2</mn><msqrt><mrow><mn>1</mn><mo>−</mo><msup><mi>h</mi><mn>2</mn></msup></mrow></msqrt><mo>−</mo><mi>h</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\max(0,2\sqrt{1-h^2}-h)</annotation></semantics></math>;
+trên ngưỡng,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>max</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><msqrt><mn>8</mn></msqrt><mo>−</mo><mn>3</mn><mi>h</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\max(0,\sqrt8-3h)</annotation></semantics></math>.
+Hai nhánh khớp tại ngưỡng. Khi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">h=0</annotation></semantics></math>
+thu lại 2 m. Chặn tại không tránh khoảng cách âm.</span></p></details></article><p><a href="CH14_Guide_EN_V2_29.pdf">Guide EN PDF</a> · <a href="CH14_Guide_VIE_V2_29.pdf">Guide VIE PDF</a> · <a href="CH14_Practice_EN_V2_29.pdf">Practice EN PDF</a> · <a href="CH14_Practice_VIE_V2_29.pdf">Practice VIE PDF</a></p><p><a href="https://www.ibo.org/university-admission/latest-curriculum-updates/dp-mathematics-applications-and-interpretation-updates/">IB 2029 curriculum update</a></p></main><script>const b=document.getElementById('language');b.onclick=()=>{const vi=document.documentElement.lang==='en';document.documentElement.lang=vi?'vi':'en';b.setAttribute('aria-pressed',String(vi));for(const el of document.querySelectorAll('[data-en]'))el.hidden=vi;for(const el of document.querySelectorAll('[data-vi]'))el.hidden=!vi;};</script></body></html>
