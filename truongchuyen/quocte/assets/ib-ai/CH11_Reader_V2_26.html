@@ -1,0 +1,449 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CH11 | V-TALENT</title><style>*{box-sizing:border-box}body{font:17px/1.65 system-ui,sans-serif;color:#193a3e;background:#faf9f5;margin:auto;max-width:850px;padding:20px}button{font:inherit;padding:9px;margin:4px;border:1px solid #285e59;border-radius:5px;background:white;color:#193a3e}button[aria-pressed=true]{background:#193a3e;color:white}a{color:#135c52;overflow-wrap:anywhere}math[display=block]{display:block;overflow-x:auto;max-width:100%}summary{cursor:pointer;font-weight:bold}details{padding:12px;border:1px solid #7f9491}h1,h2{line-height:1.25}*:focus-visible{outline:3px solid #b05b00;outline-offset:3px}[hidden]{display:none!important}math{max-width:100%;display:inline-block;overflow-x:auto;vertical-align:middle}p{overflow-wrap:anywhere}</style></head><body><header><h1>CH11 · V2.0.26</h1><p>V-TALENT | TS. Đặng Minh Tuấn</p><button id="ben" aria-controls="EN" aria-pressed="true" lang="en">English</button><button id="bvi" aria-controls="VIE" aria-pressed="false" lang="vi">Tiếng Việt</button></header><main><section lang="en" id="EN"><p>2021 guide: SL 3.1–3.4 (measurement, triangles, bearings, circles);
+AHL 3.7 (radians), AHL 3.8 (ambiguous sine-rule case), through November
+2028. The 2029 brief retains C2/C3 at topic level; individual items not
+yet mapped. All new investigations below are enrichment, not official
+exam items. A/B/C are local demand levels, not grade boundaries.</p>
+<h2 id="range-and-bearing-a-raycircle-theorem">1. Range and bearing: a
+ray–circle theorem</h2>
+<p>A moving receiver starts at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>,
+travels along a fixed bearing and has travelled distance
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">s&gt;0</annotation></semantics></math>
+km. A beacon
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math>
+is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">d&gt;0</annotation></semantics></math>
+km from
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>;
+the smaller angle between the route and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>B</mi></mrow><annotation encoding="application/x-tex">AB</annotation></semantics></math>
+is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>θ</mi><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>0</mn><mo>,</mo><mi>π</mi><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">\theta\in[0,\pi]</annotation></semantics></math>.
+Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">R\geq0</annotation></semantics></math>
+be its measured distance from
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math>.
+The cosine rule gives</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><msup><mi>s</mi><mn>2</mn></msup><mo>−</mo><mn>2</mn><mi>d</mi><mi>s</mi><mo>cos</mo><mi>θ</mi><mo>+</mo><msup><mi>d</mi><mn>2</mn></msup><mo>=</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>s</mi><mo>−</mo><mi>u</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>+</mo><msup><mi>v</mi><mn>2</mn></msup><mo>,</mo></mrow><annotation encoding="application/x-tex">R^2=s^2-2ds\cos\theta+d^2=(s-u)^2+v^2,</annotation></semantics></math></p>
+<p>where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><mi>d</mi><mo>cos</mo><mi>θ</mi></mrow><annotation encoding="application/x-tex">u=d\cos\theta</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>=</mo><mi>d</mi><mo>sin</mo><mi>θ</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">v=d\sin\theta\geq0</annotation></semantics></math>.
+In coordinates along and perpendicular to the route,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mi>u</mi><mo>,</mo><mi>v</mi><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(u,v)</annotation></semantics></math>
+is the beacon’s position (up to reflection). Thus
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mi>u</mi><mo>±</mo><msqrt><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>−</mo><msup><mi>v</mi><mn>2</mn></msup></mrow></msqrt></mrow><annotation encoding="application/x-tex">s=u\pm\sqrt{R^2-v^2}</annotation></semantics></math>,
+provided the radicand is nonnegative. Keep distinct positive roots only;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">s=0</annotation></semantics></math>
+is excluded.</p>
+<p><strong>Classification.</strong> If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">u&gt;0</annotation></semantics></math>,
+there are no solutions for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>&lt;</mo><mi>v</mi></mrow><annotation encoding="application/x-tex">R&lt;v</annotation></semantics></math>,
+one at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mi>v</mi></mrow><annotation encoding="application/x-tex">R=v</annotation></semantics></math>,
+two for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>&lt;</mo><mi>R</mi><mo>&lt;</mo><mi>d</mi></mrow><annotation encoding="application/x-tex">v&lt;R&lt;d</annotation></semantics></math>,
+and one for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>≥</mo><mi>d</mi></mrow><annotation encoding="application/x-tex">R\geq d</annotation></semantics></math>.
+Proof: compare
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>−</mo><msup><mi>v</mi><mn>2</mn></msup></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{R^2-v^2}</annotation></semantics></math>
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math>,
+using
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>u</mi><mn>2</mn></msup><mo>+</mo><msup><mi>v</mi><mn>2</mn></msup><mo>=</mo><msup><mi>d</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">u^2+v^2=d^2</annotation></semantics></math>.
+If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">u\leq0</annotation></semantics></math>,
+positive solutions exist exactly when
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>&gt;</mo><mi>d</mi></mrow><annotation encoding="application/x-tex">R&gt;d</annotation></semantics></math>,
+then there is one. A line intersection behind the start is not a journey
+along the ray. At tangency the inverse reconstruction is sensitive: for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>&gt;</mo><mi>v</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">R&gt;v&gt;0</annotation></semantics></math>,
+the derivative of the square root is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mi>/</mi><msqrt><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>−</mo><msup><mi>v</mi><mn>2</mn></msup></mrow></msqrt></mrow><annotation encoding="application/x-tex">R/\sqrt{R^2-v^2}</annotation></semantics></math>,
+unbounded as
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math>
+approaches
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>
+from above. Derivative argument is enrichment; the exact root formula
+works without calculus.</p>
+<h2 id="independent-check-and-uncertainty">2. Independent check and
+uncertainty</h2>
+<p>A second beacon
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math>
+with projected coordinates
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mi>w</mi><mo>,</mo><mi>z</mi><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(w,z)</annotation></semantics></math>
+gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>R</mi><mi>C</mi><mn>2</mn></msubsup><mo>=</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>s</mi><mo>−</mo><mi>w</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>+</mo><msup><mi>z</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">R_C^2=(s-w)^2+z^2</annotation></semantics></math>.
+Subtracting squared ranges cancels
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>s</mi><mn>2</mn></msup><annotation encoding="application/x-tex">s^2</annotation></semantics></math>;
+when
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mo>≠</mo><mi>u</mi></mrow><annotation encoding="application/x-tex">w\ne u</annotation></semantics></math>,</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mfrac><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>−</mo><msubsup><mi>R</mi><mi>C</mi><mn>2</mn></msubsup><mo>−</mo><msup><mi>u</mi><mn>2</mn></msup><mo>−</mo><msup><mi>v</mi><mn>2</mn></msup><mo>+</mo><msup><mi>w</mi><mn>2</mn></msup><mo>+</mo><msup><mi>z</mi><mn>2</mn></msup></mrow><mrow><mn>2</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>w</mi><mo>−</mo><mi>u</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">s=\frac{R^2-R_C^2-u^2-v^2+w^2+z^2}{2(w-u)}.</annotation></semantics></math></p>
+<p>The candidate must be positive and satisfy both original range
+equations. If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mo>=</mo><mi>u</mi></mrow><annotation encoding="application/x-tex">w=u</annotation></semantics></math>,
+subtraction cannot identify
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>
+and two beacons may still leave two candidates. With bounded errors,
+intersect the feasible sets from both ranges rather than substituting
+interval centres. A contradictory measurement rejects at least one
+assumption, not necessarily a particular sensor. This is deterministic
+model validation, not statistical inference.</p>
+<h2 id="worked-example-11.6-b-enrichment">Worked example 11.6 · B /
+enrichment</h2>
+<p>A beacon is 10 km from the start, at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>60</mn><mo>∘</mo></msup><annotation encoding="application/x-tex">60^\circ</annotation></semantics></math>
+to the forward route. Range is 9 km. Find all feasible travelled
+distances; a second beacon has coordinates
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>8</mn><mo>,</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(8,0)</annotation></semantics></math>
+km. Its measured range is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.55</mn><mo>±</mo><mn>0.10</mn></mrow><annotation encoding="application/x-tex">0.55\pm0.10</annotation></semantics></math>
+km. Which branch remains?</p>
+<p><strong>Solution.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">u=5</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>=</mo><mn>5</mn><msqrt><mn>3</mn></msqrt></mrow><annotation encoding="application/x-tex">v=5\sqrt3</annotation></semantics></math>,
+so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mn>5</mn><mo>±</mo><msqrt><mn>6</mn></msqrt></mrow><annotation encoding="application/x-tex">s=5\pm\sqrt6</annotation></semantics></math>,
+approximately 2.551 and 7.449 km. The second range is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">|</mo><mi>s</mi><mo>−</mo><mn>8</mn><mo stretchy="true" form="postfix">|</mo></mrow><annotation encoding="application/x-tex">|s-8|</annotation></semantics></math>,
+approximately 5.449 and 0.551 km. Only the larger travelled distance
+fits [0.45, 0.65]. The conclusion assumes the route is straight,
+stationary beacons, common distance units and valid error bounds.
+Substituting into the original range equations checks the branches.</p>
+<h2 id="worked-example-11.7-c-enrichment">Worked example 11.7 · C /
+enrichment</h2>
+<p>For the same first beacon, range is reported as
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8.70</mn><mo>±</mo><mn>0.05</mn></mrow><annotation encoding="application/x-tex">8.70\pm0.05</annotation></semantics></math>
+km. Find the full feasible set for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>.</p>
+<p><strong>Solution.</strong> The minimum geometric range is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>75</mn></msqrt><mo>≈</mo><mn>8.6603</mn></mrow><annotation encoding="application/x-tex">\sqrt{75}\approx8.6603</annotation></semantics></math>
+km. Intersect [8.65,8.75] with this feasible range; then
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>≤</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>s</mi><mo>−</mo><mn>5</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>≤</mo><msup><mn>8.75</mn><mn>2</mn></msup><mo>−</mo><mn>75</mn><mo>=</mo><mn>1.5625</mn></mrow><annotation encoding="application/x-tex">0\le (s-5)^2\le8.75^2-75=1.5625</annotation></semantics></math>.
+Thus
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>3.75</mn><mo>,</mo><mn>6.25</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">s\in[3.75,6.25]</annotation></semantics></math>
+km, including tangency. The lower measurement limit does not mean an
+imaginary distance is admissible. A measurement band entirely below
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mn>75</mn></msqrt><annotation encoding="application/x-tex">\sqrt{75}</annotation></semantics></math>
+would have no solution.</p>
+<h2 id="technology-workflow-not-tested-on-physical-devices">Technology
+workflow (not tested on physical devices)</h2>
+<p>Use degree mode for 60 degrees, then graph
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mn>1</mn></msub><mo>=</mo><msqrt><mrow><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>X</mi><mo>−</mo><mn>5</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>75</mn></mrow></msqrt></mrow><annotation encoding="application/x-tex">Y_1=\sqrt{(X-5)^2+75}</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mn>2</mn></msub><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">Y_2=9</annotation></semantics></math>
+on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>&lt;</mo><mi>X</mi><mo>≤</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">0&lt;X\leq12</annotation></semantics></math>.
+Confirm intersections near 2.551 and 7.449; independently substitute
+into the range equations. TI-Nspire CX II: Graphs, enter f1 and f2;
+Analyze Graph &gt; Intersection; select both crossings. Casio fx-CG50:
+GRAPH, enter Y1/Y2; G-Solv &gt; ISCT, inspect both intersections. TI-84
+Plus CE: MODE Degree; Y=, WINDOW Xmin=0, Xmax=12, Ymin=8, Ymax=12; 2nd
+TRACE (CALC) &gt; intersect; choose guesses on each side of 5. Avoid
+interpreting a tangent root as two distinct distances.</p>
+<h2 id="independent-problems">Independent problems</h2>
+<p><strong>11.P11 · A/B.</strong> A beacon lies 6 km from the start, at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>120</mn><mo>∘</mo></msup><annotation encoding="application/x-tex">120^\circ</annotation></semantics></math>
+to the route. Find the positive travelled distance for a range of 7 km.
+Can a range of 5 km occur? Justify both answers.</p>
+<p><strong>11.P12 · B.</strong> The first beacon has coordinates
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>5</mn><mo>,</mo><msqrt><mn>75</mn></msqrt><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(5,\sqrt{75})</annotation></semantics></math>
+km; the second has coordinates
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>8</mn><mo>,</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(8,0)</annotation></semantics></math>
+km. Exact ranges are
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mn>76</mn></msqrt><annotation encoding="application/x-tex">\sqrt{76}</annotation></semantics></math>
+and 2 km. Find
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">s&gt;0</annotation></semantics></math>
+and check both original equations. What if the first range remains
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mn>76</mn></msqrt><annotation encoding="application/x-tex">\sqrt{76}</annotation></semantics></math>
+but the second becomes 1 km?</p>
+<p><strong>11.P13 · C / P3-style inquiry.</strong> First beacon
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>5</mn><mo>,</mo><msqrt><mn>75</mn></msqrt><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(5,\sqrt{75})</annotation></semantics></math>
+reports
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>9</mn><mo>±</mo><mn>0.1</mn></mrow><annotation encoding="application/x-tex">9\pm0.1</annotation></semantics></math>
+km. An independent second beacon at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>8</mn><mo>,</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(8,0)</annotation></semantics></math>
+reports
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.5</mn><mo>±</mo><mn>0.2</mn></mrow><annotation encoding="application/x-tex">0.5\pm0.2</annotation></semantics></math>
+km. Determine the full set of compatible travelled distances. Design a
+third observation that distinguishes the remaining uncertainty from a
+systematic bias in the first sensor; explain what cannot be inferred
+uniquely.</p>
+<details><summary>Reveal complete solutions</summary><p><strong>P11.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><mn>6</mn><mo>cos</mo><msup><mn>120</mn><mo>∘</mo></msup><mo>=</mo><mi>−</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">u=6\cos120^\circ=-3</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>=</mo><mn>3</mn><msqrt><mn>3</mn></msqrt></mrow><annotation encoding="application/x-tex">v=3\sqrt3</annotation></semantics></math>.
+Then
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mi>−</mi><mn>3</mn><mo>±</mo><msqrt><mrow><mn>49</mn><mo>−</mo><mn>27</mn></mrow></msqrt><mo>=</mo><mi>−</mi><mn>3</mn><mo>±</mo><msqrt><mn>22</mn></msqrt></mrow><annotation encoding="application/x-tex">s=-3\pm\sqrt{49-27}=-3\pm\sqrt{22}</annotation></semantics></math>.
+Only
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>≈</mo><mn>1.690</mn></mrow><annotation encoding="application/x-tex">s\approx1.690</annotation></semantics></math>
+km is positive; substitution gives 7 km. The closest point of the
+forward ray is the excluded start
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">R=6</annotation></semantics></math>);
+all positive travel gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>&gt;</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">R&gt;6</annotation></semantics></math>,
+so range 5 cannot occur. Even the whole line would require
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>≥</mo><mn>3</mn><msqrt><mn>3</mn></msqrt></mrow><annotation encoding="application/x-tex">R\geq3\sqrt3</annotation></semantics></math>.</p>
+<p><strong>P12.</strong> From the first range
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>s</mi><mo>−</mo><mn>5</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">(s-5)^2=1</annotation></semantics></math>,
+so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">s=4</annotation></semantics></math>
+or 6. Second range 2 gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">|</mo><mi>s</mi><mo>−</mo><mn>8</mn><mo stretchy="true" form="postfix">|</mo></mrow><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">|s-8|=2</annotation></semantics></math>,
+so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">s=6</annotation></semantics></math>
+or 10. Intersection:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">s=6</annotation></semantics></math>
+km; both squared ranges are 76 and 4. For second range 1, candidates 7
+and 9 do not intersect {4,6}: no compatible route location. Neither
+discrepancy identifies which measurement is wrong.</p>
+<p><strong>P13.</strong> First band [8.9,9.1] yields
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4.21</mn><mo>≤</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>s</mi><mo>−</mo><mn>5</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>≤</mo><mn>7.81</mn></mrow><annotation encoding="application/x-tex">4.21\le(s-5)^2\le7.81</annotation></semantics></math>.
+Hence
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>5</mn><mo>−</mo><msqrt><mn>7.81</mn></msqrt><mo>,</mo><mn>5</mn><mo>−</mo><msqrt><mn>4.21</mn></msqrt><mo stretchy="true" form="postfix">]</mo></mrow><mo>∪</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>5</mn><mo>+</mo><msqrt><mn>4.21</mn></msqrt><mo>,</mo><mn>5</mn><mo>+</mo><msqrt><mn>7.81</mn></msqrt><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">s\in[5-\sqrt{7.81},5-\sqrt{4.21}]\cup[5+\sqrt{4.21},5+\sqrt{7.81}]</annotation></semantics></math>.
+Second band [0.3,0.7] yields
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>7.3</mn><mo>,</mo><mn>7.7</mn><mo stretchy="true" form="postfix">]</mo></mrow><mo>∪</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>8.3</mn><mo>,</mo><mn>8.7</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">s\in[7.3,7.7]\cup[8.3,8.7]</annotation></semantics></math>.
+Intersect:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>7.3</mn><mo>,</mo><mn>7.7</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">s\in[7.3,7.7]</annotation></semantics></math>
+km; the positive first branch covers this entire interval because
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>2.3</mn><mn>2</mn></msup><mo>=</mo><mn>5.29</mn></mrow><annotation encoding="application/x-tex">2.3^2=5.29</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>2.7</mn><mn>2</mn></msup><mo>=</mo><mn>7.29</mn></mrow><annotation encoding="application/x-tex">2.7^2=7.29</annotation></semantics></math>
+lie inside [4.21,7.81]. Verify the extremes against both bands. A third
+calibrated beacon at the origin gives distance
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>
+directly; a sufficiently narrow independent interval can reduce
+uncertainty. If incompatible with the first sensor’s prediction, it
+rejects the joint assumptions but does not alone prove systematic bias;
+repeated independently calibrated measurements and checks of the route
+are needed. A third beacon with the same projection as the first may
+fail to separate mirror branches.</p>
+<p><a
+href="https://www.ibo.org/globalassets/new-structure/university-admission/pdfs/dp-mathematics-applications-and-interpretation-guide-en.pdf">IB
+guide 2021</a> (pp. 43, 45); <a
+href="https://www.ibo.org/university-admission/latest-curriculum-updates/dp-mathematics-applications-and-interpretation-updates/">IB
+update, 3 April 2026</a>; <a
+href="https://www.ibo.org/globalassets/new-structure/programmes/dp/pdfs/sb_maths_application_en.pdf">2029
+subject brief</a>.</p>
+</details></section><section lang="vi" id="VIE" hidden><p>Guide 2021: SL 3.1–3.4 (đo lường, tam giác, phương vị, đường tròn);
+AHL 3.7 (radian), AHL 3.8 (trường hợp nhập nhằng của định lý sin), đến
+11/2028. Subject brief 2029 giữ C2/C3 ở cấp chủ đề; chưa đối chiếu từng
+bài. Các khảo sát mới dưới đây là mở rộng, không phải đề thi chính thức.
+A/B/C là mức độ tư duy nội bộ, không phải ranh giới điểm.</p>
+<h2 id="khoảng-cách-và-phương-vị-định-lý-tiađường-tròn">1. Khoảng cách
+và phương vị: định lý tia–đường tròn</h2>
+<p>Một thiết bị xuất phát từ
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>,
+đi theo phương vị cố định và đã đi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">s&gt;0</annotation></semantics></math>
+km. Trạm phát
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math>
+cách
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>
+một đoạn
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">d&gt;0</annotation></semantics></math>
+km; góc nhỏ giữa hướng đi và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>B</mi></mrow><annotation encoding="application/x-tex">AB</annotation></semantics></math>
+là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>θ</mi><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>0</mn><mo>,</mo><mi>π</mi><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">\theta\in[0,\pi]</annotation></semantics></math>.
+Gọi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">R\geq0</annotation></semantics></math>
+là khoảng cách đo được đến
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math>.
+Định lý cosin cho</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><msup><mi>s</mi><mn>2</mn></msup><mo>−</mo><mn>2</mn><mi>d</mi><mi>s</mi><mo>cos</mo><mi>θ</mi><mo>+</mo><msup><mi>d</mi><mn>2</mn></msup><mo>=</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>s</mi><mo>−</mo><mi>u</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>+</mo><msup><mi>v</mi><mn>2</mn></msup><mo>,</mo></mrow><annotation encoding="application/x-tex">R^2=s^2-2ds\cos\theta+d^2=(s-u)^2+v^2,</annotation></semantics></math></p>
+<p>với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><mi>d</mi><mo>cos</mo><mi>θ</mi></mrow><annotation encoding="application/x-tex">u=d\cos\theta</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>=</mo><mi>d</mi><mo>sin</mo><mi>θ</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">v=d\sin\theta\geq0</annotation></semantics></math>.
+Trong hệ tọa độ dọc và vuông góc hướng đi,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mi>u</mi><mo>,</mo><mi>v</mi><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(u,v)</annotation></semantics></math>
+là vị trí trạm (có thể lấy đối xứng). Do đó
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mi>u</mi><mo>±</mo><msqrt><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>−</mo><msup><mi>v</mi><mn>2</mn></msup></mrow></msqrt></mrow><annotation encoding="application/x-tex">s=u\pm\sqrt{R^2-v^2}</annotation></semantics></math>
+nếu biểu thức dưới căn không âm. Chỉ giữ các nghiệm dương phân biệt;
+loại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">s=0</annotation></semantics></math>.</p>
+<p><strong>Phân loại.</strong> Nếu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">u&gt;0</annotation></semantics></math>,
+không có nghiệm khi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>&lt;</mo><mi>v</mi></mrow><annotation encoding="application/x-tex">R&lt;v</annotation></semantics></math>,
+một nghiệm khi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mi>v</mi></mrow><annotation encoding="application/x-tex">R=v</annotation></semantics></math>,
+hai nghiệm khi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>&lt;</mo><mi>R</mi><mo>&lt;</mo><mi>d</mi></mrow><annotation encoding="application/x-tex">v&lt;R&lt;d</annotation></semantics></math>,
+và một nghiệm khi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>≥</mo><mi>d</mi></mrow><annotation encoding="application/x-tex">R\geq d</annotation></semantics></math>.
+Chứng minh: so sánh
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>−</mo><msup><mi>v</mi><mn>2</mn></msup></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{R^2-v^2}</annotation></semantics></math>
+với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math>,
+dùng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>u</mi><mn>2</mn></msup><mo>+</mo><msup><mi>v</mi><mn>2</mn></msup><mo>=</mo><msup><mi>d</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">u^2+v^2=d^2</annotation></semantics></math>.
+Nếu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">u\leq0</annotation></semantics></math>,
+có nghiệm dương khi và chỉ khi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>&gt;</mo><mi>d</mi></mrow><annotation encoding="application/x-tex">R&gt;d</annotation></semantics></math>
+và nghiệm là duy nhất. Giao điểm phía sau điểm xuất phát không thuộc
+hành trình trên tia. Gần tiếp xúc, bài toán ngược nhạy với sai số: với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>&gt;</mo><mi>v</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">R&gt;v&gt;0</annotation></semantics></math>,
+đạo hàm của căn là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mi>/</mi><msqrt><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>−</mo><msup><mi>v</mi><mn>2</mn></msup></mrow></msqrt></mrow><annotation encoding="application/x-tex">R/\sqrt{R^2-v^2}</annotation></semantics></math>,
+tăng vô hạn khi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math>
+tiến đến
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>
+từ bên phải. Lập luận đạo hàm là mở rộng; công thức nghiệm chính xác
+không cần giải tích.</p>
+<h2 id="kiểm-định-độc-lập-và-bất-định">2. Kiểm định độc lập và bất
+định</h2>
+<p>Trạm thứ hai
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math>
+có tọa độ chiếu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mi>w</mi><mo>,</mo><mi>z</mi><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(w,z)</annotation></semantics></math>
+cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>R</mi><mi>C</mi><mn>2</mn></msubsup><mo>=</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>s</mi><mo>−</mo><mi>w</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>+</mo><msup><mi>z</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">R_C^2=(s-w)^2+z^2</annotation></semantics></math>.
+Trừ hai bình phương khoảng cách để khử
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>s</mi><mn>2</mn></msup><annotation encoding="application/x-tex">s^2</annotation></semantics></math>;
+khi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mo>≠</mo><mi>u</mi></mrow><annotation encoding="application/x-tex">w\ne u</annotation></semantics></math>,</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mfrac><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>−</mo><msubsup><mi>R</mi><mi>C</mi><mn>2</mn></msubsup><mo>−</mo><msup><mi>u</mi><mn>2</mn></msup><mo>−</mo><msup><mi>v</mi><mn>2</mn></msup><mo>+</mo><msup><mi>w</mi><mn>2</mn></msup><mo>+</mo><msup><mi>z</mi><mn>2</mn></msup></mrow><mrow><mn>2</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>w</mi><mo>−</mo><mi>u</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">s=\frac{R^2-R_C^2-u^2-v^2+w^2+z^2}{2(w-u)}.</annotation></semantics></math></p>
+<p>Nghiệm ứng viên phải dương và thỏa mãn cả hai phương trình ban đầu.
+Nếu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mo>=</mo><mi>u</mi></mrow><annotation encoding="application/x-tex">w=u</annotation></semantics></math>,
+phép trừ không nhận dạng được
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>
+và hai trạm vẫn có thể cho hai nghiệm. Khi sai số có cận, lấy giao các
+tập nghiệm khả dĩ thay vì thế trung điểm khoảng đo. Số đo mâu thuẫn bác
+bỏ ít nhất một giả định, không nhất thiết xác định được cảm biến sai.
+Đây là kiểm định mô hình tất định, không phải suy luận thống kê.</p>
+<h2 id="ví-dụ-11.6-b-mở-rộng">Ví dụ 11.6 · B / mở rộng</h2>
+<p>Trạm cách điểm xuất phát 10 km, tạo góc
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>60</mn><mo>∘</mo></msup><annotation encoding="application/x-tex">60^\circ</annotation></semantics></math>
+với hướng đi. Khoảng cách đo được là 9 km. Tìm mọi quãng đường khả dĩ;
+trạm thứ hai có tọa độ
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>8</mn><mo>,</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(8,0)</annotation></semantics></math>
+km. Khoảng cách đo đến trạm này là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>,</mo><mn>55</mn><mo>±</mo><mn>0</mn><mo>,</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">0,55\pm0,10</annotation></semantics></math>
+km. Nhánh nào còn phù hợp?</p>
+<p><strong>Lời giải.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">u=5</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>=</mo><mn>5</mn><msqrt><mn>3</mn></msqrt></mrow><annotation encoding="application/x-tex">v=5\sqrt3</annotation></semantics></math>,
+nên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mn>5</mn><mo>±</mo><msqrt><mn>6</mn></msqrt></mrow><annotation encoding="application/x-tex">s=5\pm\sqrt6</annotation></semantics></math>,
+xấp xỉ 2,551 và 7,449 km. Khoảng cách thứ hai là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">|</mo><mi>s</mi><mo>−</mo><mn>8</mn><mo stretchy="true" form="postfix">|</mo></mrow><annotation encoding="application/x-tex">|s-8|</annotation></semantics></math>,
+xấp xỉ 5,449 và 0,551 km. Chỉ quãng đường lớn hơn thuộc [0,45; 0,65].
+Kết luận giả định đường đi thẳng, trạm cố định, cùng đơn vị và cận sai
+số đúng. Thế vào phương trình khoảng cách ban đầu để kiểm tra hai
+nhánh.</p>
+<h2 id="ví-dụ-11.7-c-mở-rộng">Ví dụ 11.7 · C / mở rộng</h2>
+<p>Với trạm thứ nhất như trên, khoảng cách báo cáo
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8</mn><mo>,</mo><mn>70</mn><mo>±</mo><mn>0</mn><mo>,</mo><mn>05</mn></mrow><annotation encoding="application/x-tex">8,70\pm0,05</annotation></semantics></math>
+km. Tìm toàn bộ tập nghiệm khả dĩ của
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>.</p>
+<p><strong>Lời giải.</strong> Khoảng cách hình học nhỏ nhất là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>75</mn></msqrt><mo>≈</mo><mn>8</mn><mo>,</mo><mn>6603</mn></mrow><annotation encoding="application/x-tex">\sqrt{75}\approx8,6603</annotation></semantics></math>
+km. Lấy giao [8,65; 8,75] với miền khả dĩ; khi đó
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>≤</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>s</mi><mo>−</mo><mn>5</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>≤</mo><mn>8</mn><mo>,</mo><msup><mn>75</mn><mn>2</mn></msup><mo>−</mo><mn>75</mn><mo>=</mo><mn>1</mn><mo>,</mo><mn>5625</mn></mrow><annotation encoding="application/x-tex">0\le(s-5)^2\le8,75^2-75=1,5625</annotation></semantics></math>.
+Vậy
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>3</mn><mo>,</mo><mn>75</mn><mo>;</mo><mn>6</mn><mo>,</mo><mn>25</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">s\in[3,75;6,25]</annotation></semantics></math>
+km, gồm điểm tiếp xúc. Không chấp nhận khoảng cách ảo chỉ vì cận dưới
+của số đo thấp hơn ngưỡng. Nếu cả khoảng đo thấp hơn
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mn>75</mn></msqrt><annotation encoding="application/x-tex">\sqrt{75}</annotation></semantics></math>
+thì vô nghiệm.</p>
+<h2 id="quy-trình-gdc-chưa-thử-trên-máy-thật">Quy trình GDC (chưa thử
+trên máy thật)</h2>
+<p>Dùng chế độ độ cho góc 60 độ, vẽ
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mn>1</mn></msub><mo>=</mo><msqrt><mrow><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>X</mi><mo>−</mo><mn>5</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>75</mn></mrow></msqrt></mrow><annotation encoding="application/x-tex">Y_1=\sqrt{(X-5)^2+75}</annotation></semantics></math>
+và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mn>2</mn></msub><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">Y_2=9</annotation></semantics></math>
+trên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>&lt;</mo><mi>X</mi><mo>≤</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">0&lt;X\leq12</annotation></semantics></math>.
+Kiểm tra hai giao điểm gần 2,551 và 7,449; thế độc lập vào phương trình
+khoảng cách. TI-Nspire CX II: Graphs, nhập f1, f2; Analyze Graph &gt;
+Intersection; chọn cả hai giao điểm. Casio fx-CG50: GRAPH, nhập Y1/Y2;
+G-Solv &gt; ISCT, kiểm cả hai giao điểm. TI-84 Plus CE: MODE Degree; Y=,
+WINDOW Xmin=0, Xmax=12, Ymin=8, Ymax=12; 2nd TRACE (CALC) &gt;
+intersect; chọn giá trị gần đúng ở hai phía của 5. Không xem nghiệm tiếp
+xúc là hai quãng đường phân biệt.</p>
+<h2 id="bài-luyện-tập-độc-lập">Bài luyện tập độc lập</h2>
+<p><strong>11.P11 · A/B.</strong> Trạm cách điểm xuất phát 6 km, tạo góc
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>120</mn><mo>∘</mo></msup><annotation encoding="application/x-tex">120^\circ</annotation></semantics></math>
+với hướng đi. Tìm quãng đường dương khi khoảng cách đo là 7 km. Khoảng
+cách 5 km có thể xảy ra không? Giải thích.</p>
+<p><strong>11.P12 · B.</strong> Trạm thứ nhất có tọa độ
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>5</mn><mo>,</mo><msqrt><mn>75</mn></msqrt><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(5,\sqrt{75})</annotation></semantics></math>
+km; trạm thứ hai có tọa độ
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>8</mn><mo>,</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(8,0)</annotation></semantics></math>
+km. Khoảng cách chính xác là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mn>76</mn></msqrt><annotation encoding="application/x-tex">\sqrt{76}</annotation></semantics></math>
+và 2 km. Tìm
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">s&gt;0</annotation></semantics></math>
+và kiểm tra cả hai phương trình ban đầu. Nếu khoảng cách thứ nhất vẫn là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mn>76</mn></msqrt><annotation encoding="application/x-tex">\sqrt{76}</annotation></semantics></math>
+nhưng khoảng cách thứ hai là 1 km thì sao?</p>
+<p><strong>11.P13 · C / khảo sát kiểu P3.</strong> Trạm thứ nhất
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>5</mn><mo>,</mo><msqrt><mn>75</mn></msqrt><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(5,\sqrt{75})</annotation></semantics></math>
+báo khoảng cách
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>9</mn><mo>±</mo><mn>0</mn><mo>,</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">9\pm0,1</annotation></semantics></math>
+km. Trạm độc lập thứ hai
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>8</mn><mo>,</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(8,0)</annotation></semantics></math>
+báo
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>,</mo><mn>5</mn><mo>±</mo><mn>0</mn><mo>,</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">0,5\pm0,2</annotation></semantics></math>
+km. Tìm toàn bộ tập quãng đường phù hợp. Thiết kế quan sát thứ ba để
+phân biệt bất định còn lại với sai lệch hệ thống của cảm biến thứ nhất;
+giải thích điều không thể suy ra duy nhất.</p>
+<details><summary>Mở lời giải đầy đủ</summary><p><strong>P11.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><mn>6</mn><mo>cos</mo><msup><mn>120</mn><mo>∘</mo></msup><mo>=</mo><mi>−</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">u=6\cos120^\circ=-3</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>=</mo><mn>3</mn><msqrt><mn>3</mn></msqrt></mrow><annotation encoding="application/x-tex">v=3\sqrt3</annotation></semantics></math>.
+Do đó
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mi>−</mi><mn>3</mn><mo>±</mo><msqrt><mrow><mn>49</mn><mo>−</mo><mn>27</mn></mrow></msqrt><mo>=</mo><mi>−</mi><mn>3</mn><mo>±</mo><msqrt><mn>22</mn></msqrt></mrow><annotation encoding="application/x-tex">s=-3\pm\sqrt{49-27}=-3\pm\sqrt{22}</annotation></semantics></math>.
+Chỉ
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>≈</mo><mn>1</mn><mo>,</mo><mn>690</mn></mrow><annotation encoding="application/x-tex">s\approx1,690</annotation></semantics></math>
+km dương; thế lại được 7 km. Điểm gần nhất trên tia là điểm xuất phát bị
+loại
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">R=6</annotation></semantics></math>);
+mọi quãng đường dương cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>&gt;</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">R&gt;6</annotation></semantics></math>,
+nên không thể có khoảng cách 5. Ngay cả đường thẳng đầy đủ cũng đòi hỏi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>≥</mo><mn>3</mn><msqrt><mn>3</mn></msqrt></mrow><annotation encoding="application/x-tex">R\geq3\sqrt3</annotation></semantics></math>.</p>
+<p><strong>P12.</strong> Từ khoảng cách thứ nhất
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>s</mi><mo>−</mo><mn>5</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">(s-5)^2=1</annotation></semantics></math>,
+nên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">s=4</annotation></semantics></math>
+hoặc 6. Khoảng cách thứ hai bằng 2 cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">|</mo><mi>s</mi><mo>−</mo><mn>8</mn><mo stretchy="true" form="postfix">|</mo></mrow><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">|s-8|=2</annotation></semantics></math>,
+nên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">s=6</annotation></semantics></math>
+hoặc 10. Lấy giao:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">s=6</annotation></semantics></math>
+km; bình phương hai khoảng cách là 76 và 4. Với khoảng cách thứ hai bằng
+1, ứng viên 7 và 9 không giao với {4,6}: không có vị trí phù hợp. Mâu
+thuẫn không xác định được số đo nào sai.</p>
+<p><strong>P13.</strong> Khoảng thứ nhất [8,9;9,1] cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>,</mo><mn>21</mn><mo>≤</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>s</mi><mo>−</mo><mn>5</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>≤</mo><mn>7</mn><mo>,</mo><mn>81</mn></mrow><annotation encoding="application/x-tex">4,21\le(s-5)^2\le7,81</annotation></semantics></math>.
+Do đó
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>5</mn><mo>−</mo><msqrt><mrow><mn>7</mn><mo>,</mo><mn>81</mn></mrow></msqrt><mo>;</mo><mn>5</mn><mo>−</mo><msqrt><mrow><mn>4</mn><mo>,</mo><mn>21</mn></mrow></msqrt><mo stretchy="true" form="postfix">]</mo></mrow><mo>∪</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>5</mn><mo>+</mo><msqrt><mrow><mn>4</mn><mo>,</mo><mn>21</mn></mrow></msqrt><mo>;</mo><mn>5</mn><mo>+</mo><msqrt><mrow><mn>7</mn><mo>,</mo><mn>81</mn></mrow></msqrt><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">s\in[5-\sqrt{7,81};5-\sqrt{4,21}]\cup[5+\sqrt{4,21};5+\sqrt{7,81}]</annotation></semantics></math>.
+Khoảng thứ hai [0,3;0,7] cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>7</mn><mo>,</mo><mn>3</mn><mo>;</mo><mn>7</mn><mo>,</mo><mn>7</mn><mo stretchy="true" form="postfix">]</mo></mrow><mo>∪</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>8</mn><mo>,</mo><mn>3</mn><mo>;</mo><mn>8</mn><mo>,</mo><mn>7</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">s\in[7,3;7,7]\cup[8,3;8,7]</annotation></semantics></math>.
+Lấy giao:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>7</mn><mo>,</mo><mn>3</mn><mo>;</mo><mn>7</mn><mo>,</mo><mn>7</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">s\in[7,3;7,7]</annotation></semantics></math>
+km; nhánh dương thứ nhất phủ hết khoảng này vì
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>,</mo><msup><mn>3</mn><mn>2</mn></msup><mo>=</mo><mn>5</mn><mo>,</mo><mn>29</mn></mrow><annotation encoding="application/x-tex">2,3^2=5,29</annotation></semantics></math>
+và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>,</mo><msup><mn>7</mn><mn>2</mn></msup><mo>=</mo><mn>7</mn><mo>,</mo><mn>29</mn></mrow><annotation encoding="application/x-tex">2,7^2=7,29</annotation></semantics></math>
+thuộc [4,21;7,81]. Kiểm tra hai đầu mút với cả hai khoảng. Trạm thứ ba
+được hiệu chuẩn tại gốc cho khoảng cách
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>
+trực tiếp; khoảng đo độc lập đủ hẹp có thể giảm bất định. Nếu mâu thuẫn
+với dự đoán cảm biến đầu tiên, nó bác bỏ tập giả định nhưng chưa chứng
+minh riêng sai lệch hệ thống; cần đo lặp độc lập, hiệu chuẩn và kiểm tra
+đường đi. Trạm thứ ba có cùng hình chiếu với trạm đầu tiên có thể vẫn
+không tách được hai nhánh đối xứng.</p>
+<p><a
+href="https://www.ibo.org/globalassets/new-structure/university-admission/pdfs/dp-mathematics-applications-and-interpretation-guide-en.pdf">IB
+guide 2021</a> (pp. 43, 45); <a
+href="https://www.ibo.org/university-admission/latest-curriculum-updates/dp-mathematics-applications-and-interpretation-updates/">IB
+update, 3 April 2026</a>; <a
+href="https://www.ibo.org/globalassets/new-structure/programmes/dp/pdfs/sb_maths_application_en.pdf">2029
+subject brief</a>.</p>
+</details></section></main><script>function lang(v){document.documentElement.lang=v?'vi':'en';document.getElementById('EN').hidden=v;document.getElementById('VIE').hidden=!v;document.getElementById('ben').setAttribute('aria-pressed',String(!v));document.getElementById('bvi').setAttribute('aria-pressed',String(v));}document.getElementById('ben').onclick=()=>lang(false);document.getElementById('bvi').onclick=()=>lang(true);</script></body></html>

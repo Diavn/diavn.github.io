@@ -1,0 +1,396 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>CH12 | V-TALENT</title><style>body{font:1.05rem/1.65 system-ui,sans-serif;color:#172b31;background:#fff;margin:0}main,header{max-width:760px;margin:auto;padding:1rem}button{font:inherit;padding:.5rem 1rem;border:1px solid #315d65;background:white;color:#163c43;border-radius:.3rem}button:focus-visible,a:focus-visible{outline:3px solid #9b4900;outline-offset:3px}button[aria-pressed=true]{background:#244c52;color:white}h2,h3{line-height:1.25}math[display=block]{overflow-x:auto;max-width:100%}p,li{overflow-wrap:anywhere} [hidden]{display:none!important} @media(max-width:480px){main,header{padding:.75rem;font-size:.95rem}}</style></head><body><header><strong>V-TALENT | CH12 | V2.0.27</strong><div><button type="button" id="en" aria-pressed="true">English</button> <button type="button" id="vi" aria-pressed="false">Tiếng Việt</button></div></header><main><section lang="en" id="content-en" ><h2
+id="coordinate-geometry-and-voronoi-diagrams-deeper-modelling">Coordinate
+geometry and Voronoi diagrams — deeper modelling</h2>
+<p>SL 3.5–3.6 through November 2028: ordinary bisectors, cells and
+nearest-site allocation. The new proofs, unequal-speed models and robust
+allocation below are enrichment, not confirmed examination content for
+May 2029. The 2029 brief lists C1 straight-line geometry; detailed item
+mapping remains pending. A/B/C are internal demand levels, not IB grade
+boundaries.</p>
+<h2 id="when-distance-is-not-time">1. When distance is not time</h2>
+<p>Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">A=(0,0)</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>d</mi><mo>,</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">B=(d,0)</annotation></semantics></math>,
+where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">d&gt;0</annotation></semantics></math>
+is in kilometres. In an unobstructed plane with positive constant speeds
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>v</mi><mi>A</mi></msub><mo>,</mo><msub><mi>v</mi><mi>B</mi></msub></mrow><annotation encoding="application/x-tex">v_A,v_B</annotation></semantics></math>
+(km/min), travel times are
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>t</mi><mi>A</mi></msub><mo>=</mo><mrow><mo stretchy="true" form="prefix">|</mo><mi>P</mi><mo>−</mo><mi>A</mi><mo stretchy="true" form="postfix">|</mo></mrow><mi>/</mi><msub><mi>v</mi><mi>A</mi></msub></mrow><annotation encoding="application/x-tex">t_A=|P-A|/v_A</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>t</mi><mi>B</mi></msub><mo>=</mo><mrow><mo stretchy="true" form="prefix">|</mo><mi>P</mi><mo>−</mo><mi>B</mi><mo stretchy="true" form="postfix">|</mo></mrow><mi>/</mi><msub><mi>v</mi><mi>B</mi></msub></mrow><annotation encoding="application/x-tex">t_B=|P-B|/v_B</annotation></semantics></math>.
+This is a simplified allocation model: dispatch delay, road topology and
+varying speed are excluded. Write
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><msub><mi>v</mi><mi>A</mi></msub><mi>/</mi><msub><mi>v</mi><mi>B</mi></msub><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">k=v_A/v_B&gt;0</annotation></semantics></math>.
+Since distances and speeds are nonnegative,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>t</mi><mi>A</mi></msub><mo>=</mo><msub><mi>t</mi><mi>B</mi></msub></mrow><annotation encoding="application/x-tex">t_A=t_B</annotation></semantics></math>
+if and only if
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><msup><mi>y</mi><mn>2</mn></msup><mo>=</mo><msup><mi>k</mi><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">(</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>−</mo><mi>d</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>+</mo><msup><mi>y</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">x^2+y^2=k^2((x-d)^2+y^2).</annotation></semantics></math>
+For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">k=1</annotation></semantics></math>
+the equality is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mi>d</mi><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">x=d/2</annotation></semantics></math>.
+For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>≠</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">k\ne1</annotation></semantics></math>,
+complete the square:
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>−</mo><mi>h</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>+</mo><msup><mi>y</mi><mn>2</mn></msup><mo>=</mo><msup><mi>R</mi><mn>2</mn></msup><mo>,</mo><mspace width="2.0em"></mspace><mi>h</mi><mo>=</mo><mfrac><mrow><msup><mi>k</mi><mn>2</mn></msup><mi>d</mi></mrow><mrow><msup><mi>k</mi><mn>2</mn></msup><mo>−</mo><mn>1</mn></mrow></mfrac><mo>,</mo><mspace width="1.0em"></mspace><mi>R</mi><mo>=</mo><mfrac><mrow><mi>k</mi><mi>d</mi></mrow><mrow><mo stretchy="true" form="prefix">|</mo><msup><mi>k</mi><mn>2</mn></msup><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">|</mo></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">(x-h)^2+y^2=R^2,\qquad h=\frac{k^2d}{k^2-1},\quad R=\frac{kd}{|k^2-1|}.</annotation></semantics></math>
+The time difference has the sign of the original squared-distance
+difference, which equals
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><msup><mi>k</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>−</mo><mi>h</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>+</mo><msup><mi>y</mi><mn>2</mn></msup><mo>−</mo><msup><mi>R</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">(1-k^2)((x-h)^2+y^2-R^2)</annotation></semantics></math>.
+Thus A wins strictly inside the circle if
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">k&lt;1</annotation></semantics></math>,
+strictly outside if
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>&gt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">k&gt;1</annotation></semantics></math>,
+and ties on the circle. Checking A itself is an independent way to
+choose the side. No division by zero is allowed at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">k=1</annotation></semantics></math>;
+take that case separately. An ordinary Voronoi boundary need not be a
+fastest-service boundary.</p>
+<h2 id="exactly-how-stable-is-the-nearest-site-assignment">2. Exactly
+how stable is the nearest-site assignment?</h2>
+<p>At a fixed location
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math>,
+let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mn>1</mn></msub><mo>&lt;</mo><msub><mi>d</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">d_1&lt;d_2</annotation></semantics></math>
+be the two smallest nominal distances. Suppose each site can
+independently move anywhere within a closed disk of radius
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">e\ge0</annotation></semantics></math>
+around its nominal position. Its attainable distances to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math>
+form the closed interval
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mo>max</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><msub><mi>d</mi><mi>i</mi></msub><mo>−</mo><mi>e</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><msub><mi>d</mi><mi>i</mi></msub><mo>+</mo><mi>e</mi><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[\max(0,d_i-e),d_i+e]</annotation></semantics></math>.
+The triangle inequality proves the bounds, and motion along the radial
+direction attains them (if a site is at P, any direction attains the
+upper bound).</p>
+<p>The nominal winner is the <strong>unique</strong> nearest site for
+every allowed configuration exactly when
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mn>2</mn></msub><mo>−</mo><msub><mi>d</mi><mn>1</mn></msub><mo>&gt;</mo><mn>2</mn><mi>e</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">d_2-d_1&gt;2e.</annotation></semantics></math>
+Sufficiency follows from comparing the first site’s maximum with the
+second site’s minimum (all later sites have no smaller minimum). For
+necessity, independence permits moving the first site away and the
+second towards P simultaneously. If the inequality fails, the first
+maximum is at least the second minimum; equality admits a tie, and a
+strict overlap allows a reversal. This corrects the weaker statement in
+the earlier chapter: the condition is not generally necessary under
+<em>restricted or coupled</em> displacements, but it is necessary here.
+A common rigid rotation about P, for instance, leaves every distance
+unchanged even when sites move far.</p>
+<p>For differing radii
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>e</mi><mi>i</mi></msub><annotation encoding="application/x-tex">e_i</annotation></semantics></math>,
+compare
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mn>1</mn></msub><mo>+</mo><msub><mi>e</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">d_1+e_1</annotation></semantics></math>
+with every competitor’s
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>max</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><msub><mi>d</mi><mi>i</mi></msub><mo>−</mo><msub><mi>e</mi><mi>i</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\max(0,d_i-e_i)</annotation></semantics></math>,
+not just the second nominal distance. This is a deterministic guarantee,
+not a probability or a confidence interval.</p>
+<h2 id="worked-examples">3. Worked examples</h2>
+<p><strong>12.6 — B / enrichment.</strong> Two service stations are 6 km
+apart, A at (0,0), B at (6,0); speeds are 1 and 2 km/min. Find the
+fastest-service boundary and allocate (2.5,0). Here
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>1</mn><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">k=1/2</annotation></semantics></math>.
+Expanding gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>3</mn><msup><mi>y</mi><mn>2</mn></msup><mo>+</mo><mn>12</mn><mi>x</mi><mo>−</mo><mn>36</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">3x^2+3y^2+12x-36=0</annotation></semantics></math>,
+or
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>+</mo><msup><mi>y</mi><mn>2</mn></msup><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">(x+2)^2+y^2=16</annotation></semantics></math>.
+A is faster inside; its nominal distance at (2.5,0) is 2.5 km versus 3.5
+km to B, but the travel times are 2.5 and 1.75 min. Thus B wins. At x=2
+both times are 2 min; at A the time to A is zero. These boundary and
+sign checks guard against reversing the allocation. Alternative: on the
+segment between A and B solve
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>6</mn><mo>−</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">x=(6-x)/2</annotation></semantics></math>
+directly.</p>
+<p><strong>12.7 — C / enrichment.</strong> Nominal distances are 3, 4.2
+and 5 km; independent errors are 0.5, 0.5 and 2 km respectively. A’s
+maximum is 3.5 km. B’s minimum is 3.7 km but C’s minimum is 3 km.
+Therefore no unique robust winner is guaranteed; a feasible
+configuration puts A at 3.5 and C at 3 km simultaneously. If all errors
+are 0.5 km, A is robust. With a common radius 0.6 km, A and B can tie at
+3.6 km. A guarantee is not the same as a prediction that a reversal will
+occur.</p>
+<h2 id="gdc-verification-workflow">4. GDC verification workflow</h2>
+<p>Use a table of x values 0, 1, 2, 2.5, 3, 6 along the segment.
+Evaluate
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mn>1</mn></msub><mo>=</mo><mrow><mo stretchy="true" form="prefix">|</mo><mi>x</mi><mo stretchy="true" form="postfix">|</mo></mrow></mrow><annotation encoding="application/x-tex">Y_1=|x|</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mn>2</mn></msub><mo>=</mo><mrow><mo stretchy="true" form="prefix">|</mo><mi>x</mi><mo>−</mo><mn>6</mn><mo stretchy="true" form="postfix">|</mo></mrow><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">Y_2=|x-6|/2</annotation></semantics></math>
+(minutes). Expected Y1/Y2 at x=2: 2/2; at x=2.5: 2.5/1.75. For the
+two-dimensional model use
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mn>3</mn></msub><mo>=</mo><msqrt><mrow><mn>16</mn><mo>−</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup></mrow></msqrt></mrow><annotation encoding="application/x-tex">Y_3=\sqrt{16-(x+2)^2}</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mn>4</mn></msub><mo>=</mo><mi>−</mi><msub><mi>Y</mi><mn>3</mn></msub></mrow><annotation encoding="application/x-tex">Y_4=-Y_3</annotation></semantics></math>
+with domain
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>6</mn><mo>≤</mo><mi>x</mi><mo>≤</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-6\le x\le2</annotation></semantics></math>;
+equal axis scales show the circle. The table and algebra establish exact
+equality; a plotted intersection alone does not prove it.</p>
+<ul>
+<li>TI-Nspire CX II: add Graphs, enter f1(x), f2(x), use the table or
+calculate intersection within [0,6]; add the two semicircle functions
+separately.</li>
+<li>Casio fx-CG50: use GRAPH, enter Y1/Y2 with Abs, use TABLE or G-Solv
+ISCT; separately graph the semicircles in an equal-scale window.</li>
+<li>TI-84 Plus CE: enter Y1/Y2 using abs( in Y=, set WINDOW, use 2nd
+GRAPH (TABLE) or CALC intersect; use ZSquare for the semicircles. Menu
+names depend on OS. Workflows are proposed and numerically checked, not
+tested on physical devices.</li>
+</ul>
+<h2 id="evidence-and-transfer">5. Evidence and transfer</h2>
+<p>A measured travel time may lie outside the model prediction even when
+distances are correct. For example an observed B time of 2.4 min at
+(2.5,0), with error at most 0.1 min, excludes the predicted 1.75 min. It
+does not identify whether a delay, route, speed or measurement
+assumption failed. Test on held-out locations before assigning service
+regions; include road travel, accessibility, capacity and reliability in
+any actual decision.</p>
+<h2 id="independent-tasks-attempt-before-reading-solutions">Independent
+tasks (attempt before reading solutions)</h2>
+<p><strong>12.P11 — A / enrichment.</strong> A=(0,0), B=(8,0), speeds 2
+and 1 km/min. Derive the boundary and decide the faster site at (3,0)
+and (7,0). Check the location of the tie on the segment.</p>
+<p><strong>12.P12 — B / enrichment.</strong> Three nominal distances are
+2, 2.9 and 4 km, with independent error radii 0.2, 0.7 and 0.3 km. Is
+the first site guaranteed uniquely nearest? Determine the largest common
+error radius giving a strict guarantee (state whether it is attained).
+Give a configuration at equality.</p>
+<p><strong>12.P13 — C / P3-style enrichment.</strong> In Example 12.6,
+suppose an extra dispatch delay
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">s\ge0</annotation></semantics></math>
+minutes applies to B, but not A. On the segment
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>≤</mo><mi>x</mi><mo>≤</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">0\le x\le6</annotation></semantics></math>,
+derive the tie point as a function of s, its validity domain, and the
+winner on either side. A measured B time at x=2.5 is 2.4 minutes with
+error at most 0.1 minutes; derive the compatible interval for s.
+Independently measure B at x=4: 1.1±0.05 min. Can the same constant s
+explain both? State what can and cannot be concluded.</p>
+<h2 id="complete-reasoning">Complete reasoning</h2>
+<p><strong>P11.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">k=2</annotation></semantics></math>.
+The boundary is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>−</mo><mn>32</mn><mi>/</mi><mn>3</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>+</mo><msup><mi>y</mi><mn>2</mn></msup><mo>=</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>16</mn><mi>/</mi><mn>3</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(x-32/3)^2+y^2=(16/3)^2</annotation></semantics></math>.
+A is faster outside (check A), B inside. At x=3 times 1.5 and 5 min,
+choose A; x=7 times 3.5 and 1 min, choose B. On [0,8],
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mi>/</mi><mn>2</mn><mo>=</mo><mn>8</mn><mo>−</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">x/2=8-x</annotation></semantics></math>,
+so x=16/3 km. The other axial root x=16 is outside this segment, but not
+outside the full plane model.</p>
+<p><strong>P12.</strong> A maximum 2.2, B minimum 2.2, C minimum 3.7 km.
+A cannot be beaten, but a tie is attainable by independent radial
+movement, so unique allocation is not guaranteed. Under a common e, the
+criterion gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>&lt;</mo><mn>0.45</mn></mrow><annotation encoding="application/x-tex">e&lt;0.45</annotation></semantics></math>
+km. The supremum is 0.45 km, not a maximum. At e=0.45, move A radially
+away and B towards P to distance 2.45 km each; leave C fixed.</p>
+<p><strong>P13.</strong> On the segment
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>t</mi><mi>A</mi></msub><mo>=</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">t_A=x</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>t</mi><mi>B</mi></msub><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>6</mn><mo>−</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>2</mn><mo>+</mo><mi>s</mi></mrow><annotation encoding="application/x-tex">t_B=(6-x)/2+s</annotation></semantics></math>.
+Equality gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>2</mn><mo>+</mo><mn>2</mn><mi>s</mi><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">x=2+2s/3</annotation></semantics></math>
+km (numerical units as stated). The tie lies in [0,6] iff
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>≤</mo><mi>s</mi><mo>≤</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">0\le s\le6</annotation></semantics></math>;
+A wins for smaller x, B for larger x, and for s&gt;6 A wins everywhere
+on the segment. At x=2.5,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>t</mi><mi>B</mi></msub><mo>=</mo><mn>1.75</mn><mo>+</mo><mi>s</mi></mrow><annotation encoding="application/x-tex">t_B=1.75+s</annotation></semantics></math>,
+so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>0.55</mn><mo>,</mo><mn>0.75</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">s\in[0.55,0.75]</annotation></semantics></math>
+min. At x=4,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>t</mi><mi>B</mi></msub><mo>=</mo><mn>1</mn><mo>+</mo><mi>s</mi></mrow><annotation encoding="application/x-tex">t_B=1+s</annotation></semantics></math>,
+so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>0.05</mn><mo>,</mo><mn>0.15</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">s\in[0.05,0.15]</annotation></semantics></math>
+min. These intervals are disjoint: the constant-delay model cannot
+satisfy both bounded-error observations. The evidence does not identify
+which assumption failed; consider variable dispatch or speed, or
+measurement errors. A useful next investigation collects repeated
+measurements on separate days before estimating a delay.</p>
+</section><section lang="vi" id="content-vi" hidden><h2 id="hình-học-tọa-độ-và-biểu-đồ-voronoi-mô-hình-hóa-chuyên-sâu">Hình
+học tọa độ và biểu đồ Voronoi — mô hình hóa chuyên sâu</h2>
+<p>SL 3.5–3.6 đến 11/2028: đường trung trực, ô Voronoi và phân vùng theo
+điểm gần nhất. Chứng minh mới, mô hình tốc độ khác nhau và phân vùng bền
+vững dưới đây là mở rộng, chưa được xác nhận là nội dung thi từ 05/2029.
+Subject brief 2029 có chủ đề C1 hình học đường thẳng; cần đối chiếu chi
+tiết từng bài. A/B/C là mức độ yêu cầu tư duy nội bộ, không phải ngưỡng
+điểm IB.</p>
+<h2 id="khi-khoảng-cách-không-đồng-nghĩa-với-thời-gian">1. Khi khoảng
+cách không đồng nghĩa với thời gian</h2>
+<p>Cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">A=(0,0)</annotation></semantics></math>
+và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>d</mi><mo>,</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">B=(d,0)</annotation></semantics></math>,
+với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">d&gt;0</annotation></semantics></math>
+tính bằng km. Trong mặt phẳng không có vật cản, tốc độ dương không đổi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>v</mi><mi>A</mi></msub><mo>,</mo><msub><mi>v</mi><mi>B</mi></msub></mrow><annotation encoding="application/x-tex">v_A,v_B</annotation></semantics></math>
+(km/phút) cho thời gian
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>t</mi><mi>A</mi></msub><mo>=</mo><mrow><mo stretchy="true" form="prefix">|</mo><mi>P</mi><mo>−</mo><mi>A</mi><mo stretchy="true" form="postfix">|</mo></mrow><mi>/</mi><msub><mi>v</mi><mi>A</mi></msub></mrow><annotation encoding="application/x-tex">t_A=|P-A|/v_A</annotation></semantics></math>
+và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>t</mi><mi>B</mi></msub><mo>=</mo><mrow><mo stretchy="true" form="prefix">|</mo><mi>P</mi><mo>−</mo><mi>B</mi><mo stretchy="true" form="postfix">|</mo></mrow><mi>/</mi><msub><mi>v</mi><mi>B</mi></msub></mrow><annotation encoding="application/x-tex">t_B=|P-B|/v_B</annotation></semantics></math>.
+Mô hình phân vùng đơn giản này bỏ qua độ trễ điều phối, mạng đường và
+tốc độ biến thiên. Đặt
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><msub><mi>v</mi><mi>A</mi></msub><mi>/</mi><msub><mi>v</mi><mi>B</mi></msub><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">k=v_A/v_B&gt;0</annotation></semantics></math>.
+Do khoảng cách không âm và tốc độ dương,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>t</mi><mi>A</mi></msub><mo>=</mo><msub><mi>t</mi><mi>B</mi></msub></mrow><annotation encoding="application/x-tex">t_A=t_B</annotation></semantics></math>
+tương đương
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><msup><mi>y</mi><mn>2</mn></msup><mo>=</mo><msup><mi>k</mi><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">(</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>−</mo><mi>d</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>+</mo><msup><mi>y</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">x^2+y^2=k^2((x-d)^2+y^2).</annotation></semantics></math>
+Nếu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">k=1</annotation></semantics></math>,
+đường biên là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mi>d</mi><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">x=d/2</annotation></semantics></math>.
+Nếu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>≠</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">k\ne1</annotation></semantics></math>,
+hoàn thành bình phương:
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>−</mo><mi>h</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>+</mo><msup><mi>y</mi><mn>2</mn></msup><mo>=</mo><msup><mi>R</mi><mn>2</mn></msup><mo>,</mo><mspace width="2.0em"></mspace><mi>h</mi><mo>=</mo><mfrac><mrow><msup><mi>k</mi><mn>2</mn></msup><mi>d</mi></mrow><mrow><msup><mi>k</mi><mn>2</mn></msup><mo>−</mo><mn>1</mn></mrow></mfrac><mo>,</mo><mspace width="1.0em"></mspace><mi>R</mi><mo>=</mo><mfrac><mrow><mi>k</mi><mi>d</mi></mrow><mrow><mo stretchy="true" form="prefix">|</mo><msup><mi>k</mi><mn>2</mn></msup><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">|</mo></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">(x-h)^2+y^2=R^2,\qquad h=\frac{k^2d}{k^2-1},\quad R=\frac{kd}{|k^2-1|}.</annotation></semantics></math>
+Hiệu thời gian có dấu cùng hiệu bình phương khoảng cách đã quy đổi, bằng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><msup><mi>k</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>−</mo><mi>h</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>+</mo><msup><mi>y</mi><mn>2</mn></msup><mo>−</mo><msup><mi>R</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">(1-k^2)((x-h)^2+y^2-R^2)</annotation></semantics></math>.
+Do đó A nhanh hơn hẳn ở bên trong đường tròn nếu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">k&lt;1</annotation></semantics></math>,
+ở bên ngoài nếu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>&gt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">k&gt;1</annotation></semantics></math>,
+và hai bên bằng nhau trên đường tròn. Thử chính điểm A là cách kiểm tra
+độc lập phía cần chọn. Không chia cho 0 tại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">k=1</annotation></semantics></math>;
+xét riêng. Biên Voronoi thông thường không nhất thiết là biên phân vùng
+nhanh nhất.</p>
+<h2 id="phân-vùng-theo-điểm-gần-nhất-ổn-định-đến-mức-nào">2. Phân vùng
+theo điểm gần nhất ổn định đến mức nào?</h2>
+<p>Tại điểm cố định
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math>,
+gọi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mn>1</mn></msub><mo>&lt;</mo><msub><mi>d</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">d_1&lt;d_2</annotation></semantics></math>
+là hai khoảng cách danh nghĩa nhỏ nhất. Giả sử mỗi điểm sinh có thể dịch
+chuyển độc lập đến bất kỳ vị trí nào trong hình tròn đóng bán kính
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">e\ge0</annotation></semantics></math>
+quanh vị trí danh nghĩa. Tập khoảng cách có thể đạt đến P là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mo>max</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><msub><mi>d</mi><mi>i</mi></msub><mo>−</mo><mi>e</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><msub><mi>d</mi><mi>i</mi></msub><mo>+</mo><mi>e</mi><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[\max(0,d_i-e),d_i+e]</annotation></semantics></math>.
+Bất đẳng thức tam giác cho hai cận, và dịch chuyển theo phương bán kính
+đạt được hai cận (nếu điểm sinh tại P, mọi hướng đều đạt cận trên).</p>
+<p>Điểm sinh gần nhất danh nghĩa vẫn là điểm gần nhất <strong>duy
+nhất</strong> với mọi cấu hình cho phép khi và chỉ khi
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mn>2</mn></msub><mo>−</mo><msub><mi>d</mi><mn>1</mn></msub><mo>&gt;</mo><mn>2</mn><mi>e</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">d_2-d_1&gt;2e.</annotation></semantics></math>
+Điều kiện đủ: so sánh cận trên của điểm thứ nhất với cận dưới của điểm
+thứ hai (các điểm sau có cận dưới không nhỏ hơn). Điều kiện cần: tính
+độc lập cho phép đồng thời dịch điểm thứ nhất ra xa, điểm thứ hai vào
+gần P. Nếu bất đẳng thức không đúng, cận trên thứ nhất không nhỏ hơn cận
+dưới thứ hai; bằng nhau tạo trường hợp hòa, chồng lấn nghiêm ngặt tạo
+đảo thứ tự. Điều này làm chính xác nhận định yếu hơn trong chương cũ:
+điều kiện không nhất thiết cần nếu dịch chuyển <em>bị ràng buộc hoặc phụ
+thuộc</em>, nhưng là cần trong mô hình đang xét. Chẳng hạn, phép quay
+cứng chung quanh P giữ nguyên mọi khoảng cách dù các điểm sinh dịch
+chuyển xa.</p>
+<p>Nếu bán kính sai số
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>e</mi><mi>i</mi></msub><annotation encoding="application/x-tex">e_i</annotation></semantics></math>
+khác nhau, phải so sánh
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mn>1</mn></msub><mo>+</mo><msub><mi>e</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">d_1+e_1</annotation></semantics></math>
+với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>max</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><msub><mi>d</mi><mi>i</mi></msub><mo>−</mo><msub><mi>e</mi><mi>i</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\max(0,d_i-e_i)</annotation></semantics></math>
+của mọi điểm cạnh tranh, không chỉ điểm gần thứ hai danh nghĩa. Đây là
+bảo đảm tất định, không phải xác suất hay khoảng tin cậy.</p>
+<h2 id="ví-dụ-có-lời-giải">3. Ví dụ có lời giải</h2>
+<p><strong>12.6 — B / mở rộng.</strong> Hai trạm cách nhau 6 km, A tại
+(0,0), B tại (6,0); tốc độ 1 và 2 km/phút. Tìm biên phân vùng nhanh nhất
+và gán điểm (2,5;0). Ta có
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>1</mn><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">k=1/2</annotation></semantics></math>.
+Khai triển được
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>3</mn><msup><mi>y</mi><mn>2</mn></msup><mo>+</mo><mn>12</mn><mi>x</mi><mo>−</mo><mn>36</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">3x^2+3y^2+12x-36=0</annotation></semantics></math>,
+hay
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>+</mo><msup><mi>y</mi><mn>2</mn></msup><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">(x+2)^2+y^2=16</annotation></semantics></math>.
+A nhanh hơn bên trong. Tại (2,5;0), khoảng cách đến A là 2,5 km, đến B
+là 3,5 km; nhưng thời gian là 2,5 và 1,75 phút. Vậy chọn B. Tại x=2, hai
+thời gian bằng 2 phút; tại A thời gian đến A bằng 0. Kiểm tra biên và
+dấu tránh gán ngược. Cách khác: trên đoạn AB giải trực tiếp
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>6</mn><mo>−</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">x=(6-x)/2</annotation></semantics></math>.</p>
+<p><strong>12.7 — C / mở rộng.</strong> Các khoảng cách danh nghĩa là 3;
+4,2; 5 km, với bán kính sai số độc lập lần lượt 0,5; 0,5; 2 km. Cận trên
+của A là 3,5 km. Cận dưới của B là 3,7 km nhưng của C là 3 km. Vì vậy
+không bảo đảm điểm gần nhất duy nhất; cấu hình khả thi đặt A ở 3,5 và C
+ở 3 km đồng thời. Nếu mọi sai số đều 0,5 km, A luôn gần nhất duy nhất.
+Nếu bán kính chung 0,6 km, A và B có thể hòa tại 3,6 km. Không có bảo
+đảm không có nghĩa là chắc chắn đảo thứ tự.</p>
+<h2 id="quy-trình-kiểm-chứng-bằng-gdc">4. Quy trình kiểm chứng bằng
+GDC</h2>
+<p>Lập bảng x bằng 0; 1; 2; 2,5; 3; 6 trên đoạn AB. Tính
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mn>1</mn></msub><mo>=</mo><mrow><mo stretchy="true" form="prefix">|</mo><mi>x</mi><mo stretchy="true" form="postfix">|</mo></mrow></mrow><annotation encoding="application/x-tex">Y_1=|x|</annotation></semantics></math>
+và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mn>2</mn></msub><mo>=</mo><mrow><mo stretchy="true" form="prefix">|</mo><mi>x</mi><mo>−</mo><mn>6</mn><mo stretchy="true" form="postfix">|</mo></mrow><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">Y_2=|x-6|/2</annotation></semantics></math>
+(phút). Kết quả Y1/Y2 tại x=2 là 2/2; tại x=2,5 là 2,5/1,75. Với mô hình
+hai chiều dùng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mn>3</mn></msub><mo>=</mo><msqrt><mrow><mn>16</mn><mo>−</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup></mrow></msqrt></mrow><annotation encoding="application/x-tex">Y_3=\sqrt{16-(x+2)^2}</annotation></semantics></math>
+và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mn>4</mn></msub><mo>=</mo><mi>−</mi><msub><mi>Y</mi><mn>3</mn></msub></mrow><annotation encoding="application/x-tex">Y_4=-Y_3</annotation></semantics></math>,
+miền
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>6</mn><mo>≤</mo><mi>x</mi><mo>≤</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-6\le x\le2</annotation></semantics></math>;
+chọn tỉ lệ hai trục bằng nhau để thấy đường tròn. Bảng và đại số xác
+nhận chính xác điểm hòa; giao điểm đồ thị đơn thuần không phải chứng
+minh.</p>
+<ul>
+<li>TI-Nspire CX II: thêm Graphs, nhập f1(x), f2(x), dùng bảng hoặc tìm
+giao điểm trong [0;6]; thêm riêng hai hàm nửa đường tròn.</li>
+<li>Casio fx-CG50: vào GRAPH, nhập Y1/Y2 với Abs, dùng TABLE hoặc G-Solv
+ISCT; vẽ riêng hai nửa đường tròn với cửa sổ cùng tỉ lệ trục.</li>
+<li>TI-84 Plus CE: nhập Y1/Y2 dùng abs( trong Y=, đặt WINDOW, dùng 2nd
+GRAPH (TABLE) hoặc CALC intersect; dùng ZSquare cho hai nửa đường tròn.
+Tên menu phụ thuộc OS. Quy trình đề xuất đã kiểm bằng số, chưa thử trên
+máy thật.</li>
+</ul>
+<h2 id="bằng-chứng-và-chuyển-giao">5. Bằng chứng và chuyển giao</h2>
+<p>Thời gian thực đo có thể không phù hợp dự báo dù khoảng cách đúng.
+Chẳng hạn thời gian đến B đo tại (2,5;0) là 2,4 phút, sai số không quá
+0,1 phút, loại trừ dự báo 1,75 phút. Chưa thể xác định giả định nào sai:
+độ trễ, tuyến đường, tốc độ hay phép đo. Kiểm định ở những vị trí không
+dùng xây dựng mô hình trước khi phân vùng; xét mạng đường, khả năng tiếp
+cận, công suất và độ tin cậy trong quyết định thực tế.</p>
+<h2 id="bài-tập-độc-lập-tự-làm-trước-khi-đọc-lời-giải">Bài tập độc lập
+(tự làm trước khi đọc lời giải)</h2>
+<p><strong>12.P11 — A / mở rộng.</strong> A=(0,0), B=(8,0), tốc độ 2 và
+1 km/phút. Lập phương trình biên và chọn trạm nhanh hơn tại (3;0) và
+(7;0). Kiểm tra vị trí hòa trên đoạn AB.</p>
+<p><strong>12.P12 — B / mở rộng.</strong> Ba khoảng cách danh nghĩa là
+2; 2,9; 4 km; bán kính sai số độc lập lần lượt 0,2; 0,7; 0,3 km. Điểm
+thứ nhất có được bảo đảm gần nhất duy nhất không? Tìm cận trên đúng của
+bán kính sai số chung để có bảo đảm nghiêm ngặt (cận có đạt được
+không?). Cho cấu hình tại trường hợp bằng.</p>
+<p><strong>12.P13 — C / khảo sát kiểu P3, mở rộng.</strong> Trong Ví dụ
+12.6, giả sử B có thêm độ trễ điều phối
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">s\ge0</annotation></semantics></math>
+phút còn A không có. Trên đoạn
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>≤</mo><mi>x</mi><mo>≤</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">0\le x\le6</annotation></semantics></math>,
+tìm điểm hòa theo s, miền hợp lệ và trạm thắng ở mỗi phía. Thời gian B
+đo tại x=2,5 là 2,4 phút với sai số tối đa 0,1 phút; tìm khoảng s tương
+thích. Đo độc lập thời gian B tại x=4: 1,1±0,05 phút. Cùng một s không
+đổi có giải thích được cả hai không? Nêu điều kết luận được và chưa kết
+luận được.</p>
+<h2 id="lời-giải-đầy-đủ">Lời giải đầy đủ</h2>
+<p><strong>P11.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">k=2</annotation></semantics></math>.
+Biên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>−</mo><mn>32</mn><mi>/</mi><mn>3</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>+</mo><msup><mi>y</mi><mn>2</mn></msup><mo>=</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>16</mn><mi>/</mi><mn>3</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(x-32/3)^2+y^2=(16/3)^2</annotation></semantics></math>.
+A nhanh hơn bên ngoài (thử A), B bên trong. Tại x=3, thời gian 1,5 và 5
+phút, chọn A; tại x=7 là 3,5 và 1 phút, chọn B. Trên [0;8],
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mi>/</mi><mn>2</mn><mo>=</mo><mn>8</mn><mo>−</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">x/2=8-x</annotation></semantics></math>,
+nên x=16/3 km. Nghiệm trục còn lại x=16 nằm ngoài đoạn này nhưng không
+nằm ngoài mô hình toàn mặt phẳng.</p>
+<p><strong>P12.</strong> Cận trên A là 2,2; cận dưới B là 2,2, của C là
+3,7 km. A không thể bị vượt nhưng có thể hòa do dịch chuyển bán kính độc
+lập, nên không bảo đảm duy nhất. Với bán kính chung e, điều kiện là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>&lt;</mo><mn>0.45</mn></mrow><annotation encoding="application/x-tex">e&lt;0.45</annotation></semantics></math>
+km. Cận trên đúng là 0,45 km, không phải giá trị lớn nhất đạt được. Tại
+e=0,45, dịch A ra xa và B vào gần P để cùng cách P 2,45 km, giữ C cố
+định.</p>
+<p><strong>P13.</strong> Trên đoạn AB,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>t</mi><mi>A</mi></msub><mo>=</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">t_A=x</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>t</mi><mi>B</mi></msub><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>6</mn><mo>−</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>2</mn><mo>+</mo><mi>s</mi></mrow><annotation encoding="application/x-tex">t_B=(6-x)/2+s</annotation></semantics></math>.
+Cho bằng nhau được
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>2</mn><mo>+</mo><mn>2</mn><mi>s</mi><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">x=2+2s/3</annotation></semantics></math>
+km (giá trị số theo đơn vị đã chọn). Điểm hòa trong [0;6] khi và chỉ khi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>≤</mo><mi>s</mi><mo>≤</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">0\le s\le6</annotation></semantics></math>;
+A nhanh hơn với x nhỏ hơn, B nhanh hơn với x lớn hơn; nếu s&gt;6, A
+nhanh hơn trên toàn đoạn. Tại x=2,5,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>t</mi><mi>B</mi></msub><mo>=</mo><mn>1.75</mn><mo>+</mo><mi>s</mi></mrow><annotation encoding="application/x-tex">t_B=1.75+s</annotation></semantics></math>,
+nên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>0.55</mn><mo>,</mo><mn>0.75</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">s\in[0.55,0.75]</annotation></semantics></math>
+phút. Tại x=4,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>t</mi><mi>B</mi></msub><mo>=</mo><mn>1</mn><mo>+</mo><mi>s</mi></mrow><annotation encoding="application/x-tex">t_B=1+s</annotation></semantics></math>,
+nên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>0.05</mn><mo>,</mo><mn>0.15</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">s\in[0.05,0.15]</annotation></semantics></math>
+phút. Hai khoảng rời nhau: mô hình độ trễ không đổi không thể thỏa cả
+hai quan sát có sai số bị chặn. Chưa xác định được giả định nào sai; xét
+độ trễ, tốc độ thay đổi hoặc sai số đo. Có thể khảo sát tiếp bằng các
+phép đo lặp ở những ngày khác nhau trước khi ước lượng độ trễ.</p>
+</section></main><script>for(const l of ['en','vi'])document.getElementById(l).addEventListener('click',()=>{document.documentElement.lang=l;for(const k of ['en','vi']){document.getElementById('content-'+k).hidden=k!==l;document.getElementById(k).setAttribute('aria-pressed',String(k===l));}});</script></body></html>
