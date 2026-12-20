@@ -1,0 +1,596 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>V-TALENT CH25 V2.0.36</title><style>html{font-family:system-ui,sans-serif;color:#172522;background:#f9faf9}body{max-width:850px;margin:auto;padding:1rem;line-height:1.65}h1,h2{line-height:1.25;color:#174c49}button{font:inherit;padding:.5rem 1rem;border:1px solid #174c49;border-radius:.3rem;background:white;color:#174c49}button[aria-pressed=true]{background:#174c49;color:white}button:focus-visible,a:focus-visible{outline:3px solid #9d4800;outline-offset:3px}math[display=block]{overflow-x:auto;max-width:100%;margin:1rem 0}p{overflow-wrap:anywhere}[hidden]{display:none!important}a{color:#165d59}</style></head><body><nav aria-label="Language / Ngôn ngữ"><button id="bEN" aria-pressed="true" onclick="choose('EN')">English</button> <button id="bVIE" aria-pressed="false" onclick="choose('VIE')">Tiếng Việt</button></nav><main><section lang=en id="EN"><h1 id="ch25-kinematics-and-separable-differential-equations">CH25 |
+Kinematics and separable differential equations</h1>
+<p>V-TALENT • Dr. Tuan Minh Dang • V2.0.36 • 20 December 2026</p>
+<p><strong>Scope.</strong> AHL 5.13–5.14 (2021 guide, pp. 68–69; exams
+through November 2028). The proof, interval uncertainty and
+nonuniqueness investigations below are enrichment, not prescribed exam
+tasks. Detailed May 2029 item mapping remains pending. SL pathway:
+interpret rates and graphs only; do not assign the separable ODE
+exercises as SL exam requirements. This supplement retains E1–E5, P1–P10
+and D25 in the existing reader.</p>
+<h2 id="from-a-differential-law-to-a-testable-prediction">1. From a
+differential law to a testable prediction</h2>
+<p>For one-dimensional motion, position
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>
+is in m, velocity
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>=</mo><mi>d</mi><mi>s</mi><mi>/</mi><mi>d</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">v=ds/dt</annotation></semantics></math>
+in m/s, and acceleration
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mi>d</mi><mi>v</mi><mi>/</mi><mi>d</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">a=dv/dt</annotation></semantics></math>
+in m/s². Displacement is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∫</mo><mi>v</mi><mspace width="0.167em"></mspace><mi>d</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">\int v\,dt</annotation></semantics></math>;
+distance is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∫</mo><mrow><mo stretchy="true" form="prefix">|</mo><mi>v</mi><mo stretchy="true" form="postfix">|</mo></mrow><mspace width="0.167em"></mspace><mi>d</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">\int |v|\,dt</annotation></semantics></math>.
+A zero of velocity is not sufficient for reversal: inspect the sign on
+each side. For a separable equation
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mi>′</mi><mo>=</mo><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>g</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>y</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">y&#39;=f(t)g(y)</annotation></semantics></math>,
+check equilibria before division; retain the interval on which the
+initial value solution exists. Verify by differentiation and
+substitution, not only by a matching graph.</p>
+<h2 id="sharp-reachability-bounds-enrichment">2. Sharp reachability
+bounds (enrichment)</h2>
+<p>Consider
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mi>′</mi><mo>=</mo><mi>−</mi><mi>k</mi><mi>v</mi></mrow><annotation encoding="application/x-tex">v&#39;=-kv</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>u</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">v(0)=u&gt;0</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">k&gt;0</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t\ge0</annotation></semantics></math>.
+Assume constant parameters, straight forward motion, no external force,
+and exact initial time. Separation gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>u</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>k</mi><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">v(t)=ue^{-kt}</annotation></semantics></math>.
+Integrating yields the travelled distance</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>;</mo><mi>u</mi><mo>,</mo><mi>k</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mfrac><mi>u</mi><mi>k</mi></mfrac><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mi>−</mi><mi>k</mi><mi>t</mi></mrow></msup><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>u</mi><msubsup><mo>∫</mo><mn>0</mn><mi>t</mi></msubsup><msup><mi>e</mi><mrow><mi>−</mi><mi>k</mi><mi>x</mi></mrow></msup><mspace width="0.167em"></mspace><mi>d</mi><mi>x</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">D(t;u,k)=\frac{u}{k}(1-e^{-kt})=u\int_0^t e^{-kx}\,dx.</annotation></semantics></math></p>
+<p>The integral representation proves that for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t&gt;0</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math>
+is strictly increasing in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math>
+and strictly decreasing in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>:
+the integrand is positive and decreases pointwise in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>
+for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&gt;0</annotation></semantics></math>.
+Hence for independent feasible parameter intervals
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><msub><mi>u</mi><mo>−</mo></msub><mo>,</mo><msub><mi>u</mi><mo>+</mo></msub><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">u\in[u_-,u_+]</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><msub><mi>k</mi><mo>−</mo></msub><mo>,</mo><msub><mi>k</mi><mo>+</mo></msub><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">k\in[k_-,k_+]</annotation></semantics></math>,
+with positive endpoints, the sharp bounds are</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>;</mo><msub><mi>u</mi><mo>−</mo></msub><mo>,</mo><msub><mi>k</mi><mo>+</mo></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>≤</mo><mi>D</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>;</mo><mi>u</mi><mo>,</mo><mi>k</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>≤</mo><mi>D</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>;</mo><msub><mi>u</mi><mo>+</mo></msub><mo>,</mo><msub><mi>k</mi><mo>−</mo></msub><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">D(t;u_-,k_+)\le D(t;u,k)\le D(t;u_+,k_-).</annotation></semantics></math></p>
+<p>Each endpoint is attained by a feasible corner; continuity along a
+line joining the corners gives every intermediate value. If parameters
+are correlated or the corner pairs are excluded, the bounds remain safe
+but need not be sharp.</p>
+<p>A marker at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">L&gt;0</annotation></semantics></math>
+is reached in finite time iff
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mi>L</mi><mo>&lt;</mo><mi>u</mi></mrow><annotation encoding="application/x-tex">kL&lt;u</annotation></semantics></math>.
+Solving the equation
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>T</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>L</mi></mrow><annotation encoding="application/x-tex">D(T)=L</annotation></semantics></math>
+gives</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>u</mi><mo>,</mo><mi>k</mi><mo>,</mo><mi>L</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>−</mi><mfrac><mn>1</mn><mi>k</mi></mfrac><mo>ln</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>k</mi><mi>L</mi><mi>/</mi><mi>u</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">T(u,k,L)=-\frac{1}{k}\ln(1-kL/u).</annotation></semantics></math></p>
+<p>Because
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math>
+increases strictly in time, the inverse arrival time decreases with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math>
+and increases with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>
+whenever finite. All models reach the marker iff
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mo>&lt;</mo><msub><mi>u</mi><mo>−</mo></msub><mi>/</mi><msub><mi>k</mi><mo>+</mo></msub></mrow><annotation encoding="application/x-tex">L&lt;u_-/k_+</annotation></semantics></math>.
+Equality is NOT enough: the slow corner approaches the marker
+asymptotically. When all models reach it, the exact arrival interval is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mi>T</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>u</mi><mo>+</mo></msub><mo>,</mo><msub><mi>k</mi><mo>−</mo></msub><mo>,</mo><mi>L</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mi>T</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>u</mi><mo>−</mo></msub><mo>,</mo><msub><mi>k</mi><mo>+</mo></msub><mo>,</mo><mi>L</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[T(u_+,k_-,L),T(u_-,k_+,L)]</annotation></semantics></math>.
+If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mo>≥</mo><msub><mi>u</mi><mo>+</mo></msub><mi>/</mi><msub><mi>k</mi><mo>−</mo></msub></mrow><annotation encoding="application/x-tex">L\ge u_+/k_-</annotation></semantics></math>,
+none reaches it in finite time. Otherwise some but not all do. A
+deadline
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>τ</mi><annotation encoding="application/x-tex">\tau</annotation></semantics></math>
+is guaranteed iff
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>τ</mi><mo>;</mo><msub><mi>u</mi><mo>−</mo></msub><mo>,</mo><msub><mi>k</mi><mo>+</mo></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>≥</mo><mi>L</mi></mrow><annotation encoding="application/x-tex">D(\tau;u_-,k_+)\ge L</annotation></semantics></math>.
+This includes equality at the deadline, unlike the infinite-time limit.
+The derivative
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>∂</mi><mi>T</mi><mi>/</mi><mi>∂</mi><mi>L</mi><mo>=</mo><mn>1</mn><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>u</mi><mo>−</mo><mi>k</mi><mi>L</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\partial T/\partial L=1/(u-kL)</annotation></semantics></math>
+explains sensitivity near the reachability boundary.</p>
+<h2 id="e6.-reachability-under-uncertain-drag">E6. Reachability under
+uncertain drag</h2>
+<p>A cart has
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>8</mn><mo>,</mo><mn>10</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">u\in[8,10]</annotation></semantics></math>
+m/s and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>0.4</mn><mo>,</mo><mn>0.5</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">k\in[0.4,0.5]</annotation></semantics></math>
+s<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><annotation encoding="application/x-tex">^{-1}</annotation></semantics></math>.
+Can it reach a marker 12 m away by 3 s under every model? Find the sharp
+arrival interval.</p>
+<p><strong>Solution.</strong> Worst asymptotic distance is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8</mn><mi>/</mi><mn>0.5</mn><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">8/0.5=16</annotation></semantics></math>
+m, so all eventually arrive. At 3 s the minimum distance is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>16</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>1.5</mn></mrow></msup><mo stretchy="true" form="postfix">)</mo></mrow><mo>≈</mo><mn>12.430</mn></mrow><annotation encoding="application/x-tex">16(1-e^{-1.5})\approx12.430</annotation></semantics></math>
+m: the deadline is guaranteed. The earliest arrival is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mo>ln</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.4</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>12</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>10</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>0.4</mn><mo>≈</mo><mn>1.635</mn></mrow><annotation encoding="application/x-tex">-\ln(1-0.4(12)/10)/0.4\approx1.635</annotation></semantics></math>
+s; the latest is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mo>ln</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.5</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>12</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>8</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>0.5</mn><mo>=</mo><mn>2</mn><mo>ln</mo><mn>4</mn><mo>≈</mo><mn>2.773</mn></mrow><annotation encoding="application/x-tex">-\ln(1-0.5(12)/8)/0.5=2\ln4\approx2.773</annotation></semantics></math>
+s. Check the units:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mi>L</mi><mi>/</mi><mi>u</mi></mrow><annotation encoding="application/x-tex">kL/u</annotation></semantics></math>
+is dimensionless. Alternatively solve the monotone distance graphs for
+their intersections with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">y=12</annotation></semantics></math>.
+Do not use a parameter midpoint to certify all models.</p>
+<h2 id="e7.-model-validation-not-just-calibration">E7. Model validation,
+not just calibration</h2>
+<p>Speeds observed at 0, 2 and 4 s are 12, 6 and 4 m/s. The first two
+readings fit an exponential drag model exactly. Is the third compatible
+if every reading is exact?</p>
+<p><strong>Solution.</strong> The first pair gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mo>ln</mo><mn>2</mn><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">k=\ln2/2</annotation></semantics></math>
+s<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><annotation encoding="application/x-tex">^{-1}</annotation></semantics></math>.
+The model predicts
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>4</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>12</mn><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mi>/</mi><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">v(4)=12(1/2)^2=3</annotation></semantics></math>
+m/s, not 4. Equivalently, equal time intervals require a constant ratio:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6</mn><mi>/</mi><mn>12</mn><mo>=</mo><mn>1</mn><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">6/12=1/2</annotation></semantics></math>
+but
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mi>/</mi><mn>6</mn><mo>=</mo><mn>2</mn><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">4/6=2/3</annotation></semantics></math>.
+Thus the exact
+constant-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>
+model fails. The absolute held-out residual is 1 m/s. Possible
+explanations include variable drag or measurement error; these data
+alone do not identify the cause. With noisy measurements one must
+specify tolerances before rejecting the model.</p>
+<h2 id="e8.-separation-can-lose-more-than-an-equilibrium">E8. Separation
+can lose more than an equilibrium</h2>
+<p>Solve
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mi>′</mi><mo>=</mo><mn>2</mn><msqrt><mi>y</mi></msqrt></mrow><annotation encoding="application/x-tex">y&#39;=2\sqrt y</annotation></semantics></math>
+on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t\ge0</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y(0)=0</annotation></semantics></math>,
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y\ge0</annotation></semantics></math>.
+Does the initial condition select a unique solution?</p>
+<p><strong>Solution.</strong> The constant zero solution works. For
+every
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">c\ge0</annotation></semantics></math>,
+define
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>y</mi><mi>c</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y_c(t)=0</annotation></semantics></math>
+for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>≤</mo><mi>t</mi><mo>≤</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">0\le t\le c</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>y</mi><mi>c</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>−</mo><mi>c</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y_c(t)=(t-c)^2</annotation></semantics></math>
+for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>&gt;</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">t&gt;c</annotation></semantics></math>.
+Both branches satisfy the equation. At the joining point the left and
+right derivatives are zero, so the equation also holds there. These
+different solutions share the initial condition. Division by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mi>y</mi></msqrt><annotation encoding="application/x-tex">\sqrt y</annotation></semantics></math>
+excludes the zero segment. Here
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><msqrt><mi>y</mi></msqrt></mrow><annotation encoding="application/x-tex">2\sqrt y</annotation></semantics></math>
+is not locally Lipschitz at zero: its difference quotient against zero
+is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>/</mi><msqrt><mi>y</mi></msqrt></mrow><annotation encoding="application/x-tex">2/\sqrt y</annotation></semantics></math>,
+unbounded. Non-Lipschitz behaviour alone does not prove nonuniqueness;
+the explicit family does. Treat
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math>
+as dimensionless in this mathematical example.</p>
+<h2 id="gdc-workflow-and-independent-checks">3. GDC workflow and
+independent checks</h2>
+<p>Use radian mode where relevant; retain unrounded values. For E6 graph
+the two corner distance functions on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>≤</mo><mi>t</mi><mo>≤</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">0\le t\le5</annotation></semantics></math>,
+and the constant 12. Find both intersections and confirm the analytic
+expressions. For E7 use a table of measured and predicted values; graph
+residuals. Graphs cannot prove parameter bounds or uniqueness.</p>
+<ul>
+<li>TI-Nspire CX II: Graphs, enter the three functions; Analyze Graph →
+Intersection, bracket each crossing. Calculator evaluates the
+logarithmic formulas.</li>
+<li>Casio fx-CG50: GRAPH, enter the three Y functions; DRAW, G-Solv →
+ISCT (select the pair). RUN-MAT for the formula.</li>
+<li>TI-84 Plus CE: Y=, enter the three functions; GRAPH, 2nd TRACE
+(CALC), then intersect, choose the two curves and a guess. Home screen for
+the logarithmic formula.</li>
+</ul>
+<p>Menu names can vary with OS; these workflows are proposed, not tested
+on physical calculators. Use the analytic results as independent
+checks.</p>
+<h1 id="ch25-independent-practice-and-solutions">CH25 | Independent
+practice and solutions</h1>
+<p>V2.0.36 • All additions enrichment • A/B/C are demand levels, not IB
+grade boundaries.</p>
+<h2 id="problems-attempt-before-reading-solutions">Problems (attempt
+before reading solutions)</h2>
+<p><strong>P11 (A).</strong> For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mi>′</mi><mo>=</mo><mi>−</mi><mn>0.25</mn><mi>v</mi></mrow><annotation encoding="application/x-tex">v&#39;=-0.25v</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">v(0)=6</annotation></semantics></math>
+m/s, find distance in 4 s and the limiting distance. Does the cart reach
+24 m in finite time?</p>
+<p><strong>P12 (B).</strong> With
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>5</mn><mo>,</mo><mn>7</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">u\in[5,7]</annotation></semantics></math>
+m/s and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>0.2</mn><mo>,</mo><mn>0.4</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">k\in[0.2,0.4]</annotation></semantics></math>
+s<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><annotation encoding="application/x-tex">^{-1}</annotation></semantics></math>,
+classify markers 10, 12.5 and 35 m as reached by all, some or none in
+finite time. Justify equality cases.</p>
+<p><strong>P13 (B).</strong> Exact speeds at 0, 3 and 6 s are 9, 6 and 4
+m/s. Fit
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mi>′</mi><mo>=</mo><mi>−</mi><mi>k</mi><mi>v</mi></mrow><annotation encoding="application/x-tex">v&#39;=-kv</annotation></semantics></math>
+using only the first two values, check the third, and predict the speed
+at 9 s. Does this establish that drag stays constant forever?</p>
+<p><strong>P14 (C).</strong> Assume the only feasible
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mi>u</mi><mo>,</mo><mi>k</mi><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(u,k)</annotation></semantics></math>
+pairs are
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>4</mn><mo>,</mo><mn>0.2</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(4,0.2)</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>8</mn><mo>,</mo><mn>0.4</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(8,0.4)</annotation></semantics></math>
+in SI units. Find the sharp limiting-distance range and explain why the
+rectangular interval bound is not sharp.</p>
+<p><strong>P15 (C, P3-style).</strong> For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mi>′</mi><mo>=</mo><mn>3</mn><msup><mi>y</mi><mrow><mn>2</mn><mi>/</mi><mn>3</mn></mrow></msup></mrow><annotation encoding="application/x-tex">y&#39;=3y^{2/3}</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y(0)=0</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y\ge0</annotation></semantics></math>,
+construct a family of solutions with delayed onset. Explain why division
+loses them. Compare with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mi>′</mi><mo>=</mo><mn>3</mn><mi>y</mi></mrow><annotation encoding="application/x-tex">y&#39;=3y</annotation></semantics></math>
+at the same initial value; prove uniqueness in the latter case by
+differentiating
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>−</mi><mn>3</mn><mi>t</mi></mrow></msup><mi>y</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">e^{-3t}y(t)</annotation></semantics></math>.</p>
+<h2 id="complete-solutions">Complete solutions</h2>
+<p><strong>P11.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>=</mo><mn>6</mn><msup><mi>e</mi><mrow><mi>−</mi><mi>t</mi><mi>/</mi><mn>4</mn></mrow></msup></mrow><annotation encoding="application/x-tex">v=6e^{-t/4}</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>4</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>24</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo stretchy="true" form="postfix">)</mo></mrow><mo>≈</mo><mn>15.171</mn></mrow><annotation encoding="application/x-tex">D(4)=24(1-e^{-1})\approx15.171</annotation></semantics></math>
+m. The limit is 24 m, but the exponential factor is strictly positive
+for finite
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>,
+so the marker is never reached. Check by differentiating
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">D(t)</annotation></semantics></math>
+and using
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D(0)=0</annotation></semantics></math>.</p>
+<p><strong>P12.</strong> The smallest limiting distance is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mi>/</mi><mn>0.4</mn><mo>=</mo><mn>12.5</mn></mrow><annotation encoding="application/x-tex">5/0.4=12.5</annotation></semantics></math>
+m; the largest is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>7</mn><mi>/</mi><mn>0.2</mn><mo>=</mo><mn>35</mn></mrow><annotation encoding="application/x-tex">7/0.2=35</annotation></semantics></math>
+m. All reach 10 m because it lies strictly below 12.5. At 12.5 m the
+slow corner fails but the fast corner succeeds. At 35 m even the fast
+corner only approaches the marker, so none succeeds. Equality of the
+limit with a marker never implies finite arrival.</p>
+<p><strong>P13.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mo>ln</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>9</mn><mi>/</mi><mn>6</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>3</mn><mo>=</mo><mo>ln</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1.5</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>3</mn><mo>≈</mo><mn>0.135155</mn></mrow><annotation encoding="application/x-tex">k=\ln(9/6)/3=\ln(1.5)/3\approx0.135155</annotation></semantics></math>
+s<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><annotation encoding="application/x-tex">^{-1}</annotation></semantics></math>.
+Predict
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>9</mn><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mi>/</mi><mn>3</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">9(2/3)^2=4</annotation></semantics></math>
+m/s at 6 s, exactly matching the held-out reading. At 9 s the prediction
+is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>9</mn><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mi>/</mi><mn>3</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>3</mn></msup><mo>=</mo><mn>8</mn><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">9(2/3)^3=8/3</annotation></semantics></math>
+m/s. This is conditional on the model; a variable law could match these
+three points and differ later. Gather another independent measurement to
+test the prediction.</p>
+<p><strong>P14.</strong> Both feasible pairs give
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mi>/</mi><mi>k</mi><mo>=</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">u/k=20</annotation></semantics></math>
+m, so the sharp limiting-distance interval is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>20</mn><mo>,</mo><mn>20</mn><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[20,20]</annotation></semantics></math>
+m. Rectangular marginal ranges would give
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">[</mo><mn>4</mn><mi>/</mi><mn>0.4</mn><mo>,</mo><mn>8</mn><mi>/</mi><mn>0.2</mn><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>10</mn><mo>,</mo><mn>40</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">[4/0.4,8/0.2]=[10,40]</annotation></semantics></math>
+m, containing infeasible combinations. The rectangular bounds are safe
+but not sharp. At finite times the two distance functions are
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>20</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.2</mn><mi>t</mi></mrow></msup><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">20(1-e^{-0.2t})</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>20</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.4</mn><mi>t</mi></mrow></msup><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">20(1-e^{-0.4t})</annotation></semantics></math>;
+the second is larger for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t&gt;0</annotation></semantics></math>
+even though the limits coincide.</p>
+<p><strong>P15.</strong> For any
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">c\ge0</annotation></semantics></math>
+set
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y=0</annotation></semantics></math>
+until
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">t=c</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>−</mo><mi>c</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">y=(t-c)^3</annotation></semantics></math>
+after
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>.
+The derivative after
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>
+is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>−</mo><mi>c</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>3</mn><msup><mi>y</mi><mrow><mn>2</mn><mi>/</mi><mn>3</mn></mrow></msup></mrow><annotation encoding="application/x-tex">3(t-c)^2=3y^{2/3}</annotation></semantics></math>;
+at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>
+both one-sided derivatives are zero. The constant zero also works.
+Dividing by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>y</mi><mrow><mn>2</mn><mi>/</mi><mn>3</mn></mrow></msup><annotation encoding="application/x-tex">y^{2/3}</annotation></semantics></math>
+is invalid on every zero segment. In contrast if
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mi>′</mi><mo>=</mo><mn>3</mn><mi>y</mi></mrow><annotation encoding="application/x-tex">y&#39;=3y</annotation></semantics></math>,
+differentiation gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>3</mn><mi>t</mi></mrow></msup><mi>y</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>′</mi><mo>=</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>3</mn><mi>t</mi></mrow></msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>y</mi><mi>′</mi><mo>−</mo><mn>3</mn><mi>y</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(e^{-3t}y)&#39;=e^{-3t}(y&#39;-3y)=0</annotation></semantics></math>.
+This product is constant, equal to zero by the initial condition. Hence
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>≡</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y\equiv0</annotation></semantics></math>
+is the only differentiable solution. The distinction is structural, not
+a calculator artefact.</p>
+</section><section lang=vi id="VIE" hidden><h1 id="ch25-động-học-và-phương-trình-vi-phân-tách-biến">CH25 | Động học
+và phương trình vi phân tách biến</h1>
+<p>V-TALENT • TS. Đặng Minh Tuấn • V2.0.36 • 20/12/2026</p>
+<p><strong>Phạm vi.</strong> AHL 5.13–5.14 (guide 2021, tr. 68–69; thi
+đến 11/2028). Các chứng minh, bất định khoảng và khảo sát tính không duy
+nhất dưới đây là mở rộng, không phải dạng đề thi bắt buộc. Phạm vi từng
+bài từ 05/2029 còn chờ kiểm. Lộ trình SL: chỉ đọc đồ thị và diễn giải
+tốc độ biến thiên; không xem bài phương trình vi phân tách biến là yêu
+cầu thi SL. Bản bổ sung giữ nguyên E1–E5, P1–P10 và D25 trong reader
+hiện có.</p>
+<h2 id="từ-quy-luật-vi-phân-đến-dự-báo-kiểm-chứng-được">1. Từ quy luật
+vi phân đến dự báo kiểm chứng được</h2>
+<p>Trong chuyển động một chiều, tọa độ
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>
+tính bằng m, vận tốc
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>=</mo><mi>d</mi><mi>s</mi><mi>/</mi><mi>d</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">v=ds/dt</annotation></semantics></math>
+tính bằng m/s, gia tốc
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mi>d</mi><mi>v</mi><mi>/</mi><mi>d</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">a=dv/dt</annotation></semantics></math>
+tính bằng m/s². Độ dịch chuyển là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∫</mo><mi>v</mi><mspace width="0.167em"></mspace><mi>d</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">\int v\,dt</annotation></semantics></math>;
+quãng đường là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∫</mo><mrow><mo stretchy="true" form="prefix">|</mo><mi>v</mi><mo stretchy="true" form="postfix">|</mo></mrow><mspace width="0.167em"></mspace><mi>d</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">\int |v|\,dt</annotation></semantics></math>.
+Vận tốc bằng không chưa đủ để kết luận vật đổi chiều: phải xét dấu ở hai
+phía. Với phương trình tách biến
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mi>′</mi><mo>=</mo><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>g</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>y</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">y&#39;=f(t)g(y)</annotation></semantics></math>,
+xét nghiệm cân bằng trước khi chia; giữ đúng khoảng tồn tại của nghiệm
+chứa điều kiện đầu. Kiểm tra bằng đạo hàm và phép thế, không chỉ bằng đồ
+thị khớp.</p>
+<h2 id="cận-sắc-của-khả-năng-tới-đích-mở-rộng">2. Cận sắc của khả năng
+tới đích (mở rộng)</h2>
+<p>Xét
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mi>′</mi><mo>=</mo><mi>−</mi><mi>k</mi><mi>v</mi></mrow><annotation encoding="application/x-tex">v&#39;=-kv</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>u</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">v(0)=u&gt;0</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">k&gt;0</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t\ge0</annotation></semantics></math>.
+Giả sử tham số không đổi, chuyển động thẳng về phía trước, không có
+ngoại lực khác và thời điểm đầu chính xác. Tách biến cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>u</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>k</mi><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">v(t)=ue^{-kt}</annotation></semantics></math>.
+Lấy tích phân được quãng đường</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>;</mo><mi>u</mi><mo>,</mo><mi>k</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mfrac><mi>u</mi><mi>k</mi></mfrac><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mi>−</mi><mi>k</mi><mi>t</mi></mrow></msup><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>u</mi><msubsup><mo>∫</mo><mn>0</mn><mi>t</mi></msubsup><msup><mi>e</mi><mrow><mi>−</mi><mi>k</mi><mi>x</mi></mrow></msup><mspace width="0.167em"></mspace><mi>d</mi><mi>x</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">D(t;u,k)=\frac{u}{k}(1-e^{-kt})=u\int_0^t e^{-kx}\,dx.</annotation></semantics></math></p>
+<p>Biểu diễn tích phân chứng minh rằng với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t&gt;0</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math>
+tăng nghiêm ngặt theo
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math>
+và giảm nghiêm ngặt theo
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>:
+hàm dưới dấu tích phân dương và giảm theo
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>
+tại mọi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&gt;0</annotation></semantics></math>.
+Do đó nếu mọi tổ hợp tham số trong các khoảng dương
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><msub><mi>u</mi><mo>−</mo></msub><mo>,</mo><msub><mi>u</mi><mo>+</mo></msub><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">u\in[u_-,u_+]</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><msub><mi>k</mi><mo>−</mo></msub><mo>,</mo><msub><mi>k</mi><mo>+</mo></msub><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">k\in[k_-,k_+]</annotation></semantics></math>
+đều khả thi, cận sắc là</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>;</mo><msub><mi>u</mi><mo>−</mo></msub><mo>,</mo><msub><mi>k</mi><mo>+</mo></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>≤</mo><mi>D</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>;</mo><mi>u</mi><mo>,</mo><mi>k</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>≤</mo><mi>D</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>;</mo><msub><mi>u</mi><mo>+</mo></msub><mo>,</mo><msub><mi>k</mi><mo>−</mo></msub><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">D(t;u_-,k_+)\le D(t;u,k)\le D(t;u_+,k_-).</annotation></semantics></math></p>
+<p>Hai cận đều đạt tại các góc khả thi; tính liên tục trên đoạn nối hai
+góc cho mọi giá trị trung gian. Nếu tham số phụ thuộc hoặc các góc không
+khả thi, cận vẫn an toàn nhưng không nhất thiết sắc.</p>
+<p>Mốc cách
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">L&gt;0</annotation></semantics></math>
+được tới trong thời gian hữu hạn khi và chỉ khi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mi>L</mi><mo>&lt;</mo><mi>u</mi></mrow><annotation encoding="application/x-tex">kL&lt;u</annotation></semantics></math>.
+Giải
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>T</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>L</mi></mrow><annotation encoding="application/x-tex">D(T)=L</annotation></semantics></math>
+thu được</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>u</mi><mo>,</mo><mi>k</mi><mo>,</mo><mi>L</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>−</mi><mfrac><mn>1</mn><mi>k</mi></mfrac><mo>ln</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>k</mi><mi>L</mi><mi>/</mi><mi>u</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">T(u,k,L)=-\frac{1}{k}\ln(1-kL/u).</annotation></semantics></math></p>
+<p>Vì
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math>
+tăng nghiêm ngặt theo thời gian, thời gian tới đích giảm theo
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math>
+và tăng theo
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>
+khi hữu hạn. Mọi mô hình đều tới đích khi và chỉ khi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mo>&lt;</mo><msub><mi>u</mi><mo>−</mo></msub><mi>/</mi><msub><mi>k</mi><mo>+</mo></msub></mrow><annotation encoding="application/x-tex">L&lt;u_-/k_+</annotation></semantics></math>.
+Dấu bằng KHÔNG đủ: mô hình chậm nhất chỉ tiến sát mốc tiệm cận. Khi mọi
+mô hình tới đích, khoảng thời gian sắc là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mi>T</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>u</mi><mo>+</mo></msub><mo>,</mo><msub><mi>k</mi><mo>−</mo></msub><mo>,</mo><mi>L</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mi>T</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>u</mi><mo>−</mo></msub><mo>,</mo><msub><mi>k</mi><mo>+</mo></msub><mo>,</mo><mi>L</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[T(u_+,k_-,L),T(u_-,k_+,L)]</annotation></semantics></math>.
+Nếu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mo>≥</mo><msub><mi>u</mi><mo>+</mo></msub><mi>/</mi><msub><mi>k</mi><mo>−</mo></msub></mrow><annotation encoding="application/x-tex">L\ge u_+/k_-</annotation></semantics></math>
+thì không mô hình nào tới trong thời gian hữu hạn. Trường hợp còn lại
+chỉ một số mô hình tới được. Bảo đảm hạn chót
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>τ</mi><annotation encoding="application/x-tex">\tau</annotation></semantics></math>
+khi và chỉ khi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>τ</mi><mo>;</mo><msub><mi>u</mi><mo>−</mo></msub><mo>,</mo><msub><mi>k</mi><mo>+</mo></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>≥</mo><mi>L</mi></mrow><annotation encoding="application/x-tex">D(\tau;u_-,k_+)\ge L</annotation></semantics></math>.
+Dấu bằng tại hạn chót được chấp nhận, khác với giới hạn vô hạn. Đạo hàm
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>∂</mi><mi>T</mi><mi>/</mi><mi>∂</mi><mi>L</mi><mo>=</mo><mn>1</mn><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>u</mi><mo>−</mo><mi>k</mi><mi>L</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\partial T/\partial L=1/(u-kL)</annotation></semantics></math>
+giải thích độ nhạy gần ngưỡng tới đích.</p>
+<h2 id="e6.-tới-đích-khi-lực-cản-bất-định">E6. Tới đích khi lực cản bất
+định</h2>
+<p>Xe có
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>8</mn><mo>,</mo><mn>10</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">u\in[8,10]</annotation></semantics></math>
+m/s và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>0.4</mn><mo>,</mo><mn>0.5</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">k\in[0.4,0.5]</annotation></semantics></math>
+s<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><annotation encoding="application/x-tex">^{-1}</annotation></semantics></math>.
+Có bảo đảm tới mốc cách 12 m trong 3 s không? Tìm khoảng thời gian tới
+đích sắc.</p>
+<p><strong>Lời giải.</strong> Quãng đường tiệm cận nhỏ nhất là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8</mn><mi>/</mi><mn>0.5</mn><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">8/0.5=16</annotation></semantics></math>
+m nên mọi mô hình cuối cùng tới đích. Tại 3 s, quãng đường nhỏ nhất
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>16</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>1.5</mn></mrow></msup><mo stretchy="true" form="postfix">)</mo></mrow><mo>≈</mo><mn>12.430</mn></mrow><annotation encoding="application/x-tex">16(1-e^{-1.5})\approx12.430</annotation></semantics></math>
+m: bảo đảm hạn chót. Thời gian sớm nhất
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mo>ln</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.4</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>12</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>10</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>0.4</mn><mo>≈</mo><mn>1.635</mn></mrow><annotation encoding="application/x-tex">-\ln(1-0.4(12)/10)/0.4\approx1.635</annotation></semantics></math>
+s; muộn nhất
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mo>ln</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.5</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>12</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>8</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>0.5</mn><mo>=</mo><mn>2</mn><mo>ln</mo><mn>4</mn><mo>≈</mo><mn>2.773</mn></mrow><annotation encoding="application/x-tex">-\ln(1-0.5(12)/8)/0.5=2\ln4\approx2.773</annotation></semantics></math>
+s. Kiểm tra đơn vị:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mi>L</mi><mi>/</mi><mi>u</mi></mrow><annotation encoding="application/x-tex">kL/u</annotation></semantics></math>
+không thứ nguyên. Cách khác: tìm giao điểm của đồ thị quãng đường đơn
+điệu với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">y=12</annotation></semantics></math>.
+Không dùng trung điểm tham số để chứng nhận mọi mô hình.</p>
+<h2 id="e7.-kiểm-định-mô-hình-không-chỉ-hiệu-chuẩn">E7. Kiểm định mô
+hình, không chỉ hiệu chuẩn</h2>
+<p>Vận tốc đo tại 0, 2 và 4 s lần lượt là 12, 6 và 4 m/s. Hai số đo đầu
+khớp chính xác mô hình lực cản mũ. Số đo thứ ba có tương thích nếu mọi
+số đo đều chính xác không?</p>
+<p><strong>Lời giải.</strong> Hai số đầu cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mo>ln</mo><mn>2</mn><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">k=\ln2/2</annotation></semantics></math>
+s<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><annotation encoding="application/x-tex">^{-1}</annotation></semantics></math>.
+Mô hình dự báo
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>4</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>12</mn><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mi>/</mi><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">v(4)=12(1/2)^2=3</annotation></semantics></math>
+m/s, khác 4. Cách khác: các khoảng thời gian bằng nhau đòi hỏi tỷ số
+không đổi;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6</mn><mi>/</mi><mn>12</mn><mo>=</mo><mn>1</mn><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">6/12=1/2</annotation></semantics></math>
+nhưng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mi>/</mi><mn>6</mn><mo>=</mo><mn>2</mn><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">4/6=2/3</annotation></semantics></math>.
+Mô hình
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>
+không đổi chính xác bị bác bỏ. Trị tuyệt đối phần dư của số đo kiểm tra
+là 1 m/s. Có thể do lực cản thay đổi hoặc sai số đo; riêng dữ liệu này
+không xác định được nguyên nhân. Với số đo nhiễu phải xác định dung sai
+trước khi bác bỏ mô hình.</p>
+<h2 id="e8.-tách-biến-có-thể-làm-mất-nhiều-hơn-nghiệm-cân-bằng">E8. Tách
+biến có thể làm mất nhiều hơn nghiệm cân bằng</h2>
+<p>Giải
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mi>′</mi><mo>=</mo><mn>2</mn><msqrt><mi>y</mi></msqrt></mrow><annotation encoding="application/x-tex">y&#39;=2\sqrt y</annotation></semantics></math>
+trên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t\ge0</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y(0)=0</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y\ge0</annotation></semantics></math>.
+Điều kiện đầu có xác định nghiệm duy nhất không?</p>
+<p><strong>Lời giải.</strong> Nghiệm hằng bằng không thỏa mãn. Với mỗi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">c\ge0</annotation></semantics></math>,
+đặt
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>y</mi><mi>c</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y_c(t)=0</annotation></semantics></math>
+khi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>≤</mo><mi>t</mi><mo>≤</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">0\le t\le c</annotation></semantics></math>
+và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>y</mi><mi>c</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>−</mo><mi>c</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y_c(t)=(t-c)^2</annotation></semantics></math>
+khi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>&gt;</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">t&gt;c</annotation></semantics></math>.
+Hai nhánh đều thỏa phương trình. Tại điểm nối, đạo hàm trái và phải đều
+bằng không nên phương trình cũng đúng. Các nghiệm khác nhau có cùng điều
+kiện đầu. Phép chia cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mi>y</mi></msqrt><annotation encoding="application/x-tex">\sqrt y</annotation></semantics></math>
+loại mất đoạn nghiệm bằng không. Hàm
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><msqrt><mi>y</mi></msqrt></mrow><annotation encoding="application/x-tex">2\sqrt y</annotation></semantics></math>
+không Lipschitz địa phương tại 0: thương sai phân so với 0 là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>/</mi><msqrt><mi>y</mi></msqrt></mrow><annotation encoding="application/x-tex">2/\sqrt y</annotation></semantics></math>,
+không bị chặn. Không Lipschitz chưa đủ để chứng minh không duy nhất; họ
+nghiệm tường minh mới là chứng cứ. Trong ví dụ toán học này,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>,</mo><mi>y</mi></mrow><annotation encoding="application/x-tex">t,y</annotation></semantics></math>
+không thứ nguyên.</p>
+<h2 id="thao-tác-gdc-và-kiểm-tra-độc-lập">3. Thao tác GDC và kiểm tra
+độc lập</h2>
+<p>Dùng radian khi phù hợp; giữ độ chính xác chưa làm tròn. Với E6 vẽ
+hai hàm quãng đường tại các góc và đường ngang 12 trên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>≤</mo><mi>t</mi><mo>≤</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">0\le t\le5</annotation></semantics></math>.
+Tìm hai giao điểm rồi đối chiếu công thức giải tích. Với E7 lập bảng giá
+trị đo, giá trị dự báo và vẽ phần dư. Đồ thị không chứng minh được cận
+tham số hoặc tính duy nhất.</p>
+<ul>
+<li>TI-Nspire CX II: Graphs, nhập ba hàm; Analyze Graph, rồi Intersection,
+khoanh mỗi giao điểm. Calculator để tính công thức logarit.</li>
+<li>Casio fx-CG50: GRAPH, nhập ba hàm Y; DRAW, G-Solv, rồi ISCT (chọn cặp
+hàm). RUN-MAT để tính công thức.</li>
+<li>TI-84 Plus CE: Y=, nhập ba hàm; GRAPH, 2nd TRACE (CALC), rồi intersect,
+chọn hai đường và giá trị gần đúng. Màn hình Home để tính công thức
+logarit.</li>
+</ul>
+<p>Tên menu có thể thay đổi theo hệ điều hành; các quy trình này là đề
+xuất, chưa thử trên máy thật. Dùng kết quả giải tích làm phép kiểm độc
+lập.</p>
+<h1 id="ch25-tự-luyện-độc-lập-và-lời-giải">CH25 | Tự luyện độc lập và
+lời giải</h1>
+<p>V2.0.36 • Toàn bộ bài mới là mở rộng • A/B/C là mức độ yêu cầu, không
+phải ngưỡng điểm IB.</p>
+<h2 id="đề-bài-tự-làm-trước-khi-đọc-lời-giải">Đề bài (tự làm trước khi
+đọc lời giải)</h2>
+<p><strong>P11 (A).</strong> Với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mi>′</mi><mo>=</mo><mi>−</mi><mn>0.25</mn><mi>v</mi></mrow><annotation encoding="application/x-tex">v&#39;=-0.25v</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">v(0)=6</annotation></semantics></math>
+m/s, tìm quãng đường trong 4 s và giới hạn quãng đường. Xe có tới mốc 24
+m trong thời gian hữu hạn không?</p>
+<p><strong>P12 (B).</strong> Với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>5</mn><mo>,</mo><mn>7</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">u\in[5,7]</annotation></semantics></math>
+m/s và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>0.2</mn><mo>,</mo><mn>0.4</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">k\in[0.2,0.4]</annotation></semantics></math>
+s<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><annotation encoding="application/x-tex">^{-1}</annotation></semantics></math>,
+phân loại các mốc 10, 12.5 và 35 m: mọi mô hình, một số mô hình hay
+không mô hình nào tới trong thời gian hữu hạn. Giải thích trường hợp dấu
+bằng.</p>
+<p><strong>P13 (B).</strong> Vận tốc chính xác tại 0, 3 và 6 s là 9, 6
+và 4 m/s. Khớp
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mi>′</mi><mo>=</mo><mi>−</mi><mi>k</mi><mi>v</mi></mrow><annotation encoding="application/x-tex">v&#39;=-kv</annotation></semantics></math>
+chỉ bằng hai giá trị đầu, kiểm tra giá trị thứ ba và dự báo vận tốc tại
+9 s. Điều này có chứng minh lực cản không đổi mãi mãi không?</p>
+<p><strong>P14 (C).</strong> Giả sử chỉ có hai cặp
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mi>u</mi><mo>,</mo><mi>k</mi><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(u,k)</annotation></semantics></math>
+khả thi là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>4</mn><mo>,</mo><mn>0.2</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(4,0.2)</annotation></semantics></math>
+và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>8</mn><mo>,</mo><mn>0.4</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(8,0.4)</annotation></semantics></math>
+trong hệ SI. Tìm khoảng giới hạn quãng đường sắc và giải thích vì sao
+cận khoảng hình chữ nhật không sắc.</p>
+<p><strong>P15 (C, kiểu P3).</strong> Với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mi>′</mi><mo>=</mo><mn>3</mn><msup><mi>y</mi><mrow><mn>2</mn><mi>/</mi><mn>3</mn></mrow></msup></mrow><annotation encoding="application/x-tex">y&#39;=3y^{2/3}</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y(0)=0</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y\ge0</annotation></semantics></math>,
+xây dựng họ nghiệm có thời điểm khởi phát trễ. Giải thích vì sao phép
+chia làm mất các nghiệm này. So sánh với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mi>′</mi><mo>=</mo><mn>3</mn><mi>y</mi></mrow><annotation encoding="application/x-tex">y&#39;=3y</annotation></semantics></math>
+cùng điều kiện đầu; chứng minh tính duy nhất trong trường hợp sau bằng
+đạo hàm của
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>−</mi><mn>3</mn><mi>t</mi></mrow></msup><mi>y</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">e^{-3t}y(t)</annotation></semantics></math>.</p>
+<h2 id="lời-giải-đầy-đủ">Lời giải đầy đủ</h2>
+<p><strong>P11.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>=</mo><mn>6</mn><msup><mi>e</mi><mrow><mi>−</mi><mi>t</mi><mi>/</mi><mn>4</mn></mrow></msup></mrow><annotation encoding="application/x-tex">v=6e^{-t/4}</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>4</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>24</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo stretchy="true" form="postfix">)</mo></mrow><mo>≈</mo><mn>15.171</mn></mrow><annotation encoding="application/x-tex">D(4)=24(1-e^{-1})\approx15.171</annotation></semantics></math>
+m. Giới hạn là 24 m nhưng thừa số mũ luôn dương khi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>
+hữu hạn nên xe không bao giờ tới mốc. Kiểm tra bằng cách lấy đạo hàm
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">D(t)</annotation></semantics></math>
+và dùng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D(0)=0</annotation></semantics></math>.</p>
+<p><strong>P12.</strong> Giới hạn quãng đường nhỏ nhất
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mi>/</mi><mn>0.4</mn><mo>=</mo><mn>12.5</mn></mrow><annotation encoding="application/x-tex">5/0.4=12.5</annotation></semantics></math>
+m; lớn nhất
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>7</mn><mi>/</mi><mn>0.2</mn><mo>=</mo><mn>35</mn></mrow><annotation encoding="application/x-tex">7/0.2=35</annotation></semantics></math>
+m. Mọi mô hình tới mốc 10 m vì nhỏ hơn nghiêm ngặt 12.5. Tại 12.5 m, góc
+chậm không tới nhưng góc nhanh tới. Tại 35 m ngay cả góc nhanh cũng chỉ
+tiến sát mốc nên không mô hình nào tới. Giới hạn bằng vị trí mốc không
+đồng nghĩa tới trong thời gian hữu hạn.</p>
+<p><strong>P13.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mo>ln</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>9</mn><mi>/</mi><mn>6</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>3</mn><mo>=</mo><mo>ln</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1.5</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>3</mn><mo>≈</mo><mn>0.135155</mn></mrow><annotation encoding="application/x-tex">k=\ln(9/6)/3=\ln(1.5)/3\approx0.135155</annotation></semantics></math>
+s<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><annotation encoding="application/x-tex">^{-1}</annotation></semantics></math>.
+Dự báo tại 6 s là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>9</mn><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mi>/</mi><mn>3</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">9(2/3)^2=4</annotation></semantics></math>
+m/s, khớp số đo kiểm tra độc lập. Tại 9 s dự báo
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>9</mn><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mi>/</mi><mn>3</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>3</mn></msup><mo>=</mo><mn>8</mn><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">9(2/3)^3=8/3</annotation></semantics></math>
+m/s. Kết quả phụ thuộc mô hình; quy luật biến thiên khác có thể khớp ba
+điểm này rồi khác đi. Thu thập số đo độc lập khác để kiểm tra dự
+báo.</p>
+<p><strong>P14.</strong> Cả hai cặp khả thi đều cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mi>/</mi><mi>k</mi><mo>=</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">u/k=20</annotation></semantics></math>
+m nên khoảng giới hạn sắc là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>20</mn><mo>,</mo><mn>20</mn><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[20,20]</annotation></semantics></math>
+m. Các khoảng biên hình chữ nhật cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">[</mo><mn>4</mn><mi>/</mi><mn>0.4</mn><mo>,</mo><mn>8</mn><mi>/</mi><mn>0.2</mn><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>10</mn><mo>,</mo><mn>40</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">[4/0.4,8/0.2]=[10,40]</annotation></semantics></math>
+m, chứa tổ hợp không khả thi. Cận hình chữ nhật an toàn nhưng không sắc.
+Tại thời gian hữu hạn hai hàm quãng đường là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>20</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.2</mn><mi>t</mi></mrow></msup><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">20(1-e^{-0.2t})</annotation></semantics></math>
+và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>20</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.4</mn><mi>t</mi></mrow></msup><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">20(1-e^{-0.4t})</annotation></semantics></math>;
+hàm thứ hai lớn hơn khi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t&gt;0</annotation></semantics></math>
+dù cùng giới hạn.</p>
+<p><strong>P15.</strong> Với mọi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">c\ge0</annotation></semantics></math>,
+đặt
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y=0</annotation></semantics></math>
+đến
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">t=c</annotation></semantics></math>
+và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>−</mo><mi>c</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">y=(t-c)^3</annotation></semantics></math>
+sau
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>.
+Đạo hàm sau
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>
+là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>−</mo><mi>c</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>3</mn><msup><mi>y</mi><mrow><mn>2</mn><mi>/</mi><mn>3</mn></mrow></msup></mrow><annotation encoding="application/x-tex">3(t-c)^2=3y^{2/3}</annotation></semantics></math>;
+tại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>
+hai đạo hàm một phía đều bằng 0. Nghiệm hằng 0 cũng thỏa. Chia cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>y</mi><mrow><mn>2</mn><mi>/</mi><mn>3</mn></mrow></msup><annotation encoding="application/x-tex">y^{2/3}</annotation></semantics></math>
+vô nghĩa trên mọi đoạn nghiệm bằng 0. Ngược lại nếu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mi>′</mi><mo>=</mo><mn>3</mn><mi>y</mi></mrow><annotation encoding="application/x-tex">y&#39;=3y</annotation></semantics></math>,
+ta có
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>3</mn><mi>t</mi></mrow></msup><mi>y</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>′</mi><mo>=</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>3</mn><mi>t</mi></mrow></msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>y</mi><mi>′</mi><mo>−</mo><mn>3</mn><mi>y</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(e^{-3t}y)&#39;=e^{-3t}(y&#39;-3y)=0</annotation></semantics></math>.
+Tích này không đổi, bằng 0 theo điều kiện đầu. Vậy
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>≡</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y\equiv0</annotation></semantics></math>
+là nghiệm khả vi duy nhất. Sự khác biệt có tính cấu trúc, không phải sai
+lệch do máy tính.</p>
+</section></main><script>function choose(l){document.documentElement.lang=l==='EN'?'en':'vi';for(const k of ['EN','VIE']){document.getElementById(k).hidden=k!==l;document.getElementById('b'+k).setAttribute('aria-pressed',String(k===l));}}</script></body></html>
