@@ -1,0 +1,538 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>V-TALENT | CH16 Regression under bounded error</title><style>body{margin:0;background:#faf9f5;color:#192824;font:1.05rem/1.65 Georgia,serif}main{max-width:780px;margin:auto;padding:1.1rem}h1,h2,h3{line-height:1.25;color:#153b35}h1{font-size:1.9rem}h2{font-size:1.5rem;margin-top:2rem}button,summary{font:inherit;cursor:pointer}button{background:white;color:#153b35;border:2px solid #153b35;border-radius:5px;padding:.4rem 1rem}button[aria-pressed=true]{background:#153b35;color:white}button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #ad5300;outline-offset:3px}details{border:1px solid #b8ccc3;background:white;padding:1rem;border-radius:6px}summary{font-weight:bold}math[display=block]{display:block;overflow-x:auto;max-width:100%;padding:.4rem 0}math{max-width:100%}section[hidden]{display:none}a{color:#135c4f;overflow-wrap:anywhere}p{overflow-wrap:break-word}header{border-bottom:1px solid #b8ccc3;padding-bottom:1rem}.skip{position:absolute;left:-10000px}.skip:focus{position:static}footer{margin-top:2rem;border-top:1px solid #b8ccc3;padding-top:1rem}</style></head><body><main><a class="skip" href="#reading">Skip to reading / Bỏ qua tới nội dung</a><header><p>V-TALENT 2045 · IB Mathematics AI · V2.0.31</p><h1>CH16 · Regression / Hồi quy</h1><div role="group" aria-label="Reading language / Ngôn ngữ"><button id="en" lang="en" aria-pressed="true">English</button> <button id="vi" lang="vi" aria-pressed="false">Tiếng Việt</button></div></header><div id="reading" tabindex="-1"><section lang="en" id="content-en"><h2 id="ch16-regression-under-bounded-error">CH16 | Regression under
+bounded error</h2>
+<p><strong>V-TALENT · Mathematics AI SL/HL · V2.0.31 · 20 December
+2026</strong></p>
+<p>SL 4.1–4.4, 4.10; AHL 4.12–4.13 (2021 guide). This supplement is
+enrichment, not an official IB examination specification. The 2029
+subject brief retains univariate and bivariate data (D1–D2) at topic
+level; detailed item-level scope is not certified. Correction to legacy
+16.P2: unequal-width frequency-density histograms are enrichment; SL 4.2
+requires equal-width frequency histograms. Grouped midpoint mean
+estimation is SL 4.3.</p>
+<h3 id="the-sharp-slope-bound">1. The sharp slope bound</h3>
+<p>Suppose measured responses
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>y</mi><mi>i</mi></msub><annotation encoding="application/x-tex">y_i</annotation></semantics></math>
+can vary by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>δ</mi><mi>i</mi></msub><annotation encoding="application/x-tex">\delta_i</annotation></semantics></math>
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">|</mo><msub><mi>δ</mi><mi>i</mi></msub><mo form="postfix" stretchy="true">|</mo></mrow><mo>≤</mo><msub><mi>e</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">|\delta_i|\le e_i</annotation></semantics></math>,
+while explanatory values
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>x</mi><mi>i</mi></msub><annotation encoding="application/x-tex">x_i</annotation></semantics></math>
+are fixed and not all equal. Define
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>c</mi><mi>i</mi></msub><mo>=</mo><msub><mi>x</mi><mi>i</mi></msub><mo>−</mo><mover><mi>x</mi><mo accent="true">‾</mo></mover></mrow><annotation encoding="application/x-tex">c_i=x_i-\bar x</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><mo>∑</mo><msubsup><mi>c</mi><mi>i</mi><mn>2</mn></msubsup><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">S=\sum c_i^2&gt;0</annotation></semantics></math>.
+The ordinary least-squares slope with intercept is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>=</mo><mo>∑</mo><msub><mi>c</mi><mi>i</mi></msub><msub><mi>y</mi><mi>i</mi></msub><mi>/</mi><mi>S</mi></mrow><annotation encoding="application/x-tex">b=\sum c_i y_i/S</annotation></semantics></math>.
+Hence</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mi>′</mi><mo>=</mo><mi>b</mi><mo>+</mo><mfrac><mrow><mo>∑</mo><msub><mi>c</mi><mi>i</mi></msub><msub><mi>δ</mi><mi>i</mi></msub></mrow><mi>S</mi></mfrac><mo>,</mo><mspace width="2.0em"></mspace><mi>B</mi><mo>=</mo><mfrac><mrow><mo>∑</mo><mrow><mo form="prefix" stretchy="true">|</mo><msub><mi>c</mi><mi>i</mi></msub><mo form="postfix" stretchy="true">|</mo></mrow><msub><mi>e</mi><mi>i</mi></msub></mrow><mi>S</mi></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">b'=b+\frac{\sum c_i\delta_i}{S},\qquad B=\frac{\sum |c_i|e_i}{S}.</annotation></semantics></math></p>
+<p>Every possible refitted slope is in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">[</mo><mi>b</mi><mo>−</mo><mi>B</mi><mo>,</mo><mi>b</mi><mo>+</mo><mi>B</mi><mo form="postfix" stretchy="true">]</mo></mrow><annotation encoding="application/x-tex">[b-B,b+B]</annotation></semantics></math>
+by the triangle inequality. The endpoints are attained by choosing
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>δ</mi><mi>i</mi></msub><mo>=</mo><mi>±</mi><msub><mi>e</mi><mi>i</mi></msub><mo>sgn</mo><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>c</mi><mi>i</mi></msub><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">\delta_i=\pm e_i\operatorname{sgn}(c_i)</annotation></semantics></math>
+if all combinations are feasible. Intermediate slopes follow by
+interpolating the two perturbation vectors. Thus a positive slope is
+guaranteed exactly when
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>&gt;</mo><mi>B</mi></mrow><annotation encoding="application/x-tex">b&gt;B</annotation></semantics></math>.
+A common additive error leaves the slope unchanged because
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∑</mo><msub><mi>c</mi><mi>i</mi></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\sum c_i=0</annotation></semantics></math>;
+independence here means a Cartesian set of feasible errors, not
+statistical independence. This is a deterministic interval, not a
+confidence interval or proof of causation.</p>
+<h3 id="sharp-prediction-bound-at-a-specified-input">2. Sharp prediction
+bound at a specified input</h3>
+<p>The fitted value at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>z</mi><annotation encoding="application/x-tex">z</annotation></semantics></math>
+is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>y</mi><mo accent="true">̂</mo></mover><mrow><mo form="prefix" stretchy="true">(</mo><mi>z</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mover><mi>y</mi><mo accent="true">‾</mo></mover><mo>+</mo><mrow><mo form="prefix" stretchy="true">(</mo><mi>z</mi><mo>−</mo><mover><mi>x</mi><mo accent="true">‾</mo></mover><mo form="postfix" stretchy="true">)</mo></mrow><mi>b</mi><mo>=</mo><mo>∑</mo><msub><mi>h</mi><mi>i</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>z</mi><mo form="postfix" stretchy="true">)</mo></mrow><msub><mi>y</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">\hat y(z)=\bar y+(z-\bar x)b=\sum h_i(z)y_i</annotation></semantics></math>,
+where</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>h</mi><mi>i</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>z</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mfrac><mn>1</mn><mi>n</mi></mfrac><mo>+</mo><mfrac><mrow><mrow><mo form="prefix" stretchy="true">(</mo><mi>z</mi><mo>−</mo><mover><mi>x</mi><mo accent="true">‾</mo></mover><mo form="postfix" stretchy="true">)</mo></mrow><msub><mi>c</mi><mi>i</mi></msub></mrow><mi>S</mi></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">h_i(z)=\frac1n+\frac{(z-\bar x)c_i}{S}.</annotation></semantics></math></p>
+<p>The weights sum to one. Exactly as above, the range of refitted
+predictions is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>y</mi><mo accent="true">̂</mo></mover><mrow><mo form="prefix" stretchy="true">(</mo><mi>z</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>±</mo><mo>∑</mo><mrow><mo form="prefix" stretchy="true">|</mo><msub><mi>h</mi><mi>i</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>z</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo form="postfix" stretchy="true">|</mo></mrow><msub><mi>e</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">\hat y(z)\pm\sum |h_i(z)|e_i</annotation></semantics></math>.
+For a common
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>e</mi><annotation encoding="application/x-tex">e</annotation></semantics></math>,
+the factor
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∑</mo><mrow><mo form="prefix" stretchy="true">|</mo><msub><mi>h</mi><mi>i</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>z</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo form="postfix" stretchy="true">|</mo></mrow><mo>≥</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\sum |h_i(z)|\ge1</annotation></semantics></math>,
+with equality if all weights are nonnegative. Even an input inside the
+observed range can have a negative weight; being inside that range does
+not always protect a least-squares prediction from amplification. A new
+independent observation with its own bounded error can rule out all
+predictions from the refitted family at that input if the two intervals
+are disjoint. It does not rule out every conceivable straight line or
+prove the errors are correct.</p>
+<h3 id="exact-compatibility-is-a-different-question">3. Exact
+compatibility is a different question</h3>
+<p>For three equally spaced inputs
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mn>0</mn></msub><mo>,</mo><msub><mi>x</mi><mn>1</mn></msub><mo>,</mo><msub><mi>x</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">x_0,x_1,x_2</annotation></semantics></math>
+with observations
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>w</mi><mn>0</mn></msub><mo>,</mo><msub><mi>w</mi><mn>1</mn></msub><mo>,</mo><msub><mi>w</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">w_0,w_1,w_2</annotation></semantics></math>,
+let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><msub><mi>w</mi><mn>0</mn></msub><mo>−</mo><mn>2</mn><msub><mi>w</mi><mn>1</mn></msub><mo>+</mo><msub><mi>w</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">D=w_0-2w_1+w_2</annotation></semantics></math>.
+Any straight-line values have second difference zero. If each
+observation may change by at most
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>e</mi><annotation encoding="application/x-tex">e</annotation></semantics></math>,
+necessity follows from
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">|</mo><mi>D</mi><mo form="postfix" stretchy="true">|</mo></mrow><mo>≤</mo><mn>4</mn><mi>e</mi></mrow><annotation encoding="application/x-tex">|D|\le 4e</annotation></semantics></math>.
+For sufficiency choose corrected values
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>w</mi><mn>0</mn></msub><mo>−</mo><mi>D</mi><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">w_0-D/4</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>w</mi><mn>1</mn></msub><mo>+</mo><mi>D</mi><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">w_1+D/4</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>w</mi><mn>2</mn></msub><mo>−</mo><mi>D</mi><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">w_2-D/4</annotation></semantics></math>.
+Their second difference is zero; each change has magnitude
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">|</mo><mi>D</mi><mo form="postfix" stretchy="true">|</mo></mrow><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">|D|/4</annotation></semantics></math>.
+The minimum uniform tolerance is therefore
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">|</mo><mi>D</mi><mo form="postfix" stretchy="true">|</mo></mrow><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">|D|/4</annotation></semantics></math>.
+This is a minimax feasibility result, not a least-squares fit and not a
+statistical test.</p>
+<h3 id="worked-examples">Worked examples</h3>
+<p><strong>16.6 · B · enrichment | Slope sign.</strong> Four fixed times
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">x=(0,1,2,3)</annotation></semantics></math>
+hours have response measurements
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>8</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">y=(1,3,4,8)</annotation></semantics></math>
+mg. Each has error at most 0.5 mg. The centered inputs are
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mi>−</mi><mn>1.5</mn><mo>,</mo><mi>−</mi><mn>0.5</mn><mo>,</mo><mn>0.5</mn><mo>,</mo><mn>1.5</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(-1.5,-0.5,0.5,1.5)</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">S=5</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>=</mo><mn>11</mn><mi>/</mi><mn>5</mn><mo>=</mo><mn>2.2</mn></mrow><annotation encoding="application/x-tex">b=11/5=2.2</annotation></semantics></math>
+mg/h. Their absolute sum is 4, so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>=</mo><mn>0.4</mn></mrow><annotation encoding="application/x-tex">B=0.4</annotation></semantics></math>
+mg/h. The interval is [1.8,2.6] mg/h and the sign is robust. Choosing
+errors
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.5</mn><mo>,</mo><mn>0.5</mn><mo>,</mo><mi>−</mi><mn>0.5</mn><mo>,</mo><mi>−</mi><mn>0.5</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(0.5,0.5,-0.5,-0.5)</annotation></semantics></math>
+attains the lower endpoint. A shared offset instead leaves the slope
+exactly 2.2. This does not establish a causal effect of time.</p>
+<p><strong>16.7 · C · enrichment | Held-out measurement.</strong> With
+the same data, at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">z=4</annotation></semantics></math>
+h the weights are
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mi>−</mi><mn>0.5</mn><mo>,</mo><mn>0</mn><mo>,</mo><mn>0.5</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(-0.5,0,0.5,1)</annotation></semantics></math>
+and the prediction is 9.5 mg. The sharp error radius is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.5</mn><mrow><mo form="prefix" stretchy="true">(</mo><mn>2</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">0.5(2)=1</annotation></semantics></math>
+mg, giving [8.5,10.5]. A held-out reading
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>11</mn><mo>±</mo><mn>0.2</mn></mrow><annotation encoding="application/x-tex">11\pm0.2</annotation></semantics></math>
+mg implies [10.8,11.2], disjoint. The refitted prediction family is
+incompatible with that reading under the stated bounds. Recheck
+calibration, time invariance, model form and measurement assumptions
+before replacing the model. An alternative calculation evaluates the two
+endpoint perturbations directly in the regression formula.</p>
+<p><strong>16.8 · C · enrichment | Feasible line versus least
+squares.</strong> At times 0,1,2 h the readings are 0,1,3 mg.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">D=1</annotation></semantics></math>
+mg, so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>e</mi><mo>min</mo></msub><mo>=</mo><mn>0.25</mn></mrow><annotation encoding="application/x-tex">e_{\min}=0.25</annotation></semantics></math>
+mg. At the boundary the corrected readings are
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mi>−</mi><mn>0.25</mn><mo>,</mo><mn>1.25</mn><mo>,</mo><mn>2.75</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(-0.25,1.25,2.75)</annotation></semantics></math>,
+on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mi>−</mi><mn>0.25</mn><mo>+</mo><mn>1.5</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">y=-0.25+1.5x</annotation></semantics></math>.
+The least-squares line instead has intercept
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>1</mn><mi>/</mi><mn>6</mn></mrow><annotation encoding="application/x-tex">-1/6</annotation></semantics></math>
+and slope
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1.5</mn><annotation encoding="application/x-tex">1.5</annotation></semantics></math>,
+with maximum absolute residual
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">1/3</annotation></semantics></math>
+mg. It fails the 0.25 bound even though a line exists. Negative
+corrected values may be physically impossible for a concentration: the
+mathematical result assumes no additional output constraint. If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y(0)\ge0</annotation></semantics></math>
+is imposed, feasibility requires a larger tolerance (see P15).</p>
+<h3 id="gdc-workflow-proposed-not-tested-on-hardware">GDC workflow
+(proposed; not tested on hardware)</h3>
+<p>TI-Nspire CX II: enter named lists x and y in Lists &amp;
+Spreadsheet; use linear regression with intercept in the statistics
+calculations menu. Casio fx-CG50: STAT, enter List 1 and List 2, choose
+linear regression. TI-84 Plus CE: STAT EDIT L1/L2, STAT CALC
+LinReg(ax+b). In each case repeat with the endpoint-adjusted response
+lists; compare slopes 1.8 and 2.6 and predictions at 4 against the
+proof. Check whether the display calls slope a or b, avoid rounding
+intermediate values and do not confuse population SD with sample SD.
+Menu names depend on OS. A calculator gives examples; it does not
+establish sharpness.</p>
+<p><strong>Provenance:</strong> Original V-TALENT questions. IB
+Mathematics AI guide, first assessment 2021, sections SL 4.1–4.4, 4.10
+and AHL 4.12–4.13; official April 2026 curriculum update and 2029
+subject brief. No past-paper item locator asserted. A/B/C are reasoning
+demand, not grade boundaries.</p>
+<h2 id="ch16-independent-practice-and-solutions">CH16 | Independent
+practice and solutions</h2>
+<p><strong>V-TALENT · V2.0.31 · Original enrichment tasks</strong></p>
+<p>Attempt all five problems before reading solutions. A/B/C are
+learning-demand levels, not IB grades. The 2021 SL regression core
+supports these extensions; the proofs and bounded-error methods are
+enrichment.</p>
+<h2 id="problems">Problems</h2>
+<p><strong>16.P11 · A/B.</strong> At inputs
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>4</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">x=(0,2,4)</annotation></semantics></math>
+m, responses are
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>3</mn><mo>,</mo><mn>5</mn><mo>,</mo><mn>7</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">y=(3,5,7)</annotation></semantics></math>
+N with respective error bounds
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.2</mn><mo>,</mo><mn>0.5</mn><mo>,</mo><mn>0.6</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(0.2,0.5,0.6)</annotation></semantics></math>
+N. Find the sharp slope interval. Does the middle error affect slope?
+Explain.</p>
+<p><strong>16.P12 · B.</strong> For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">x=(0,1,2,3)</annotation></semantics></math>,
+show that predicting at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">z=0</annotation></semantics></math>
+gives a negative weight despite being within the input range. For a
+uniform error bound
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">e=0.5</annotation></semantics></math>,
+find the sharp prediction radius. Compare
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo>=</mo><mn>1.5</mn></mrow><annotation encoding="application/x-tex">z=1.5</annotation></semantics></math>.</p>
+<p><strong>16.P13 · B.</strong> For equally spaced input readings
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>2</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>9</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(2,4,9)</annotation></semantics></math>
+V, find the minimum uniform error compatible with a straight line and
+exhibit corrected readings. Can the line be compatible at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>=</mo><mn>0.7</mn></mrow><annotation encoding="application/x-tex">e=0.7</annotation></semantics></math>
+V?</p>
+<p><strong>16.P14 · C.</strong> For the four observations of 16.6,
+suppose all measurement errors are a common unknown offset
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math>
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">|</mo><mi>u</mi><mo form="postfix" stretchy="true">|</mo></mrow><mo>≤</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">|u|\le0.5</annotation></semantics></math>
+mg, rather than independently adjustable. Compare slope and prediction
+at 4 h with the rectangular error model. Why does the sharp bound for
+that model become conservative?</p>
+<p><strong>16.P15 · C / P3-style.</strong> Return to readings
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>3</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(0,1,3)</annotation></semantics></math>
+mg at 0,1,2 h, but require a line
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>t</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>a</mi><mo>+</mo><mi>b</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">f(t)=a+bt</annotation></semantics></math>
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a\ge0</annotation></semantics></math>.
+Determine the minimum uniform tolerance, prove necessity and exhibit a
+feasible line. Then identify a new reading at 3 h (with error 0.1 mg)
+that is incompatible with every feasible line at the minimum tolerance.
+Explain why this is a model check, not a significance test.</p>
+<details><summary>Reveal solutions after attempting the problems</summary><h2 id="complete-solutions">Complete solutions</h2>
+<p><strong>P11.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>x</mi><mo accent="true">‾</mo></mover><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\bar x=2</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mi>−</mi><mn>2</mn><mo>,</mo><mn>0</mn><mo>,</mo><mn>2</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">c=(-2,0,2)</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">S=8</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">b=1</annotation></semantics></math>
+N/m.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>2</mn><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.2</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>+</mo><mn>2</mn><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.6</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo form="postfix" stretchy="true">)</mo></mrow><mi>/</mi><mn>8</mn><mo>=</mo><mn>0.2</mn></mrow><annotation encoding="application/x-tex">B=(2(0.2)+2(0.6))/8=0.2</annotation></semantics></math>
+N/m. Interval [0.8,1.2]. Midpoint error does not affect the centered
+covariance numerator; it does affect the intercept. Endpoint choices
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.2</mn><mo>,</mo><mn>0</mn><mo>,</mo><mi>−</mi><mn>0.6</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(0.2,0,-0.6)</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mi>−</mi><mn>0.2</mn><mo>,</mo><mn>0</mn><mo>,</mo><mn>0.6</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(-0.2,0,0.6)</annotation></semantics></math>
+attain the lower and upper bounds. This is a bounded refit, not a
+sampling distribution.</p>
+<p><strong>P12.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mi>−</mi><mn>1.5</mn><mo>,</mo><mi>−</mi><mn>0.5</mn><mo>,</mo><mn>0.5</mn><mo>,</mo><mn>1.5</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">c=(-1.5,-0.5,0.5,1.5)</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">S=5</annotation></semantics></math>.
+At 0, weights
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.7</mn><mo>,</mo><mn>0.4</mn><mo>,</mo><mn>0.1</mn><mo>,</mo><mi>−</mi><mn>0.2</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(0.7,0.4,0.1,-0.2)</annotation></semantics></math>
+sum to 1, with absolute sum 1.4. Radius
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.5</mn><mrow><mo form="prefix" stretchy="true">(</mo><mn>1.4</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>0.7</mn></mrow><annotation encoding="application/x-tex">0.5(1.4)=0.7</annotation></semantics></math>.
+At 1.5, all weights equal 0.25, radius 0.5. A prediction at an endpoint
+of the data is not necessarily a convex average. Directly assign signs
+of errors matching weights to verify attainment.</p>
+<p><strong>P13.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mn>2</mn><mo>−</mo><mn>8</mn><mo>+</mo><mn>9</mn><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">D=2-8+9=3</annotation></semantics></math>
+V, so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>e</mi><mo>min</mo></msub><mo>=</mo><mn>0.75</mn></mrow><annotation encoding="application/x-tex">e_{\min}=0.75</annotation></semantics></math>
+V. Corrections yield
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>1.25</mn><mo>,</mo><mn>4.75</mn><mo>,</mo><mn>8.25</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(1.25,4.75,8.25)</annotation></semantics></math>
+V, equal differences 3.5 V. Since
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.7</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>2.8</mn><mo>&lt;</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">4(0.7)=2.8&lt;3</annotation></semantics></math>,
+0.7 V is insufficient. No probability interpretation is implied.</p>
+<p><strong>P14.</strong> All centered responses are unchanged, so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mi>′</mi><mo>=</mo><mn>2.2</mn></mrow><annotation encoding="application/x-tex">b'=2.2</annotation></semantics></math>
+mg/h exactly. The fitted intercept and every prediction change by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math>:
+at 4 h the interval is [9,10] mg. The independent-box model yields slope
+[1.8,2.6] and prediction [8.5,10.5]. It allows sign patterns forbidden
+by the common-offset model; its sharpness does not transfer to the
+restricted set. Decide which error model is justified by the instrument
+rather than by the preferred conclusion.</p>
+<p><strong>P15.</strong> Since
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a\ge0</annotation></semantics></math>,
+the bounds at times 1 and 2 require
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>+</mo><mi>b</mi><mo>≤</mo><mn>1</mn><mo>+</mo><mi>e</mi></mrow><annotation encoding="application/x-tex">a+b\le1+e</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>+</mo><mn>2</mn><mi>b</mi><mo>≥</mo><mn>3</mn><mo>−</mo><mi>e</mi></mrow><annotation encoding="application/x-tex">a+2b\ge3-e</annotation></semantics></math>.
+Subtracting the latter from twice the former gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>≤</mo><mi>−</mi><mn>1</mn><mo>+</mo><mn>3</mn><mi>e</mi></mrow><annotation encoding="application/x-tex">a\le -1+3e</annotation></semantics></math>.
+Hence
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>≥</mo><mn>1</mn><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">e\ge1/3</annotation></semantics></math>
+mg. At
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>=</mo><mn>1</mn><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">e=1/3</annotation></semantics></math>,
+necessarily
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a=0</annotation></semantics></math>,
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>=</mo><mn>4</mn><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">b=4/3</annotation></semantics></math>
+mg/h from the two tight inequalities. At 0,1,2 the values are
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>4</mn><mi>/</mi><mn>3</mn><mo>,</mo><mn>8</mn><mi>/</mi><mn>3</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(0,4/3,8/3)</annotation></semantics></math>
+mg, so errors are
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mi>/</mi><mn>3</mn><mo>,</mo><mi>−</mi><mn>1</mn><mi>/</mi><mn>3</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(0,1/3,-1/3)</annotation></semantics></math>,
+feasible. The unique feasible line predicts 4 mg at 3 h; a reading
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4.5</mn><mo>±</mo><mn>0.1</mn></mrow><annotation encoding="application/x-tex">4.5\pm0.1</annotation></semantics></math>
+mg excludes it. Reassess bounds and line assumptions. No null sampling
+distribution or p-value is involved.</p>
+<p><strong>Investigation prompt:</strong> compare the slope interval for
+a fixed common offset, independent errors and error proportional to
+response. State which uncertainty set you assume, use a new measurement
+to test predictions, and discuss which conclusion survives a change of
+assumptions.</p>
+</details></section><section lang="vi" id="content-vi" hidden><h2 id="ch16-hồi-quy-trong-điều-kiện-sai-số-bị-chặn">CH16 | Hồi quy
+trong điều kiện sai số bị chặn</h2>
+<p><strong>V-TALENT · Toán AI SL/HL · V2.0.31 · 20/12/2026</strong></p>
+<p>SL 4.1–4.4, 4.10; AHL 4.12–4.13 (hướng dẫn 2021). Chuyên đề là nội
+dung mở rộng, không phải quy định đề thi IB. Bản tóm tắt chương trình
+2029 giữ chủ đề dữ liệu một và hai biến (D1–D2); chưa xác nhận phạm vi
+từng câu. Hiệu chỉnh 16.P2 cũ: histogram mật độ với độ rộng lớp khác
+nhau là mở rộng; SL 4.2 yêu cầu histogram tần số có độ rộng lớp bằng
+nhau. Ước lượng trung bình theo trung điểm thuộc SL 4.3.</p>
+<h3 id="cận-sắc-của-hệ-số-góc">1. Cận sắc của hệ số góc</h3>
+<p>Giả sử các giá trị quan sát
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>y</mi><mi>i</mi></msub><annotation encoding="application/x-tex">y_i</annotation></semantics></math>
+có thể thay đổi một lượng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>δ</mi><mi>i</mi></msub><annotation encoding="application/x-tex">\delta_i</annotation></semantics></math>
+với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">|</mo><msub><mi>δ</mi><mi>i</mi></msub><mo form="postfix" stretchy="true">|</mo></mrow><mo>≤</mo><msub><mi>e</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">|\delta_i|\le e_i</annotation></semantics></math>,
+còn biến giải thích
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>x</mi><mi>i</mi></msub><annotation encoding="application/x-tex">x_i</annotation></semantics></math>
+cố định và không đồng nhất. Đặt
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>c</mi><mi>i</mi></msub><mo>=</mo><msub><mi>x</mi><mi>i</mi></msub><mo>−</mo><mover><mi>x</mi><mo accent="true">‾</mo></mover></mrow><annotation encoding="application/x-tex">c_i=x_i-\bar x</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><mo>∑</mo><msubsup><mi>c</mi><mi>i</mi><mn>2</mn></msubsup><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">S=\sum c_i^2&gt;0</annotation></semantics></math>.
+Hệ số góc hồi quy bình phương tối thiểu có hệ số chặn là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>=</mo><mo>∑</mo><msub><mi>c</mi><mi>i</mi></msub><msub><mi>y</mi><mi>i</mi></msub><mi>/</mi><mi>S</mi></mrow><annotation encoding="application/x-tex">b=\sum c_i y_i/S</annotation></semantics></math>.
+Do đó</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mi>′</mi><mo>=</mo><mi>b</mi><mo>+</mo><mfrac><mrow><mo>∑</mo><msub><mi>c</mi><mi>i</mi></msub><msub><mi>δ</mi><mi>i</mi></msub></mrow><mi>S</mi></mfrac><mo>,</mo><mspace width="2.0em"></mspace><mi>B</mi><mo>=</mo><mfrac><mrow><mo>∑</mo><mrow><mo form="prefix" stretchy="true">|</mo><msub><mi>c</mi><mi>i</mi></msub><mo form="postfix" stretchy="true">|</mo></mrow><msub><mi>e</mi><mi>i</mi></msub></mrow><mi>S</mi></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">b'=b+\frac{\sum c_i\delta_i}{S},\qquad B=\frac{\sum |c_i|e_i}{S}.</annotation></semantics></math></p>
+<p>Theo bất đẳng thức tam giác, mọi hệ số góc sau khi khớp lại nằm trong
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">[</mo><mi>b</mi><mo>−</mo><mi>B</mi><mo>,</mo><mi>b</mi><mo>+</mo><mi>B</mi><mo form="postfix" stretchy="true">]</mo></mrow><annotation encoding="application/x-tex">[b-B,b+B]</annotation></semantics></math>.
+Hai cận đạt được khi chọn
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>δ</mi><mi>i</mi></msub><mo>=</mo><mi>±</mi><msub><mi>e</mi><mi>i</mi></msub><mo>sgn</mo><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>c</mi><mi>i</mi></msub><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">\delta_i=\pm e_i\operatorname{sgn}(c_i)</annotation></semantics></math>
+nếu mọi tổ hợp sai số đều khả thi. Các giá trị trung gian đạt được bằng
+nội suy hai vectơ sai số biên. Vì vậy, hệ số góc luôn dương khi và chỉ
+khi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>&gt;</mo><mi>B</mi></mrow><annotation encoding="application/x-tex">b&gt;B</annotation></semantics></math>.
+Sai số cộng chung không đổi hệ số góc vì
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∑</mo><msub><mi>c</mi><mi>i</mi></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\sum c_i=0</annotation></semantics></math>;
+tính độc lập ở đây là tập khả thi dạng tích Descartes, không phải độc
+lập thống kê. Đây là khoảng tất định, không phải khoảng tin cậy hay bằng
+chứng nhân quả.</p>
+<h3 id="cận-dự-báo-sắc-tại-đầu-vào-xác-định">2. Cận dự báo sắc tại đầu
+vào xác định</h3>
+<p>Giá trị khớp tại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>z</mi><annotation encoding="application/x-tex">z</annotation></semantics></math>
+là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>y</mi><mo accent="true">̂</mo></mover><mrow><mo form="prefix" stretchy="true">(</mo><mi>z</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mover><mi>y</mi><mo accent="true">‾</mo></mover><mo>+</mo><mrow><mo form="prefix" stretchy="true">(</mo><mi>z</mi><mo>−</mo><mover><mi>x</mi><mo accent="true">‾</mo></mover><mo form="postfix" stretchy="true">)</mo></mrow><mi>b</mi><mo>=</mo><mo>∑</mo><msub><mi>h</mi><mi>i</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>z</mi><mo form="postfix" stretchy="true">)</mo></mrow><msub><mi>y</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">\hat y(z)=\bar y+(z-\bar x)b=\sum h_i(z)y_i</annotation></semantics></math>,
+trong đó</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>h</mi><mi>i</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>z</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mfrac><mn>1</mn><mi>n</mi></mfrac><mo>+</mo><mfrac><mrow><mrow><mo form="prefix" stretchy="true">(</mo><mi>z</mi><mo>−</mo><mover><mi>x</mi><mo accent="true">‾</mo></mover><mo form="postfix" stretchy="true">)</mo></mrow><msub><mi>c</mi><mi>i</mi></msub></mrow><mi>S</mi></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">h_i(z)=\frac1n+\frac{(z-\bar x)c_i}{S}.</annotation></semantics></math></p>
+<p>Tổng trọng số bằng một. Tương tự, miền dự báo sau khi khớp lại là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>y</mi><mo accent="true">̂</mo></mover><mrow><mo form="prefix" stretchy="true">(</mo><mi>z</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>±</mo><mo>∑</mo><mrow><mo form="prefix" stretchy="true">|</mo><msub><mi>h</mi><mi>i</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>z</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo form="postfix" stretchy="true">|</mo></mrow><msub><mi>e</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">\hat y(z)\pm\sum |h_i(z)|e_i</annotation></semantics></math>.
+Với cùng cận
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>e</mi><annotation encoding="application/x-tex">e</annotation></semantics></math>,
+hệ số
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∑</mo><mrow><mo form="prefix" stretchy="true">|</mo><msub><mi>h</mi><mi>i</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>z</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo form="postfix" stretchy="true">|</mo></mrow><mo>≥</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\sum |h_i(z)|\ge1</annotation></semantics></math>,
+bằng một khi mọi trọng số không âm. Ngay cả đầu vào nằm trong miền dữ
+liệu cũng có thể có trọng số âm; nội suy theo nghĩa này không luôn tránh
+được khuếch đại sai số hồi quy. Một số đo độc lập mới có cận sai số
+riêng có thể bác bỏ mọi dự báo của họ mô hình khớp lại tại đầu vào đó
+nếu hai khoảng rời nhau. Điều này không bác bỏ mọi đường thẳng có thể
+có, cũng không chứng minh cận sai số là đúng.</p>
+<h3 id="tính-tương-thích-chính-xác-là-bài-toán-khác">3. Tính tương thích
+chính xác là bài toán khác</h3>
+<p>Cho ba đầu vào cách đều
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mn>0</mn></msub><mo>,</mo><msub><mi>x</mi><mn>1</mn></msub><mo>,</mo><msub><mi>x</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">x_0,x_1,x_2</annotation></semantics></math>
+với số đo
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>w</mi><mn>0</mn></msub><mo>,</mo><msub><mi>w</mi><mn>1</mn></msub><mo>,</mo><msub><mi>w</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">w_0,w_1,w_2</annotation></semantics></math>,
+đặt
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><msub><mi>w</mi><mn>0</mn></msub><mo>−</mo><mn>2</mn><msub><mi>w</mi><mn>1</mn></msub><mo>+</mo><msub><mi>w</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">D=w_0-2w_1+w_2</annotation></semantics></math>.
+Giá trị của đường thẳng có sai phân bậc hai bằng không. Nếu mỗi số đo có
+thể thay đổi nhiều nhất
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>e</mi><annotation encoding="application/x-tex">e</annotation></semantics></math>,
+điều kiện cần là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">|</mo><mi>D</mi><mo form="postfix" stretchy="true">|</mo></mrow><mo>≤</mo><mn>4</mn><mi>e</mi></mrow><annotation encoding="application/x-tex">|D|\le4e</annotation></semantics></math>.
+Để chứng minh đủ, chọn ba giá trị hiệu chỉnh
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>w</mi><mn>0</mn></msub><mo>−</mo><mi>D</mi><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">w_0-D/4</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>w</mi><mn>1</mn></msub><mo>+</mo><mi>D</mi><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">w_1+D/4</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>w</mi><mn>2</mn></msub><mo>−</mo><mi>D</mi><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">w_2-D/4</annotation></semantics></math>.
+Sai phân bậc hai bằng không; mỗi thay đổi có độ lớn
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">|</mo><mi>D</mi><mo form="postfix" stretchy="true">|</mo></mrow><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">|D|/4</annotation></semantics></math>.
+Vậy dung sai đồng đều nhỏ nhất là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">|</mo><mi>D</mi><mo form="postfix" stretchy="true">|</mo></mrow><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">|D|/4</annotation></semantics></math>.
+Đây là bài toán khả thi minimax, không phải khớp bình phương tối thiểu
+hoặc kiểm định thống kê.</p>
+<h3 id="ví-dụ-có-lời-giải">Ví dụ có lời giải</h3>
+<p><strong>16.6 · B · mở rộng | Dấu hệ số góc.</strong> Bốn thời điểm cố
+định
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">x=(0,1,2,3)</annotation></semantics></math>
+giờ có số đo
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>8</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">y=(1,3,4,8)</annotation></semantics></math>
+mg. Mỗi số đo sai số không quá 0,5 mg. Đầu vào đã đưa về tâm
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mi>−</mi><mn>1.5</mn><mo>,</mo><mi>−</mi><mn>0.5</mn><mo>,</mo><mn>0.5</mn><mo>,</mo><mn>1.5</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(-1.5,-0.5,0.5,1.5)</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">S=5</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>=</mo><mn>11</mn><mi>/</mi><mn>5</mn><mo>=</mo><mn>2.2</mn></mrow><annotation encoding="application/x-tex">b=11/5=2.2</annotation></semantics></math>
+mg/h. Tổng trị tuyệt đối bằng 4, nên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>=</mo><mn>0.4</mn></mrow><annotation encoding="application/x-tex">B=0.4</annotation></semantics></math>
+mg/h. Khoảng [1,8; 2,6] mg/h bảo toàn dấu dương. Chọn sai số
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.5</mn><mo>,</mo><mn>0.5</mn><mo>,</mo><mi>−</mi><mn>0.5</mn><mo>,</mo><mi>−</mi><mn>0.5</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(0.5,0.5,-0.5,-0.5)</annotation></semantics></math>
+đạt cận dưới. Sai số cộng chung lại giữ nguyên 2,2. Không kết luận tác
+động nhân quả của thời gian.</p>
+<p><strong>16.7 · C · mở rộng | Số đo giữ lại.</strong> Với cùng dữ
+liệu, tại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">z=4</annotation></semantics></math>
+giờ, trọng số
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mi>−</mi><mn>0.5</mn><mo>,</mo><mn>0</mn><mo>,</mo><mn>0.5</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(-0.5,0,0.5,1)</annotation></semantics></math>
+và dự báo 9,5 mg. Bán kính sai số sắc
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.5</mn><mrow><mo form="prefix" stretchy="true">(</mo><mn>2</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">0.5(2)=1</annotation></semantics></math>
+mg, cho khoảng [8,5; 10,5]. Số đo giữ lại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>11</mn><mo>±</mo><mn>0.2</mn></mrow><annotation encoding="application/x-tex">11\pm0.2</annotation></semantics></math>
+mg cho khoảng [10,8; 11,2], không giao nhau. Họ dự báo khớp lại không
+tương thích số đo theo cận đã nêu. Kiểm tra hiệu chuẩn, tính bất biến
+theo thời gian, dạng mô hình và giả định đo trước khi thay mô hình. Cách
+khác là thay trực tiếp hai vectơ sai số đạt biên vào công thức hồi
+quy.</p>
+<p><strong>16.8 · C · mở rộng | Đường thẳng khả thi và bình phương tối
+thiểu.</strong> Tại 0,1,2 giờ có số đo 0,1,3 mg.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">D=1</annotation></semantics></math>
+mg, nên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>e</mi><mo>min</mo></msub><mo>=</mo><mn>0.25</mn></mrow><annotation encoding="application/x-tex">e_{\min}=0.25</annotation></semantics></math>
+mg. Tại biên, ba giá trị hiệu chỉnh
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mi>−</mi><mn>0.25</mn><mo>,</mo><mn>1.25</mn><mo>,</mo><mn>2.75</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(-0.25,1.25,2.75)</annotation></semantics></math>
+nằm trên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mi>−</mi><mn>0.25</mn><mo>+</mo><mn>1.5</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">y=-0.25+1.5x</annotation></semantics></math>.
+Đường bình phương tối thiểu có hệ số chặn
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>1</mn><mi>/</mi><mn>6</mn></mrow><annotation encoding="application/x-tex">-1/6</annotation></semantics></math>,
+hệ số góc
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1.5</mn><annotation encoding="application/x-tex">1.5</annotation></semantics></math>,
+phần dư tuyệt đối lớn nhất
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">1/3</annotation></semantics></math>
+mg. Nó không đạt cận 0,25 dù có đường thẳng khả thi. Giá trị âm có thể
+vô nghĩa vật lý đối với nồng độ: kết quả toán học giả định không có ràng
+buộc đầu ra bổ sung. Nếu áp đặt
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y(0)\ge0</annotation></semantics></math>,
+dung sai cần lớn hơn (xem P15).</p>
+<h3 id="quy-trình-gdc-đề-xuất-chưa-kiểm-trên-máy-thật">Quy trình GDC (đề
+xuất; chưa kiểm trên máy thật)</h3>
+<p>TI-Nspire CX II: nhập danh sách x, y trong Lists &amp; Spreadsheet;
+chọn hồi quy tuyến tính có hệ số chặn trong menu thống kê. Casio
+fx-CG50: STAT, nhập List 1 và List 2, chọn hồi quy tuyến tính. TI-84
+Plus CE: STAT EDIT L1/L2, STAT CALC LinReg(ax+b). Với mỗi máy, lặp lại
+với danh sách đáp ứng hiệu chỉnh biên; đối chiếu hệ số góc 1,8 và 2,6 và
+dự báo tại 4 với chứng minh. Kiểm tra máy ký hiệu hệ số góc là a hay b,
+không làm tròn sớm và không nhầm SD tổng thể với SD mẫu. Tên menu tùy
+OS. Máy tính kiểm tra ví dụ, không chứng minh tính sắc.</p>
+<p><strong>Nguồn:</strong> Bài tự biên soạn V-TALENT. Hướng dẫn IB
+Mathematics AI first assessment 2021, SL 4.1–4.4, 4.10 và AHL 4.12–4.13;
+thông báo chương trình tháng 4/2026 và subject brief 2029. Không khẳng
+định locator đề thi. A/B/C là mức yêu cầu tư duy, không phải ngưỡng
+điểm.</p>
+<h2 id="ch16-bài-luyện-độc-lập-và-lời-giải">CH16 | Bài luyện độc lập và
+lời giải</h2>
+<p><strong>V-TALENT · V2.0.31 · Bài mở rộng tự biên soạn</strong></p>
+<p>Làm cả năm bài trước khi xem lời giải. A/B/C là mức yêu cầu tư duy,
+không phải điểm IB. Hồi quy SL 2021 là nền tảng; chứng minh và phương
+pháp sai số bị chặn là mở rộng.</p>
+<h2 id="đề-bài">Đề bài</h2>
+<p><strong>16.P11 · A/B.</strong> Tại đầu vào
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>4</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">x=(0,2,4)</annotation></semantics></math>
+m, số đo
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>3</mn><mo>,</mo><mn>5</mn><mo>,</mo><mn>7</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">y=(3,5,7)</annotation></semantics></math>
+N có cận sai số lần lượt
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.2</mn><mo>,</mo><mn>0.5</mn><mo>,</mo><mn>0.6</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(0.2,0.5,0.6)</annotation></semantics></math>
+N. Tìm khoảng hệ số góc sắc. Sai số giữa có ảnh hưởng hệ số góc không?
+Giải thích.</p>
+<p><strong>16.P12 · B.</strong> Với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">x=(0,1,2,3)</annotation></semantics></math>,
+chứng minh dự báo tại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">z=0</annotation></semantics></math>
+có trọng số âm dù nằm trong miền đầu vào. Với cận sai số chung
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">e=0.5</annotation></semantics></math>,
+tìm bán kính dự báo sắc. So sánh
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo>=</mo><mn>1.5</mn></mrow><annotation encoding="application/x-tex">z=1.5</annotation></semantics></math>.</p>
+<p><strong>16.P13 · B.</strong> Với ba số đo cách đều
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>2</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>9</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(2,4,9)</annotation></semantics></math>
+V, tìm cận sai số đồng đều nhỏ nhất để tương thích đường thẳng và chỉ ra
+ba giá trị hiệu chỉnh. Có tương thích tại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>=</mo><mn>0.7</mn></mrow><annotation encoding="application/x-tex">e=0.7</annotation></semantics></math>
+V không?</p>
+<p><strong>16.P14 · C.</strong> Với bốn quan sát ví dụ 16.6, giả sử mọi
+sai số đo là cùng một độ lệch chưa biết
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">|</mo><mi>u</mi><mo form="postfix" stretchy="true">|</mo></mrow><mo>≤</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">|u|\le0.5</annotation></semantics></math>
+mg, thay vì thay đổi độc lập. So sánh hệ số góc và dự báo tại 4 giờ với
+mô hình sai số hình hộp. Vì sao cận sắc của mô hình đó trở nên bảo
+thủ?</p>
+<p><strong>16.P15 · C / P3-style.</strong> Xét lại số đo
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>3</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(0,1,3)</annotation></semantics></math>
+mg tại 0,1,2 giờ, nhưng yêu cầu đường thẳng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>t</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>a</mi><mo>+</mo><mi>b</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">f(t)=a+bt</annotation></semantics></math>
+với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a\ge0</annotation></semantics></math>.
+Tìm dung sai đồng đều nhỏ nhất, chứng minh điều kiện cần và chỉ ra đường
+thẳng khả thi. Sau đó nêu một số đo mới tại 3 giờ (sai số 0,1 mg) không
+tương thích với mọi đường thẳng khả thi ở dung sai nhỏ nhất. Giải thích
+vì sao đây là kiểm định mô hình, không phải kiểm định ý nghĩa thống
+kê.</p>
+<details><summary>Mở lời giải sau khi tự làm bài</summary><h2 id="lời-giải-đầy-đủ">Lời giải đầy đủ</h2>
+<p><strong>P11.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>x</mi><mo accent="true">‾</mo></mover><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\bar x=2</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mi>−</mi><mn>2</mn><mo>,</mo><mn>0</mn><mo>,</mo><mn>2</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">c=(-2,0,2)</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">S=8</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">b=1</annotation></semantics></math>
+N/m.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>2</mn><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.2</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>+</mo><mn>2</mn><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.6</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo form="postfix" stretchy="true">)</mo></mrow><mi>/</mi><mn>8</mn><mo>=</mo><mn>0.2</mn></mrow><annotation encoding="application/x-tex">B=(2(0.2)+2(0.6))/8=0.2</annotation></semantics></math>
+N/m. Khoảng [0,8; 1,2]. Sai số ở trung điểm không ảnh hưởng tử số hiệp
+biến đã đưa về tâm; nhưng ảnh hưởng hệ số chặn. Chọn
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.2</mn><mo>,</mo><mn>0</mn><mo>,</mo><mi>−</mi><mn>0.6</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(0.2,0,-0.6)</annotation></semantics></math>
+và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mi>−</mi><mn>0.2</mn><mo>,</mo><mn>0</mn><mo>,</mo><mn>0.6</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(-0.2,0,0.6)</annotation></semantics></math>
+đạt cận dưới và trên. Đây là khớp lại dưới cận sai số, không phải phân
+phối lấy mẫu.</p>
+<p><strong>P12.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mi>−</mi><mn>1.5</mn><mo>,</mo><mi>−</mi><mn>0.5</mn><mo>,</mo><mn>0.5</mn><mo>,</mo><mn>1.5</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">c=(-1.5,-0.5,0.5,1.5)</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">S=5</annotation></semantics></math>.
+Tại 0, trọng số
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.7</mn><mo>,</mo><mn>0.4</mn><mo>,</mo><mn>0.1</mn><mo>,</mo><mi>−</mi><mn>0.2</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(0.7,0.4,0.1,-0.2)</annotation></semantics></math>
+có tổng 1, tổng trị tuyệt đối 1,4. Bán kính
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.5</mn><mrow><mo form="prefix" stretchy="true">(</mo><mn>1.4</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>0.7</mn></mrow><annotation encoding="application/x-tex">0.5(1.4)=0.7</annotation></semantics></math>.
+Tại 1,5, mọi trọng số bằng 0,25, bán kính 0,5. Dự báo tại đầu mút dữ
+liệu không nhất thiết là trung bình lồi. Gán dấu sai số trùng dấu trọng
+số để kiểm tra đạt cận.</p>
+<p><strong>P13.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mn>2</mn><mo>−</mo><mn>8</mn><mo>+</mo><mn>9</mn><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">D=2-8+9=3</annotation></semantics></math>
+V, nên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>e</mi><mo>min</mo></msub><mo>=</mo><mn>0.75</mn></mrow><annotation encoding="application/x-tex">e_{\min}=0.75</annotation></semantics></math>
+V. Hiệu chỉnh cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>1.25</mn><mo>,</mo><mn>4.75</mn><mo>,</mo><mn>8.25</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(1.25,4.75,8.25)</annotation></semantics></math>
+V, sai phân đều 3,5 V. Vì
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.7</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>2.8</mn><mo>&lt;</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">4(0.7)=2.8&lt;3</annotation></semantics></math>,
+0,7 V không đủ. Không diễn giải theo xác suất.</p>
+<p><strong>P14.</strong> Các đáp ứng đã đưa về tâm không đổi, nên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mi>′</mi><mo>=</mo><mn>2.2</mn></mrow><annotation encoding="application/x-tex">b'=2.2</annotation></semantics></math>
+mg/h chính xác. Hệ số chặn và mọi dự báo thay đổi một lượng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math>:
+tại 4 giờ, khoảng [9; 10] mg. Mô hình hình hộp cho hệ số góc [1,8; 2,6]
+và dự báo [8,5; 10,5]. Mô hình này cho phép các tổ hợp dấu bị cấm trong
+mô hình sai số chung; tính sắc không chuyển sang tập khả thi bị ràng
+buộc. Chọn mô hình sai số theo đặc điểm dụng cụ, không theo kết luận
+mong muốn.</p>
+<p><strong>P15.</strong> Vì
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a\ge0</annotation></semantics></math>,
+các cận tại 1 và 2 yêu cầu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>+</mo><mi>b</mi><mo>≤</mo><mn>1</mn><mo>+</mo><mi>e</mi></mrow><annotation encoding="application/x-tex">a+b\le1+e</annotation></semantics></math>
+và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>+</mo><mn>2</mn><mi>b</mi><mo>≥</mo><mn>3</mn><mo>−</mo><mi>e</mi></mrow><annotation encoding="application/x-tex">a+2b\ge3-e</annotation></semantics></math>.
+Lấy hai lần bất đẳng thức thứ nhất trừ bất đẳng thức thứ hai cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>≤</mo><mi>−</mi><mn>1</mn><mo>+</mo><mn>3</mn><mi>e</mi></mrow><annotation encoding="application/x-tex">a\le -1+3e</annotation></semantics></math>.
+Do đó
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>≥</mo><mn>1</mn><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">e\ge1/3</annotation></semantics></math>
+mg. Tại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>=</mo><mn>1</mn><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">e=1/3</annotation></semantics></math>,
+bắt buộc
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a=0</annotation></semantics></math>,
+và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>=</mo><mn>4</mn><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">b=4/3</annotation></semantics></math>
+mg/h từ hai cận đạt dấu bằng. Tại 0,1,2, giá trị
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>4</mn><mi>/</mi><mn>3</mn><mo>,</mo><mn>8</mn><mi>/</mi><mn>3</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(0,4/3,8/3)</annotation></semantics></math>
+mg có sai số
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mi>/</mi><mn>3</mn><mo>,</mo><mi>−</mi><mn>1</mn><mi>/</mi><mn>3</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(0,1/3,-1/3)</annotation></semantics></math>,
+khả thi. Đường duy nhất dự báo 4 mg tại 3 giờ; số đo
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4.5</mn><mo>±</mo><mn>0.1</mn></mrow><annotation encoding="application/x-tex">4.5\pm0.1</annotation></semantics></math>
+mg loại mô hình. Rà soát cận sai số và giả định tuyến tính. Không có
+phân phối lấy mẫu dưới giả thuyết không hoặc p-value.</p>
+<p><strong>Gợi ý khảo sát:</strong> so sánh khoảng hệ số góc với sai số
+cộng chung, sai số độc lập và sai số tỷ lệ đáp ứng. Nêu tập bất định giả
+định, dùng số đo mới kiểm tra dự báo, thảo luận kết luận nào còn đúng
+khi thay giả định.</p>
+</details></section></div><footer><a href="https://www.ibo.org/university-admission/latest-curriculum-updates/dp-mathematics-applications-and-interpretation-updates/">Official IB curriculum update</a> · Original learning material, not official IB questions.</footer></main><script>for(const lang of ['en','vi'])document.getElementById(lang).addEventListener('click',()=>{document.documentElement.lang=lang;for(const l of ['en','vi']){document.getElementById('content-'+l).hidden=l!==lang;document.getElementById(l).setAttribute('aria-pressed',String(l===lang));}});</script></body></html>
