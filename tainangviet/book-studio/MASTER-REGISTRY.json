@@ -9,9 +9,9 @@
     "internally_complete_new_standard": 10,
     "independent_reviewed": 0,
     "in_progress": 0,
-    "planned_not_started": 20,
+    "planned_not_started": 19,
     "integrated_compiled_drafts": 0,
-    "compiled_drafts": 0,
+    "compiled_drafts": 1,
     "integrated_volume_drafts": 0,
     "final_volume_masters": 1
   },
@@ -531,12 +531,33 @@
       ],
       "driving_question": "Why can samples disagree even when the world is unchanged?",
       "independent_transfer": "Use simulated sampling to distinguish individual variation from estimator uncertainty.",
-      "status": "planned",
-      "source_version": null,
-      "artifact_names": [],
+      "status": "compiled",
+      "source_version": "V3.2A Part A",
+      "artifact_names": [
+        "VTalent_VOL02-C03_V32A_PartA_Private.zip"
+      ],
       "internal_completion": false,
       "external_review": "pending",
-      "next_action": "Author after prerequisites"
+      "next_action": "Part B: stratified allocation, cluster counterexample, unequal inclusion and nonresponse sensitivity; integrate and final review. Drive egress blocked; private Library verified.",
+      "evidence": {
+        "pages_en": 6,
+        "pages_vi": 6,
+        "supplemental_pages": 4,
+        "worked_examples": 7,
+        "graded_tasks": 7,
+        "prerequisite_tasks": 4,
+        "figures": 3,
+        "transfer_tasks": 1,
+        "reference_document_checks": 16192,
+        "rendered_pages_inspected": 16,
+        "private_package_uploaded": true,
+        "private_library_byte_readback": true,
+        "private_raw_readback_sha256_matched": true,
+        "private_drive_owner_only_verified": false,
+        "latest_drive_upload_verified": false,
+        "private_manifest_entries": 23,
+        "scope": "Exact C02 V3.1C archive matched Drive metadata and 39 manifest entries; C05 source read from mounted V2.9D. New finite population correction proof, exact labelled sampling distribution, sampling plus measurement uncertainty, bias/MSE and separate museum transfer. 16192 assertions incl 2 seeded simulation diagnostics (10000 draws), 12 log checks. Six PDFs compiled twice; 16 pages contact sheets and two repaired figures enlarged. Private Library byte-exact readback; Drive egress blocked. Provisional design map; final chapter gate pending, no independent review or empirical validation."
+      }
     },
     {
       "id": "VOL02-C04",
