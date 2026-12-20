@@ -6,11 +6,11 @@
   "completion": {
     "planned_total": 32,
     "recovered_drafts": 2,
-    "internally_complete_new_standard": 12,
+    "internally_complete_new_standard": 13,
     "independent_reviewed": 0,
-    "in_progress": 1,
+    "in_progress": 0,
     "planned_not_started": 17,
-    "integrated_compiled_drafts": 1,
+    "integrated_compiled_drafts": 0,
     "compiled_drafts": 0,
     "integrated_volume_drafts": 0,
     "final_volume_masters": 1
@@ -625,24 +625,25 @@
       ],
       "driving_question": "When does a good fit stop being a useful prediction?",
       "independent_transfer": "Compare predictions on unseen cases and diagnose a model failure.",
-      "status": "compiled",
-      "source_version": "V3.4B integrated A+B",
+      "status": "internal_QA_passed",
+      "source_version": "V3.4C reviewed",
       "artifact_names": [
         "VTalent_VOL02-C05_V34A_PartA_Private.zip",
-        "VTalent_VOL02-C05_V34B_Integrated_Private.zip"
+        "VTalent_VOL02-C05_V34B_Integrated_Private.zip",
+        "VTalent_VOL02-C05_V34C_Reviewed_Private.zip"
       ],
-      "internal_completion": false,
+      "internal_completion": true,
       "external_review": "pending",
-      "next_action": "Bounded final chapter review: nonconstant/correlated errors, test-selection optimism, transfer and bilingual editorial gate; then VOL02-C06.",
+      "next_action": "Preserve reviewed chapter; proceed to VOL02-C06. Resolve stale EN Section 10 final-review transition at Volume II master integration; independent expert and empirical validation pending.",
       "evidence": {
-        "pages_en": 10,
-        "pages_vi": 10,
-        "supplemental_pages": 8,
-        "worked_examples": 12,
-        "graded_tasks": 14,
+        "pages_en": 12,
+        "pages_vi": 12,
+        "supplemental_pages": 12,
+        "worked_examples": 15,
+        "graded_tasks": 17,
         "prerequisite_tasks": 4,
-        "figures": 6,
-        "transfer_tasks": 2,
+        "figures": 7,
+        "transfer_tasks": 3,
         "reference_document_checks": 23934,
         "rendered_pages_inspected": 24,
         "private_package_uploaded": true,
@@ -652,7 +653,12 @@
         "private_manifest_entries": 27,
         "scope": "Exact V3.4A archive retained; 24 prior manifest entries matched. Weighted prediction variance, deletion residual proof and rank boundary, shrinkage oracle, paired losses, cross-validation grouping and dependence, endpoint design tradeoff; new controlled acoustic survey transfer/key. Six new XeLaTeX PDFs, 24 pages contact-sheet reviewed, 12,509 new finite/document assertions, 23,732 prior rerun without optional prerequisite hashes. Owner-only Drive metadata and both private raw readbacks byte-exact; 27 manifest entries matched in each. Final chapter gate pending; no independent review or empirical validation.",
         "part_b_reference_document_checks": 12509,
-        "prior_checks_rerun": 23732
+        "prior_checks_rerun": 23732,
+        "design_principles_mapped": 12,
+        "revision_reference_document_checks": 2210,
+        "prior_b_checks_rerun": 12509,
+        "revision_rendered_pages_inspected": 28,
+        "revision_scope": "Exact V3.4B source matched current owner-only Drive metadata; 27 prior manifest entries verified. New covariance identity, same/new batch variance and unequal-precision optimum, exact two-candidate minimum identity and Bernoulli selection example; three solved tasks and distinct controlled batch-transfer form/key. Six new XeLaTeX PDFs compiled twice; all 28 pages checked as contact sheets; 2,210 new finite/reference/document assertions and 12,509 prior B assertions rerun; 12-principle map. Drive and Library byte-exact readbacks, 27 manifest entries in each. Model-assisted internal review only; no validated far transfer, effectiveness or independent review. Minor stale EN Section 10 final-review-pending transition to repair at volume integration."
       }
     },
     {
