@@ -8,10 +8,10 @@
     "recovered_drafts": 2,
     "internally_complete_new_standard": 13,
     "independent_reviewed": 0,
-    "in_progress": 0,
-    "planned_not_started": 17,
+    "in_progress": 1,
+    "planned_not_started": 16,
     "integrated_compiled_drafts": 0,
-    "compiled_drafts": 0,
+    "compiled_drafts": 1,
     "integrated_volume_drafts": 0,
     "final_volume_masters": 1
   },
@@ -673,12 +673,32 @@
       ],
       "driving_question": "Can the same observations support different causal stories?",
       "independent_transfer": "Draw competing causal structures and design evidence to distinguish them.",
-      "status": "planned",
-      "source_version": null,
-      "artifact_names": [],
+      "status": "compiled",
+      "source_version": "V3.5A Part A",
+      "artifact_names": [
+        "VTalent_VOL02-C06_V35A_PartA_Private.zip"
+      ],
       "internal_completion": false,
       "external_review": "pending",
-      "next_action": "Author after prerequisites"
+      "next_action": "Part B: mechanism-discriminating experimental designs, sensitivity to unmeasured confounding, distinct controlled transfer; integrate and perform full chapter QA.",
+      "evidence": {
+        "pages_en": 6,
+        "pages_vi": 6,
+        "supplemental_pages": 4,
+        "worked_examples": 6,
+        "graded_tasks": 8,
+        "prerequisite_tasks": 4,
+        "figures": 4,
+        "transfer_tasks": 1,
+        "reference_document_checks": 1011,
+        "rendered_pages_inspected": 16,
+        "private_package_uploaded": true,
+        "private_drive_owner_only_verified": true,
+        "private_raw_readback_sha256_matched": true,
+        "private_library_byte_readback": true,
+        "private_manifest_entries": 24,
+        "scope": "Exact C04 V3.3C and C05 V3.4C prerequisite hashes and 54 manifest entries matched. Observationally equivalent full-support XOR models with different interventions, standardization reversal, mediator and collider counterexamples, sharp consistency-only binary causal bounds. Six PDFs compiled twice, 16 pages inspected at montage scale; 1011 finite exact-rational checks. Separate virtual greenhouse transfer and mentor rubric. Both private stores byte-exact readback matched. Part A only, no external review or live release."
+      }
     },
     {
       "id": "VOL02-C07",
