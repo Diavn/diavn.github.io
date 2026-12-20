@@ -9,9 +9,9 @@
     "internally_complete_new_standard": 9,
     "independent_reviewed": 0,
     "in_progress": 0,
-    "planned_not_started": 21,
+    "planned_not_started": 20,
     "integrated_compiled_drafts": 0,
-    "compiled_drafts": 0,
+    "compiled_drafts": 1,
     "integrated_volume_drafts": 0,
     "final_volume_masters": 1
   },
@@ -485,12 +485,31 @@
       ],
       "driving_question": "What does a measurement actually tell us?",
       "independent_transfer": "Construct an uncertainty budget and defend the precision of a new measurement.",
-      "status": "planned",
-      "source_version": null,
-      "artifact_names": [],
+      "status": "compiled",
+      "source_version": "V3.1A Part A",
+      "artifact_names": [
+        "VTalent_VOL02-C02_V31A_PartA_Private.zip"
+      ],
       "internal_completion": false,
       "external_review": "pending",
-      "next_action": "Author substantive first section from reviewed VOL02-C01: uncertainty budget, calibration and independent measurement evidence."
+      "next_action": "Integrate Part B: nonlinear propagation, calibration coefficient covariance, model-checking thresholds and second transfer; final chapter QA pending.",
+      "evidence": {
+        "pages_en": 6,
+        "pages_vi": 6,
+        "supplemental_pages": 4,
+        "worked_examples": 7,
+        "graded_tasks": 8,
+        "prerequisite_tasks": 4,
+        "figures": 3,
+        "transfer_tasks": 1,
+        "reference_document_checks": 3011,
+        "rendered_pages_inspected": 16,
+        "private_package_uploaded": true,
+        "private_drive_owner_only_verified": true,
+        "private_raw_readback_sha256_matched": true,
+        "private_library_byte_readback": true,
+        "scope": "New Part A from exact reviewed prerequisite V3.0B; 43 prior manifest entries verified. Affine calibration and monotonic counterexample, Type A/B, shared uncertainty, exact linear covariance, constrained session allocation and nonlinear warning. 3011 finite/document checks, six PDFs compiled twice, 16 contact-sheet pages inspected. Both private copies read back byte-exact; 23 manifest entries matched. Provisional 12-design-element map; not final chapter gate or external validation."
+      }
     },
     {
       "id": "VOL02-C03",
