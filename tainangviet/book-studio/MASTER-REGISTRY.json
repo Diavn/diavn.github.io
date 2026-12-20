@@ -6,12 +6,12 @@
   "completion": {
     "planned_total": 32,
     "recovered_drafts": 2,
-    "internally_complete_new_standard": 8,
+    "internally_complete_new_standard": 9,
     "independent_reviewed": 0,
     "in_progress": 0,
     "planned_not_started": 21,
     "integrated_compiled_drafts": 0,
-    "compiled_drafts": 1,
+    "compiled_drafts": 0,
     "integrated_volume_drafts": 0,
     "final_volume_masters": 1
   },
@@ -440,35 +440,38 @@
       "prerequisites": [],
       "driving_question": "What would distinguish a causal explanation from coincidence?",
       "independent_transfer": "Design a fair comparison and identify confounding and independent units.",
-      "status": "compiled_draft",
-      "source_version": "V3.0A expanded from exact V1.2A",
+      "status": "internal_QA_passed",
+      "source_version": "V3.0B reviewed from exact V3.0A",
       "artifact_names": [
         "VTalent_VOL02-C01_V12A_EN.pdf",
         "VTalent_VOL02-C01_V12A_EN.tex",
         "VTalent_VOL02-C01_V12A_VI.pdf",
         "VTalent_VOL02-C01_V12A_VI.tex",
-        "VTalent_VOL02-C01_V30A_Expanded_Private.zip"
+        "VTalent_VOL02-C01_V30A_Expanded_Private.zip",
+        "VTalent_VOL02-C01_V30B_Reviewed_Private.zip"
       ],
-      "internal_completion": false,
+      "internal_completion": true,
       "external_review": "pending",
-      "next_action": "Focused final academic and bilingual review: heterogeneous-pair SE interpretation, physical interference and independent cross-context transfer; then C02.",
+      "next_action": "Preserve reviewed chapter. Proceed VOL02-C02; external expert and empirical review pending.",
       "evidence": {
-        "pages_en": 9,
-        "pages_vi": 9,
-        "supplemental_pages": 4,
-        "worked_examples": 8,
-        "graded_tasks": 15,
+        "pages_en": 11,
+        "pages_vi": 11,
+        "supplemental_pages": 8,
+        "worked_examples": 10,
+        "graded_tasks": 18,
         "prerequisite_tasks": 4,
         "figures": 3,
-        "transfer_tasks": 1,
+        "transfer_tasks": 2,
         "reference_document_checks": 9246,
-        "rendered_pages_inspected": 22,
+        "rendered_pages_inspected": 30,
         "design_principles_mapped": 12,
         "private_package_uploaded": true,
         "private_drive_owner_only_verified": true,
         "private_raw_readback_sha256_matched": true,
         "private_library_byte_readback": true,
-        "scope": "Exact V1.2A source retained; adds paired potential-outcome expectation, sharp-null exact randomization enumeration, missing-difference sensitivity bounds, separate software benchmark assessment/key. Six PDFs compiled twice; contact-sheet inspection all 22 pages; 30 manifest files verified after byte-exact Drive and Library readback. Model-assisted passes; final chapter gate pending, no independent validation."
+        "scope": "Exact V3.0A source and 30 manifest entries verified; heterogeneous-pair assignment variance decomposition, conservative-in-expectation counterexample, interference and policy versus direct estimands, three solved tasks and second separate simulated-learning-community transfer. 29,613 new reference/document checks; 9,246 previous checks rerun; 6 PDFs compiled twice and 30 rendered pages checked by contact sheets with enlarged selected proof/model inspection. Owner-only Drive metadata and byte-exact Drive/Library readback, 43 manifest entries verified. Model-assisted internal review, not independent or empirical. New transfer shares interference structure; far transfer and bilingual measurement equivalence unvalidated.",
+        "reference_document_checks_new": 29613,
+        "prior_v30a_checks_rerun": 9246
       }
     },
     {
@@ -487,7 +490,7 @@
       "artifact_names": [],
       "internal_completion": false,
       "external_review": "pending",
-      "next_action": "Author after prerequisites"
+      "next_action": "Author substantive first section from reviewed VOL02-C01: uncertainty budget, calibration and independent measurement evidence."
     },
     {
       "id": "VOL02-C03",
