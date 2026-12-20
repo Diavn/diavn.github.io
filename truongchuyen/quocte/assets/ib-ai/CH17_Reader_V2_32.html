@@ -1,0 +1,614 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>V-TALENT | CH17 Dependence and joint probabilities</title><style>body{margin:0;background:#faf9f5;color:#192824;font:1.05rem/1.65 Georgia,serif}main{max-width:780px;margin:auto;padding:1.1rem}h1,h2,h3{line-height:1.25;color:#153b35}h1{font-size:1.9rem}h2{font-size:1.5rem;margin-top:2rem}button,summary{font:inherit;cursor:pointer}button{background:white;color:#153b35;border:2px solid #153b35;border-radius:5px;padding:.4rem 1rem}button[aria-pressed=true]{background:#153b35;color:white}button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #ad5300;outline-offset:3px}details{border:1px solid #b8ccc3;background:white;padding:1rem;border-radius:6px}summary{font-weight:bold}math[display=block]{display:block;overflow-x:auto;max-width:100%;padding:.4rem 0}math{max-width:100%}section[hidden]{display:none}a{color:#135c4f;overflow-wrap:anywhere}p{overflow-wrap:break-word}header{border-bottom:1px solid #b8ccc3;padding-bottom:1rem}.skip{position:absolute;left:-10000px}.skip:focus{position:static}footer{margin-top:2rem;border-top:1px solid #b8ccc3;padding-top:1rem}</style></head><body><main><a class="skip" href="#reading">Skip to reading / Bỏ qua tới nội dung</a><header><p>V-TALENT 2045 · IB Mathematics AI · V2.0.32</p><h1>CH17 · Dependence / Phụ thuộc</h1><div role="group" aria-label="Reading language / Ngôn ngữ"><button id="en" lang="en" aria-pressed="true">English</button> <button id="vi" lang="vi" aria-pressed="false">Tiếng Việt</button></div></header><div id="reading" tabindex="-1"><section lang="en" id="content-en"><h2 id="ch17-dependence-joint-probabilities-and-reliable-decisions">CH17
+| Dependence, joint probabilities and reliable decisions</h2>
+<p><strong>V-TALENT · Mathematics AI SL/HL · V2.0.32 · 20 December
+2026</strong></p>
+<p>Companion to CH17, not a replacement. SL 4.5–4.7 (2021): events,
+conditional probability, independence, discrete distributions and
+expectation. AHL 4.14: transformations and linear combinations of random
+variables, including variance for independent variables. The general
+variance identity and the sharp bounds below are enrichment. The 2029
+brief retains probability and distributions (D3–D4) at topic level;
+detailed assessment scope is not certified. All examples are original.
+Demand A/B/C is not an official grade boundary.</p>
+<h3 id="from-marginal-information-to-a-joint-distribution">1. From
+marginal information to a joint distribution</h3>
+<p>For events
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>,</mo><mi>B</mi></mrow><annotation encoding="application/x-tex">A,B</annotation></semantics></math>
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>A</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>p</mi></mrow><annotation encoding="application/x-tex">P(A)=p</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>B</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>q</mi></mrow><annotation encoding="application/x-tex">P(B)=q</annotation></semantics></math>,
+write
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mi>P</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>A</mi><mo>∩</mo><mi>B</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">t=P(A\cap B)</annotation></semantics></math>.
+The four atom probabilities, in the order both, A only, B only, neither,
+are</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">(</mo><mi>t</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>p</mi><mo>−</mo><mi>t</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>q</mi><mo>−</mo><mi>t</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>1</mn><mo>−</mo><mi>p</mi><mo>−</mo><mi>q</mi><mo>+</mo><mi>t</mi><mo form="postfix" stretchy="true">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">(t,\ p-t,\ q-t,\ 1-p-q+t).</annotation></semantics></math></p>
+<p>They sum to one, and each must be nonnegative. Conversely any
+nonnegative four-tuple of this form is a valid joint distribution on a
+four-outcome probability space. Consequently the sharp feasible interval
+is</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>max</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mi>p</mi><mo>+</mo><mi>q</mi><mo>−</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>≤</mo><mi>t</mi><mo>≤</mo><mo>min</mo><mrow><mo form="prefix" stretchy="true">(</mo><mi>p</mi><mo>,</mo><mi>q</mi><mo form="postfix" stretchy="true">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">\max(0,p+q-1)\le t\le\min(p,q).</annotation></semantics></math></p>
+<p>Independence selects exactly
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mi>p</mi><mi>q</mi></mrow><annotation encoding="application/x-tex">t=pq</annotation></semantics></math>;
+it is not implied by marginal probabilities. For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">q&gt;0</annotation></semantics></math>,
+divide the bounds by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>
+to obtain sharp bounds on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>A</mi><mo>∣</mo><mi>B</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">P(A\mid B)</annotation></semantics></math>.
+At
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">q=0</annotation></semantics></math>
+that conditional probability is undefined, even though
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t=0</annotation></semantics></math>.</p>
+<h3 id="count-risk-and-linearity-of-expectation">2. Count risk and
+linearity of expectation</h3>
+<p>Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mo>=</mo><msub><mn>𝟏</mn><mi>A</mi></msub><mo>+</mo><msub><mn>𝟏</mn><mi>B</mi></msub></mrow><annotation encoding="application/x-tex">X=\mathbf{1}_A+\mathbf{1}_B</annotation></semantics></math>
+count how many of the two events occur. Then</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>X</mi><mo>=</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>1</mn><mo>−</mo><mi>p</mi><mo>−</mo><mi>q</mi><mo>+</mo><mi>t</mi><mo>,</mo><mspace width="1.0em"></mspace><mi>P</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>X</mi><mo>=</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>p</mi><mo>+</mo><mi>q</mi><mo>−</mo><mn>2</mn><mi>t</mi><mo>,</mo><mspace width="1.0em"></mspace><mi>P</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>X</mi><mo>=</mo><mn>2</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>t</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">P(X=0)=1-p-q+t,\quad P(X=1)=p+q-2t,\quad P(X=2)=t.</annotation></semantics></math></p>
+<p>Multiplying each mass by its value gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>X</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>p</mi><mo>+</mo><mi>q</mi></mrow><annotation encoding="application/x-tex">E(X)=p+q</annotation></semantics></math>,
+regardless of dependence. Squaring the values first gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mrow><mo form="prefix" stretchy="true">(</mo><msup><mi>X</mi><mn>2</mn></msup><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>p</mi><mo>+</mo><mi>q</mi><mo>+</mo><mn>2</mn><mi>t</mi></mrow><annotation encoding="application/x-tex">E(X^2)=p+q+2t</annotation></semantics></math>.
+Hence</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>Var</mo><mrow><mo form="prefix" stretchy="true">(</mo><mi>X</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>p</mi><mo>+</mo><mi>q</mi><mo>+</mo><mn>2</mn><mi>t</mi><mo>−</mo><msup><mrow><mo form="prefix" stretchy="true">(</mo><mi>p</mi><mo>+</mo><mi>q</mi><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mi>.</mi></mrow><annotation encoding="application/x-tex">\operatorname{Var}(X)=p+q+2t-(p+q)^2.</annotation></semantics></math></p>
+<p>This variance is increasing in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>,
+so its sharp endpoints occur at the two endpoints above. For independent
+events
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mi>p</mi><mi>q</mi></mrow><annotation encoding="application/x-tex">t=pq</annotation></semantics></math>
+and it reduces to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>−</mo><mi>p</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>+</mo><mi>q</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>−</mo><mi>q</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">p(1-p)+q(1-q)</annotation></semantics></math>.
+For a general linear combination of two finite discrete random
+variables, expanding the square gives an additional covariance term
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>a</mi><mi>b</mi><mo>Cov</mo><mrow><mo form="prefix" stretchy="true">(</mo><mi>U</mi><mo>,</mo><mi>V</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">2ab\operatorname{Cov}(U,V)</annotation></semantics></math>
+in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>Var</mo><mrow><mo form="prefix" stretchy="true">(</mo><mi>a</mi><mi>U</mi><mo>+</mo><mi>b</mi><mi>V</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">\operatorname{Var}(aU+bV)</annotation></semantics></math>.
+Independence makes that term zero; expectation is linear even without
+independence. Counts are dimensionless; a monetary loss has currency
+units and its variance has squared currency units.</p>
+<h3 id="repeated-screening-without-assuming-independence">3. Repeated
+screening without assuming independence</h3>
+<p>Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math>
+denote a defective item, with prior
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>&lt;</mo><mi>π</mi><mo>=</mo><mi>P</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>D</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">0&lt;\pi=P(D)&lt;1</annotation></semantics></math>.
+Two screening tests have identical conditional positive rates
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>
+among defective items and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math>
+among nondefective items. Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mi>P</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>+</mi><mo>+</mo><mi>∣</mi><mi>D</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">a=P(++\mid D)</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>=</mo><mi>P</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>+</mi><mo>+</mo><mi>∣</mi><msup><mi>D</mi><mi>c</mi></msup><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">b=P(++\mid D^c)</annotation></semantics></math>.
+Section 1 applied within each group gives</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>∈</mo><mrow><mo form="prefix" stretchy="true">[</mo><mo>max</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>2</mn><mi>s</mi><mo>−</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mi>s</mi><mo form="postfix" stretchy="true">]</mo></mrow><mo>,</mo><mspace width="2.0em"></mspace><mi>b</mi><mo>∈</mo><mrow><mo form="prefix" stretchy="true">[</mo><mo>max</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>2</mn><mi>f</mi><mo>−</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mi>f</mi><mo form="postfix" stretchy="true">]</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">a\in[\max(0,2s-1),s],\qquad b\in[\max(0,2f-1),f].</annotation></semantics></math></p>
+<p>The two strata can have different dependence. For any pair
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mi>a</mi><mo>,</mo><mi>b</mi><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(a,b)</annotation></semantics></math>
+in these intervals construct four atoms within each group, then weight
+them by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>π</mi><annotation encoding="application/x-tex">\pi</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mi>π</mi></mrow><annotation encoding="application/x-tex">1-\pi</annotation></semantics></math>.
+Thus all pairs are feasible. When the denominator is positive,</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>D</mi><mo>∣</mo><mi>+</mi><mo>+</mo><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mfrac><mrow><mi>π</mi><mi>a</mi></mrow><mrow><mi>π</mi><mi>a</mi><mo>+</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>−</mo><mi>π</mi><mo form="postfix" stretchy="true">)</mo></mrow><mi>b</mi></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">P(D\mid ++)=\frac{\pi a}{\pi a+(1-\pi)b}.</annotation></semantics></math></p>
+<p>The fraction is nondecreasing in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>
+and nonincreasing in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>
+(cross multiplication of positive denominators proves this). If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>a</mi><mo>min</mo></msub><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a_{\min}&gt;0</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>b</mi><mo>max</mo></msub><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b_{\max}&gt;0</annotation></semantics></math>,
+the sharp minimum uses
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>a</mi><mo>min</mo></msub><mo>,</mo><msub><mi>b</mi><mo>max</mo></msub><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(a_{\min},b_{\max})</annotation></semantics></math>;
+the sharp maximum uses
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>a</mi><mo>max</mo></msub><mo>,</mo><msub><mi>b</mi><mo>min</mo></msub><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(a_{\max},b_{\min})</annotation></semantics></math>.
+For other cases check denominator positivity before applying a corner
+formula. A posterior is not defined for a conditioning event of
+probability zero. These are bounds under model assumptions, not
+confidence intervals.</p>
+<h3 id="worked-examples">4. Worked examples</h3>
+<h3 id="two-machine-faults-b-sl-connection-enrichment">17.6 — Two
+machine faults (B; SL connection / enrichment)</h3>
+<p>Two sensors report faults with marginal probabilities
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>0.4</mn></mrow><annotation encoding="application/x-tex">p=0.4</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><mn>0.7</mn></mrow><annotation encoding="application/x-tex">q=0.7</annotation></semantics></math>.
+Find the possible chance of both and of at least one, and the possible
+conditional probability of the first given the second.</p>
+<p><strong>Solution.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.1</mn><mo>≤</mo><mi>t</mi><mo>≤</mo><mn>0.4</mn></mrow><annotation encoding="application/x-tex">0.1\le t\le0.4</annotation></semantics></math>.
+The union is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.1</mn><mo>−</mo><mi>t</mi></mrow><annotation encoding="application/x-tex">1.1-t</annotation></semantics></math>,
+so lies in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">[</mo><mn>0.7</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">]</mo></mrow><annotation encoding="application/x-tex">[0.7,1]</annotation></semantics></math>.
+The conditional probability is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mi>/</mi><mn>0.7</mn></mrow><annotation encoding="application/x-tex">t/0.7</annotation></semantics></math>,
+so lies in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">[</mo><mn>1</mn><mi>/</mi><mn>7</mn><mo>,</mo><mn>4</mn><mi>/</mi><mn>7</mn><mo form="postfix" stretchy="true">]</mo></mrow><annotation encoding="application/x-tex">[1/7,4/7]</annotation></semantics></math>.
+Both endpoint tables are valid:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.1</mn><mo>,</mo><mn>0.3</mn><mo>,</mo><mn>0.6</mn><mo>,</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(0.1,0.3,0.6,0)</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.4</mn><mo>,</mo><mn>0</mn><mo>,</mo><mn>0.3</mn><mo>,</mo><mn>0.3</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(0.4,0,0.3,0.3)</annotation></semantics></math>.
+Under independence
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mn>0.28</mn></mrow><annotation encoding="application/x-tex">t=0.28</annotation></semantics></math>,
+union
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.82</mn><annotation encoding="application/x-tex">0.82</annotation></semantics></math>,
+conditional
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.4</mn><annotation encoding="application/x-tex">0.4</annotation></semantics></math>.
+Do not multiply until independence is justified.</p>
+<h3 id="same-expected-count-different-tail-risk-b-ahl-connection">17.7 —
+Same expected count, different tail risk (B; AHL connection)</h3>
+<p>For the preceding data, find the mean, variance range and chance of
+no faults. Compare independence with the extremes.</p>
+<p><strong>Solution.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>X</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>1.1</mn></mrow><annotation encoding="application/x-tex">E(X)=1.1</annotation></semantics></math>
+and variance
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>2</mn><mi>t</mi><mo>−</mo><mn>0.11</mn></mrow><annotation encoding="application/x-tex">=2t-0.11</annotation></semantics></math>,
+hence
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">[</mo><mn>0.09</mn><mo>,</mo><mn>0.69</mn><mo form="postfix" stretchy="true">]</mo></mrow><annotation encoding="application/x-tex">[0.09,0.69]</annotation></semantics></math>.
+Under independence it is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.45</mn><annotation encoding="application/x-tex">0.45</annotation></semantics></math>.
+The no-fault probability
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>−</mo><mn>0.1</mn></mrow><annotation encoding="application/x-tex">t-0.1</annotation></semantics></math>
+ranges from zero to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.3</mn><annotation encoding="application/x-tex">0.3</annotation></semantics></math>
+(independence
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.18</mn><annotation encoding="application/x-tex">0.18</annotation></semantics></math>).
+Check the extremes directly from the count distribution. Even the same
+expected count permits very different tail risks.</p>
+<h3 id="robust-screening-decision-c-enrichment">17.8 — Robust screening
+decision (C; enrichment)</h3>
+<p>A factory has defect rate
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.05</mn><annotation encoding="application/x-tex">0.05</annotation></semantics></math>;
+each of two tests has sensitivity
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.9</mn><annotation encoding="application/x-tex">0.9</annotation></semantics></math>
+and false-positive probability
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.1</mn><annotation encoding="application/x-tex">0.1</annotation></semantics></math>.
+A perfect follow-up costs 30 currency units and avoids a loss of 100 on
+defective items. Should all double-positive items be inspected if only
+these marginal rates are known?</p>
+<p><strong>Solution.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>∈</mo><mrow><mo form="prefix" stretchy="true">[</mo><mn>0.8</mn><mo>,</mo><mn>0.9</mn><mo form="postfix" stretchy="true">]</mo></mrow></mrow><annotation encoding="application/x-tex">a\in[0.8,0.9]</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>∈</mo><mrow><mo form="prefix" stretchy="true">[</mo><mn>0</mn><mo>,</mo><mn>0.1</mn><mo form="postfix" stretchy="true">]</mo></mrow></mrow><annotation encoding="application/x-tex">b\in[0,0.1]</annotation></semantics></math>.
+Minimum posterior
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.04</mn><mi>/</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.04</mn><mo>+</mo><mn>0.095</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>8</mn><mi>/</mi><mn>27</mn><mo>≈</mo><mn>0.2963</mn></mrow><annotation encoding="application/x-tex">0.04/(0.04+0.095)=8/27\approx0.2963</annotation></semantics></math>,
+maximum
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math>.
+Conditional independence yields
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mn>0.81</mn><mo>,</mo><mi>b</mi><mo>=</mo><mn>0.01</mn></mrow><annotation encoding="application/x-tex">a=0.81,b=0.01</annotation></semantics></math>,
+posterior
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.81</mn><annotation encoding="application/x-tex">0.81</annotation></semantics></math>;
+perfect repetition yields
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>9</mn><mi>/</mi><mn>28</mn><mo>≈</mo><mn>0.3214</mn></mrow><annotation encoding="application/x-tex">9/28\approx0.3214</annotation></semantics></math>.
+Inspecting minimizes conditional expected loss if posterior exceeds
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.3</mn><annotation encoding="application/x-tex">0.3</annotation></semantics></math>.
+Since
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8</mn><mi>/</mi><mn>27</mn><mo>&lt;</mo><mn>0.3</mn><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">8/27&lt;0.3&lt;1</annotation></semantics></math>,
+neither action is uniformly better. At equality both expected losses
+coincide. Collect paired test outcomes separately for confirmed
+defective and nondefective items; do not estimate conditional dependence
+using pooled positives alone. The economic decision is illustrative, not
+a real safety protocol.</p>
+<h3 id="technology-and-independent-validation">5. Technology and
+independent validation</h3>
+<p>All three workflows use ordinary arithmetic rather than an assumed
+binomial law. On TI-Nspire CX II, open Calculator or Lists &amp;
+Spreadsheet, assign the four masses to a list, and evaluate their sum
+and the weighted sum of counts
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>2</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(2,1,1,0)</annotation></semantics></math>.
+On Casio fx-CG50, use RUN-MAT for the four entries and their sums; use
+STAT lists for weighted checks. On TI-84 Plus CE, enter masses in L1 and
+counts in L2 via STAT EDIT; evaluate <code>sum(L1)</code>,
+<code>sum(L1*L2)</code>, and <code>sum(L1*L2^2)-sum(L1*L2)^2</code>. On
+each machine check that endpoint masses are nonnegative and totals equal
+1 before comparing risks. These proposed workflows have not been tested
+on physical devices; menus can vary by OS.</p>
+<p>For validation, compare joint positive rates in a new independently
+sampled, labelled batch with the assumed
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>,</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">a,b</annotation></semantics></math>.
+Observed rates outside the claimed deterministic feasible interval may
+reflect sampling variability or inaccurate marginals, not automatically
+a contradiction in a finite sample. Distinguish a population identity
+from a sampling estimate. No copyrighted exam items or unverified
+historical locators are included.</p>
+<h2 id="ch17-independent-practice-and-solutions">CH17 | Independent
+practice and solutions</h2>
+<p><strong>V-TALENT · V2.0.32 · Original questions; all sharp-bound
+proofs are enrichment.</strong> Attempt before revealing solutions.
+A/B/C indicates increasing reasoning demand.</p>
+<h2 id="independent-practice">Independent practice</h2>
+<p><strong>17.P11 (A; SL connection).</strong> Two events have
+probabilities 0.8 and 0.6. Find the feasible range of their intersection
+and union; construct a joint table for each endpoint.</p>
+<p><strong>17.P12 (B; AHL connection).</strong> For the same marginals,
+find the mean and sharp variance range of the number of events. Compare
+independent events. Is a binomial distribution appropriate?</p>
+<p><strong>17.P13 (B; enrichment).</strong> A defect rate is 0.2. Two
+tests each have sensitivity 0.8 and false-positive rate 0.2. Find sharp
+bounds on the defect probability given two positives. Compare
+conditional independence. Can a threshold of 0.5 justify a uniform
+decision?</p>
+<p><strong>17.P14 (C; enrichment).</strong> Both tests always disagree
+within defective items (exactly one positive), while both have marginal
+positive rates 0.5 within defective items. Among nondefective items
+neither ever tests positive. Is the posterior given two positives zero,
+one or undefined? Explain what a recorded double positive implies under
+an error-free observation assumption.</p>
+<p><strong>17.P15 (C; P3-style enrichment).</strong> For two sensors,
+use
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>0.4</mn><mo>,</mo><mi>q</mi><mo>=</mo><mn>0.7</mn></mrow><annotation encoding="application/x-tex">p=0.4,q=0.7</annotation></semantics></math>.
+Loss is 50 currency units per fault, plus 100 additional units if both
+occur. (a) Derive the expected loss as a function of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>.
+(b) Find its sharp range and independence value. (c) A replacement
+eliminates both faults at fixed cost 85. Find when replacement is
+preferable. (d) A new population joint rate is reported as 0.45;
+diagnose this claim, then distinguish it from a finite-sample estimate
+with previously estimated marginals.</p>
+<details><summary>Reveal solutions after attempting the problems</summary><h2 id="complete-solutions">Complete solutions</h2>
+<p><strong>17.P11.</strong> Nonnegative atoms imply
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.4</mn><mo>≤</mo><mi>t</mi><mo>≤</mo><mn>0.6</mn></mrow><annotation encoding="application/x-tex">0.4\le t\le0.6</annotation></semantics></math>;
+union
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.4</mn><mo>−</mo><mi>t</mi></mrow><annotation encoding="application/x-tex">1.4-t</annotation></semantics></math>
+ranges from 0.8 to 1. Endpoint tables in the order both/A only/B
+only/neither are
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.4</mn><mo>,</mo><mn>0.4</mn><mo>,</mo><mn>0.2</mn><mo>,</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(0.4,0.4,0.2,0)</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.6</mn><mo>,</mo><mn>0.2</mn><mo>,</mo><mn>0</mn><mo>,</mo><mn>0.2</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(0.6,0.2,0,0.2)</annotation></semantics></math>.
+Each sums to 1 and has the required marginals.</p>
+<p><strong>17.P12.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>X</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>1.4</mn></mrow><annotation encoding="application/x-tex">E(X)=1.4</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mrow><mo form="prefix" stretchy="true">(</mo><msup><mi>X</mi><mn>2</mn></msup><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>1.4</mn><mo>+</mo><mn>2</mn><mi>t</mi></mrow><annotation encoding="application/x-tex">E(X^2)=1.4+2t</annotation></semantics></math>,
+variance
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>2</mn><mi>t</mi><mo>−</mo><mn>0.56</mn></mrow><annotation encoding="application/x-tex">=2t-0.56</annotation></semantics></math>;
+range
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">[</mo><mn>0.24</mn><mo>,</mo><mn>0.64</mn><mo form="postfix" stretchy="true">]</mo></mrow><annotation encoding="application/x-tex">[0.24,0.64]</annotation></semantics></math>.
+Independence
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mn>0.48</mn></mrow><annotation encoding="application/x-tex">t=0.48</annotation></semantics></math>
+gives 0.40, also
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.8</mn><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.2</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>+</mo><mn>0.6</mn><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.4</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">0.8(0.2)+0.6(0.4)</annotation></semantics></math>.
+Not binomial with two identically distributed trials: the individual
+success probabilities differ even if independent. At either endpoint
+dependence also invalidates the independent-trial assumption.</p>
+<p><strong>17.P13.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>∈</mo><mrow><mo form="prefix" stretchy="true">[</mo><mn>0.6</mn><mo>,</mo><mn>0.8</mn><mo form="postfix" stretchy="true">]</mo></mrow></mrow><annotation encoding="application/x-tex">a\in[0.6,0.8]</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>∈</mo><mrow><mo form="prefix" stretchy="true">[</mo><mn>0</mn><mo>,</mo><mn>0.2</mn><mo form="postfix" stretchy="true">]</mo></mrow></mrow><annotation encoding="application/x-tex">b\in[0,0.2]</annotation></semantics></math>.
+Minimum
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.12</mn><mi>/</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.12</mn><mo>+</mo><mn>0.16</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>3</mn><mi>/</mi><mn>7</mn></mrow><annotation encoding="application/x-tex">0.12/(0.12+0.16)=3/7</annotation></semantics></math>;
+maximum 1 (denominator positive). Independence gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.2</mn><msup><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.8</mn><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mi>/</mi><mrow><mo form="prefix" stretchy="true">[</mo><mn>0.2</mn><msup><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.8</mn><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>0.8</mn><msup><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.2</mn><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo form="postfix" stretchy="true">]</mo></mrow><mo>=</mo><mn>0.8</mn></mrow><annotation encoding="application/x-tex">0.2(0.8)^2/[0.2(0.8)^2+0.8(0.2)^2]=0.8</annotation></semantics></math>.
+Since the interval crosses 0.5, the marginals alone do not justify
+either uniform action at that threshold.</p>
+<p><strong>17.P14.</strong> Both stratum probabilities of two positives
+are zero, so the event has zero population probability. The conditional
+probability is undefined, not zero or one. A recorded double positive
+contradicts at least one exact population assumption if observations are
+error-free; otherwise investigate data recording or measurement error.
+There is no valid division by zero.</p>
+<p><strong>17.P15.</strong> (a) Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math>
+be the fault count and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>=</mo><mn>50</mn><mi>X</mi><mo>+</mo><mn>100</mn><msub><mn>𝟏</mn><mrow><mi>A</mi><mo>∩</mo><mi>B</mi></mrow></msub></mrow><annotation encoding="application/x-tex">Y=50X+100\mathbf{1}_{A\cap B}</annotation></semantics></math>
+the loss. Linearity gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>Y</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>55</mn><mo>+</mo><mn>100</mn><mi>t</mi></mrow><annotation encoding="application/x-tex">E(Y)=55+100t</annotation></semantics></math>
+currency units. (b) Since
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>∈</mo><mrow><mo form="prefix" stretchy="true">[</mo><mn>0.1</mn><mo>,</mo><mn>0.4</mn><mo form="postfix" stretchy="true">]</mo></mrow></mrow><annotation encoding="application/x-tex">t\in[0.1,0.4]</annotation></semantics></math>,
+the sharp range is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">[</mo><mn>65</mn><mo>,</mo><mn>95</mn><mo form="postfix" stretchy="true">]</mo></mrow><annotation encoding="application/x-tex">[65,95]</annotation></semantics></math>;
+independence gives 83. (c) Compare 85 with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>55</mn><mo>+</mo><mn>100</mn><mi>t</mi></mrow><annotation encoding="application/x-tex">55+100t</annotation></semantics></math>.
+Replace if
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>&gt;</mo><mn>0.3</mn></mrow><annotation encoding="application/x-tex">t&gt;0.3</annotation></semantics></math>,
+retain if
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>&lt;</mo><mn>0.3</mn></mrow><annotation encoding="application/x-tex">t&lt;0.3</annotation></semantics></math>,
+and at equality expected costs match. Neither choice dominates the whole
+interval. (d) A true joint probability of 0.45 exceeds the first
+marginal 0.4, so the exact claims cannot all hold. But estimates from
+different samples can differ because of sampling or measurement
+variation. In a single consistently coded sample, the empirical joint
+proportion cannot exceed either empirical marginal. Check common
+denominators and sampling frames before rejecting a model.</p>
+</details></section><section lang="vi" id="content-vi" hidden><h2 id="ch17-phụ-thuộc-xác-suất-đồng-thời-và-quyết-định-đáng-tin-cậy">CH17 |
+Phụ thuộc, xác suất đồng thời và quyết định đáng tin cậy</h2>
+<p><strong>V-TALENT · Mathematics AI SL/HL · V2.0.32 ·
+20/12/2026</strong></p>
+<p>Học liệu bổ sung, không thay thế CH17. SL 4.5–4.7 (2021): biến cố,
+xác suất có điều kiện, độc lập, phân phối rời rạc và kỳ vọng. AHL 4.14:
+biến đổi và tổ hợp tuyến tính biến ngẫu nhiên, gồm phương sai của các
+biến độc lập. Công thức phương sai tổng quát và các cận sắc dưới đây là
+mở rộng. Subject brief 2029 giữ xác suất và phân phối (D3–D4) ở cấp chủ
+đề; chưa xác nhận phạm vi thi chi tiết. Tất cả ví dụ tự biên soạn. A/B/C
+là mức độ tư duy, không phải ngưỡng điểm chính thức.</p>
+<h3 id="từ-xác-suất-biên-đến-phân-phối-đồng-thời">1. Từ xác suất biên
+đến phân phối đồng thời</h3>
+<p>Cho hai biến cố
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>,</mo><mi>B</mi></mrow><annotation encoding="application/x-tex">A,B</annotation></semantics></math>
+với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>A</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>p</mi></mrow><annotation encoding="application/x-tex">P(A)=p</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>B</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>q</mi></mrow><annotation encoding="application/x-tex">P(B)=q</annotation></semantics></math>,
+đặt
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mi>P</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>A</mi><mo>∩</mo><mi>B</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">t=P(A\cap B)</annotation></semantics></math>.
+Bốn xác suất của các trường hợp cả hai, chỉ A, chỉ B, không biến cố nào,
+lần lượt là</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">(</mo><mi>t</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>p</mi><mo>−</mo><mi>t</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>q</mi><mo>−</mo><mi>t</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>1</mn><mo>−</mo><mi>p</mi><mo>−</mo><mi>q</mi><mo>+</mo><mi>t</mi><mo form="postfix" stretchy="true">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">(t,\ p-t,\ q-t,\ 1-p-q+t).</annotation></semantics></math></p>
+<p>Tổng bằng một và mỗi xác suất phải không âm. Ngược lại, mọi bộ bốn
+không âm dạng này đều là phân phối đồng thời hợp lệ trên không gian bốn
+kết quả. Do đó khoảng khả thi sắc là</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>max</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mi>p</mi><mo>+</mo><mi>q</mi><mo>−</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>≤</mo><mi>t</mi><mo>≤</mo><mo>min</mo><mrow><mo form="prefix" stretchy="true">(</mo><mi>p</mi><mo>,</mo><mi>q</mi><mo form="postfix" stretchy="true">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">\max(0,p+q-1)\le t\le\min(p,q).</annotation></semantics></math></p>
+<p>Độc lập tương ứng đúng với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mi>p</mi><mi>q</mi></mrow><annotation encoding="application/x-tex">t=pq</annotation></semantics></math>;
+không thể suy ra từ các xác suất biên. Khi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">q&gt;0</annotation></semantics></math>,
+chia hai cận cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>
+để thu được cận sắc của
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>A</mi><mo>∣</mo><mi>B</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">P(A\mid B)</annotation></semantics></math>.
+Khi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">q=0</annotation></semantics></math>,
+xác suất có điều kiện không xác định, dù
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t=0</annotation></semantics></math>.</p>
+<h3 id="rủi-ro-của-số-biến-cố-và-tính-tuyến-tính-của-kỳ-vọng">2. Rủi ro
+của số biến cố và tính tuyến tính của kỳ vọng</h3>
+<p>Đặt
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mo>=</mo><msub><mn>𝟏</mn><mi>A</mi></msub><mo>+</mo><msub><mn>𝟏</mn><mi>B</mi></msub></mrow><annotation encoding="application/x-tex">X=\mathbf{1}_A+\mathbf{1}_B</annotation></semantics></math>
+là số biến cố xảy ra. Khi đó</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>X</mi><mo>=</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>1</mn><mo>−</mo><mi>p</mi><mo>−</mo><mi>q</mi><mo>+</mo><mi>t</mi><mo>,</mo><mspace width="1.0em"></mspace><mi>P</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>X</mi><mo>=</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>p</mi><mo>+</mo><mi>q</mi><mo>−</mo><mn>2</mn><mi>t</mi><mo>,</mo><mspace width="1.0em"></mspace><mi>P</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>X</mi><mo>=</mo><mn>2</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>t</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">P(X=0)=1-p-q+t,\quad P(X=1)=p+q-2t,\quad P(X=2)=t.</annotation></semantics></math></p>
+<p>Nhân mỗi xác suất với giá trị tương ứng thu được
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>X</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>p</mi><mo>+</mo><mi>q</mi></mrow><annotation encoding="application/x-tex">E(X)=p+q</annotation></semantics></math>,
+bất kể sự phụ thuộc. Bình phương giá trị trước khi nhân cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mrow><mo form="prefix" stretchy="true">(</mo><msup><mi>X</mi><mn>2</mn></msup><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>p</mi><mo>+</mo><mi>q</mi><mo>+</mo><mn>2</mn><mi>t</mi></mrow><annotation encoding="application/x-tex">E(X^2)=p+q+2t</annotation></semantics></math>.
+Suy ra</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>Var</mo><mrow><mo form="prefix" stretchy="true">(</mo><mi>X</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>p</mi><mo>+</mo><mi>q</mi><mo>+</mo><mn>2</mn><mi>t</mi><mo>−</mo><msup><mrow><mo form="prefix" stretchy="true">(</mo><mi>p</mi><mo>+</mo><mi>q</mi><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mi>.</mi></mrow><annotation encoding="application/x-tex">\operatorname{Var}(X)=p+q+2t-(p+q)^2.</annotation></semantics></math></p>
+<p>Phương sai tăng theo
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>,
+nên hai cận sắc đạt tại hai đầu khoảng trên. Với hai biến cố độc lập
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mi>p</mi><mi>q</mi></mrow><annotation encoding="application/x-tex">t=pq</annotation></semantics></math>,
+công thức rút gọn thành
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>−</mo><mi>p</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>+</mo><mi>q</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>−</mo><mi>q</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">p(1-p)+q(1-q)</annotation></semantics></math>.
+Với tổ hợp tuyến tính của hai biến ngẫu nhiên rời rạc hữu hạn, khai
+triển bình phương cho thêm số hạng hiệp phương sai
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>a</mi><mi>b</mi><mo>Cov</mo><mrow><mo form="prefix" stretchy="true">(</mo><mi>U</mi><mo>,</mo><mi>V</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">2ab\operatorname{Cov}(U,V)</annotation></semantics></math>
+trong
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>Var</mo><mrow><mo form="prefix" stretchy="true">(</mo><mi>a</mi><mi>U</mi><mo>+</mo><mi>b</mi><mi>V</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">\operatorname{Var}(aU+bV)</annotation></semantics></math>.
+Độc lập làm số hạng này bằng không; kỳ vọng vẫn tuyến tính khi không độc
+lập. Số đếm không có đơn vị; tổn thất tiền tệ có đơn vị tiền và phương
+sai có đơn vị tiền bình phương.</p>
+<h3 id="sàng-lọc-lặp-lại-khi-chưa-biết-tính-độc-lập">3. Sàng lọc lặp lại
+khi chưa biết tính độc lập</h3>
+<p>Gọi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math>
+là sản phẩm lỗi, với xác suất ban đầu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>&lt;</mo><mi>π</mi><mo>=</mo><mi>P</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>D</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">0&lt;\pi=P(D)&lt;1</annotation></semantics></math>.
+Hai phép sàng lọc có cùng xác suất dương tính có điều kiện
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>
+trong nhóm lỗi và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math>
+trong nhóm không lỗi. Đặt
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mi>P</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>+</mi><mo>+</mo><mi>∣</mi><mi>D</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">a=P(++\mid D)</annotation></semantics></math>
+và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>=</mo><mi>P</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>+</mi><mo>+</mo><mi>∣</mi><msup><mi>D</mi><mi>c</mi></msup><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">b=P(++\mid D^c)</annotation></semantics></math>.
+Áp dụng mục 1 trong từng nhóm:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>∈</mo><mrow><mo form="prefix" stretchy="true">[</mo><mo>max</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>2</mn><mi>s</mi><mo>−</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mi>s</mi><mo form="postfix" stretchy="true">]</mo></mrow><mo>,</mo><mspace width="2.0em"></mspace><mi>b</mi><mo>∈</mo><mrow><mo form="prefix" stretchy="true">[</mo><mo>max</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>2</mn><mi>f</mi><mo>−</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mi>f</mi><mo form="postfix" stretchy="true">]</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">a\in[\max(0,2s-1),s],\qquad b\in[\max(0,2f-1),f].</annotation></semantics></math></p>
+<p>Hai nhóm có thể có cấu trúc phụ thuộc khác nhau. Với mỗi cặp
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mi>a</mi><mo>,</mo><mi>b</mi><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(a,b)</annotation></semantics></math>
+trong hai khoảng, xây dựng bốn trường hợp trong từng nhóm rồi nhân trọng
+số
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>π</mi><annotation encoding="application/x-tex">\pi</annotation></semantics></math>
+và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mi>π</mi></mrow><annotation encoding="application/x-tex">1-\pi</annotation></semantics></math>.
+Vậy mọi cặp đều khả thi. Khi mẫu số dương,</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>D</mi><mo>∣</mo><mi>+</mi><mo>+</mo><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mfrac><mrow><mi>π</mi><mi>a</mi></mrow><mrow><mi>π</mi><mi>a</mi><mo>+</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>−</mo><mi>π</mi><mo form="postfix" stretchy="true">)</mo></mrow><mi>b</mi></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">P(D\mid ++)=\frac{\pi a}{\pi a+(1-\pi)b}.</annotation></semantics></math></p>
+<p>Phân thức không giảm theo
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>
+và không tăng theo
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>
+(chứng minh bằng nhân chéo các mẫu dương). Nếu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>a</mi><mo>min</mo></msub><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a_{\min}&gt;0</annotation></semantics></math>
+và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>b</mi><mo>max</mo></msub><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b_{\max}&gt;0</annotation></semantics></math>,
+cận dưới sắc đạt tại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>a</mi><mo>min</mo></msub><mo>,</mo><msub><mi>b</mi><mo>max</mo></msub><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(a_{\min},b_{\max})</annotation></semantics></math>;
+cận trên sắc đạt tại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>a</mi><mo>max</mo></msub><mo>,</mo><msub><mi>b</mi><mo>min</mo></msub><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(a_{\max},b_{\min})</annotation></semantics></math>.
+Với các trường hợp khác cần kiểm tra mẫu số dương trước khi dùng công
+thức tại góc. Xác suất hậu nghiệm không xác định khi biến cố điều kiện
+có xác suất bằng không. Đây là cận theo giả định mô hình, không phải
+khoảng tin cậy.</p>
+<h3 id="ví-dụ-có-lời-giải">4. Ví dụ có lời giải</h3>
+<h3 id="hai-lỗi-máy-b-liên-hệ-sl-mở-rộng">17.6 — Hai lỗi máy (B; liên hệ
+SL / mở rộng)</h3>
+<p>Hai cảm biến báo lỗi có xác suất biên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>0.4</mn></mrow><annotation encoding="application/x-tex">p=0.4</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><mn>0.7</mn></mrow><annotation encoding="application/x-tex">q=0.7</annotation></semantics></math>.
+Tìm khoảng xác suất cả hai, ít nhất một, và xác suất có điều kiện của
+cảm biến thứ nhất khi cảm biến thứ hai báo lỗi.</p>
+<p><strong>Lời giải.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.1</mn><mo>≤</mo><mi>t</mi><mo>≤</mo><mn>0.4</mn></mrow><annotation encoding="application/x-tex">0.1\le t\le0.4</annotation></semantics></math>.
+Xác suất hợp là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.1</mn><mo>−</mo><mi>t</mi></mrow><annotation encoding="application/x-tex">1.1-t</annotation></semantics></math>,
+nên thuộc
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">[</mo><mn>0.7</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">]</mo></mrow><annotation encoding="application/x-tex">[0.7,1]</annotation></semantics></math>.
+Xác suất có điều kiện là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mi>/</mi><mn>0.7</mn></mrow><annotation encoding="application/x-tex">t/0.7</annotation></semantics></math>,
+thuộc
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">[</mo><mn>1</mn><mi>/</mi><mn>7</mn><mo>,</mo><mn>4</mn><mi>/</mi><mn>7</mn><mo form="postfix" stretchy="true">]</mo></mrow><annotation encoding="application/x-tex">[1/7,4/7]</annotation></semantics></math>.
+Hai bảng biên đều hợp lệ:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.1</mn><mo>,</mo><mn>0.3</mn><mo>,</mo><mn>0.6</mn><mo>,</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(0.1,0.3,0.6,0)</annotation></semantics></math>
+và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.4</mn><mo>,</mo><mn>0</mn><mo>,</mo><mn>0.3</mn><mo>,</mo><mn>0.3</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(0.4,0,0.3,0.3)</annotation></semantics></math>.
+Nếu độc lập
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mn>0.28</mn></mrow><annotation encoding="application/x-tex">t=0.28</annotation></semantics></math>,
+hợp
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.82</mn><annotation encoding="application/x-tex">0.82</annotation></semantics></math>,
+có điều kiện
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.4</mn><annotation encoding="application/x-tex">0.4</annotation></semantics></math>.
+Không nhân xác suất khi chưa có căn cứ độc lập.</p>
+<h3 id="cùng-kỳ-vọng-số-lỗi-khác-rủi-ro-đuôi-b-liên-hệ-ahl">17.7 — Cùng
+kỳ vọng số lỗi, khác rủi ro đuôi (B; liên hệ AHL)</h3>
+<p>Với dữ liệu trên, tìm kỳ vọng, khoảng phương sai và xác suất không
+lỗi. So sánh trường hợp độc lập với hai biên.</p>
+<p><strong>Lời giải.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>X</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>1.1</mn></mrow><annotation encoding="application/x-tex">E(X)=1.1</annotation></semantics></math>
+và phương sai
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>2</mn><mi>t</mi><mo>−</mo><mn>0.11</mn></mrow><annotation encoding="application/x-tex">=2t-0.11</annotation></semantics></math>,
+thuộc
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">[</mo><mn>0.09</mn><mo>,</mo><mn>0.69</mn><mo form="postfix" stretchy="true">]</mo></mrow><annotation encoding="application/x-tex">[0.09,0.69]</annotation></semantics></math>.
+Nếu độc lập, phương sai
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.45</mn><annotation encoding="application/x-tex">0.45</annotation></semantics></math>.
+Xác suất không lỗi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>−</mo><mn>0.1</mn></mrow><annotation encoding="application/x-tex">t-0.1</annotation></semantics></math>
+nằm từ không đến
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.3</mn><annotation encoding="application/x-tex">0.3</annotation></semantics></math>
+(độc lập
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.18</mn><annotation encoding="application/x-tex">0.18</annotation></semantics></math>).
+Kiểm tra hai biên bằng phân phối số đếm. Cùng kỳ vọng vẫn có thể có rủi
+ro đuôi rất khác nhau.</p>
+<h3 id="quyết-định-sàng-lọc-vững-c-mở-rộng">17.8 — Quyết định sàng lọc
+vững (C; mở rộng)</h3>
+<p>Nhà máy có tỷ lệ lỗi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.05</mn><annotation encoding="application/x-tex">0.05</annotation></semantics></math>;
+mỗi phép thử có độ nhạy
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.9</mn><annotation encoding="application/x-tex">0.9</annotation></semantics></math>
+và xác suất dương giả
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.1</mn><annotation encoding="application/x-tex">0.1</annotation></semantics></math>.
+Kiểm tra tiếp hoàn hảo tốn 30 đơn vị tiền, tránh thiệt hại 100 với sản
+phẩm lỗi. Có nên kiểm tra tất cả sản phẩm dương tính hai lần nếu chỉ
+biết các tỷ lệ biên này?</p>
+<p><strong>Lời giải.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>∈</mo><mrow><mo form="prefix" stretchy="true">[</mo><mn>0.8</mn><mo>,</mo><mn>0.9</mn><mo form="postfix" stretchy="true">]</mo></mrow></mrow><annotation encoding="application/x-tex">a\in[0.8,0.9]</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>∈</mo><mrow><mo form="prefix" stretchy="true">[</mo><mn>0</mn><mo>,</mo><mn>0.1</mn><mo form="postfix" stretchy="true">]</mo></mrow></mrow><annotation encoding="application/x-tex">b\in[0,0.1]</annotation></semantics></math>.
+Hậu nghiệm thấp nhất
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.04</mn><mi>/</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.04</mn><mo>+</mo><mn>0.095</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>8</mn><mi>/</mi><mn>27</mn><mo>≈</mo><mn>0.2963</mn></mrow><annotation encoding="application/x-tex">0.04/(0.04+0.095)=8/27\approx0.2963</annotation></semantics></math>,
+cao nhất
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math>.
+Độc lập có điều kiện cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mn>0.81</mn><mo>,</mo><mi>b</mi><mo>=</mo><mn>0.01</mn></mrow><annotation encoding="application/x-tex">a=0.81,b=0.01</annotation></semantics></math>,
+hậu nghiệm
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.81</mn><annotation encoding="application/x-tex">0.81</annotation></semantics></math>;
+lặp lại hoàn toàn cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>9</mn><mi>/</mi><mn>28</mn><mo>≈</mo><mn>0.3214</mn></mrow><annotation encoding="application/x-tex">9/28\approx0.3214</annotation></semantics></math>.
+Kiểm tra tối thiểu hóa tổn thất kỳ vọng có điều kiện nếu hậu nghiệm lớn
+hơn
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.3</mn><annotation encoding="application/x-tex">0.3</annotation></semantics></math>.
+Vì
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8</mn><mi>/</mi><mn>27</mn><mo>&lt;</mo><mn>0.3</mn><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">8/27&lt;0.3&lt;1</annotation></semantics></math>,
+không hành động nào tốt hơn trong mọi trường hợp. Dấu bằng cho hai tổn
+thất kỳ vọng bằng nhau. Thu thập kết quả cặp phép thử riêng trong nhóm
+đã xác nhận lỗi và không lỗi; không ước lượng phụ thuộc có điều kiện chỉ
+từ dữ liệu dương tính gộp. Quyết định kinh tế chỉ là minh họa, không
+phải quy trình an toàn thực tế.</p>
+<h3 id="công-nghệ-và-kiểm-định-độc-lập">5. Công nghệ và kiểm định độc
+lập</h3>
+<p>Cả ba quy trình dùng số học thông thường, không giả định phân phối
+nhị thức. Trên TI-Nspire CX II, mở Calculator hoặc Lists &amp;
+Spreadsheet, gán bốn xác suất vào danh sách, tính tổng và tổng có trọng
+số với số đếm
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>2</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(2,1,1,0)</annotation></semantics></math>.
+Trên Casio fx-CG50, dùng RUN-MAT cho bốn giá trị và tổng; dùng danh sách
+STAT để kiểm tra có trọng số. Trên TI-84 Plus CE, nhập xác suất vào L1
+và số đếm vào L2 qua STAT EDIT; tính <code>sum(L1)</code>,
+<code>sum(L1*L2)</code>, và <code>sum(L1*L2^2)-sum(L1*L2)^2</code>. Trên
+mỗi máy kiểm tra xác suất biên không âm, tổng bằng 1 trước khi so sánh
+rủi ro. Đây là quy trình đề xuất chưa thử trên máy thật; menu có thể
+thay đổi theo hệ điều hành.</p>
+<p>Để kiểm định, so sánh tỷ lệ cùng dương tính trong lô mới được lấy mẫu
+độc lập và có nhãn lỗi với giả định
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>,</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">a,b</annotation></semantics></math>.
+Tỷ lệ quan sát ngoài khoảng khả thi tất định có thể do biến động lấy mẫu
+hoặc xác suất biên không chính xác, không tự động là mâu thuẫn trong mẫu
+hữu hạn. Phân biệt đồng nhất thức tổng thể và ước lượng mẫu. Không sử
+dụng đề thi có bản quyền hoặc locator lịch sử chưa xác minh.</p>
+<h2 id="ch17-bài-luyện-độc-lập-và-lời-giải">CH17 | Bài luyện độc lập và
+lời giải</h2>
+<p><strong>V-TALENT · V2.0.32 · Bài tự biên soạn; chứng minh cận sắc là
+mở rộng.</strong> Tự làm trước khi mở lời giải. A/B/C chỉ độ khó tư duy
+tăng dần.</p>
+<h2 id="bài-luyện-độc-lập">Bài luyện độc lập</h2>
+<p><strong>17.P11 (A; liên hệ SL).</strong> Hai biến cố có xác suất 0.8
+và 0.6. Tìm khoảng khả thi của xác suất giao và hợp; lập bảng đồng thời
+tại mỗi biên.</p>
+<p><strong>17.P12 (B; liên hệ AHL).</strong> Với các xác suất biên trên,
+tìm kỳ vọng và khoảng phương sai sắc của số biến cố. So sánh khi độc
+lập. Có phù hợp với phân phối nhị thức không?</p>
+<p><strong>17.P13 (B; mở rộng).</strong> Tỷ lệ lỗi 0.2. Hai phép thử đều
+có độ nhạy 0.8 và tỷ lệ dương giả 0.2. Tìm cận sắc của xác suất lỗi khi
+hai lần dương. So sánh khi độc lập có điều kiện. Ngưỡng 0.5 có đủ để
+quyết định thống nhất không?</p>
+<p><strong>17.P14 (C; mở rộng).</strong> Trong nhóm lỗi, hai phép thử
+luôn trái kết quả (đúng một dương), mỗi phép có tỷ lệ dương biên 0.5.
+Trong nhóm không lỗi, cả hai không bao giờ dương. Hậu nghiệm khi hai lần
+dương bằng không, một hay không xác định? Giải thích ý nghĩa của một bản
+ghi hai lần dương nếu giả định quan sát không sai.</p>
+<p><strong>17.P15 (C; mở rộng P3-style).</strong> Với hai cảm biến, dùng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>0.4</mn><mo>,</mo><mi>q</mi><mo>=</mo><mn>0.7</mn></mrow><annotation encoding="application/x-tex">p=0.4,q=0.7</annotation></semantics></math>.
+Tổn thất 50 đơn vị tiền cho mỗi lỗi, cộng thêm 100 nếu cả hai lỗi. (a)
+Suy ra tổn thất kỳ vọng theo
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>.
+(b) Tìm khoảng sắc và giá trị khi độc lập. (c) Thay thiết bị loại bỏ cả
+hai lỗi, chi phí cố định 85. Tìm điều kiện nên thay. (d) Tỷ lệ giao tổng
+thể mới được báo cáo là 0.45; đánh giá tuyên bố này, rồi phân biệt với
+ước lượng mẫu hữu hạn khi các xác suất biên đã được ước lượng trước.</p>
+<details><summary>Mở lời giải sau khi tự làm bài</summary><h2 id="lời-giải-đầy-đủ">Lời giải đầy đủ</h2>
+<p><strong>17.P11.</strong> Tính không âm cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.4</mn><mo>≤</mo><mi>t</mi><mo>≤</mo><mn>0.6</mn></mrow><annotation encoding="application/x-tex">0.4\le t\le0.6</annotation></semantics></math>;
+hợp
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.4</mn><mo>−</mo><mi>t</mi></mrow><annotation encoding="application/x-tex">1.4-t</annotation></semantics></math>
+thuộc từ 0.8 đến 1. Hai bảng biên theo thứ tự cả hai/chỉ A/chỉ B/không
+biến cố là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.4</mn><mo>,</mo><mn>0.4</mn><mo>,</mo><mn>0.2</mn><mo>,</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(0.4,0.4,0.2,0)</annotation></semantics></math>
+và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.6</mn><mo>,</mo><mn>0.2</mn><mo>,</mo><mn>0</mn><mo>,</mo><mn>0.2</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(0.6,0.2,0,0.2)</annotation></semantics></math>.
+Tổng mỗi bảng bằng 1 và đúng xác suất biên yêu cầu.</p>
+<p><strong>17.P12.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>X</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>1.4</mn></mrow><annotation encoding="application/x-tex">E(X)=1.4</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mrow><mo form="prefix" stretchy="true">(</mo><msup><mi>X</mi><mn>2</mn></msup><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>1.4</mn><mo>+</mo><mn>2</mn><mi>t</mi></mrow><annotation encoding="application/x-tex">E(X^2)=1.4+2t</annotation></semantics></math>,
+phương sai
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>2</mn><mi>t</mi><mo>−</mo><mn>0.56</mn></mrow><annotation encoding="application/x-tex">=2t-0.56</annotation></semantics></math>;
+khoảng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">[</mo><mn>0.24</mn><mo>,</mo><mn>0.64</mn><mo form="postfix" stretchy="true">]</mo></mrow><annotation encoding="application/x-tex">[0.24,0.64]</annotation></semantics></math>.
+Khi độc lập
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mn>0.48</mn></mrow><annotation encoding="application/x-tex">t=0.48</annotation></semantics></math>,
+phương sai 0.40, cũng bằng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.8</mn><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.2</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>+</mo><mn>0.6</mn><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.4</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">0.8(0.2)+0.6(0.4)</annotation></semantics></math>.
+Không phải mô hình nhị thức hai phép thử cùng phân phối: xác suất thành
+công từng phép khác nhau kể cả khi độc lập. Tại hai biên, phụ thuộc còn
+vi phạm giả định độc lập.</p>
+<p><strong>17.P13.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>∈</mo><mrow><mo form="prefix" stretchy="true">[</mo><mn>0.6</mn><mo>,</mo><mn>0.8</mn><mo form="postfix" stretchy="true">]</mo></mrow></mrow><annotation encoding="application/x-tex">a\in[0.6,0.8]</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>∈</mo><mrow><mo form="prefix" stretchy="true">[</mo><mn>0</mn><mo>,</mo><mn>0.2</mn><mo form="postfix" stretchy="true">]</mo></mrow></mrow><annotation encoding="application/x-tex">b\in[0,0.2]</annotation></semantics></math>.
+Cận dưới
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.12</mn><mi>/</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.12</mn><mo>+</mo><mn>0.16</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>3</mn><mi>/</mi><mn>7</mn></mrow><annotation encoding="application/x-tex">0.12/(0.12+0.16)=3/7</annotation></semantics></math>;
+cận trên 1 (mẫu dương). Độc lập cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.2</mn><msup><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.8</mn><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mi>/</mi><mrow><mo form="prefix" stretchy="true">[</mo><mn>0.2</mn><msup><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.8</mn><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>0.8</mn><msup><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.2</mn><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo form="postfix" stretchy="true">]</mo></mrow><mo>=</mo><mn>0.8</mn></mrow><annotation encoding="application/x-tex">0.2(0.8)^2/[0.2(0.8)^2+0.8(0.2)^2]=0.8</annotation></semantics></math>.
+Vì khoảng chứa cả hai phía của 0.5, chỉ biết xác suất biên không đủ biện
+minh một hành động thống nhất theo ngưỡng đó.</p>
+<p><strong>17.P14.</strong> Xác suất hai lần dương trong cả hai nhóm đều
+bằng không, nên biến cố có xác suất tổng thể bằng không. Xác suất có
+điều kiện không xác định, không phải không hay một. Bản ghi hai lần
+dương mâu thuẫn với ít nhất một giả định tổng thể chính xác nếu quan sát
+không sai; nếu không, cần tìm sai sót ghi chép hay đo lường. Không được
+chia cho không.</p>
+<p><strong>17.P15.</strong> (a) Gọi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math>
+là số lỗi và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>=</mo><mn>50</mn><mi>X</mi><mo>+</mo><mn>100</mn><msub><mn>𝟏</mn><mrow><mi>A</mi><mo>∩</mo><mi>B</mi></mrow></msub></mrow><annotation encoding="application/x-tex">Y=50X+100\mathbf{1}_{A\cap B}</annotation></semantics></math>
+là tổn thất. Tính tuyến tính cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>Y</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>55</mn><mo>+</mo><mn>100</mn><mi>t</mi></mrow><annotation encoding="application/x-tex">E(Y)=55+100t</annotation></semantics></math>
+đơn vị tiền. (b) Vì
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>∈</mo><mrow><mo form="prefix" stretchy="true">[</mo><mn>0.1</mn><mo>,</mo><mn>0.4</mn><mo form="postfix" stretchy="true">]</mo></mrow></mrow><annotation encoding="application/x-tex">t\in[0.1,0.4]</annotation></semantics></math>,
+khoảng sắc
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">[</mo><mn>65</mn><mo>,</mo><mn>95</mn><mo form="postfix" stretchy="true">]</mo></mrow><annotation encoding="application/x-tex">[65,95]</annotation></semantics></math>;
+độc lập cho 83. (c) So sánh 85 với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>55</mn><mo>+</mo><mn>100</mn><mi>t</mi></mrow><annotation encoding="application/x-tex">55+100t</annotation></semantics></math>.
+Thay nếu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>&gt;</mo><mn>0.3</mn></mrow><annotation encoding="application/x-tex">t&gt;0.3</annotation></semantics></math>,
+giữ nếu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>&lt;</mo><mn>0.3</mn></mrow><annotation encoding="application/x-tex">t&lt;0.3</annotation></semantics></math>,
+dấu bằng cho chi phí kỳ vọng bằng nhau. Không phương án nào trội trên
+toàn khoảng. (d) Xác suất giao tổng thể 0.45 lớn hơn xác suất biên 0.4,
+nên các tuyên bố chính xác không thể đồng thời đúng. Nhưng các ước lượng
+từ mẫu khác nhau có thể chênh do biến động lấy mẫu hay đo lường. Trong
+một mẫu được mã hóa nhất quán, tỷ lệ giao thực nghiệm không thể vượt bất
+kỳ tỷ lệ biên thực nghiệm nào. Kiểm tra mẫu số chung và khung mẫu trước
+khi bác bỏ mô hình.</p>
+</details></section></div><footer><a href="https://www.ibo.org/university-admission/latest-curriculum-updates/dp-mathematics-applications-and-interpretation-updates/">Official IB curriculum update</a> · Original learning material, not official IB questions.</footer></main><script>for(const lang of ['en','vi'])document.getElementById(lang).addEventListener('click',()=>{document.documentElement.lang=lang;for(const l of ['en','vi']){document.getElementById('content-'+l).hidden=l!==lang;document.getElementById(l).setAttribute('aria-pressed',String(l===lang));}});</script></body></html>
