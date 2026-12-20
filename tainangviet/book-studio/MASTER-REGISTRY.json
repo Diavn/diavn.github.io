@@ -6,11 +6,11 @@
   "completion": {
     "planned_total": 32,
     "recovered_drafts": 2,
-    "internally_complete_new_standard": 10,
+    "internally_complete_new_standard": 11,
     "independent_reviewed": 0,
     "in_progress": 0,
     "planned_not_started": 19,
-    "integrated_compiled_drafts": 1,
+    "integrated_compiled_drafts": 0,
     "compiled_drafts": 0,
     "integrated_volume_drafts": 0,
     "final_volume_masters": 1
@@ -531,21 +531,22 @@
       ],
       "driving_question": "Why can samples disagree even when the world is unchanged?",
       "independent_transfer": "Use simulated sampling to distinguish individual variation from estimator uncertainty.",
-      "status": "integrated_compiled_draft",
-      "source_version": "V3.2B integrated A+B",
+      "status": "internal_QA_passed",
+      "source_version": "V3.2C reviewed",
       "artifact_names": [
         "VTalent_VOL02-C03_V32A_PartA_Private.zip",
-        "VTalent_VOL02-C03_V32B_Integrated_Private.zip"
+        "VTalent_VOL02-C03_V32B_Integrated_Private.zip",
+        "VTalent_VOL02-C03_V32C_Reviewed_Private.zip"
       ],
-      "internal_completion": false,
+      "internal_completion": true,
       "external_review": "pending",
-      "next_action": "Final academic/editorial review: sensitivity to wrong inclusion probabilities, zero joint inclusion and variance estimation, reconcile forward references; then VOL02-C04. Drive upload blocked; private Library readback matched.",
+      "next_action": "Preserve V3.2C; proceed to VOL02-C04. Private Library verified; Drive egress blocked; external expert and empirical review pending.",
       "evidence": {
-        "pages_en": 10,
-        "pages_vi": 10,
+        "pages_en": 12,
+        "pages_vi": 12,
         "supplemental_pages": 8,
-        "worked_examples": 12,
-        "graded_tasks": 13,
+        "worked_examples": 14,
+        "graded_tasks": 16,
         "prerequisite_tasks": 4,
         "figures": 4,
         "transfer_tasks": 2,
@@ -556,11 +557,16 @@
         "private_raw_readback_sha256_matched": true,
         "private_drive_owner_only_verified": false,
         "latest_drive_upload_verified": false,
-        "private_manifest_entries": 28,
+        "private_manifest_entries": 14,
         "scope": "Exact C02 V3.1C archive matched Drive metadata and 39 manifest entries; C05 source read from mounted V2.9D. New finite population correction proof, exact labelled sampling distribution, sampling plus measurement uncertainty, bias/MSE and separate museum transfer. 16192 assertions incl 2 seeded simulation diagnostics (10000 draws), 12 log checks. Six PDFs compiled twice; 16 pages contact sheets and two repaired figures enlarged. Private Library byte-exact readback; Drive egress blocked. Provisional design map; final chapter gate pending, no independent review or empirical validation.",
         "part_b_reference_document_checks": 12186,
         "prior_v32a_checks_rerun": 16192,
-        "part_b_scope": "Exact V3.2A archive retained; 23 original manifest entries matched. Adds stratified variance and allocation, cluster counterexample and correlated model, HT expectation and joint-inclusion variance, sharp bounded nonresponse, five examples, six solved tasks, diagram and second controlled transfer. 12186 finite/reference/document assertions; 16192 prior rerun. Six PDFs compiled twice; 24 new pages inspected via contact sheets. Private Library byte-exact readback matched. Drive rejected file reference. Final chapter gate pending; no external review or live release."
+        "part_b_scope": "Exact V3.2A archive retained; 23 original manifest entries matched. Adds stratified variance and allocation, cluster counterexample and correlated model, HT expectation and joint-inclusion variance, sharp bounded nonresponse, five examples, six solved tasks, diagram and second controlled transfer. 12186 finite/reference/document assertions; 16192 prior rerun. Six PDFs compiled twice; 24 new pages inspected via contact sheets. Private Library byte-exact readback matched. Drive rejected file reference. Final chapter gate pending; no external review or live release.",
+        "design_principles_mapped": 12,
+        "revision_reference_document_checks": 10510,
+        "prior_checks_rerun": 28378,
+        "revision_rendered_pages_inspected": 24,
+        "revision_scope": "Exact V3.2B and 28 prior manifest entries verified; two new solved examples and three exercises on fixed wrong inclusion probabilities, exact bias bound, two-unit separability impossibility proof and conservative variance estimation. 10510 new checks, 28378 previous rerun; 24 master pages inspected, both page 12 enlarged; two masters compiled twice. Existing 8 assessment/key pages retained in exact prior archive, not recompiled. Library byte-exact readback confirmed, 14 manifest entries checked locally; Drive egress blocked. Twelve principles mapped. Internal model-assisted QA only; no independent review or empirical validation."
       }
     },
     {
