@@ -8,10 +8,10 @@
     "recovered_drafts": 2,
     "internally_complete_new_standard": 14,
     "independent_reviewed": 0,
-    "in_progress": 0,
-    "planned_not_started": 16,
+    "in_progress": 1,
+    "planned_not_started": 15,
     "integrated_compiled_drafts": 0,
-    "compiled_drafts": 0,
+    "compiled_drafts": 1,
     "integrated_volume_drafts": 0,
     "final_volume_masters": 1
   },
@@ -721,12 +721,32 @@
       ],
       "driving_question": "Could another investigator reproduce your conclusion?",
       "independent_transfer": "Audit an unfamiliar claim, reconstruct its evidence chain and document revisions.",
-      "status": "planned",
-      "source_version": null,
-      "artifact_names": [],
+      "status": "compiled",
+      "source_version": "V3.6A Part A",
+      "artifact_names": [
+        "VTalent_VOL02-C07_V36A_PartA_Private.zip"
+      ],
       "internal_completion": false,
       "external_review": "pending",
-      "next_action": "Author after prerequisites"
+      "next_action": "Develop Part B: common-mode errors, audit coverage and uncertainty in verification decisions; integrate, complete 12-principle map and final chapter review.",
+      "evidence": {
+        "pages_en": 6,
+        "pages_vi": 6,
+        "supplemental_pages": 4,
+        "worked_examples": 6,
+        "graded_tasks": 8,
+        "prerequisite_tasks": 4,
+        "figures": 2,
+        "transfer_tasks": 1,
+        "reference_document_checks": 79569,
+        "rendered_pages_inspected": 16,
+        "private_package_uploaded": true,
+        "private_drive_owner_only_verified": true,
+        "private_raw_readback_sha256_matched": true,
+        "private_library_byte_readback": true,
+        "private_manifest_entries": 24,
+        "scope": "Exact mounted prerequisite C05 V3.4C and C06 V3.5C archives verified against 55 manifest entries; C06 fresh Drive metadata matched. Adds unit versus row weighting identity, sharp deletion sensitivity endpoints, median counterexample to invariance checks and partition-law characterization of mean. Six XeLaTeX PDFs compiled twice, 16 rendered pages inspected at montage scale; 79,569 finite reference assertions; separate 12-point controlled transfer and mentor key. Both private stores byte-identical readback and 24 manifest entries matched; owner-only metadata. Part A only, no full chapter gate or external validation."
+      }
     },
     {
       "id": "VOL02-C08",
