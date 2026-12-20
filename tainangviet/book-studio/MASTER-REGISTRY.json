@@ -8,10 +8,10 @@
     "recovered_drafts": 2,
     "internally_complete_new_standard": 12,
     "independent_reviewed": 0,
-    "in_progress": 0,
-    "planned_not_started": 18,
+    "in_progress": 1,
+    "planned_not_started": 17,
     "integrated_compiled_drafts": 0,
-    "compiled_drafts": 0,
+    "compiled_drafts": 1,
     "integrated_volume_drafts": 0,
     "final_volume_masters": 1
   },
@@ -625,12 +625,32 @@
       ],
       "driving_question": "When does a good fit stop being a useful prediction?",
       "independent_transfer": "Compare predictions on unseen cases and diagnose a model failure.",
-      "status": "planned",
-      "source_version": null,
-      "artifact_names": [],
+      "status": "compiled",
+      "source_version": "V3.4A Part A",
+      "artifact_names": [
+        "VTalent_VOL02-C05_V34A_PartA_Private.zip"
+      ],
       "internal_completion": false,
       "external_review": "pending",
-      "next_action": "Author after prerequisites"
+      "next_action": "Part B: leverage, prediction variance, validation uncertainty and distinct controlled transfer; integrate and conduct full chapter review.",
+      "evidence": {
+        "pages_en": 6,
+        "pages_vi": 6,
+        "supplemental_pages": 4,
+        "worked_examples": 7,
+        "graded_tasks": 8,
+        "prerequisite_tasks": 4,
+        "figures": 4,
+        "transfer_tasks": 1,
+        "reference_document_checks": 23934,
+        "rendered_pages_inspected": 16,
+        "private_package_uploaded": true,
+        "private_drive_owner_only_verified": true,
+        "private_raw_readback_sha256_matched": true,
+        "private_library_byte_readback": true,
+        "private_manifest_entries": 24,
+        "scope": "C03 V3.2C and Volume I V2.9D C02 TeX inspected; 202 prerequisite manifest entries matched. No-calculus OLS optimum certificate, residual orthogonality and R2, pooled slope reversal, competing unseen worlds, arbitrary unseen-value proof, group leakage, separate wetland transfer/key. 23934 finite exact and document checks; six PDFs compiled twice, 16 pages inspected as contact sheets, revised residual plot enlarged. Both private stores byte-exact readback matched. Part A only, no external review or live release."
+      }
     },
     {
       "id": "VOL02-C06",
