@@ -6,11 +6,11 @@
   "completion": {
     "planned_total": 32,
     "recovered_drafts": 2,
-    "internally_complete_new_standard": 13,
+    "internally_complete_new_standard": 14,
     "independent_reviewed": 0,
-    "in_progress": 1,
+    "in_progress": 0,
     "planned_not_started": 16,
-    "integrated_compiled_drafts": 1,
+    "integrated_compiled_drafts": 0,
     "compiled_drafts": 0,
     "integrated_volume_drafts": 0,
     "final_volume_masters": 1
@@ -673,24 +673,25 @@
       ],
       "driving_question": "Can the same observations support different causal stories?",
       "independent_transfer": "Draw competing causal structures and design evidence to distinguish them.",
-      "status": "compiled",
-      "source_version": "V3.5B integrated A+B",
+      "status": "internal_QA_passed",
+      "source_version": "V3.5C reviewed",
       "artifact_names": [
         "VTalent_VOL02-C06_V35A_PartA_Private.zip",
-        "VTalent_VOL02-C06_V35B_Integrated_Private.zip"
+        "VTalent_VOL02-C06_V35B_Integrated_Private.zip",
+        "VTalent_VOL02-C06_V35C_Reviewed_Private.zip"
       ],
-      "internal_completion": false,
+      "internal_completion": true,
       "external_review": "pending",
-      "next_action": "Final academic/editorial gate: unequal prior/loss decision rules, bounded outcome feasibility, transfer-distance audit, and 12-principle map; then VOL02-C07.",
+      "next_action": "Preserve reviewed chapter; proceed to VOL02-C07 Reproducibility, Integrity and AI Verification. Independent expert and empirical validation pending.",
       "evidence": {
-        "pages_en": 10,
-        "pages_vi": 10,
-        "supplemental_pages": 8,
-        "worked_examples": 10,
-        "graded_tasks": 14,
+        "pages_en": 13,
+        "pages_vi": 13,
+        "supplemental_pages": 12,
+        "worked_examples": 12,
+        "graded_tasks": 17,
         "prerequisite_tasks": 4,
-        "figures": 6,
-        "transfer_tasks": 2,
+        "figures": 7,
+        "transfer_tasks": 3,
         "reference_document_checks": 1011,
         "rendered_pages_inspected": 24,
         "private_package_uploaded": true,
@@ -700,7 +701,12 @@
         "private_manifest_entries": 28,
         "scope": "Exact V3.5A source SHA matched current private Drive metadata; 24 prior manifest entries matched. Adds factorial contrast, additive sensitivity identity and sharpness/positivity boundary, effect-modification counterexample, equal-prior decision rule and dependent repetitions, six solved tasks, separate virtual cache transfer/key. Six new PDFs compiled twice; 24 new rendered pages inspected at montage scale. 12,714 new rational checks and 1,011 prior checks rerun. Both private stores byte-exact raw readbacks and 28 manifest entries each, owner-only Drive metadata. Final chapter gate pending, no independent review or empirical validation.",
         "part_b_reference_document_checks": 12714,
-        "prior_checks_rerun": 1011
+        "prior_checks_rerun": 1011,
+        "design_principles_mapped": 12,
+        "revision_reference_document_checks": 10813,
+        "prior_b_checks_rerun": 12714,
+        "revision_rendered_pages_inspected": 30,
+        "revision_scope": "Exact V3.5B source matched fresh owner-only Drive metadata; all 28 prior manifest entries verified. New unequal prior/loss Bayes rule and ranking reversal; sharp bounded additive sensitivity interval with feasibility and sufficiency proof; three solved exercises and separate controlled virtual archive transfer/key. Six new XeLaTeX PDFs compiled twice; 30 pages inspected at contact-sheet scale; 10,813 new exact-rational assertions and 12,714 prior B assertions rerun; 12-principle map. Both private stores byte-exact readbacks and 28 manifest entries verified in each; owner-only Drive metadata. Model-assisted internal review, not independent expert review or empirical validation."
       }
     },
     {
