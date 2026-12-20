@@ -9,9 +9,9 @@
     "internally_complete_new_standard": 15,
     "independent_reviewed": 0,
     "in_progress": 0,
-    "planned_not_started": 15,
+    "planned_not_started": 14,
     "integrated_compiled_drafts": 0,
-    "compiled_drafts": 0,
+    "compiled_drafts": 1,
     "integrated_volume_drafts": 0,
     "final_volume_masters": 1
   },
@@ -771,12 +771,33 @@
       ],
       "driving_question": "What would make you change your mind?",
       "independent_transfer": "Complete a small safe inquiry with preregistered decision rules and a defended limitation.",
-      "status": "planned",
-      "source_version": null,
-      "artifact_names": [],
+      "status": "compiled_draft",
+      "source_version": "V3.7A Part A",
+      "artifact_names": [
+        "VTalent_VOL02-C08_V37A_PartA_Private.zip"
+      ],
       "internal_completion": false,
       "external_review": "pending",
-      "next_action": "Author after prerequisites"
+      "next_action": "Author Part B extended staged virtual investigation, uncertainty and rival-model revision, fresh controlled transfer, then final chapter gate and Volume II integration.",
+      "evidence": {
+        "pages_en": 6,
+        "pages_vi": 6,
+        "supplemental_pages": 6,
+        "worked_examples": 6,
+        "graded_tasks": 8,
+        "prerequisite_tasks": 4,
+        "figures": 3,
+        "transfer_tasks": 1,
+        "reference_document_checks": 14140,
+        "prerequisite_manifest_entries_verified": 124,
+        "rendered_pages_inspected": 18,
+        "private_package_uploaded": true,
+        "private_drive_owner_only_verified": true,
+        "private_raw_readback_sha256_matched": true,
+        "private_library_byte_readback": true,
+        "private_manifest_entries": 29,
+        "scope": "New Part A: common-offset sharp compatibility and disjointness criterion, closed-boundary counterexample, exact fixed and two-look sign decisions, descriptive vs inferential thresholds; six examples, eight solved exercises, four retrieval prompts, three diagrams, separate prospective plan/outcome and 20-point mentor key. 14,140 exact finite assertions, 124 prerequisite manifest entries matched; six XeLaTeX PDFs compiled twice, 18 final pages inspected at montage scale plus enlarged revised VI diagram. Both private stores byte-exact readback, owner-only Drive permissions, 29/29 manifest entries verified. Provisional 12-principle map, not a full-chapter gate. No independent expert or empirical validation."
+      }
     },
     {
       "id": "VOL03-C01",
