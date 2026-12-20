@@ -9,9 +9,9 @@
     "internally_complete_new_standard": 11,
     "independent_reviewed": 0,
     "in_progress": 0,
-    "planned_not_started": 19,
+    "planned_not_started": 18,
     "integrated_compiled_drafts": 0,
-    "compiled_drafts": 0,
+    "compiled_drafts": 1,
     "integrated_volume_drafts": 0,
     "final_volume_masters": 1
   },
@@ -581,12 +581,32 @@
       ],
       "driving_question": "What makes a difference scientifically meaningful?",
       "independent_transfer": "Interpret an effect with uncertainty, design limits and a meaningful threshold.",
-      "status": "planned",
-      "source_version": null,
-      "artifact_names": [],
+      "status": "compiled",
+      "source_version": "V3.3A Part A",
+      "artifact_names": [
+        "VTalent_VOL02-C04_V33A_PartA_Private.zip"
+      ],
       "internal_completion": false,
       "external_review": "pending",
-      "next_action": "Author after prerequisites"
+      "next_action": "Part B: unknown variance, t reference, power vs precision, TOST and simultaneous comparisons; integrate and review.",
+      "evidence": {
+        "pages_en": 6,
+        "pages_vi": 6,
+        "supplemental_pages": 4,
+        "worked_examples": 7,
+        "graded_tasks": 8,
+        "prerequisite_tasks": 4,
+        "figures": 4,
+        "transfer_tasks": 1,
+        "reference_document_checks": 11066,
+        "rendered_pages_inspected": 16,
+        "private_package_uploaded": true,
+        "private_drive_owner_only_verified": true,
+        "private_raw_readback_sha256_matched": true,
+        "private_library_byte_readback": true,
+        "private_manifest_entries": 25,
+        "scope": "Exact C01 V3.0B and C03 V3.2C mounted source hashes and 43/14 current manifest entries verified. Paired variance and marginal-pairing counterexample, exact sharp-null sign counting with zeros, known-SE normal coverage, practical threshold and conservative interval equivalence, precision planning. 11066 scripted checks; 6 XeLaTeX PDFs compiled twice, all 16 pages contact-sheet inspected. Private Drive owner-only metadata and byte-exact Drive/Library readbacks matched. Partial chapter, provisional 12-principle map; no external or empirical validation."
+      }
     },
     {
       "id": "VOL02-C05",
