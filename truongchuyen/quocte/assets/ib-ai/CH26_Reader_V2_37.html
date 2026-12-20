@@ -1,0 +1,951 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>V-TALENT | CH26 V2.0.37</title><style>body{font:1rem/1.65 system-ui,sans-serif;max-width:850px;margin:auto;padding:1.2rem;background:#fafaf8;color:#172b2b}article{border:1px solid #c7d5cf;border-radius:8px;padding:1rem;margin:1rem 0;background:#fff}h1,h2,h3{line-height:1.3}button,summary{cursor:pointer;font:inherit}button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #147a70;outline-offset:3px}math[display=block]{overflow-x:auto;max-width:100%;display:block}a{color:#0a5d59}[hidden]{display:none!important}header{border-bottom:3px solid #147a70;padding-bottom:1rem}</style></head><body><header><h1>V-TALENT | CH26</h1><button id="language" type="button">English</button> <a href="#ch26-v237">Study guide / Học liệu</a></header><main><div class="ch26-supplement" id="ch26-v237"><h2><span lang="vi" data-vi>Chuyên đề sâu V2.0.37</span><span lang="en" data-en hidden>Deep study V2.0.37</span></h2><article><h3><span lang="vi" data-vi>Phạm vi và mục tiêu</span><span lang="en" data-en hidden>Scope and learning goals</span></h3><div lang="vi" data-vi><p>Chương trình 2021 (đến tháng 11/2028): AHL 5.15 trường hướng, 5.16
+Euler và hệ phương trình, 5.17 giản đồ pha, 5.18 phương trình cấp hai.
+Học sinh SL có thể học phép lặp số như nội dung mở rộng, không phải yêu
+cầu thi SL. Từ tháng 5/2029, phương trình vi phân vẫn là chủ đề HL (E5);
+cần đối chiếu guide chi tiết trước khi xác nhận từng dạng thi. Các định
+lý ổn định, không âm và sai số dưới đây là mở rộng. A/B/C là mức độ yêu
+cầu tư duy, không phải mức điểm IB. Toàn bộ bài tập được biên soạn
+mới.</p>
+</div><div lang="en" data-en hidden><p>2021 syllabus (through November 2028): AHL 5.15 slope fields, 5.16
+Euler and coupled systems, 5.17 phase portraits, 5.18 second-order
+equations. SL students may use the arithmetic iteration as enrichment,
+not an SL examination requirement. From May 2029, differential equations
+remain an HL topic (E5); individual examination formats still require
+detailed guide verification. The stability, positivity and error
+theorems below are enrichment. A/B/C mean increasing cognitive demand,
+not official grades. All tasks are original.</p>
+</div></article><article><h3><span lang="vi" data-vi>Từ trường hướng đến quỹ đạo số</span><span lang="en" data-en hidden>From slope fields to a numerical trajectory</span></h3><div lang="vi" data-vi><p>Với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mi>′</mi><mo>=</mo><mi>F</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>,</mo><mi>z</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">z&#39;=F(t,z)</annotation></semantics></math>,
+xấp xỉ tiếp tuyến cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>z</mi><mrow><mi>j</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>=</mo><msub><mi>z</mi><mi>j</mi></msub><mo>+</mo><mi>h</mi><mi>F</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>t</mi><mi>j</mi></msub><mo>,</mo><msub><mi>z</mi><mi>j</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">z_{j+1}=z_j+hF(t_j,z_j)</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>t</mi><mrow><mi>j</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>=</mo><msub><mi>t</mi><mi>j</mi></msub><mo>+</mo><mi>h</mi></mrow><annotation encoding="application/x-tex">t_{j+1}=t_j+h</annotation></semantics></math>.
+Mọi thành phần của
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math>
+phải được tính từ cùng trạng thái cũ. Với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mi>″</mi><mo>=</mo><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>,</mo><mi>s</mi><mo>,</mo><mi>s</mi><mi>′</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">s&#39;&#39;=f(t,s,s&#39;)</annotation></semantics></math>,
+đặt
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>=</mo><mi>s</mi><mi>′</mi></mrow><annotation encoding="application/x-tex">v=s&#39;</annotation></semantics></math>
+rồi cập nhật đồng thời
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mi>s</mi><mo>,</mo><mi>v</mi><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(s,v)</annotation></semantics></math>.
+Trường hướng gắn độ dốc vô hướng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>,</mo><mi>y</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">F(t,y)</annotation></semantics></math>
+vào từng điểm
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>,</mo><mi>y</mi><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(t,y)</annotation></semantics></math>;
+giản đồ pha tự trị biểu diễn mặt phẳng trạng thái
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(x,y)</annotation></semantics></math>
+và vectơ
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mi>′</mi><mo>,</mo><mi>y</mi><mi>′</mi><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(x&#39;,y&#39;)</annotation></semantics></math>.
+Điểm cân bằng đòi hỏi mọi thành phần tốc độ bằng 0. Quỹ đạo số là dự báo
+của phương pháp rời rạc, không phải chứng minh mô hình liên tục.</p>
+</div><div lang="en" data-en hidden><p>For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mi>′</mi><mo>=</mo><mi>F</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>,</mo><mi>z</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">z&#39;=F(t,z)</annotation></semantics></math>,
+the tangent approximation gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>z</mi><mrow><mi>j</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>=</mo><msub><mi>z</mi><mi>j</mi></msub><mo>+</mo><mi>h</mi><mi>F</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>t</mi><mi>j</mi></msub><mo>,</mo><msub><mi>z</mi><mi>j</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">z_{j+1}=z_j+hF(t_j,z_j)</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>t</mi><mrow><mi>j</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>=</mo><msub><mi>t</mi><mi>j</mi></msub><mo>+</mo><mi>h</mi></mrow><annotation encoding="application/x-tex">t_{j+1}=t_j+h</annotation></semantics></math>.
+Every component of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math>
+must be evaluated at the same old state. For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mi>″</mi><mo>=</mo><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>,</mo><mi>s</mi><mo>,</mo><mi>s</mi><mi>′</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">s&#39;&#39;=f(t,s,s&#39;)</annotation></semantics></math>,
+let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>=</mo><mi>s</mi><mi>′</mi></mrow><annotation encoding="application/x-tex">v=s&#39;</annotation></semantics></math>
+and update
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mi>s</mi><mo>,</mo><mi>v</mi><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(s,v)</annotation></semantics></math>
+simultaneously. A slope field attaches the scalar slope
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>,</mo><mi>y</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">F(t,y)</annotation></semantics></math>
+to each point
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>,</mo><mi>y</mi><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(t,y)</annotation></semantics></math>;
+an autonomous phase portrait instead represents the state plane
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(x,y)</annotation></semantics></math>
+and vectors
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mi>′</mi><mo>,</mo><mi>y</mi><mi>′</mi><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(x&#39;,y&#39;)</annotation></semantics></math>.
+A stationary point requires every component to vanish. A numerical
+trajectory is a prediction of the discretization, not proof of the
+continuous model.</p>
+</div></article><article><h3><span lang="vi" data-vi>Định lý 1: tính khả thi vật lý trong mạng kín</span><span lang="en" data-en hidden>Theorem 1: physical admissibility in a closed network</span></h3><div lang="vi" data-vi><p>Cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo>∈</mo><msup><mi>ℝ</mi><mi>m</mi></msup></mrow><annotation encoding="application/x-tex">z\in\mathbb R^m</annotation></semantics></math>
+là lượng vật chất (kg),
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mi>′</mi><mo>=</mo><mi>A</mi><mi>z</mi></mrow><annotation encoding="application/x-tex">z&#39;=Az</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>A</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">A_{ij}\geq0</annotation></semantics></math>
+khi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi><mo>≠</mo><mi>j</mi></mrow><annotation encoding="application/x-tex">i\ne j</annotation></semantics></math>
+và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>∑</mo><mi>i</mi></msub><msub><mi>A</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\sum_i A_{ij}=0</annotation></semantics></math>
+với mọi cột
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math>.
+Hệ số ngoài đường chéo
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>A</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><annotation encoding="application/x-tex">A_{ij}</annotation></semantics></math>
+biểu thị tốc độ chuyển từ
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math>
+sang
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math>;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mi>j</mi></msub><mo>=</mo><mi>−</mi><msub><mi>A</mi><mrow><mi>j</mi><mi>j</mi></mrow></msub></mrow><annotation encoding="application/x-tex">r_j=-A_{jj}</annotation></semantics></math>
+là tổng tốc độ thoát (phút nghịch đảo). Với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">h&gt;0</annotation></semantics></math>,
+Euler hiện bảo toàn tổng khối lượng với mọi trạng thái. Phương pháp bảo
+toàn tính không âm với mọi trạng thái không âm khi và chỉ khi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><msub><mi>r</mi><mi>j</mi></msub><mo>≤</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">hr_j\leq1</annotation></semantics></math>
+với mọi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math>.
+Nếu mọi tốc độ bằng 0 thì mọi bước đều khả thi.</p>
+<p>Chứng minh. Đặt
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mi>I</mi><mo>+</mo><mi>h</mi><mi>A</mi></mrow><annotation encoding="application/x-tex">P=I+hA</annotation></semantics></math>.
+Tổng mỗi cột bằng 1 nên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>𝟏</mn><mi>T</mi></msup><mi>P</mi><mi>z</mi><mo>=</mo><msup><mn>𝟏</mn><mi>T</mi></msup><mi>z</mi></mrow><annotation encoding="application/x-tex">\mathbf1^TPz=\mathbf1^Tz</annotation></semantics></math>.
+Các phần tử ngoài đường chéo không âm; phần tử đường chéo là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mi>h</mi><msub><mi>r</mi><mi>j</mi></msub></mrow><annotation encoding="application/x-tex">1-hr_j</annotation></semantics></math>.
+Nếu tất cả không âm thì
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mi>z</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">Pz\geq0</annotation></semantics></math>
+với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">z\geq0</annotation></semantics></math>.
+Ngược lại, đặt toàn bộ khối lượng tại ngăn
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math>;
+nếu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><msub><mi>r</mi><mi>j</mi></msub><mo>&gt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">hr_j&gt;1</annotation></semantics></math>
+thì lượng vật chất ở ngăn đó sau một bước âm. Do đó kiểm tra một trạng
+thái đầu không đủ để chứng minh tính khả thi phổ quát.</p>
+<p>Khi bước thỏa điều kiện trên,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="postfix">∥</mo><mi>P</mi><mi>v</mi><msub><mo stretchy="false" form="postfix">∥</mo><mn>1</mn></msub><mo>≤</mo><mo stretchy="false" form="postfix">∥</mo><mi>v</mi><msub><mo stretchy="false" form="postfix">∥</mo><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">\|Pv\|_1\leq\|v\|_1</annotation></semantics></math>
+với mọi vectơ có dấu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>,
+theo bất đẳng thức tam giác và tổng cột bằng 1. Đây là tính không khuếch
+đại, không nhất thiết hội tụ nghiêm. Bảo toàn tổng không loại trừ lượng
+âm; không âm không bảo đảm chính xác. Quy ước vectơ cột nhất quán với
+CH21.</p>
+</div><div lang="en" data-en hidden><p>Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo>∈</mo><msup><mi>ℝ</mi><mi>m</mi></msup></mrow><annotation encoding="application/x-tex">z\in\mathbb R^m</annotation></semantics></math>
+be amounts of material in kg, with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mi>′</mi><mo>=</mo><mi>A</mi><mi>z</mi></mrow><annotation encoding="application/x-tex">z&#39;=Az</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>A</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">A_{ij}\geq0</annotation></semantics></math>
+for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi><mo>≠</mo><mi>j</mi></mrow><annotation encoding="application/x-tex">i\ne j</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>∑</mo><mi>i</mi></msub><msub><mi>A</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\sum_i A_{ij}=0</annotation></semantics></math>
+for each column
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math>.
+The off-diagonal rate
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>A</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><annotation encoding="application/x-tex">A_{ij}</annotation></semantics></math>
+transfers material from
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math>
+to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math>;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mi>j</mi></msub><mo>=</mo><mi>−</mi><msub><mi>A</mi><mrow><mi>j</mi><mi>j</mi></mrow></msub></mrow><annotation encoding="application/x-tex">r_j=-A_{jj}</annotation></semantics></math>
+is the total exit rate (per minute). For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">h&gt;0</annotation></semantics></math>,
+explicit Euler preserves total mass for every state. It preserves
+nonnegativity for every nonnegative state if and only if
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><msub><mi>r</mi><mi>j</mi></msub><mo>≤</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">hr_j\leq1</annotation></semantics></math>
+for every
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math>.
+If all rates vanish, every step is admissible.</p>
+<p>Proof. Write
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mi>I</mi><mo>+</mo><mi>h</mi><mi>A</mi></mrow><annotation encoding="application/x-tex">P=I+hA</annotation></semantics></math>.
+Its columns sum to 1, so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>𝟏</mn><mi>T</mi></msup><mi>P</mi><mi>z</mi><mo>=</mo><msup><mn>𝟏</mn><mi>T</mi></msup><mi>z</mi></mrow><annotation encoding="application/x-tex">\mathbf1^TPz=\mathbf1^Tz</annotation></semantics></math>.
+The off-diagonal entries are nonnegative; the diagonal entries are
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mi>h</mi><msub><mi>r</mi><mi>j</mi></msub></mrow><annotation encoding="application/x-tex">1-hr_j</annotation></semantics></math>.
+If they are all nonnegative,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mi>z</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">Pz\geq0</annotation></semantics></math>
+for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">z\geq0</annotation></semantics></math>.
+Conversely, choose all mass in compartment
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math>;
+if
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><msub><mi>r</mi><mi>j</mi></msub><mo>&gt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">hr_j&gt;1</annotation></semantics></math>,
+the next value in that compartment is negative. Thus checking only one
+initial state cannot establish universal admissibility.</p>
+<p>Under this step restriction,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="postfix">∥</mo><mi>P</mi><mi>v</mi><msub><mo stretchy="false" form="postfix">∥</mo><mn>1</mn></msub><mo>≤</mo><mo stretchy="false" form="postfix">∥</mo><mi>v</mi><msub><mo stretchy="false" form="postfix">∥</mo><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">\|Pv\|_1\leq\|v\|_1</annotation></semantics></math>
+for all signed vectors
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>,
+by the triangle inequality and the unit column sums. This is
+non-expansion, not necessarily strict convergence. Conservation alone
+permits negative amounts; nonnegativity alone does not ensure accuracy.
+The column convention agrees with CH21.</p>
+</div></article><article><h3><span lang="vi" data-vi>Định lý 2: chứng nhận sai số toàn cục</span><span lang="en" data-en hidden>Theorem 2: certified global error</span></h3><div lang="vi" data-vi><p>Giả sử nghiệm đúng tồn tại trên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>0</mn><mo>,</mo><mi>T</mi><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[0,T]</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mi>n</mi><mi>h</mi></mrow><annotation encoding="application/x-tex">T=nh</annotation></semantics></math>,
+và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>max</mo><mrow><mn>0</mn><mo>≤</mo><mi>t</mi><mo>≤</mo><mi>T</mi></mrow></msub><mo stretchy="false" form="postfix">∥</mo><mi>z</mi><mi>″</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><msub><mo stretchy="false" form="postfix">∥</mo><mn>1</mn></msub><mo>≤</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">\max_{0\leq t\leq T}\|z&#39;&#39;(t)\|_1\leq K</annotation></semantics></math>.
+Gọi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Z</mi><mi>j</mi></msub><annotation encoding="application/x-tex">Z_j</annotation></semantics></math>
+là dãy Euler với điều kiện đầu chính xác. Khi bước thỏa Định lý 1,
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="postfix">∥</mo><msub><mi>Z</mi><mi>n</mi></msub><mo>−</mo><mi>z</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>T</mi><mo stretchy="true" form="postfix">)</mo></mrow><msub><mo stretchy="false" form="postfix">∥</mo><mn>1</mn></msub><mo>≤</mo><mfrac displaystyle="false"><mn>1</mn><mn>2</mn></mfrac><mi>K</mi><mi>T</mi><mi>h</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">\|Z_n-z(T)\|_1\leq \tfrac12 KTh.</annotation></semantics></math>
+Chứng minh. Tích phân đạo hàm hai lần:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>+</mo><mi>h</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>P</mi><mi>z</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><msubsup><mo>∫</mo><mn>0</mn><mi>h</mi></msubsup><mrow><mo stretchy="true" form="prefix">(</mo><mi>h</mi><mo>−</mo><mi>u</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>z</mi><mi>″</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>+</mo><mi>u</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><mi>d</mi><mi>u</mi></mrow><annotation encoding="application/x-tex">z(t+h)=Pz(t)+\int_0^h(h-u)z&#39;&#39;(t+u)\,du</annotation></semantics></math>.
+Chuẩn của sai số một bước không vượt
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><msup><mi>h</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">Kh^2/2</annotation></semantics></math>.
+Với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>e</mi><mi>j</mi></msub><mo>=</mo><msub><mi>Z</mi><mi>j</mi></msub><mo>−</mo><mi>z</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>t</mi><mi>j</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">e_j=Z_j-z(t_j)</annotation></semantics></math>,
+tính không khuếch đại cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="postfix">∥</mo><msub><mi>e</mi><mrow><mi>j</mi><mo>+</mo><mn>1</mn></mrow></msub><msub><mo stretchy="false" form="postfix">∥</mo><mn>1</mn></msub><mo>≤</mo><mo stretchy="false" form="postfix">∥</mo><msub><mi>e</mi><mi>j</mi></msub><msub><mo stretchy="false" form="postfix">∥</mo><mn>1</mn></msub><mo>+</mo><mi>K</mi><msup><mi>h</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">\|e_{j+1}\|_1\leq\|e_j\|_1+Kh^2/2</annotation></semantics></math>.
+Cộng từ
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>e</mi><mn>0</mn></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">e_0=0</annotation></semantics></math>.
+Sai số ban đầu đóng góp không quá chuẩn ban đầu của nó. Với mạng kín có
+tổng khối lượng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math>,
+có thể lấy
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><mi>S</mi><mo stretchy="false" form="postfix">∥</mo><msup><mi>A</mi><mn>2</mn></msup><msub><mo stretchy="false" form="postfix">∥</mo><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">K=S\|A^2\|_1</annotation></semantics></math>,
+chuẩn ma trận cảm sinh là tổng trị tuyệt đối lớn nhất theo cột, do
+nghiệm liên tục luôn không âm và bảo toàn tổng (chẳng hạn
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>t</mi><mi>A</mi></mrow></msup><annotation encoding="application/x-tex">e^{tA}</annotation></semantics></math>
+là giới hạn các lũy thừa Euler không âm có tổng cột bằng 1). Cận có thể
+bảo thủ, không phải khoảng thống kê. Bước phải thỏa đồng thời điều kiện
+không âm và độ chính xác.</p>
+</div><div lang="en" data-en hidden><p>Suppose the exact solution exists on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>0</mn><mo>,</mo><mi>T</mi><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[0,T]</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mi>n</mi><mi>h</mi></mrow><annotation encoding="application/x-tex">T=nh</annotation></semantics></math>,
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>max</mo><mrow><mn>0</mn><mo>≤</mo><mi>t</mi><mo>≤</mo><mi>T</mi></mrow></msub><mo stretchy="false" form="postfix">∥</mo><mi>z</mi><mi>″</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><msub><mo stretchy="false" form="postfix">∥</mo><mn>1</mn></msub><mo>≤</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">\max_{0\leq t\leq T}\|z&#39;&#39;(t)\|_1\leq K</annotation></semantics></math>.
+Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Z</mi><mi>j</mi></msub><annotation encoding="application/x-tex">Z_j</annotation></semantics></math>
+be the Euler iterates from exact initial data. Under Theorem 1’s step
+restriction,
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="postfix">∥</mo><msub><mi>Z</mi><mi>n</mi></msub><mo>−</mo><mi>z</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>T</mi><mo stretchy="true" form="postfix">)</mo></mrow><msub><mo stretchy="false" form="postfix">∥</mo><mn>1</mn></msub><mo>≤</mo><mfrac displaystyle="false"><mn>1</mn><mn>2</mn></mfrac><mi>K</mi><mi>T</mi><mi>h</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">\|Z_n-z(T)\|_1\leq \tfrac12 KTh.</annotation></semantics></math>
+Proof. Integrate the derivative twice:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>+</mo><mi>h</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>P</mi><mi>z</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><msubsup><mo>∫</mo><mn>0</mn><mi>h</mi></msubsup><mrow><mo stretchy="true" form="prefix">(</mo><mi>h</mi><mo>−</mo><mi>u</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>z</mi><mi>″</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>+</mo><mi>u</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><mi>d</mi><mi>u</mi></mrow><annotation encoding="application/x-tex">z(t+h)=Pz(t)+\int_0^h(h-u)z&#39;&#39;(t+u)\,du</annotation></semantics></math>.
+The defect has norm at most
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><msup><mi>h</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">Kh^2/2</annotation></semantics></math>.
+For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>e</mi><mi>j</mi></msub><mo>=</mo><msub><mi>Z</mi><mi>j</mi></msub><mo>−</mo><mi>z</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>t</mi><mi>j</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">e_j=Z_j-z(t_j)</annotation></semantics></math>,
+non-expansion gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="postfix">∥</mo><msub><mi>e</mi><mrow><mi>j</mi><mo>+</mo><mn>1</mn></mrow></msub><msub><mo stretchy="false" form="postfix">∥</mo><mn>1</mn></msub><mo>≤</mo><mo stretchy="false" form="postfix">∥</mo><msub><mi>e</mi><mi>j</mi></msub><msub><mo stretchy="false" form="postfix">∥</mo><mn>1</mn></msub><mo>+</mo><mi>K</mi><msup><mi>h</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">\|e_{j+1}\|_1\leq\|e_j\|_1+Kh^2/2</annotation></semantics></math>.
+Sum from
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>e</mi><mn>0</mn></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">e_0=0</annotation></semantics></math>.
+Initial error adds at most its original norm. In a closed network with
+total mass
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math>,
+an explicit bound is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><mi>S</mi><mo stretchy="false" form="postfix">∥</mo><msup><mi>A</mi><mn>2</mn></msup><msub><mo stretchy="false" form="postfix">∥</mo><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">K=S\|A^2\|_1</annotation></semantics></math>,
+with induced matrix norm the largest absolute column sum, since the
+continuous solution remains nonnegative and conserves mass
+(e.g. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>t</mi><mi>A</mi></mrow></msup><annotation encoding="application/x-tex">e^{tA}</annotation></semantics></math>
+is the limit of nonnegative column-stochastic Euler powers). This may be
+conservative, and is not a statistical interval. A step must meet both
+the positivity and accuracy requirements.</p>
+</div></article><article><h3><span lang="vi" data-vi>Định lý 3: ổn định số không đồng nhất với ổn định vật lý</span><span lang="en" data-en hidden>Theorem 3: numerical stability is not physical stability</span></h3><div lang="vi" data-vi><p>Với hệ quay tắt dần
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mi>′</mi><mo>=</mo><mi>−</mi><mi>a</mi><mi>x</mi><mo>−</mo><mi>b</mi><mi>y</mi></mrow><annotation encoding="application/x-tex">x&#39;=-ax-by</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mi>′</mi><mo>=</mo><mi>b</mi><mi>x</mi><mo>−</mo><mi>a</mi><mi>y</mi></mrow><annotation encoding="application/x-tex">y&#39;=bx-ay</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a&gt;0</annotation></semantics></math>,
+bình phương bán kính đúng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><msup><mi>y</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">R=x^2+y^2</annotation></semantics></math>
+thỏa
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mi>′</mi><mo>=</mo><mi>−</mi><mn>2</mn><mi>a</mi><mi>R</mi></mrow><annotation encoding="application/x-tex">R&#39;=-2aR</annotation></semantics></math>.
+Euler nhân
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math>
+với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>a</mi><mi>h</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup><msup><mi>h</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">q=(1-ah)^2+b^2h^2</annotation></semantics></math>.
+Khai triển và so sánh với 1 cho thấy mọi quỹ đạo Euler khác gốc suy giảm
+khi và chỉ khi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>&lt;</mo><mi>h</mi><mo>&lt;</mo><mn>2</mn><mi>a</mi><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">0&lt;h&lt;2a/(a^2+b^2)</annotation></semantics></math>.
+Tại dấu bằng, bán kính số không đổi dù bán kính đúng giảm; vượt ngưỡng
+thì bán kính tăng. Nếu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mn>0</mn><mo>,</mo><mi>b</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a=0,b\ne0</annotation></semantics></math>,
+không có bước dương nào bảo toàn bán kính đúng. Kết quả suy ra bằng khai
+triển hai phép cập nhật đồng thời; các số hạng chéo triệt tiêu. Tổng
+quát hơn, mode riêng có trị riêng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math>
+được Euler nhân với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>+</mo><mi>h</mi><mi>λ</mi></mrow><annotation encoding="application/x-tex">1+h\lambda</annotation></semantics></math>.
+Với hệ chéo hóa được, mọi mode suy giảm nếu tất cả hệ số nhân có môđun
+nhỏ hơn 1. Giản đồ pha phải mô tả phương trình vi phân, không chỉ là đồ
+thị điểm Euler với bước thô.</p>
+</div><div lang="en" data-en hidden><p>For a damped rotation
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mi>′</mi><mo>=</mo><mi>−</mi><mi>a</mi><mi>x</mi><mo>−</mo><mi>b</mi><mi>y</mi></mrow><annotation encoding="application/x-tex">x&#39;=-ax-by</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mi>′</mi><mo>=</mo><mi>b</mi><mi>x</mi><mo>−</mo><mi>a</mi><mi>y</mi></mrow><annotation encoding="application/x-tex">y&#39;=bx-ay</annotation></semantics></math>
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a&gt;0</annotation></semantics></math>,
+the exact squared radius
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><msup><mi>y</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">R=x^2+y^2</annotation></semantics></math>
+satisfies
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mi>′</mi><mo>=</mo><mi>−</mi><mn>2</mn><mi>a</mi><mi>R</mi></mrow><annotation encoding="application/x-tex">R&#39;=-2aR</annotation></semantics></math>.
+Euler multiplies
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math>
+by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>a</mi><mi>h</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup><msup><mi>h</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">q=(1-ah)^2+b^2h^2</annotation></semantics></math>.
+Expanding and comparing with 1 gives decay of every nonzero Euler
+trajectory precisely when
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>&lt;</mo><mi>h</mi><mo>&lt;</mo><mn>2</mn><mi>a</mi><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">0&lt;h&lt;2a/(a^2+b^2)</annotation></semantics></math>.
+At equality the numerical radius is constant although the real one
+decays; above it the radius increases. If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mn>0</mn><mo>,</mo><mi>b</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a=0,b\ne0</annotation></semantics></math>,
+no positive step preserves the true radius. This follows directly by
+expanding both simultaneous updates; the cross terms cancel. More
+generally for an eigenmode with eigenvalue
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math>,
+Euler multiplies it by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>+</mo><mi>h</mi><mi>λ</mi></mrow><annotation encoding="application/x-tex">1+h\lambda</annotation></semantics></math>.
+For a diagonalizable system, all modes decay if every multiplier has
+modulus less than 1. A phase portrait must describe the differential
+equation, not merely a coarse plot of Euler points.</p>
+</div></article><article><h3><span lang="vi" data-vi>Thực hành GDC và quy trình kiểm định</span><span lang="en" data-en hidden>GDC laboratory and validation protocol</span></h3><div lang="vi" data-vi><p>Dùng cột A (thời gian), B (trạng thái thứ nhất), C (trạng thái thứ
+hai). Với E7 chọn
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>0</mn><mo>,</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">h=0,5</annotation></semantics></math>
+phút. Hàng 1: 0, 80, 20. Hàng 2: A2=A1+0.5;
+B2=B1+0.5<em>(-0.3</em>B1+0.1<em>C1);
+C2=C1+0.5</em>(0.3<em>B1-0.1</em>C1). Sao chép công thức xuống đến thời
+điểm 3. Hàng 2 phải là (0,5;69;31); tổng vẫn 100. Không dùng B2 trong
+công thức C2. Giữ toàn bộ độ chính xác rồi so sánh tại cùng thời điểm
+đích với bước giảm nửa và nghiệm đúng. Vẽ thời gian theo từng khối
+lượng; với giản đồ pha, vẽ B theo C (hai tọa độ trạng thái), không vẽ
+thời gian theo C.</p>
+<p>TI-Nspire CX II: tạo Lists &amp; Spreadsheet, dùng ô A1:C1, nhập công
+thức với dấu bằng đầu tiên rồi sao chép xuống; Data &amp; Statistics có
+thể vẽ các danh sách đã đặt tên. Casio fx-CG50: dùng ứng dụng
+Spreadsheet (MENU), nhập cùng ô đầu và công thức, sao chép xuống miền
+cần tính. TI-84 Plus CE: dùng phép nhân ma trận ở màn hình chính
+(MATRIX, EDIT); lưu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math>
+cấp hai vào [A] và vectơ cột trạng thái vào [B], rồi tính [A]*[B] và lưu
+cột kết quả trở lại [B] cho mỗi bước. Đếm số bước riêng; ghi thời gian
+và giá trị vào danh sách để vẽ. Tên menu và chế độ thi cho phép tùy OS
+và trung tâm; đây là quy trình đề xuất, chưa thử máy thật. Kiểm tra độc
+lập: bước đầu với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>0</mn><mo>,</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">h=0,5</annotation></semantics></math>
+cho (69;31) kg. Mô hình mạng kín không phải khẳng định về bể thật khi
+chưa hiệu chuẩn. Khi khảo sát vật lý, ghi tốc độ, đơn vị, điều kiện đầu,
+dung sai cảm biến, thời điểm kiểm định độc lập và phần dư trước khi chấp
+nhận mô hình.</p>
+</div><div lang="en" data-en hidden><p>Use columns A (time), B (first state), C (second state). For E7
+choose
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">h=0.5</annotation></semantics></math>
+min. Row 1: 0, 80, 20. Row 2: A2=A1+0.5;
+B2=B1+0.5<em>(-0.3</em>B1+0.1<em>C1);
+C2=C1+0.5</em>(0.3<em>B1-0.1</em>C1). Fill down to time 3. Row 2 must be
+(0.5,69,31); sum remains 100. Never use B2 in the formula for C2. Keep
+full precision, then compare at the same final time using half the step
+and the exact result. Plot time against each mass; for phase portraits
+plot B against C, not time against C.</p>
+<p>TI-Nspire CX II: create Lists &amp; Spreadsheet, use cells A1:C1,
+type formulas with an initial equals sign and fill down; Data &amp;
+Statistics can plot lists if named. Casio fx-CG50: use the Spreadsheet
+app (MENU), enter the same initial cells and formulas, fill the range
+down. TI-84 Plus CE: use matrix arithmetic on the home screen (MATRIX,
+EDIT); store the two-by-two
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math>
+as [A] and the state column as [B], then evaluate [A]*[B] and store the
+resulting column back in [B] for each step. Count iterations separately;
+record time and values in lists for plotting. Menu details and permitted
+examination modes vary by OS and centre; these workflows are proposed,
+not device-tested. Independent check: first step for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">h=0.5</annotation></semantics></math>
+is (69,31) kg. The model is a closed network, not a claim about real
+tanks without calibration. For a physical investigation, document rates,
+units, initial conditions, sensor tolerance, held-out times and
+residuals before accepting a model.</p>
+</div></article><article><h3><span lang="vi" data-vi>E6 | AHL — trường hướng và đối chiếu nghiệm đúng</span><span lang="en" data-en hidden>E6 | AHL — slope field and exact comparison</span></h3><div lang="vi" data-vi><p>Một trạng thái không thứ nguyên thỏa
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mi>′</mi><mo>=</mo><mn>1</mn><mo>−</mo><mi>y</mi></mrow><annotation encoding="application/x-tex">y&#39;=1-y</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">y(0)=3</annotation></semantics></math>,
+thời gian tính bằng phút. Phác hướng độ dốc so với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">y=1</annotation></semantics></math>
+và ước lượng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">y(1)</annotation></semantics></math>
+với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>0</mn><mo>,</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">h=0,5</annotation></semantics></math>.</p>
+</div><div lang="en" data-en hidden><p>A dimensionless state follows
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mi>′</mi><mo>=</mo><mn>1</mn><mo>−</mo><mi>y</mi></mrow><annotation encoding="application/x-tex">y&#39;=1-y</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">y(0)=3</annotation></semantics></math>,
+with time in minutes. Sketch the direction of slopes relative to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">y=1</annotation></semantics></math>
+and estimate
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">y(1)</annotation></semantics></math>
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">h=0.5</annotation></semantics></math>.</p>
+</div><details><summary><span lang="vi" data-vi>Lời giải</span><span lang="en" data-en hidden>Worked solution</span></summary><div lang="vi" data-vi><p>Độ dốc âm phía trên 1, bằng 0 tại 1 và dương phía dưới. Euler cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>y</mi><mn>1</mn></msub><mo>=</mo><mn>3</mn><mo>+</mo><mn>0.5</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>−</mi><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">y_1=3+0.5(-2)=2</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>y</mi><mn>2</mn></msub><mo>=</mo><mn>2</mn><mo>+</mo><mn>0.5</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>−</mi><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>1</mn><mo>,</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">y_2=2+0.5(-1)=1,5</annotation></semantics></math>.
+Tách biến cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mn>1</mn><mo>+</mo><mn>2</mn><msup><mi>e</mi><mrow><mi>−</mi><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">y=1+2e^{-t}</annotation></semantics></math>
+(nghiệm cân bằng xét riêng), nên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>≈</mo><mn>1</mn><mo>,</mo><mn>73576</mn></mrow><annotation encoding="application/x-tex">y(1)\approx1,73576</annotation></semantics></math>.
+Sai số khoảng 0,23576. Giảm bước xuống
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>0</mn><mo>,</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">h=0,25</annotation></semantics></math>
+cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>+</mo><mn>2</mn><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>0.75</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>4</mn></msup><mo>=</mo><mn>1</mn><mo>,</mo><mn>6328125</mn></mrow><annotation encoding="application/x-tex">1+2(0.75)^4=1,6328125</annotation></semantics></math>.
+Hai xấp xỉ đều ở trên cân bằng; lưới mịn gần nghiệm đúng hơn.</p>
+</div><div lang="en" data-en hidden><p>The slopes are negative above 1, zero at 1 and positive below it.
+Euler gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>y</mi><mn>1</mn></msub><mo>=</mo><mn>3</mn><mo>+</mo><mn>0.5</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>−</mi><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">y_1=3+0.5(-2)=2</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>y</mi><mn>2</mn></msub><mo>=</mo><mn>2</mn><mo>+</mo><mn>0.5</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>−</mi><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>1.5</mn></mrow><annotation encoding="application/x-tex">y_2=2+0.5(-1)=1.5</annotation></semantics></math>.
+Separation gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mn>1</mn><mo>+</mo><mn>2</mn><msup><mi>e</mi><mrow><mi>−</mi><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">y=1+2e^{-t}</annotation></semantics></math>
+(the equilibrium is a separate solution), so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>≈</mo><mn>1.73576</mn></mrow><annotation encoding="application/x-tex">y(1)\approx1.73576</annotation></semantics></math>.
+Error is about 0.23576. Reducing to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>0.25</mn></mrow><annotation encoding="application/x-tex">h=0.25</annotation></semantics></math>
+gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>+</mo><mn>2</mn><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>0.75</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>4</mn></msup><mo>=</mo><mn>1.6328125</mn></mrow><annotation encoding="application/x-tex">1+2(0.75)^4=1.6328125</annotation></semantics></math>.
+Both approximate values remain above equilibrium; the fine grid is
+closer.</p>
+</div></details></article><article><h3><span lang="vi" data-vi>E7 | Mở rộng — khả thi nhưng dao động</span><span lang="en" data-en hidden>E7 | Enrichment — admissible yet oscillatory</span></h3><div lang="vi" data-vi><p>Hai ngăn chứa 80 và 20 kg, tốc độ chuyển từ ngăn 1 và ngăn 2 lần lượt
+là 0,3 và 0,1 mỗi phút. So sánh Euler với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">h=3</annotation></semantics></math>
+và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">h=4</annotation></semantics></math>.</p>
+</div><div lang="en" data-en hidden><p>Two compartments contain 80 and 20 kg, with transfer rates 0.3 and
+0.1 per minute from compartments 1 and 2 respectively. Compare Euler
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">h=3</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">h=4</annotation></semantics></math>.</p>
+</div><details><summary><span lang="vi" data-vi>Lời giải</span><span lang="en" data-en hidden>Worked solution</span></summary><div lang="vi" data-vi><p>Tổng bằng 100,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mi>′</mi><mo>=</mo><mn>10</mn><mo>−</mo><mn>0.4</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">x&#39;=10-0.4x</annotation></semantics></math>.
+Do đó
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>25</mn><mo>+</mo><mn>55</mn><msup><mi>e</mi><mrow><mi>−</mi><mn>0.4</mn><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">x(t)=25+55e^{-0.4t}</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mn>100</mn><mo>−</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">y=100-x</annotation></semantics></math>.
+Với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">h=3</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>0.1</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>0.3</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>0.9</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>0.7</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">P=\begin{pmatrix}0.1&amp;0.3\\0.9&amp;0.7\end{pmatrix}</annotation></semantics></math>,
+trạng thái đầu tiên là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>14</mn><mo>,</mo><mn>86</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(14,86)</annotation></semantics></math>;
+giá trị đúng của thành phần thứ nhất khoảng 41,566. Độ lệch cân bằng
+được nhân với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>0</mn><mo>,</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-0,2</annotation></semantics></math>;
+các giá trị sau dao động nhưng vẫn khả thi. Với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">h=4</annotation></semantics></math>,
+thành phần thứ nhất thành
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>8</mn></mrow><annotation encoding="application/x-tex">-8</annotation></semantics></math>
+kg. Bảo toàn tổng không đủ chứng nhận kết quả vật lý. Không âm phổ quát
+cần
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>≤</mo><mn>10</mn><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">h\leq10/3</annotation></semantics></math>;
+độ lệch giảm đơn điệu cần
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>≤</mo><mn>2</mn><mo>,</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">h\leq2,5</annotation></semantics></math>.</p>
+</div><div lang="en" data-en hidden><p>Total is 100, and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mi>′</mi><mo>=</mo><mn>10</mn><mo>−</mo><mn>0.4</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">x&#39;=10-0.4x</annotation></semantics></math>.
+Hence
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>25</mn><mo>+</mo><mn>55</mn><msup><mi>e</mi><mrow><mi>−</mi><mn>0.4</mn><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">x(t)=25+55e^{-0.4t}</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mn>100</mn><mo>−</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">y=100-x</annotation></semantics></math>.
+For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">h=3</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>0.1</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>0.3</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>0.9</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>0.7</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">P=\begin{pmatrix}0.1&amp;0.3\\0.9&amp;0.7\end{pmatrix}</annotation></semantics></math>,
+so the first state is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>14</mn><mo>,</mo><mn>86</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(14,86)</annotation></semantics></math>;
+the exact first component is about 41.566. The deviation from
+equilibrium is multiplied by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>0.2</mn></mrow><annotation encoding="application/x-tex">-0.2</annotation></semantics></math>;
+subsequent values oscillate while remaining admissible. With
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">h=4</annotation></semantics></math>,
+the first component becomes
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>8</mn></mrow><annotation encoding="application/x-tex">-8</annotation></semantics></math>
+kg. Conservation alone cannot certify a physical result. Universal
+positivity needs
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>≤</mo><mn>10</mn><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">h\leq10/3</annotation></semantics></math>;
+monotone decay of the deviation requires
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>≤</mo><mn>2.5</mn></mrow><annotation encoding="application/x-tex">h\leq2.5</annotation></semantics></math>.</p>
+</div></details></article><article><h3><span lang="vi" data-vi>E8 | Mở rộng — chứng nhận bước thời gian</span><span lang="en" data-en hidden>E8 | Enrichment — certify a step</span></h3><div lang="vi" data-vi><p>Với hệ hai ngăn trên, chọn bước đều để chứng nhận tổng sai số tuyệt
+đối không quá 1 kg tại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">T=2</annotation></semantics></math>
+phút.</p>
+</div><div lang="en" data-en hidden><p>For the same two compartments, choose a uniform step to certify total
+absolute error at most 1 kg at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">T=2</annotation></semantics></math>
+minutes.</p>
+</div><details><summary><span lang="vi" data-vi>Lời giải</span><span lang="en" data-en hidden>Worked solution</span></summary><div lang="vi" data-vi><p>Vì
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mi>″</mi><mo>=</mo><mn>8.8</mn><msup><mi>e</mi><mrow><mi>−</mi><mn>0.4</mn><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">x&#39;&#39;=8.8e^{-0.4t}</annotation></semantics></math>
+và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mi>″</mi><mo>=</mo><mi>−</mi><mi>x</mi><mi>″</mi></mrow><annotation encoding="application/x-tex">y&#39;&#39;=-x&#39;&#39;</annotation></semantics></math>,
+lấy
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><mn>17</mn><mo>,</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">K=17,6</annotation></semantics></math>
+kg/phút<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mn>2</mn></msup><annotation encoding="application/x-tex">^2</annotation></semantics></math>.
+Định lý 2 cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>17.6</mn><mi>h</mi><mo>≤</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">17.6h\leq1</annotation></semantics></math>,
+suy ra
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>≥</mo><mn>35</mn><mo>,</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">n\geq35,2</annotation></semantics></math>;
+chọn
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>36</mn></mrow><annotation encoding="application/x-tex">n=36</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>1</mn><mi>/</mi><mn>18</mn></mrow><annotation encoding="application/x-tex">h=1/18</annotation></semantics></math>
+phút. Điều kiện không âm được thỏa. Cận chứng nhận là 0,9778 kg. Đối
+chiếu trực tiếp bằng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mi>n</mi></msub><mo>=</mo><mn>25</mn><mo>+</mo><mn>55</mn><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.4</mn><mi>h</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>n</mi></msup></mrow><annotation encoding="application/x-tex">x_n=25+55(1-0.4h)^n</annotation></semantics></math>
+cho tổng sai số khoảng 0,444 kg. Đây là điều kiện đủ, không phải số bước
+khả thi nhỏ nhất.</p>
+</div><div lang="en" data-en hidden><p>Because
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mi>″</mi><mo>=</mo><mn>8.8</mn><msup><mi>e</mi><mrow><mi>−</mi><mn>0.4</mn><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">x&#39;&#39;=8.8e^{-0.4t}</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mi>″</mi><mo>=</mo><mi>−</mi><mi>x</mi><mi>″</mi></mrow><annotation encoding="application/x-tex">y&#39;&#39;=-x&#39;&#39;</annotation></semantics></math>,
+take
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><mn>17.6</mn></mrow><annotation encoding="application/x-tex">K=17.6</annotation></semantics></math>
+kg/min<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mn>2</mn></msup><annotation encoding="application/x-tex">^2</annotation></semantics></math>.
+Theorem 2 gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>17.6</mn><mi>h</mi><mo>≤</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">17.6h\leq1</annotation></semantics></math>,
+hence
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>≥</mo><mn>35.2</mn></mrow><annotation encoding="application/x-tex">n\geq35.2</annotation></semantics></math>;
+choose
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>36</mn></mrow><annotation encoding="application/x-tex">n=36</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>1</mn><mi>/</mi><mn>18</mn></mrow><annotation encoding="application/x-tex">h=1/18</annotation></semantics></math>
+min. The positivity constraint holds. The certified bound is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.9778</mn><annotation encoding="application/x-tex">0.9778</annotation></semantics></math>
+kg. Direct comparison using
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mi>n</mi></msub><mo>=</mo><mn>25</mn><mo>+</mo><mn>55</mn><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.4</mn><mi>h</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>n</mi></msup></mrow><annotation encoding="application/x-tex">x_n=25+55(1-0.4h)^n</annotation></semantics></math>
+gives about 0.444 kg total error. The bound is sufficient, not the
+minimum feasible step count.</p>
+</div></details></article><article><h3><span lang="vi" data-vi>E9 | Mở rộng — đường xoắn ốc giả</span><span lang="en" data-en hidden>E9 | Enrichment — a false spiral</span></h3><div lang="vi" data-vi><p>Hệ quay tắt dần có
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mn>0</mn><mo>,</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">a=0,2</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">b=1</annotation></semantics></math>
+(giây nghịch đảo),
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">R(0)=1</annotation></semantics></math>.
+So sánh
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>0</mn><mo>,</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">h=0,5</annotation></semantics></math>
+và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>,</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">0,25</annotation></semantics></math>
+tại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">T=2</annotation></semantics></math>
+giây.</p>
+</div><div lang="en" data-en hidden><p>A damped rotation has
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mn>0.2</mn></mrow><annotation encoding="application/x-tex">a=0.2</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">b=1</annotation></semantics></math>
+(per second),
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">R(0)=1</annotation></semantics></math>.
+Compare
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">h=0.5</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.25</mn><annotation encoding="application/x-tex">0.25</annotation></semantics></math>
+at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">T=2</annotation></semantics></math>
+s.</p>
+</div><details><summary><span lang="vi" data-vi>Lời giải</span><span lang="en" data-en hidden>Worked solution</span></summary><div lang="vi" data-vi><p>Ngưỡng ổn định là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mi>/</mi><mn>13</mn><mo>≈</mo><mn>0</mn><mo>,</mo><mn>3846</mn></mrow><annotation encoding="application/x-tex">5/13\approx0,3846</annotation></semantics></math>
+giây. Với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>0</mn><mo>,</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">h=0,5</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><mn>1</mn><mo>,</mo><mn>06</mn></mrow><annotation encoding="application/x-tex">q=1,06</annotation></semantics></math>,
+nên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mn>4</mn></msub><mo>=</mo><msup><mn>1.06</mn><mn>4</mn></msup><mo>≈</mo><mn>1</mn><mo>,</mo><mn>2625</mn></mrow><annotation encoding="application/x-tex">R_4=1.06^4\approx1,2625</annotation></semantics></math>.
+Với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>0</mn><mo>,</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">h=0,25</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><mn>0</mn><mo>,</mo><mn>965</mn></mrow><annotation encoding="application/x-tex">q=0,965</annotation></semantics></math>,
+nên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mn>8</mn></msub><mo>≈</mo><mn>0</mn><mo>,</mo><mn>7520</mn></mrow><annotation encoding="application/x-tex">R_8\approx0,7520</annotation></semantics></math>.
+Giá trị đúng là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>−</mi><mn>0.8</mn></mrow></msup><mo>≈</mo><mn>0</mn><mo>,</mo><mn>4493</mn></mrow><annotation encoding="application/x-tex">e^{-0.8}\approx0,4493</annotation></semantics></math>.
+Cả hai xấp xỉ đều chưa chính xác so với bình phương bán kính đúng; chỉ
+phương án thứ hai tái hiện suy giảm. Ổn định yếu hơn chính xác.</p>
+</div><div lang="en" data-en hidden><p>The stability threshold is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mi>/</mi><mn>13</mn><mo>≈</mo><mn>0.3846</mn></mrow><annotation encoding="application/x-tex">5/13\approx0.3846</annotation></semantics></math>
+s. At
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">h=0.5</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><mn>1.06</mn></mrow><annotation encoding="application/x-tex">q=1.06</annotation></semantics></math>,
+hence
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mn>4</mn></msub><mo>=</mo><msup><mn>1.06</mn><mn>4</mn></msup><mo>≈</mo><mn>1.2625</mn></mrow><annotation encoding="application/x-tex">R_4=1.06^4\approx1.2625</annotation></semantics></math>.
+At
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>0.25</mn></mrow><annotation encoding="application/x-tex">h=0.25</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><mn>0.965</mn></mrow><annotation encoding="application/x-tex">q=0.965</annotation></semantics></math>,
+hence
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mn>8</mn></msub><mo>≈</mo><mn>0.7520</mn></mrow><annotation encoding="application/x-tex">R_8\approx0.7520</annotation></semantics></math>.
+The exact value is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>−</mi><mn>0.8</mn></mrow></msup><mo>≈</mo><mn>0.4493</mn></mrow><annotation encoding="application/x-tex">e^{-0.8}\approx0.4493</annotation></semantics></math>.
+Both approximations are inaccurate relative to the true radius squared;
+only the second reproduces decay. Stability is weaker than accuracy.</p>
+</div></details></article><article><h3><span lang="vi" data-vi>E10 | AHL — phương trình cấp hai và giản đồ pha</span><span lang="en" data-en hidden>E10 | AHL — second-order equation and phase portrait</span></h3><div lang="vi" data-vi><p>Mô hình thỏa
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mi>″</mi><mo>+</mo><mn>3</mn><mi>s</mi><mi>′</mi><mo>+</mo><mn>2</mn><mi>s</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">s&#39;&#39;+3s&#39;+2s=0</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">s(0)=3</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>−</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">v(0)=-4</annotation></semantics></math>.
+Tìm nghiệm đúng và một bước Euler dài 0,1 giây.</p>
+</div><div lang="en" data-en hidden><p>A model satisfies
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mi>″</mi><mo>+</mo><mn>3</mn><mi>s</mi><mi>′</mi><mo>+</mo><mn>2</mn><mi>s</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">s&#39;&#39;+3s&#39;+2s=0</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">s(0)=3</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>−</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">v(0)=-4</annotation></semantics></math>.
+Find the exact solution and one Euler step of length 0.1 s.</p>
+</div><details><summary><span lang="vi" data-vi>Lời giải</span><span lang="en" data-en hidden>Worked solution</span></summary><div lang="vi" data-vi><p>Đặt
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>=</mo><mi>s</mi><mi>′</mi></mrow><annotation encoding="application/x-tex">v=s&#39;</annotation></semantics></math>.
+Ma trận hệ là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>0</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mi>−</mi><mn>2</mn></mtd><mtd columnalign="center" style="text-align: center"><mi>−</mi><mn>3</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\begin{pmatrix}0&amp;1\\-2&amp;-3\end{pmatrix}</annotation></semantics></math>
+với hai trị riêng phân biệt
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>1</mn><mo>,</mo><mi>−</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">-1,-2</annotation></semantics></math>;
+gốc là nút ổn định. Có thể chọn vectơ riêng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>,</mo><mi>−</mi><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(1,-1)</annotation></semantics></math>
+và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>,</mo><mi>−</mi><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(1,-2)</annotation></semantics></math>.
+Phân tích trạng thái đầu cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mn>2</mn><msup><mi>e</mi><mrow><mi>−</mi><mi>t</mi></mrow></msup><mo>+</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>2</mn><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">s=2e^{-t}+e^{-2t}</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>=</mo><mi>−</mi><mn>2</mn><msup><mi>e</mi><mrow><mi>−</mi><mi>t</mi></mrow></msup><mo>−</mo><mn>2</mn><msup><mi>e</mi><mrow><mi>−</mi><mn>2</mn><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">v=-2e^{-t}-2e^{-2t}</annotation></semantics></math>.
+Gia tốc cũ là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>2</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>3</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>−</mo><mn>3</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>−</mi><mn>4</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">-2(3)-3(-4)=6</annotation></semantics></math>,
+nên Euler cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mo>,</mo><mn>6</mn><mo>;</mo><mi>−</mi><mn>3</mn><mo>,</mo><mn>4</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(2,6;-3,4)</annotation></semantics></math>.
+Nghiệm đúng tại 0,1 giây xấp xỉ
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mo>,</mo><mn>6284</mn><mo>;</mo><mi>−</mi><mn>3</mn><mo>,</mo><mn>4471</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(2,6284;-3,4471)</annotation></semantics></math>.
+Độ dời tính bằng m, vận tốc m/s. Hai tọa độ khác đơn vị; tổng trị tuyệt
+đối sai số thô ở đây không phải một khoảng cách vật lý.</p>
+</div><div lang="en" data-en hidden><p>Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>=</mo><mi>s</mi><mi>′</mi></mrow><annotation encoding="application/x-tex">v=s&#39;</annotation></semantics></math>.
+The system matrix is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>0</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mi>−</mi><mn>2</mn></mtd><mtd columnalign="center" style="text-align: center"><mi>−</mi><mn>3</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\begin{pmatrix}0&amp;1\\-2&amp;-3\end{pmatrix}</annotation></semantics></math>
+with distinct eigenvalues
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>1</mn><mo>,</mo><mi>−</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">-1,-2</annotation></semantics></math>;
+the origin is a stable node. Eigenvectors may be
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>,</mo><mi>−</mi><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(1,-1)</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>,</mo><mi>−</mi><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(1,-2)</annotation></semantics></math>.
+Solving the initial-state decomposition gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mn>2</mn><msup><mi>e</mi><mrow><mi>−</mi><mi>t</mi></mrow></msup><mo>+</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>2</mn><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">s=2e^{-t}+e^{-2t}</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>=</mo><mi>−</mi><mn>2</mn><msup><mi>e</mi><mrow><mi>−</mi><mi>t</mi></mrow></msup><mo>−</mo><mn>2</mn><msup><mi>e</mi><mrow><mi>−</mi><mn>2</mn><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">v=-2e^{-t}-2e^{-2t}</annotation></semantics></math>.
+The old acceleration is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>2</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>3</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>−</mo><mn>3</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>−</mi><mn>4</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">-2(3)-3(-4)=6</annotation></semantics></math>,
+so Euler gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>2.6</mn><mo>,</mo><mi>−</mi><mn>3.4</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(2.6,-3.4)</annotation></semantics></math>.
+Exact at 0.1 s is approximately
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>2.6284</mn><mo>,</mo><mi>−</mi><mn>3.4471</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(2.6284,-3.4471)</annotation></semantics></math>.
+Displacement in m, velocity in m/s. The two coordinates have different
+units; the raw sum of absolute errors here is not a physical
+distance.</p>
+</div></details></article><article><h3><span lang="vi" data-vi>P11 (A) | cập nhật đồng thời</span><span lang="en" data-en hidden>P11 (A) | simultaneous update</span></h3><div lang="vi" data-vi><p>Với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mi>′</mi><mo>=</mo><mn>2</mn><mi>y</mi></mrow><annotation encoding="application/x-tex">x&#39;=2y</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mi>′</mi><mo>=</mo><mi>−</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">y&#39;=-x</annotation></semantics></math>
+từ
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>3</mn><mo>,</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(3,1)</annotation></semantics></math>,
+lấy
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>0</mn><mo>,</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">h=0,2</annotation></semantics></math>.
+Xác định kết quả sai nếu dùng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>
+mới.</p>
+</div><div lang="en" data-en hidden><p>For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mi>′</mi><mo>=</mo><mn>2</mn><mi>y</mi></mrow><annotation encoding="application/x-tex">x&#39;=2y</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mi>′</mi><mo>=</mo><mi>−</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">y&#39;=-x</annotation></semantics></math>
+from
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>3</mn><mo>,</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(3,1)</annotation></semantics></math>,
+take
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>0.2</mn></mrow><annotation encoding="application/x-tex">h=0.2</annotation></semantics></math>.
+Identify the result of incorrectly using the new
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>.</p>
+</div><details><summary><span lang="vi" data-vi>Lời giải</span><span lang="en" data-en hidden>Worked solution</span></summary><div lang="vi" data-vi><p>Đúng:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo>;</mo><mn>0</mn><mo>,</mo><mn>4</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(3,4;0,4)</annotation></semantics></math>.
+Sai:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mn>1</mn><mo>−</mo><mn>0.2</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>3.4</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0</mn><mo>,</mo><mn>32</mn></mrow><annotation encoding="application/x-tex">y=1-0.2(3.4)=0,32</annotation></semantics></math>.
+Cách sau là một lược đồ khác.</p>
+</div><div lang="en" data-en hidden><p>Correct:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>3.4</mn><mo>,</mo><mn>0.4</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(3.4,0.4)</annotation></semantics></math>.
+Incorrect:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mn>1</mn><mo>−</mo><mn>0.2</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>3.4</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0.32</mn></mrow><annotation encoding="application/x-tex">y=1-0.2(3.4)=0.32</annotation></semantics></math>.
+The latter is a different scheme.</p>
+</div></details></article><article><h3><span lang="vi" data-vi>P12 (A) | dấu độ dốc</span><span lang="en" data-en hidden>P12 (A) | slope signs</span></h3><div lang="vi" data-vi><p>Với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mi>′</mi><mo>=</mo><mi>y</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>4</mn><mo>−</mo><mi>y</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">y&#39;=y(4-y)</annotation></semantics></math>,
+tìm vị trí độ dốc bằng 0 và dấu tại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mi>−</mi><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">y=-1,2,5</annotation></semantics></math>.
+Giải thích vì sao bước số từ 2 đến 5 trái với khoảng giá trị của nghiệm
+đúng dương.</p>
+</div><div lang="en" data-en hidden><p>For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mi>′</mi><mo>=</mo><mi>y</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>4</mn><mo>−</mo><mi>y</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">y&#39;=y(4-y)</annotation></semantics></math>,
+locate horizontal slopes and give signs at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mi>−</mi><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">y=-1,2,5</annotation></semantics></math>.
+Explain why a numerical step from 2 to 5 contradicts the interval
+expected from the exact positive solution.</p>
+</div><details><summary><span lang="vi" data-vi>Lời giải</span><span lang="en" data-en hidden>Worked solution</span></summary><div lang="vi" data-vi><p>Cân bằng 0 và 4; độ dốc
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>5</mn><mo>,</mo><mn>4</mn><mo>,</mo><mi>−</mi><mn>5</mn></mrow><annotation encoding="application/x-tex">-5,4,-5</annotation></semantics></math>.
+Từ 2 nghiệm đúng tăng tới 4 mà không vượt qua (tính duy nhất của phương
+trình trơn). Euler với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>0</mn><mo>,</mo><mn>75</mn></mrow><annotation encoding="application/x-tex">h=0,75</annotation></semantics></math>
+nhảy tới 5; sự vượt ngưỡng là do phương pháp số.</p>
+</div><div lang="en" data-en hidden><p>Equilibria 0 and 4; slopes
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>5</mn><mo>,</mo><mn>4</mn><mo>,</mo><mi>−</mi><mn>5</mn></mrow><annotation encoding="application/x-tex">-5,4,-5</annotation></semantics></math>.
+From 2 the exact solution increases toward 4 without crossing
+(uniqueness for this smooth equation). Euler with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>0.75</mn></mrow><annotation encoding="application/x-tex">h=0.75</annotation></semantics></math>
+jumps to 5; this overshoot is numerical.</p>
+</div></details></article><article><h3><span lang="vi" data-vi>P13 (B) | bảo toàn trong ba ngăn</span><span lang="en" data-en hidden>P13 (B) | three-compartment conservation</span></h3><div lang="vi" data-vi><p>Vật chất chuyển theo chu trình
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>→</mo><mn>2</mn><mo>→</mo><mn>3</mn><mo>→</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">1\to2\to3\to1</annotation></semantics></math>
+với tốc độ
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>,</mo><mn>5</mn><mo>;</mo><mn>0</mn><mo>,</mo><mn>25</mn><mo>;</mo><mn>0</mn><mo>,</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">0,5;0,25;0,1</annotation></semantics></math>
+mỗi phút. Lập ma trận Euler với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">h=2</annotation></semantics></math>
+rồi áp dụng cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>40</mn><mo>,</mo><mn>20</mn><mo>,</mo><mn>40</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(40,20,40)</annotation></semantics></math>
+kg.</p>
+</div><div lang="en" data-en hidden><p>Material moves cyclically
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>→</mo><mn>2</mn><mo>→</mo><mn>3</mn><mo>→</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">1\to2\to3\to1</annotation></semantics></math>
+with rates
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.5</mn><mo>,</mo><mn>0.25</mn><mo>,</mo><mn>0.1</mn></mrow><annotation encoding="application/x-tex">0.5,0.25,0.1</annotation></semantics></math>
+per minute. Construct the Euler matrix for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">h=2</annotation></semantics></math>
+and apply it to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>40</mn><mo>,</mo><mn>20</mn><mo>,</mo><mn>40</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(40,20,40)</annotation></semantics></math>
+kg.</p>
+</div><details><summary><span lang="vi" data-vi>Lời giải</span><span lang="en" data-en hidden>Worked solution</span></summary><div lang="vi" data-vi><p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>0</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>0</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>0.2</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>0.5</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>0</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>0</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>0.5</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>0.8</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">P=\begin{pmatrix}0&amp;0&amp;0.2\\1&amp;0.5&amp;0\\0&amp;0.5&amp;0.8\end{pmatrix}</annotation></semantics></math>.
+Trạng thái mới
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>8</mn><mo>,</mo><mn>50</mn><mo>,</mo><mn>42</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(8,50,42)</annotation></semantics></math>
+kg; tổng 100. Mỗi cột có tổng 1 và không âm. Với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>&gt;</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">h&gt;2</annotation></semantics></math>,
+trạng thái
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>100</mn><mo>,</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(100,0,0)</annotation></semantics></math>
+cho thành phần đầu âm.</p>
+</div><div lang="en" data-en hidden><p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>0</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>0</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>0.2</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>0.5</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>0</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>0</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>0.5</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>0.8</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">P=\begin{pmatrix}0&amp;0&amp;0.2\\1&amp;0.5&amp;0\\0&amp;0.5&amp;0.8\end{pmatrix}</annotation></semantics></math>.
+New state
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>8</mn><mo>,</mo><mn>50</mn><mo>,</mo><mn>42</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(8,50,42)</annotation></semantics></math>
+kg; sum 100. All columns sum to 1 and are nonnegative. For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>&gt;</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">h&gt;2</annotation></semantics></math>,
+state
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>100</mn><mo>,</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(100,0,0)</annotation></semantics></math>
+yields a negative first component.</p>
+</div></details></article><article><h3><span lang="vi" data-vi>P14 (B) | bước biên</span><span lang="en" data-en hidden>P14 (B) | boundary step</span></h3><div lang="vi" data-vi><p>Với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mi>′</mi><mo>=</mo><mi>−</mi><mn>3</mn><mi>y</mi></mrow><annotation encoding="application/x-tex">y&#39;=-3y</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">y(0)=5</annotation></semantics></math>,
+so sánh
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>1</mn><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">h=1/3</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">2/3</annotation></semantics></math>
+và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math>.
+Phân biệt tính không âm và suy giảm.</p>
+</div><div lang="en" data-en hidden><p>For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mi>′</mi><mo>=</mo><mi>−</mi><mn>3</mn><mi>y</mi></mrow><annotation encoding="application/x-tex">y&#39;=-3y</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">y(0)=5</annotation></semantics></math>,
+compare
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>1</mn><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">h=1/3</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">2/3</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math>.
+Distinguish positivity and decay.</p>
+</div><details><summary><span lang="vi" data-vi>Lời giải</span><span lang="en" data-en hidden>Worked solution</span></summary><div lang="vi" data-vi><p>Hệ số nhân lần lượt
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>,</mo><mi>−</mi><mn>1</mn><mo>,</mo><mi>−</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">0,-1,-2</annotation></semantics></math>.
+Trường hợp đầu về 0, không âm nhưng triệt tiêu giả. Trường hợp hai dao
+động giữa
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mo>,</mo><mi>−</mi><mn>5</mn></mrow><annotation encoding="application/x-tex">5,-5</annotation></semantics></math>
+mãi; trường hợp ba độ lớn tăng gấp đôi và đổi dấu. Nghiệm đúng luôn
+dương và suy giảm.</p>
+</div><div lang="en" data-en hidden><p>Multipliers
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>,</mo><mi>−</mi><mn>1</mn><mo>,</mo><mi>−</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">0,-1,-2</annotation></semantics></math>
+respectively. First: zero thereafter, nonnegative but artificial
+extinction. Second: oscillates between
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mo>,</mo><mi>−</mi><mn>5</mn></mrow><annotation encoding="application/x-tex">5,-5</annotation></semantics></math>
+forever; third: magnitude doubles and sign alternates. Exact solution
+stays positive and decays.</p>
+</div></details></article><article><h3><span lang="vi" data-vi>P15 (B) | chọn lưới có chứng nhận</span><span lang="en" data-en hidden>P15 (B) | choose a certified grid</span></h3><div lang="vi" data-vi><p>Mạng kín không âm có
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">K=12</annotation></semantics></math>
+kg/phút<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mn>2</mn></msup><annotation encoding="application/x-tex">^2</annotation></semantics></math>,
+tốc độ thoát tối đa 0,8/phút và dữ liệu đầu chính xác. Tại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">T=3</annotation></semantics></math>
+phút cần sai số không quá 0,4 kg. Chọn số nguyên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+nhỏ nhất thỏa các cận đủ.</p>
+</div><div lang="en" data-en hidden><p>A conservative nonnegative network has
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">K=12</annotation></semantics></math>
+kg/min<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mn>2</mn></msup><annotation encoding="application/x-tex">^2</annotation></semantics></math>,
+exit rates at most 0.8/min and exact initial data. At
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">T=3</annotation></semantics></math>
+min require error no greater than 0.4 kg. Choose the smallest integer
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+satisfying the sufficient bounds.</p>
+</div><details><summary><span lang="vi" data-vi>Lời giải</span><span lang="en" data-en hidden>Worked solution</span></summary><div lang="vi" data-vi><p>Không âm:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>≤</mo><mn>1</mn><mo>,</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">h\leq1,25</annotation></semantics></math>.
+Sai số:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>18</mn><mi>h</mi><mo>≤</mo><mn>0</mn><mo>,</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">18h\leq0,4</annotation></semantics></math>,
+nên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>≤</mo><mn>1</mn><mi>/</mi><mn>45</mn></mrow><annotation encoding="application/x-tex">h\leq1/45</annotation></semantics></math>.
+Với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>3</mn><mi>/</mi><mi>n</mi></mrow><annotation encoding="application/x-tex">h=3/n</annotation></semantics></math>,
+chọn
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>135</mn></mrow><annotation encoding="application/x-tex">n=135</annotation></semantics></math>.
+Dấu bằng đạt dung sai. Đây là số nhỏ nhất theo chứng nhận đã cho, không
+nhất thiết theo sai số thực.</p>
+</div><div lang="en" data-en hidden><p>Positivity:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>≤</mo><mn>1.25</mn></mrow><annotation encoding="application/x-tex">h\leq1.25</annotation></semantics></math>.
+Error:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>18</mn><mi>h</mi><mo>≤</mo><mn>0.4</mn></mrow><annotation encoding="application/x-tex">18h\leq0.4</annotation></semantics></math>,
+so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>≤</mo><mn>1</mn><mi>/</mi><mn>45</mn></mrow><annotation encoding="application/x-tex">h\leq1/45</annotation></semantics></math>.
+With
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>3</mn><mi>/</mi><mi>n</mi></mrow><annotation encoding="application/x-tex">h=3/n</annotation></semantics></math>,
+take
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>135</mn></mrow><annotation encoding="application/x-tex">n=135</annotation></semantics></math>.
+Equality meets the tolerance. This is smallest by the stated
+certificate, not necessarily by exact error.</p>
+</div></details></article><article><h3><span lang="vi" data-vi>P16 (B) | điểm yên ngựa và độ trôi số</span><span lang="en" data-en hidden>P16 (B) | saddle versus numerical drift</span></h3><div lang="vi" data-vi><p>Với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mi>′</mi><mo>=</mo><mi>−</mi><mn>2</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">x&#39;=-2x</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mi>′</mi><mo>=</mo><mi>y</mi></mrow><annotation encoding="application/x-tex">y&#39;=y</annotation></semantics></math>,
+phân loại gốc. Giải thích vì sao
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>1</mn><mo>,</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">h=1,2</annotation></semantics></math>
+có thể gây bất ổn giả ngay trên trục ổn định đúng.</p>
+</div><div lang="en" data-en hidden><p>For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mi>′</mi><mo>=</mo><mi>−</mi><mn>2</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">x&#39;=-2x</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mi>′</mi><mo>=</mo><mi>y</mi></mrow><annotation encoding="application/x-tex">y&#39;=y</annotation></semantics></math>,
+classify the origin. Explain why
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>1.2</mn></mrow><annotation encoding="application/x-tex">h=1.2</annotation></semantics></math>
+can create artificial instability even on the exact stable axis.</p>
+</div><details><summary><span lang="vi" data-vi>Lời giải</span><span lang="en" data-en hidden>Worked solution</span></summary><div lang="vi" data-vi><p>Trị riêng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>2</mn><mo>,</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-2,1</annotation></semantics></math>
+cho điểm yên ngựa, trục
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>
+ổn định và trục
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math>
+không ổn định. Trên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y=0</annotation></semantics></math>,
+nghiệm đúng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><msub><mi>x</mi><mn>0</mn></msub><msup><mi>e</mi><mrow><mi>−</mi><mn>2</mn><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">x=x_0e^{-2t}</annotation></semantics></math>.
+Euler có hệ số
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mn>2</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>1.2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>−</mi><mn>1</mn><mo>,</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">1-2(1.2)=-1,4</annotation></semantics></math>
+nên độ lớn tăng. Mode đó suy giảm nếu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>&lt;</mo><mi>h</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">0&lt;h&lt;1</annotation></semantics></math>.</p>
+</div><div lang="en" data-en hidden><p>Eigenvalues
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>2</mn><mo>,</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-2,1</annotation></semantics></math>
+give a saddle, stable
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>-axis
+and unstable
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math>-axis.
+On
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y=0</annotation></semantics></math>,
+exact
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><msub><mi>x</mi><mn>0</mn></msub><msup><mi>e</mi><mrow><mi>−</mi><mn>2</mn><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">x=x_0e^{-2t}</annotation></semantics></math>.
+Euler has multiplier
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mn>2</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>1.2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>−</mi><mn>1.4</mn></mrow><annotation encoding="application/x-tex">1-2(1.2)=-1.4</annotation></semantics></math>
+so magnitude grows. For that mode decay needs
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>&lt;</mo><mi>h</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">0&lt;h&lt;1</annotation></semantics></math>.</p>
+</div></details></article><article><h3><span lang="vi" data-vi>P17 (C) | bất định tham số</span><span lang="en" data-en hidden>P17 (C) | parameter uncertainty</span></h3><div lang="vi" data-vi><p>Với hệ quay tắt dần,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>0.1</mn><mo>,</mo><mn>0.3</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">a\in[0.1,0.3]</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>0.8</mn><mo>,</mo><mn>1.2</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">b\in[0.8,1.2]</annotation></semantics></math>
+độc lập. Chứng minh ngưỡng ổn định nghiêm phổ quát lớn nhất và chọn bước
+thuận tiện.</p>
+</div><div lang="en" data-en hidden><p>For damped rotation,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>0.1</mn><mo>,</mo><mn>0.3</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">a\in[0.1,0.3]</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>0.8</mn><mo>,</mo><mn>1.2</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">b\in[0.8,1.2]</annotation></semantics></math>
+independently. Prove the largest universal strict stability threshold
+and choose a convenient step.</p>
+</div><details><summary><span lang="vi" data-vi>Lời giải</span><span lang="en" data-en hidden>Worked solution</span></summary><div lang="vi" data-vi><p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>g</mi><mo>=</mo><mn>2</mn><mi>a</mi><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">g=2a/(a^2+b^2)</annotation></semantics></math>
+giảm theo
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b&gt;0</annotation></semantics></math>;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>∂</mi><mi>g</mi><mi>/</mi><mi>∂</mi><mi>a</mi><mo>=</mo><mn>2</mn><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>b</mi><mn>2</mn></msup><mo>−</mo><msup><mi>a</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><msup><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\partial g/\partial a=2(b^2-a^2)/(a^2+b^2)^2&gt;0</annotation></semantics></math>
+trên miền đã cho. Cực tiểu tại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>0.1</mn><mo>,</mo><mn>1.2</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(0.1,1.2)</annotation></semantics></math>
+là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mi>/</mi><mn>29</mn><mo>≈</mo><mn>0</mn><mo>,</mo><mn>13793</mn></mrow><annotation encoding="application/x-tex">4/29\approx0,13793</annotation></semantics></math>
+giây. Mọi trạng thái khác gốc suy giảm khi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>&lt;</mo><mi>h</mi><mo>&lt;</mo><mn>4</mn><mi>/</mi><mn>29</mn></mrow><annotation encoding="application/x-tex">0&lt;h&lt;4/29</annotation></semantics></math>;
+chọn
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>0</mn><mo>,</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">h=0,1</annotation></semantics></math>.
+Dấu bằng không thỏa suy giảm nghiêm tại đỉnh cực tiểu.</p>
+</div><div lang="en" data-en hidden><p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>g</mi><mo>=</mo><mn>2</mn><mi>a</mi><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">g=2a/(a^2+b^2)</annotation></semantics></math>
+decreases with positive
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>∂</mi><mi>g</mi><mi>/</mi><mi>∂</mi><mi>a</mi><mo>=</mo><mn>2</mn><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>b</mi><mn>2</mn></msup><mo>−</mo><msup><mi>a</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><msup><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\partial g/\partial a=2(b^2-a^2)/(a^2+b^2)^2&gt;0</annotation></semantics></math>
+on the given rectangle. Minimum at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>0.1</mn><mo>,</mo><mn>1.2</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(0.1,1.2)</annotation></semantics></math>
+is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mi>/</mi><mn>29</mn><mo>≈</mo><mn>0.13793</mn></mrow><annotation encoding="application/x-tex">4/29\approx0.13793</annotation></semantics></math>
+s. All states decay for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>&lt;</mo><mi>h</mi><mo>&lt;</mo><mn>4</mn><mi>/</mi><mn>29</mn></mrow><annotation encoding="application/x-tex">0&lt;h&lt;4/29</annotation></semantics></math>;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>0.1</mn></mrow><annotation encoding="application/x-tex">h=0.1</annotation></semantics></math>
+works. Equality fails strict decay at the minimizing corner.</p>
+</div></details></article><article><h3><span lang="vi" data-vi>P18 (C) | không khuếch đại không phải hội tụ</span><span lang="en" data-en hidden>P18 (C) | non-expansion is not convergence</span></h3><div lang="vi" data-vi><p>Hai ngăn trao đổi vật chất với cùng tốc độ
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">r=1</annotation></semantics></math>
+mỗi phút. Tại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">h=1</annotation></semantics></math>,
+chứng minh không âm và bảo toàn nhưng chỉ ra không hội tụ.</p>
+</div><div lang="en" data-en hidden><p>Two compartments exchange material at equal rate
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">r=1</annotation></semantics></math>
+per minute. At
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">h=1</annotation></semantics></math>,
+prove positivity and conservation but exhibit nonconvergence.</p>
+</div><details><summary><span lang="vi" data-vi>Lời giải</span><span lang="en" data-en hidden>Worked solution</span></summary><div lang="vi" data-vi><p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>0</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>0</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">P=\begin{pmatrix}0&amp;1\\1&amp;0\end{pmatrix}</annotation></semantics></math>
+hoán đổi hai thành phần. Từ
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>10</mn><mo>,</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(10,0)</annotation></semantics></math>
+luân phiên với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>10</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(0,10)</annotation></semantics></math>.
+Cả hai không âm và bảo toàn 10 kg. Hệ đúng tiến tới
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>5</mn><mo>,</mo><mn>5</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(5,5)</annotation></semantics></math>.
+Hệ số nhân mode không hằng là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math>,
+bác bỏ hội tụ nghiêm.</p>
+</div><div lang="en" data-en hidden><p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>0</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>0</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">P=\begin{pmatrix}0&amp;1\\1&amp;0\end{pmatrix}</annotation></semantics></math>
+swaps components. Starting at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>10</mn><mo>,</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(10,0)</annotation></semantics></math>
+alternates with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>10</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(0,10)</annotation></semantics></math>.
+Both are nonnegative and conserve 10 kg. The exact system approaches
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>5</mn><mo>,</mo><mn>5</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(5,5)</annotation></semantics></math>.
+The nonconstant mode multiplier is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math>,
+disproving strict convergence.</p>
+</div></details></article><article><h3><span lang="vi" data-vi>P19 (C) | kiểm định với số đo độc lập</span><span lang="en" data-en hidden>P19 (C) | validation with unseen measurements</span></h3><div lang="vi" data-vi><p>Trong E7, cảm biến độc lập báo
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>3</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>42</mn><mo>±</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x(3)=42\pm1</annotation></semantics></math>
+kg dưới dạng khoảng tất định. So sánh mô hình đúng với Euler thô và bước
+giảm nửa. Kiểm tra này xác lập điều gì?</p>
+</div><div lang="en" data-en hidden><p>In E7, a separate sensor reports
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>3</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>42</mn><mo>±</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x(3)=42\pm1</annotation></semantics></math>
+kg as a deterministic interval. Compare the exact model with coarse
+Euler and a half-step. What does this test establish?</p>
+</div><details><summary><span lang="vi" data-vi>Lời giải</span><span lang="en" data-en hidden>Worked solution</span></summary><div lang="vi" data-vi><p>Nghiệm đúng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>25</mn><mo>+</mo><mn>55</mn><msup><mi>e</mi><mrow><mi>−</mi><mn>1.2</mn></mrow></msup><mo>≈</mo><mn>41</mn><mo>,</mo><mn>566</mn></mrow><annotation encoding="application/x-tex">25+55e^{-1.2}\approx41,566</annotation></semantics></math>
+nằm trong
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>41</mn><mo>,</mo><mn>43</mn><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[41,43]</annotation></semantics></math>.
+Euler thô cho 14; bước 1,5 cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>25</mn><mo>+</mo><mn>55</mn><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>0.4</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>33</mn><mo>,</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">25+55(0.4)^2=33,8</annotation></semantics></math>.
+Cả hai dự báo số ngoài khoảng. Điều này ủng hộ tính tương thích của mô
+hình đúng với một phép đo, không chứng minh mô hình đúng; cần thêm thời
+điểm và kiểm tra giả định cảm biến.</p>
+</div><div lang="en" data-en hidden><p>Exact
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>25</mn><mo>+</mo><mn>55</mn><msup><mi>e</mi><mrow><mi>−</mi><mn>1.2</mn></mrow></msup><mo>≈</mo><mn>41.566</mn></mrow><annotation encoding="application/x-tex">25+55e^{-1.2}\approx41.566</annotation></semantics></math>
+lies in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>41</mn><mo>,</mo><mn>43</mn><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[41,43]</annotation></semantics></math>.
+Coarse Euler gives 14; half-step
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1.5</mn><annotation encoding="application/x-tex">1.5</annotation></semantics></math>
+gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>25</mn><mo>+</mo><mn>55</mn><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>0.4</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>33.8</mn></mrow><annotation encoding="application/x-tex">25+55(0.4)^2=33.8</annotation></semantics></math>.
+Both numerical predictions miss the interval. This supports
+compatibility of the exact model with one measurement, not its truth;
+test more times and sensor assumptions before inferring model
+validity.</p>
+</div></details></article><article><h3><span lang="vi" data-vi>P20 (C) | khảo sát kiểu P3 — thiết kế và kiểm định</span><span lang="en" data-en hidden>P20 (C) | P3-style inquiry — design and test</span></h3><div lang="vi" data-vi><p>Với mạng ba ngăn ở P13, khảo sát ảnh hưởng của
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math>
+đến tính không âm, khối lượng cân bằng và sai số. So sánh
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>2</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>0</mn><mo>,</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">h=2,1,0,5</annotation></semantics></math>
+với mô hình mũ ma trận đúng tại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">T=4</annotation></semantics></math>
+phút. Lập bảng có thể tái lập và giải thích vì sao một bất biến không đủ
+để kiểm định.</p>
+</div><div lang="en" data-en hidden><p>For the three-compartment network of P13, investigate how
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math>
+affects positivity, stationary mass and error. Compare
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>2</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">h=2,1,0.5</annotation></semantics></math>
+to the exact matrix-exponential model at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">T=4</annotation></semantics></math>
+min. Construct a reproducible table and explain why an invariant is not
+sufficient validation.</p>
+</div><details><summary><span lang="vi" data-vi>Lời giải</span><span lang="en" data-en hidden>Worked solution</span></summary><div lang="vi" data-vi><p>Cân bằng cần
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.5</mn><mi>x</mi><mo>=</mo><mn>0.25</mn><mi>y</mi><mo>=</mo><mn>0.1</mn><mi>z</mi></mrow><annotation encoding="application/x-tex">0.5x=0.25y=0.1z</annotation></semantics></math>,
+tức tỉ lệ
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>:</mo><mn>2</mn><mo>:</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">1:2:5</annotation></semantics></math>
+và trạng thái
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>12</mn><mo>,</mo><mn>5</mn><mo>;</mo><mn>25</mn><mo>;</mo><mn>62</mn><mo>,</mo><mn>5</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(12,5;25;62,5)</annotation></semantics></math>.
+Đặt
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>P</mi><mrow><mi>h</mi><mo>=</mo><mn>2</mn></mrow></msub><mo>−</mo><mi>I</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">A=(P_{h=2}-I)/2</annotation></semantics></math>.
+Lặp
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Z</mi><mrow><mi>j</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>I</mi><mo>+</mo><mi>h</mi><mi>A</mi><mo stretchy="true" form="postfix">)</mo></mrow><msub><mi>Z</mi><mi>j</mi></msub></mrow><annotation encoding="application/x-tex">Z_{j+1}=(I+hA)Z_j</annotation></semantics></math>
+từ
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>40</mn><mo>,</mo><mn>20</mn><mo>,</mo><mn>40</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(40,20,40)</annotation></semantics></math>.
+Tại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">T=4</annotation></semantics></math>,
+các trạng thái số lần lượt xấp xỉ (8,4000; 33,0000; 58,6000); (11,3723;
+33,8606; 54,7671); (12,6311; 33,5673; 53,8016); nghiệm tham chiếu đúng
+là (13,7740; 33,1541; 53,0718) kg; tổng sai số tuyệt đối lần lượt
+11,0563; 4,8036; 2,2858 kg. Mọi tổng bằng 100 và mọi thành phần không
+âm. Đánh giá sai số tuyệt đối theo kg; dùng lưới mịn hơn hoặc nghiệm
+tham chiếu độc lập nếu không có nghiệm đúng. Đây là khảo sát có hướng
+dẫn, không phải đề Paper 3 chính thức.</p>
+</div><div lang="en" data-en hidden><p>Stationarity requires
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.5</mn><mi>x</mi><mo>=</mo><mn>0.25</mn><mi>y</mi><mo>=</mo><mn>0.1</mn><mi>z</mi></mrow><annotation encoding="application/x-tex">0.5x=0.25y=0.1z</annotation></semantics></math>,
+hence ratio
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>:</mo><mn>2</mn><mo>:</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">1:2:5</annotation></semantics></math>
+and stationary state
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>12.5</mn><mo>,</mo><mn>25</mn><mo>,</mo><mn>62.5</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(12.5,25,62.5)</annotation></semantics></math>.
+Set
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>P</mi><mrow><mi>h</mi><mo>=</mo><mn>2</mn></mrow></msub><mo>−</mo><mi>I</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">A=(P_{h=2}-I)/2</annotation></semantics></math>.
+Iterate
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Z</mi><mrow><mi>j</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>I</mi><mo>+</mo><mi>h</mi><mi>A</mi><mo stretchy="true" form="postfix">)</mo></mrow><msub><mi>Z</mi><mi>j</mi></msub></mrow><annotation encoding="application/x-tex">Z_{j+1}=(I+hA)Z_j</annotation></semantics></math>
+from
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>40</mn><mo>,</mo><mn>20</mn><mo>,</mo><mn>40</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(40,20,40)</annotation></semantics></math>.
+At
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">T=4</annotation></semantics></math>,
+the respective numerical states are approximately (8.4000, 33.0000,
+58.6000), (11.3723, 33.8606, 54.7671), (12.6311, 33.5673, 53.8016); the
+exact reference is (13.7740, 33.1541, 53.0718) kg; total absolute errors
+are 11.0563, 4.8036, 2.2858 kg. All totals are 100 and all entries
+nonnegative. Evaluate absolute error in kg; use a smaller grid or an
+independent reference if no exact solution is available. This is a
+guided inquiry, not an official Paper 3 question.</p>
+</div></details></article><div><p>IB (2019, updated 2020), Mathematics: applications and interpretation
+guide, first assessment 2021, pp. 69–71; <a
+href="https://www.ibo.org/globalassets/new-structure/university-admission/pdfs/dp-mathematics-applications-and-interpretation-guide-en.pdf">guide</a>.
+IB (3 April 2026), <a
+href="https://www.ibo.org/university-admission/latest-curriculum-updates/dp-mathematics-applications-and-interpretation-updates/">curriculum
+update</a>; <a
+href="https://www.ibo.org/globalassets/new-structure/programmes/dp/pdfs/sb_maths_application_en.pdf">2029
+subject brief</a>. Checked 20 December 2026. Original educational tasks;
+no historical exam locators verified.</p>
+</div></div></main><script>document.getElementById('language').addEventListener('click',function(){const l=document.documentElement.lang==='vi'?'en':'vi';document.documentElement.lang=l;this.textContent=l==='vi'?'English':'Tiếng Việt';for(const e of document.querySelectorAll('[data-vi],[data-en]'))e.hidden=!e.hasAttribute('data-'+l);});</script></body></html>
