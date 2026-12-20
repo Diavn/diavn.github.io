@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>V-TALENT | CH13 V2.0.28</title><style>body{font:1.05rem/1.6 system-ui,sans-serif;color:#172823;background:#fff;margin:0}main,header{max-width:56rem;margin:auto;padding:1rem}h1,h2{line-height:1.25;color:#184e47}button,summary{font:inherit;cursor:pointer;padding:.5rem}button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #a24c05}math[display=block]{overflow-x:auto;max-width:100%;padding:.3rem}details{border:1px solid #abc0b7;border-radius:.4rem;padding:.7rem} [hidden]{display:none!important} </style></head><body><header><button aria-controls="en vi" aria-label="Change language / Đổi ngôn ngữ" id="toggle" type="button">Tiếng Việt</button></header><main><article id="en" lang="en"><h1 id="en-ch13-affine-calibration-and-model-validation">CH13 | Affine
+calibration and model validation</h1>
+<p>V-TALENT · V2.0.28 supplement · Dr. Dang Minh Tuan</p>
+<p><strong>Scope.</strong> AHL 3.9 through November 2028:
+transformations, composition and area scaling. The 2029 subject brief
+retains matrices at HL (B5), but precise item-level mapping is pending.
+Complex multiplication, including existing CH13.P10, is enrichment from
+May 2029. The calibration proofs and error bounds below are enrichment,
+not prescribed examination questions. All tasks are original.</p>
+<h2 id="en-three-point-identification">1. Three-point identification</h2>
+<p>Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>A</mi><mi>x</mi><mo>+</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">F(x)=Ax+b</annotation></semantics></math>
+on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>ℝ</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\mathbb R^2</annotation></semantics></math>
+with column vectors. Three exact input-output pairs
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mi>i</mi></msub><mo>↦</mo><msub><mi>q</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">p_i\mapsto q_i</annotation></semantics></math>
+determine a unique affine map if and only if the three inputs are
+noncollinear (assuming a consistent affine model exists). Set</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mrow><mo form="prefix" stretchy="true">[</mo><msub><mi>p</mi><mn>1</mn></msub><mo>−</mo><msub><mi>p</mi><mn>0</mn></msub><mspace width="1.0em"></mspace><msub><mi>p</mi><mn>2</mn></msub><mo>−</mo><msub><mi>p</mi><mn>0</mn></msub><mo form="postfix" stretchy="true">]</mo></mrow><mo>,</mo><mspace width="2.0em"></mspace><mi>Q</mi><mo>=</mo><mrow><mo form="prefix" stretchy="true">[</mo><msub><mi>q</mi><mn>1</mn></msub><mo>−</mo><msub><mi>q</mi><mn>0</mn></msub><mspace width="1.0em"></mspace><msub><mi>q</mi><mn>2</mn></msub><mo>−</mo><msub><mi>q</mi><mn>0</mn></msub><mo form="postfix" stretchy="true">]</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">P=[p_1-p_0\quad p_2-p_0],\qquad Q=[q_1-q_0\quad q_2-q_0].</annotation></semantics></math></p>
+<p>Subtract the equation for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>p</mi><mn>0</mn></msub><annotation encoding="application/x-tex">p_0</annotation></semantics></math>
+from the other two to get
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>P</mi><mo>=</mo><mi>Q</mi></mrow><annotation encoding="application/x-tex">AP=Q</annotation></semantics></math>.
+Noncollinearity means
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>det</mo><mi>P</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\det P\ne0</annotation></semantics></math>,
+so</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mi>Q</mi><msup><mi>P</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo>,</mo><mspace width="2.0em"></mspace><mi>b</mi><mo>=</mo><msub><mi>q</mi><mn>0</mn></msub><mo>−</mo><mi>A</mi><msub><mi>p</mi><mn>0</mn></msub><mi>.</mi></mrow><annotation encoding="application/x-tex">A=QP^{-1},\qquad b=q_0-Ap_0.</annotation></semantics></math></p>
+<p>Substitution proves existence and uniqueness. If the inputs lie on a
+line, choose a nonzero linear functional
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo>ℓ</mo><annotation encoding="application/x-tex">\ell</annotation></semantics></math>
+that vanishes on differences along that line. For any nonzero vector
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>w</mi><annotation encoding="application/x-tex">w</annotation></semantics></math>,
+adding
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mo>ℓ</mo><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo>−</mo><msub><mi>p</mi><mn>0</mn></msub><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">w\ell(x-p_0)</annotation></semantics></math>
+to a fitted map leaves all three observations unchanged. Thus
+consistency alone does not identify a map. The output points need not be
+noncollinear: a singular map is allowed; its inverse is not.</p>
+<h2 id="en-area-and-conditioning-are-different">2. Area and conditioning
+are different</h2>
+<p>The oriented double area of a triangle is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>det</mo><mi>P</mi></mrow><annotation encoding="application/x-tex">\det P</annotation></semantics></math>.
+Its image has double area
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>det</mo><mrow><mo form="prefix" stretchy="true">(</mo><mi>A</mi><mi>P</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mo>det</mo><mi>A</mi><mo>det</mo><mi>P</mi></mrow><annotation encoding="application/x-tex">\det(AP)=\det A\det P</annotation></semantics></math>.
+Ordinary area scales by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">|</mo><mo>det</mo><mi>A</mi><mo form="postfix" stretchy="true">|</mo></mrow><annotation encoding="application/x-tex">|\det A|</annotation></semantics></math>.
+Translation cancels in differences. A zero determinant collapses the
+plane to a line or point. But
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mo>diag</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>100</mn><mo>,</mo><mn>1</mn><mi>/</mi><mn>100</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">A=\operatorname{diag}(100,1/100)</annotation></semantics></math>
+has determinant 1 and maps a unit square to a long thin rectangle; area
+preservation does not guarantee reliable inverse measurement.</p>
+<p>For a fourth input
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><msub><mi>p</mi><mn>0</mn></msub><mo>+</mo><mi>α</mi><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>p</mi><mn>1</mn></msub><mo>−</mo><msub><mi>p</mi><mn>0</mn></msub><mo form="postfix" stretchy="true">)</mo></mrow><mo>+</mo><mi>β</mi><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>p</mi><mn>2</mn></msub><mo>−</mo><msub><mi>p</mi><mn>0</mn></msub><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">p=p_0+\alpha(p_1-p_0)+\beta(p_2-p_0)</annotation></semantics></math>,
+affine structure forces</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>p</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>−</mo><mi>α</mi><mo>−</mo><mi>β</mi><mo form="postfix" stretchy="true">)</mo></mrow><msub><mi>q</mi><mn>0</mn></msub><mo>+</mo><mi>α</mi><msub><mi>q</mi><mn>1</mn></msub><mo>+</mo><mi>β</mi><msub><mi>q</mi><mn>2</mn></msub><mi>.</mi></mrow><annotation encoding="application/x-tex">F(p)=(1-\alpha-\beta)q_0+\alpha q_1+\beta q_2.</annotation></semantics></math></p>
+<p>If each observed output has independent componentwise error bounded
+by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>e</mi><annotation encoding="application/x-tex">e</annotation></semantics></math>,
+then the error of the prediction in each coordinate is at most</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mrow><mo form="prefix" stretchy="true">(</mo><mrow><mo form="prefix" stretchy="true">|</mo><mn>1</mn><mo>−</mo><mi>α</mi><mo>−</mo><mi>β</mi><mo form="postfix" stretchy="true">|</mo></mrow><mo>+</mo><mrow><mo form="prefix" stretchy="true">|</mo><mi>α</mi><mo form="postfix" stretchy="true">|</mo></mrow><mo>+</mo><mrow><mo form="prefix" stretchy="true">|</mo><mi>β</mi><mo form="postfix" stretchy="true">|</mo></mrow><mo form="postfix" stretchy="true">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">e(|1-\alpha-\beta|+|\alpha|+|\beta|).</annotation></semantics></math></p>
+<p>This follows from the triangle inequality and is sharp: choose errors
+in one coordinate with the signs of the weights. Inside the input
+triangle all weights are nonnegative and sum to one, so the bound is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>e</mi><annotation encoding="application/x-tex">e</annotation></semantics></math>.
+Outside, negative weights can magnify error. This is a deterministic
+bound, not a confidence interval; inputs are assumed exact. A held-out
+observation with bound
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math>
+is incompatible when any residual coordinate exceeds the prediction
+bound plus
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math>.
+Compatibility does not prove the affine model is true.</p>
+<h2 id="en-worked-example-s1-identify-a-camera-map">Worked example S1 —
+identify a camera map</h2>
+<p>Input coordinates in cm:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>2</mn><mo>,</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>3</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">(0,0),(2,0),(0,3)</annotation></semantics></math>.
+Output coordinates in pixels:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">(</mo><mn>4</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>8</mn><mo>,</mo><mn>3</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>,</mo><mn>7</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">(4,1),(8,3),(1,7)</annotation></semantics></math>.
+Differences give
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mo>diag</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">P=\operatorname{diag}(2,3)</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>4</mn></mtd><mtd columnalign="center" style="text-align: center"><mi>−</mi><mn>3</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>2</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>6</mn></mtd></mtr></mtable><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">Q=\begin{pmatrix}4&amp;-3\\2&amp;6\end{pmatrix}</annotation></semantics></math>.
+Hence</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>2</mn></mtd><mtd columnalign="center" style="text-align: center"><mi>−</mi><mn>1</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>2</mn></mtd></mtr></mtable><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mspace width="1.0em"></mspace><mi>b</mi><mo>=</mo><msup><mrow><mo form="prefix" stretchy="true">(</mo><mn>4</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mi>T</mi></msup><mo>,</mo><mspace width="1.0em"></mspace><mo>det</mo><mi>A</mi><mo>=</mo><mn>5</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">A=\begin{pmatrix}2&amp;-1\\1&amp;2\end{pmatrix},\quad b=(4,1)^T,\quad \det A=5.</annotation></semantics></math></p>
+<p>At
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(1,1)</annotation></semantics></math>
+the prediction is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>5</mn><mo>,</mo><mn>4</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(5,4)</annotation></semantics></math>
+pixels. A triangle of area 3
+cm<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mn>2</mn></msup><annotation encoding="application/x-tex">^2</annotation></semantics></math>
+maps to 15
+pixel<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mn>2</mn></msup><annotation encoding="application/x-tex">^2</annotation></semantics></math>.
+As a second method, use weights
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>6</mn><mo>,</mo><mn>1</mn><mi>/</mi><mn>2</mn><mo>,</mo><mn>1</mn><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">1/6,1/2,1/3</annotation></semantics></math>;
+the weighted outputs also give
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>5</mn><mo>,</mo><mn>4</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(5,4)</annotation></semantics></math>.
+The inverse exists, but extrapolation beyond the calibrated region
+requires validation.</p>
+<h2 id="en-worked-example-s2-equal-area-unstable-inverse">Worked example S2
+— equal area, unstable inverse</h2>
+<p>Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>100</mn><mi>x</mi><mo>,</mo><mi>y</mi><mi>/</mi><mn>100</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">F(x,y)=(100x,y/100)</annotation></semantics></math>
+and observe
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>200</mn><mo>,</mo><mn>0.03</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(200,0.03)</annotation></semantics></math>
+with componentwise error at most 0.01. The nominal input is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(2,3)</annotation></semantics></math>.
+The possible inputs form the rectangle
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">[</mo><mn>1.9999</mn><mo>,</mo><mn>2.0001</mn><mo form="postfix" stretchy="true">]</mo></mrow><mo>×</mo><mrow><mo form="prefix" stretchy="true">[</mo><mn>2</mn><mo>,</mo><mn>4</mn><mo form="postfix" stretchy="true">]</mo></mrow></mrow><annotation encoding="application/x-tex">[1.9999,2.0001]\times[2,4]</annotation></semantics></math>.
+Divide each output interval by its positive scale. A small output error
+creates an input uncertainty of one unit in the second coordinate
+although
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>det</mo><mi>A</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\det A=1</annotation></semantics></math>.
+Check the endpoints by forward substitution.</p>
+<h2 id="en-worked-example-s3-validate-outside-calibration">Worked example
+S3 — validate outside calibration</h2>
+<p>Use S1, with each calibration output coordinate uncertain by at most
+0.2 pixel. For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>4</mn><mo>,</mo><mn>3</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(4,3)</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>=</mo><mn>2</mn><mo>,</mo><mi>β</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\alpha=2,\beta=1</annotation></semantics></math>,
+so weights are
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mi>−</mi><mn>2</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(-2,2,1)</annotation></semantics></math>
+and the prediction is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>9</mn><mo>,</mo><mn>11</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(9,11)</annotation></semantics></math>
+pixels. Each coordinate can differ by at most
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.2</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">5(0.2)=1</annotation></semantics></math>
+pixel. A separate measurement
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>10.4</mn><mo>,</mo><mn>11</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(10.4,11)</annotation></semantics></math>
+with error at most 0.1 pixel is incompatible: the first residual 1.4
+exceeds 1.1. It does not identify which assumption failed.</p>
+<h2 id="en-gdc-workflow-proposed-hardware-not-tested">GDC workflow
+(proposed; hardware not tested)</h2>
+<p>TI-Nspire CX II: in Calculator insert two 2×2 matrices using the
+matrix template; store as P,Q, evaluate Q*P^(-1), then multiply by a 2×1
+vector. Use det(A) to check area. Casio fx-CG50: in RUN-MAT define Mat
+A=P and Mat B=Q in Matrix mode; calculate Mat B×Mat A inverse, store the
+result in another matrix; multiply by a column matrix. TI-84 Plus CE:
+2nd MATRIX, EDIT [A] and [B] with P,Q; return to home, evaluate [B][A]
+inverse using the inverse key on [A] before multiplication; use MATH
+det( and a stored result. On all devices check det(P) before inversion
+and forward-transform each calibration pair. Menus may vary by OS;
+verify exact keystrokes against your device.</p>
+<h1 id="en-ch13-independent-transfer-tasks">CH13 | Independent transfer
+tasks</h1>
+<p>V-TALENT · V2.0.28 · Extension (not official IB questions). A/B/C
+indicate demand, not grade boundaries. Attempt before reading
+solutions.</p>
+<h2 id="en-problems">Problems</h2>
+<p><strong>P11 · A.</strong> Map
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>,</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>2</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">(0,0),(1,0),(0,2)</annotation></semantics></math>
+to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>3</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>5</mn><mo>,</mo><mn>4</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">(1,2),(3,1),(5,4)</annotation></semantics></math>.
+Find
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>,</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">A,b</annotation></semantics></math>,
+orientation, and image of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>2</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(2,1)</annotation></semantics></math>.</p>
+<p><strong>P12 · B.</strong> Three inputs
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>,</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>2</mn><mo>,</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">(0,0),(1,0),(2,0)</annotation></semantics></math>
+map to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>2</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>4</mn><mo>,</mo><mn>2</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">(0,0),(2,1),(4,2)</annotation></semantics></math>.
+Construct two distinct fitting affine maps and compare their predictions
+at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(0,1)</annotation></semantics></math>.
+Can any map be uniquely inferred?</p>
+<p><strong>P13 · B.</strong> A map
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>3</mn><mi>x</mi><mo>,</mo><mi>y</mi><mi>/</mi><mn>3</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">F(x,y)=(3x,y/3)</annotation></semantics></math>
+preserves area. The measured output is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>6</mn><mo>,</mo><mn>2</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(6,2)</annotation></semantics></math>
+with error at most 0.03 per coordinate. Give the full feasible input
+rectangle and compare the two error amplification factors.</p>
+<p><strong>P14 · C.</strong> For inputs
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>4</mn><mo>,</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>4</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">(0,0),(4,0),(0,4)</annotation></semantics></math>,
+observed outputs are
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>5</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>,</mo><mn>9</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">(1,1),(5,1),(1,9)</annotation></semantics></math>.
+Each calibration coordinate has error at most 0.1. At
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>6</mn><mo>,</mo><mn>2</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(6,2)</annotation></semantics></math>
+predict the image and its coordinatewise error bound. An independent
+observation
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>7.35</mn><mo>,</mo><mn>5</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(7.35,5)</annotation></semantics></math>
+has error at most 0.1. Is it incompatible? Discuss equality at the
+bound.</p>
+<p><strong>P15 · C / P3-style.</strong> Compare two calibration
+triangles
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>,</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">(0,0),(1,0),(0,1)</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>,</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>0.01</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">(0,0),(1,0),(0,0.01)</annotation></semantics></math>.
+For target
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>0.5</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(0,0.5)</annotation></semantics></math>
+compute the prediction-error multiplier when the three output errors are
+independently bounded by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>e</mi><annotation encoding="application/x-tex">e</annotation></semantics></math>.
+Explain how to choose landmarks for a camera calibration; propose an
+independent validation measurement.</p>
+<details><summary>Reveal complete solutions</summary><h2 id="en-complete-solutions">Complete solutions</h2>
+<p><strong>P11.</strong> Subtract the image of the origin. The first
+column is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>2</mn><mo>,</mo><mi>−</mi><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(2,-1)</annotation></semantics></math>;
+dividing the third difference
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>4</mn><mo>,</mo><mn>2</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(4,2)</annotation></semantics></math>
+by 2 gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>2</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(2,1)</annotation></semantics></math>.
+Thus
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>2</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>2</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mi>−</mi><mn>1</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd></mtr></mtable><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">A=\begin{pmatrix}2&amp;2\\-1&amp;1\end{pmatrix}</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>=</mo><msup><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo form="postfix" stretchy="true">)</mo></mrow><mi>T</mi></msup></mrow><annotation encoding="application/x-tex">b=(1,2)^T</annotation></semantics></math>.
+Its determinant is 4, so orientation is preserved;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>2</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(2,1)</annotation></semantics></math>
+maps to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>7</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(7,1)</annotation></semantics></math>.
+Check using weights
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mi>−</mi><mn>1.5</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>0.5</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(-1.5,2,0.5)</annotation></semantics></math>
+in the three original outputs.</p>
+<p><strong>P12.</strong> For instance
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>1</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>2</mn><mi>x</mi><mo>,</mo><mi>x</mi><mo>+</mo><mi>y</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">F_1(x,y)=(2x,x+y)</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>2</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mi>y</mi><mo>,</mo><mi>x</mi><mo>+</mo><mn>2</mn><mi>y</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">F_2(x,y)=(2x+y,x+2y)</annotation></semantics></math>.
+Both reproduce the three observations, but
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>1</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">F_1(0,1)=(0,1)</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>2</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">F_2(0,1)=(1,2)</annotation></semantics></math>.
+The input difference matrix is singular. Infinitely many choices of the
+second column are possible.</p>
+<p><strong>P13.</strong> Output intervals are
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">[</mo><mn>5.97</mn><mo>,</mo><mn>6.03</mn><mo form="postfix" stretchy="true">]</mo></mrow><annotation encoding="application/x-tex">[5.97,6.03]</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">[</mo><mn>1.97</mn><mo>,</mo><mn>2.03</mn><mo form="postfix" stretchy="true">]</mo></mrow><annotation encoding="application/x-tex">[1.97,2.03]</annotation></semantics></math>.
+Divide the first by 3 and multiply the second by 3 to get
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">[</mo><mn>1.99</mn><mo>,</mo><mn>2.01</mn><mo form="postfix" stretchy="true">]</mo></mrow><mo>×</mo><mrow><mo form="prefix" stretchy="true">[</mo><mn>5.91</mn><mo>,</mo><mn>6.09</mn><mo form="postfix" stretchy="true">]</mo></mrow></mrow><annotation encoding="application/x-tex">[1.99,2.01]\times[5.91,6.09]</annotation></semantics></math>.
+Amplification factors are
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">1/3</annotation></semantics></math>
+and 3. Check by transforming the rectangle corners. Equal area cannot
+certify inverse accuracy.</p>
+<p><strong>P14.</strong> Weights are
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mi>−</mi><mn>1</mn><mo>,</mo><mn>1.5</mn><mo>,</mo><mn>0.5</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(-1,1.5,0.5)</annotation></semantics></math>;
+nominal prediction
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>7</mn><mo>,</mo><mn>5</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(7,5)</annotation></semantics></math>,
+error multiplier 3, bound 0.3. Total bound with holdout uncertainty is
+0.4. Residual
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.35</mn><mo>,</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(0.35,0)</annotation></semantics></math>
+is compatible; for example choose calibration errors in the first
+coordinate of signs matching weights and magnitude
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.1</mn><annotation encoding="application/x-tex">0.1</annotation></semantics></math>,
+producing 7.3, within 0.05 of 7.35. At residual 0.4 the closed bounds
+still allow a fit; greater than 0.4 rules it out. Compatibility is not
+confirmation.</p>
+<p><strong>P15.</strong> First triangle: weights
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.5</mn><mo>,</mo><mn>0</mn><mo>,</mo><mn>0.5</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(0.5,0,0.5)</annotation></semantics></math>,
+multiplier 1. Second: weights
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mi>−</mi><mn>49</mn><mo>,</mo><mn>0</mn><mo>,</mo><mn>50</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(-49,0,50)</annotation></semantics></math>,
+multiplier 99. Choose noncollinear, widely separated landmarks that
+enclose the region of interest, rather than clustering nearly on a line.
+Measure a separate landmark near the region edge and compare its
+residual to a stated calibration-plus-measurement error bound. This
+checks affine consistency under exact input assumptions, not all
+possible lens distortions.</p>
+</details></article><article hidden="" id="vi" lang="vi"><h1 id="vi-ch13-hiệu-chuẩn-affine-và-kiểm-định-mô-hình">CH13 | Hiệu chuẩn
+affine và kiểm định mô hình</h1>
+<p>V-TALENT · Bổ sung V2.0.28 · TS. Đặng Minh Tuấn</p>
+<p><strong>Phạm vi.</strong> AHL 3.9 đến 11/2028: phép biến đổi, hợp
+thành, hệ số diện tích. Subject brief 2029 giữ chủ đề ma trận ở HL (B5),
+nhưng chưa xác nhận phạm vi từng bài. Phép nhân số phức, kể cả CH13.P10
+cũ, là mở rộng từ 05/2029. Các chứng minh hiệu chuẩn và cận sai số dưới
+đây là mở rộng, không phải câu hỏi thi bắt buộc. Tất cả bài mới là tự
+biên soạn.</p>
+<h2 id="vi-nhận-dạng-từ-ba-điểm">1. Nhận dạng từ ba điểm</h2>
+<p>Cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>A</mi><mi>x</mi><mo>+</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">F(x)=Ax+b</annotation></semantics></math>
+trên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>ℝ</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\mathbb R^2</annotation></semantics></math>,
+dùng vectơ cột. Ba cặp dữ liệu chính xác
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mi>i</mi></msub><mo>↦</mo><msub><mi>q</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">p_i\mapsto q_i</annotation></semantics></math>
+xác định duy nhất một ánh xạ affine khi và chỉ khi ba điểm đầu vào không
+thẳng hàng (giả sử tồn tại mô hình affine tương thích). Đặt</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mrow><mo form="prefix" stretchy="true">[</mo><msub><mi>p</mi><mn>1</mn></msub><mo>−</mo><msub><mi>p</mi><mn>0</mn></msub><mspace width="1.0em"></mspace><msub><mi>p</mi><mn>2</mn></msub><mo>−</mo><msub><mi>p</mi><mn>0</mn></msub><mo form="postfix" stretchy="true">]</mo></mrow><mo>,</mo><mspace width="2.0em"></mspace><mi>Q</mi><mo>=</mo><mrow><mo form="prefix" stretchy="true">[</mo><msub><mi>q</mi><mn>1</mn></msub><mo>−</mo><msub><mi>q</mi><mn>0</mn></msub><mspace width="1.0em"></mspace><msub><mi>q</mi><mn>2</mn></msub><mo>−</mo><msub><mi>q</mi><mn>0</mn></msub><mo form="postfix" stretchy="true">]</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">P=[p_1-p_0\quad p_2-p_0],\qquad Q=[q_1-q_0\quad q_2-q_0].</annotation></semantics></math></p>
+<p>Trừ phương trình ứng với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>p</mi><mn>0</mn></msub><annotation encoding="application/x-tex">p_0</annotation></semantics></math>
+khỏi hai phương trình còn lại, ta có
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>P</mi><mo>=</mo><mi>Q</mi></mrow><annotation encoding="application/x-tex">AP=Q</annotation></semantics></math>.
+Không thẳng hàng tương đương
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>det</mo><mi>P</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\det P\ne0</annotation></semantics></math>,
+do đó</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mi>Q</mi><msup><mi>P</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo>,</mo><mspace width="2.0em"></mspace><mi>b</mi><mo>=</mo><msub><mi>q</mi><mn>0</mn></msub><mo>−</mo><mi>A</mi><msub><mi>p</mi><mn>0</mn></msub><mi>.</mi></mrow><annotation encoding="application/x-tex">A=QP^{-1},\qquad b=q_0-Ap_0.</annotation></semantics></math></p>
+<p>Thế ngược chứng minh sự tồn tại và duy nhất. Nếu các điểm đầu vào
+cùng nằm trên một đường thẳng, chọn phiếm hàm tuyến tính khác không
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo>ℓ</mo><annotation encoding="application/x-tex">\ell</annotation></semantics></math>
+triệt tiêu mọi vectơ hiệu dọc đường thẳng đó. Với vectơ
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">w\ne0</annotation></semantics></math>
+bất kỳ, cộng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mo>ℓ</mo><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo>−</mo><msub><mi>p</mi><mn>0</mn></msub><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">w\ell(x-p_0)</annotation></semantics></math>
+vào ánh xạ đã khớp không làm đổi ba quan sát. Do đó dữ liệu tương thích
+chưa đủ để nhận dạng. Các điểm ảnh có thể thẳng hàng: ánh xạ suy biến
+vẫn tồn tại nhưng không có nghịch đảo.</p>
+<h2 id="vi-diện-tích-và-độ-ổn-định-là-hai-vấn-đề-khác-nhau">2. Diện tích và
+độ ổn định là hai vấn đề khác nhau</h2>
+<p>Hai lần diện tích có hướng của tam giác bằng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>det</mo><mi>P</mi></mrow><annotation encoding="application/x-tex">\det P</annotation></semantics></math>.
+Tam giác ảnh có đại lượng tương ứng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>det</mo><mrow><mo form="prefix" stretchy="true">(</mo><mi>A</mi><mi>P</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mo>det</mo><mi>A</mi><mo>det</mo><mi>P</mi></mrow><annotation encoding="application/x-tex">\det(AP)=\det A\det P</annotation></semantics></math>.
+Diện tích thông thường nhân với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">|</mo><mo>det</mo><mi>A</mi><mo form="postfix" stretchy="true">|</mo></mrow><annotation encoding="application/x-tex">|\det A|</annotation></semantics></math>.
+Phép tịnh tiến bị triệt tiêu khi lấy hiệu. Định thức bằng không làm mặt
+phẳng suy biến thành đường thẳng hoặc điểm. Tuy nhiên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mo>diag</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>100</mn><mo>,</mo><mn>1</mn><mi>/</mi><mn>100</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">A=\operatorname{diag}(100,1/100)</annotation></semantics></math>
+có định thức 1 và biến hình vuông đơn vị thành hình chữ nhật dài, hẹp;
+bảo toàn diện tích không bảo đảm phép đo ngược ổn định.</p>
+<p>Với điểm đầu vào thứ tư
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><msub><mi>p</mi><mn>0</mn></msub><mo>+</mo><mi>α</mi><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>p</mi><mn>1</mn></msub><mo>−</mo><msub><mi>p</mi><mn>0</mn></msub><mo form="postfix" stretchy="true">)</mo></mrow><mo>+</mo><mi>β</mi><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>p</mi><mn>2</mn></msub><mo>−</mo><msub><mi>p</mi><mn>0</mn></msub><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">p=p_0+\alpha(p_1-p_0)+\beta(p_2-p_0)</annotation></semantics></math>,
+tính affine buộc</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>p</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>−</mo><mi>α</mi><mo>−</mo><mi>β</mi><mo form="postfix" stretchy="true">)</mo></mrow><msub><mi>q</mi><mn>0</mn></msub><mo>+</mo><mi>α</mi><msub><mi>q</mi><mn>1</mn></msub><mo>+</mo><mi>β</mi><msub><mi>q</mi><mn>2</mn></msub><mi>.</mi></mrow><annotation encoding="application/x-tex">F(p)=(1-\alpha-\beta)q_0+\alpha q_1+\beta q_2.</annotation></semantics></math></p>
+<p>Nếu sai số mỗi tọa độ của từng điểm ảnh quan sát có thể thay đổi độc
+lập và bị chặn bởi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>e</mi><annotation encoding="application/x-tex">e</annotation></semantics></math>,
+sai số dự báo mỗi tọa độ không vượt quá</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mrow><mo form="prefix" stretchy="true">(</mo><mrow><mo form="prefix" stretchy="true">|</mo><mn>1</mn><mo>−</mo><mi>α</mi><mo>−</mo><mi>β</mi><mo form="postfix" stretchy="true">|</mo></mrow><mo>+</mo><mrow><mo form="prefix" stretchy="true">|</mo><mi>α</mi><mo form="postfix" stretchy="true">|</mo></mrow><mo>+</mo><mrow><mo form="prefix" stretchy="true">|</mo><mi>β</mi><mo form="postfix" stretchy="true">|</mo></mrow><mo form="postfix" stretchy="true">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">e(|1-\alpha-\beta|+|\alpha|+|\beta|).</annotation></semantics></math></p>
+<p>Áp dụng bất đẳng thức tam giác. Cận đạt được khi chọn sai số của một
+tọa độ theo dấu của các trọng số. Trong tam giác đầu vào, các trọng số
+không âm và có tổng bằng một, nên cận là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>e</mi><annotation encoding="application/x-tex">e</annotation></semantics></math>.
+Bên ngoài, trọng số âm có thể khuếch đại sai số. Đây là cận tất định,
+không phải khoảng tin cậy; đầu vào được giả định chính xác. Quan sát
+kiểm định độc lập có cận
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math>
+không tương thích nếu ít nhất một tọa độ có phần dư vượt tổng cận dự báo
+và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math>.
+Tương thích không chứng minh mô hình đúng.</p>
+<h2 id="vi-ví-dụ-s1-nhận-dạng-ánh-xạ-camera">Ví dụ S1 — nhận dạng ánh xạ
+camera</h2>
+<p>Tọa độ đầu vào (cm):
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>2</mn><mo>,</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>3</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">(0,0),(2,0),(0,3)</annotation></semantics></math>.
+Tọa độ ảnh (pixel):
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">(</mo><mn>4</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>8</mn><mo>,</mo><mn>3</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>,</mo><mn>7</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">(4,1),(8,3),(1,7)</annotation></semantics></math>.
+Lấy hiệu được
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mo>diag</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">P=\operatorname{diag}(2,3)</annotation></semantics></math>
+và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>4</mn></mtd><mtd columnalign="center" style="text-align: center"><mi>−</mi><mn>3</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>2</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>6</mn></mtd></mtr></mtable><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">Q=\begin{pmatrix}4&amp;-3\\2&amp;6\end{pmatrix}</annotation></semantics></math>.
+Do đó</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>2</mn></mtd><mtd columnalign="center" style="text-align: center"><mi>−</mi><mn>1</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>2</mn></mtd></mtr></mtable><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mspace width="1.0em"></mspace><mi>b</mi><mo>=</mo><msup><mrow><mo form="prefix" stretchy="true">(</mo><mn>4</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mi>T</mi></msup><mo>,</mo><mspace width="1.0em"></mspace><mo>det</mo><mi>A</mi><mo>=</mo><mn>5</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">A=\begin{pmatrix}2&amp;-1\\1&amp;2\end{pmatrix},\quad b=(4,1)^T,\quad \det A=5.</annotation></semantics></math></p>
+<p>Tại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(1,1)</annotation></semantics></math>,
+dự báo là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>5</mn><mo>,</mo><mn>4</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(5,4)</annotation></semantics></math>
+pixel. Tam giác diện tích 3
+cm<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mn>2</mn></msup><annotation encoding="application/x-tex">^2</annotation></semantics></math>
+có ảnh diện tích 15
+pixel<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mn>2</mn></msup><annotation encoding="application/x-tex">^2</annotation></semantics></math>.
+Cách khác: dùng trọng số
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>6</mn><mo>,</mo><mn>1</mn><mi>/</mi><mn>2</mn><mo>,</mo><mn>1</mn><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">1/6,1/2,1/3</annotation></semantics></math>
+để tính tổ hợp các điểm ảnh, cũng được
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>5</mn><mo>,</mo><mn>4</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(5,4)</annotation></semantics></math>.
+Nghịch đảo tồn tại nhưng ngoại suy ra ngoài vùng hiệu chuẩn cần được
+kiểm định.</p>
+<h2 id="vi-ví-dụ-s2-bảo-toàn-diện-tích-nghịch-đảo-kém-ổn-định">Ví dụ S2 —
+bảo toàn diện tích, nghịch đảo kém ổn định</h2>
+<p>Cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>100</mn><mi>x</mi><mo>,</mo><mi>y</mi><mi>/</mi><mn>100</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">F(x,y)=(100x,y/100)</annotation></semantics></math>
+và quan sát
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>200</mn><mo>,</mo><mn>0.03</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(200,0.03)</annotation></semantics></math>
+với sai số mỗi tọa độ không quá 0,01. Đầu vào danh nghĩa là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(2,3)</annotation></semantics></math>.
+Các đầu vào khả dĩ tạo thành hình chữ nhật
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">[</mo><mn>1.9999</mn><mo>,</mo><mn>2.0001</mn><mo form="postfix" stretchy="true">]</mo></mrow><mo>×</mo><mrow><mo form="prefix" stretchy="true">[</mo><mn>2</mn><mo>,</mo><mn>4</mn><mo form="postfix" stretchy="true">]</mo></mrow></mrow><annotation encoding="application/x-tex">[1.9999,2.0001]\times[2,4]</annotation></semantics></math>.
+Chia từng khoảng đầu ra cho hệ số dương tương ứng. Sai số đầu ra nhỏ gây
+bất định một đơn vị ở tọa độ thứ hai, dù
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>det</mo><mi>A</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\det A=1</annotation></semantics></math>.
+Kiểm tra các đầu mút bằng phép biến đổi thuận.</p>
+<h2 id="vi-ví-dụ-s3-kiểm-định-ngoài-vùng-hiệu-chuẩn">Ví dụ S3 — kiểm định
+ngoài vùng hiệu chuẩn</h2>
+<p>Dùng S1, giả sử sai số mỗi tọa độ ảnh hiệu chuẩn không quá 0,2 pixel.
+Với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>4</mn><mo>,</mo><mn>3</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(4,3)</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>=</mo><mn>2</mn><mo>,</mo><mi>β</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\alpha=2,\beta=1</annotation></semantics></math>,
+nên trọng số là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mi>−</mi><mn>2</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(-2,2,1)</annotation></semantics></math>
+và dự báo
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>9</mn><mo>,</mo><mn>11</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(9,11)</annotation></semantics></math>
+pixel. Mỗi tọa độ có thể sai lệch không quá
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.2</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">5(0.2)=1</annotation></semantics></math>
+pixel. Số đo độc lập
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>10.4</mn><mo>,</mo><mn>11</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(10.4,11)</annotation></semantics></math>
+có sai số không quá 0,1 pixel không tương thích: phần dư tọa độ thứ nhất
+1,4 lớn hơn 1,1. Chưa xác định được giả định nào sai.</p>
+<h2 id="vi-quy-trình-gdc-đề-xuất-chưa-thử-trên-máy-thật">Quy trình GDC (đề
+xuất; chưa thử trên máy thật)</h2>
+<p>TI-Nspire CX II: trong Calculator dùng mẫu ma trận để nhập hai ma
+trận 2×2; lưu P,Q, tính Q*P^(-1), rồi nhân vectơ cột 2×1. Dùng det(A)
+kiểm tra diện tích. Casio fx-CG50: trong RUN-MAT định nghĩa Mat A=P và
+Mat B=Q ở chế độ Matrix; tính Mat B nhân nghịch đảo Mat A, lưu kết quả
+vào ma trận khác rồi nhân ma trận cột. TI-84 Plus CE: 2nd MATRIX, EDIT
+[A] và [B] với P,Q; về màn hình chính, tính [B] nhân nghịch đảo [A]
+(dùng phím nghịch đảo cho [A]); dùng MATH det( với ma trận kết quả đã
+lưu. Cả ba máy: kiểm tra det(P) trước khi nghịch đảo và thế thuận từng
+cặp hiệu chuẩn. Menu có thể khác theo hệ điều hành; kiểm tra trên thiết
+bị thực tế.</p>
+<h1 id="vi-ch13-bài-tập-chuyển-giao-độc-lập">CH13 | Bài tập chuyển giao độc
+lập</h1>
+<p>V-TALENT · V2.0.28 · Mở rộng (không phải đề IB chính thức). A/B/C là
+độ khó tư duy, không phải ngưỡng điểm. Tự làm trước khi đọc lời
+giải.</p>
+<h2 id="vi-bài-tập">Bài tập</h2>
+<p><strong>P11 · A.</strong> Ánh xạ
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>,</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>2</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">(0,0),(1,0),(0,2)</annotation></semantics></math>
+thành
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>3</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>5</mn><mo>,</mo><mn>4</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">(1,2),(3,1),(5,4)</annotation></semantics></math>.
+Tìm
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>,</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">A,b</annotation></semantics></math>,
+định hướng và ảnh của
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>2</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(2,1)</annotation></semantics></math>.</p>
+<p><strong>P12 · B.</strong> Ba đầu vào
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>,</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>2</mn><mo>,</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">(0,0),(1,0),(2,0)</annotation></semantics></math>
+có ảnh
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>2</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>4</mn><mo>,</mo><mn>2</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">(0,0),(2,1),(4,2)</annotation></semantics></math>.
+Xây dựng hai ánh xạ affine khác nhau cùng khớp dữ liệu và so sánh dự báo
+tại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(0,1)</annotation></semantics></math>.
+Có thể nhận dạng duy nhất không?</p>
+<p><strong>P13 · B.</strong> Ánh xạ
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>3</mn><mi>x</mi><mo>,</mo><mi>y</mi><mi>/</mi><mn>3</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">F(x,y)=(3x,y/3)</annotation></semantics></math>
+bảo toàn diện tích. Đầu ra đo được
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>6</mn><mo>,</mo><mn>2</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(6,2)</annotation></semantics></math>
+có sai số mỗi tọa độ không quá 0,03. Tìm hình chữ nhật đầu vào khả dĩ và
+so sánh hai hệ số khuếch đại sai số.</p>
+<p><strong>P14 · C.</strong> Ba đầu vào
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>4</mn><mo>,</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>4</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">(0,0),(4,0),(0,4)</annotation></semantics></math>
+có ảnh quan sát
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>5</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>,</mo><mn>9</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">(1,1),(5,1),(1,9)</annotation></semantics></math>.
+Sai số mỗi tọa độ hiệu chuẩn không quá 0,1. Dự báo ảnh tại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>6</mn><mo>,</mo><mn>2</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(6,2)</annotation></semantics></math>
+và cận sai số từng tọa độ. Số đo độc lập
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>7.35</mn><mo>,</mo><mn>5</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(7.35,5)</annotation></semantics></math>
+có sai số không quá 0,1. Có bác bỏ được mô hình không? Xét trường hợp
+bằng cận.</p>
+<p><strong>P15 · C / P3-style.</strong> So sánh hai tam giác hiệu chuẩn
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>,</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">(0,0),(1,0),(0,1)</annotation></semantics></math>
+và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>,</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>0.01</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">(0,0),(1,0),(0,0.01)</annotation></semantics></math>.
+Với điểm đích
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>0.5</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(0,0.5)</annotation></semantics></math>,
+tính hệ số khuếch đại sai số dự báo khi sai số ba điểm ảnh có thể thay
+đổi độc lập trong cận
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>e</mi><annotation encoding="application/x-tex">e</annotation></semantics></math>.
+Giải thích cách chọn mốc hiệu chuẩn camera và đề xuất phép đo kiểm định
+độc lập.</p>
+<details><summary>Mở lời giải đầy đủ</summary><h2 id="vi-lời-giải-đầy-đủ">Lời giải đầy đủ</h2>
+<p><strong>P11.</strong> Trừ ảnh gốc tọa độ. Cột thứ nhất là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>2</mn><mo>,</mo><mi>−</mi><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(2,-1)</annotation></semantics></math>;
+chia hiệu thứ ba
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>4</mn><mo>,</mo><mn>2</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(4,2)</annotation></semantics></math>
+cho 2 được
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>2</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(2,1)</annotation></semantics></math>.
+Vậy
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>2</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>2</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mi>−</mi><mn>1</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd></mtr></mtable><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">A=\begin{pmatrix}2&amp;2\\-1&amp;1\end{pmatrix}</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>=</mo><msup><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo form="postfix" stretchy="true">)</mo></mrow><mi>T</mi></msup></mrow><annotation encoding="application/x-tex">b=(1,2)^T</annotation></semantics></math>.
+Định thức bằng 4, bảo toàn định hướng; ảnh của
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>2</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(2,1)</annotation></semantics></math>
+là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>7</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(7,1)</annotation></semantics></math>.
+Kiểm tra bằng trọng số
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mi>−</mi><mn>1.5</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>0.5</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(-1.5,2,0.5)</annotation></semantics></math>
+với ba điểm ảnh ban đầu.</p>
+<p><strong>P12.</strong> Chẳng hạn
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>1</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>2</mn><mi>x</mi><mo>,</mo><mi>x</mi><mo>+</mo><mi>y</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">F_1(x,y)=(2x,x+y)</annotation></semantics></math>
+và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>2</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mi>y</mi><mo>,</mo><mi>x</mi><mo>+</mo><mn>2</mn><mi>y</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">F_2(x,y)=(2x+y,x+2y)</annotation></semantics></math>.
+Cả hai khớp ba quan sát, nhưng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>1</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">F_1(0,1)=(0,1)</annotation></semantics></math>
+và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>2</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">F_2(0,1)=(1,2)</annotation></semantics></math>.
+Ma trận hiệu đầu vào suy biến. Có vô số cách chọn cột thứ hai.</p>
+<p><strong>P13.</strong> Khoảng đầu ra là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">[</mo><mn>5.97</mn><mo>,</mo><mn>6.03</mn><mo form="postfix" stretchy="true">]</mo></mrow><annotation encoding="application/x-tex">[5.97,6.03]</annotation></semantics></math>
+và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">[</mo><mn>1.97</mn><mo>,</mo><mn>2.03</mn><mo form="postfix" stretchy="true">]</mo></mrow><annotation encoding="application/x-tex">[1.97,2.03]</annotation></semantics></math>.
+Chia khoảng thứ nhất cho 3, nhân khoảng thứ hai với 3, được
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">[</mo><mn>1.99</mn><mo>,</mo><mn>2.01</mn><mo form="postfix" stretchy="true">]</mo></mrow><mo>×</mo><mrow><mo form="prefix" stretchy="true">[</mo><mn>5.91</mn><mo>,</mo><mn>6.09</mn><mo form="postfix" stretchy="true">]</mo></mrow></mrow><annotation encoding="application/x-tex">[1.99,2.01]\times[5.91,6.09]</annotation></semantics></math>.
+Hệ số khuếch đại là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">1/3</annotation></semantics></math>
+và 3. Kiểm tra bằng ảnh của các đỉnh hình chữ nhật. Diện tích bằng nhau
+không bảo đảm nghịch đảo chính xác.</p>
+<p><strong>P14.</strong> Trọng số
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mi>−</mi><mn>1</mn><mo>,</mo><mn>1.5</mn><mo>,</mo><mn>0.5</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(-1,1.5,0.5)</annotation></semantics></math>;
+dự báo danh nghĩa
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>7</mn><mo>,</mo><mn>5</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(7,5)</annotation></semantics></math>,
+hệ số khuếch đại 3, cận 0,3. Cộng bất định phép đo độc lập được cận 0,4.
+Phần dư
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.35</mn><mo>,</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(0.35,0)</annotation></semantics></math>
+tương thích: chẳng hạn chọn sai số hiệu chuẩn tọa độ thứ nhất cùng dấu
+với trọng số và độ lớn
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.1</mn><annotation encoding="application/x-tex">0.1</annotation></semantics></math>,
+cho ảnh 7,3, cách 7,35 chỉ 0,05. Phần dư đúng 0,4 vẫn tương thích với
+cận đóng; vượt 0,4 thì bác bỏ. Tương thích không phải xác nhận mô
+hình.</p>
+<p><strong>P15.</strong> Tam giác thứ nhất: trọng số
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.5</mn><mo>,</mo><mn>0</mn><mo>,</mo><mn>0.5</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(0.5,0,0.5)</annotation></semantics></math>,
+hệ số 1. Tam giác thứ hai: trọng số
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mi>−</mi><mn>49</mn><mo>,</mo><mn>0</mn><mo>,</mo><mn>50</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(-49,0,50)</annotation></semantics></math>,
+hệ số 99. Chọn các mốc không thẳng hàng, cách nhau đủ xa, bao quanh vùng
+cần đo, thay vì tập trung gần một đường thẳng. Đo mốc độc lập gần rìa
+vùng và so phần dư với tổng cận sai số hiệu chuẩn và đo lường. Phép kiểm
+chỉ xét tính tương thích affine dưới giả định đầu vào chính xác, không
+bao quát mọi biến dạng thấu kính.</p>
+</details></article></main><script>const b=document.getElementById('toggle');b.addEventListener('click',()=>{let vi=document.documentElement.lang==='en';document.documentElement.lang=vi?'vi':'en';document.getElementById('en').hidden=vi;document.getElementById('vi').hidden=!vi;b.textContent=vi?'English':'Tiếng Việt';});</script></body></html>
