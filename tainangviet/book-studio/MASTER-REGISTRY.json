@@ -10,8 +10,8 @@
     "independent_reviewed": 0,
     "in_progress": 1,
     "planned_not_started": 17,
-    "integrated_compiled_drafts": 0,
-    "compiled_drafts": 1,
+    "integrated_compiled_drafts": 1,
+    "compiled_drafts": 0,
     "integrated_volume_drafts": 0,
     "final_volume_masters": 1
   },
@@ -626,30 +626,33 @@
       "driving_question": "When does a good fit stop being a useful prediction?",
       "independent_transfer": "Compare predictions on unseen cases and diagnose a model failure.",
       "status": "compiled",
-      "source_version": "V3.4A Part A",
+      "source_version": "V3.4B integrated A+B",
       "artifact_names": [
-        "VTalent_VOL02-C05_V34A_PartA_Private.zip"
+        "VTalent_VOL02-C05_V34A_PartA_Private.zip",
+        "VTalent_VOL02-C05_V34B_Integrated_Private.zip"
       ],
       "internal_completion": false,
       "external_review": "pending",
-      "next_action": "Part B: leverage, prediction variance, validation uncertainty and distinct controlled transfer; integrate and conduct full chapter review.",
+      "next_action": "Bounded final chapter review: nonconstant/correlated errors, test-selection optimism, transfer and bilingual editorial gate; then VOL02-C06.",
       "evidence": {
-        "pages_en": 6,
-        "pages_vi": 6,
-        "supplemental_pages": 4,
-        "worked_examples": 7,
-        "graded_tasks": 8,
+        "pages_en": 10,
+        "pages_vi": 10,
+        "supplemental_pages": 8,
+        "worked_examples": 12,
+        "graded_tasks": 14,
         "prerequisite_tasks": 4,
-        "figures": 4,
-        "transfer_tasks": 1,
+        "figures": 6,
+        "transfer_tasks": 2,
         "reference_document_checks": 23934,
-        "rendered_pages_inspected": 16,
+        "rendered_pages_inspected": 24,
         "private_package_uploaded": true,
         "private_drive_owner_only_verified": true,
         "private_raw_readback_sha256_matched": true,
         "private_library_byte_readback": true,
-        "private_manifest_entries": 24,
-        "scope": "C03 V3.2C and Volume I V2.9D C02 TeX inspected; 202 prerequisite manifest entries matched. No-calculus OLS optimum certificate, residual orthogonality and R2, pooled slope reversal, competing unseen worlds, arbitrary unseen-value proof, group leakage, separate wetland transfer/key. 23934 finite exact and document checks; six PDFs compiled twice, 16 pages inspected as contact sheets, revised residual plot enlarged. Both private stores byte-exact readback matched. Part A only, no external review or live release."
+        "private_manifest_entries": 27,
+        "scope": "Exact V3.4A archive retained; 24 prior manifest entries matched. Weighted prediction variance, deletion residual proof and rank boundary, shrinkage oracle, paired losses, cross-validation grouping and dependence, endpoint design tradeoff; new controlled acoustic survey transfer/key. Six new XeLaTeX PDFs, 24 pages contact-sheet reviewed, 12,509 new finite/document assertions, 23,732 prior rerun without optional prerequisite hashes. Owner-only Drive metadata and both private raw readbacks byte-exact; 27 manifest entries matched in each. Final chapter gate pending; no independent review or empirical validation.",
+        "part_b_reference_document_checks": 12509,
+        "prior_checks_rerun": 23732
       }
     },
     {
