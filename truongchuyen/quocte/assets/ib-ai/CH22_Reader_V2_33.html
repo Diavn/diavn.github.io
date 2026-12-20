@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>CH22 · Differentiation | V-TALENT</title><style>*{box-sizing:border-box}body{margin:0;background:#faf9f5;color:#173a40;font:18px/1.65 Georgia,serif}main,header{width:min(92%,850px);margin:auto}header{padding:1rem 0;border-bottom:1px solid #aabcb6}h1,h2,button,summary{font-family:system-ui,sans-serif}h1{font-size:clamp(1.5rem,5vw,2.3rem);line-height:1.2}h2{font-size:1.3rem;line-height:1.35}button,summary{cursor:pointer}button{padding:.5rem .9rem;border:1px solid #42645f;border-radius:5px;background:#fff;color:#173a40;margin-right:.5rem}button[aria-pressed=true]{background:#174c49;color:white}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #a76000;outline-offset:3px}details{border:1px solid #aabcb6;padding:1rem;border-radius:6px}math[display=block]{max-width:100%;overflow-x:auto;padding:.5rem 0}code{overflow-wrap:anywhere}a{color:#174c49}main{padding-bottom:2rem}[hidden]{display:none!important}</style></head><body><header><a href="#main" id="skip">Skip to content</a><p>V-TALENT 2045 · CH22 · V2.0.33</p><button aria-pressed="true" id="ben" lang="en" type="button">English</button><button aria-pressed="false" id="bvi" lang="vi" type="button">Tiếng Việt</button></header><main id="main" tabindex="-1"><section id="en" lang="en"><h1 id="en-heading-0">CH22 ·
+Differentiation under measurement error</h1>
+<p><strong>V-TALENT 2045 | Mathematics AI SL/HL | V2.0.33 | 20 Dec
+2026</strong></p>
+<p>Supplement to the existing chapter, not a replacement. Through
+November 2028: SL 5.1–5.4 (gradient, integer powers, tangents); AHL 5.9
+(chain, product, quotient and related rates). The rigorous bounds below
+are enrichment, not required examination techniques. E1/E2/E4 calculus
+topics remain in the May 2029 subject brief; item-level mapping is
+pending.</p>
+<h2 id="en-heading-1">1. The derivative is not a
+measurement</h2>
+<p>A sensor records
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>t</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>f</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>t</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>+</mo><mi>δ</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>t</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">w(t)=f(t)+\delta(t)</annotation></semantics></math>,
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">|</mo><mi>δ</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>t</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo form="postfix" stretchy="true">|</mo></mrow><mo>≤</mo><mi>e</mi></mrow><annotation encoding="application/x-tex">|\delta(t)|\le e</annotation></semantics></math>.
+If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math>
+is position in metres,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mi>′</mi></mrow><annotation encoding="application/x-tex">f'</annotation></semantics></math>
+is velocity in m/s;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>e</mi><annotation encoding="application/x-tex">e</annotation></semantics></math>
+is in metres. A difference quotient estimates a rate, not a position.
+Smaller time steps improve the approximation for smooth exact functions,
+but can magnify measurement errors. Assume exact times and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">h&gt;0</annotation></semantics></math>,
+with both sample times within the model domain.</p>
+<h2 id="en-heading-2">2. Sharp error theorem
+(enrichment)</h2>
+<p>Assume
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math>
+is three times continuously differentiable on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">[</mo><mi>t</mi><mo>−</mo><mi>H</mi><mo>,</mo><mi>t</mi><mo>+</mo><mi>H</mi><mo form="postfix" stretchy="true">]</mo></mrow><annotation encoding="application/x-tex">[t-H,t+H]</annotation></semantics></math>,
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">|</mo><mi>f</mi><mi>‴</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>s</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo form="postfix" stretchy="true">|</mo></mrow><mo>≤</mo><mi>M</mi></mrow><annotation encoding="application/x-tex">|f'''(s)|\le M</annotation></semantics></math>.
+Define, for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>&lt;</mo><mi>h</mi><mo>≤</mo><mi>H</mi></mrow><annotation encoding="application/x-tex">0&lt;h\le H</annotation></semantics></math>,</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mi>h</mi></msub><mo>=</mo><mfrac><mrow><mi>w</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>t</mi><mo>+</mo><mi>h</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>−</mo><mi>w</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>t</mi><mo>−</mo><mi>h</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><mrow><mn>2</mn><mi>h</mi></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">D_h=\frac{w(t+h)-w(t-h)}{2h}.</annotation></semantics></math></p>
+<p>Then</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">|</mo><msub><mi>D</mi><mi>h</mi></msub><mo>−</mo><mi>f</mi><mi>′</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>t</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo form="postfix" stretchy="true">|</mo></mrow><mo>≤</mo><mi>B</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>h</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mfrac><mrow><mi>M</mi><msup><mi>h</mi><mn>2</mn></msup></mrow><mn>6</mn></mfrac><mo>+</mo><mfrac><mi>e</mi><mi>h</mi></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">|D_h-f'(t)|\le B(h)=\frac{Mh^2}{6}+\frac{e}{h}.</annotation></semantics></math></p>
+<p><strong>Proof.</strong> Taylor expansions at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>
+to second order have remainders
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mo>+</mo></msub><mo>,</mo><msub><mi>R</mi><mo>−</mo></msub></mrow><annotation encoding="application/x-tex">R_+,R_-</annotation></semantics></math>
+of absolute value at most
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><msup><mi>h</mi><mn>3</mn></msup><mi>/</mi><mn>6</mn></mrow><annotation encoding="application/x-tex">Mh^3/6</annotation></semantics></math>.
+Subtract: the constant and quadratic terms cancel. Dividing by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>h</mi></mrow><annotation encoding="application/x-tex">2h</annotation></semantics></math>
+gives a truncation bound
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><msup><mi>h</mi><mn>2</mn></msup><mi>/</mi><mn>6</mn></mrow><annotation encoding="application/x-tex">Mh^2/6</annotation></semantics></math>.
+The two measurement errors differ by at most
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>e</mi></mrow><annotation encoding="application/x-tex">2e</annotation></semantics></math>,
+giving the second term. The bound is sharp over the stated class: take
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>t</mi><mo>+</mo><mi>u</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>a</mi><mo>+</mo><mi>b</mi><mi>u</mi><mo>+</mo><mi>M</mi><msup><mi>u</mi><mn>3</mn></msup><mi>/</mi><mn>6</mn></mrow><annotation encoding="application/x-tex">f(t+u)=a+bu+Mu^3/6</annotation></semantics></math>,
+and errors
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>t</mi><mo>+</mo><mi>h</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>e</mi></mrow><annotation encoding="application/x-tex">\delta(t+h)=e</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>t</mi><mo>−</mo><mi>h</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>−</mi><mi>e</mi></mrow><annotation encoding="application/x-tex">\delta(t-h)=-e</annotation></semantics></math>.
+Both contributions have the same sign and attain equality. Independence
+in a probabilistic sense is not assumed; the extreme pair must be
+admissible for sharpness.</p>
+<p>For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>,</mo><mi>e</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">M,e&gt;0</annotation></semantics></math>,
+minimizing the bound gives</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mi>′</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>h</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>M</mi><mi>h</mi><mi>/</mi><mn>3</mn><mo>−</mo><mi>e</mi><mi>/</mi><msup><mi>h</mi><mn>2</mn></msup><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>h</mi><mo>*</mo></msub><mo>=</mo><mo>min</mo><mo form="prefix" stretchy="false">{</mo><mi>H</mi><mo>,</mo><msup><mrow><mo form="prefix" stretchy="true">(</mo><mn>3</mn><mi>e</mi><mi>/</mi><mi>M</mi><mo form="postfix" stretchy="true">)</mo></mrow><mrow><mn>1</mn><mi>/</mi><mn>3</mn></mrow></msup><mo form="postfix" stretchy="false">}</mo><mi>.</mi></mrow><annotation encoding="application/x-tex">B'(h)=Mh/3-e/h^2,\qquad h_*=\min\{H,(3e/M)^{1/3}\}.</annotation></semantics></math></p>
+<p>Indeed
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mi>″</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>h</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>M</mi><mi>/</mi><mn>3</mn><mo>+</mo><mn>2</mn><mi>e</mi><mi>/</mi><msup><mi>h</mi><mn>3</mn></msup><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">B''(h)=M/3+2e/h^3&gt;0</annotation></semantics></math>.
+If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">M=0</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">e&gt;0</annotation></semantics></math>,
+use
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>H</mi><annotation encoding="application/x-tex">H</annotation></semantics></math>;
+if
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">e=0</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">M&gt;0</annotation></semantics></math>,
+the infimum is zero as
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>→</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">h\to0</annotation></semantics></math>
+(no positive minimizer). If both vanish, every admissible step gives
+zero error. A finite sample grid requires comparison among available
+steps. These are worst-case bounds, not statistical confidence
+intervals.</p>
+<p><strong>Counterexamples.</strong> At a corner
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>t</mi><mo>+</mo><mi>u</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mrow><mo form="prefix" stretchy="true">|</mo><mi>u</mi><mo form="postfix" stretchy="true">|</mo></mrow></mrow><annotation encoding="application/x-tex">f(t+u)=|u|</annotation></semantics></math>,
+the symmetric quotient is zero although no derivative exists. For a
+constant calibration offset the two errors cancel exactly, so the noise
+contribution is not sharp for that narrower error class. Two exact
+measurements alone cannot identify a derivative without smoothness
+restrictions: adding
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mi>u</mi><mrow><mo form="prefix" stretchy="true">(</mo><msup><mi>u</mi><mn>2</mn></msup><mo>−</mo><msup><mi>h</mi><mn>2</mn></msup><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">c u(u^2-h^2)</annotation></semantics></math>
+leaves both endpoint values unchanged while changing the derivative at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">u=0</annotation></semantics></math>
+by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mi>c</mi><msup><mi>h</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">-ch^2</annotation></semantics></math>.</p>
+<h2 id="en-heading-3">3. Worked example E6 —
+Choosing the step</h2>
+<p>A position model near
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t=0</annotation></semantics></math>
+is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>t</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>2</mn><mi>t</mi><mo>+</mo><msup><mi>t</mi><mn>3</mn></msup><mi>/</mi><mn>6</mn></mrow><annotation encoding="application/x-tex">f(t)=2t+t^3/6</annotation></semantics></math>
+m (numerical coefficients in consistent SI units). Sensor error is at
+most 0.009 m, and samples are available for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>&lt;</mo><mi>h</mi><mo>≤</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">0&lt;h\le0.5</annotation></semantics></math>
+s. Here
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">M=1</annotation></semantics></math>
+m/s³ and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>h</mi><mo>*</mo></msub><mo>=</mo><msup><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.027</mn><mo form="postfix" stretchy="true">)</mo></mrow><mrow><mn>1</mn><mi>/</mi><mn>3</mn></mrow></msup><mo>=</mo><mn>0.3</mn></mrow><annotation encoding="application/x-tex">h_*=(0.027)^{1/3}=0.3</annotation></semantics></math>
+s. Then
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.3</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>0.015</mn><mo>+</mo><mn>0.030</mn><mo>=</mo><mn>0.045</mn></mrow><annotation encoding="application/x-tex">B(0.3)=0.015+0.030=0.045</annotation></semantics></math>
+m/s. With exact measurements
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mn>0.3</mn></msub><mo>=</mo><mn>2.015</mn></mrow><annotation encoding="application/x-tex">D_{0.3}=2.015</annotation></semantics></math>
+m/s; extreme errors give 2.045 m/s, so the upper bound is attained. At
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>0.03</mn></mrow><annotation encoding="application/x-tex">h=0.03</annotation></semantics></math>
+s, the bound is 0.30015 m/s: a tenfold smaller step is not automatically
+better. If only
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>0.1</mn><mo>,</mo><mn>0.2</mn><mo>,</mo><mn>0.4</mn></mrow><annotation encoding="application/x-tex">h=0.1,0.2,0.4</annotation></semantics></math>
+s are available, bounds are 0.09167, 0.05167, 0.04917 m/s; choose 0.4
+s.</p>
+<h2 id="en-heading-4">4. Worked
+example E7 — A decision with limited evidence</h2>
+<p>At
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">t=10</annotation></semantics></math>
+s, a cart’s readings are 4.20 m at 9.8 s and 4.44 m at 10.2 s. Assume
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>=</mo><mn>0.6</mn></mrow><annotation encoding="application/x-tex">M=0.6</annotation></semantics></math>
+m/s³ throughout this window and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>=</mo><mn>0.004</mn></mrow><annotation encoding="application/x-tex">e=0.004</annotation></semantics></math>
+m. Then
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mn>0.2</mn></msub><mo>=</mo><mn>0.24</mn><mi>/</mi><mn>0.4</mn><mo>=</mo><mn>0.60</mn></mrow><annotation encoding="application/x-tex">D_{0.2}=0.24/0.4=0.60</annotation></semantics></math>
+m/s;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>=</mo><mn>0.004</mn><mo>+</mo><mn>0.020</mn><mo>=</mo><mn>0.024</mn></mrow><annotation encoding="application/x-tex">B=0.004+0.020=0.024</annotation></semantics></math>
+m/s. True velocity lies in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">[</mo><mn>0.576</mn><mo>,</mo><mn>0.624</mn><mo form="postfix" stretchy="true">]</mo></mrow><annotation encoding="application/x-tex">[0.576,0.624]</annotation></semantics></math>
+m/s, so it is positive. A requirement of at least 0.61 m/s cannot be
+certified or ruled out by this bound alone. A requirement of at least
+0.57 m/s is certified. A claimed independently established velocity of
+0.65 m/s contradicts at least one stated assumption or measurement. The
+interval is not a probability statement.</p>
+<h2 id="en-heading-5">5.
+Worked example E8 — Related rates without inverse-trig
+differentiation</h2>
+<p>A camera tracks a marker 24 m above a horizontal reference line. The
+horizontal separation
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>
+increases at 3 m/s. At
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>32</mn></mrow><annotation encoding="application/x-tex">x=32</annotation></semantics></math>
+m, find the rate of the elevation angle
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>θ</mi><annotation encoding="application/x-tex">\theta</annotation></semantics></math>
+in radians. Write
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>tan</mo><mi>θ</mi><mo>=</mo><mn>24</mn><mi>/</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">\tan\theta=24/x</annotation></semantics></math>.
+Differentiate both sides using the chain rule:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mo>sec</mo><mn>2</mn></msup><mi>θ</mi><mspace width="0.167em"></mspace><mi>θ</mi><mi>′</mi><mo>=</mo><mi>−</mi><mn>24</mn><mi>x</mi><mi>′</mi><mi>/</mi><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\sec^2\theta\,\theta'=-24x'/x^2</annotation></semantics></math>.
+Since
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mo>sec</mo><mn>2</mn></msup><mi>θ</mi><mo>=</mo><mn>1</mn><mo>+</mo><msup><mrow><mo form="prefix" stretchy="true">(</mo><mn>24</mn><mi>/</mi><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\sec^2\theta=1+(24/x)^2</annotation></semantics></math>,
+obtain
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>θ</mi><mi>′</mi><mo>=</mo><mi>−</mi><mn>24</mn><mi>x</mi><mi>′</mi><mi>/</mi><mrow><mo form="prefix" stretchy="true">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>576</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>−</mi><mn>72</mn><mi>/</mi><mn>1600</mn><mo>=</mo><mi>−</mi><mn>0.045</mn></mrow><annotation encoding="application/x-tex">\theta'=-24x'/(x^2+576)=-72/1600=-0.045</annotation></semantics></math>
+rad/s. Alternative: differentiate
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>arctan</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>24</mn><mi>/</mi><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">\arctan(24/x)</annotation></semantics></math>
+(inverse-trig derivative is enrichment). The negative sign is consistent
+with the marker moving away. At
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math>,
+the original tangent relation is undefined; the limit as
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>→</mo><msup><mn>0</mn><mo>+</mo></msup></mrow><annotation encoding="application/x-tex">x\to0^+</annotation></semantics></math>
+is finite but requires a separate interpretation. AHL 5.9 through Nov
+2028; 2029 detailed mapping pending.</p>
+<h2 id="en-heading-6">6. GDC workflow and
+independent evidence</h2>
+<p>On TI-Nspire CX II use Calculator; on Casio fx-CG50 use RUN-MAT; on
+TI-84 Plus CE use the home screen. Enter
+<code>(2*(h)+h^3/6-(-2*h-h^3/6))/(2*h)</code> by substituting each
+positive numerical step, then enter <code>h^2/6+0.009/h</code>. Use
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>0.03</mn><mo>,</mo><mn>0.1</mn><mo>,</mo><mn>0.2</mn><mo>,</mo><mn>0.3</mn><mo>,</mo><mn>0.4</mn><mo>,</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">h=0.03,0.1,0.2,0.3,0.4,0.5</annotation></semantics></math>;
+keep unrounded values until comparison. The analytic derivative at zero
+is 2. Repeat using the two perturbed readings with opposite errors;
+verify the discrepancy equals the bound. For a graph of the bound enter
+Y1 or f1 as <code>X^2/6+0.009/X</code> (use each device’s graph
+variable); restrict to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>&lt;</mo><mi>X</mi><mo>≤</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">0&lt;X\le0.5</annotation></semantics></math>.
+Use a numerical minimum or table, compare with the analytic optimum, and
+never include X=0. These are proposed device-neutral arithmetic
+workflows, not hardware-tested menu sequences.</p>
+<p><strong>Mastery evidence:</strong> derive the bound, state its domain
+and assumptions, distinguish an interval from probability, choose a
+step, and explain why an apparently precise numerical slope may be
+misleading. Use a new dataset, not the worked numbers, to test
+transfer.</p>
+<h1 id="en-heading-7">CH22 · Independent
+practice and solutions</h1>
+<p><strong>V-TALENT 2045 | V2.0.33 | 20 Dec 2026</strong></p>
+<p>Original supplement. A/B/C are reasoning demand, not IB grade
+boundaries. P11 is SL integer-power differentiation through Nov 2028;
+P12–P15 are enrichment. 2029 item-level mapping pending. Use SI units
+and state assumptions. Try all problems before reading solutions.</p>
+<h2 id="en-heading-8">Problems</h2>
+<p><strong>P11 (A).</strong> Water volume is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>t</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>3</mn><msup><mi>t</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>t</mi></mrow><annotation encoding="application/x-tex">V(t)=3t^2+2t</annotation></semantics></math>
+litres for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>≤</mo><mi>t</mi><mo>≤</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">0\le t\le5</annotation></semantics></math>
+min. Find the inflow at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">t=2</annotation></semantics></math>
+and the exact volume added over the next 0.2 min. Compare the tangent
+estimate.</p>
+<p><strong>P12 (B).</strong> A position sensor has
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>=</mo><mn>0.002</mn></mrow><annotation encoding="application/x-tex">e=0.002</annotation></semantics></math>
+m,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">M=6</annotation></semantics></math>
+m/s³ and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mo>=</mo><mn>0.2</mn></mrow><annotation encoding="application/x-tex">H=0.2</annotation></semantics></math>
+s. Compute the optimal step and bound. What if only steps 0.05, 0.1, 0.2
+s are available?</p>
+<p><strong>P13 (B).</strong> Readings at times 1.9 and 2.1 s are 1.02
+and 1.00 m. Given
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">M=3</annotation></semantics></math>
+m/s³ and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>=</mo><mn>0.004</mn></mrow><annotation encoding="application/x-tex">e=0.004</annotation></semantics></math>
+m, can the sign of the velocity at 2 s be certified? What if both
+readings share exactly the same unknown offset?</p>
+<p><strong>P14 (C).</strong> Two noiseless measurements at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mi>−</mi><mn>0.5</mn><mo>,</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">t=-0.5,0.5</annotation></semantics></math>
+s are
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>1</mn><mo>,</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-1,1</annotation></semantics></math>
+m. Construct two smooth cubic-or-lower position functions passing
+through both points, one with velocity 2 m/s and one with velocity zero
+at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t=0</annotation></semantics></math>.
+Explain why a derivative cannot be identified from two readings without
+further assumptions.</p>
+<p><strong>P15 (C; P3-style investigation).</strong> A sensor has
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>=</mo><mn>0.006</mn></mrow><annotation encoding="application/x-tex">e=0.006</annotation></semantics></math>
+m and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">M=2</annotation></semantics></math>
+m/s³,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mo>=</mo><mn>0.6</mn></mrow><annotation encoding="application/x-tex">H=0.6</annotation></semantics></math>
+s. (i) Derive the optimum step and minimum bound. (ii) If the error is
+reduced by a factor of eight, find the new optimum and explain the
+scaling of the bound. (iii) Test whether an independently measured
+reference rate of 1.10 m/s is compatible with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mn>0.2</mn></msub><mo>=</mo><mn>1.15</mn></mrow><annotation encoding="application/x-tex">D_{0.2}=1.15</annotation></semantics></math>
+m/s under the original assumptions. (iv) Describe one design change
+other than improving the sensor and one limitation of this
+validation.</p>
+<details><summary>Show complete solutions</summary>
+<p><strong>P11.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mi>′</mi><mo>=</mo><mn>6</mn><mi>t</mi><mo>+</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">V'=6t+2</annotation></semantics></math>,
+so 14 L/min.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>2.2</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>−</mo><mi>V</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>2</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>18.92</mn><mo>−</mo><mn>16</mn><mo>=</mo><mn>2.92</mn></mrow><annotation encoding="application/x-tex">V(2.2)-V(2)=18.92-16=2.92</annotation></semantics></math>
+L. Tangent estimate
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>14</mn><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.2</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>2.8</mn></mrow><annotation encoding="application/x-tex">14(0.2)=2.8</annotation></semantics></math>
+L, an underestimate by 0.12 L (positive quadratic correction). Both
+times are within the domain; positive derivative makes the change an
+inflow.</p>
+<p><strong>P12.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>h</mi><mo>*</mo></msub><mo>=</mo><msup><mrow><mo form="prefix" stretchy="true">(</mo><mn>3</mn><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.002</mn><mo form="postfix" stretchy="true">)</mo></mrow><mi>/</mi><mn>6</mn><mo form="postfix" stretchy="true">)</mo></mrow><mrow><mn>1</mn><mi>/</mi><mn>3</mn></mrow></msup><mo>=</mo><mn>0.1</mn></mrow><annotation encoding="application/x-tex">h_*=(3(0.002)/6)^{1/3}=0.1</annotation></semantics></math>
+s, inside the window.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>h</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><msup><mi>h</mi><mn>2</mn></msup><mo>+</mo><mn>0.002</mn><mi>/</mi><mi>h</mi></mrow><annotation encoding="application/x-tex">B(h)=h^2+0.002/h</annotation></semantics></math>
+in m/s, hence
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>0.03</mn></mrow><annotation encoding="application/x-tex">B(0.1)=0.03</annotation></semantics></math>
+m/s. The available-step bounds are 0.0425, 0.03, 0.05 m/s respectively,
+so 0.1 s remains best. The minimum is of the bound, not necessarily of
+the actual error.</p>
+<p><strong>P13.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mn>0.1</mn></msub><mo>=</mo><mi>−</mi><mn>0.02</mn><mi>/</mi><mn>0.2</mn><mo>=</mo><mi>−</mi><mn>0.1</mn></mrow><annotation encoding="application/x-tex">D_{0.1}=-0.02/0.2=-0.1</annotation></semantics></math>
+m/s.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>=</mo><mn>3</mn><msup><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mi>/</mi><mn>6</mn><mo>+</mo><mn>0.004</mn><mi>/</mi><mn>0.1</mn><mo>=</mo><mn>0.045</mn></mrow><annotation encoding="application/x-tex">B=3(0.1)^2/6+0.004/0.1=0.045</annotation></semantics></math>
+m/s. The rate lies in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">[</mo><mi>−</mi><mn>0.145</mn><mo>,</mo><mi>−</mi><mn>0.055</mn><mo form="postfix" stretchy="true">]</mo></mrow><annotation encoding="application/x-tex">[-0.145,-0.055]</annotation></semantics></math>
+m/s: negative, so motion in the negative direction is certified. With
+identical offsets, noise cancels exactly, giving
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">[</mo><mi>−</mi><mn>0.105</mn><mo>,</mo><mi>−</mi><mn>0.095</mn><mo form="postfix" stretchy="true">]</mo></mrow><annotation encoding="application/x-tex">[-0.105,-0.095]</annotation></semantics></math>
+m/s. A narrower model is justified only if the common-offset assumption
+is supported.</p>
+<p><strong>P14.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>f</mi><mn>1</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>t</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>2</mn><mi>t</mi></mrow><annotation encoding="application/x-tex">f_1(t)=2t</annotation></semantics></math>;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>f</mi><mn>2</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>t</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>8</mn><msup><mi>t</mi><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">f_2(t)=8t^3</annotation></semantics></math>.
+Both yield
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>±</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">\pm1</annotation></semantics></math>
+at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mi>±</mi><mn>0.5</mn></mrow><annotation encoding="application/x-tex">t=\pm0.5</annotation></semantics></math>,
+but
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>f</mi><mn>1</mn></msub><mi>′</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">f_1'(0)=2</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>f</mi><mn>2</mn></msub><mi>′</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">f_2'(0)=0</annotation></semantics></math>.
+Here
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>f</mi><mn>2</mn></msub><mi>‴</mi><mo>=</mo><mn>48</mn></mrow><annotation encoding="application/x-tex">f_2'''=48</annotation></semantics></math>,
+showing why a small known third-derivative bound would exclude this
+particular counterexample. A general family is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>t</mi><mo>+</mo><mi>c</mi><mi>t</mi><mrow><mo form="prefix" stretchy="true">(</mo><msup><mi>t</mi><mn>2</mn></msup><mo>−</mo><mn>1</mn><mi>/</mi><mn>4</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">2t+c t(t^2-1/4)</annotation></semantics></math>;
+its central derivative is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>−</mo><mi>c</mi><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">2-c/4</annotation></semantics></math>.
+Matching endpoints is not validation of the interior rate.</p>
+<p><strong>P15.</strong> (i)
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>h</mi><mo>*</mo></msub><mo>=</mo><msup><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.009</mn><mo form="postfix" stretchy="true">)</mo></mrow><mrow><mn>1</mn><mi>/</mi><mn>3</mn></mrow></msup><mo>≈</mo><mn>0.2080</mn></mrow><annotation encoding="application/x-tex">h_*=(0.009)^{1/3}\approx0.2080</annotation></semantics></math>
+s, less than
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>H</mi><annotation encoding="application/x-tex">H</annotation></semantics></math>.
+At optimum
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mi>/</mi><mi>h</mi><mo>=</mo><mi>M</mi><msup><mi>h</mi><mn>2</mn></msup><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">e/h=Mh^2/3</annotation></semantics></math>,
+so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>B</mi><mo>*</mo></msub><mo>=</mo><mi>M</mi><msup><mi>h</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn><mo>≈</mo><mn>0.04327</mn></mrow><annotation encoding="application/x-tex">B_*=Mh^2/2\approx0.04327</annotation></semantics></math>
+m/s. (ii) Reducing
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>e</mi><annotation encoding="application/x-tex">e</annotation></semantics></math>
+eightfold halves
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>h</mi><mo>*</mo></msub><annotation encoding="application/x-tex">h_*</annotation></semantics></math>
+and quarters
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>B</mi><mo>*</mo></msub><annotation encoding="application/x-tex">B_*</annotation></semantics></math>,
+provided the window and sampling grid allow the new step. (iii) At
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>0.2</mn></mrow><annotation encoding="application/x-tex">h=0.2</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>=</mo><mn>2</mn><msup><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.2</mn><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mi>/</mi><mn>6</mn><mo>+</mo><mn>0.006</mn><mi>/</mi><mn>0.2</mn><mo>=</mo><mn>0.04333</mn></mrow><annotation encoding="application/x-tex">B=2(0.2)^2/6+0.006/0.2=0.04333</annotation></semantics></math>
+m/s. The reference discrepancy 0.05 exceeds this bound. If the reference
+is exact, the data or assumptions are inconsistent; if it has
+uncertainty, that must also be included. (iv) Extend the available
+sampling window if it constrains the optimum, or use a sample grid
+containing the calculated step. A model-based bound on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mi>‴</mi></mrow><annotation encoding="application/x-tex">f'''</annotation></semantics></math>
+may be wrong; passing a check does not establish validity everywhere.
+Record units, model domain and the provenance of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math>.</p>
+</details></section><section hidden="" id="vi" lang="vi"><h1 id="vi-heading-0">CH22 · Đạo hàm trong
+điều kiện sai số đo</h1>
+<p><strong>V-TALENT 2045 | Toán AI SL/HL | V2.0.33 |
+20/12/2026</strong></p>
+<p>Chuyên đề bổ sung, không thay thế chương cũ. Đến 11/2028: SL 5.1–5.4
+(hệ số góc, lũy thừa nguyên, tiếp tuyến); AHL 5.9 (quy tắc dây chuyền,
+tích, thương và tốc độ biến thiên liên hệ). Các cận chặt dưới đây là nội
+dung mở rộng, không phải kỹ thuật bắt buộc trong đề thi. Các chủ đề giải
+tích E1/E2/E4 được giữ trong subject brief tháng 05/2029; phạm vi từng
+bài còn chờ đối chiếu.</p>
+<h2 id="vi-heading-1">1. Đạo hàm không phải là một
+phép đo</h2>
+<p>Cảm biến ghi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>t</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>f</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>t</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>+</mo><mi>δ</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>t</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">w(t)=f(t)+\delta(t)</annotation></semantics></math>,
+trong đó
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">|</mo><mi>δ</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>t</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo form="postfix" stretchy="true">|</mo></mrow><mo>≤</mo><mi>e</mi></mrow><annotation encoding="application/x-tex">|\delta(t)|\le e</annotation></semantics></math>.
+Nếu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math>
+là tọa độ tính bằng mét,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mi>′</mi></mrow><annotation encoding="application/x-tex">f'</annotation></semantics></math>
+là vận tốc m/s;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>e</mi><annotation encoding="application/x-tex">e</annotation></semantics></math>
+tính bằng mét. Thương sai phân ước lượng tốc độ biến thiên chứ không
+phải tọa độ. Bước thời gian nhỏ giúp giảm sai số xấp xỉ với hàm trơn
+chính xác, nhưng có thể khuếch đại sai số đo. Giả sử thời điểm đo chính
+xác và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">h&gt;0</annotation></semantics></math>,
+hai thời điểm lấy mẫu đều thuộc miền mô hình.</p>
+<h2 id="vi-heading-2">2. Định lý cận sai số sắc (mở
+rộng)</h2>
+<p>Giả sử
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math>
+có đạo hàm cấp ba liên tục trên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">[</mo><mi>t</mi><mo>−</mo><mi>H</mi><mo>,</mo><mi>t</mi><mo>+</mo><mi>H</mi><mo form="postfix" stretchy="true">]</mo></mrow><annotation encoding="application/x-tex">[t-H,t+H]</annotation></semantics></math>,
+với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">|</mo><mi>f</mi><mi>‴</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>s</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo form="postfix" stretchy="true">|</mo></mrow><mo>≤</mo><mi>M</mi></mrow><annotation encoding="application/x-tex">|f'''(s)|\le M</annotation></semantics></math>.
+Đặt, với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>&lt;</mo><mi>h</mi><mo>≤</mo><mi>H</mi></mrow><annotation encoding="application/x-tex">0&lt;h\le H</annotation></semantics></math>,</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mi>h</mi></msub><mo>=</mo><mfrac><mrow><mi>w</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>t</mi><mo>+</mo><mi>h</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>−</mo><mi>w</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>t</mi><mo>−</mo><mi>h</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><mrow><mn>2</mn><mi>h</mi></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">D_h=\frac{w(t+h)-w(t-h)}{2h}.</annotation></semantics></math></p>
+<p>Khi đó</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">|</mo><msub><mi>D</mi><mi>h</mi></msub><mo>−</mo><mi>f</mi><mi>′</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>t</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo form="postfix" stretchy="true">|</mo></mrow><mo>≤</mo><mi>B</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>h</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mfrac><mrow><mi>M</mi><msup><mi>h</mi><mn>2</mn></msup></mrow><mn>6</mn></mfrac><mo>+</mo><mfrac><mi>e</mi><mi>h</mi></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">|D_h-f'(t)|\le B(h)=\frac{Mh^2}{6}+\frac{e}{h}.</annotation></semantics></math></p>
+<p><strong>Chứng minh.</strong> Khai triển Taylor tại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>
+đến bậc hai có các số dư
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mo>+</mo></msub><mo>,</mo><msub><mi>R</mi><mo>−</mo></msub></mrow><annotation encoding="application/x-tex">R_+,R_-</annotation></semantics></math>
+với trị tuyệt đối không vượt quá
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><msup><mi>h</mi><mn>3</mn></msup><mi>/</mi><mn>6</mn></mrow><annotation encoding="application/x-tex">Mh^3/6</annotation></semantics></math>.
+Lấy hiệu: số hạng hằng và bậc hai triệt tiêu. Chia cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>h</mi></mrow><annotation encoding="application/x-tex">2h</annotation></semantics></math>
+thu được cận sai số xấp xỉ
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><msup><mi>h</mi><mn>2</mn></msup><mi>/</mi><mn>6</mn></mrow><annotation encoding="application/x-tex">Mh^2/6</annotation></semantics></math>.
+Hiệu hai sai số đo không vượt quá
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>e</mi></mrow><annotation encoding="application/x-tex">2e</annotation></semantics></math>
+về trị tuyệt đối, cho số hạng thứ hai. Cận sắc trên lớp hàm đã nêu: chọn
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>t</mi><mo>+</mo><mi>u</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>a</mi><mo>+</mo><mi>b</mi><mi>u</mi><mo>+</mo><mi>M</mi><msup><mi>u</mi><mn>3</mn></msup><mi>/</mi><mn>6</mn></mrow><annotation encoding="application/x-tex">f(t+u)=a+bu+Mu^3/6</annotation></semantics></math>
+và sai số
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>t</mi><mo>+</mo><mi>h</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>e</mi></mrow><annotation encoding="application/x-tex">\delta(t+h)=e</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>t</mi><mo>−</mo><mi>h</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>−</mi><mi>e</mi></mrow><annotation encoding="application/x-tex">\delta(t-h)=-e</annotation></semantics></math>.
+Hai thành phần cùng dấu và đạt dấu bằng. Không cần giả định độc lập xác
+suất; để cận sắc, cặp sai số cực biên phải khả thi.</p>
+<p>Với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>,</mo><mi>e</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">M,e&gt;0</annotation></semantics></math>,
+tối thiểu hóa cận cho</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mi>′</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>h</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>M</mi><mi>h</mi><mi>/</mi><mn>3</mn><mo>−</mo><mi>e</mi><mi>/</mi><msup><mi>h</mi><mn>2</mn></msup><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>h</mi><mo>*</mo></msub><mo>=</mo><mo>min</mo><mo form="prefix" stretchy="false">{</mo><mi>H</mi><mo>,</mo><msup><mrow><mo form="prefix" stretchy="true">(</mo><mn>3</mn><mi>e</mi><mi>/</mi><mi>M</mi><mo form="postfix" stretchy="true">)</mo></mrow><mrow><mn>1</mn><mi>/</mi><mn>3</mn></mrow></msup><mo form="postfix" stretchy="false">}</mo><mi>.</mi></mrow><annotation encoding="application/x-tex">B'(h)=Mh/3-e/h^2,\qquad h_*=\min\{H,(3e/M)^{1/3}\}.</annotation></semantics></math></p>
+<p>Thật vậy,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mi>″</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>h</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>M</mi><mi>/</mi><mn>3</mn><mo>+</mo><mn>2</mn><mi>e</mi><mi>/</mi><msup><mi>h</mi><mn>3</mn></msup><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">B''(h)=M/3+2e/h^3&gt;0</annotation></semantics></math>.
+Nếu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">M=0</annotation></semantics></math>
+và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">e&gt;0</annotation></semantics></math>,
+chọn
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>H</mi><annotation encoding="application/x-tex">H</annotation></semantics></math>;
+nếu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">e=0</annotation></semantics></math>
+và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">M&gt;0</annotation></semantics></math>,
+cận dưới đúng bằng 0 khi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>→</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">h\to0</annotation></semantics></math>
+(không có bước dương đạt cực tiểu). Nếu cả hai bằng 0, mọi bước khả thi
+đều cho sai số 0. Với lưới mẫu hữu hạn, so sánh các bước thực sự có sẵn.
+Đây là cận tất định, không phải khoảng tin cậy thống kê.</p>
+<p><strong>Phản ví dụ.</strong> Tại điểm gấp khúc
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>t</mi><mo>+</mo><mi>u</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mrow><mo form="prefix" stretchy="true">|</mo><mi>u</mi><mo form="postfix" stretchy="true">|</mo></mrow></mrow><annotation encoding="application/x-tex">f(t+u)=|u|</annotation></semantics></math>,
+thương sai phân đối xứng bằng 0 nhưng đạo hàm không tồn tại. Nếu sai
+lệch hiệu chuẩn là một hằng số, hai sai số triệt tiêu, nên thành phần
+sai số đo không còn sắc đối với lớp sai số hẹp hơn. Chỉ hai phép đo
+chính xác không đủ xác định đạo hàm nếu thiếu ràng buộc độ trơn: cộng
+thêm
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mi>u</mi><mrow><mo form="prefix" stretchy="true">(</mo><msup><mi>u</mi><mn>2</mn></msup><mo>−</mo><msup><mi>h</mi><mn>2</mn></msup><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">c u(u^2-h^2)</annotation></semantics></math>
+giữ nguyên hai giá trị đầu mút nhưng đổi đạo hàm tại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">u=0</annotation></semantics></math>
+một lượng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mi>c</mi><msup><mi>h</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">-ch^2</annotation></semantics></math>.</p>
+<h2 id="vi-heading-3">3. Ví dụ E6 — Chọn bước lấy mẫu</h2>
+<p>Mô hình tọa độ gần
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t=0</annotation></semantics></math>
+là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>t</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>2</mn><mi>t</mi><mo>+</mo><msup><mi>t</mi><mn>3</mn></msup><mi>/</mi><mn>6</mn></mrow><annotation encoding="application/x-tex">f(t)=2t+t^3/6</annotation></semantics></math>
+m (hệ số số học theo đơn vị SI nhất quán). Sai số cảm biến tối đa 0,009
+m, có thể lấy mẫu với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>&lt;</mo><mi>h</mi><mo>≤</mo><mn>0</mn><mo>,</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">0&lt;h\le0,5</annotation></semantics></math>
+s. Ta có
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">M=1</annotation></semantics></math>
+m/s³ và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>h</mi><mo>*</mo></msub><mo>=</mo><msup><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>027</mn><mo form="postfix" stretchy="true">)</mo></mrow><mrow><mn>1</mn><mi>/</mi><mn>3</mn></mrow></msup><mo>=</mo><mn>0</mn><mo>,</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">h_*=(0,027)^{1/3}=0,3</annotation></semantics></math>
+s. Khi đó
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>3</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>0</mn><mo>,</mo><mn>015</mn><mo>+</mo><mn>0</mn><mo>,</mo><mn>030</mn><mo>=</mo><mn>0</mn><mo>,</mo><mn>045</mn></mrow><annotation encoding="application/x-tex">B(0,3)=0,015+0,030=0,045</annotation></semantics></math>
+m/s. Với số đo chính xác
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mrow><mn>0</mn><mo>,</mo><mn>3</mn></mrow></msub><mo>=</mo><mn>2</mn><mo>,</mo><mn>015</mn></mrow><annotation encoding="application/x-tex">D_{0,3}=2,015</annotation></semantics></math>
+m/s; sai số cực biên cho 2,045 m/s, đạt cận trên. Tại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>0</mn><mo>,</mo><mn>03</mn></mrow><annotation encoding="application/x-tex">h=0,03</annotation></semantics></math>
+s, cận là 0,30015 m/s: bước nhỏ hơn mười lần không nhất thiết tốt hơn.
+Nếu chỉ có
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo>;</mo><mn>0</mn><mo>,</mo><mn>2</mn><mo>;</mo><mn>0</mn><mo>,</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">h=0,1;0,2;0,4</annotation></semantics></math>
+s, các cận lần lượt 0,09167; 0,05167; 0,04917 m/s; chọn 0,4 s.</p>
+<h2 id="vi-heading-4">4. Ví dụ E7 — Quyết
+định với bằng chứng hữu hạn</h2>
+<p>Tại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">t=10</annotation></semantics></math>
+s, xe có số đo tọa độ 4,20 m lúc 9,8 s và 4,44 m lúc 10,2 s. Giả sử
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>=</mo><mn>0</mn><mo>,</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">M=0,6</annotation></semantics></math>
+m/s³ trên toàn cửa sổ và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>=</mo><mn>0</mn><mo>,</mo><mn>004</mn></mrow><annotation encoding="application/x-tex">e=0,004</annotation></semantics></math>
+m. Khi đó
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mrow><mn>0</mn><mo>,</mo><mn>2</mn></mrow></msub><mo>=</mo><mn>0</mn><mo>,</mo><mn>24</mn><mi>/</mi><mn>0</mn><mo>,</mo><mn>4</mn><mo>=</mo><mn>0</mn><mo>,</mo><mn>60</mn></mrow><annotation encoding="application/x-tex">D_{0,2}=0,24/0,4=0,60</annotation></semantics></math>
+m/s;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>=</mo><mn>0</mn><mo>,</mo><mn>004</mn><mo>+</mo><mn>0</mn><mo>,</mo><mn>020</mn><mo>=</mo><mn>0</mn><mo>,</mo><mn>024</mn></mrow><annotation encoding="application/x-tex">B=0,004+0,020=0,024</annotation></semantics></math>
+m/s. Vận tốc thật thuộc
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">[</mo><mn>0</mn><mo>,</mo><mn>576</mn><mo>;</mo><mn>0</mn><mo>,</mo><mn>624</mn><mo form="postfix" stretchy="true">]</mo></mrow><annotation encoding="application/x-tex">[0,576;0,624]</annotation></semantics></math>
+m/s nên dương. Yêu cầu đạt ít nhất 0,61 m/s chưa thể được bảo đảm hoặc
+loại trừ chỉ bằng cận này. Yêu cầu ít nhất 0,57 m/s được bảo đảm. Nếu có
+bằng chứng độc lập xác lập vận tốc 0,65 m/s, ít nhất một giả định hoặc
+số đo đã nêu không phù hợp. Khoảng này không phải phát biểu xác
+suất.</p>
+<h2 id="vi-heading-5">5.
+Ví dụ E8 — Tốc độ liên hệ không cần đạo hàm hàm lượng giác ngược</h2>
+<p>Máy quay theo dõi một điểm cao 24 m so với đường ngang. Khoảng cách
+ngang
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>
+tăng 3 m/s. Tại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>32</mn></mrow><annotation encoding="application/x-tex">x=32</annotation></semantics></math>
+m, tìm tốc độ biến thiên góc nâng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>θ</mi><annotation encoding="application/x-tex">\theta</annotation></semantics></math>
+tính bằng radian. Viết
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>tan</mo><mi>θ</mi><mo>=</mo><mn>24</mn><mi>/</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">\tan\theta=24/x</annotation></semantics></math>.
+Lấy đạo hàm hai vế theo thời gian bằng quy tắc dây chuyền:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mo>sec</mo><mn>2</mn></msup><mi>θ</mi><mspace width="0.167em"></mspace><mi>θ</mi><mi>′</mi><mo>=</mo><mi>−</mi><mn>24</mn><mi>x</mi><mi>′</mi><mi>/</mi><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\sec^2\theta\,\theta'=-24x'/x^2</annotation></semantics></math>.
+Vì
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mo>sec</mo><mn>2</mn></msup><mi>θ</mi><mo>=</mo><mn>1</mn><mo>+</mo><msup><mrow><mo form="prefix" stretchy="true">(</mo><mn>24</mn><mi>/</mi><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\sec^2\theta=1+(24/x)^2</annotation></semantics></math>,
+suy ra
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>θ</mi><mi>′</mi><mo>=</mo><mi>−</mi><mn>24</mn><mi>x</mi><mi>′</mi><mi>/</mi><mrow><mo form="prefix" stretchy="true">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>576</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>−</mi><mn>72</mn><mi>/</mi><mn>1600</mn><mo>=</mo><mi>−</mi><mn>0</mn><mo>,</mo><mn>045</mn></mrow><annotation encoding="application/x-tex">\theta'=-24x'/(x^2+576)=-72/1600=-0,045</annotation></semantics></math>
+rad/s. Cách khác: lấy đạo hàm
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>arctan</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>24</mn><mi>/</mi><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">\arctan(24/x)</annotation></semantics></math>
+(đạo hàm lượng giác ngược là mở rộng). Dấu âm phù hợp với chuyển động ra
+xa. Tại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math>,
+hệ thức tang ban đầu không xác định; giới hạn khi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>→</mo><msup><mn>0</mn><mo>+</mo></msup></mrow><annotation encoding="application/x-tex">x\to0^+</annotation></semantics></math>
+hữu hạn nhưng cần diễn giải riêng. AHL 5.9 đến 11/2028; chi tiết 2029
+chờ đối chiếu.</p>
+<h2 id="vi-heading-6">6. Thực hành GDC và bằng
+chứng độc lập</h2>
+<p>TI-Nspire CX II dùng Calculator; Casio fx-CG50 dùng RUN-MAT; TI-84
+Plus CE dùng màn hình tính chính. Nhập
+<code>(2*(h)+h^3/6-(-2*h-h^3/6))/(2*h)</code> bằng cách thay từng bước
+dương, sau đó nhập <code>h^2/6+0.009/h</code>. Dùng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>0</mn><mo>,</mo><mn>03</mn><mo>;</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo>;</mo><mn>0</mn><mo>,</mo><mn>2</mn><mo>;</mo><mn>0</mn><mo>,</mo><mn>3</mn><mo>;</mo><mn>0</mn><mo>,</mo><mn>4</mn><mo>;</mo><mn>0</mn><mo>,</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">h=0,03;0,1;0,2;0,3;0,4;0,5</annotation></semantics></math>;
+giữ số chưa làm tròn để so sánh. Đạo hàm giải tích tại 0 bằng 2. Lặp lại
+với hai số đo bị nhiễu trái dấu; kiểm tra độ lệch bằng cận. Vẽ cận bằng
+Y1 hoặc f1 là <code>X^2/6+0.009/X</code> (dùng biến đồ thị tương ứng của
+máy); giới hạn
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>&lt;</mo><mi>X</mi><mo>≤</mo><mn>0</mn><mo>,</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">0&lt;X\le0,5</annotation></semantics></math>.
+Tìm cực tiểu bằng bảng hoặc công cụ số và so với nghiệm giải tích; không
+nhập X=0. Đây là quy trình tính toán đề xuất, chưa kiểm thử menu trên
+máy thật.</p>
+<p><strong>Bằng chứng làm chủ:</strong> tự suy ra cận, nêu miền và giả
+định, phân biệt khoảng tất định với xác suất, chọn bước và giải thích vì
+sao hệ số góc số có vẻ chính xác vẫn có thể sai lệch. Dùng dữ liệu mới
+để đánh giá chuyển giao.</p>
+<h1 id="vi-heading-7">CH22 · Bài tập độc lập và lời
+giải</h1>
+<p><strong>V-TALENT 2045 | V2.0.33 | 20/12/2026</strong></p>
+<p>Chuyên đề tự biên soạn. A/B/C là mức yêu cầu tư duy, không phải
+ngưỡng điểm IB. P11 thuộc SL đạo hàm lũy thừa nguyên đến 11/2028;
+P12–P15 là mở rộng. Chi tiết từng bài 2029 chờ đối chiếu. Dùng đơn vị SI
+và nêu giả định. Tự giải trước khi đọc lời giải.</p>
+<h2 id="vi-heading-8">Bài tập</h2>
+<p><strong>P11 (A).</strong> Thể tích nước
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>t</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>3</mn><msup><mi>t</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>t</mi></mrow><annotation encoding="application/x-tex">V(t)=3t^2+2t</annotation></semantics></math>
+lít với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>≤</mo><mi>t</mi><mo>≤</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">0\le t\le5</annotation></semantics></math>
+phút. Tìm lưu lượng vào tại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">t=2</annotation></semantics></math>
+và thể tích tăng chính xác trong 0,2 phút tiếp theo. So sánh với xấp xỉ
+tiếp tuyến.</p>
+<p><strong>P12 (B).</strong> Cảm biến tọa độ có
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>=</mo><mn>0</mn><mo>,</mo><mn>002</mn></mrow><annotation encoding="application/x-tex">e=0,002</annotation></semantics></math>
+m,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">M=6</annotation></semantics></math>
+m/s³ và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mo>=</mo><mn>0</mn><mo>,</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">H=0,2</annotation></semantics></math>
+s. Tính bước tối ưu và cận sai số. Nếu chỉ có các bước 0,05; 0,1; 0,2 s
+thì sao?</p>
+<p><strong>P13 (B).</strong> Số đo tại 1,9 và 2,1 s là 1,02 và 1,00 m.
+Cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">M=3</annotation></semantics></math>
+m/s³ và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>=</mo><mn>0</mn><mo>,</mo><mn>004</mn></mrow><annotation encoding="application/x-tex">e=0,004</annotation></semantics></math>
+m, có thể xác nhận dấu vận tốc tại 2 s không? Nếu hai số đo có cùng một
+sai lệch hằng số chưa biết thì sao?</p>
+<p><strong>P14 (C).</strong> Hai phép đo không nhiễu tại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mi>−</mi><mn>0</mn><mo>,</mo><mn>5</mn><mo>;</mo><mn>0</mn><mo>,</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">t=-0,5;0,5</annotation></semantics></math>
+s có giá trị
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>1</mn><mo>;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-1;1</annotation></semantics></math>
+m. Xây dựng hai hàm tọa độ đa thức bậc không quá ba đi qua cả hai điểm,
+một hàm có vận tốc 2 m/s và hàm kia có vận tốc 0 tại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t=0</annotation></semantics></math>.
+Giải thích vì sao hai số đo không đủ nhận dạng đạo hàm nếu thiếu giả
+định.</p>
+<p><strong>P15 (C; khảo sát kiểu P3).</strong> Cảm biến có
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>=</mo><mn>0</mn><mo>,</mo><mn>006</mn></mrow><annotation encoding="application/x-tex">e=0,006</annotation></semantics></math>
+m,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">M=2</annotation></semantics></math>
+m/s³,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mo>=</mo><mn>0</mn><mo>,</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">H=0,6</annotation></semantics></math>
+s. (i) Suy ra bước tối ưu và cận nhỏ nhất. (ii) Nếu sai số giảm tám lần,
+tìm bước tối ưu mới và quy luật thay đổi của cận. (iii) Kiểm tra tốc độ
+tham chiếu đo độc lập 1,10 m/s có tương thích với
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mrow><mn>0</mn><mo>,</mo><mn>2</mn></mrow></msub><mo>=</mo><mn>1</mn><mo>,</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">D_{0,2}=1,15</annotation></semantics></math>
+m/s dưới các giả định ban đầu không. (iv) Nêu một thay đổi thiết kế
+ngoài việc nâng cấp cảm biến và một hạn chế của phép kiểm định mô
+hình.</p>
+<details><summary>Mở lời giải đầy đủ</summary>
+<p><strong>P11.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mi>′</mi><mo>=</mo><mn>6</mn><mi>t</mi><mo>+</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">V'=6t+2</annotation></semantics></math>,
+nên lưu lượng bằng 14 L/phút.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>2</mn><mo>,</mo><mn>2</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>−</mo><mi>V</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>2</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>18</mn><mo>,</mo><mn>92</mn><mo>−</mo><mn>16</mn><mo>=</mo><mn>2</mn><mo>,</mo><mn>92</mn></mrow><annotation encoding="application/x-tex">V(2,2)-V(2)=18,92-16=2,92</annotation></semantics></math>
+L. Xấp xỉ tiếp tuyến
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>14</mn><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>2</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>2</mn><mo>,</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">14(0,2)=2,8</annotation></semantics></math>
+L, thấp hơn 0,12 L (hiệu chỉnh bậc hai dương). Hai thời điểm đều trong
+miền; đạo hàm dương biểu thị nước vào.</p>
+<p><strong>P12.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>h</mi><mo>*</mo></msub><mo>=</mo><msup><mrow><mo form="prefix" stretchy="true">(</mo><mn>3</mn><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>002</mn><mo form="postfix" stretchy="true">)</mo></mrow><mi>/</mi><mn>6</mn><mo form="postfix" stretchy="true">)</mo></mrow><mrow><mn>1</mn><mi>/</mi><mn>3</mn></mrow></msup><mo>=</mo><mn>0</mn><mo>,</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">h_*=(3(0,002)/6)^{1/3}=0,1</annotation></semantics></math>
+s, nằm trong cửa sổ.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>h</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><msup><mi>h</mi><mn>2</mn></msup><mo>+</mo><mn>0</mn><mo>,</mo><mn>002</mn><mi>/</mi><mi>h</mi></mrow><annotation encoding="application/x-tex">B(h)=h^2+0,002/h</annotation></semantics></math>
+tính bằng m/s, nên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>0</mn><mo>,</mo><mn>03</mn></mrow><annotation encoding="application/x-tex">B(0,1)=0,03</annotation></semantics></math>
+m/s. Cận tại ba bước lần lượt là 0,0425; 0,03; 0,05 m/s; 0,1 s vẫn tốt
+nhất. Đây là cực tiểu của cận, không nhất thiết của sai số thực tế.</p>
+<p><strong>P13.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mrow><mn>0</mn><mo>,</mo><mn>1</mn></mrow></msub><mo>=</mo><mi>−</mi><mn>0</mn><mo>,</mo><mn>02</mn><mi>/</mi><mn>0</mn><mo>,</mo><mn>2</mn><mo>=</mo><mi>−</mi><mn>0</mn><mo>,</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">D_{0,1}=-0,02/0,2=-0,1</annotation></semantics></math>
+m/s.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>=</mo><mn>3</mn><msup><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mi>/</mi><mn>6</mn><mo>+</mo><mn>0</mn><mo>,</mo><mn>004</mn><mi>/</mi><mn>0</mn><mo>,</mo><mn>1</mn><mo>=</mo><mn>0</mn><mo>,</mo><mn>045</mn></mrow><annotation encoding="application/x-tex">B=3(0,1)^2/6+0,004/0,1=0,045</annotation></semantics></math>
+m/s. Tốc độ có dấu thuộc
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">[</mo><mi>−</mi><mn>0</mn><mo>,</mo><mn>145</mn><mo>;</mo><mi>−</mi><mn>0</mn><mo>,</mo><mn>055</mn><mo form="postfix" stretchy="true">]</mo></mrow><annotation encoding="application/x-tex">[-0,145;-0,055]</annotation></semantics></math>
+m/s: âm, xác nhận chuyển động theo chiều âm. Nếu hai sai lệch bằng nhau,
+nhiễu triệt tiêu, cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">[</mo><mi>−</mi><mn>0</mn><mo>,</mo><mn>105</mn><mo>;</mo><mi>−</mi><mn>0</mn><mo>,</mo><mn>095</mn><mo form="postfix" stretchy="true">]</mo></mrow><annotation encoding="application/x-tex">[-0,105;-0,095]</annotation></semantics></math>
+m/s. Chỉ dùng mô hình hẹp hơn khi có căn cứ cho giả định sai lệch
+chung.</p>
+<p><strong>P14.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>f</mi><mn>1</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>t</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>2</mn><mi>t</mi></mrow><annotation encoding="application/x-tex">f_1(t)=2t</annotation></semantics></math>;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>f</mi><mn>2</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>t</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>8</mn><msup><mi>t</mi><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">f_2(t)=8t^3</annotation></semantics></math>.
+Cả hai cho
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>±</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">\pm1</annotation></semantics></math>
+tại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mi>±</mi><mn>0</mn><mo>,</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">t=\pm0,5</annotation></semantics></math>,
+nhưng
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>f</mi><mn>1</mn></msub><mi>′</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">f_1'(0)=2</annotation></semantics></math>
+và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>f</mi><mn>2</mn></msub><mi>′</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">f_2'(0)=0</annotation></semantics></math>.
+Ở đây
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>f</mi><mn>2</mn></msub><mi>‴</mi><mo>=</mo><mn>48</mn></mrow><annotation encoding="application/x-tex">f_2'''=48</annotation></semantics></math>,
+nên một cận nhỏ đã biết của đạo hàm cấp ba sẽ loại được phản ví dụ cụ
+thể này. Họ hàm tổng quát
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>t</mi><mo>+</mo><mi>c</mi><mi>t</mi><mrow><mo form="prefix" stretchy="true">(</mo><msup><mi>t</mi><mn>2</mn></msup><mo>−</mo><mn>1</mn><mi>/</mi><mn>4</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">2t+c t(t^2-1/4)</annotation></semantics></math>
+có đạo hàm tại tâm là
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>−</mo><mi>c</mi><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">2-c/4</annotation></semantics></math>.
+Khớp hai đầu mút không xác thực tốc độ ở giữa.</p>
+<p><strong>P15.</strong> (i)
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>h</mi><mo>*</mo></msub><mo>=</mo><msup><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>009</mn><mo form="postfix" stretchy="true">)</mo></mrow><mrow><mn>1</mn><mi>/</mi><mn>3</mn></mrow></msup><mo>≈</mo><mn>0</mn><mo>,</mo><mn>2080</mn></mrow><annotation encoding="application/x-tex">h_*=(0,009)^{1/3}\approx0,2080</annotation></semantics></math>
+s, nhỏ hơn
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>H</mi><annotation encoding="application/x-tex">H</annotation></semantics></math>.
+Tại cực tiểu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mi>/</mi><mi>h</mi><mo>=</mo><mi>M</mi><msup><mi>h</mi><mn>2</mn></msup><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">e/h=Mh^2/3</annotation></semantics></math>,
+nên
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>B</mi><mo>*</mo></msub><mo>=</mo><mi>M</mi><msup><mi>h</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn><mo>≈</mo><mn>0</mn><mo>,</mo><mn>04327</mn></mrow><annotation encoding="application/x-tex">B_*=Mh^2/2\approx0,04327</annotation></semantics></math>
+m/s. (ii) Giảm
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>e</mi><annotation encoding="application/x-tex">e</annotation></semantics></math>
+tám lần làm
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>h</mi><mo>*</mo></msub><annotation encoding="application/x-tex">h_*</annotation></semantics></math>
+giảm hai lần và
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>B</mi><mo>*</mo></msub><annotation encoding="application/x-tex">B_*</annotation></semantics></math>
+giảm bốn lần, nếu cửa sổ và lưới lấy mẫu cho phép bước mới. (iii) Tại
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>0</mn><mo>,</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">h=0,2</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>=</mo><mn>2</mn><msup><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>2</mn><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mi>/</mi><mn>6</mn><mo>+</mo><mn>0</mn><mo>,</mo><mn>006</mn><mi>/</mi><mn>0</mn><mo>,</mo><mn>2</mn><mo>=</mo><mn>0</mn><mo>,</mo><mn>04333</mn></mrow><annotation encoding="application/x-tex">B=2(0,2)^2/6+0,006/0,2=0,04333</annotation></semantics></math>
+m/s. Chênh lệch tham chiếu 0,05 vượt cận. Nếu tham chiếu chính xác, dữ
+liệu hoặc giả định không nhất quán; nếu có bất định tham chiếu, phải
+tính cả bất định đó. (iv) Mở rộng cửa sổ nếu nó giới hạn cực tiểu, hoặc
+chọn lưới mẫu chứa bước tính được. Cận
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mi>‴</mi></mrow><annotation encoding="application/x-tex">f'''</annotation></semantics></math>
+dựa trên mô hình có thể sai; vượt qua một phép kiểm không xác nhận mô
+hình ở mọi nơi. Ghi rõ đơn vị, miền mô hình và nguồn xác định
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math>.</p>
+</details></section></main><script>function lang(l){document.documentElement.lang=l;document.getElementById('en').hidden=l!=='en';document.getElementById('vi').hidden=l!=='vi';document.getElementById('ben').setAttribute('aria-pressed',String(l==='en'));document.getElementById('bvi').setAttribute('aria-pressed',String(l==='vi'));document.getElementById('skip').textContent=l==='en'?'Skip to content':'Đến nội dung';}document.getElementById('ben').onclick=()=>lang('en');document.getElementById('bvi').onclick=()=>lang('vi');</script></body></html>
