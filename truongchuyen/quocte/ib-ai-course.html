@@ -973,7 +973,20 @@ no historical exam locators verified.</p>
 <script>
 let lang='vi',current
 function paint(){if(window.readyMath&&current.id!=='course')MathJax.typesetPromise([current])}
-function show(){current=document.getElementById(/^#ch([1-9]|1[0-9]|2[0-6])$/.test(location.hash)?location.hash.slice(1):'course');document.querySelectorAll('main>section,#course').forEach(e=>e.hidden=e!==current);window.scrollTo(0,0);paint()}
+function show(){
+let id;
+try{id=decodeURIComponent(location.hash.slice(1))}catch(e){id=''}
+const target=id?document.getElementById(id):null;
+const sections=Array.from(document.querySelectorAll('main>section,#course'));
+current=target?sections.find(section=>section===target||section.contains(target)):null;
+if(!current)current=document.getElementById('course');
+sections.forEach(e=>e.hidden=e!==current);
+if(target&&target!==current&&current.contains(target)){
+for(let el=target;el&&el!==current;el=el.parentElement){if(el.tagName==='DETAILS')el.open=true}
+target.scrollIntoView({block:'start'});
+}else window.scrollTo(0,0);
+paint();
+}
 document.getElementById('toggle').onclick=function(){lang=lang==='vi'?'en':'vi';document.documentElement.lang=lang;this.textContent=lang==='vi'?'English':'Tiếng Việt';document.querySelectorAll('[data-en],[data-vi]').forEach(e=>e.hidden=!e.hasAttribute('data-'+lang));paint()}
 window.addEventListener('hashchange',show);show()
 
