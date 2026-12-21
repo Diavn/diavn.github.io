@@ -1376,7 +1376,7 @@
       "independent_review": "pending",
       "live_release": "not_verified",
       "editorial_scope": "Exact V3.8A and V3.8B archives and 286 manifest entries checked. Cross-checked 46 chapter/URL pairs (44 distinct original URLs) against official or publication records for source identity/title and topic; not full-text claim audit or direct URL availability guarantee. Four citation corrections per language, linked readable directory and eight chapter-specific critical reading questions; new formative quota-versus-probability sampling lab, six exact arithmetic checks. 605 scoped assertions, 62 internal destinations verified, 210 pages rendered for comparison or inspection, 190 of 196 chapter body crops identical at 0.7 scale; changed/front/back contact sheets and both enlarged new lab pages inspected. Private Drive owner-only metadata and Drive/Library raw readback matched. No new standalone chapter pages or independent review. Previous full archives retained for assessment materials.",
-      "next_action": "One bounded final assessment-pair routing/layout gate (remaining hard breaks, prior verifier rerun coverage); then VOL03-C01 recovery review. No repeated bibliography increments. PR28 held separately.",
+      "next_action": "Proceed to VOL03-C01 recovered-source review; do not generate further technical-only Volume II variants. Volume II final internal gate remains open for full-resolution editorial/translation review and historical C01 verifier recovery at bounded cross-volume audit. PR28 separate and held.",
       "assessment_supplement": {
         "version": "V3.8B",
         "artifact_name": "VTalent_VOL02_V38B_Assessment_Supplement_Private.zip",
@@ -1455,6 +1455,30 @@
           "rendered_new_pages_inspected": 16,
           "scope": "Corrected A1 restricted outcome release and new A2 parallel synthetic thermal-controller variant with genuine ambiguity at a boundary pair. Exact two original planning PDFs retained. Six branch outcomes verified; separate mentor keys. Teaching master unchanged; no new chapter teaching pages, no validated equivalence, independent review or classroom validation."
         }
+      },
+      "controlled_use_checkpoint": {
+        "version": "V3.8D",
+        "artifact_name": "VTalent_VOL02_V38D_Controlled_Use_QA_Private.zip",
+        "status": "compiled_and_QA_assessment_checkpoint",
+        "teaching_master_version": "V3.8C",
+        "pages_en": 105,
+        "pages_vi": 105,
+        "assessment_pages": 68,
+        "pdf_count": 70,
+        "student_routes": 44,
+        "mentor_route_references": 52,
+        "paired_language_routes": 44,
+        "new_compiled_pdfs": 10,
+        "prior_manifest_entries": 316,
+        "private_manifest_entries": 180,
+        "current_chapter_verifiers_passed": 8,
+        "current_chapter_verifier_assertions": 236375,
+        "additional_prior_C07_assertions": 82489,
+        "rendered_pages": 278,
+        "private_storage_verified": true,
+        "private_drive_owner_only_verified": true,
+        "private_drive_and_library_raw_readback": true,
+        "scope": "Split C01 A/B learner forms and mentor keys into eight independent single-page PDFs with unchanged source bodies; clarify C08 B fixed validation benchmark in both languages so recorded design is scored separately. Route recommended assessments for all eight chapters and stage-specific C08 outcomes to corresponding keys; preserve V3.8C teaching master byte-exact. All eight current verifier scripts passed; two earlier C07 verifiers passed. Historical C01 V3.0A verifier cannot locate old named PDFs in the recovered V3.0B archive; no full historical rerun claim. All 278 pages rendered and thumbnail scanned, text bounds checked; sparse teaching pages retained. No new standalone teaching pages or independent validation."
       }
     }
   }
