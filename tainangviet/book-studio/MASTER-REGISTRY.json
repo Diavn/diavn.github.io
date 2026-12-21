@@ -849,29 +849,30 @@
       "driving_question": "What limits the performance of a system with finite energy?",
       "independent_transfer": "Find a feasible energy schedule and justify its assumptions.",
       "status": "integrated_compiled_draft",
-      "source_version": "V4.0A expanded from exact V1.2F",
+      "source_version": "V4.0B reviewed from exact V4.0A",
       "artifact_names": [
-        "VTalent_VOL03-C01_V40A_Integrated_Private.zip"
+        "VTalent_VOL03-C01_V40B_Reviewed_Private.zip"
       ],
       "internal_completion": false,
       "external_review": "pending",
-      "next_action": "Bounded full chapter editorial and documented design-principle gate, then VOL03-C02 algorithms; preserve V1.2F originals.",
+      "next_action": "Proceed to VOL03-C02 algorithms using the verified forward/backward feasibility results; retain C01 formal named-rubric and legacy full-resolution editorial checks for bounded cross-volume audit, no cosmetic variants.",
       "evidence": {
-        "pages_en": 9,
-        "pages_vi": 9,
+        "pages_en": 11,
+        "pages_vi": 11,
         "supplemental_pages": 4,
-        "worked_examples": 8,
-        "graded_tasks": 15,
-        "figures": 3,
+        "worked_examples": 10,
+        "graded_tasks": 18,
+        "figures": 4,
         "controlled_transfer_tasks": 1,
-        "reference_document_checks": 236744,
-        "rendered_pages_inspected": 22,
+        "reference_document_checks": 75748,
+        "rendered_pages_inspected": 26,
         "private_package_uploaded": true,
         "private_drive_owner_only_verified": true,
         "private_raw_readback_sha256_matched": true,
         "private_library_byte_readback": true,
-        "private_manifest_entries": 27,
-        "scope": "Exact V1.2F source recovered and four original C01 files preserved. Finite-capacity store theorem: sharp initial and interval deficit bounds, necessity and induction proof, linear scan, order and power constraints, robust scenario sets; four new examples, six solved practice items, separate 16-point cross-context transfer and key. Six PDFs compiled twice, 22 pages contact-sheet inspected, 236744 finite/reference/document checks, including 109340 feasibility and 109340 closed-form recurrence comparisons. Both private stores byte-exact readback, 27 manifest entries verified. Provisional design crosswalk only; final documented crosswalk/full chapter editorial gate pending. No external validation or live release."
+        "private_manifest_entries": 25,
+        "scope": "Exact V4.0A preserved; V4.0B adds sharp backward feasibility scan for positive retention, two new worked examples, three solved tasks, counterexample, robust monotonicity and age-route clarification. 75748 new exact rational/reference/document checks and 236744 prior checks rerun, all six PDFs compiled twice and 26 rendered pages contact-sheet reviewed. Verified owner-only Drive metadata and byte-exact raw readback from both private stores; 25 manifest entries matched. Twelve-element portable protocol crosswalk documented, separate named skill rubric and full-resolution legacy page review not certified; retain integrated_compiled_draft status conservatively. No independent review, empirical validation or live release.",
+        "prior_reference_document_checks_rerun": 236744
       }
     },
     {
