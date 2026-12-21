@@ -5,12 +5,12 @@
   "source_baseline": "e15f9e3312964b667fc4c778263d4b38e936113d",
   "completion": {
     "planned_total": 32,
-    "recovered_drafts": 2,
+    "recovered_drafts": 1,
     "internally_complete_new_standard": 16,
     "independent_reviewed": 0,
     "in_progress": 0,
     "planned_not_started": 14,
-    "integrated_compiled_drafts": 0,
+    "integrated_compiled_drafts": 1,
     "compiled_drafts": 0,
     "integrated_volume_drafts": 1,
     "final_volume_masters": 1
@@ -848,17 +848,31 @@
       "prerequisites": [],
       "driving_question": "What limits the performance of a system with finite energy?",
       "independent_transfer": "Find a feasible energy schedule and justify its assumptions.",
-      "status": "recovered_draft",
-      "source_version": "V1.2F",
+      "status": "integrated_compiled_draft",
+      "source_version": "V4.0A expanded from exact V1.2F",
       "artifact_names": [
-        "VTalent_VOL03-C01_V12F_EN.pdf",
-        "VTalent_VOL03-C01_V12F_EN.tex",
-        "VTalent_VOL03-C01_V12F_VI.pdf",
-        "VTalent_VOL03-C01_V12F_VI.tex"
+        "VTalent_VOL03-C01_V40A_Integrated_Private.zip"
       ],
       "internal_completion": false,
       "external_review": "pending",
-      "next_action": "Integrate recovered original; assess against new standard without rewriting from scratch"
+      "next_action": "Bounded full chapter editorial and documented design-principle gate, then VOL03-C02 algorithms; preserve V1.2F originals.",
+      "evidence": {
+        "pages_en": 9,
+        "pages_vi": 9,
+        "supplemental_pages": 4,
+        "worked_examples": 8,
+        "graded_tasks": 15,
+        "figures": 3,
+        "controlled_transfer_tasks": 1,
+        "reference_document_checks": 236744,
+        "rendered_pages_inspected": 22,
+        "private_package_uploaded": true,
+        "private_drive_owner_only_verified": true,
+        "private_raw_readback_sha256_matched": true,
+        "private_library_byte_readback": true,
+        "private_manifest_entries": 27,
+        "scope": "Exact V1.2F source recovered and four original C01 files preserved. Finite-capacity store theorem: sharp initial and interval deficit bounds, necessity and induction proof, linear scan, order and power constraints, robust scenario sets; four new examples, six solved practice items, separate 16-point cross-context transfer and key. Six PDFs compiled twice, 22 pages contact-sheet inspected, 236744 finite/reference/document checks, including 109340 feasibility and 109340 closed-form recurrence comparisons. Both private stores byte-exact readback, 27 manifest entries verified. Provisional design crosswalk only; final documented crosswalk/full chapter editorial gate pending. No external validation or live release."
+      }
     },
     {
       "id": "VOL03-C02",
