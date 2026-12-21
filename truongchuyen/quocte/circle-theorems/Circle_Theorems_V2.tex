@@ -1,0 +1,2000 @@
+% Compile with pdfLaTeX. All diagrams are embedded.
+\documentclass[12pt,a4paper]{article}
+\usepackage[margin=19mm,top=21mm,bottom=21mm,headheight=16pt]{geometry}
+\usepackage{amsmath,tikz,fancyhdr,hyperref}
+\usetikzlibrary{calc}
+\definecolor{ink}{HTML}{17314A}
+\definecolor{sea}{HTML}{006F71}
+\definecolor{rust}{HTML}{AC411A}
+\hypersetup{pdfauthor={Dr. Dang Minh Tuan},colorlinks,urlcolor=sea,pdftitle={Circle Theorems | A study guide}}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\small\sffamily\color{sea}GEOMETRY \quad / \quad CIRCLE THEOREMS}
+\rhead{\small\sffamily Study guide V2}
+\lfoot{\small\sffamily Dr. Dang Minh Tuan \quad / \quad IGCSE Mathematics}
+\rfoot{\sffamily\bfseries\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+\newcommand{\pg}[2]{\clearpage\color{ink}{\small\sffamily\bfseries\color{sea}#1\par}{\sffamily\bfseries\LARGE #2\par}\medskip}
+\newcommand{\sub}[1]{\par\medskip{\large\sffamily\bfseries\color{sea}#1\par}}
+\newcommand{\tip}[2]{\par\medskip\begingroup\setlength{\fboxsep}{9pt}\colorbox{sea!7}{\parbox{\dimexpr\linewidth-18pt}{\textbf{\color{sea}#1}\enspace #2}}\endgroup\par}
+\newcommand{\ex}[2]{\par\medskip{\sffamily\bfseries\large #1\hfill{\small\color{rust}#2}\par}}
+\newcommand{\fig}[3]{\par\noindent\begin{minipage}{.39\linewidth}\centering
+\begin{tikzpicture}[line width=.8pt,line cap=round,line join=round,every node/.style={font=\small},hi/.style={sea,line width=1.3pt},tanl/.style={rust,line width=1pt}]
+\coordinate (O) at (0,0);\draw[ink!60] (O) circle (2.12);
+\foreach \k/\t in {#1}{\coordinate (\k) at (\t:2.12);\fill (\k) circle (1.4pt);\node at (\t:2.43) {$\k$};}
+#2
+\end{tikzpicture}\end{minipage}\hfill\begin{minipage}{.585\linewidth}#3\end{minipage}\par}
+\newcommand{\cen}{\fill (O) circle (1.4pt) node[right] {$O$};}
+\newcommand{\tang}[4]{\draw[tanl] ($(#1)+(#2:2.85)$) node[above]{$#3$} -- ($(#1)+(#2+180:2.85)$) node[above]{$#4$};}
+\newcommand{\dg}{^{\circ}}
+\hypersetup{linkcolor=sea,bookmarksopen=false}
+\newcommand{\go}[1]{\hyperlink{#1}{\textbf{#1}}}
+\newcommand{\unit}[2]{\pg{#1}{#2}\pdfbookmark[0]{#2}{unit#1}}
+\newcommand{\work}{\par\begingroup\color{ink!22}\vspace{5mm}\hrule\vspace{6mm}\hrule\endgroup\par}
+\author{Dr. Dang Minh Tuan}
+\begin{document}
+\color{ink}
+{\sffamily\bfseries\color{sea} IGCSE MATHEMATICS \quad / \quad EXTENDED \hfill SECOND EDITION}\par
+\vspace{7mm}
+{\sffamily\bfseries\Huge Circle theorems\par}
+\textbf{Dr. Dang Minh Tuan}\par
+{\Large A study guide and complete worked problem book\par}
+\bigskip
+\fig{A/205,B/335,C/70,D/145}{\draw (A)--(C)--(B)--(D)--cycle;\draw[hi](A)--(B);\draw[tanl](A)--(O)--(B);\cen}{
+\textbf{Which two points matter?}
+
+At $C$, trace both arms of $\angle ACB$ back to $A$ and $B$. Keep those endpoints fixed and move the vertex to $D$. Does the angle change? What if you move it to $O$?
+
+If $\angle ACB=65\dg$, then $\angle ADB=65\dg$ by the same segment theorem. The central angle on the same arc is $130\dg$.}
+\sub{How to use this book}
+Read the proof pages first, then choose a topic below. In each example, cover the solution and record your first theorem. Compare the reasons as well as the final number. The source index on pages 2--3 lets you work in the order of the original papers.
+\medskip
+
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrr}
+\textbf{Unit}&\textbf{Topic}&\textbf{Cases}&\textbf{Start}\\[4pt]
+\go{A1}&Diameters, radii and central angles&6&\hyperlink{A1}{\pageref*{A1}}\\[3pt]
+\go{B1}&Angles on a common chord&4&\hyperlink{B1}{\pageref*{B1}}\\[3pt]
+\go{C1}&Cyclic quadrilaterals and converses&5&\hyperlink{C1}{\pageref*{C1}}\\[3pt]
+\go{D1}&The tangent and chord theorem&8&\hyperlink{D1}{\pageref*{D1}}\\[3pt]
+\go{E1}&Equal sides and tangent proofs&7&\hyperlink{E1}{\pageref*{E1}}\\[3pt]
+\go{F1}&Parallel lines and exterior angles&5&\hyperlink{F1}{\pageref*{F1}}\\[3pt]
+\go{G1}&Intersecting chords and similarity&3&\hyperlink{G1}{\pageref*{G1}}\\[3pt]
+\go{H1}&Multi-step angle problems&9&\hyperlink{H1}{\pageref*{H1}}\\[3pt]
+\end{tabular*}
+\vfill
+\tip{Coverage}{47 entries from 43 source pages, including separate items on pages 2, 3, 5 and 15. Original conditions are restated. Redrawn figures may be rotated or relabelled. Use stated measurements only.}
+{\small Past Paper Penguin \quad / \quad
+\href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/Q-Circle-Theorems.pdf}{Question booklet}
+\quad / \quad
+\href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/A-Circle-Theorems.pdf}{Answer booklet}\par}
+\pg{SOURCE INDEX \quad / \quad 01}{Original pages 1--20}
+\pdfbookmark[0]{Source index 1}{index0}
+The first column refers to the source PDF. A letter after the page number separates upper and lower items. Where the source prints only a part label, it is preserved here. Select a case code to jump to the solution.
+\par\bigskip
+{\small\renewcommand{\arraystretch}{1.46}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llllr}
+\textbf{PDF}&\textbf{Item}&\textbf{Case}&\textbf{Method or target}&\textbf{Page}\\ \hline
+1&Q12&\go{A1}&Locate the right angle&\hyperlink{A1}{\pageref*{A1}}\\
+2a&Q13&\go{B3}&A parallel pair and a shared chord&\hyperlink{B3}{\pageref*{B3}}\\
+2b&Q10&\go{D1}&Transfer the tangent angle first&\hyperlink{D1}{\pageref*{D1}}\\
+3a&Q15&\go{C1}&Prove cyclicity from a single pair&\hyperlink{C1}{\pageref*{C1}}\\
+3b&Q11&\go{A3}&Find a hidden diameter&\hyperlink{A3}{\pageref*{A3}}\\
+4&Q20&\go{C4}&Eliminate an unknown first&\hyperlink{C4}{\pageref*{C4}}\\
+5a&Q13&\go{D5}&Two vertices on opposite sides&\hyperlink{D5}{\pageref*{D5}}\\
+5b&Part (b)&\go{A2}&Locate a circumcentre&\hyperlink{A2}{\pageref*{A2}}\\
+6&Q9&\go{E1}&Identify the equal base angles&\hyperlink{E1}{\pageref*{E1}}\\
+7&Q13&\go{D2}&Use the third vertex&\hyperlink{D2}{\pageref*{D2}}\\
+8&Q12(a)&\go{B1}&Transfer an angle into an isosceles triangle&\hyperlink{B1}{\pageref*{B1}}\\
+9&Part (b)&\go{D4}&A tangent angle becomes a centre angle&\hyperlink{D4}{\pageref*{D4}}\\
+10&Q19(a)&\go{E2}&Double a base angle&\hyperlink{E2}{\pageref*{E2}}\\
+11&Part (b)&\go{C3}&Exterior angle and algebra&\hyperlink{C3}{\pageref*{C3}}\\
+12&Q17(a)&\go{A4}&Convert a base angle to a central angle&\hyperlink{A4}{\pageref*{A4}}\\
+13&Part (b)&\go{D3}&Complete a triangle at the contact point&\hyperlink{D3}{\pageref*{D3}}\\
+14&Q10&\go{B2}&Two independent angle chains&\hyperlink{B2}{\pageref*{B2}}\\
+15a&Q15&\go{D6}&Choose the obtuse tangent result&\hyperlink{D6}{\pageref*{D6}}\\
+15b&Q2(a)&\go{A5}&Choose the correct arc&\hyperlink{A5}{\pageref*{A5}}\\
+16&Part (b)&\go{E3}&Use an isosceles triangle inside a quadrilateral&\hyperlink{E3}{\pageref*{E3}}\\
+17&Q9(a)&\go{C2}&An exterior angle gives the answer&\hyperlink{C2}{\pageref*{C2}}\\
+18&Part (b)&\go{B4}&Use a diameter as a straight line&\hyperlink{B4}{\pageref*{B4}}\\
+19&Q13&\go{F1}&Transfer across parallel chords&\hyperlink{F1}{\pageref*{F1}}\\
+20&Q10&\go{H1}&Find four angles from two radii&\hyperlink{H1}{\pageref*{H1}}\\
+\end{tabular*}}
+\vfill
+\tip{Use the original diagram twice}{First solve the redrawn version. Then return to the original page, identify the corresponding vertices and reconstruct your argument without looking at the solution.}
+\pg{SOURCE INDEX \quad / \quad 02}{Original pages 21--43}
+\pdfbookmark[0]{Source index 2}{index1}
+The first column refers to the source PDF. A letter after the page number separates upper and lower items. Where the source prints only a part label, it is preserved here. Select a case code to jump to the solution.
+\par\bigskip
+{\small\renewcommand{\arraystretch}{1.46}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llllr}
+\textbf{PDF}&\textbf{Item}&\textbf{Case}&\textbf{Method or target}&\textbf{Page}\\ \hline
+21&Q17&\go{G1}&Match sides in similar triangles&\hyperlink{G1}{\pageref*{G1}}\\
+22&Q10&\go{G2}&Derive the scale factor yourself&\hyperlink{G2}{\pageref*{G2}}\\
+23&Q13&\go{E6}&Two tangents and a central angle&\hyperlink{E6}{\pageref*{E6}}\\
+24&Q15&\go{D7}&Justify the supplementary angle&\hyperlink{D7}{\pageref*{D7}}\\
+25&Q15&\go{E4}&Add first, then transfer&\hyperlink{E4}{\pageref*{E4}}\\
+26&Q12&\go{H2}&Build the full angle before taking its supplement&\hyperlink{H2}{\pageref*{H2}}\\
+27&Q17&\go{H3}&Five angles from three clues&\hyperlink{H3}{\pageref*{H3}}\\
+28&Q15&\go{E5}&Prove two sides equal without numbers&\hyperlink{E5}{\pageref*{E5}}\\
+29&Part (b)&\go{F2}&Move between two diameters&\hyperlink{F2}{\pageref*{F2}}\\
+30&Q18&\go{F3}&Two unknowns at one point&\hyperlink{F3}{\pageref*{F3}}\\
+31&Q9&\go{F4}&Test a proposed tangent&\hyperlink{F4}{\pageref*{F4}}\\
+32&Q20&\go{H4}&Combine the centre and a tangent&\hyperlink{H4}{\pageref*{H4}}\\
+33&Q12&\go{F5}&Separate the exterior and tangent angles&\hyperlink{F5}{\pageref*{F5}}\\
+34&Part (d)&\go{C5}&Prove cyclicity after solving for x&\hyperlink{C5}{\pageref*{C5}}\\
+35&Q12&\go{D8}&One tangent with two different chords&\hyperlink{D8}{\pageref*{D8}}\\
+36&Q10&\go{H5}&Identify the obtuse central angle&\hyperlink{H5}{\pageref*{H5}}\\
+37&Q11&\go{H6}&Recognise a collinear ray&\hyperlink{H6}{\pageref*{H6}}\\
+38&Q17&\go{H7}&Add a radius to simplify the proof&\hyperlink{H7}{\pageref*{H7}}\\
+39&Part (b)&\go{H8}&Use both rays of the tangent&\hyperlink{H8}{\pageref*{H8}}\\
+40&Q16&\go{G3}&Eight chords and four unknowns&\hyperlink{G3}{\pageref*{G3}}\\
+41&Q14&\go{E7}&Distinguish a tangent from a chord&\hyperlink{E7}{\pageref*{E7}}\\
+42&Q5(a)&\go{A6}&Combine a radius and a cyclic angle&\hyperlink{A6}{\pageref*{A6}}\\
+43&Q14&\go{H9}&Choose relevant information&\hyperlink{H9}{\pageref*{H9}}\\
+\end{tabular*}}
+\vfill
+\tip{Use the original diagram twice}{First solve the redrawn version. Then return to the original page, identify the corresponding vertices and reconstruct your argument without looking at the solution.}
+\clearpage\pdfbookmark[0]{Theory and proofs}{theory}
+\pg{01 \quad / \quad FOUNDATIONS}{One arc, two viewpoints}
+A \textbf{chord} joins two points on a circle. A \textbf{diameter} is a chord through the centre. An \textbf{arc} is part of the circumference. The endpoints of a chord determine two arcs. Which one matters?
+\fig{A/210,B/330,C/90,P/270}{\draw (A)--(C)--(B);\draw[hi](A)--(O)--(B);\draw[dashed](C)--(P);\draw[tanl](210:2.12) arc (210:330:2.12);\cen}{
+\textbf{The intercepted arc}
+
+For $\angle ACB$, choose the arc $AB$ that excludes $C$. Here it passes through $P$. The angle at the centre measured along that arc is twice the angle at the circumference.
+\[
+ \angle AOB=2\angle ACB.
+\]
+This works even when the required centre angle is reflex (greater than $180\dg$).}
+\sub{Why does the factor of two appear?}
+Extend $CO$ to $P$. Let $\angle ACO=u$ and $\angle OCB=v$. In this picture $CO$ splits the angle at $C$ into two parts.
+\begin{enumerate}
+\item $OA=OC$, so $\angle CAO=u$. The exterior angle of triangle $AOC$ at $O$ is $\angle AOP=u+u=2u$.
+\item Similarly $OB=OC$, so $\angle POB=2v$.
+\item Add the parts. The central angle is $2u+2v=2(u+v)$, twice the angle at $C$.
+\end{enumerate}
+If $CO$ lies outside the angle at $C$, subtract the smaller part from the larger one. The same argument gives $2u-2v=2(u-v)$ for $u\ge v$. If one arm is a diameter, only one triangle is needed.
+\sub{What changes when the vertex moves?}
+Keep $A$ and $B$ fixed. Move $C$ along its arc and the intercepted arc stays the same. This explains why angles in the same segment are equal. Move the vertex across chord $AB$ to $P$ and the intercepted arc changes.
+\tip{Test the boundary}{If the smaller centre angle is $120\dg$, then $\angle ACB=60\dg$ and $\angle APB=(360\dg-120\dg)/2=120\dg$. Their sum is $180\dg$. If $AB$ is a diameter, both answers become $90\dg$.}
+\pg{02 \quad / \quad RECOGNITION}{What does the diagram give you?}
+\sub{Four points on the circumference}
+\fig{A/200,B/335,C/60,D/150,P/265}{\draw (A)--(C)--(B)--(D)--cycle;\draw[hi](A)--(P)--(B);\draw[dashed](A)--(B);}{
+\textbf{Same side of chord $AB$}
+\[
+ \angle ACB=\angle ADB.
+\]
+Both vertices see the same arc. The exam reason is that angles in the same segment are equal.
+
+\textbf{Opposite sides of chord $AB$}
+\[
+ \angle ACB+\angle APB=180\dg.
+\]
+The intercepted arcs total $360\dg$. Opposite angles of a cyclic quadrilateral are supplementary.}
+An exterior angle of a cyclic quadrilateral equals the opposite interior angle. Both are supplements of the same interior angle. Conversely, one supplementary pair of opposite angles proves that a convex quadrilateral is cyclic.
+\sub{A tangent and a chord}
+\fig{T/270,B/20,C/140,D/90}{\tang{T}{0}{X}{Y}\draw (T)--(C)--(B);\draw[hi](T)--(B);\draw[dashed](D)--(T) (D)--(B);\cen}{
+A \textbf{tangent} touches the circle at $T$. The radius $OT$ is perpendicular to it.
+
+The \textbf{alternate segment theorem} gives
+\[
+ \angle XTB=\angle TCB.
+\]
+Track chord $TB$. Choose a vertex on the side of the chord opposite the tangent ray $TX$. The other tangent ray gives the supplementary angle.}
+\textbf{Why it works here.} Draw diameter $TD$. Then $\angle TBD=90\dg$, so $\angle TDB=90\dg-\angle DTB$. The tangent is perpendicular to $TD$, giving the same difference for $\angle XTB$. Finally $\angle TDB=\angle TCB$ by the same segment theorem.
+\tip{Other clues}{Two radii form an isosceles triangle. Two tangents from the same external point have equal lengths by congruent right triangles with a common hypotenuse and equal radii. A perpendicular from the centre to a chord bisects it by the same congruence argument.}
+\pg{03 \quad / \quad PROOF}{From a right angle to a circle}
+\sub{Why the midpoint is the centre}
+\fig{A/180,B/0,C/115,D/295}{\draw (A)--(C)--(B)--(D)--cycle;\draw[hi](A)--(B);\draw[dashed](C)--(D);\node[below left] at (O){$M$};}{
+Start with triangle $ACB$ right-angled at $C$. Take the midpoint $M$ of $AB$ and reflect $C$ in $M$ to obtain $D$. The circle is the goal of the argument.
+
+Since $AB$ and $CD$ bisect each other, $ACBD$ is a parallelogram. It has a right angle, so it is a rectangle.}
+The diagonals of a rectangle are equal. To see this directly, compare right triangles $ACB$ and $CAD$. The legs $AC$ and $CA$ coincide and $CB=AD$ as opposite sides. The hypotenuses are therefore equal.
+\[
+ MA=MB=\tfrac12 AB=\tfrac12 CD=MC=MD.
+\]
+The circle centred at $M$ through $A$ also passes through $B$ and $C$. This proves the converse without assuming that the figure was cyclic at the start.
+\sub{Why a perpendicular bisects a chord}
+\fig{A/215,B/325}{\coordinate (M) at ($(A)!.5!(B)$);\draw (A)--(B);\draw[hi](A)--(O)--(B);\draw[dashed](O)--(M);\node[below] at (M){$M$};\cen}{
+Let $AB$ be a chord that does not pass through $O$. Drop $OM$ perpendicular to $AB$.
+
+Right triangles $OMA$ and $OMB$ share leg $OM$ and have equal hypotenuses $OA=OB$. They are congruent by RHS, so $AM=MB$.}
+Conversely, if $M$ is the midpoint, the two triangles are congruent by SSS. The two angles at $M$ are equal and add to $180\dg$, so each is $90\dg$.
+\tip{Use it for lengths}{With radius 13 cm and chord 24 cm, $AM=12$ cm. Pythagoras gives $OM=\sqrt{13^2-12^2}=5$ cm. To locate a centre, draw the perpendicular bisectors of two nonparallel chords. Their intersection is the centre.}
+\pg{04 \quad / \quad LOGIC}{When can you reverse a theorem?}
+\sub{A proof for the cyclic converse}
+\fig{A/205,B/325,C/40,D/135}{\draw (A)--(B)--(C)--(D)--cycle;\draw[hi](A)--(C);\draw[dashed](B)--(D);}{
+Suppose convex $ABCD$ satisfies
+\[
+ \angle ABC+\angle ADC=180\dg.
+\]
+We want to show $D$ belongs to the circle through $A,B,C$. Fix chord $AC$ and consider the side opposite $B$.}
+On that side every point $D'$ on the open arc gives $\angle AD'C=180\dg-\angle ABC$. Why must a point giving this angle be on that arc?
+
+Draw the ray from $A$ through $D$. If it meets the arc again at $D'$, compare triangles formed with $C$. If $D$ lies between $A$ and $D'$, then $\angle ADC$ is an exterior angle of triangle $DCD'$ and is strictly larger than $\angle AD'C$. If $D'$ lies between $A$ and $D$, the inequality reverses. Equality forces $D=D'$.
+
+If the ray is tangent or points outside the circle, its angle with $AC$ is at least the tangent's angle on that side, namely $\angle ABC$. But triangle $ADC$ requires $\angle DAC<180\dg-\angle ADC=\angle ABC$. Thus the ray must enter the circle.
+\sub{Two logical traps}
+\textbf{A cyclicity question.} Start from a triangle sum, a straight line or a quadrilateral sum. Establish an opposite pair totalling $180\dg$ before invoking the converse. Try \go{C1} and \go{C5}.
+
+\textbf{A tangent question.} If tangency is given, transfer an angle. If tangency is disputed, compare the candidate angle with the angle in the alternate segment. A mismatch disproves tangency. For a match, the line through the contact point on the specified side making that angle is unique. Try \go{F4}.
+\tip{A counterexample}{A parallelogram with adjacent angles $70\dg$ and $110\dg$ has total $360\dg$ and supplementary neighbours. Its opposite angles are equal, with sums $140\dg$ and $220\dg$. It is not cyclic.}
+\pg{05 \quad / \quad TANGENTS}{What do two tangents guarantee?}
+\fig{A/50,B/310,C/180}{\coordinate (P) at (3.2982,0);\draw[tanl](A)--(P)--(B);\draw[hi](A)--(O)--(B);\draw[dashed](O)--(P);\draw (A)--(B);\node[right] at (P){$P$};\node[left] at (O){$O$};}{
+Tangents from $P$ meet the circle at $A$ and $B$. Join $OA$, $OB$ and $OP$.
+
+The radius to each contact point makes a right angle with its tangent. To see why, drop the perpendicular from $O$ to the line. If its foot differed from $A$, reflecting $A$ in that foot would give a second point on the circle.}
+\sub{One construction proves three facts}
+\textbf{1. Equal tangent lengths.} Right triangles $OAP$ and $OBP$ share hypotenuse $OP$ and have equal radii $OA=OB$. By RHS congruence, $PA=PB$. The base angles of triangle $PAB$ are equal.
+
+\textbf{2. Angle bisection.} Corresponding angles give $\angle APO=\angle OPB$ and $\angle AOP=\angle POB$. Both $P$ and $O$ are equidistant from $A,B$, so $OP$ is the perpendicular bisector of $AB$.
+
+\textbf{3. Supplementary angles.} In quadrilateral $OAPB$ the two right angles use $180\dg$ of the total $360\dg$. Consequently
+\[
+ \angle AOB+\angle APB=180\dg.
+\]
+If $C$ belongs to the major arc $AB$ and $\angle APB=d$, then $\angle ACB=(180\dg-d)/2$. For $d=44\dg$ this gives $68\dg$, as in \go{E6}.
+\sub{Decide whether equal sides are justified}
+In \go{E7} the tangent at $R$ and a second tangent at $V$ share the external point $S$. Their lengths are equal. Two chords from the same point on a circle can have different lengths. In \go{E4} the equality $EG=EH$ is a given condition.
+\tip{A useful extension}{If $OP=17$ cm and the radius is 8 cm, then $PA=PB=\sqrt{17^2-8^2}=15$ cm. The right angle is at the contact point.}
+\pg{06 \quad / \quad SIMILARITY}{From angles to lengths}
+\fig{A/215,B/315,C/40,D/115}{\draw (A)--(B)--(C)--(D)--cycle;\draw[hi](A)--(C) (D)--(B);\coordinate (X) at (intersection of A--C and B--D);\node[left] at (X){$X$};}{
+Chords $AC$ and $BD$ meet at $X$. Compare triangles $ABX$ and $DCX$.
+
+The angles $\angle AXB$ and $\angle DXC$ are vertically opposite. Also $\angle BAX=\angle CDX$ since both stand on chord $BC$.}
+\sub{Read the corresponding order}
+By AA similarity, $\triangle ABX\sim\triangle DCX$. The first letters match, then the second, then the third. Thus $A\leftrightarrow D$, $B\leftrightarrow C$, $X\leftrightarrow X$. Write one fraction for each matching pair, keeping the same triangle on top.
+\[
+ \frac{AB}{DC}=\frac{AX}{DX}=\frac{BX}{CX}.
+\]
+Cross multiplication gives the \textbf{intersecting chords theorem}.
+\[
+ \boxed{AX\cdot CX=BX\cdot DX}.
+\]
+Each product uses two pieces of one straight chord. The products have area units. A length ratio has no units.
+\sub{A second pair in the same figure}
+Using $\angle DAX=\angle CBX$ on chord $DC$ and vertical angles at $X$, we also get $\triangle ADX\sim\triangle BCX$. This time
+\[
+ \frac{AD}{BC}=\frac{DX}{CX}=\frac{AX}{BX}.
+\]
+In \go{G1} the supplied sides select this second pair. In \go{G2} the sides $AB$ and $DC$ select the first pair. The matching vertices change.
+\tip{Test the units and direction}{Suppose $AX=3$, $CX=8$ and $BX=4$ cm. Then $DX=(3\times8)/4=6$ cm. Multiplying after choosing the wrong scale factor will fail the product check $3\times8=4\times6$.}
+\pg{07 \quad / \quad STRATEGY}{Choose an argument from the target}
+\sub{Start by naming the vertex}
+In $\angle ABC$, underline $B$. Then circle the other two letters. The vertex determines which theorem is available. The endpoints identify the arc or chord.
+
+\textbf{At the centre.} Can you find a circumference angle on the required arc? Double it. Alternatively use two equal radii and subtract two base angles from $180\dg$. See \go{A4} and \go{H4}.
+
+\textbf{On the circle.} Check for a diameter, then a second vertex standing on the same chord. On opposite sides, use supplementary angles. See \go{D5}.
+
+\textbf{At a tangent contact.} A radius suggests $90\dg$. A chord suggests the alternate segment. If both appear, compare the two routes. See \go{H1}.
+
+\textbf{At an interior intersection.} Mark vertical angles and complete a triangle. Doubling or halving requires a verified centre. See \go{B3} and \go{G3}.
+\sub{Write reasons a reader can verify}
+\textbf{Weak.} The two angles are the same because of the circle.
+
+\textbf{Precise.} $\angle ABD=\angle ACD$ because both stand on chord $AD$ in the same segment. This identifies the chord and the relevant condition.
+
+\textbf{Weak.} $x=55\dg$ by alternate angles.
+
+\textbf{Precise.} $\angle BAD=\angle BDQ=55\dg$ by the alternate segment theorem on $BD$, since $DQ$ is tangent at $D$. Alternate interior angles require parallel lines and a transversal. They are a different theorem.
+\sub{When the figure looks crowded}
+Cover the lines you are not using. Name one triangle and write its three angles. In \go{H7}, $E$ is only needed to identify the direction of $CE$. In \go{H8}, drawing the missing radius creates two useful isosceles triangles.
+\tip{Self-marking}{For each step, check three things. Have I named the correct angle? Can I identify the theorem's conditions in the givens? Does my calculation agree with a second angle sum or a different route?}
+\clearpage\hypertarget{A1}{}\label{A1}
+\pdfbookmark[0]{A. Diameters, radii and central angles}{groupA}
+\pdfbookmark[1]{A1 Locate the right angle}{caseA1}
+{\small\sffamily\bfseries\color{sea}A1\quad / \quad Diameters, radii and central angles\hfill\color{rust}Source p. 1 / Q12\par}
+{\sffamily\bfseries\Large Locate the right angle\par}
+$QR$ is a diameter and $\angle PQR$ is 74$\dg$. Find $\angle PRQ$ with reasons.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[ink!62] (0,0) circle (1);
+\draw[ink] (-0.86603,0.50000)--(0.99939,0.03490)--(0.86603,-0.50000);
+\draw[hi] (0.86603,-0.50000)--(-0.86603,0.50000);
+\draw[rust,line width=.7pt] (0.90594,-0.33990) arc[start angle=76.00000,delta angle=74.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (0.73293,-0.18644) {$74\dg$};
+\fill (0.99939,0.03490) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.11432,0.03891) {$P$};
+\fill (0.86603,-0.50000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.96562,-0.55750) {$Q$};
+\fill (-0.86603,0.50000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.96562,0.55750) {$R$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace The diameter ends at $Q$ and $R$. Which vertex sees both ends?
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}The arc $QR$ away from $P$ is a semicircle. Hence $\angle QPR$ is 90$\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}Angles in triangle $PQR$ total 180$\dg$. Subtract the two known angles to get $180-90-74=16$.\par
+\tip{Result}{$\angle PRQ$ = 16$\dg$}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace The two acute angles total 90$\dg$. A right angle at $R$ would require $PQ$ to be a diameter.\par}
+\clearpage\hypertarget{A2}{}\label{A2}
+\pdfbookmark[1]{A2 Locate a circumcentre}{caseA2}
+{\small\sffamily\bfseries\color{sea}A2\quad / \quad Diameters, radii and central angles\hfill\color{rust}Source p. 5 / Part (b)\par}
+{\sffamily\bfseries\Large Locate a circumcentre\par}
+Triangle $EFG$ is right-angled at $E$. Mark the centre of the circle through all three vertices and explain your construction.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[sea,dashed] (0,0) circle (1);
+\draw[ink] (-0.81915,-0.57358)--(-0.81915,0.57358)--(0.81915,-0.57358)--(-0.81915,-0.57358);
+\draw[hi] (-0.81915,0.57358)--(0.81915,-0.57358);
+\draw[rust,line width=.7pt] (-0.81915,-0.40858) arc[start angle=90.00000,delta angle=-90.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (-0.61415,-0.36858) {$90\dg$};
+\fill (-0.81915,-0.57358) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.91335,-0.63954) {$E$};
+\fill (-0.81915,0.57358) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.91335,0.63954) {$F$};
+\fill (0.81915,-0.57358) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.91335,-0.63954) {$G$};
+\fill (0.00000,0.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.00000,0.13000) {$M$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace Start with the side opposite the known right angle.
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}The arc intercepted by $\angle FEG$ measures twice 90$\dg$, so $FG$ is a diameter by the converse of the semicircle theorem.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}Bisect $FG$ and mark the midpoint $M$. This is the centre because a diameter passes through the centre and has a radius on each side.\par
+\tip{Result}{$M$ is the midpoint of $FG$.}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace Check $ME=MF=MG$. The midpoint of either leg would be equally distant from only two of the vertices.\par}
+\clearpage\hypertarget{A3}{}\label{A3}
+\pdfbookmark[1]{A3 Find a hidden diameter}{caseA3}
+{\small\sffamily\bfseries\color{sea}A3\quad / \quad Diameters, radii and central angles\hfill\color{rust}Source p. 3 / Q11\par}
+{\sffamily\bfseries\Large Find a hidden diameter\par}
+Choose a diameter from $AB,AC,DE,DF,GH,GK$. In triangle $ABC$ the angles at $A,C$ are 6$\dg$, 94$\dg$. In $DEF$ those at $D,E$ are 8$\dg$, 82$\dg$. In $GHK$ those at $H,K$ are both 85$\dg$.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[ink!62] (0,0) circle (1);
+\draw[ink] (-0.52992,0.84805)--(0.40674,-0.91355)--(0.20791,-0.97815)--(-0.52992,0.84805);
+\draw[hi] (0.00000,1.00000)--(-0.00000,-1.00000)--(-0.27564,-0.96126)--(0.00000,1.00000);
+\draw[ink] (-0.86603,-0.50000)--(0.93969,0.34202)--(0.76604,0.64279)--(-0.86603,-0.50000);
+\fill (-0.52992,0.84805) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.59086,0.94557) {$A$};
+\fill (0.40674,-0.91355) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.45351,-1.01860) {$B$};
+\fill (0.20791,-0.97815) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.23182,-1.09063) {$C$};
+\fill (0.00000,1.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.00000,1.11500) {$D$};
+\fill (-0.00000,-1.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.00000,-1.11500) {$E$};
+\fill (-0.27564,-0.96126) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.30734,-1.07181) {$F$};
+\fill (-0.86603,-0.50000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.96562,-0.55750) {$G$};
+\fill (0.93969,0.34202) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.04776,0.38135) {$H$};
+\fill (0.76604,0.64279) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.85414,0.71671) {$K$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace Test the angle opposite each proposed diameter. Work with one triangle at a time.
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}In $ABC$, the remaining angle is $180-6-94=80$ degrees. In $GHK$, the third angle is $180-85-85=10$ degrees. Neither triangle contains a right angle.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}In $DEF$, $\angle DFE$ is $180-8-82=90$ degrees. The side opposite $F$ must therefore be a diameter. The side opposite $E$ cannot be one since its angle is 82$\dg$.\par
+\tip{Result}{$DE$}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace The longest-looking chord is unreliable. Look for a pair of angles adding to 90$\dg$.\par}
+\clearpage\hypertarget{A4}{}\label{A4}
+\pdfbookmark[1]{A4 Convert a base angle to a central angle}{caseA4}
+{\small\sffamily\bfseries\color{sea}A4\quad / \quad Diameters, radii and central angles\hfill\color{rust}Source p. 12 / Q17(a)\par}
+{\sffamily\bfseries\Large Convert a base angle to a central angle\par}
+$O$ is the centre and $\angle OBA$ is 28$\dg$. Find $\angle ACB$.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[ink!62] (0,0) circle (1);
+\draw[ink] (-0.88295,-0.46947)--(0.34202,0.93969)--(0.88295,-0.46947)--(-0.88295,-0.46947);
+\draw[hi] (-0.88295,-0.46947)--(0.00000,0.00000)--(0.88295,-0.46947);
+\draw[rust,line width=.7pt] (0.73726,-0.39201) arc[start angle=152.00000,delta angle=28.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (0.36869,-0.34125) {$28\dg$};
+\fill (-0.88295,-0.46947) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.98449,-0.52346) {$A$};
+\fill (0.88295,-0.46947) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.98449,-0.52346) {$B$};
+\fill (0.34202,0.93969) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.38135,1.04776) {$C$};
+\fill (0.00000,0.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.01133,0.12951) {$O$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace Construct the angle at the centre standing on $AB$.
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}$OA=OB$ as radii. The other base angle $\angle OAB$ is also 28$\dg$, so $\angle AOB$ is $180-2(28)=124$ degrees.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}The arc $AB$ excluding $C$ is the minor arc. The angle at the circumference is half its centre angle, giving $124/2=62$.\par
+\tip{Result}{$\angle ACB$ = 62$\dg$}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace A vertex on the short arc would give $180-62=118$ degrees instead.\par}
+\clearpage\hypertarget{A5}{}\label{A5}
+\pdfbookmark[1]{A5 Choose the correct arc}{caseA5}
+{\small\sffamily\bfseries\color{sea}A5\quad / \quad Diameters, radii and central angles\hfill\color{rust}Source p. 15 / Q2(a)\par}
+{\sffamily\bfseries\Large Choose the correct arc\par}
+The circle has centre $O$. Given $\angle OBA$ = 38$\dg$, find $\angle APB$.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[ink!62] (0,0) circle (1);
+\draw[ink] (0.00000,1.00000)--(-0.97030,-0.24192)--(-0.50000,-0.86603)--(0.00000,1.00000);
+\draw[hi] (0.00000,1.00000)--(0.00000,0.00000)--(-0.97030,-0.24192);
+\draw[rust,line width=.7pt] (-0.81020,-0.20200) arc[start angle=14.00000,delta angle=38.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (-0.52580,0.04674) {$38\dg$};
+\fill (0.00000,1.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.00000,1.11500) {$A$};
+\fill (-0.97030,-0.24192) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-1.08188,-0.26974) {$B$};
+\fill (0.00000,0.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.12951,0.01133) {$O$};
+\fill (-0.50000,-0.86603) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.55750,-0.96562) {$P$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace Trace $PA$ and $PB$ to their endpoints.
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}Equal radii $OA$ and $OB$ make $\angle OAB$ equal to 38$\dg$. Hence $\angle AOB$ is $180-38-38=104$ degrees.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}$P$ lies on the major arc $AB$. The opposite arc has central angle 104$\dg$, so $\angle APB$ is $104/2=52$ degrees.\par
+\tip{Result}{$\angle APB$ = 52$\dg$}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace For this configuration a base angle $b$ leads to $(180-2b)/2=90-b$ degrees. Compare the preceding problem.\par}
+\clearpage\hypertarget{A6}{}\label{A6}
+\pdfbookmark[1]{A6 Combine a radius and a cyclic angle}{caseA6}
+{\small\sffamily\bfseries\color{sea}A6\quad / \quad Diameters, radii and central angles\hfill\color{rust}Source p. 42 / Q5(a)\par}
+{\sffamily\bfseries\Large Combine a radius and a cyclic angle\par}
+$O$ is the centre, $\angle COD$ = 124$\dg$ and $\angle BCO$ = 35$\dg$. Find (i) $\angle CBD$ and (ii) $\angle BAD$. Give reasons.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[ink!62] (0,0) circle (1);
+\draw[ink] (-0.76604,0.64279)--(-0.97815,-0.20791)--(0.52992,-0.84805)--(0.40674,0.91355)--(-0.76604,0.64279);
+\draw[ink] (-0.97815,-0.20791)--(0.40674,0.91355);
+\draw[hi] (0.52992,-0.84805)--(0.00000,0.00000)--(0.40674,0.91355);
+\draw[rust,line width=.7pt] (0.08744,-0.13993) arc[start angle=-58.00000,delta angle=124.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (0.25937,0.01814) {$124\dg$};
+\draw[rust,line width=.7pt] (0.37804,-0.78358) arc[start angle=157.00000,delta angle=-35.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (0.12690,-0.50384) {$35\dg$};
+\fill (-0.76604,0.64279) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.85414,0.71671) {$A$};
+\fill (-0.97815,-0.20791) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-1.09063,-0.23182) {$B$};
+\fill (0.52992,-0.84805) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.59086,-0.94557) {$C$};
+\fill (0.40674,0.91355) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.45351,1.01860) {$D$};
+\fill (0.00000,0.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.12803,0.02257) {$O$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace The radius $CO$ splits the interior angle at $C$.
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}(i) Chord $CD$ gives $\angle CBD$ = $124\dg/2=62\dg$ by the centre theorem.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}(ii) Since $OC=OD$, $\angle OCD$ = $\angle CDO$ = $(180\dg-124\dg)/2=28\dg$. Add the adjacent parts to obtain $\angle BCD$ = $35\dg+28\dg=63\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{3.}}Opposite angles of cyclic $ABCD$ are supplementary, so $\angle BAD$ = $180\dg-63\dg=117\dg$.\par
+\tip{Result}{(i) 62$\dg$ \quad (ii) 117$\dg$}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace The central angle for arc $BC$ is 110$\dg$ from isosceles $BOC$. Half of $110\dg+124\dg$ confirms 117$\dg$.\par}
+\clearpage\hypertarget{B1}{}\label{B1}
+\pdfbookmark[0]{B. Angles on a common chord}{groupB}
+\pdfbookmark[1]{B1 Transfer an angle into an isosceles triangle}{caseB1}
+{\small\sffamily\bfseries\color{sea}B1\quad / \quad Angles on a common chord\hfill\color{rust}Source p. 8 / Q12(a)\par}
+{\sffamily\bfseries\Large Transfer an angle into an isosceles triangle\par}
+$BC=DC$ and $\angle DAC$ = 32$\dg$. Find $\angle BCD$.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[ink!62] (0,0) circle (1);
+\draw[ink] (-0.81915,0.57358)--(0.99756,0.06976)--(0.50000,-0.86603)--(-0.81915,0.57358);
+\draw[ink] (0.37461,0.92718)--(0.50000,-0.86603);
+\draw[hi] (0.37461,0.92718)--(0.99756,0.06976)--(0.50000,-0.86603);
+\draw[ink,line width=.95pt] (0.72492,0.52668)--(0.64725,0.47026);
+\draw[ink,line width=.95pt] (0.70640,-0.37560)--(0.79116,-0.42067);
+\draw[rust,line width=.7pt] (-0.70768,0.45193) arc[start angle=-47.50000,delta angle=32.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (-0.36725,0.29665) {$32\dg$};
+\fill (-0.81915,0.57358) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.91335,0.63954) {$A$};
+\fill (0.37461,0.92718) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.41769,1.03381) {$B$};
+\fill (0.99756,0.06976) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.11228,0.07778) {$C$};
+\fill (0.50000,-0.86603) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.55750,-0.96562) {$D$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace Which angle in triangle $BCD$ sees chord $DC$?
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}$\angle DBC$ and $\angle DAC$ stand on chord $DC$ from the same side, so $\angle DBC$ = 32$\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}Since $CB=CD$, the base angles at $B$ and $D$ are equal. Thus $\angle BDC$ = 32$\dg$. The remaining angle is $180\dg-2(32\dg)=116\dg$.\par
+\tip{Result}{$\angle BCD$ = 116$\dg$}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace The equal sides meet at $C$. Assigning 32$\dg$ to the angle at $C$ swaps the vertex and a base angle.\par}
+\clearpage\hypertarget{B2}{}\label{B2}
+\pdfbookmark[1]{B2 Two independent angle chains}{caseB2}
+{\small\sffamily\bfseries\color{sea}B2\quad / \quad Angles on a common chord\hfill\color{rust}Source p. 14 / Q10\par}
+{\sffamily\bfseries\Large Two independent angle chains\par}
+$O$ is the centre. Given $\angle AOB$ = 110$\dg$ and $\angle EFD$ = 24$\dg$, find $x=$ $\angle ACB$ and $y=$ $\angle ECD$.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[ink!62] (0,0) circle (1);
+\draw[ink] (-0.96593,0.25882)--(0.13917,0.99027);
+\draw[ink] (-0.96593,0.25882)--(0.82904,0.55919);
+\draw[ink] (0.82904,0.55919)--(0.99619,-0.08716);
+\draw[ink] (0.13917,0.99027)--(0.99619,-0.08716);
+\draw[ink] (-0.86603,-0.50000)--(0.99619,-0.08716)--(0.76604,-0.64279);
+\draw[hi] (-0.86603,-0.50000)--(0.00000,0.00000)--(0.76604,-0.64279);
+\draw[rust,line width=.7pt] (-0.14289,-0.08250) arc[start angle=-150.00000,delta angle=110.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (-0.02266,-0.25901) {$110\dg$};
+\draw[rust,line width=.7pt] (-0.82833,0.34989) arc[start angle=33.50000,delta angle=-24.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (-0.47280,0.45306) {$24\dg$};
+\fill (-0.86603,-0.50000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.96562,-0.55750) {$A$};
+\fill (0.76604,-0.64279) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.85414,-0.71671) {$B$};
+\fill (0.99619,-0.08716) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.11076,-0.09718) {$C$};
+\fill (0.82904,0.55919) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.92438,0.62350) {$D$};
+\fill (0.13917,0.99027) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.15518,1.10415) {$E$};
+\fill (-0.96593,0.25882) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-1.07701,0.28858) {$F$};
+\fill (0.00000,0.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.01133,0.12951) {$O$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace The two targets have the same vertex but different endpoints.
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}For $x$, trace $CA$ and $CB$. The angle at $O$ on the same arc $AB$ is 110$\dg$, so $x=110\dg/2=55\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}For $y$, trace $CE$ and $CD$. Both $C$ and $F$ stand on the same side of $ED$. Hence $\angle ECD$ = $\angle EFD$ = 24$\dg$.\par
+\tip{Result}{$x=55\dg,\quad y=24\dg$}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace Only the first given is at the centre. Halving both numbers would incorrectly turn 24$\dg$ into 12$\dg$.\par}
+\clearpage\hypertarget{B3}{}\label{B3}
+\pdfbookmark[1]{B3 A parallel pair and a shared chord}{caseB3}
+{\small\sffamily\bfseries\color{sea}B3\quad / \quad Angles on a common chord\hfill\color{rust}Source p. 2 / Q13\par}
+{\sffamily\bfseries\Large A parallel pair and a shared chord\par}
+$AB\parallel DC$. Chords $AC$ and $DB$ cross at $E$. Given $\angle ACD$ = 32$\dg$, find $x=$ $\angle AEB$.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[ink!62] (0,0) circle (1);
+\draw[ink] (-1.00000,0.00000)--(0.93969,0.34202);
+\draw[ink] (-0.43837,0.89879)--(0.71934,-0.69466);
+\draw[hi] (-1.00000,0.00000)--(0.71934,-0.69466);
+\draw[hi] (-0.43837,0.89879)--(0.93969,0.34202);
+\draw[rust,line width=.7pt] (0.77720,0.31337) arc[start angle=-170.00000,delta angle=-32.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (0.41260,0.39742) {$32\dg$};
+\fill (-1.00000,0.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-1.11500,0.00000) {$A$};
+\fill (0.71934,-0.69466) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.80206,-0.77454) {$B$};
+\fill (0.93969,0.34202) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.04776,0.38135) {$C$};
+\fill (-0.43837,0.89879) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.48878,1.00216) {$D$};
+\fill (0.07671,0.18985) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.12540,0.31039) {$E$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace Choose triangle $AEB$. Its two small angles come from different rules.
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}Since $AC$ cuts the parallel lines, alternate interior angles give $\angle EAB$ = $\angle ACD$ = 32$\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}$E$ lies on $BD$. Therefore $\angle ABE$ = $\angle ABD$ = $\angle ACD$ = 32$\dg$ by angles in the same segment on chord $AD$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{3.}}Subtract both angles from 180$\dg$ in triangle $AEB$. This gives $x=180\dg-32\dg-32\dg$.\par
+\tip{Result}{$x=116\dg$}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace An intersection inside a circle need not be its centre. The adjacent acute angle is 64$\dg$, not the requested angle.\par}
+\clearpage\hypertarget{B4}{}\label{B4}
+\pdfbookmark[1]{B4 Use a diameter as a straight line}{caseB4}
+{\small\sffamily\bfseries\color{sea}B4\quad / \quad Angles on a common chord\hfill\color{rust}Source p. 18 / Part (b)\par}
+{\sffamily\bfseries\Large Use a diameter as a straight line\par}
+$O$ is the centre, $T,O,Q$ are collinear, $\angle SPR$ = 25$\dg$ and $\angle QTR$ = 40$\dg$. Find (i) $\angle STR$ and (ii) $\angle QOR$.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[ink!62] (0,0) circle (1);
+\draw[ink] (-0.76604,0.64279)--(0.34202,-0.93969);
+\draw[ink] (-0.76604,0.64279)--(0.93969,-0.34202);
+\draw[ink] (-0.50000,-0.86603)--(0.93969,-0.34202);
+\draw[ink] (-0.50000,-0.86603)--(0.34202,-0.93969);
+\draw[ink] (-0.50000,-0.86603)--(0.50000,0.86603);
+\draw[ink] (0.50000,0.86603)--(0.93969,-0.34202);
+\draw[hi] (0.00000,0.00000)--(0.93969,-0.34202);
+\draw[rust,line width=.7pt] (-0.67140,0.50763) arc[start angle=-55.00000,delta angle=25.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (-0.37529,0.28472) {$25\dg$};
+\draw[rust,line width=.7pt] (-0.41750,-0.72313) arc[start angle=60.00000,delta angle=-40.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (-0.09400,-0.52535) {$40\dg$};
+\fill (0.00000,0.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.12803,0.02257) {$O$};
+\fill (-0.76604,0.64279) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.85414,0.71671) {$P$};
+\fill (0.50000,0.86603) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.55750,0.96562) {$Q$};
+\fill (0.93969,-0.34202) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.04776,-0.38135) {$R$};
+\fill (0.34202,-0.93969) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.38135,-1.04776) {$S$};
+\fill (-0.50000,-0.86603) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.55750,-0.96562) {$T$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace Separate chord $SR$ from the isosceles triangle $TOR$.
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}(i) $\angle STR$ and $\angle SPR$ stand on $SR$ in the same segment. Hence $\angle STR$ = 25$\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}(ii) Since $TO$ lies along $TQ$, $\angle OTR$ = 40$\dg$. Radii $OT=OR$ give $\angle TRO$ = 40$\dg$. Thus $\angle TOR$ = $180\dg-80\dg=100\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{3.}}The straight line $TOQ$ gives $\angle QOR$ = $180\dg-100\dg=80\dg$.\par
+\tip{Result}{(i) 25$\dg$ \quad (ii) 80$\dg$}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace Directly, $\angle QTR$ sees arc $QR$. Twice its angle gives $\angle QOR$ = 80$\dg$.\par}
+\clearpage\hypertarget{C1}{}\label{C1}
+\pdfbookmark[0]{C. Cyclic quadrilaterals and converses}{groupC}
+\pdfbookmark[1]{C1 Prove cyclicity from a single pair}{caseC1}
+{\small\sffamily\bfseries\color{sea}C1\quad / \quad Cyclic quadrilaterals and converses\hfill\color{rust}Source p. 3 / Q15\par}
+{\sffamily\bfseries\Large Prove cyclicity from a single pair\par}
+The angles of a convex quadrilateral $ABCD$ in order are 101$\dg$, 95$\dg$, 79$\dg$ and 85$\dg$. Explain why its vertices lie on one circle.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[ink] (-0.61566,0.78801)--(0.52992,0.84805)--(0.74314,-0.66913)--(-0.80902,-0.58779)--(-0.61566,0.78801);
+\fill (-0.61566,0.78801) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.68646,0.87863) {$A$};
+\fill (0.52992,0.84805) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.59086,0.94557) {$B$};
+\fill (0.74314,-0.66913) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.82861,-0.74608) {$C$};
+\fill (-0.80902,-0.58779) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.90205,-0.65538) {$D$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace A drawing of a circle would assume the conclusion. Use the converse theorem.
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}The angles at $A$ and $C$ are opposite. Their sum is $101\dg+79\dg=180\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}By the converse of the cyclic quadrilateral theorem, a convex quadrilateral with supplementary opposite angles is cyclic.\par
+\tip{Result}{$ABCD$ is cyclic.}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace The other pair gives $95\dg+85\dg=180\dg$. The sum of all four angles alone would prove nothing about cyclicity.\par}
+\clearpage\hypertarget{C2}{}\label{C2}
+\pdfbookmark[1]{C2 An exterior angle gives the answer}{caseC2}
+{\small\sffamily\bfseries\color{sea}C2\quad / \quad Cyclic quadrilaterals and converses\hfill\color{rust}Source p. 17 / Q9(a)\par}
+{\sffamily\bfseries\Large An exterior angle gives the answer\par}
+$ABCD$ is cyclic and $C,D,E$ lie in that order on a straight line. Given $\angle ADE$ = 76$\dg$, find $\angle ABC$.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[ink!62] (0,0) circle (1);
+\draw[ink] (0.52992,0.84805)--(-0.99619,0.08716)--(-0.06976,-0.99756)--(0.99619,-0.08716)--(0.52992,0.84805);
+\draw[sea] (0.99619,-0.08716)--(1.48285,0.32849);
+\draw[rust,line width=.7pt] (0.92257,0.06051) arc[start angle=116.50000,delta angle=-76.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (1.06258,0.23913) {$76\dg$};
+\fill (0.52992,0.84805) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.59086,0.94557) {$A$};
+\fill (-0.99619,0.08716) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-1.11076,0.09718) {$B$};
+\fill (-0.06976,-0.99756) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.07778,-1.11228) {$C$};
+\fill (0.99619,-0.08716) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.11076,-0.09718) {$D$};
+\fill (1.48285,0.32849) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.58171,0.41292) {$E$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace First recover the interior angle at $D$.
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}The adjacent angles at $D$ form a straight line, so $\angle ADC$ = $180\dg-76\dg=104\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}The opposite interior angles at $B$ and $D$ are supplementary. Thus $\angle ABC$ = $180\dg-104\dg=76\dg$.\par
+\tip{Result}{$\angle ABC$ = 76$\dg$}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace Both required subtractions use 180$\dg$. This explains why the exterior angle equals the opposite interior angle.\par}
+\clearpage\hypertarget{C3}{}\label{C3}
+\pdfbookmark[1]{C3 Exterior angle and algebra}{caseC3}
+{\small\sffamily\bfseries\color{sea}C3\quad / \quad Cyclic quadrilaterals and converses\hfill\color{rust}Source p. 11 / Part (b)\par}
+{\sffamily\bfseries\Large Exterior angle and algebra\par}
+Label the quadrilateral clockwise $ABCD$. Its angles at $A,C,D$ in degrees are $3x,2x,w$. Side $AB$ extends through $B$ to $E$, with $\angle CBE$ = 68$\dg$. Find $w$ and $x$.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[ink!62] (0,0) circle (1);
+\draw[ink] (-0.74314,0.66913)--(0.52992,0.84805)--(0.99939,0.03490)--(-0.92718,-0.37461)--(-0.74314,0.66913);
+\draw[sea] (0.52992,0.84805)--(1.16369,0.93712);
+\draw[rust,line width=.7pt] (0.61242,0.70515) arc[start angle=-60.00000,delta angle=68.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (0.85942,0.68734) {$68\dg$};
+\fill (-0.74314,0.66913) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.82861,0.74608) {$A$};
+\fill (0.52992,0.84805) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.59086,0.94557) {$B$};
+\fill (0.99939,0.03490) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.11432,0.03891) {$C$};
+\fill (-0.92718,-0.37461) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-1.03381,-0.41769) {$D$};
+\fill (1.16369,0.93712) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.29243,0.95521) {$E$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace Separate opposite pairs before solving.
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}The interior angle at $B$ is $180\dg-68\dg=112\dg$. Since $D$ is opposite $B$, $w=180-112=68$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}Angles at $A$ and $C$ are supplementary. In degrees, $3x+2x=180$, so $5x=180$ and $x=36$.\par
+\tip{Result}{$w=68,\quad x=36$}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace The four interior angles are 108$\dg$, 112$\dg$, 72$\dg$ and 68$\dg$. Only the interior angle at $B$ belongs in this list.\par}
+\clearpage\hypertarget{C4}{}\label{C4}
+\pdfbookmark[1]{C4 Eliminate an unknown first}{caseC4}
+{\small\sffamily\bfseries\color{sea}C4\quad / \quad Cyclic quadrilaterals and converses\hfill\color{rust}Source p. 4 / Q20\par}
+{\sffamily\bfseries\Large Eliminate an unknown first\par}
+A cyclic quadrilateral has angles $4x-87$, $x+60$, $y$, $2x$ in degrees at $A,B,C,D$ respectively. Find $y$.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[ink!62] (0,0) circle (1);
+\draw[ink] (-0.50000,0.86603)--(0.93969,0.34202)--(0.76604,-0.64279)--(-0.58779,-0.80902)--(-0.50000,0.86603);
+\fill (-0.50000,0.86603) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.55750,0.96562) {$A$};
+\fill (0.93969,0.34202) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.04776,0.38135) {$B$};
+\fill (0.76604,-0.64279) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.85414,-0.71671) {$C$};
+\fill (-0.58779,-0.80902) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.65538,-0.90205) {$D$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace Select the opposite pair containing only $x$.
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}At $B$ and $D$, $(x+60)+2x=180$. Hence $3x=120$ and $x=40$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}The angle at $A$ is $4(40)-87=73$ degrees. Since $C$ is opposite $A$, $y=180-73=107$.\par
+\tip{Result}{$y=107$}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace The other angles are 100$\dg$ and 80$\dg$. Stopping at $x=40$ leaves the actual question unanswered.\par}
+\clearpage\hypertarget{C5}{}\label{C5}
+\pdfbookmark[1]{C5 Prove cyclicity after solving for x}{caseC5}
+{\small\sffamily\bfseries\color{sea}C5\quad / \quad Cyclic quadrilaterals and converses\hfill\color{rust}Source p. 34 / Part (d)\par}
+{\sffamily\bfseries\Large Prove cyclicity after solving for x\par}
+The interior angles at $S,R,Q,P$ in order are $x$, $x+20$, $3x-40$, $2x-5$ in degrees. Prove $PQRS$ is cyclic.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[ink] (-0.76604,0.64279)--(0.99619,0.08716)--(0.34202,-0.93969)--(-0.25882,-0.96593)--(-0.76604,0.64279);
+\fill (-0.25882,-0.96593) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.28858,-1.07701) {$P$};
+\fill (0.34202,-0.93969) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.38135,-1.04776) {$Q$};
+\fill (0.99619,0.08716) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.11076,0.09718) {$R$};
+\fill (-0.76604,0.64279) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.85414,0.71671) {$S$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace Begin with a fact valid for every simple quadrilateral.
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}The angle sum is 360$\dg$. Hence $x+(x+20)+(3x-40)+(2x-5)=360$. Collect terms to obtain $7x-25=360$, giving $x=55$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}The angles at $S$ and $Q$ are now 55$\dg$ and $3(55)-40=125$ degrees. Their sum is 180$\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{3.}}The converse of the opposite-angle theorem proves cyclicity.\par
+\tip{Result}{$PQRS$ is cyclic.}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace Assuming opposite angles add to 180$\dg$ in the first line would use the result you are trying to prove.\par}
+\clearpage\hypertarget{D1}{}\label{D1}
+\pdfbookmark[0]{D. The tangent and chord theorem}{groupD}
+\pdfbookmark[1]{D1 Transfer the tangent angle first}{caseD1}
+{\small\sffamily\bfseries\color{sea}D1\quad / \quad The tangent and chord theorem\hfill\color{rust}Source p. 2 / Q10\par}
+{\sffamily\bfseries\Large Transfer the tangent angle first\par}
+$AB$ is tangent at $P$. The other vertices are labelled $L,U$. Given $\angle APL$ = 39$\dg$ and $\angle PLU$ = 62$\dg$, find $x=$ $\angle LPU$.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[ink!62] (0,0) circle (1);
+\draw[ink] (-0.97815,-0.20791)--(-0.00000,-1.00000)--(0.82904,0.55919);
+\draw[hi] (0.82904,0.55919)--(-0.97815,-0.20791);
+\draw[tanl] (-0.00000,-1.00000)--(1.15000,-1.00000);
+\draw[tanl] (-0.00000,-1.00000)--(-1.15000,-1.00000);
+\draw[rust,line width=.7pt] (-0.16500,-1.00000) arc[start angle=180.00000,delta angle=-39.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (-0.49960,-0.82308) {$39\dg$};
+\draw[rust,line width=.7pt] (-0.84992,-0.31175) arc[start angle=-39.00000,delta angle=62.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (-0.58399,-0.26331) {$62\dg$};
+\fill (-1.15000,-1.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-1.28000,-1.00000) {$A$};
+\fill (1.15000,-1.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.28000,-1.00000) {$B$};
+\fill (-0.97815,-0.20791) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-1.09063,-0.23182) {$L$};
+\fill (-0.00000,-1.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.00000,-1.11500) {$P$};
+\fill (0.82904,0.55919) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.92438,0.62350) {$U$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace Chord $PL$ connects the contact point to the left vertex.
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}The alternate segment theorem gives $\angle PUL$ = $\angle APL$ = 39$\dg$. The angle has moved to the vertex opposite $PL$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}Apply the triangle angle sum to $LPU$. Then $x=180\dg-62\dg-39\dg=79\dg$.\par
+\tip{Result}{$x=79\dg$}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace The angle between $PU$ and $PB$ is 62$\dg$. The three angles at $P$ on the straight line total $39+79+62=180$ degrees.\par}
+\clearpage\hypertarget{D2}{}\label{D2}
+\pdfbookmark[1]{D2 Use the third vertex}{caseD2}
+{\small\sffamily\bfseries\color{sea}D2\quad / \quad The tangent and chord theorem\hfill\color{rust}Source p. 7 / Q13\par}
+{\sffamily\bfseries\Large Use the third vertex\par}
+$AB$ is tangent at $T$. Label the other vertices $L$ and $M$. Given $\angle ATL$ = 40$\dg$ and $\angle LTM$ = 77$\dg$, find $x=$ $\angle TLM$.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[ink!62] (0,0) circle (1);
+\draw[ink] (-0.64279,0.76604)--(0.64279,0.76604)--(0.24192,-0.97030)--(-0.64279,0.76604);
+\draw[tanl] (0.64279,0.76604)--(-0.23816,1.50525);
+\draw[tanl] (0.64279,0.76604)--(1.52374,0.02684);
+\draw[rust,line width=.7pt] (0.51639,0.87210) arc[start angle=140.00000,delta angle=40.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (0.14475,0.94732) {$40\dg$};
+\draw[rust,line width=.7pt] (0.47779,0.76604) arc[start angle=180.00000,delta angle=77.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (0.38507,0.56104) {$77\dg$};
+\fill (-0.23816,1.50525) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.33775,1.58881) {$A$};
+\fill (1.52374,0.02684) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.62332,-0.05672) {$B$};
+\fill (-0.64279,0.76604) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.71671,0.85414) {$L$};
+\fill (0.24192,-0.97030) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.26974,-1.08188) {$M$};
+\fill (0.64279,0.76604) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.71671,0.85414) {$T$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace The 40$\dg$ angle uses chord $TL$.
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}The angle standing on chord $TL$ in the alternate segment is $\angle TML$. It equals 40$\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}At $T$ the triangle contains the given 77$\dg$. Therefore $x=180\dg-77\dg-40\dg=63\dg$.\par
+\tip{Result}{$x=63\dg$}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace On the straight tangent, $\angle MTB$ also measures $180\dg-40\dg-77\dg=63\dg$. This is the tangent angle for chord $TM$.\par}
+\clearpage\hypertarget{D3}{}\label{D3}
+\pdfbookmark[1]{D3 Complete a triangle at the contact point}{caseD3}
+{\small\sffamily\bfseries\color{sea}D3\quad / \quad The tangent and chord theorem\hfill\color{rust}Source p. 13 / Part (b)\par}
+{\sffamily\bfseries\Large Complete a triangle at the contact point\par}
+$TU$ is tangent at $P$. Given $\angle TPR$ = 47$\dg$ and $\angle PRQ$ = 52$\dg$, calculate $\angle RPQ$.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[ink!62] (0,0) circle (1);
+\draw[ink] (-0.00000,-1.00000)--(-0.99756,0.06976)--(0.97030,0.24192)--(-0.00000,-1.00000);
+\draw[tanl] (-0.00000,-1.00000)--(1.15000,-1.00000);
+\draw[tanl] (-0.00000,-1.00000)--(-1.15000,-1.00000);
+\draw[rust,line width=.7pt] (-0.16500,-1.00000) arc[start angle=180.00000,delta angle=-47.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (-0.47147,-0.79500) {$47\dg$};
+\draw[rust,line width=.7pt] (-0.88503,-0.05092) arc[start angle=-47.00000,delta angle=52.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (-0.56098,-0.09783) {$52\dg$};
+\fill (-0.00000,-1.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.00000,-1.11500) {$P$};
+\fill (0.97030,0.24192) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.08188,0.26974) {$Q$};
+\fill (-0.99756,0.06976) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-1.11228,0.07778) {$R$};
+\fill (-1.15000,-1.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-1.28000,-1.00000) {$T$};
+\fill (1.15000,-1.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.28000,-1.00000) {$U$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace The angle at $R$ is already inside the triangle.
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}Chord $PR$ gives $\angle PQR$ = $\angle TPR$ = 47$\dg$ by the alternate segment theorem.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}The remaining angle at $P$ is $180\dg-47\dg-52\dg=81\dg$.\par
+\tip{Result}{$\angle RPQ$ = 81$\dg$}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace Chord $PQ$ gives $\angle QPU$ = 52$\dg$. The straight angle at $P$ splits into 47$\dg$, 81$\dg$ and 52$\dg$.\par}
+\clearpage\hypertarget{D4}{}\label{D4}
+\pdfbookmark[1]{D4 A tangent angle becomes a centre angle}{caseD4}
+{\small\sffamily\bfseries\color{sea}D4\quad / \quad The tangent and chord theorem\hfill\color{rust}Source p. 9 / Part (b)\par}
+{\sffamily\bfseries\Large A tangent angle becomes a centre angle\par}
+$O$ is the centre. $ECD$ is tangent at $C$, and $\angle ACE$ = 42$\dg$. Find $\angle AOC$.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[ink!62] (0,0) circle (1);
+\draw[ink] (-0.64279,-0.76604)--(0.03490,0.99939)--(0.69466,-0.71934)--(-0.64279,-0.76604);
+\draw[hi] (-0.64279,-0.76604)--(0.00000,0.00000)--(0.69466,-0.71934);
+\draw[tanl] (0.69466,-0.71934)--(1.52190,0.07952);
+\draw[tanl] (0.69466,-0.71934)--(-0.13258,-1.51820);
+\draw[rust,line width=.7pt] (0.52976,-0.72510) arc[start angle=-178.00000,delta angle=42.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (0.20679,-0.92643) {$42\dg$};
+\fill (-0.64279,-0.76604) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.71671,-0.85414) {$A$};
+\fill (0.03490,0.99939) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.03891,1.11432) {$B$};
+\fill (0.69466,-0.71934) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.77454,-0.80206) {$C$};
+\fill (1.52190,0.07952) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.61541,0.16982) {$D$};
+\fill (-0.13258,-1.51820) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.22610,-1.60850) {$E$};
+\fill (0.00000,0.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.01133,0.12951) {$O$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace Use $B$ as an intermediate vertex.
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}By the alternate segment theorem on $AC$, $\angle ABC$ = $\angle ACE$ = 42$\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}The angle at $O$ on the same arc $AC$ is twice the angle at $B$. Therefore $\angle AOC$ = $2(42\dg)=84\dg$.\par
+\tip{Result}{$\angle AOC$ = 84$\dg$}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace Alternatively $OC$ is perpendicular to $CE$, so $\angle ACO$ = 48$\dg$. Since $OA=OC$, subtract two angles of 48$\dg$ from 180$\dg$.\par}
+\clearpage\hypertarget{D5}{}\label{D5}
+\pdfbookmark[1]{D5 Two vertices on opposite sides}{caseD5}
+{\small\sffamily\bfseries\color{sea}D5\quad / \quad The tangent and chord theorem\hfill\color{rust}Source p. 5 / Q13\par}
+{\sffamily\bfseries\Large Two vertices on opposite sides\par}
+$PQ$ is tangent at $D$ and $\angle BDQ$ = 55$\dg$. Give reasons for (a) $\angle BAD$ and (b) $\angle BCD$.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[ink!62] (0,0) circle (1);
+\draw[ink] (-0.90631,0.42262)--(0.93969,0.34202)--(0.98481,-0.17365)--(-0.00000,-1.00000)--(-0.90631,0.42262);
+\draw[hi] (-0.00000,-1.00000)--(0.93969,0.34202);
+\draw[tanl] (-0.00000,-1.00000)--(1.15000,-1.00000);
+\draw[tanl] (-0.00000,-1.00000)--(-1.15000,-1.00000);
+\draw[rust,line width=.7pt] (0.09464,-0.86484) arc[start angle=55.00000,delta angle=-55.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (0.39380,-0.79500) {$55\dg$};
+\fill (-0.90631,0.42262) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-1.01053,0.47122) {$A$};
+\fill (0.93969,0.34202) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.04776,0.38135) {$B$};
+\fill (0.98481,-0.17365) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.09806,-0.19362) {$C$};
+\fill (-0.00000,-1.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.00000,-1.11500) {$D$};
+\fill (-1.15000,-1.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-1.28000,-1.00000) {$P$};
+\fill (1.15000,-1.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.28000,-1.00000) {$Q$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace Locate the side of $BD$ opposite ray $DQ$.
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}(a) Vertex $A$ is in the alternate segment for chord $BD$ and tangent ray $DQ$. Thus $\angle BAD$ = 55$\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}(b) $A$ and $C$ are opposite vertices of cyclic $ABCD$, so $\angle BCD$ = $180\dg-55\dg=125\dg$.\par
+\tip{Result}{(a) 55$\dg$ \quad (b) 125$\dg$}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace Using ray $DP$ gives 125$\dg$ directly. Equal angles require the vertices to be on the same side of the chord.\par}
+\clearpage\hypertarget{D6}{}\label{D6}
+\pdfbookmark[1]{D6 Choose the obtuse tangent result}{caseD6}
+{\small\sffamily\bfseries\color{sea}D6\quad / \quad The tangent and chord theorem\hfill\color{rust}Source p. 15 / Q15\par}
+{\sffamily\bfseries\Large Choose the obtuse tangent result\par}
+$AB$ is tangent at $T$, $\angle RTB$ = 70$\dg$. Find $\angle RQT$.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[ink!62] (0,0) circle (1);
+\draw[ink] (-0.00000,-1.00000)--(0.96593,-0.25882)--(0.64279,0.76604)--(-0.70711,0.70711)--(-0.00000,-1.00000);
+\draw[hi] (-0.00000,-1.00000)--(0.64279,0.76604);
+\draw[tanl] (-0.00000,-1.00000)--(1.15000,-1.00000);
+\draw[tanl] (-0.00000,-1.00000)--(-1.15000,-1.00000);
+\draw[rust,line width=.7pt] (0.05643,-0.84495) arc[start angle=70.00000,delta angle=-70.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (0.29277,-0.79500) {$70\dg$};
+\fill (-1.15000,-1.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-1.28000,-1.00000) {$A$};
+\fill (1.15000,-1.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.28000,-1.00000) {$B$};
+\fill (0.96593,-0.25882) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.07701,-0.28858) {$Q$};
+\fill (0.64279,0.76604) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.71671,0.85414) {$R$};
+\fill (-0.70711,0.70711) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.78842,0.78842) {$S$};
+\fill (-0.00000,-1.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.00000,-1.11500) {$T$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace The vertex $Q$ lies on the short arc between $R$ and $T$.
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}Use chord $RT$ first at $S$, in the alternate segment. Thus $\angle RST$ = $\angle RTB$ = 70$\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}Opposite angles of cyclic $QRST$ add to 180$\dg$, so $\angle RQT$ = $180\dg-70\dg=110\dg$.\par
+\tip{Result}{$\angle RQT$ = 110$\dg$}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace Ray $TA$ gives the supplementary tangent angle $\angle RTA$ = 110$\dg$. This ray pairs with $Q$.\par}
+\clearpage\hypertarget{D7}{}\label{D7}
+\pdfbookmark[1]{D7 Justify the supplementary angle}{caseD7}
+{\small\sffamily\bfseries\color{sea}D7\quad / \quad The tangent and chord theorem\hfill\color{rust}Source p. 24 / Q15\par}
+{\sffamily\bfseries\Large Justify the supplementary angle\par}
+$PCQ$ is tangent at $C$ and $\angle ACQ$ = 64$\dg$. Determine $\angle ABC$ with reasons.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[ink!62] (0,0) circle (1);
+\draw[ink] (0.78801,0.61566)--(0.91355,-0.40674)--(-0.00000,-1.00000)--(-0.86603,0.50000)--(0.78801,0.61566);
+\draw[hi] (0.78801,0.61566)--(-0.00000,-1.00000);
+\draw[tanl] (-0.00000,-1.00000)--(1.15000,-1.00000);
+\draw[tanl] (-0.00000,-1.00000)--(-1.15000,-1.00000);
+\draw[rust,line width=.7pt] (0.07233,-0.85170) arc[start angle=64.00000,delta angle=-64.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (0.32807,-0.79500) {$64\dg$};
+\fill (0.78801,0.61566) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.87863,0.68646) {$A$};
+\fill (0.91355,-0.40674) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.01860,-0.45351) {$B$};
+\fill (-0.00000,-1.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.00000,-1.11500) {$C$};
+\fill (-0.86603,0.50000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.96562,0.55750) {$D$};
+\fill (-1.15000,-1.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-1.28000,-1.00000) {$P$};
+\fill (1.15000,-1.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.28000,-1.00000) {$Q$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace Which of $B,D$ is across chord $AC$ from ray $CQ$?
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}The alternate segment theorem gives $\angle ADC$ = $\angle ACQ$ = 64$\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}In cyclic $ABCD$, angles at $B$ and $D$ are opposite. Hence $\angle ABC$ = $180\dg-64\dg=116\dg$.\par
+\tip{Result}{$\angle ABC$ = 116$\dg$}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace If you chose 64$\dg$, mark the two arcs $AC$ separately. The vertices $B$ and $D$ intercept different arcs.\par}
+\clearpage\hypertarget{D8}{}\label{D8}
+\pdfbookmark[1]{D8 One tangent with two different chords}{caseD8}
+{\small\sffamily\bfseries\color{sea}D8\quad / \quad The tangent and chord theorem\hfill\color{rust}Source p. 35 / Q12\par}
+{\sffamily\bfseries\Large One tangent with two different chords\par}
+$PCQ$ is tangent at $C$. Given $\angle ABC$ = 110$\dg$ and $\angle BAC$ = 30$\dg$, find (a) $\angle ADC$, (b) $\angle ACP$ and (c) $\angle PCB$.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[ink!62] (0,0) circle (1);
+\draw[ink] (-0.64279,0.76604)--(-0.86603,-0.50000)--(-0.00000,-1.00000)--(1.00000,0.00000)--(-0.64279,0.76604);
+\draw[hi] (-0.64279,0.76604)--(-0.00000,-1.00000);
+\draw[tanl] (-0.00000,-1.00000)--(1.15000,-1.00000);
+\draw[tanl] (-0.00000,-1.00000)--(-1.15000,-1.00000);
+\draw[rust,line width=.7pt] (-0.83737,-0.33751) arc[start angle=80.00000,delta angle=-110.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (-0.63039,-0.39012) {$110\dg$};
+\draw[rust,line width=.7pt] (-0.67144,0.60355) arc[start angle=-100.00000,delta angle=30.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (-0.59660,0.23806) {$30\dg$};
+\fill (-0.64279,0.76604) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.71671,0.85414) {$A$};
+\fill (-0.86603,-0.50000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.96562,-0.55750) {$B$};
+\fill (-0.00000,-1.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.00000,-1.11500) {$C$};
+\fill (1.00000,0.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.11500,0.00000) {$D$};
+\fill (-1.15000,-1.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-1.28000,-1.00000) {$P$};
+\fill (1.15000,-1.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.28000,-1.00000) {$Q$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace Keep the same tangent ray $CP$ and change chords.
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}(a) Cyclic $ABCD$ gives $\angle ADC$ = $180\dg-110\dg=70\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}(b) Apply the alternate segment theorem to chord $AC$. The opposite vertex is $D$, so $\angle ACP$ = $\angle ADC$ = 70$\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{3.}}(c) Now use chord $CB$. The opposite vertex is $A$, giving $\angle PCB$ = $\angle BAC$ = 30$\dg$.\par
+\tip{Result}{(a) 70$\dg$ \quad (b) 70$\dg$ \quad (c) 30$\dg$}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace The difference is $\angle BCA$ = 40$\dg$. The triangle sum confirms $110+30+40=180$ degrees.\par}
+\clearpage\hypertarget{E1}{}\label{E1}
+\pdfbookmark[0]{E. Equal sides and tangent proofs}{groupE}
+\pdfbookmark[1]{E1 Identify the equal base angles}{caseE1}
+{\small\sffamily\bfseries\color{sea}E1\quad / \quad Equal sides and tangent proofs\hfill\color{rust}Source p. 6 / Q9\par}
+{\sffamily\bfseries\Large Identify the equal base angles\par}
+$AT$ is tangent at $A$, $CA=CB$ and $\angle BAT$ = 70$\dg$. Find $x=$ $\angle CAB$.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[ink!62] (0,0) circle (1);
+\draw[ink] (-0.00000,-1.00000)--(0.64279,0.76604);
+\draw[hi] (0.64279,0.76604)--(-0.93969,0.34202)--(-0.00000,-1.00000);
+\draw[tanl] (-0.00000,-1.00000)--(1.15000,-1.00000);
+\draw[ink,line width=.95pt] (-0.43053,-0.30146)--(-0.50917,-0.35652);
+\draw[ink,line width=.95pt] (-0.16088,0.60040)--(-0.13603,0.50767);
+\draw[rust,line width=.7pt] (0.05643,-0.84495) arc[start angle=70.00000,delta angle=-70.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (0.29277,-0.79500) {$70\dg$};
+\fill (-0.00000,-1.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.00000,-1.11500) {$A$};
+\fill (0.64279,0.76604) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.71671,0.85414) {$B$};
+\fill (-0.93969,0.34202) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-1.04776,0.38135) {$C$};
+\fill (1.15000,-1.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.28000,-1.00000) {$T$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace The equal sides meet at $C$. Which angle is the apex angle?
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}Chord $AB$ transfers the tangent angle to $\angle ACB$ = 70$\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}In isosceles triangle $ACB$ the two base angles at $A$ and $B$ are equal. Thus $2x=180\dg-70\dg=110\dg$, and $x=55\dg$.\par
+\tip{Result}{$x=55\dg$}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace Here the transferred angle is the apex angle. In the next example it is a base angle.\par}
+\clearpage\hypertarget{E2}{}\label{E2}
+\pdfbookmark[1]{E2 Double a base angle}{caseE2}
+{\small\sffamily\bfseries\color{sea}E2\quad / \quad Equal sides and tangent proofs\hfill\color{rust}Source p. 10 / Q19(a)\par}
+{\sffamily\bfseries\Large Double a base angle\par}
+$ATB$ is tangent at $T$, $PT=PQ$ and $\angle ATP$ = 50$\dg$. Find $\angle TPQ$.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[ink!62] (0,0) circle (1);
+\draw[ink] (0.34202,0.93969)--(-0.00000,-1.00000);
+\draw[hi] (-0.00000,-1.00000)--(-0.98481,0.17365)--(0.34202,0.93969);
+\draw[tanl] (-0.00000,-1.00000)--(1.15000,-1.00000);
+\draw[tanl] (-0.00000,-1.00000)--(-1.15000,-1.00000);
+\draw[ink,line width=.95pt] (-0.45563,-0.38232)--(-0.52917,-0.44403);
+\draw[ink,line width=.95pt] (-0.34539,0.59824)--(-0.29739,0.51510);
+\draw[rust,line width=.7pt] (-0.16500,-1.00000) arc[start angle=180.00000,delta angle=-50.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (-0.43962,-0.79500) {$50\dg$};
+\fill (-1.15000,-1.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-1.28000,-1.00000) {$A$};
+\fill (1.15000,-1.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.28000,-1.00000) {$B$};
+\fill (-0.98481,0.17365) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-1.09806,0.19362) {$P$};
+\fill (0.34202,0.93969) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.38135,1.04776) {$Q$};
+\fill (-0.00000,-1.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.00000,-1.11500) {$T$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace The equal sides meet at $P$, so the base is $QT$.
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}Chord $PT$ gives $\angle PQT$ = $\angle ATP$ = 50$\dg$ by the alternate segment theorem.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}Since $PT=PQ$, $\angle PTQ$ = $\angle PQT$ = 50$\dg$. Subtract the base angles from 180$\dg$ to obtain $\angle TPQ$ = 80$\dg$.\par
+\tip{Result}{$\angle TPQ$ = 80$\dg$}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace Compare $180\dg-2(50\dg)$ with $(180\dg-50\dg)/2$. The location of the equal sides decides which expression applies.\par}
+\clearpage\hypertarget{E3}{}\label{E3}
+\pdfbookmark[1]{E3 Use an isosceles triangle inside a quadrilateral}{caseE3}
+{\small\sffamily\bfseries\color{sea}E3\quad / \quad Equal sides and tangent proofs\hfill\color{rust}Source p. 16 / Part (b)\par}
+{\sffamily\bfseries\Large Use an isosceles triangle inside a quadrilateral\par}
+$CDEF$ is cyclic with $FC=FE$. $TU$ is tangent at $C$ and $\angle TCF$ = 50$\dg$. Find (i) $\angle EFC$ and (ii) $\angle CDE$.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[ink!62] (0,0) circle (1);
+\draw[ink] (-0.64279,-0.76604)--(0.76604,-0.64279)--(0.86603,0.50000);
+\draw[ink] (-0.64279,-0.76604)--(0.86603,0.50000);
+\draw[hi] (-0.64279,-0.76604)--(-0.64279,0.76604)--(0.86603,0.50000);
+\draw[tanl] (-0.64279,-0.76604)--(0.23816,-1.50525);
+\draw[tanl] (-0.64279,-0.76604)--(-1.52374,-0.02684);
+\draw[ink,line width=.95pt] (-0.59479,0.00000)--(-0.69079,0.00000);
+\draw[ink,line width=.95pt] (0.11995,0.68029)--(0.10328,0.58575);
+\draw[rust,line width=.7pt] (-0.74620,-0.67927) arc[start angle=140.00000,delta angle=-50.00000,radius=0.135];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (-0.84779,-0.32642) {$50\dg$};
+\fill (-0.64279,-0.76604) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.71671,-0.85414) {$C$};
+\fill (0.76604,-0.64279) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.85414,-0.71671) {$D$};
+\fill (0.86603,0.50000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.96562,0.55750) {$E$};
+\fill (-0.64279,0.76604) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.71671,0.85414) {$F$};
+\fill (-1.52374,-0.02684) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-1.62332,0.05672) {$T$};
+\fill (0.23816,-1.50525) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.33775,-1.58881) {$U$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace Find the angle at $F$ before using the cyclic quadrilateral.
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}(i) The tangent and chord $CF$ give $\angle CEF$ = 50$\dg$. Equal sides $FC=FE$ give $\angle FCE$ = 50$\dg$. Thus $\angle EFC$ = $180\dg-100\dg=80\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}(ii) Angles at $F$ and $D$ are opposite. Since all four vertices lie on the circle, $\angle CDE$ = $180\dg-80\dg=100\dg$.\par
+\tip{Result}{(i) 80$\dg$ \quad (ii) 100$\dg$}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace The equal base angles are in triangle $CFE$. The full angle at $C$ of the quadrilateral also includes $\angle ECD$.\par}
+\clearpage\hypertarget{E4}{}\label{E4}
+\pdfbookmark[1]{E4 Add first, then transfer}{caseE4}
+{\small\sffamily\bfseries\color{sea}E4\quad / \quad Equal sides and tangent proofs\hfill\color{rust}Source p. 25 / Q15\par}
+{\sffamily\bfseries\Large Add first, then transfer\par}
+$ET$ is tangent at $E$, $EG=EH$ and $HF$ crosses $EG$ at $K$. Given $\angle FET$ = 47$\dg$ and $\angle FEG$ = 25$\dg$, find $x=$ $\angle HEG$.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[ink!62] (0,0) circle (1);
+\draw[ink] (-0.00000,-1.00000)--(0.99756,0.06976)--(-0.58779,0.80902);
+\draw[ink] (-0.58779,0.80902)--(0.58779,0.80902);
+\draw[hi] (-0.58779,0.80902)--(-0.00000,-1.00000)--(0.58779,0.80902);
+\draw[tanl] (-0.00000,-1.00000)--(1.15000,-1.00000);
+\draw[ink,line width=.95pt] (0.24824,-0.08066)--(0.33954,-0.11032);
+\draw[ink,line width=.95pt] (-0.33954,-0.11032)--(-0.24824,-0.08066);
+\draw[rust,line width=.7pt] (0.11253,-0.87933) arc[start angle=47.00000,delta angle=-47.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (0.47147,-0.79500) {$47\dg$};
+\draw[rust,line width=.7pt] (0.11253,-0.87933) arc[start angle=47.00000,delta angle=25.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (0.26900,-0.54334) {$25\dg$};
+\fill (-0.00000,-1.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.00000,-1.11500) {$E$};
+\fill (0.99756,0.06976) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.11228,0.07778) {$F$};
+\fill (0.58779,0.80902) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.65538,0.90205) {$G$};
+\fill (-0.58779,0.80902) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.65538,0.90205) {$H$};
+\fill (0.43311,0.33297) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.31389,0.28113) {$K$};
+\fill (1.15000,-1.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.28000,-1.00000) {$T$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace Build the tangent angle for the entire chord $EG$.
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}$\angle GET$ = $47\dg+25\dg=72\dg$. The alternate segment theorem on $EG$ gives $\angle EHG$ = 72$\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}Since $EG=EH$, $\angle EGH$ = $\angle EHG$ = 72$\dg$. The triangle sum gives $x=180\dg-2(72\dg)=36\dg$.\par
+\tip{Result}{$x=36\dg$}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace Alternatively $\angle EHF$ = 47$\dg$ from chord $EF$ and $\angle FHG$ = 25$\dg$ from chord $FG$. Their sum recovers 72$\dg$ without using $K$.\par}
+\clearpage\hypertarget{E5}{}\label{E5}
+\pdfbookmark[1]{E5 Prove two sides equal without numbers}{caseE5}
+{\small\sffamily\bfseries\color{sea}E5\quad / \quad Equal sides and tangent proofs\hfill\color{rust}Source p. 28 / Q15\par}
+{\sffamily\bfseries\Large Prove two sides equal without numbers\par}
+$AB$ is tangent at $Q$. Ray $QR$ bisects $\angle PQB$. Given $\angle BQR$ = $x\dg$ with $x<60$, prove that triangle $PQR$ is isosceles.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[ink!62] (0,0) circle (1);
+\draw[ink] (-0.70711,-0.70711)--(0.42262,0.90631)--(0.81915,-0.57358);
+\draw[hi] (0.81915,-0.57358)--(-0.70711,-0.70711);
+\draw[tanl] (0.42262,0.90631)--(-0.61964,1.39232);
+\draw[tanl] (0.42262,0.90631)--(1.46487,0.42030);
+\draw[rust,line width=.7pt] (0.57216,0.83658) arc[start angle=-25.00000,delta angle=-50.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (0.62831,0.66117) {$x\dg$};
+\fill (-0.61964,1.39232) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.73746,1.44726) {$A$};
+\fill (1.46487,0.42030) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.58269,0.36536) {$B$};
+\fill (-0.70711,-0.70711) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.78842,-0.78842) {$P$};
+\fill (0.42262,0.90631) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.47122,1.01053) {$Q$};
+\fill (0.81915,-0.57358) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.91335,-0.63954) {$R$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace Find a second angle inside the triangle that equals $x\dg$.
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}The angle bisector gives $\angle PQR$ = $\angle RQB$ = $x\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}The alternate segment theorem on chord $QR$ gives $\angle QPR$ = $\angle BQR$ = $x\dg$. Hence the interior angles at $Q$ and $P$ are equal.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{3.}}The opposite sides of equal angles are equal, so $PR=QR$.\par
+\tip{Result}{Triangle $PQR$ is isosceles with base $PQ$.}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace The third angle is $(180-2x)\dg$. The restriction $x<60$ makes it larger than $x\dg$, excluding the equilateral case. The drawing illustrates one allowed value.\par}
+\clearpage\hypertarget{E6}{}\label{E6}
+\pdfbookmark[1]{E6 Two tangents and a central angle}{caseE6}
+{\small\sffamily\bfseries\color{sea}E6\quad / \quad Equal sides and tangent proofs\hfill\color{rust}Source p. 23 / Q13\par}
+{\sffamily\bfseries\Large Two tangents and a central angle\par}
+$DA$ and $DC$ are tangents at $A,C$. The centre is $O$ and $\angle ADC$ = 44$\dg$. Find $x=$ $\angle ABC$.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[ink!62] (0,0) circle (1);
+\draw[ink] (-0.37461,0.92718)--(0.86603,0.50000)--(-0.37461,-0.92718);
+\draw[hi] (-0.37461,0.92718)--(0.00000,0.00000)--(-0.37461,-0.92718);
+\draw[tanl] (-0.37461,0.92718)--(-2.66947,0.00000)--(-0.37461,-0.92718);
+\draw[rust,line width=.7pt] (-2.51648,0.06181) arc[start angle=22.00000,delta angle=-44.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (-2.13947,-0.00000) {$44\dg$};
+\fill (-0.37461,0.92718) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.41769,1.03381) {$A$};
+\fill (0.86603,0.50000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.96562,0.55750) {$B$};
+\fill (-0.37461,-0.92718) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.41769,-1.03381) {$C$};
+\fill (-2.66947,0.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-2.79947,0.00000) {$D$};
+\fill (0.00000,0.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.13000,0.00000) {$O$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace Join the centre to both contact points. Work inside $DAOC$.
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}The radius at a point of contact is perpendicular to the tangent. Hence $\angle DAO$ and $\angle DCO$ are both 90$\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}The four angles of $DAOC$ total 360$\dg$, so $\angle AOC$ = $360\dg-90\dg-90\dg-44\dg=136\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{3.}}The angle at $B$ intercepts the minor arc $AC$. Thus $x=136\dg/2=68\dg$.\par
+\tip{Result}{$x=68\dg$}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace For two tangents forming angle $d$, this configuration gives $x=(180\dg-d)/2$. The factor of two belongs to the circumference theorem.\par}
+\clearpage\hypertarget{E7}{}\label{E7}
+\pdfbookmark[1]{E7 Distinguish a tangent from a chord}{caseE7}
+{\small\sffamily\bfseries\color{sea}E7\quad / \quad Equal sides and tangent proofs\hfill\color{rust}Source p. 41 / Q14\par}
+{\sffamily\bfseries\Large Distinguish a tangent from a chord\par}
+Triangle $PQR$ has angles 55$\dg$, 65$\dg$, 60$\dg$ at $P,Q,R$. Line $ST$ touches the circle at $R$. (a) Find $x=$ $\angle QRS$. (b) A second tangent from $S$ touches at $V$. Explain why $SVR$ is isosceles.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[ink!62] (0,0) circle (1);
+\draw[ink] (-0.86603,-0.50000)--(0.00000,1.00000)--(0.93969,-0.34202);
+\draw[hi] (0.93969,-0.34202)--(-0.86603,-0.50000);
+\draw[tanl] (0.50000,0.86603)--(1.22668,0.44648)--(0.72080,-0.94342);
+\draw[dashed,sea] (0.50000,0.86603)--(0.93969,-0.34202);
+\draw[rust,line width=.7pt] (-0.78353,-0.35711) arc[start angle=60.00000,delta angle=-55.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (-0.49159,-0.26146) {$55\dg$};
+\draw[rust,line width=.7pt] (-0.08250,0.85711) arc[start angle=-120.00000,delta angle=65.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (0.01664,0.61883) {$65\dg$};
+\draw[rust,line width=.7pt] (0.77532,-0.35640) arc[start angle=-175.00000,delta angle=-60.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (0.56811,-0.16875) {$60\dg$};
+\fill (-0.86603,-0.50000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.96562,-0.55750) {$P$};
+\fill (0.00000,1.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.00000,1.11500) {$Q$};
+\fill (0.93969,-0.34202) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.04776,-0.38135) {$R$};
+\fill (1.22668,0.44648) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.34884,0.49094) {$S$};
+\fill (0.72080,-0.94342) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.67634,-1.06558) {$T$};
+\fill (0.50000,0.86603) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.55750,0.96562) {$V$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace The tangent at $V$ is an additional construction. Its contact point is distinct from $Q$.
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}(a) The angle between $RQ$ and $RS$ equals the angle on chord $RQ$ in the alternate segment. Thus $\angle QRS$ = $\angle QPR$ = 55$\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}(b) Tangent lengths from the same external point are equal. Therefore $SV=SR$, and triangle $SVR$ is isosceles.\par
+\tip{Result}{(a) 55$\dg$ \quad (b) $SV=SR$}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace The equal lengths are measured from $S$ to the contact points. There is no reason for $SQ$ to equal $SR$.\par}
+\clearpage\hypertarget{F1}{}\label{F1}
+\pdfbookmark[0]{F. Parallel lines and exterior angles}{groupF}
+\pdfbookmark[1]{F1 Transfer across parallel chords}{caseF1}
+{\small\sffamily\bfseries\color{sea}F1\quad / \quad Parallel lines and exterior angles\hfill\color{rust}Source p. 19 / Q13\par}
+{\sffamily\bfseries\Large Transfer across parallel chords\par}
+$EF$ is tangent at $A$, $AB\parallel DC$, $\angle EAD$ = 35$\dg$ and $\angle DAB$ = 60$\dg$. Find (a) $\angle DCB$ and (b) $\angle DBC$.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[ink!62] (0,0) circle (1);
+\draw[ink] (-0.70711,0.70711)--(0.81915,-0.57358)--(-0.25882,-0.96593)--(-0.90631,-0.42262)--(-0.70711,0.70711);
+\draw[hi] (-0.90631,-0.42262)--(0.81915,-0.57358);
+\draw[tanl] (-0.70711,0.70711)--(-1.52028,-0.10607);
+\draw[tanl] (-0.70711,0.70711)--(0.10607,1.52028);
+\draw[rust,line width=.7pt] (-0.80257,0.61165) arc[start angle=-135.00000,delta angle=35.00000,radius=0.135];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (-0.95183,0.23699) {$35\dg$};
+\draw[rust,line width=.7pt] (-0.73055,0.57416) arc[start angle=-100.00000,delta angle=60.00000,radius=0.135];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (-0.56688,0.32183) {$60\dg$};
+\fill (-0.70711,0.70711) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.78842,0.78842) {$A$};
+\fill (0.81915,-0.57358) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.91335,-0.63954) {$B$};
+\fill (-0.25882,-0.96593) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.28858,-1.07701) {$C$};
+\fill (-0.90631,-0.42262) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-1.01053,-0.47122) {$D$};
+\fill (-1.52028,-0.10607) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-1.61220,-0.19799) {$E$};
+\fill (0.10607,1.52028) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.19799,1.61220) {$F$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace Use the cyclic quadrilateral for (a), then construct an angle in triangle $DBC$.
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}(a) Opposite angles of cyclic $ABCD$ are supplementary. Hence $\angle DCB$ = $180\dg-60\dg=120\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}(b) The alternate segment theorem on $AD$ gives $\angle ABD$ = 35$\dg$. Since $AB\parallel DC$, alternate interior angles give $\angle BDC$ = $\angle ABD$ = 35$\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{3.}}In triangle $DBC$, $\angle DBC$ = $180\dg-120\dg-35\dg=25\dg$.\par
+\tip{Result}{(a) 120$\dg$ \quad (b) 25$\dg$}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace At $B$, $35\dg+25\dg=60\dg$. This is supplementary to $\angle DCB$, as expected for the parallel lines.\par}
+\clearpage\hypertarget{F2}{}\label{F2}
+\pdfbookmark[1]{F2 Move between two diameters}{caseF2}
+{\small\sffamily\bfseries\color{sea}F2\quad / \quad Parallel lines and exterior angles\hfill\color{rust}Source p. 29 / Part (b)\par}
+{\sffamily\bfseries\Large Move between two diameters\par}
+$PR$ and $SQ$ meet at centre $O$, $PQ\parallel SR$, and $TQU$ is tangent at $Q$. Given $\angle RQU$ = 42$\dg$, find (i) $\angle QSR$, (ii) $\angle PQS$ and (iii) $\angle POS$.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[ink!62] (0,0) circle (1);
+\draw[ink] (-0.99452,0.10453)--(-0.00000,-1.00000)--(0.99452,-0.10453);
+\draw[ink] (0.99452,-0.10453)--(0.00000,1.00000);
+\draw[ink] (-0.99452,0.10453)--(0.99452,-0.10453);
+\draw[hi] (0.00000,1.00000)--(-0.00000,-1.00000);
+\draw[tanl] (-0.00000,-1.00000)--(1.15000,-1.00000);
+\draw[tanl] (-0.00000,-1.00000)--(-1.15000,-1.00000);
+\draw[rust,line width=.7pt] (0.12262,-0.88959) arc[start angle=42.00000,delta angle=-42.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (0.49480,-0.81006) {$42\dg$};
+\fill (0.00000,0.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.08699,0.09661) {$O$};
+\fill (-0.99452,0.10453) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-1.10889,0.11655) {$P$};
+\fill (-0.00000,-1.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.00000,-1.11500) {$Q$};
+\fill (0.99452,-0.10453) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.10889,-0.11655) {$R$};
+\fill (0.00000,1.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.00000,1.11500) {$S$};
+\fill (-1.15000,-1.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-1.28000,-1.00000) {$T$};
+\fill (1.15000,-1.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.28000,-1.00000) {$U$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace The first two steps move an angle. The last changes its size.
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}(i) The tangent and chord $QR$ give $\angle QSR$ = 42$\dg$ by the alternate segment theorem.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}(ii) The transversal $SQ$ cuts $PQ\parallel SR$. Alternate interior angles give $\angle PQS$ = $\angle QSR$ = 42$\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{3.}}(iii) $\angle PQS$ intercepts arc $PS$. The angle at the centre is twice this, so $\angle POS$ = 84$\dg$.\par
+\tip{Result}{(i) 42$\dg$ \quad (ii) 42$\dg$ \quad (iii) 84$\dg$}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace $\angle QOR$ is 84$\dg$ by the centre theorem. Vertically opposite angles at $O$ give $\angle POS$ = $\angle QOR$.\par}
+\clearpage\hypertarget{F3}{}\label{F3}
+\pdfbookmark[1]{F3 Two unknowns at one point}{caseF3}
+{\small\sffamily\bfseries\color{sea}F3\quad / \quad Parallel lines and exterior angles\hfill\color{rust}Source p. 30 / Q18\par}
+{\sffamily\bfseries\Large Two unknowns at one point\par}
+$TU$ is tangent at $D$ and $DA\parallel BC$. Given $\angle UDC$ = 38$\dg$ and $\angle ADC$ = 60$\dg$, find $x=$ $\angle DAC$ and $y=$ $\angle CAB$.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[ink!62] (0,0) circle (1);
+\draw[ink] (-0.10453,-0.99452)--(0.93969,-0.34202)--(0.91355,0.40674)--(-0.17365,0.98481)--(-0.10453,-0.99452);
+\draw[hi] (-0.10453,-0.99452)--(0.91355,0.40674);
+\draw[tanl] (-0.17365,0.98481)--(-1.30618,0.78511);
+\draw[tanl] (-0.17365,0.98481)--(0.95888,1.18450);
+\draw[rust,line width=.7pt] (-0.01115,1.01346) arc[start angle=10.00000,delta angle=-38.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (0.34983,0.90190) {$38\dg$};
+\draw[rust,line width=.7pt] (-0.16789,0.81991) arc[start angle=-88.00000,delta angle=60.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (0.04362,0.63711) {$60\dg$};
+\fill (-0.10453,-0.99452) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.11655,-1.10889) {$A$};
+\fill (0.93969,-0.34202) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.04776,-0.38135) {$B$};
+\fill (0.91355,0.40674) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.01860,0.45351) {$C$};
+\fill (-0.17365,0.98481) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.19362,1.09806) {$D$};
+\fill (-1.30618,0.78511) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-1.43420,0.76254) {$T$};
+\fill (0.95888,1.18450) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.08691,1.20708) {$U$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace Use chord $DC$ for the first unknown and triangle $ABC$ for the second.
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}The alternate segment theorem gives $x=$ $\angle DAC$ = $\angle UDC$ = 38$\dg$. With $DA\parallel BC$, alternate interior angles give $\angle ACB$ = 38$\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}Opposite angles in cyclic $ABCD$ give $\angle ABC$ = $180\dg-60\dg=120\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{3.}}Triangle $ABC$ gives $y=180\dg-120\dg-38\dg=22\dg$.\par
+\tip{Result}{$x=38\dg,\quad y=22\dg$}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace The full angle at $A$ is $38\dg+22\dg=60\dg$. It is supplementary to $\angle ABC$, as required by the parallels.\par}
+\clearpage\hypertarget{F4}{}\label{F4}
+\pdfbookmark[1]{F4 Test a proposed tangent}{caseF4}
+{\small\sffamily\bfseries\color{sea}F4\quad / \quad Parallel lines and exterior angles\hfill\color{rust}Source p. 31 / Q9\par}
+{\sffamily\bfseries\Large Test a proposed tangent\par}
+$P,B,Q$ are collinear. Given $\angle BAD$ = 98$\dg$, $\angle BDC$ = 57$\dg$ and $\angle QBC$ = 56$\dg$, (a) find $\angle DCB$ and (b) decide whether $PBQ$ is tangent.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[ink!62] (0,0) circle (1);
+\draw[ink] (-0.86603,0.50000)--(0.00000,1.00000)--(0.91355,-0.40674)--(-0.27564,-0.96126)--(-0.86603,0.50000);
+\draw[ink] (-0.27564,-0.96126)--(0.00000,1.00000);
+\draw[tanl] (-1.12983,1.01972)--(1.12983,0.98028);
+\draw[rust,line width=.7pt] (-0.72313,0.58250) arc[start angle=30.00000,delta angle=-98.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (-0.60920,0.41157) {$98\dg$};
+\draw[rust,line width=.7pt] (-0.25267,-0.79787) arc[start angle=82.00000,delta angle=-57.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (-0.02009,-0.61590) {$57\dg$};
+\draw[rust,line width=.7pt] (0.16497,0.99712) arc[start angle=-1.00000,delta angle=-56.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (0.38191,0.78830) {$56\dg$};
+\fill (-0.86603,0.50000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.96562,0.55750) {$A$};
+\fill (0.00000,1.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.00000,1.11500) {$B$};
+\fill (0.91355,-0.40674) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.01860,-0.45351) {$C$};
+\fill (-0.27564,-0.96126) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.30734,-1.07181) {$D$};
+\fill (-1.12983,1.01972) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-1.25983,1.01972) {$P$};
+\fill (1.12983,0.98028) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.25983,0.98028) {$Q$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace Do not use a tangent theorem as a fact until the line is known to be tangent.
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}(a) Opposite angles in cyclic $ABCD$ give $\angle DCB$ = $180\dg-98\dg=82\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}(b) Suppose $PBQ$ were tangent. On chord $BC$ the alternate segment theorem would force $\angle QBC$ = $\angle BDC$ = 57$\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{3.}}The given $\angle QBC$ is 56$\dg$. The necessary equality fails, so the line cannot be tangent.\par
+\tip{Result}{(a) 82$\dg$ \quad (b) No.}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace The discrepancy is only one degree. A ruler or a visual estimate cannot decide this question.\par}
+\clearpage\hypertarget{F5}{}\label{F5}
+\pdfbookmark[1]{F5 Separate the exterior and tangent angles}{caseF5}
+{\small\sffamily\bfseries\color{sea}F5\quad / \quad Parallel lines and exterior angles\hfill\color{rust}Source p. 33 / Q12\par}
+{\sffamily\bfseries\Large Separate the exterior and tangent angles\par}
+$AB$ extends beyond $B$ to $V$. Line $TU$ is tangent at $C$. Given $\angle CBV$ = 100$\dg$ and $\angle BCU$ = 55$\dg$, find $x=$ $\angle ADC$ and $y=$ $\angle BAC$.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[ink!62] (0,0) circle (1);
+\draw[ink] (-0.86603,0.50000)--(-0.50000,-0.86603)--(0.98481,-0.17365)--(-0.25882,0.96593)--(-0.86603,0.50000);
+\draw[hi] (-0.86603,0.50000)--(0.98481,-0.17365);
+\draw[sea] (-0.50000,-0.86603)--(-0.33436,-1.48422);
+\draw[tanl] (0.98481,-0.17365)--(1.18450,0.95888);
+\draw[tanl] (0.98481,-0.17365)--(0.78511,-1.30618);
+\draw[rust,line width=.7pt] (-0.35046,-0.79629) arc[start angle=25.00000,delta angle=-100.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (-0.25746,-0.97912) {$100\dg$};
+\draw[rust,line width=.7pt] (0.83527,-0.24338) arc[start angle=-155.00000,delta angle=55.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (0.71454,-0.52587) {$55\dg$};
+\fill (-0.86603,0.50000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.96562,0.55750) {$A$};
+\fill (-0.50000,-0.86603) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.55750,-0.96562) {$B$};
+\fill (0.98481,-0.17365) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.09806,-0.19362) {$C$};
+\fill (-0.25882,0.96593) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.28858,1.07701) {$D$};
+\fill (1.18450,0.95888) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.20708,1.08691) {$T$};
+\fill (0.78511,-1.30618) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.76254,-1.43420) {$U$};
+\fill (-0.33436,-1.48422) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.30071,-1.60979) {$V$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace Use the straight line at $B$ independently of the tangent at $C$.
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}On the straight line, $\angle ABC$ = $180\dg-100\dg=80\dg$. The opposite angle in cyclic $ABCD$ is $x=180\dg-80\dg=100\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}For chord $BC$, the alternate segment theorem gives $y=$ $\angle BAC$ = $\angle BCU$ = 55$\dg$.\par
+\tip{Result}{$x=100\dg,\quad y=55\dg$}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace The equality $x=$ $\angle CBV$ follows directly from the exterior-angle theorem for cyclic quadrilaterals.\par}
+\clearpage\hypertarget{G1}{}\label{G1}
+\pdfbookmark[0]{G. Intersecting chords and similarity}{groupG}
+\pdfbookmark[1]{G1 Match sides in similar triangles}{caseG1}
+{\small\sffamily\bfseries\color{sea}G1\quad / \quad Intersecting chords and similarity\hfill\color{rust}Source p. 21 / Q17\par}
+{\sffamily\bfseries\Large Match sides in similar triangles\par}
+$AC$ and $BD$ cross at $X$. Given $\angle BAD$ = 74$\dg$ and $\angle BCA$ = 34$\dg$, find (a) (i) $\angle BDA$, (ii) $\angle BCD$, (iii) $\angle ABD$. (b) Given $ADX\sim BCX$ in corresponding order, $BC=4.5$, $AD=9$, $CX=3.3$ cm, find $XD$.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[ink!62] (0,0) circle (1);
+\draw[ink] (-0.00000,-1.00000)--(0.92718,-0.37461)--(0.64279,0.76604)--(-0.58779,0.80902)--(-0.00000,-1.00000);
+\draw[hi] (-0.00000,-1.00000)--(0.64279,0.76604);
+\draw[hi] (-0.58779,0.80902)--(0.92718,-0.37461);
+\draw[rust,line width=.7pt] (0.13679,-0.90773) arc[start angle=34.00000,delta angle=74.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (0.11090,-0.67792) {$74\dg$};
+\draw[rust,line width=.7pt] (0.68270,0.60595) arc[start angle=-76.00000,delta angle=-34.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (0.61505,0.23677) {$34\dg$};
+\fill (-0.00000,-1.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.00000,-1.11500) {$A$};
+\fill (0.92718,-0.37461) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.03381,-0.41769) {$B$};
+\fill (0.64279,0.76604) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.71671,0.85414) {$C$};
+\fill (-0.58779,0.80902) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.65538,0.90205) {$D$};
+\fill (0.38251,0.05094) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.50747,0.08677) {$X$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace Work the length part using its own measurements. Write the matching vertices before dividing.
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}(a)(i) Chord $BA$ gives $\angle BDA$ = $\angle BCA$ = 34$\dg$ in the same segment. (ii) Opposite angles give $\angle BCD$ = $180\dg-74\dg=106\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}(iii) In triangle $ABD$, $\angle ABD$ = $180\dg-74\dg-34\dg=72\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{3.}}(b) $A$ matches $B$, $D$ matches $C$ and $X$ matches itself. Thus $XD/CX=AD/BC=9/4.5=2$. Multiplying by $3.3$ gives $XD=6.6$ cm.\par
+\tip{Result}{(a) 34$\dg$, 106$\dg$, 72$\dg$ \quad (b) $6.6$ cm}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace The ratio exceeds one. The side in triangle $ADX$ must be longer than its partner. Do not use the drawing to infer lengths.\par}
+\clearpage\hypertarget{G2}{}\label{G2}
+\pdfbookmark[1]{G2 Derive the scale factor yourself}{caseG2}
+{\small\sffamily\bfseries\color{sea}G2\quad / \quad Intersecting chords and similarity\hfill\color{rust}Source p. 22 / Q10\par}
+{\sffamily\bfseries\Large Derive the scale factor yourself\par}
+$AC$ and $BD$ cross at $X$. Write $t=$ $\angle ACB$, $v=$ $\angle DCA$, $w=$ $\angle ADB$, $u=$ $\angle BDC$. (a) Name an equal pair. (b) If $\angle DAB$ = 75$\dg$, find $\angle DCB$. (c) Given $AB=8$, $AX=6$, $BX=4$, $DC=5$ cm, find $CX$.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[ink!62] (0,0) circle (1);
+\draw[ink] (-0.70711,-0.70711)--(0.70711,-0.70711)--(0.70711,0.70711)--(-0.25882,0.96593)--(-0.70711,-0.70711);
+\draw[hi] (-0.70711,-0.70711)--(0.70711,0.70711);
+\draw[hi] (-0.25882,0.96593)--(0.70711,-0.70711);
+\draw[rust,line width=.7pt] (-0.66440,-0.54773) arc[start angle=75.00000,delta angle=-75.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (-0.43995,-0.50211) {$75\dg$};
+\fill (-0.70711,-0.70711) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.78842,-0.78842) {$A$};
+\fill (0.70711,-0.70711) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.78842,-0.78842) {$B$};
+\fill (0.70711,0.70711) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.78842,0.78842) {$C$};
+\fill (-0.25882,0.96593) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.28858,1.07701) {$D$};
+\fill (0.18947,0.18947) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.06058,0.20644) {$X$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace Pair the triangles containing $AB$ and $DC$.
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}(a) $t=w$ since $\angle ACB$ and $\angle ADB$ stand on $AB$ in the same segment. (b) Opposite angles give $\angle DCB$ = $180\dg-75\dg=105\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}(c) $\angle AXB$ = $\angle DXC$ vertically. Also $\angle BAX$ = $\angle CDX$ by chord $BC$. Thus triangles $ABX$ and $DCX$ are similar by AA, with $B$ matching $C$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{3.}}Therefore $CX/BX=DC/AB=5/8$. Multiplying gives $CX=4(5/8)=2.5$ cm.\par
+\tip{Result}{(a) $t=w$ \quad (b) 105$\dg$ \quad (c) $2.5$ cm}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace $AX$ is unnecessary. For a check, $DX=6(5/8)=3.75$ cm and $AX\cdot CX=BX\cdot DX=15$ square centimetres.\par}
+\clearpage\hypertarget{G3}{}\label{G3}
+\pdfbookmark[1]{G3 Eight chords and four unknowns}{caseG3}
+{\small\sffamily\bfseries\color{sea}G3\quad / \quad Intersecting chords and similarity\hfill\color{rust}Source p. 40 / Q16\par}
+{\sffamily\bfseries\Large Eight chords and four unknowns\par}
+Label the vertices clockwise from the left as $A,B,C,D,E$. Chords $AC,BD$ meet at $K$. Given $\angle BCA$ = 20$\dg$, $\angle ACD$ = 72$\dg$ and $\angle CKD$ = 56$\dg$, find $u=$ $\angle BDA$, $v=$ $\angle BAC$, $w=$ $\angle AED$ and $x=$ $\angle CAD$.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[ink!62] (0,0) circle (1);
+\draw[ink] (-1.00000,0.00000)--(-0.76604,0.64279)--(0.80902,0.58779)--(0.80902,-0.58779)--(-0.17365,-0.98481)--(-1.00000,0.00000);
+\draw[ink] (-1.00000,0.00000)--(0.80902,-0.58779);
+\draw[hi] (-1.00000,0.00000)--(0.80902,0.58779);
+\draw[hi] (-0.76604,0.64279)--(0.80902,-0.58779);
+\draw[rust,line width=.7pt] (0.64412,0.59354) arc[start angle=178.00000,delta angle=20.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (0.28417,0.51402) {$20\dg$};
+\draw[rust,line width=.7pt] (0.65209,0.53680) arc[start angle=-162.00000,delta angle=72.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (0.60402,0.30563) {$72\dg$};
+\draw[rust,line width=.7pt] (-0.09676,0.29348) arc[start angle=18.00000,delta angle=-56.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (0.17634,0.16667) {$56\dg$};
+\fill (-1.00000,0.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-1.11500,0.00000) {$A$};
+\fill (-0.76604,0.64279) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.85414,0.71671) {$B$};
+\fill (0.80902,0.58779) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.90205,0.65538) {$C$};
+\fill (0.80902,-0.58779) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.90205,-0.65538) {$D$};
+\fill (-0.17365,-0.98481) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.19362,-1.09806) {$E$};
+\fill (-0.25369,0.24249) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.23111,0.37052) {$K$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace Look for a triangle containing two given angles.
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}Chord $BA$ gives $u=$ $\angle BCA$ = 20$\dg$. In triangle $CKD$, $\angle CDK$ = $180\dg-72\dg-56\dg=52\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}Since $DK$ lies along $DB$, $\angle CDB$ = 52$\dg$. Chord $BC$ gives $v=52\dg$. Opposite angles of cyclic $ACDE$ give $w=180\dg-72\dg=108\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{3.}}At $D$, $\angle CDA$ = $52\dg+20\dg=72\dg$. Therefore triangle $ACD$ gives $x=180\dg-72\dg-72\dg=36\dg$.\par
+\tip{Result}{$u=20\dg,\quad v=52\dg,\quad w=108\dg,\quad x=36\dg$}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace $\angle AKD$ = 124$\dg$ on a straight line. Triangle $AKD$ confirms $124+20+36=180$ degrees.\par}
+\clearpage\hypertarget{H1}{}\label{H1}
+\pdfbookmark[0]{H. Multi-step angle problems}{groupH}
+\pdfbookmark[1]{H1 Find four angles from two radii}{caseH1}
+{\small\sffamily\bfseries\color{sea}H1\quad / \quad Multi-step angle problems\hfill\color{rust}Source p. 20 / Q10\par}
+{\sffamily\bfseries\Large Find four angles from two radii\par}
+$O$ is the centre, $DE$ is tangent at $A$, $\angle ACO$ = 35$\dg$ and $\angle BCO$ = 40$\dg$. Find (a) $\angle AOC$, (b) $\angle ABC$, (c) $\angle DAC$ and (d) $\angle OAB$.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[ink!62] (0,0) circle (1);
+\draw[ink] (0.00000,1.00000)--(-0.93969,-0.34202)--(0.50000,-0.86603)--(0.00000,1.00000);
+\draw[hi] (0.00000,1.00000)--(0.00000,0.00000)--(-0.93969,-0.34202);
+\draw[tanl] (0.00000,1.00000)--(-1.15000,1.00000);
+\draw[tanl] (0.00000,1.00000)--(1.15000,1.00000);
+\draw[rust,line width=.7pt] (-0.84505,-0.20686) arc[start angle=55.00000,delta angle=-35.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (-0.51922,-0.01938) {$35\dg$};
+\draw[rust,line width=.7pt] (-0.78464,-0.39845) arc[start angle=-20.00000,delta angle=40.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (-0.40969,-0.34202) {$40\dg$};
+\fill (0.00000,1.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.00000,1.11500) {$A$};
+\fill (0.50000,-0.86603) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.55750,-0.96562) {$B$};
+\fill (-0.93969,-0.34202) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-1.04776,-0.38135) {$C$};
+\fill (-1.15000,1.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-1.28000,1.00000) {$D$};
+\fill (1.15000,1.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.28000,1.00000) {$E$};
+\fill (0.00000,0.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.11782,-0.05494) {$O$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace Begin with triangle $AOC$. Save the 40$\dg$ angle for the last part.
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}(a) Since $OA=OC$, $\angle OAC$ = 35$\dg$. Thus $\angle AOC$ = $180\dg-70\dg=110\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}(b) The angle at the circumference on $AC$ is $110\dg/2=55\dg$. (c) Since $OA$ is perpendicular to $AD$, $\angle DAC$ = $90\dg-35\dg=55\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{3.}}(d) Add $\angle ACB$ = $35\dg+40\dg=75\dg$. Triangle $ABC$ gives $\angle CAB$ = $180\dg-75\dg-55\dg=50\dg$. Subtract $\angle CAO$ to get $\angle OAB$ = $50\dg-35\dg=15\dg$.\par
+\tip{Result}{(a) 110$\dg$ \quad (b) 55$\dg$ \quad (c) 55$\dg$ \quad (d) 15$\dg$}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace Chord $AB$ gives $\angle EAB$ = $\angle ACB$ = 75$\dg$. Its complement is $\angle OAB$ = 15$\dg$.\par}
+\clearpage\hypertarget{H2}{}\label{H2}
+\pdfbookmark[1]{H2 Build the full angle before taking its supplement}{caseH2}
+{\small\sffamily\bfseries\color{sea}H2\quad / \quad Multi-step angle problems\hfill\color{rust}Source p. 26 / Q12\par}
+{\sffamily\bfseries\Large Build the full angle before taking its supplement\par}
+$EF$ is tangent at $A$, $\angle DBC$ = 35$\dg$ and $\angle ACD$ = 22$\dg$. Find (a) $\angle ABD$, (b) $\angle ADC$ and (c) $\angle CAF$.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[ink!62] (0,0) circle (1);
+\draw[ink] (-0.57358,-0.81915)--(-0.25882,0.96593)--(0.98163,-0.19081)--(0.15643,-0.98769)--(-0.57358,-0.81915);
+\draw[hi] (-0.25882,0.96593)--(0.15643,-0.98769);
+\draw[ink] (-0.57358,-0.81915)--(0.98163,-0.19081);
+\draw[tanl] (-0.57358,-0.81915)--(0.36845,-1.47876);
+\draw[tanl] (-0.57358,-0.81915)--(-1.51560,-0.15954);
+\draw[rust,line width=.7pt] (-0.22451,0.80453) arc[start angle=-78.00000,delta angle=35.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (0.00217,0.50464) {$35\dg$};
+\draw[rust,line width=.7pt] (0.82864,-0.25262) arc[start angle=-158.00000,delta angle=22.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (0.53713,-0.47947) {$22\dg$};
+\fill (-0.57358,-0.81915) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.63954,-0.91335) {$A$};
+\fill (-0.25882,0.96593) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.28858,1.07701) {$B$};
+\fill (0.98163,-0.19081) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.09451,-0.21275) {$C$};
+\fill (0.15643,-0.98769) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.17442,-1.10127) {$D$};
+\fill (-1.51560,-0.15954) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-1.62209,-0.08497) {$E$};
+\fill (0.36845,-1.47876) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.47494,-1.55333) {$F$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace Diagonal $BD$ divides the angle at $B$ into two smaller angles.
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}(a) Both $\angle ABD$ and $\angle ACD$ stand on $AD$ in the same segment, so $\angle ABD$ = 22$\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}(b) $\angle ABC$ = $22\dg+35\dg=57\dg$. Opposite angles in cyclic $ABCD$ give $\angle ADC$ = $180\dg-57\dg=123\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{3.}}(c) The alternate segment theorem for chord $AC$ gives $\angle CAF$ = $\angle ABC$ = 57$\dg$.\par
+\tip{Result}{(a) 22$\dg$ \quad (b) 123$\dg$ \quad (c) 57$\dg$}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace The opposite angle is the supplement of the whole angle at $B$. Subtracting only 35$\dg$ ignores the diagonal.\par}
+\clearpage\hypertarget{H3}{}\label{H3}
+\pdfbookmark[1]{H3 Five angles from three clues}{caseH3}
+{\small\sffamily\bfseries\color{sea}H3\quad / \quad Multi-step angle problems\hfill\color{rust}Source p. 27 / Q17\par}
+{\sffamily\bfseries\Large Five angles from three clues\par}
+$AB$ extends through $B$ to $X$ and $PQ$ is tangent at $A$. Given $\angle CBX$ = 85$\dg$, $\angle BAQ$ = 55$\dg$ and $\angle CAD$ = 42$\dg$, find (a) $\angle CBD$, (b) $\angle ACB$, (c) $\angle ADC$, (d) $\angle BCD$ and (e) $\angle PAD$.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[ink!62] (0,0) circle (1);
+\draw[ink] (-0.00000,-1.00000)--(0.93969,0.34202)--(0.17365,0.98481)--(-0.96126,0.27564)--(-0.00000,-1.00000);
+\draw[ink] (-0.00000,-1.00000)--(0.17365,0.98481);
+\draw[ink] (0.93969,0.34202)--(-0.96126,0.27564);
+\draw[sea] (0.93969,0.34202)--(1.30678,0.86628);
+\draw[tanl] (-0.00000,-1.00000)--(1.15000,-1.00000);
+\draw[tanl] (-0.00000,-1.00000)--(-1.15000,-1.00000);
+\draw[rust,line width=.7pt] (0.83628,0.42880) arc[start angle=140.00000,delta angle=-85.00000,radius=0.135];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (0.90053,0.63945) {$85\dg$};
+\draw[rust,line width=.7pt] (0.07743,-0.88941) arc[start angle=55.00000,delta angle=-55.00000,radius=0.135];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (0.39380,-0.79500) {$55\dg$};
+\draw[rust,line width=.7pt] (0.01177,-0.86551) arc[start angle=85.00000,delta angle=42.00000,radius=0.135];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (-0.14609,-0.49053) {$42\dg$};
+\fill (-0.00000,-1.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.00000,-1.11500) {$A$};
+\fill (0.93969,0.34202) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.04776,0.38135) {$B$};
+\fill (0.17365,0.98481) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.19362,1.09806) {$C$};
+\fill (-0.96126,0.27564) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-1.07181,0.30734) {$D$};
+\fill (-1.15000,-1.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-1.28000,-1.00000) {$P$};
+\fill (1.15000,-1.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.28000,-1.00000) {$Q$};
+\fill (1.30678,0.86628) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.38135,0.97277) {$X$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace Use chord $CD$ first. For the last two parts, find the missing portion at $C$.
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}(a) Chord $CD$ gives $\angle CBD$ = $\angle CAD$ = 42$\dg$. (b) Chord $AB$ and the tangent give $\angle ACB$ = 55$\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}(c) $\angle ABC$ = $180\dg-85\dg=95\dg$, so $\angle ADC$ = $180\dg-95\dg=85\dg$ by opposite angles.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{3.}}(d) In triangle $ACD$, $\angle ACD$ = $180\dg-42\dg-85\dg=53\dg$. Then $\angle BCD$ = $55\dg+53\dg=108\dg$. (e) The tangent theorem on $AD$ gives $\angle PAD$ = $\angle ACD$ = 53$\dg$.\par
+\tip{Result}{(a) 42$\dg$ \quad (b) 55$\dg$ \quad (c) 85$\dg$ \quad (d) 108$\dg$ \quad (e) 53$\dg$}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace At $A$, $\angle DAB$ = $180\dg-108\dg=72\dg$. The tangent line confirms $53+72+55=180$ degrees.\par}
+\clearpage\hypertarget{H4}{}\label{H4}
+\pdfbookmark[1]{H4 Combine the centre and a tangent}{caseH4}
+{\small\sffamily\bfseries\color{sea}H4\quad / \quad Multi-step angle problems\hfill\color{rust}Source p. 32 / Q20\par}
+{\sffamily\bfseries\Large Combine the centre and a tangent\par}
+$O$ is the centre and $AT$ is tangent at $A$. Given $\angle ABC$ = 131$\dg$ and $\angle ADB$ = 20$\dg$, find (a) $\angle ADC$, (b) $\angle AOC$, (c) $\angle BAT$ and (d) $\angle OAB$.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[ink!62] (0,0) circle (1);
+\draw[ink] (0.64279,-0.76604)--(0.98481,-0.17365)--(0.66913,0.74314)--(-0.40674,0.91355)--(0.64279,-0.76604);
+\draw[ink] (-0.40674,0.91355)--(0.98481,-0.17365);
+\draw[hi] (0.66913,0.74314)--(0.00000,0.00000)--(0.64279,-0.76604);
+\draw[tanl] (0.64279,-0.76604)--(1.52374,-0.02684);
+\draw[rust,line width=.7pt] (0.91731,-0.29056) arc[start angle=-120.00000,delta angle=-131.00000,radius=0.135];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (0.72600,-0.14873) {$131\dg$};
+\draw[rust,line width=.7pt] (-0.33520,0.79906) arc[start angle=-58.00000,delta angle=20.00000,radius=0.135];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (-0.05210,0.51968) {$20\dg$};
+\fill (0.64279,-0.76604) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.71671,-0.85414) {$A$};
+\fill (0.98481,-0.17365) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.09806,-0.19362) {$B$};
+\fill (0.66913,0.74314) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.74608,0.82861) {$C$};
+\fill (-0.40674,0.91355) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.45351,1.01860) {$D$};
+\fill (0.00000,0.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.13000,0.00000) {$O$};
+\fill (1.52374,-0.02684) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.62332,0.05672) {$T$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace Parts (a,b) use chord $AC$. Parts (c,d) use $AB$.
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}(a) Opposite angles of cyclic $ABCD$ give $\angle ADC$ = $180\dg-131\dg=49\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}(b) The smaller central angle $\angle AOC$ is twice $\angle ADC$, so it is 98$\dg$. Doubling 131$\dg$ instead gives the reflex angle 262$\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{3.}}(c) The alternate segment theorem gives $\angle BAT$ = $\angle ADB$ = 20$\dg$. (d) Since $OA$ is perpendicular to $AT$, $\angle OAB$ = $90\dg-20\dg=70\dg$.\par
+\tip{Result}{(a) 49$\dg$ \quad (b) 98$\dg$ \quad (c) 20$\dg$ \quad (d) 70$\dg$}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace The two central angles add to $98\dg+262\dg=360\dg$.\par}
+\clearpage\hypertarget{H5}{}\label{H5}
+\pdfbookmark[1]{H5 Identify the obtuse central angle}{caseH5}
+{\small\sffamily\bfseries\color{sea}H5\quad / \quad Multi-step angle problems\hfill\color{rust}Source p. 36 / Q10\par}
+{\sffamily\bfseries\Large Identify the obtuse central angle\par}
+$PDQ$ is tangent at $D$, $O$ is the centre, $\angle BAD$ = 51$\dg$ and $\angle PDA$ = 64$\dg$. Find (a) $\angle BCD$, (b) $\angle ABD$ and (c) the obtuse $\angle BOD$.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[ink!62] (0,0) circle (1);
+\draw[ink] (-0.99027,0.13917)--(0.74314,0.66913)--(0.98481,-0.17365)--(0.50000,-0.86603)--(-0.99027,0.13917);
+\draw[ink] (0.74314,0.66913)--(0.50000,-0.86603);
+\draw[hi] (0.74314,0.66913)--(0.00000,0.00000)--(0.50000,-0.86603);
+\draw[tanl] (0.50000,-0.86603)--(1.49593,-0.29103);
+\draw[tanl] (0.50000,-0.86603)--(-0.49593,-1.44103);
+\draw[rust,line width=.7pt] (-0.83248,0.18741) arc[start angle=17.00000,delta angle=-51.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (-0.51932,0.06879) {$51\dg$};
+\draw[rust,line width=.7pt] (0.35711,-0.94853) arc[start angle=-150.00000,delta angle=-64.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (0.11338,-0.85252) {$64\dg$};
+\fill (-0.99027,0.13917) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-1.10415,0.15518) {$A$};
+\fill (0.74314,0.66913) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.82861,0.74608) {$B$};
+\fill (0.98481,-0.17365) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.09806,-0.19362) {$C$};
+\fill (0.50000,-0.86603) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.55750,-0.96562) {$D$};
+\fill (0.00000,0.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.01133,0.12951) {$O$};
+\fill (-0.49593,-1.44103) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.60851,-1.50603) {$P$};
+\fill (1.49593,-0.29103) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.60851,-0.22603) {$Q$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace Two answers depend on chord $BD$. The tangent question uses $DA$.
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}(a) Opposite angles in cyclic $ABCD$ give $\angle BCD$ = $180\dg-51\dg=129\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}(b) By the alternate segment theorem on $DA$, $\angle ABD$ = $\angle PDA$ = 64$\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{3.}}(c) $\angle BAD$ intercepts the shorter arc $BD$. The corresponding angle at the centre is $2(51\dg)=102\dg$, which is obtuse.\par
+\tip{Result}{(a) 129$\dg$ \quad (b) 64$\dg$ \quad (c) 102$\dg$}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace Twice 129$\dg$ is 258$\dg$, the reflex angle. The word obtuse chooses the required arc.\par}
+\clearpage\hypertarget{H6}{}\label{H6}
+\pdfbookmark[1]{H6 Recognise a collinear ray}{caseH6}
+{\small\sffamily\bfseries\color{sea}H6\quad / \quad Multi-step angle problems\hfill\color{rust}Source p. 37 / Q11\par}
+{\sffamily\bfseries\Large Recognise a collinear ray\par}
+$AC$ meets $BD$ at $E$, and $XAY$ is tangent at $A$. Given $\angle CBD$ = 55$\dg$, $\angle CAB$ = 25$\dg$ and $\angle BAX$ = 40$\dg$, find (a) $\angle CDB$, (b) $\angle ACB$, (c) $\angle DCE$ and (d) $\angle YAD$.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[ink!62] (0,0) circle (1);
+\draw[ink] (0.64279,-0.76604)--(0.86603,0.50000)--(0.17365,0.98481)--(-0.98481,-0.17365)--(0.64279,-0.76604);
+\draw[hi] (0.64279,-0.76604)--(0.17365,0.98481);
+\draw[ink] (0.86603,0.50000)--(-0.98481,-0.17365);
+\draw[tanl] (0.64279,-0.76604)--(1.52374,-0.02684);
+\draw[tanl] (0.64279,-0.76604)--(-0.23816,-1.50525);
+\draw[rust,line width=.7pt] (0.75544,0.57743) arc[start angle=145.00000,delta angle=55.00000,radius=0.135];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (0.42586,0.55795) {$55\dg$};
+\draw[rust,line width=.7pt] (0.60785,-0.63564) arc[start angle=105.00000,delta angle=-25.00000,radius=0.135];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (0.61967,-0.23655) {$25\dg$};
+\draw[rust,line width=.7pt] (0.66623,-0.63310) arc[start angle=80.00000,delta angle=-40.00000,radius=0.135];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (0.90779,-0.30705) {$40\dg$};
+\fill (0.64279,-0.76604) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.71671,-0.85414) {$A$};
+\fill (0.86603,0.50000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.96562,0.55750) {$B$};
+\fill (0.17365,0.98481) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.19362,1.09806) {$C$};
+\fill (-0.98481,-0.17365) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-1.09806,-0.19362) {$D$};
+\fill (0.35353,0.31347) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.23822,0.37350) {$E$};
+\fill (1.52374,-0.02684) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.62332,0.05672) {$X$};
+\fill (-0.23816,-1.50525) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.33775,-1.58881) {$Y$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace At $C$, rays $CE$ and $CA$ coincide.
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}(a) Chord $CB$ gives $\angle CDB$ = $\angle CAB$ = 25$\dg$. (b) The tangent theorem on $AB$ gives $\angle ACB$ = 40$\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}(c) In triangle $DCB$, $\angle DCB$ = $180\dg-25\dg-55\dg=100\dg$. Subtract $\angle ACB$ to obtain $\angle DCE$ = $\angle DCA$ = $100\dg-40\dg=60\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{3.}}(d) The tangent ray $AY$ with chord $AD$ gives $\angle YAD$ = $\angle ACD$ = 60$\dg$.\par
+\tip{Result}{(a) 25$\dg$ \quad (b) 40$\dg$ \quad (c) 60$\dg$ \quad (d) 60$\dg$}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace The intersection $E$ supplies a direction. It is unnecessary to calculate any angle at $E$.\par}
+\clearpage\hypertarget{H7}{}\label{H7}
+\pdfbookmark[1]{H7 Add a radius to simplify the proof}{caseH7}
+{\small\sffamily\bfseries\color{sea}H7\quad / \quad Multi-step angle problems\hfill\color{rust}Source p. 38 / Q17\par}
+{\sffamily\bfseries\Large Add a radius to simplify the proof\par}
+$DE$ touches the circle at $C$. $O$ is the centre, $\angle BCE$ = 53$\dg$ and $\angle ACO$ = 20$\dg$. Find $x=$ $\angle ABO$. The dashed radius is an optional construction.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[ink!62] (0,0) circle (1);
+\draw[ink] (-0.93969,-0.34202)--(0.69466,-0.71934)--(0.50000,0.86603)--(-0.93969,-0.34202);
+\draw[ink] (0.69466,-0.71934)--(0.00000,0.00000)--(0.50000,0.86603);
+\draw[sea,dashed] (0.00000,0.00000)--(-0.93969,-0.34202);
+\draw[tanl] (0.50000,0.86603)--(-0.49593,1.44103);
+\draw[tanl] (0.50000,0.86603)--(1.49593,0.29103);
+\draw[rust,line width=.7pt] (0.52011,0.70226) arc[start angle=-83.00000,delta angle=53.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (0.75358,0.48291) {$53\dg$};
+\draw[rust,line width=.7pt] (0.37360,0.75997) arc[start angle=-140.00000,delta angle=20.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (0.15932,0.46002) {$20\dg$};
+\fill (-0.93969,-0.34202) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-1.04776,-0.38135) {$A$};
+\fill (0.69466,-0.71934) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.77454,-0.80206) {$B$};
+\fill (0.50000,0.86603) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.55750,0.96562) {$C$};
+\fill (-0.49593,1.44103) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.60851,1.50603) {$D$};
+\fill (1.49593,0.29103) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.60851,0.22603) {$E$};
+\fill (0.00000,0.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.12951,0.01133) {$O$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace Draw $OA$ to form two isosceles triangles sharing one side.
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}By the alternate segment theorem on $BC$, $\angle BAC$ = $\angle BCE$ = 53$\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}Since $OA=OC$, $\angle CAO$ = $\angle ACO$ = 20$\dg$. Subtract at $A$ to obtain $\angle OAB$ = $53\dg-20\dg=33\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{3.}}Now $OA=OB$ makes $\angle ABO$ equal to $\angle OAB$. Thus $x=33\dg$.\par
+\tip{Result}{$x=33\dg$}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace Alternatively $\angle AOC$ = 140$\dg$ and $\angle BOC$ = 106$\dg$. The remaining angle $\angle AOB$ is 114$\dg$, giving $(180\dg-114\dg)/2=33\dg$.\par}
+\clearpage\hypertarget{H8}{}\label{H8}
+\pdfbookmark[1]{H8 Use both rays of the tangent}{caseH8}
+{\small\sffamily\bfseries\color{sea}H8\quad / \quad Multi-step angle problems\hfill\color{rust}Source p. 39 / Part (b)\par}
+{\sffamily\bfseries\Large Use both rays of the tangent\par}
+$MPN$ is tangent at $P$. Given $\angle MPS$ = 58$\dg$, $\angle PSR$ = 74$\dg$ and $\angle QPN$ = 27$\dg$, find (i) $\angle PRS$, (ii) $\angle PQR$ and (iii) $\angle RPQ$.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[ink!62] (0,0) circle (1);
+\draw[ink] (-0.00000,-1.00000)--(0.80902,-0.58779)--(0.52992,0.84805)--(-0.89879,0.43837);
+\draw[hi] (-0.00000,-1.00000)--(0.52992,0.84805);
+\draw[ink] (-0.00000,-1.00000)--(-0.89879,0.43837);
+\draw[tanl] (-0.00000,-1.00000)--(1.15000,-1.00000);
+\draw[tanl] (-0.00000,-1.00000)--(-1.15000,-1.00000);
+\draw[rust,line width=.7pt] (-0.16500,-1.00000) arc[start angle=180.00000,delta angle=-58.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (-0.36983,-0.79500) {$58\dg$};
+\draw[rust,line width=.7pt] (-0.81136,0.29844) arc[start angle=-58.00000,delta angle=74.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (-0.58078,0.31630) {$74\dg$};
+\draw[rust,line width=.7pt] (0.14702,-0.92509) arc[start angle=27.00000,delta angle=-27.00000,radius=0.165];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (0.51536,-0.87627) {$27\dg$};
+\fill (-1.15000,-1.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-1.28000,-1.00000) {$M$};
+\fill (1.15000,-1.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.28000,-1.00000) {$N$};
+\fill (-0.00000,-1.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.00000,-1.11500) {$P$};
+\fill (0.80902,-0.58779) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.90205,-0.65538) {$Q$};
+\fill (0.52992,0.84805) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.59086,0.94557) {$R$};
+\fill (-0.89879,0.43837) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-1.00216,0.48878) {$S$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace Each tangent ray has its own chord. Use $PS$ first and $PQ$ last.
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}(i) The alternate segment theorem on $PS$ gives $\angle PRS$ = $\angle MPS$ = 58$\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}(ii) Opposite angles in cyclic $PQRS$ give $\angle PQR$ = $180\dg-74\dg=106\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{3.}}(iii) Chord $PQ$ gives $\angle PRQ$ = $\angle QPN$ = 27$\dg$. The triangle sum gives $\angle RPQ$ = $180\dg-106\dg-27\dg=47\dg$.\par
+\tip{Result}{(i) 58$\dg$ \quad (ii) 106$\dg$ \quad (iii) 47$\dg$}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace In triangle $PSR$, $\angle SPR$ = 48$\dg$. Along the tangent at $P$, the four angles total $58+48+47+27=180$ degrees.\par}
+\clearpage\hypertarget{H9}{}\label{H9}
+\pdfbookmark[1]{H9 Choose relevant information}{caseH9}
+{\small\sffamily\bfseries\color{sea}H9\quad / \quad Multi-step angle problems\hfill\color{rust}Source p. 43 / Q14\par}
+{\sffamily\bfseries\Large Choose relevant information\par}
+$FG$ is tangent at $C$. Given $\angle BAD$ = 110$\dg$, $\angle ADB$ = 20$\dg$ and $\angle BEC$ = 45$\dg$, find (a) $\angle BCD$ with a reason, (b)(i) $\angle DBC$ and (b)(ii) $\angle DCG$.
+\par{\centering
+\begin{tikzpicture}[x=2.9cm,y=2.9cm,line width=.82pt,line cap=round,line join=round,hi/.style={sea,line width=1.25pt},tanl/.style={rust,line width=1.05pt}]
+\draw[ink!62] (0,0) circle (1);
+\draw[ink] (-1.00000,0.00000)--(-0.76604,-0.64279)--(0.64279,-0.76604)--(0.17365,0.98481)--(-1.00000,0.00000);
+\draw[ink] (-0.76604,-0.64279)--(0.17365,0.98481);
+\draw[ink] (-0.76604,-0.64279)--(-0.64279,0.76604)--(0.64279,-0.76604);
+\draw[tanl] (0.64279,-0.76604)--(1.33223,-0.18754);
+\draw[tanl] (0.64279,-0.76604)--(-0.04665,-1.34455);
+\draw[rust,line width=.7pt] (-0.95383,-0.12686) arc[start angle=-70.00000,delta angle=110.00000,radius=0.135];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (-0.74886,-0.06729) {$110\dg$};
+\draw[rust,line width=.7pt] (0.07023,0.89803) arc[start angle=-140.00000,delta angle=20.00000,radius=0.135];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (-0.16703,0.57880) {$20\dg$};
+\draw[rust,line width=.7pt] (-0.65455,0.63156) arc[start angle=-95.00000,delta angle=45.00000,radius=0.135];
+\node[font=\footnotesize,text=rust,fill=white,inner sep=.3pt] at (-0.48341,0.26057) {$45\dg$};
+\fill (-1.00000,0.00000) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-1.11500,0.00000) {$A$};
+\fill (-0.76604,-0.64279) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.85414,-0.71671) {$B$};
+\fill (0.64279,-0.76604) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.71671,-0.85414) {$C$};
+\fill (0.17365,0.98481) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (0.19362,1.09806) {$D$};
+\fill (-0.64279,0.76604) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.71671,0.85414) {$E$};
+\fill (-0.04665,-1.34455) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (-0.14624,-1.42812) {$F$};
+\fill (1.33223,-0.18754) circle (1.25pt);
+\node[font=\small,inner sep=.2pt,fill=white] at (1.43181,-0.10397) {$G$};
+\end{tikzpicture}\par}
+\vfill{\small\sffamily\color{sea}Your argument\quad /\quad Write your first step and its reason.}\work
+\vfill\textbf{\color{sea}First move}\enspace For the final angle, work backwards from chord $DC$.
+\par\medskip{\color{ink!30}\hrule}\smallskip
+{\sffamily\bfseries\color{sea}Worked solution\par}
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{1.}}(a) Opposite angles in cyclic $ABCD$ give $\angle BCD$ = $180\dg-110\dg=70\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{2.}}(b)(i) Chord $BC$ gives $\angle BDC$ = $\angle BEC$ = 45$\dg$ in the same segment. Triangle $BCD$ gives $\angle DBC$ = $180\dg-70\dg-45\dg=65\dg$.\par
+\noindent\hangindent=1.75em\makebox[1.75em][l]{\color{sea}\textbf{3.}}(b)(ii) The tangent ray $CG$ and chord $CD$ give $\angle DCG$ = $\angle DBC$ = 65$\dg$ by the alternate segment theorem.\par
+\tip{Result}{(a) 70$\dg$ \quad (b)(i) 65$\dg$ \quad (b)(ii) 65$\dg$}
+\vfill{\small\textbf{\color{rust}Check the reasoning}\enspace The given 20$\dg$ sees chord $AB$. This route never requires that chord. As a check, $\angle ADC$ = $20\dg+45\dg=65\dg$.\par}
+\pg{REVIEW \quad / \quad 01}{Independent test}
+\pdfbookmark[0]{Independent test}{test}
+These are new variations for revision. Allow 20 minutes and give a reason for each answer. Each question is worth two marks, one for the reasoning and one for the conclusion.
+\sub{1 \quad A moving vertex}
+Chord $AB$ subtends $112\dg$ at $C$ on a circle of centre $O$. Find the angle at $O$ on the intercepted arc and the angle at a point $D$ on the same circle across chord $AB$ from $C$.
+\work
+\sub{2 \quad A test of cyclicity}
+The angles of convex $ABCD$, in order, are $2x$, $x+20$, $3x-20$ and $3x$ degrees. Decide whether it is cyclic.
+\work
+\sub{3 \quad A tangent with an equal chord}
+\fig{E/270,F/350,G/40,H/140}{\tang{E}{0}{T}{}\draw[hi](H)--(E)--(G);\draw (E)--(F)--(H)--(G);}{
+$ET$ is tangent at $E$. Given $EG=EH$, $\angle FET=40\dg$ and $\angle FEG=25\dg$, find $\angle HEG$.}
+\work
+\sub{4 \quad A scale factor}
+Chords $AC$ and $BD$ cross at $X$. Given $AB=12$, $DC=9$, $BX=8$ and $AX=10$ cm, find $CX$ and $DX$. Verify your result using products.
+\work
+\sub{5 \quad Two tangents}
+From $P$ draw tangents $PA$ and $PB$ to a circle with centre $O$. If $\angle APB=58\dg$, find $\angle AOB$ and the angle subtended by $AB$ at a point on the major arc.
+\work
+\pg{REVIEW \quad / \quad 02}{Solutions and next steps}
+\sub{1 \quad Reflex or minor?}
+The intercepted arc corresponds to $2(112\dg)=224\dg$ at the centre. The other arc measures $360\dg-224\dg=136\dg$. At $D$, the angle is $136\dg/2=68\dg$. Equivalently, opposite angles add to $180\dg$. Revisit \go{A5} and \go{H4}.
+\sub{2 \quad Proving the converse}
+The angles of a quadrilateral add to $360\dg$. In degrees,
+\[
+ 2x+(x+20)+(3x-20)+3x=360,\qquad x=40.
+\]
+The four angles are $80\dg,60\dg,100\dg,120\dg$. The first and third total $180\dg$, proving cyclicity by the converse. Revisit \go{C5}.
+\sub{3 \quad Choose the whole angle}
+$\angle GET=40\dg+25\dg=65\dg$. Chord $EG$ gives $\angle EHG=65\dg$ by the alternate segment theorem. Equal sides give $\angle EGH=65\dg$. Subtract both from $180\dg$ to obtain $\angle HEG=50\dg$. Revisit \go{E4}.
+\sub{4 \quad Match before multiplying}
+Triangles $ABX$ and $DCX$ are similar by vertical angles and the equal angles on chord $BC$. The scale factor from the first triangle to the second is $9/12=3/4$. Thus $CX=8(3/4)=6$ cm and $DX=10(3/4)=7.5$ cm. Check $10\times6=8\times7.5=60$ in square centimetres. Revisit \go{G2}.
+\sub{5 \quad Two right angles}
+The radii at contact are perpendicular to the tangents. Thus $\angle AOB=360\dg-2(90\dg)-58\dg=122\dg$. The angle on the major arc sees the minor arc, so the answer is $122\dg/2=61\dg$. Revisit \go{E6}.
+\tip{Plan your next attempt}{For every lost mark, write down the first assumption or calculation that failed. Repeat the linked problem tomorrow with its solution covered. Then solve \go{G3} and \go{H3} from the original diagrams.}
+
+\end{document}

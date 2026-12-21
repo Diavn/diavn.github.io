@@ -1,0 +1,367 @@
+% Compile with pdfLaTeX. All diagrams are embedded.
+\documentclass[12pt,a4paper]{article}
+\usepackage[margin=19mm,top=21mm,bottom=21mm,headheight=16pt]{geometry}
+\usepackage{amsmath,tikz,fancyhdr,hyperref}
+\usetikzlibrary{calc}
+\definecolor{ink}{HTML}{17314A}
+\definecolor{sea}{HTML}{006F71}
+\definecolor{rust}{HTML}{AC411A}
+\hypersetup{pdfauthor={Dr. Dang Minh Tuan},colorlinks,urlcolor=sea,pdftitle={Circle Theorems | A study guide}}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\small\sffamily\color{sea}GEOMETRY \quad / \quad CIRCLE THEOREMS}
+\rhead{\small\sffamily Independent study}
+\lfoot{\small\sffamily Dr. Dang Minh Tuan \quad / \quad IGCSE Mathematics}
+\rfoot{\sffamily\bfseries\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+\newcommand{\pg}[2]{\clearpage\color{ink}{\small\sffamily\bfseries\color{sea}#1\par}{\sffamily\bfseries\LARGE #2\par}\medskip}
+\newcommand{\sub}[1]{\par\medskip{\large\sffamily\bfseries\color{sea}#1\par}}
+\newcommand{\tip}[2]{\par\medskip\begingroup\setlength{\fboxsep}{9pt}\colorbox{sea!7}{\parbox{\dimexpr\linewidth-18pt}{\textbf{\color{sea}#1}\enspace #2}}\endgroup\par}
+\newcommand{\ex}[2]{\par\medskip{\sffamily\bfseries\large #1\hfill{\small\color{rust}#2}\par}}
+\newcommand{\fig}[3]{\par\noindent\begin{minipage}{.39\linewidth}\centering
+\begin{tikzpicture}[line width=.8pt,line cap=round,line join=round,every node/.style={font=\small},hi/.style={sea,line width=1.3pt},tanl/.style={rust,line width=1pt}]
+\coordinate (O) at (0,0);\draw[ink!60] (O) circle (2.12);
+\foreach \k/\t in {#1}{\coordinate (\k) at (\t:2.12);\fill (\k) circle (1.4pt);\node at (\t:2.43) {$\k$};}
+#2
+\end{tikzpicture}\end{minipage}\hfill\begin{minipage}{.585\linewidth}#3\end{minipage}\par}
+\newcommand{\cen}{\fill (O) circle (1.4pt) node[right] {$O$};}
+\newcommand{\tang}[4]{\draw[tanl] ($(#1)+(#2:2.85)$) node[above]{$#3$} -- ($(#1)+(#2+180:2.85)$) node[above]{$#4$};}
+\newcommand{\dg}{^{\circ}}
+\newcommand{\ans}[1]{{\color{sea}\boxed{#1\dg}}}
+\newcommand{\splitter}{\par\vfill{\color{ink!25}\hrule}\vfill}
+\newcommand{\markang}[5]{\draw[rust,line width=.65pt] ($(#1)+(#2:.38)$) arc (#2:#3:.38);\node[text=rust,font=\footnotesize,fill=white,inner sep=.35pt] at ($(#1)+({(#2+#3)/2}:#4)$) {$#5$};}
+\author{Dr. Dang Minh Tuan}
+\begin{document}
+\color{ink}
+{\sffamily\bfseries\color{sea} STUDY GUIDE \quad / \quad GEOMETRY}
+\par\bigskip
+{\sffamily\bfseries\fontsize{24.88}{30}\selectfont Circle theorems\par}
+\textbf{Dr. Dang Minh Tuan}\par
+{\Large How to choose a theorem and justify every step\par}
+\bigskip
+\fig{A/205,B/335,C/70,D/145}{\draw (A)--(C)--(B)--(D)--cycle;\draw[hi](A)--(B);\draw[tanl](A)--(O)--(B);\cen}{
+\textbf{Start with the two endpoints.}
+
+For $\angle ACB$, the vertex is $C$. Follow the arms to $A$ and $B$. The chord $AB$ is the part to track, even if nobody has drawn it.
+
+If $\angle ACB=65\dg$, what are $\angle ADB$ and the smaller $\angle AOB$? Explain both answers before reading on.}
+\sub{Choose a route}
+\textbf{Pages 2--3} \quad Understand the arc rule, its proof and the conditions behind each theorem.
+
+\textbf{Pages 4--6} \quad Practise diameters, radii, central angles, parallel lines and cyclic quadrilaterals.
+
+\textbf{Pages 7--9} \quad Combine tangents, equal chords and intersecting lines in longer arguments.
+
+\textbf{Pages 10--11} \quad Attempt four problems without looking at the worked methods.
+
+\textbf{Pages 12--13} \quad Check your reasoning and use the final prompts for spaced revision.
+\tip{Opening check}{$C$ and $D$ lie on the same side of $AB$, so $\angle ADB=65\dg$. Both angles intercept the short arc $AB$. Its angle at the centre is $2(65\dg)=130\dg$.}
+\vfill
+\small\textbf{Source key.} References such as p. 2 / Q13 give the PDF page and printed question number in both Past Paper Penguin booklets. Questions are restated and figures redrawn. Added labels and rotations help identify angles. Use the givens, never measurements from drawings.\par
+\href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/Q-Circle-Theorems.pdf}{Questions PDF}\quad / \quad
+\href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/A-Circle-Theorems.pdf}{Worked answers PDF}\normalsize
+\pg{01 \quad / \quad FOUNDATIONS}{One arc, two viewpoints}
+A \textbf{chord} joins two points on a circle. A \textbf{diameter} is a chord through the centre. An \textbf{arc} is part of the circumference. The endpoints of a chord determine two arcs. Which one matters?
+\fig{A/210,B/330,C/90,P/270}{\draw (A)--(C)--(B);\draw[hi](A)--(O)--(B);\draw[dashed](C)--(P);\draw[tanl](210:2.12) arc (210:330:2.12);\cen}{
+\textbf{The intercepted arc}
+
+For $\angle ACB$, choose the arc $AB$ that excludes $C$. Here it passes through $P$. The angle at the centre measured along that arc is twice the angle at the circumference.
+\[
+ \angle AOB=2\angle ACB.
+\]
+This works even when the required centre angle is reflex (greater than $180\dg$).}
+\sub{Why does the factor of two appear?}
+Extend $CO$ to $P$. Let $\angle ACO=u$ and $\angle OCB=v$. In this picture $CO$ splits the angle at $C$ into two parts.
+\begin{enumerate}
+\item $OA=OC$, so $\angle CAO=u$. The exterior angle of triangle $AOC$ at $O$ is $\angle AOP=u+u=2u$.
+\item Similarly $OB=OC$, so $\angle POB=2v$.
+\item Add the parts. The central angle is $2u+2v=2(u+v)$, twice the angle at $C$.
+\end{enumerate}
+If $CO$ lies outside the angle at $C$, subtract the smaller part from the larger one. The same argument gives $2u-2v=2(u-v)$ for $u\ge v$. If one arm is a diameter, only one triangle is needed.
+\sub{What changes when the vertex moves?}
+Keep $A$ and $B$ fixed. Move $C$ along its arc and the intercepted arc stays the same. This explains why angles in the same segment are equal. Move the vertex across chord $AB$ to $P$ and the intercepted arc changes.
+\tip{Test the boundary}{If the smaller centre angle is $120\dg$, then $\angle ACB=60\dg$ and $\angle APB=(360\dg-120\dg)/2=120\dg$. Their sum is $180\dg$. If $AB$ is a diameter, both answers become $90\dg$.}
+\pg{02 \quad / \quad RECOGNITION}{What does the diagram give you?}
+\sub{Four points on the circumference}
+\fig{A/200,B/335,C/60,D/150,P/265}{\draw (A)--(C)--(B)--(D)--cycle;\draw[hi](A)--(P)--(B);\draw[dashed](A)--(B);}{
+\textbf{Same side of chord $AB$}
+\[
+ \angle ACB=\angle ADB.
+\]
+Both vertices see the same arc. The exam reason is that angles in the same segment are equal.
+
+\textbf{Opposite sides of chord $AB$}
+\[
+ \angle ACB+\angle APB=180\dg.
+\]
+The intercepted arcs total $360\dg$. Opposite angles of a cyclic quadrilateral are supplementary.}
+An exterior angle of a cyclic quadrilateral equals the opposite interior angle. Both are supplements of the same interior angle. Conversely, one supplementary pair of opposite angles proves that a convex quadrilateral is cyclic.
+\sub{A tangent and a chord}
+\fig{T/270,B/20,C/140,D/90}{\tang{T}{0}{X}{Y}\draw (T)--(C)--(B);\draw[hi](T)--(B);\draw[dashed](D)--(T) (D)--(B);\cen}{
+A \textbf{tangent} touches the circle at $T$. The radius $OT$ is perpendicular to it.
+
+The \textbf{alternate segment theorem} gives
+\[
+ \angle XTB=\angle TCB.
+\]
+Track chord $TB$. Choose a vertex on the side of the chord opposite the tangent ray $TX$. The other tangent ray gives the supplementary angle.}
+\textbf{Why it works here.} Draw diameter $TD$. Then $\angle TBD=90\dg$, so $\angle TDB=90\dg-\angle DTB$. The tangent is perpendicular to $TD$, giving the same difference for $\angle XTB$. Finally $\angle TDB=\angle TCB$ by the same segment theorem.
+\tip{Other clues}{Two radii form an isosceles triangle. Two tangents from the same external point have equal lengths by congruent right triangles with a common hypotenuse and equal radii. A perpendicular from the centre to a chord bisects it by the same congruence argument.}
+\pg{03 \quad / \quad WORKED EXAMPLES}{A diameter in either direction}
+\ex{1 \quad From a diameter to an angle}{p. 1 / Q12}
+\fig{R/150,Q/330,P/2}{\draw (R)--(P)--(Q);\draw[hi](Q)--(R);\markang{R}{-30}{-14}{1.25}{?}\markang{Q}{76}{150}{.76}{74\dg}}{
+$QR$ is a diameter and $\angle PQR=74\dg$. Find $\angle PRQ$ and justify the answer.
+
+\textbf{First move.} Put a finger on each end of the diameter. Which vertex joins to both ends?
+
+The vertex is $P$, so $\angle QPR=90\dg$ by the angle in a semicircle theorem.}
+Angles in triangle $PQR$ sum to $180\dg$. Therefore
+\[
+\angle PRQ=180\dg-90\dg-74\dg=\ans{16}.
+\]
+\textbf{Check.} The two acute angles must be complementary. Indeed $16+74=90$. The right angle is opposite the diameter.
+\splitter
+\ex{2 \quad From an angle to a diameter}{p. 3 / Q11}
+\fig{D/90,E/270,F/254}{\draw (D)--(F)--(E);\draw[hi](D)--(E);\cen}{
+The original diagram contains three triangles. Isolate $DEF$, with $\angle FDE=8\dg$ and $\angle DEF=82\dg$. Which side is a diameter?
+
+The third angle is
+\[
+\angle DFE=180\dg-8\dg-82\dg=90\dg.
+\]
+The chord opposite $F$ is $\boxed{DE}$.}
+A right angle on the circumference intercepts an arc of $2(90\dg)=180\dg$. Hence $DE$ passes through the centre. The centre is shown here to check the conclusion.
+\tip{Try the reverse construction \enspace / \enspace p. 5, part (b)}{Triangle $EFG$ is right-angled at $E$. Where should the centre of its circumcircle go? Since $FG$ is the diameter, mark the midpoint of $FG$. It is equally distant from all three vertices.}
+\pg{04 \quad / \quad WORKED EXAMPLES}{Turn radii into useful angles}
+\ex{3 \quad Build a central angle}{p. 15 / Q2(a)}
+\fig{A/90,B/194,P/240}{\draw (A)--(B)--(P)--cycle;\draw[hi](A)--(O)--(B);\cen\markang{B}{14}{52}{.98}{38\dg}}{
+$O$ is the centre and $\angle OBA=38\dg$. Find $\angle APB$.
+
+\textbf{Work backwards.} The target sees chord $AB$. The corresponding angle at $O$ is missing, but two sides of triangle $AOB$ are radii.
+
+Since $OA=OB$, $\angle OAB=38\dg$.}
+Thus $\angle AOB=180\dg-2(38\dg)=104\dg$. The arc from $A$ to $B$ excluding $P$ is the minor arc, so
+\[
+ \angle APB=\tfrac12(104\dg)=\ans{52}.
+\]
+If $P$ moved to the minor arc, the answer would become $(360\dg-104\dg)/2=128\dg$.
+\splitter
+\ex{4 \quad Four angles from two givens}{p. 20 / Q10}
+\fig{A/90,C/200,B/320}{\tang{A}{0}{E}{D}\draw (A)--(C)--(B)--cycle;\draw[hi](A)--(O)--(C);\cen}{
+$DE$ is tangent at $A$. Given $\angle ACO=35\dg$ and $\angle BCO=40\dg$, find $\angle AOC$, $\angle ABC$, $\angle DAC$ and $\angle OAB$.
+
+\textbf{1.} $OA=OC$, so $\angle OAC=35\dg$ and $\angle AOC=180\dg-70\dg=\ans{110}$.
+
+\textbf{2.} Chord $AC$ gives $\angle ABC=110\dg/2=\ans{55}$.}
+\textbf{3.} The tangent is perpendicular to $OA$, giving $\angle DAC=90\dg-35\dg=\ans{55}$. This agrees with the alternate segment theorem.
+
+\textbf{4.} The full angle $\angle ACB=35\dg+40\dg=75\dg$. Hence $\angle CAB=180\dg-75\dg-55\dg=50\dg$. Subtract $\angle CAO$ to obtain $\angle OAB=50\dg-35\dg=\ans{15}$.
+\tip{A shorter check}{The tangent to the right gives $\angle EAB=\angle ACB=75\dg$. Its complement is $\angle OAB=15\dg$.}
+\pg{05 \quad / \quad WORKED EXAMPLES}{Decide which angles belong together}
+\ex{5 \quad Intersecting chords and parallels}{p. 2 / Q13}
+\fig{A/180,C/20,D/116,B/316}{\draw (A)--(C) (D)--(B);\draw[hi](A)--(B) (C)--(D);\coordinate (E) at (intersection of A--C and D--B);\node[above right] at (E){$E$};\markang{E}{190}{306}{.61}{x}}{
+$AB\parallel DC$. Chords $AC$ and $DB$ cross at $E$. Given $\angle ACD=32\dg$, find $x=\angle AEB$.
+
+\textbf{Choose triangle $AEB$.} Its angle at $A$ is $\angle EAB=32\dg$ by alternate interior angles on the parallel lines.
+
+At $B$, $\angle ABE=\angle ABD=\angle ACD=32\dg$ because both circumference angles stand on chord $AD$.}
+\[
+ x=180\dg-32\dg-32\dg=\ans{116}.
+\]
+\textbf{Why doubling fails.} The intersection $E$ has never been identified as the centre. Even when a drawing appears symmetric, the evidence here comes from parallel lines and a common chord.
+\splitter
+\ex{6 \quad Choose the equation with one unknown}{p. 4 / Q20}
+\fig{A/120,B/20,C/320,D/234}{\draw (A)--(B)--(C)--(D)--cycle;\draw[hi,dashed](A)--(C);}{
+Label the cyclic quadrilateral in order. The interior angles in degrees are
+\[
+ A=4x-87,\quad B=x+60,
+\]
+\[
+ C=y,\qquad D=2x.
+\]
+Find $y$. Start with $B$ and $D$ because neither contains $y$.}
+Opposite angles of a cyclic quadrilateral sum to $180\dg$. In degrees,
+\[
+ (x+60)+2x=180\quad\Rightarrow\quad 3x=120\quad\Rightarrow\quad x=40.
+\]
+Then $A=4(40)-87=73$ and $y=180-73=\boxed{107}$. The angle at $C$ is $107\dg$.
+\tip{Check both pairs}{$100+80=180$ and $73+107=180$. A total of $360\dg$ alone would also hold for a general quadrilateral, so it cannot prove cyclicity.}
+\pg{06 \quad / \quad WORKED EXAMPLES}{Follow a tangent to the correct vertex}
+\ex{7 \quad Two answers from one chord}{p. 5 / Q13}
+\fig{D/270,B/20,A/155,C/350}{\tang{D}{0}{Q}{P}\draw (A)--(B)--(C)--(D)--cycle;\draw[hi](D)--(B);\markang{D}{0}{55}{1.18}{55\dg}}{
+$PQ$ is tangent at $D$ and $\angle BDQ=55\dg$. Find $\angle BAD$ and $\angle BCD$ with reasons.
+
+The tangent angle uses chord $BD$. Both $A$ and $C$ join to its ends. Which is in the alternate segment?
+
+$A$ lies across the chord from ray $DQ$, so the alternate segment theorem gives $\angle BAD=\ans{55}$.}
+$A$ and $C$ are opposite vertices of the cyclic quadrilateral $ABCD$. Hence
+\[
+\angle BCD=180\dg-55\dg=\ans{125}.
+\]
+\textbf{Independent check.} The other tangent ray gives $\angle PDB=125\dg$. It corresponds to the angle at $C$.
+\splitter
+\ex{8 \quad Equal chords in a triangle}{p. 10 / Q19(a)}
+\fig{T/270,P/170,Q/70}{\tang{T}{180}{A}{B}\draw[hi](T)--(P)--(Q);\draw (Q)--(T);\markang{T}{130}{180}{.86}{50\dg}}{
+$ATB$ is tangent at $T$, $PT=PQ$ and $\angle ATP=50\dg$. Find $\angle TPQ$.
+
+\textbf{Step 1.} The chord is $PT$. The angle it makes at $Q$ is $\angle PQT=50\dg$ by the alternate segment theorem.
+
+\textbf{Step 2.} The equal sides meet at $P$. The base is $QT$, so $\angle PTQ=\angle PQT=50\dg$.}
+\textbf{Step 3.} Complete triangle $PQT$.
+\[
+ \angle TPQ=180\dg-2(50\dg)=\ans{80}.
+\]
+\tip{Diagnose a wrong answer}{If you wrote $50\dg$ at $P$, underline the middle letter in $\angle TPQ$. It is the vertex between the equal sides. The equal angles are opposite those sides.}
+\pg{07 \quad / \quad WORKED EXAMPLES}{Combine two theorems before calculating}
+\ex{9 \quad Find the angle between equal chords}{p. 25 / Q15}
+\fig{E/270,F/4,G/54,H/126}{\tang{E}{0}{T}{}\draw[hi](H)--(E)--(G);\draw (E)--(F)--(H)--(G);\markang{E}{72}{108}{.72}{x}}{
+$ET$ is tangent at $E$, $EG=EH$, $\angle FET=47\dg$ and $\angle FEG=25\dg$. Find $x=\angle HEG$.
+
+Combine adjacent angles at $E$ first.
+\[
+ \angle GET=47\dg+25\dg=72\dg.
+\]
+Use the alternate segment theorem on chord $EG$ to obtain $\angle EHG=72\dg$.}
+Triangle $EHG$ has equal sides $EG$ and $EH$, so $\angle EGH=72\dg$ as well. Hence $x=180\dg-2(72\dg)=\ans{36}$.
+
+\textbf{Second route.} Split the angle at $H$. Chord $EF$ gives $\angle EHF=47\dg$ by the tangent theorem. Chord $FG$ gives $\angle FHG=25\dg$ by same-segment angles. Adding recovers $72\dg$.
+\splitter
+\ex{10 \quad Work backwards from the tangent}{p. 43 / Q14}
+\fig{A/180,B/220,C/310,D/80,E/130}{\tang{C}{40}{G}{F}\draw (A)--(B)--(C)--(D)--cycle (B)--(D) (B)--(E)--(C);\draw[hi](D)--(C);}{
+$FG$ is tangent at $C$. Given $\angle BAD=110\dg$, $\angle ADB=20\dg$ and $\angle BEC=45\dg$, find $\angle BCD$, $\angle DBC$ and $\angle DCG$.
+
+\textbf{1.} Opposite angles in cyclic $ABCD$ give $\angle BCD=180\dg-110\dg=\ans{70}$.
+
+\textbf{2.} Both $D$ and $E$ see chord $BC$ from the same side, so $\angle BDC=\angle BEC=45\dg$.}
+Complete triangle $BCD$ to obtain $\angle DBC=180\dg-70\dg-45\dg=\ans{65}$.
+
+\textbf{3.} Chord $DC$ and tangent $CG$ give $\angle DCG=\angle DBC=\ans{65}$ by the alternate segment theorem.
+\tip{Which given was unnecessary?}{The $20\dg$ angle stands on $AB$. This route uses chords $BC$ and $DC$ and the cyclic quadrilateral, so it never needs that value.}
+\pg{08 \quad / \quad WORKED EXAMPLES}{Find a small triangle inside a busy figure}
+\ex{11 \quad Add a radius}{p. 38 / Q17}
+\fig{A/200,B/314,C/60}{\tang{C}{150}{D}{E}\draw (A)--(B)--(C)--cycle (B)--(O)--(C);\draw[hi,dashed](O)--(A);\cen\markang{B}{134}{167}{.73}{x}}{
+$O$ is the centre. $DE$ is tangent at $C$, $\angle BCE=53\dg$ and $\angle ACO=20\dg$. Find $x=\angle ABO$.
+
+\textbf{Draw $OA$.} The alternate segment theorem gives $\angle BAC=53\dg$. Since $OA=OC$, $\angle CAO=20\dg$.
+
+Subtract at $A$ to get $\angle OAB=53\dg-20\dg=33\dg$.}
+Now $OA=OB$, so $x=\angle ABO=\angle OAB=\ans{33}$. One extra radius created two isosceles triangles.
+
+\textbf{Check via the centre.} $\angle AOC=140\dg$ and $\angle BOC=106\dg$. The remaining $\angle AOB=114\dg$, giving $(180\dg-114\dg)/2=33\dg$.
+\splitter
+\ex{12 \quad Eight chords, four unknowns}{p. 40 / Q16}
+\fig{A/180,B/140,C/36,D/324,E/260}{\draw (A)--(B)--(C)--(D)--(E)--cycle (A)--(D);\draw[hi](A)--(C) (B)--(D);\coordinate (K) at (intersection of A--C and B--D);\node[above] at (K){$K$};\markang{D}{142}{162}{.95}{u}\markang{A}{18}{70}{.69}{v}\markang{A}{-18}{18}{.7}{x}\markang{E}{22}{130}{.61}{w}}{
+Use the added labels. $AC$ meets $BD$ at $K$. Given $\angle BCA=20\dg$, $\angle ACD=72\dg$ and $\angle CKD=56\dg$, find
+\[
+ u=\angle BDA,\quad v=\angle BAC,
+\]
+\[
+ w=\angle AED,\quad x=\angle CAD.
+\]
+\textbf{1.} Chord $BA$ gives $u=\angle BCA=\ans{20}$.}
+\textbf{2.} In triangle $CKD$, $\angle CDK=180\dg-72\dg-56\dg=52\dg$. Since $K$ lies on $DB$, this is $\angle CDB$. Chord $BC$ now gives $v=\ans{52}$.
+
+\textbf{3.} In cyclic $ACDE$, $w=180\dg-\angle ACD=\ans{108}$.
+
+\textbf{4.} Triangle $ACD$ has $\angle CDA=52\dg+20\dg=72\dg$. Therefore $x=180\dg-72\dg-72\dg=\ans{36}$.
+\tip{Quick check}{$\angle AKD=124\dg$ on a straight line. In triangle $AKD$, $124+20+36=180$.}
+\newcommand{\spacework}{\par\vspace{8mm}\hrule\vspace{10mm}\hrule\vspace{10mm}\hrule}
+\pg{09 \quad / \quad INDEPENDENT PRACTICE}{First attempt \quad / \quad No hints}
+Allow about 12 minutes for the four problems on these two pages. Write a geometric reason for each new angle. The added letters are local to each diagram.
+\ex{A \quad Find the missing interior angle}{p. 2 / Q10}
+\fig{P/270,L/192,U/34}{\tang{P}{180}{A}{B}\draw (L)--(P)--(U)--cycle;\markang{P}{62}{141}{.67}{x}\markang{P}{141}{180}{1.02}{39\dg}\markang{L}{-39}{23}{.82}{62\dg}}{
+$APB$ is a tangent at $P$. The other two vertices are labelled $L$ and $U$.
+
+Use $\angle LPU=x$, $\angle PLU=62\dg$ and $\angle APL=39\dg$.
+
+Find $x$ and state why the angle at $U$ is determined.}
+\spacework
+\splitter
+\ex{B \quad Two angles at one vertex}{p. 30 / Q18}
+\fig{A/264,B/340,C/24,D/100}{\tang{D}{10}{U}{T}\draw[hi](A)--(D) (B)--(C);\draw (A)--(B) (A)--(C)--(D);\markang{A}{54}{92}{.75}{x}\markang{A}{32}{54}{1}{y}\markang{D}{272}{332}{.78}{60\dg}\markang{D}{-28}{10}{1.04}{38\dg}}{
+$TU$ is tangent at $D$ and $DA\parallel BC$.
+
+Given $\angle UDC=38\dg$ and $\angle ADC=60\dg$, calculate
+\[
+ x=\angle DAC,\qquad y=\angle CAB.
+\]
+Show where you use the parallel lines.}
+\spacework
+\vfill
+\pg{10 \quad / \quad INDEPENDENT PRACTICE}{Second attempt \quad / \quad Name the chord}
+\ex{C \quad A line extended beyond the circle}{p. 33 / Q12}
+\fig{A/150,B/240,C/350,D/105}{\draw[tanl] ($(C)+(-100:2.85)$) node[below]{$U$}--($(C)+(80:2.85)$) node[above]{$T$};\draw (A)--(B)--(C)--(D)--cycle (A)--(C);\draw (B)--($(A)!1.33!(B)$) node[below]{$V$};\markang{D}{217.5}{317.5}{.53}{x}\markang{A}{285}{340}{.71}{y}\markang{B}{-75}{25}{1.14}{100\dg}\markang{C}{-155}{-100}{.84}{55\dg}}{
+$A,B,V$ are collinear with $B$ between $A$ and $V$. The line $TU$ is tangent at $C$.
+
+Given $\angle CBV=100\dg$ and $\angle BCU=55\dg$, find
+\[
+ x=\angle ADC,\qquad y=\angle BAC.
+\]
+Explain why one of the answers is already visible as an exterior angle.}
+\spacework
+\splitter
+\ex{D \quad One tangent, two chords}{p. 35 / Q12}
+\fig{A/130,B/210,C/270,D/0}{\tang{C}{180}{P}{Q}\draw (A)--(B)--(C)--(D)--cycle;\draw[hi](A)--(C);\markang{B}{-30}{80}{.77}{110\dg}\markang{A}{260}{290}{1.1}{30\dg}}{
+$PCQ$ is tangent at $C$.
+\[
+ \angle ABC=110\dg,\quad \angle BAC=30\dg.
+\]
+Calculate $\angle ADC$, $\angle ACP$ and $\angle PCB$.
+
+Identify the chord for each tangent angle. Then find $\angle BCA$ as a check.}
+\spacework
+\vfill
+\tip{Before turning the page}{Circle the first line you are least sure about. Check whether its vertex is at the centre, on the circumference, at a tangent contact, or inside the circle.}
+\pg{11 \quad / \quad ANSWER CLINIC}{Check the reasoning, line by line}
+\ex{A \quad $x=79\dg$}{p. 2 / Q10}
+The angle $\angle APL$ is between tangent $PA$ and chord $PL$. By the alternate segment theorem $\angle PUL=39\dg$. In triangle $PLU$,
+\[
+ x=180\dg-62\dg-39\dg=\ans{79}.
+\]
+\textbf{Check.} The tangent angle on the other side of $PU$ is $62\dg$. The three adjacent angles on the line total $39+79+62=180$.
+\splitter
+\ex{B \quad $x=38\dg$, $y=22\dg$}{p. 30 / Q18}
+Chord $DC$ gives $x=\angle UDC=\ans{38}$ by the alternate segment theorem. Since $DA\parallel BC$, alternate interior angles give $\angle ACB=\angle DAC=38\dg$.
+
+Opposite angles in cyclic $ABCD$ give $\angle ABC=180\dg-60\dg=120\dg$. Therefore, in triangle $ABC$,
+\[
+ y=180\dg-120\dg-38\dg=\ans{22}.
+\]
+\textbf{Check.} The full angle $\angle DAB=60\dg$ is supplementary to $\angle ABC$, as required by the parallel lines.
+\splitter
+\ex{C \quad $x=100\dg$, $y=55\dg$}{p. 33 / Q12}
+On the straight line $ABV$, $\angle ABC=180\dg-100\dg=80\dg$. The opposite angle in cyclic $ABCD$ is $x=180\dg-80\dg=\ans{100}$. This explains why $x$ matches the exterior angle.
+
+The tangent and chord $CB$ give $y=\angle BAC=\angle BCU=\ans{55}$ by the alternate segment theorem.
+\splitter
+\ex{D \quad $70\dg$, $70\dg$, $30\dg$}{p. 35 / Q12}
+Opposite angles in cyclic $ABCD$ give $\angle ADC=180\dg-110\dg=\ans{70}$. Apply the alternate segment theorem twice.
+\[
+ \text{Chord }AC:\quad \angle ACP=\angle ADC=\ans{70}.
+\]
+\[
+ \text{Chord }BC:\quad \angle PCB=\angle BAC=\ans{30}.
+\]
+Subtract to get $\angle BCA=70\dg-30\dg=40\dg$. Triangle $ABC$ confirms this since $110+30+40=180$.
+\pg{12 \quad / \quad RETRIEVAL}{Can you justify the next step?}
+Cover the lower half of the page. Give a reason before each calculation. These short variations change the givens of earlier examples.
+\sub{Five checks without the diagrams}
+\begin{enumerate}
+\item A chord subtends $112\dg$ at a point on the circle. Find both angles between the corresponding radii. Which one belongs to that point?
+\item Two angles stand on the same chord, but their vertices lie on opposite sides. One angle is $68\dg$. Find the other. When could these angles be equal?
+\item A tangent makes $31\dg$ with a chord. Find the acute angle between that chord and the radius at the contact point.
+\item In Example 9, keep $EG=EH$ and $\angle FEG=25\dg$ but change $\angle FET$ to $40\dg$. Find $\angle HEG$.
+\item In Example 11, replace $53\dg$ by $s$ and $20\dg$ by $t$. Keep $AO$ inside $\angle BAC$. Express $x$ in terms of $s$ and $t$ and justify the subtraction.
+\end{enumerate}
+\splitter
+\sub{Answers and reasons}
+\textbf{1.} The intercepted arc gives the reflex angle $2(112\dg)=224\dg$. The smaller angle is $360\dg-224\dg=136\dg$.
+
+\textbf{2.} Opposite angles are supplementary, giving $112\dg$. Equality requires both to be $90\dg$, so the chord must be a diameter.
+
+\textbf{3.} The radius and tangent are perpendicular. The required angle is $90\dg-31\dg=59\dg$.
+
+\textbf{4.} The tangent angle for $EG$ becomes $65\dg$. Both base angles of triangle $EHG$ are $65\dg$, leaving $50\dg$.
+
+\textbf{5.} Chord $BC$ gives $\angle BAC=s$. Equal radii give $\angle CAO=t$. Since $AO$ is inside the angle, $\angle OAB=s-t$. Equal radii in triangle $AOB$ give $x=s-t$.
+\tip{A revision routine}{Tomorrow, redraw Example 11 and explain why you added $OA$. Three days later, solve B and D without notes. After a week, return to the original unlabelled figure on p. 40 and reconstruct the four angles.}
+\end{document}
