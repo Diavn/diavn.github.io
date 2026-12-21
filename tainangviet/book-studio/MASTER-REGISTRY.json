@@ -12,7 +12,7 @@
     "planned_not_started": 14,
     "integrated_compiled_drafts": 0,
     "compiled_drafts": 0,
-    "integrated_volume_drafts": 0,
+    "integrated_volume_drafts": 1,
     "final_volume_masters": 1
   },
   "sequence": [
@@ -1346,6 +1346,37 @@
           }
         }
       }
+    },
+    "VOL02": {
+      "version": "V3.8A",
+      "status": "integrated_compiled_draft",
+      "chapter_count": 8,
+      "artifact_name": "VTalent_VOL02_V38A_Integrated_Master_Private.zip",
+      "pages_en": 104,
+      "pages_vi": 104,
+      "chapter_teaching_pages_each": 98,
+      "front_back_matter_pages_each": 6,
+      "private_storage_verified": true,
+      "private_drive_owner_only_verified": true,
+      "private_drive_and_library_raw_readback": true,
+      "private_manifest_entries": 230,
+      "source_archive_count": 8,
+      "source_files": 16,
+      "source_manifest_entries": 280,
+      "source_drive_metadata_hash_matches": 7,
+      "source_library_recovered_C03": true,
+      "assembly_source_checks": 312,
+      "integration_checks": 494,
+      "new_bridge_exact_checks": 166,
+      "visual_contact_sheet_pages": 208,
+      "internal_link_targets": 60,
+      "reading_directory_chapter_link_pairs_each": 46,
+      "original_body_crop_rasters_identical": 66,
+      "assessment_and_mentor_pdf_archive_count_including_older_variants": 94,
+      "independent_review": "pending",
+      "live_release": "not_verified",
+      "editorial_scope": "All eight exact chapter sources preserved; integrated EN/VI XeLaTeX masters, linked contents, unified glossary, notation and chapter-grouped reading directory. Corrected stale C05 review sentence and bookmark warnings. Source-body equality checked after documented wrapper/status edits; 166 exact bridge checks, 494 verification assertions, 312 assembly/source checks with some overlap. 208 pages contact-sheet inspected before bounded correction, final renders and spot checks. Original chapter verifiers not rerun. 94 distinct assessment/mentor PDFs include archived variants, not a count of new or current tasks. Both private stores raw byte-exact; Drive owner-only. No independent expert/classroom validation.",
+      "next_action": "Focused volume editorial, bibliography and controlled assessment review: reduce excessive whitespace, review latest assessment pairing and C08 A restricted outcome release, check citation metadata and terminology. Then VOL03-C01 recovery review; no public merge without scope and CI."
     }
   }
 }
