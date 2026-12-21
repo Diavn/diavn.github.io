@@ -1,0 +1,1039 @@
+% Compile with pdfLaTeX. All diagrams are embedded.
+\documentclass[12pt,a4paper]{article}
+\usepackage[margin=19mm,top=21mm,bottom=21mm,headheight=16pt]{geometry}
+\usepackage{amsmath,tikz,fancyhdr,hyperref}
+\usetikzlibrary{calc}
+\definecolor{ink}{HTML}{17314A}
+\definecolor{sea}{HTML}{006F71}
+\definecolor{rust}{HTML}{AC411A}
+\hypersetup{linkcolor=sea,pdfauthor={Dr. Dang Minh Tuan},colorlinks,urlcolor=sea,pdftitle={Topics 02 to 07 | A study guide}}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\small\sffamily\color{sea}CAMBRIDGE \quad / \quad 0580}
+\rhead{\small\sffamily Offline V3}
+\lfoot{\small\sffamily Dr. Dang Minh Tuan}
+\rfoot{\sffamily\bfseries\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+\newcommand{\pg}[2]{\clearpage\color{ink}{\small\sffamily\bfseries\color{sea}#1\par}{\sffamily\bfseries\LARGE #2\par}\medskip}
+\newcommand{\sub}[1]{\par\medskip{\large\sffamily\bfseries\color{sea}#1\par}}
+\newcommand{\tip}[2]{\par\medskip\begingroup\setlength{\fboxsep}{9pt}\colorbox{sea!7}{\parbox{\dimexpr\linewidth-18pt}{\textbf{\color{sea}#1}\enspace #2}}\endgroup\par}
+\newcommand{\ex}[2]{\par\medskip{\sffamily\bfseries\large #1\hfill{\small\color{rust}#2}\par}}
+\emergencystretch=3em
+\newcommand{\dg}{^{\circ}}\author{Dr. Dang Minh Tuan}\begin{document}
+\pg{IGCSE MATHEMATICS \hfill 0580 / THIRD EDITION}{Extended mathematics}
+\sub{Question workbook}
+Dr. Dang Minh Tuan \hfill Topics 02--07
+\par\bigskip
+\sub{Choose a chapter}
+Choose a numbered entry in a method index to open a question. The number in each exercise heading refers to the original question booklet.
+\par\bigskip
+\par\hyperlink{ch02}{\textbf{02} \quad Lower and upper bounds}\hfill 11 source pages\par\par\hyperlink{ch03}{\textbf{03} \quad Compound interest}\hfill 17 source pages\par\par\hyperlink{ch04}{\textbf{04} \quad Laws of indices}\hfill 23 source pages\par\par\hyperlink{ch05}{\textbf{05} \quad Linear and quadratic graphs}\hfill 53 source pages\par\par\hyperlink{ch06}{\textbf{06} \quad Interior and exterior angles}\hfill 9 source pages\par\par\hyperlink{ch07}{\textbf{07} \quad Sine and cosine rules}\hfill 26 source pages\par
+\sub{How to practise}
+Try a question first on paper. Label your diagram, write a rule and substitute the data before using a calculator. For graph questions use the indicated intervals. Draw on graph paper when a larger scale is useful. Check excluded inputs and count every intersection.
+\par
+Unless the question specifies otherwise, give exact answers where possible. Round estimated lengths to three significant figures, angles to one decimal place and money to cents. Keep unrounded values for later parts. Treat index variables as positive unless a different domain is specified.
+\vfill
+\tip{Offline edition}{The mathematical tasks are restated in English and the figures redrawn for this guide from eight \href{https://pastpaperpenguin.com/igcse-questions-by-topic/}{Past Paper Penguin} booklets (139 question pages). Diagrams are schematic unless axes are numbered. All necessary data are included. The original sheets are linked only for optional comparison.}
+\pg{02 / BOUNDS}{Methods by source page}\hypertarget{ch02}{}\pdfbookmark[0]{Lower and upper bounds}{top02}\pdfbookmark[1]{Bounds - methods}{m0}\hypertarget{ix0}{}Select a title to open its offline exercise. The left column identifies the page of the original booklet. Repeated question numbers are local to each extract.\par
+\hyperlink{case0p1}{\textbf{01} \quad Reading precision}\hfill {\small Bounds / 1}\par
+\hyperlink{case0p2}{\textbf{02} \quad Perimeters}\hfill {\small Bounds / 2}\par
+\hyperlink{case0p3}{\textbf{03} \quad Different precisions}\hfill {\small Bounds / 3}\par
+\hyperlink{case0p4}{\textbf{04} \quad Sums and differences}\hfill {\small Bounds / 4}\par
+\hyperlink{case0p5}{\textbf{05} \quad Subtraction and division}\hfill {\small Bounds / 5}\par
+\hyperlink{case0p6}{\textbf{06} \quad Rates and width}\hfill {\small Bounds / 6}\par
+\hyperlink{case0p7}{\textbf{07} \quad Density and duration}\hfill {\small Bounds / 7}\par
+\hyperlink{case0p8}{\textbf{08} \quad Time and whole steps}\hfill {\small Bounds / 8}\par
+\hyperlink{case0p9}{\textbf{09} \quad Cubing a length}\hfill {\small Bounds / 9}\par
+\hyperlink{case0p10}{\textbf{10} \quad Discrete counts}\hfill {\small Bounds / 10}\par
+\hyperlink{case0p11}{\textbf{11} \quad Crowd estimates}\hfill {\small Bounds / 11}\par
+\vfill\tip{Optional source comparison}{Past Paper Penguin, Bounds \quad \href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/Q-Upper-and-Lower-Bounds.pdf\#page=1}{Questions} \quad \href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/A-Upper-and-Lower-Bounds.pdf\#page=1}{Answers}}\par
+\pg{BOUNDS \quad / \quad 01 \hfill \hyperlink{ix0}{Method index}}{Reading precision}\hypertarget{case0p1}{}
+\sub{Questions}
+8. Give the interval for a line recorded as 18.3 cm to the nearest mm. \par
+15. A height of 175 cm is rounded to 5 cm. Find its upper bound.\par
+22. Ten rice bags each read 25 kg to the nearest kg. Find the least total mass. A wire reads 200 m to the nearest m. Each cut piece reads 3 m to the nearest 20 cm. What is the greatest possible number of pieces?\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{BOUNDS \quad / \quad 02 \hfill \hyperlink{ix0}{Method index}}{Perimeters}\hypertarget{case0p2}{}
+\sub{Questions}
+10. Find the upper perimeter bound for triangle sides 11.4, 14.8 and 15.7 cm, each to 1 decimal place.\par
+16. Bound the perimeter of a regular hexagon from below if its side is 80 mm to the nearest mm.\par
+18. Two sides of an isosceles triangle read 8.2 and 9.4 cm to the nearest mm. Find the upper perimeter limit.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{BOUNDS \quad / \quad 03 \hfill \hyperlink{ix0}{Method index}}{Different precisions}\hypertarget{case0p3}{}
+\sub{Questions}
+16. $P=2w+2h$ with $w=11,h=9.5$ each to 2 significant figures. Give both bounds.\par
+(b) A box measures 10 by 4 by 6 cm to the nearest cm. Give the interval for its volume.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{BOUNDS \quad / \quad 04 \hfill \hyperlink{ix0}{Method index}}{Sums and differences}\hypertarget{case0p4}{}
+\sub{Questions}
+18. For $P=2(w+h)$ take $w=12,h=4$, rounded to integers. Find the upper bound.\par
+24. Two runners finish 200 m in 36 s and 39 s, each to the nearest second. Bound their time gap from above.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{BOUNDS \quad / \quad 05 \hfill \hyperlink{ix0}{Method index}}{Subtraction and division}\hypertarget{case0p5}{}
+\sub{Questions}
+21. A 23 cm ribbon (nearest cm) loses 87 mm (nearest mm). Bound the remainder in cm.\par
+22. Given $I=V/R$, with 50 for $V$ rounded to tens and 13 for $R$ rounded to units, bound $I$ from above.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{BOUNDS \quad / \quad 06 \hfill \hyperlink{ix0}{Method index}}{Rates and width}\hypertarget{case0p6}{}
+\sub{Questions}
+18. A car covers 146.2 m (nearest tenth) in 7 s (nearest second). Find the upper speed bound in m/s.\par
+21. For 14 km in 12 min, both rounded to units, find the lower speed bound in km/min.\par
+20. A rectangle has area 55.2 square cm to 1 d.p. and length 9 cm to the nearest cm. Find its upper width bound.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{BOUNDS \quad / \quad 07 \hfill \hyperlink{ix0}{Method index}}{Density and duration}\hypertarget{case0p7}{}
+\sub{Questions}
+20. Metal has volume 1240 cubic cm rounded to 20 cubic cm and mass 7800 g rounded to 100 g. Find the lower density bound.\par
+(iii) A journey of 2200 km rounded to 100 km is flown at 740 km/h rounded to 20 km/h. Find the lower duration bound in hours and minutes.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{BOUNDS \quad / \quad 08 \hfill \hyperlink{ix0}{Method index}}{Time and whole steps}\hypertarget{case0p8}{}
+\sub{Questions}
+23. A train covers 220 km (nearest km) at 125 km/h (nearest 5 km/h). Give the upper journey time in hours and minutes.\par
+(c) A runner covers 11.2 km (nearest tenth) in strides of 70 cm (nearest 5 cm). Find the fewest strides.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{BOUNDS \quad / \quad 09 \hfill \hyperlink{ix0}{Method index}}{Cubing a length}\hypertarget{case0p9}{}
+\sub{Question}
+22. A metal cube weighs 14.2 g and has edge 1.3 cm, each to one decimal place. (a) Give the lower mass bound. (b) Give the upper density bound in grams per cubic cm.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{BOUNDS \quad / \quad 10 \hfill \hyperlink{ix0}{Method index}}{Discrete counts}\hypertarget{case0p10}{}
+\sub{Question}
+(c) Farm A has 500 hens rounded to tens. Mean yearly production is 320 eggs per hen rounded to twenties. Find an upper bound on the annual total. Farm B has 800 hens rounded to twenties. Find a lower bound on the difference in flock sizes.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{BOUNDS \quad / \quad 11 \hfill \hyperlink{ix0}{Method index}}{Crowd estimates}\hypertarget{case0p11}{}
+\sub{Question}
+(d) Football attendance is 29800 to the nearest hundred. People leave at 400 per minute to the nearest 50. Find the lower time bound. Cricket attendance is 27500 to the nearest hundred. Find the upper bound on the attendance gap.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{03 / INTEREST}{Methods by source page}\hypertarget{ch03}{}\pdfbookmark[0]{Compound interest}{top03}\pdfbookmark[1]{Interest - methods}{m2}\hypertarget{ix2}{}Select a title to open its offline exercise. The left column identifies the page of the original booklet. Repeated question numbers are local to each extract.\par
+\hyperlink{case2p1}{\textbf{01} \quad Simple interest}\hfill {\small Interest / 1}\par
+\hyperlink{case2p2}{\textbf{02} \quad Compare balances}\hfill {\small Interest / 2}\par
+\hyperlink{case2p3}{\textbf{03} \quad Compound growth}\hfill {\small Interest / 3}\par
+\hyperlink{case2p4}{\textbf{04} \quad Period matching}\hfill {\small Interest / 4}\par
+\hyperlink{case2p5}{\textbf{05} \quad Repeated decay}\hfill {\small Interest / 5}\par
+\hyperlink{case2p6}{\textbf{06} \quad Decay and rounding}\hfill {\small Interest / 6}\par
+\hyperlink{case2p7}{\textbf{07} \quad Changing rates and thresholds}\hfill {\small Interest / 7}\par
+\hyperlink{case2p8}{\textbf{08} \quad Half-life}\hfill {\small Interest / 8}\par
+\hyperlink{case2p9}{\textbf{09} \quad Two accounts}\hfill {\small Interest / 9}\par
+\hyperlink{case2p10}{\textbf{10} \quad First crossover}\hfill {\small Interest / 10}\par
+\hyperlink{case2p11}{\textbf{11} \quad Recover rates}\hfill {\small Interest / 11}\par
+\hyperlink{case2p12}{\textbf{12} \quad Annual roots}\hfill {\small Interest / 12}\par
+\hyperlink{case2p13}{\textbf{13} \quad Reverse multipliers}\hfill {\small Interest / 13}\par
+\hyperlink{case2p14}{\textbf{14} \quad Growth and doubling}\hfill {\small Interest / 14}\par
+\hyperlink{case2p15}{\textbf{15} \quad Relative change}\hfill {\small Interest / 15}\par
+\hyperlink{case2p16}{\textbf{16} \quad Reverse growth and matching}\hfill {\small Interest / 16}\par
+\hyperlink{case2p17}{\textbf{17} \quad Spending and extrapolation}\hfill {\small Interest / 17}\par
+\vfill\tip{Optional source comparison}{Past Paper Penguin, Interest \quad \href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/Q-Simple-and-Compound-Interest.pdf\#page=1}{Questions} \quad \href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/A-Simple-and-Compound-Interest.pdf\#page=1}{Answers}}\par
+\pg{INTEREST \quad / \quad 01 \hfill \hyperlink{ix2}{Method index}}{Simple interest}\hypertarget{case2p1}{}
+\sub{Questions}
+5 and 4. Find simple interest only on 600 dollars at 1.5 percent for 7 years, then on 750 at 1.8 percent for 5 years.\par
+12. Find the closing balances for 700 at 2.5 percent over 6 years and 600 at 2 percent over 5 years. All rates are annual and simple.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{INTEREST \quad / \quad 02 \hfill \hyperlink{ix2}{Method index}}{Compare balances}\hypertarget{case2p2}{}
+\sub{Questions}
+3. Deposit 1500 at 3 percent simple interest annually for six years. What is the balance?\par
+5. Invest 500 at 3 percent annually for seven years. Compare interest earned using simple and annual compound interest.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{INTEREST \quad / \quad 03 \hfill \hyperlink{ix2}{Method index}}{Compound growth}\hypertarget{case2p3}{}
+\sub{Questions}
+(d) Find the balance on 1800 after 15 years at 2.1 percent compounded yearly.\par
+12. Find interest alone on 4000 after 3 years at 2.6 percent compounded yearly.\par
+(d) A charity raises 1.6 million in 2015. With annual growth of 2.4 percent, what does it raise in 2020 in millions?\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{INTEREST \quad / \quad 04 \hfill \hyperlink{ix2}{Method index}}{Period matching}\hypertarget{case2p4}{}
+\sub{Questions}
+10. A town of 45000 grows by 1.6 percent each year. Estimate its population after five years to the nearest hundred.\par
+(c) Find ten years of simple interest on 500 at 1.7 percent annually. Then find the balance on 200 compounded daily at 0.0035 percent per day for 365 days.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{INTEREST \quad / \quad 05 \hfill \hyperlink{ix2}{Method index}}{Repeated decay}\hypertarget{case2p5}{}
+\sub{Questions}
+13. Starting with 27000 rhinos at end 2021, assume annual decline of 3 percent. Estimate the end-2025 count to a whole number.\par
+13. At end 2014 there were 125.9 million butterflies. Find the end-2019 number in millions at 34 percent annual decline.\par
+15. Eleven years ago a forest had 980 trees. Estimate today's whole count at 1.75 percent annual decline.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{INTEREST \quad / \quad 06 \hfill \hyperlink{ix2}{Method index}}{Decay and rounding}\hypertarget{case2p6}{}
+\sub{Questions}
+12. A town starts with 250000 residents and loses 1.7 percent yearly. Give the five-year prediction to the nearest hundred.\par
+12. A company earns 9500 in 2014. What is its profit in 2019 after annual decreases of 0.9 percent?\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{INTEREST \quad / \quad 07 \hfill \hyperlink{ix2}{Method index}}{Changing rates and thresholds}\hypertarget{case2p7}{}
+\sub{Questions}
+12. An investment drops 35 percent in year one then gains 40 percent on its reduced balance. Find the overall percentage change.\par
+(c) Deposit 3500 with 2.4 percent annual compounding. Find interest after five years and the first complete year with at least 5000.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{INTEREST \quad / \quad 08 \hfill \hyperlink{ix2}{Method index}}{Half-life}\hypertarget{case2p8}{}
+\sub{Question}
+(d) A radioactive sample loses 3 percent of its remaining mass daily. Find the percentage decrease in ten days and the first whole day at which at most half remains.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{INTEREST \quad / \quad 09 \hfill \hyperlink{ix2}{Method index}}{Two accounts}\hypertarget{case2p9}{}
+\sub{Question}
+4(a). Zak and Yasmin each deposit 500. Zak gets 2 percent simple interest annually and Yasmin gets 1.8 percent compounded annually. Find both balances after five years.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{INTEREST \quad / \quad 10 \hfill \hyperlink{ix2}{Method index}}{First crossover}\hypertarget{case2p10}{}
+\sub{Question}
+4(a)(iii). Starting five years after the two deposits of 500, how many more full years until the 1.8 percent compound account first overtakes the 2 percent simple account?\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{INTEREST \quad / \quad 11 \hfill \hyperlink{ix2}{Method index}}{Recover rates}\hypertarget{case2p11}{}
+\sub{Questions}
+9. Two deposits of 8000 each reach 12800 in 12 years. Find the annual simple rate for one and the annual compound rate for the other.\par
+A city starts at 260000 and grows by 1.8 percent yearly. When does it first exceed 300000 in whole years?\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{INTEREST \quad / \quad 12 \hfill \hyperlink{ix2}{Method index}}{Annual roots}\hypertarget{case2p12}{}
+\sub{Questions}
+(c) An investment of 6130 grows to 6669 over five years. Find its annual compound rate.\par
+13. A deposit of 6000 earns 621.70 interest in eight years with annual compounding. Find the annual percentage rate.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{INTEREST \quad / \quad 13 \hfill \hyperlink{ix2}{Method index}}{Reverse multipliers}\hypertarget{case2p13}{}
+\sub{Questions}
+14. A deposit of 4540 earns 1328.54 in compound interest over ten years. Find the yearly percentage rate.\par
+(b) A car loses 10 percent of its value every year. It is now worth 6269.40. Find its value three years ago.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{INTEREST \quad / \quad 14 \hfill \hyperlink{ix2}{Method index}}{Growth and doubling}\hypertarget{case2p14}{}
+\sub{Questions}
+11. Find the five-year balance on 1500 at 4.2 percent compounded yearly. What constant annual percentage doubles an investment in 11 years?\par
+(b) A deposit of 5000 reaches 7566 in 15 years. Find the annual compound percentage.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{INTEREST \quad / \quad 15 \hfill \hyperlink{ix2}{Method index}}{Relative change}\hypertarget{case2p15}{}
+\sub{Questions}
+(c) A fund grows by 2.5 percent in year one and by 6.6 percent over both years together. Find its second-year rate.\par
+(e) A campsite appreciates by 1.5 percent annually over 30 years. Express its current value as a percentage of its opening value.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{INTEREST \quad / \quad 16 \hfill \hyperlink{ix2}{Method index}}{Reverse growth and matching}\hypertarget{case2p16}{}
+\sub{Questions}
+(iv) Attendance grows by 4 percent annually from 2016 to 2019, reaching 1631. Estimate attendance in 2016.\par
+16. Two deposits of 2000 have equal balances after five years. One earns 1.25 percent simple interest yearly. Find the annual compound percentage on the other.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{INTEREST \quad / \quad 17 \hfill \hyperlink{ix2}{Method index}}{Spending and extrapolation}\hypertarget{case2p17}{}
+\sub{Questions}
+(b) From a budget of 100, February spending is $x$. March spending rises 10 percent and April rises another 10 percent over March. There is 33.80 left. Find $x$.\par
+(c) At a fixed annual compound rate, 500 becomes 700.13 after 17 years. Find the balance after 20 years.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{04 / INDICES}{Methods by source page}\hypertarget{ch04}{}\pdfbookmark[0]{Laws of indices}{top04}\pdfbookmark[1]{Indices - methods}{m4}\hypertarget{ix4}{}Select a title to open its offline exercise. The left column identifies the page of the original booklet. Repeated question numbers are local to each extract.\par
+\hyperlink{case4p1}{\textbf{01} \quad Basic laws}\hfill {\small Indices / 1}\par
+\hyperlink{case4p2}{\textbf{02} \quad Quotients}\hfill {\small Indices / 2}\par
+\hyperlink{case4p3}{\textbf{03} \quad Coefficients}\hfill {\small Indices / 3}\par
+\hyperlink{case4p4}{\textbf{04} \quad Monomial division}\hfill {\small Indices / 4}\par
+\hyperlink{case4p5}{\textbf{05} \quad Single powers and roots}\hfill {\small Indices / 5}\par
+\hyperlink{case4p6}{\textbf{06} \quad Fractional indices}\hfill {\small Indices / 6}\par
+\hyperlink{case4p7}{\textbf{07} \quad Taking roots first}\hfill {\small Indices / 7}\par
+\hyperlink{case4p8}{\textbf{08} \quad Powers of products}\hfill {\small Indices / 8}\par
+\hyperlink{case4p9}{\textbf{09} \quad Mixed powers}\hfill {\small Indices / 9}\par
+\hyperlink{case4p10}{\textbf{10} \quad Root identities}\hfill {\small Indices / 10}\par
+\hyperlink{case4p11}{\textbf{11} \quad Negative exponents}\hfill {\small Indices / 11}\par
+\hyperlink{case4p12}{\textbf{12} \quad Reciprocal bases}\hfill {\small Indices / 12}\par
+\hyperlink{case4p13}{\textbf{13} \quad Exact non-calculator values}\hfill {\small Indices / 13}\par
+\hyperlink{case4p14}{\textbf{14} \quad Power of a fraction}\hfill {\small Indices / 14}\par
+\hyperlink{case4p15}{\textbf{15} \quad Distribute and invert}\hfill {\small Indices / 15}\par
+\hyperlink{case4p16}{\textbf{16} \quad Equate exponents}\hfill {\small Indices / 16}\par
+\hyperlink{case4p17}{\textbf{17} \quad Change the base}\hfill {\small Indices / 17}\par
+\hyperlink{case4p18}{\textbf{18} \quad Rewrite in prime bases}\hfill {\small Indices / 18}\par
+\hyperlink{case4p19}{\textbf{19} \quad Powers of five}\hfill {\small Indices / 19}\par
+\hyperlink{case4p20}{\textbf{20} \quad Unknown base}\hfill {\small Indices / 20}\par
+\hyperlink{case4p21}{\textbf{21} \quad Rational exponents}\hfill {\small Indices / 21}\par
+\hyperlink{case4p22}{\textbf{22} \quad Linear equations in the indices}\hfill {\small Indices / 22}\par
+\hyperlink{case4p23}{\textbf{23} \quad Rearrange an identity}\hfill {\small Indices / 23}\par
+\vfill\tip{Optional source comparison}{Past Paper Penguin, Indices \quad \href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/Q-Index-Laws-Non-Calc.pdf\#page=1}{Questions} \quad \href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/A-Index-Laws-Non-Calc.pdf\#page=1}{Answers}}\par
+\pg{INDICES \quad / \quad 01 \hfill \hyperlink{ix4}{Method index}}{Basic laws}\hypertarget{case4p1}{}
+\sub{Questions}
+1, 5. Evaluate $2^4,9^0$ and simplify $d^8\div d^2$.\par
+6. Simplify $p^2p^4$, $m^{15}\div m^5$ and $(k^3)^5$.\par
+11. Solve $6^p\times6^4=6^{28}$.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{INDICES \quad / \quad 02 \hfill \hyperlink{ix4}{Method index}}{Quotients}\hypertarget{case4p2}{}
+\sub{Questions}
+4. Simplify $a^2\div a^6$ and $a^3a^7/a^4$.\par
+10. Solve $5^w\div5^{13}=25$.\par
+3. Simplify $(x^8y^7)\div(x^{-1}y^3)$.\par
+6. Simplify $y^3\div y^5$ and $7x^0$.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{INDICES \quad / \quad 03 \hfill \hyperlink{ix4}{Method index}}{Coefficients}\hypertarget{case4p3}{}
+\sub{Questions}
+10. Simplify $n^5n^1$ and $8x^6\div2x^2$ (divide the two monomials).\par
+11, 9, 13. Simplify $(3x^3)(4x^4)$, $(4x^4)(5x^5)$ and $8t^8/(4t^4)$.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{INDICES \quad / \quad 04 \hfill \hyperlink{ix4}{Method index}}{Monomial division}\hypertarget{case4p4}{}
+\sub{Question}
+7, 10, 7. Simplify $\dfrac{30t^{30}}{5t^5}$, $\dfrac{18x^{18}}{9x^9}$ and $\dfrac{32g^{32}}{4g^4}$.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{INDICES \quad / \quad 05 \hfill \hyperlink{ix4}{Method index}}{Single powers and roots}\hypertarget{case4p5}{}
+\sub{Questions}
+3. Express $7^5\times7^6$, $7^{15}\div7^5$ and $42+7$ as powers of 7. Simplify $(5x^2\times2xy^4)^3$.\par
+9. Simplify $(3w^3)^3$.\par
+5, 8. Evaluate $64^0,64^{1/3},49^{1/2}$.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{INDICES \quad / \quad 06 \hfill \hyperlink{ix4}{Method index}}{Fractional indices}\hypertarget{case4p6}{}
+\sub{Questions}
+10. Evaluate $16^{1/4}$.\par
+12. Find $k$ if $\sqrt{10^{400}/(10^{220}\times10^{80})}=10^k$.\par
+12, 11. Evaluate $32^{2/5}$ and $64^{2/3}$.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{INDICES \quad / \quad 07 \hfill \hyperlink{ix4}{Method index}}{Taking roots first}\hypertarget{case4p7}{}
+\sub{Questions}
+(b) Find $n$ where $7^n=\sqrt[5]{7}$.\par
+5. Evaluate $4^{3/2}$.\par
+15, 18. Simplify $(3125w^{3125})^{1/5}$ and $(343x^9)^{2/3}$.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{INDICES \quad / \quad 08 \hfill \hyperlink{ix4}{Method index}}{Powers of products}\hypertarget{case4p8}{}
+\sub{Questions}
+17, 22. Simplify $(81x^{12})^{3/4}$ and $(216y^{216})^{2/3}$.\par
+14, 17(a), 21. Simplify $(25x^{16})^{3/2}$, $(64y^{27})^{2/3}$ and $(243y^{10})^{3/5}$.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{INDICES \quad / \quad 09 \hfill \hyperlink{ix4}{Method index}}{Mixed powers}\hypertarget{case4p9}{}
+\sub{Questions}
+21. Simplify $(5x^4)^3$ and $(256x^{256})^{3/8}$.\par
+7. Simplify $15w^{15}/(3w^3)$ and $(125y^6)^{2/3}$.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{INDICES \quad / \quad 10 \hfill \hyperlink{ix4}{Method index}}{Root identities}\hypertarget{case4p10}{}
+\sub{Questions}
+26. For positive variables satisfying $\sqrt[3]{y^2}=\sqrt[6]x$ and $y=\sqrt[n]x$ identically, find $n$.\par
+21. Find $h$ if $\sqrt[5]3=3^h$, then simplify $(4x^3)^3$.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{INDICES \quad / \quad 11 \hfill \hyperlink{ix4}{Method index}}{Negative exponents}\hypertarget{case4p11}{}
+\sub{Questions}
+23. Simplify $(x^2/4)^{3/2}$.\par
+8. Express $4^{-2}$ as a fraction.\par
+15. Solve $4^x=1/64$.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{INDICES \quad / \quad 12 \hfill \hyperlink{ix4}{Method index}}{Reciprocal bases}\hypertarget{case4p12}{}
+\sub{Questions}
+13. Simplify $h^2h^5$ and $(7/x)^{-3}$. Find $p$ in $a^8/a^p=a^2$ as an identity.\par
+8. Evaluate $(1/2)^{-3}$ and $125^{-1/3}$.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{INDICES \quad / \quad 13 \hfill \hyperlink{ix4}{Method index}}{Exact non-calculator values}\hypertarget{case4p13}{}
+\sub{Questions}
+11, 19, 4. Evaluate $4^{-3/2}$, $27^{-2/3}$ and $64^{-2/3}$.\par
+17. Evaluate $125^{2/3}$ and $4^{-5/2}$ without a calculator.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{INDICES \quad / \quad 14 \hfill \hyperlink{ix4}{Method index}}{Power of a fraction}\hypertarget{case4p14}{}
+\sub{Questions}
+20. Simplify $(81x^{16})^{3/4}$ and $(1/y^2)^{-1/2}$.\par
+2. Simplify $p^3p^{11}$, $18m^6/(3m^2)$ and $\left(27x^9y^{27}/64\right)^{-1/3}$.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{INDICES \quad / \quad 15 \hfill \hyperlink{ix4}{Method index}}{Distribute and invert}\hypertarget{case4p15}{}
+\sub{Question}
+9. Simplify $(3x^2y^4)^3$ and $\left(16/(x^{16}y^8)\right)^{-3/2}$. Solve $2^{12}\div2^{k/2}=32$.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{INDICES \quad / \quad 16 \hfill \hyperlink{ix4}{Method index}}{Equate exponents}\hypertarget{case4p16}{}
+\sub{Questions}
+13. Solve $3^{3p}3^{2p}=729$. Simplify $(32x^{10})^{1/5}$ and $(243y^{20})^{2/5}$.\par
+6. Solve $2^6/4^p=2^7$.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{INDICES \quad / \quad 17 \hfill \hyperlink{ix4}{Method index}}{Change the base}\hypertarget{case4p17}{}
+\sub{Questions}
+11. Simplify $(4ab^5)^4$. Solve $2p^{1/3}=6$ and $81^2/3^t=9$.\par
+17. Solve $3^x=27^{x+2}$.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{INDICES \quad / \quad 18 \hfill \hyperlink{ix4}{Method index}}{Rewrite in prime bases}\hypertarget{case4p18}{}
+\sub{Questions}
+16. Solve $8^{4/3}=32^x$.\par
+13. Write $243\times27^{2n}$ as a single power of 3.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{INDICES \quad / \quad 19 \hfill \hyperlink{ix4}{Method index}}{Powers of five}\hypertarget{case4p19}{}
+\sub{Question}
+18. Simplify $(4xy^2)^3$. Find $k$ if $25=125^k$.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{INDICES \quad / \quad 20 \hfill \hyperlink{ix4}{Method index}}{Unknown base}\hypertarget{case4p20}{}
+\sub{Questions}
+25. Find the positive $m$ satisfying $m^{-1/4}=27m^{-1}$.\par
+(d) Five equal terms $5^n$ add to $5^m$. Express $m$ in terms of $n$.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{INDICES \quad / \quad 21 \hfill \hyperlink{ix4}{Method index}}{Rational exponents}\hypertarget{case4p21}{}
+\sub{Question}
+22. Simplify $x^{2/3}/x^{8/3}$. Solve $16=64^k$ and $3^{3x}(1/9)^{4-3x}=3$.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{INDICES \quad / \quad 22 \hfill \hyperlink{ix4}{Method index}}{Linear equations in the indices}\hypertarget{case4p22}{}
+\sub{Questions}
+21. If $16^{5m}/4=64^{2n}$, express $m$ in terms of $n$.\par
+(b) Solve $16^x(1/2)^x=4^{x+3}$.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{INDICES \quad / \quad 23 \hfill \hyperlink{ix4}{Method index}}{Rearrange an identity}\hypertarget{case4p23}{}
+\sub{Question}
+(e) Given $3^{2x-1}=\dfrac{1}{9^x}3^{2y-x}$, make $y$ the subject.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{05 / STRAIGHT LINES}{Methods by source page}\hypertarget{ch05}{}\pdfbookmark[0]{Linear and quadratic graphs}{top05}\pdfbookmark[1]{Straight lines - methods}{m10}\hypertarget{ix10}{}Select a title to open its offline exercise. The left column identifies the page of the original booklet. Repeated question numbers are local to each extract.\par
+\hyperlink{case10p1}{\textbf{01} \quad Parallelogram}\hfill {\small Straight lines / 1}\par
+\hyperlink{case10p2}{\textbf{02} \quad Rectangles and crossing}\hfill {\small Straight lines / 2}\par
+\hyperlink{case10p3}{\textbf{03} \quad Gradient and intercept}\hfill {\small Straight lines / 3}\par
+\hyperlink{case10p4}{\textbf{04} \quad Rearranging a line}\hfill {\small Straight lines / 4}\par
+\hyperlink{case10p5}{\textbf{05} \quad Unknown coordinates}\hfill {\small Straight lines / 5}\par
+\hyperlink{case10p6}{\textbf{06} \quad Perpendicular gradients}\hfill {\small Straight lines / 6}\par
+\hyperlink{case10p7}{\textbf{07} \quad Intercepts and normals}\hfill {\small Straight lines / 7}\par
+\hyperlink{case10p8}{\textbf{08} \quad Prepare the grid}\hfill {\small Straight lines / 8}\par
+\hyperlink{case10p9}{\textbf{09} \quad Two equations}\hfill {\small Straight lines / 9}\par
+\hyperlink{case10p10}{\textbf{10} \quad Distance and normal}\hfill {\small Straight lines / 10}\par
+\hyperlink{case10p11}{\textbf{11} \quad Read a grid}\hfill {\small Straight lines / 11}\par
+\hyperlink{case10p12}{\textbf{12} \quad Integer coefficients}\hfill {\small Straight lines / 12}\par
+\hyperlink{case10p13}{\textbf{13} \quad Perpendicular bisector}\hfill {\small Straight lines / 13}\par
+\hyperlink{case10p14}{\textbf{14} \quad Parallel and bisecting}\hfill {\small Straight lines / 14}\par
+\hyperlink{case10p15}{\textbf{15} \quad Recover an endpoint}\hfill {\small Straight lines / 15}\par
+\hyperlink{case10p16}{\textbf{16} \quad Midpoint and gradient}\hfill {\small Straight lines / 16}\par
+\hyperlink{case10p17}{\textbf{17} \quad Normal at an endpoint}\hfill {\small Straight lines / 17}\par
+\hyperlink{case10p18}{\textbf{18} \quad Rhombus diagonals}\hfill {\small Straight lines / 18}\par
+\hyperlink{case10p19}{\textbf{19} \quad Kite and intersection}\hfill {\small Straight lines / 19}\par
+\hyperlink{case10p20}{\textbf{20} \quad Perpendicular foot}\hfill {\small Straight lines / 20}\par
+\vfill\tip{Optional source comparison}{Past Paper Penguin, Straight lines \quad \href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/Q-Straight-Line-Graphs.pdf\#page=1}{Questions} \quad \href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/A-Straight-Line-Graphs.pdf\#page=1}{Answers}}\par
+\pg{STRAIGHT LINES \quad / \quad 01 \hfill \hyperlink{ix10}{Method index}}{Parallelogram}\hypertarget{case10p1}{}
+\sub{Question}
+1. Three consecutive vertices of parallelogram $ABCD$ are $A(-7,5),B(-1,1),C(3,3)$. Find D.\par
+\begin{center}\begin{tikzpicture}[font=\small,line join=round,line cap=round]\draw[step=.5,ink!20] (-4,0) grid (2,4);\draw[->](-4,0)--(2.3,0)node[right]{$x$};\draw[->](0,0)--(0,4.2)node[above]{$y$};\draw[sea,thick](-3.5,2.5)node[above]{$A$}--(-.5,.5)node[below]{$B$}--(1.5,1.5)node[right]{$C$};\end{tikzpicture}\end{center}
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{STRAIGHT LINES \quad / \quad 02 \hfill \hyperlink{ix10}{Method index}}{Rectangles and crossing}\hypertarget{case10p2}{}
+\sub{Questions}
+5. Three congruent rectangles are rotated through quarter-turns as drawn. The first has opposite corners $A(2,5),B(4,1.5)$. Find the marked corners C and D.\par
+9. Find the intersection of $y=2x-5$ with $y=3$.\par
+\begin{center}\begin{tikzpicture}[font=\small,line join=round,line cap=round]\draw[thick,sea](0,0)rectangle(1.6,2.8) (1.6,1.2)rectangle(4.4,2.8) (4.4,1.2)rectangle(6,4);\node[left]at(0,2.8){$A$};\node[below]at(1.6,0){$B$};\node[below]at(4.4,1.2){$C$};\node[right]at(6,4){$D$};\end{tikzpicture}\end{center}
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{STRAIGHT LINES \quad / \quad 03 \hfill \hyperlink{ix10}{Method index}}{Gradient and intercept}\hypertarget{case10p3}{}
+\sub{Questions}
+5. Give the gradient and vertical intercept of $y=5x+7$.\par
+10, 16. Find the line in slope-intercept form for each pair $(-1,13),(3,1)$ and $(5,7),(9,-1)$.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{STRAIGHT LINES \quad / \quad 04 \hfill \hyperlink{ix10}{Method index}}{Rearranging a line}\hypertarget{case10p4}{}
+\sub{Questions}
+9. For $3x-8y+20=0$ find the gradient and the point on the vertical axis.\par
+18. Find $y=mx+c$ through $(2,-2),(3,10)$.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{STRAIGHT LINES \quad / \quad 05 \hfill \hyperlink{ix10}{Method index}}{Unknown coordinates}\hypertarget{case10p5}{}
+\sub{Questions}
+24. Points $(a,12)$ and $(b,27)$ define a line of gradient 3. Find the midpoint height and express $a$ in terms of $b$.\par
+14. Find the gradient perpendicular to $8y+4x=5$.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{STRAIGHT LINES \quad / \quad 06 \hfill \hyperlink{ix10}{Method index}}{Perpendicular gradients}\hypertarget{case10p6}{}
+\sub{Questions}
+15. Find the line through $(3,16),(8,31)$ and the gradient perpendicular to $y=0.5x-11$.\par
+17. Find the gradient perpendicular to $3y=4x-5$.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{STRAIGHT LINES \quad / \quad 07 \hfill \hyperlink{ix10}{Method index}}{Intercepts and normals}\hypertarget{case10p7}{}
+\sub{Questions}
+12. For $y=5x+12$ find the gradient, horizontal intercept and perpendicular gradient $k$.\par
+11. Find the line perpendicular to $y=4-5x$ through $(0,6)$.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{STRAIGHT LINES \quad / \quad 08 \hfill \hyperlink{ix10}{Method index}}{Prepare the grid}\hypertarget{case10p8}{}
+\sub{Question}
+16. On a grid mark $A(-6,5)$ and $B(-2,-3)$. Join them and record the horizontal and vertical changes from A to B. Use this construction for the next question.\par
+\par\centerline{\begin{tikzpicture}[font=\scriptsize]\draw[ink!30](0,0)rectangle(10,4.2);\draw[ink!17] (0.000,0)--(0.000,4.2);\node[below]at(0.000,0){-8};\draw[ink!17] (1.000,0)--(1.000,4.2);\node[below]at(1.000,0){-7};\draw[ink!17] (2.000,0)--(2.000,4.2);\node[below]at(2.000,0){-6};\draw[ink!17] (3.000,0)--(3.000,4.2);\node[below]at(3.000,0){-5};\draw[ink!17] (4.000,0)--(4.000,4.2);\node[below]at(4.000,0){-4};\draw[ink!17] (5.000,0)--(5.000,4.2);\node[below]at(5.000,0){-3};\draw[ink!17] (6.000,0)--(6.000,4.2);\node[below]at(6.000,0){-2};\draw[ink!17] (7.000,0)--(7.000,4.2);\node[below]at(7.000,0){-1};\draw[ink!17] (8.000,0)--(8.000,4.2);\node[below]at(8.000,0){0};\draw[ink!17] (9.000,0)--(9.000,4.2);\node[below]at(9.000,0){1};\draw[ink!17] (10.000,0)--(10.000,4.2);\node[below]at(10.000,0){2};\draw[ink!17](0,0.000)--(10,0.000);\node[left]at(0,0.000){-8};\draw[ink!17](0,1.200)--(10,1.200);\node[left]at(0,1.200){-4};\draw[ink!17](0,2.400)--(10,2.400);\node[left]at(0,2.400){0};\draw[ink!17](0,3.600)--(10,3.600);\node[left]at(0,3.600){4};\draw[->](0,2.400)--(10.12,2.400)node[right]{$x$};\draw[->](8.000,0)--(8.000,4.3)node[above]{$y$};\fill(2,3.9)circle(1.7pt)node[right]{A};\fill(6,1.5)circle(1.7pt)node[right]{B};\clip (0,0)rectangle(10,4.2);\end{tikzpicture}}\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{STRAIGHT LINES \quad / \quad 09 \hfill \hyperlink{ix10}{Method index}}{Two equations}\hypertarget{case10p9}{}
+\sub{Question}
+16. Given $A(-6,5),B(-2,-3)$, find (a) the equation of AB and (b) the line perpendicular to AB through the origin.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{STRAIGHT LINES \quad / \quad 10 \hfill \hyperlink{ix10}{Method index}}{Distance and normal}\hypertarget{case10p10}{}
+\sub{Question}
+16. Find the distance between $A(7,2)$ and $B(-5,8)$. Find the equation perpendicular to AB through $(-1,3)$.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{STRAIGHT LINES \quad / \quad 11 \hfill \hyperlink{ix10}{Method index}}{Read a grid}\hypertarget{case10p11}{}
+\sub{Question}
+16. A line passes through $(0,2)$ and $(4,-1)$ as drawn. Read its gradient and find its equation. Find the perpendicular through $(12,-7)$.\par
+\par\centerline{\begin{tikzpicture}[font=\scriptsize]\draw[ink!30](0,0)rectangle(10,4.2);\draw[ink!17] (0.000,0)--(0.000,4.2);\node[below]at(0.000,0){-3};\draw[ink!17] (1.111,0)--(1.111,4.2);\node[below]at(1.111,0){-2};\draw[ink!17] (2.222,0)--(2.222,4.2);\node[below]at(2.222,0){-1};\draw[ink!17] (3.333,0)--(3.333,4.2);\node[below]at(3.333,0){0};\draw[ink!17] (4.444,0)--(4.444,4.2);\node[below]at(4.444,0){1};\draw[ink!17] (5.556,0)--(5.556,4.2);\node[below]at(5.556,0){2};\draw[ink!17] (6.667,0)--(6.667,4.2);\node[below]at(6.667,0){3};\draw[ink!17] (7.778,0)--(7.778,4.2);\node[below]at(7.778,0){4};\draw[ink!17] (8.889,0)--(8.889,4.2);\node[below]at(8.889,0){5};\draw[ink!17] (10.000,0)--(10.000,4.2);\node[below]at(10.000,0){6};\draw[ink!17](0,0.525)--(10,0.525);\node[left]at(0,0.525){-2};\draw[ink!17](0,1.575)--(10,1.575);\node[left]at(0,1.575){0};\draw[ink!17](0,2.625)--(10,2.625);\node[left]at(0,2.625){2};\draw[ink!17](0,3.675)--(10,3.675);\node[left]at(0,3.675){4};\draw[->](0,1.575)--(10.12,1.575)node[right]{$x$};\draw[->](3.333,0)--(3.333,4.3)node[above]{$y$};\clip (0,0)rectangle(10,4.2);\draw[sea,very thick](0.000,3.806)--(10.000,0.263);\end{tikzpicture}}\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{STRAIGHT LINES \quad / \quad 12 \hfill \hyperlink{ix10}{Method index}}{Integer coefficients}\hypertarget{case10p12}{}
+\sub{Questions}
+9. Find the perpendicular at $A(1,3)$ to the line joining A to $B(3,-7)$. Use integer form $py+qx=r$.\par
+26. Find the perpendicular bisector of the segment from $(6,1)$ to $(2,7)$.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{STRAIGHT LINES \quad / \quad 13 \hfill \hyperlink{ix10}{Method index}}{Perpendicular bisector}\hypertarget{case10p13}{}
+\sub{Question}
+13. Write the perpendicular bisector of the segment from $(1,7)$ to $(4,1)$ as $y=mx+c$.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{STRAIGHT LINES \quad / \quad 14 \hfill \hyperlink{ix10}{Method index}}{Parallel and bisecting}\hypertarget{case10p14}{}
+\sub{Question}
+(b) Let $P(-3,8)$ and $Q(9,-2)$. Find the parallel to PQ through $(6,-1)$ and the perpendicular bisector of PQ.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{STRAIGHT LINES \quad / \quad 15 \hfill \hyperlink{ix10}{Method index}}{Recover an endpoint}\hypertarget{case10p15}{}
+\sub{Question}
+8. The midpoint of AB is $M(12,7)$ and $A=(2,3)$. Find B and prove that the perpendicular bisector has equation $2y+5x=74$.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{STRAIGHT LINES \quad / \quad 16 \hfill \hyperlink{ix10}{Method index}}{Midpoint and gradient}\hypertarget{case10p16}{}
+\sub{Question}
+15. For $C(5,-1)$ and $D(13,15)$ find the midpoint, gradient and perpendicular bisector of CD.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{STRAIGHT LINES \quad / \quad 17 \hfill \hyperlink{ix10}{Method index}}{Normal at an endpoint}\hypertarget{case10p17}{}
+\sub{Questions}
+10. For $A(-5,7),C(1,-2)$ find midpoint B and the perpendicular to AC through C.\par
+14. Find the perpendicular to $2y=5-x$ through $(2,3)$.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{STRAIGHT LINES \quad / \quad 18 \hfill \hyperlink{ix10}{Method index}}{Rhombus diagonals}\hypertarget{case10p18}{}
+\sub{Question}
+10. Rhombus ABCD has $A(-3,10)$ and $C(4,-4)$. Find AC, prove that $AC$ lies on $y=-2x+4$, then find the line BD.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{STRAIGHT LINES \quad / \quad 19 \hfill \hyperlink{ix10}{Method index}}{Kite and intersection}\hypertarget{case10p19}{}
+\sub{Questions}
+16. The diagonals of a kite meet at $(-2,-5)$. One lies on $y=4x+3$. Find the other.\par
+24. A perpendicular from $(2,3)$ meets $y=x/3+1$ at P. Find P.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{STRAIGHT LINES \quad / \quad 20 \hfill \hyperlink{ix10}{Method index}}{Perpendicular foot}\hypertarget{case10p20}{}
+\sub{Question}
+16. Let $A(2,3),B(6,5),D(2,5.5)$. Point C lies on AB and $CD\perp AB$. Find C.\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{05 / PLOTTING}{Methods by source page}\pdfbookmark[1]{Plotting - methods}{m12}\hypertarget{ix12}{}Select a title to open its offline exercise. The left column identifies the page of the original booklet. Repeated question numbers are local to each extract.\par
+\hyperlink{case12p1}{\textbf{01} \quad Two lines}\hfill {\small Plotting / 1}\par
+\hyperlink{case12p2}{\textbf{02} \quad Cubic against a line}\hfill {\small Plotting / 2}\par
+\hyperlink{case12p3}{\textbf{03} \quad Cubic table}\hfill {\small Plotting / 3}\par
+\hyperlink{case12p4}{\textbf{04} \quad Shifted reciprocal}\hfill {\small Plotting / 4}\par
+\hyperlink{case12p5}{\textbf{05} \quad Exponential and parabola}\hfill {\small Plotting / 5}\par
+\hyperlink{case12p6}{\textbf{06} \quad Three crossings}\hfill {\small Plotting / 6}\par
+\hyperlink{case12p7}{\textbf{07} \quad Discontinuous graph}\hfill {\small Plotting / 7}\par
+\hyperlink{case12p8}{\textbf{08} \quad Reciprocal minus a line}\hfill {\small Plotting / 8}\par
+\hyperlink{case12p9}{\textbf{09} \quad Construct the curve}\hfill {\small Plotting / 9}\par
+\hyperlink{case12p10}{\textbf{10} \quad Two auxiliary lines}\hfill {\small Plotting / 10}\par
+\hyperlink{case12p11}{\textbf{11} \quad Restricted branches}\hfill {\small Plotting / 11}\par
+\hyperlink{case12p12}{\textbf{12} \quad Translated exponential}\hfill {\small Plotting / 12}\par
+\hyperlink{case12p13}{\textbf{13} \quad Quadratic and line}\hfill {\small Plotting / 13}\par
+\hyperlink{case12p14}{\textbf{14} \quad Horizontal slices}\hfill {\small Plotting / 14}\par
+\hyperlink{case12p15}{\textbf{15} \quad Decay and range}\hfill {\small Plotting / 15}\par
+\hyperlink{case12p16}{\textbf{16} \quad Cubic levels}\hfill {\small Plotting / 16}\par
+\hyperlink{case12p17}{\textbf{17} \quad Count every crossing}\hfill {\small Plotting / 17}\par
+\hyperlink{case12p18}{\textbf{18} \quad Largest integer level}\hfill {\small Plotting / 18}\par
+\hyperlink{case12p19}{\textbf{19} \quad Opposite branches}\hfill {\small Plotting / 19}\par
+\hyperlink{case12p20}{\textbf{20} \quad Levels and sloping lines}\hfill {\small Plotting / 20}\par
+\hyperlink{case12p21}{\textbf{21} \quad Two local minima}\hfill {\small Plotting / 21}\par
+\hyperlink{case12p22}{\textbf{22} \quad Restrict the solutions}\hfill {\small Plotting / 22}\par
+\vfill\tip{Optional source comparison}{Past Paper Penguin, Plotting \quad \href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/Q-Plotting-Graphs.pdf\#page=1}{Questions} \quad \href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/A-Plotting-Graphs.pdf\#page=1}{Answers}}\par
+\pg{PLOTTING \quad / \quad 01 \hfill \hyperlink{ix12}{Method index}}{Two lines}\hypertarget{case12p1}{}
+\sub{Question}
+6. Start with $x+y=7$ on $0\le x\le8$. Draw $y=2x+1$ and solve the two equations graphically.\par
+\par\centerline{\begin{tikzpicture}[font=\scriptsize]\draw[ink!30](0,0)rectangle(10,4.2);\draw[ink!17] (0.000,0)--(0.000,4.2);\node[below]at(0.000,0){-1};\draw[ink!17] (1.111,0)--(1.111,4.2);\node[below]at(1.111,0){0};\draw[ink!17] (2.222,0)--(2.222,4.2);\node[below]at(2.222,0){1};\draw[ink!17] (3.333,0)--(3.333,4.2);\node[below]at(3.333,0){2};\draw[ink!17] (4.444,0)--(4.444,4.2);\node[below]at(4.444,0){3};\draw[ink!17] (5.556,0)--(5.556,4.2);\node[below]at(5.556,0){4};\draw[ink!17] (6.667,0)--(6.667,4.2);\node[below]at(6.667,0){5};\draw[ink!17] (7.778,0)--(7.778,4.2);\node[below]at(7.778,0){6};\draw[ink!17] (8.889,0)--(8.889,4.2);\node[below]at(8.889,0){7};\draw[ink!17] (10.000,0)--(10.000,4.2);\node[below]at(10.000,0){8};\draw[ink!17](0,0.420)--(10,0.420);\node[left]at(0,0.420){0};\draw[ink!17](0,1.260)--(10,1.260);\node[left]at(0,1.260){2};\draw[ink!17](0,2.100)--(10,2.100);\node[left]at(0,2.100){4};\draw[ink!17](0,2.940)--(10,2.940);\node[left]at(0,2.940){6};\draw[ink!17](0,3.780)--(10,3.780);\node[left]at(0,3.780){8};\draw[->](0,0.420)--(10.12,0.420)node[right]{$x$};\draw[->](1.111,0)--(1.111,4.3)node[above]{$y$};\clip (0,0)rectangle(10,4.2);\draw[sea,very thick](0.000,3.780)--(10.000,0.000);\end{tikzpicture}}\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{PLOTTING \quad / \quad 02 \hfill \hyperlink{ix12}{Method index}}{Cubic against a line}\hypertarget{case12p2}{}
+\sub{Question}
+18. Given $f(x)=x^3+4x^2-2$ on $[-3,1.5]$, use a straight line to solve $x^3+4x^2-2=2x$ on that interval.\par
+\par\centerline{\begin{tikzpicture}[font=\scriptsize]\draw[ink!30](0,0)rectangle(10,4.2);\draw[ink!17] (0.000,0)--(0.000,4.2);\node[below]at(0.000,0){-3};\draw[ink!17] (1.111,0)--(1.111,4.2);\node[below]at(1.111,0){-2.5};\draw[ink!17] (2.222,0)--(2.222,4.2);\node[below]at(2.222,0){-2};\draw[ink!17] (3.333,0)--(3.333,4.2);\node[below]at(3.333,0){-1.5};\draw[ink!17] (4.444,0)--(4.444,4.2);\node[below]at(4.444,0){-1};\draw[ink!17] (5.556,0)--(5.556,4.2);\node[below]at(5.556,0){-0.5};\draw[ink!17] (6.667,0)--(6.667,4.2);\node[below]at(6.667,0){0};\draw[ink!17] (7.778,0)--(7.778,4.2);\node[below]at(7.778,0){0.5};\draw[ink!17] (8.889,0)--(8.889,4.2);\node[below]at(8.889,0){1};\draw[ink!17] (10.000,0)--(10.000,4.2);\node[below]at(10.000,0){1.5};\draw[ink!17](0,0.382)--(10,0.382);\node[left]at(0,0.382){-2};\draw[ink!17](0,1.145)--(10,1.145);\node[left]at(0,1.145){0};\draw[ink!17](0,1.909)--(10,1.909);\node[left]at(0,1.909){2};\draw[ink!17](0,2.673)--(10,2.673);\node[left]at(0,2.673){4};\draw[ink!17](0,3.436)--(10,3.436);\node[left]at(0,3.436){6};\draw[ink!17](0,4.200)--(10,4.200);\node[left]at(0,4.200){8};\draw[->](0,1.145)--(10.12,1.145)node[right]{$x$};\draw[->](6.667,0)--(6.667,4.3)node[above]{$y$};\clip (0,0)rectangle(10,4.2);\draw[sea,very thick](0.000,3.818)--(0.139,3.882)--(0.278,3.932)--(0.417,3.968)--(0.556,3.991)--(0.694,4.001)--(0.833,3.999)--(0.972,3.986)--(1.111,3.961)--(1.250,3.926)--(1.389,3.882)--(1.528,3.827)--(1.667,3.764)--(1.806,3.693)--(1.944,3.615)--(2.083,3.529)--(2.222,3.436)--(2.361,3.338)--(2.500,3.234)--(2.639,3.126)--(2.778,3.013)--(2.917,2.896)--(3.056,2.776)--(3.194,2.654)--(3.333,2.530)--(3.472,2.404)--(3.611,2.277)--(3.750,2.149)--(3.889,2.022)--(4.028,1.896)--(4.167,1.771)--(4.306,1.648)--(4.444,1.527)--(4.583,1.410)--(4.722,1.295)--(4.861,1.185)--(5.000,1.080)--(5.139,0.980)--(5.278,0.885)--(5.417,0.797)--(5.556,0.716)--(5.694,0.642)--(5.833,0.576)--(5.972,0.519)--(6.111,0.471)--(6.250,0.433)--(6.389,0.405)--(6.528,0.388)--(6.667,0.382)--(6.806,0.388)--(6.944,0.406)--(7.083,0.438)--(7.222,0.483)--(7.361,0.543)--(7.500,0.617)--(7.639,0.706)--(7.778,0.811)--(7.917,0.933)--(8.056,1.072)--(8.194,1.228)--(8.333,1.402)--(8.472,1.595)--(8.611,1.807)--(8.750,2.039)--(8.889,2.291)--(9.028,2.564)--(9.167,2.858)--(9.306,3.175)--(9.444,3.514)--(9.583,3.876)--(9.722,4.262)--(9.861,4.672)--(10.000,5.107);\end{tikzpicture}}\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{PLOTTING \quad / \quad 03 \hfill \hyperlink{ix12}{Method index}}{Cubic table}\hypertarget{case12p3}{}
+\sub{Question}
+2. Complete the table for $y=x^3+4x^2-4$ and draw the curve from $-4.5$ to 1.5.\par
+\par\smallskip\centerline{\begingroup\small\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.3}\begin{tabular}{c|cccccccc}$x$&$-4.5$&$-4$&$-3$&$-2$&$-1$&$0$&$1$&$1.5$\\\hline $y$&$-14.1$&\rule{5mm}{0.3pt}&$5$&$4$&\rule{5mm}{0.3pt}&$-4$&$1$&$8.4$\\\end{tabular}\endgroup}\par
+\par\centerline{\begin{tikzpicture}[font=\scriptsize]\draw[ink!30](0,0)rectangle(10,4.2);\draw[ink!17] (0.833,0)--(0.833,4.2);\node[below]at(0.833,0){-4};\draw[ink!17] (2.500,0)--(2.500,4.2);\node[below]at(2.500,0){-3};\draw[ink!17] (4.167,0)--(4.167,4.2);\node[below]at(4.167,0){-2};\draw[ink!17] (5.833,0)--(5.833,4.2);\node[below]at(5.833,0){-1};\draw[ink!17] (7.500,0)--(7.500,4.2);\node[below]at(7.500,0){0};\draw[ink!17] (9.167,0)--(9.167,4.2);\node[below]at(9.167,0){1};\draw[ink!17](0,0.000)--(10,0.000);\node[left]at(0,0.000){-15};\draw[ink!17](0,0.840)--(10,0.840);\node[left]at(0,0.840){-10};\draw[ink!17](0,1.680)--(10,1.680);\node[left]at(0,1.680){-5};\draw[ink!17](0,2.520)--(10,2.520);\node[left]at(0,2.520){0};\draw[ink!17](0,3.360)--(10,3.360);\node[left]at(0,3.360){5};\draw[ink!17](0,4.200)--(10,4.200);\node[left]at(0,4.200){10};\draw[->](0,2.520)--(10.12,2.520)node[right]{$x$};\draw[->](7.500,0)--(7.500,4.3)node[above]{$y$};\clip (0,0)rectangle(10,4.2);\end{tikzpicture}}\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{PLOTTING \quad / \quad 04 \hfill \hyperlink{ix12}{Method index}}{Shifted reciprocal}\hypertarget{case12p4}{}
+\sub{Question}
+15. For $y=2/x-1$, find the horizontal-axis crossing and both asymptotes. Draw a straight line to solve $2/x-x-1=0$.\par
+\par\centerline{\begin{tikzpicture}[font=\scriptsize]\draw[ink!30](0,0)rectangle(10,4.2);\draw[ink!17] (0.000,0)--(0.000,4.2);\node[below]at(0.000,0){-8};\draw[ink!17] (1.250,0)--(1.250,4.2);\node[below]at(1.250,0){-6};\draw[ink!17] (2.500,0)--(2.500,4.2);\node[below]at(2.500,0){-4};\draw[ink!17] (3.750,0)--(3.750,4.2);\node[below]at(3.750,0){-2};\draw[ink!17] (5.000,0)--(5.000,4.2);\node[below]at(5.000,0){0};\draw[ink!17] (6.250,0)--(6.250,4.2);\node[below]at(6.250,0){2};\draw[ink!17] (7.500,0)--(7.500,4.2);\node[below]at(7.500,0){4};\draw[ink!17] (8.750,0)--(8.750,4.2);\node[below]at(8.750,0){6};\draw[ink!17] (10.000,0)--(10.000,4.2);\node[below]at(10.000,0){8};\draw[ink!17](0,0.420)--(10,0.420);\node[left]at(0,0.420){-4};\draw[ink!17](0,1.260)--(10,1.260);\node[left]at(0,1.260){-2};\draw[ink!17](0,2.100)--(10,2.100);\node[left]at(0,2.100){0};\draw[ink!17](0,2.940)--(10,2.940);\node[left]at(0,2.940){2};\draw[ink!17](0,3.780)--(10,3.780);\node[left]at(0,3.780){4};\draw[->](0,2.100)--(10.12,2.100)node[right]{$x$};\draw[->](5.000,0)--(5.000,4.3)node[above]{$y$};\clip (0,0)rectangle(10,4.2);\draw[sea,very thick](0.000,1.575)--(0.069,1.574)--(0.138,1.572)--(0.207,1.570)--(0.276,1.569)--(0.345,1.567)--(0.414,1.566)--(0.483,1.564)--(0.552,1.562)--(0.621,1.560)--(0.691,1.558)--(0.760,1.556)--(0.829,1.554)--(0.898,1.552)--(0.967,1.550)--(1.036,1.548)--(1.105,1.545)--(1.174,1.543)--(1.243,1.540)--(1.312,1.538)--(1.381,1.535)--(1.450,1.532)--(1.519,1.529)--(1.588,1.526)--(1.657,1.523)--(1.726,1.520)--(1.795,1.516)--(1.864,1.513)--(1.934,1.509)--(2.003,1.505)--(2.072,1.501)--(2.141,1.496)--(2.210,1.492)--(2.279,1.487)--(2.348,1.482)--(2.417,1.477)--(2.486,1.471)--(2.555,1.465)--(2.624,1.459)--(2.693,1.452)--(2.762,1.445)--(2.831,1.438)--(2.900,1.430)--(2.969,1.421)--(3.038,1.412)--(3.107,1.403)--(3.176,1.392)--(3.246,1.381)--(3.315,1.369)--(3.384,1.355)--(3.453,1.341)--(3.522,1.325)--(3.591,1.307)--(3.660,1.288)--(3.729,1.267)--(3.798,1.243)--(3.867,1.217)--(3.936,1.187)--(4.005,1.152)--(4.074,1.113)--(4.143,1.067)--(4.212,1.014)--(4.281,0.949)--(4.350,0.872)--(4.419,0.776)--(4.488,0.654)--(4.558,0.493)--(4.627,0.274)--(4.696,-0.045)--(4.765,-0.551)--(4.834,-1.478)--(4.903,-3.722)--(4.972,-4.000);\draw[sea,very thick](5.028,8.200)--(5.097,7.082)--(5.166,4.838)--(5.235,3.911)--(5.304,3.405)--(5.373,3.086)--(5.442,2.867)--(5.512,2.706)--(5.581,2.584)--(5.650,2.488)--(5.719,2.411)--(5.788,2.346)--(5.857,2.293)--(5.926,2.247)--(5.995,2.208)--(6.064,2.173)--(6.133,2.143)--(6.202,2.117)--(6.271,2.093)--(6.340,2.072)--(6.409,2.053)--(6.478,2.035)--(6.547,2.019)--(6.616,2.005)--(6.685,1.991)--(6.754,1.979)--(6.824,1.968)--(6.893,1.957)--(6.962,1.948)--(7.031,1.939)--(7.100,1.930)--(7.169,1.922)--(7.238,1.915)--(7.307,1.908)--(7.376,1.901)--(7.445,1.895)--(7.514,1.889)--(7.583,1.883)--(7.652,1.878)--(7.721,1.873)--(7.790,1.868)--(7.859,1.864)--(7.928,1.859)--(7.997,1.855)--(8.066,1.851)--(8.136,1.847)--(8.205,1.844)--(8.274,1.840)--(8.343,1.837)--(8.412,1.834)--(8.481,1.831)--(8.550,1.828)--(8.619,1.825)--(8.688,1.822)--(8.757,1.820)--(8.826,1.817)--(8.895,1.815)--(8.964,1.812)--(9.033,1.810)--(9.102,1.808)--(9.171,1.806)--(9.240,1.804)--(9.309,1.802)--(9.379,1.800)--(9.448,1.798)--(9.517,1.796)--(9.586,1.794)--(9.655,1.793)--(9.724,1.791)--(9.793,1.790)--(9.862,1.788)--(9.931,1.786)--(10.000,1.785);\end{tikzpicture}}\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{PLOTTING \quad / \quad 05 \hfill \hyperlink{ix12}{Method index}}{Exponential and parabola}\hypertarget{case12p5}{}
+\sub{Question}
+2. Complete both tables and draw $2^x$ and $14-x^2$ for $0\le x\le4$. Use them to solve $2^x=12$ and $2^x=14-x^2$.\par
+\par\smallskip\centerline{\begingroup\small\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.3}\begin{tabular}{c|ccccc}$x$&$0$&$1$&$2$&$3$&$4$\\\hline $2^x$&\rule{5mm}{0.3pt}&$2$&$4$&$8$&\rule{5mm}{0.3pt}\\$14-x^2$&\rule{5mm}{0.3pt}&$13$&$10$&$5$&\rule{5mm}{0.3pt}\\\end{tabular}\endgroup}\par
+\par\centerline{\begin{tikzpicture}[font=\scriptsize]\draw[ink!30](0,0)rectangle(10,4.2);\draw[ink!17] (0.000,0)--(0.000,4.2);\node[below]at(0.000,0){0};\draw[ink!17] (1.250,0)--(1.250,4.2);\node[below]at(1.250,0){0.5};\draw[ink!17] (2.500,0)--(2.500,4.2);\node[below]at(2.500,0){1};\draw[ink!17] (3.750,0)--(3.750,4.2);\node[below]at(3.750,0){1.5};\draw[ink!17] (5.000,0)--(5.000,4.2);\node[below]at(5.000,0){2};\draw[ink!17] (6.250,0)--(6.250,4.2);\node[below]at(6.250,0){2.5};\draw[ink!17] (7.500,0)--(7.500,4.2);\node[below]at(7.500,0){3};\draw[ink!17] (8.750,0)--(8.750,4.2);\node[below]at(8.750,0){3.5};\draw[ink!17] (10.000,0)--(10.000,4.2);\node[below]at(10.000,0){4};\draw[ink!17](0,0.442)--(10,0.442);\node[left]at(0,0.442){0};\draw[ink!17](0,1.326)--(10,1.326);\node[left]at(0,1.326){4};\draw[ink!17](0,2.211)--(10,2.211);\node[left]at(0,2.211){8};\draw[ink!17](0,3.095)--(10,3.095);\node[left]at(0,3.095){12};\draw[ink!17](0,3.979)--(10,3.979);\node[left]at(0,3.979){16};\draw[->](0,0.442)--(10.12,0.442)node[right]{$x$};\draw[->](0.000,0)--(0.000,4.3)node[above]{$y$};\clip (0,0)rectangle(10,4.2);\end{tikzpicture}}\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{PLOTTING \quad / \quad 06 \hfill \hyperlink{ix12}{Method index}}{Three crossings}\hypertarget{case12p6}{}
+\sub{Question}
+14. Tabulate and draw $5x^2-x^3-4$ for $-2\le x\le5$. Add a line to solve $x^3-5x^2-x+14=0$.\par
+\par\smallskip\centerline{\begingroup\small\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.3}\begin{tabular}{c|cccccccc}$x$&$-2$&$-1$&$0$&$1$&$2$&$3$&$4$&$5$\\\hline $y$&$24$&\rule{5mm}{0.3pt}&$-4$&\rule{5mm}{0.3pt}&$8$&$14$&\rule{5mm}{0.3pt}&$-4$\\\end{tabular}\endgroup}\par
+\par\centerline{\begin{tikzpicture}[font=\scriptsize]\draw[ink!30](0,0)rectangle(10,4.2);\draw[ink!17] (0.000,0)--(0.000,4.2);\node[below]at(0.000,0){-2};\draw[ink!17] (1.429,0)--(1.429,4.2);\node[below]at(1.429,0){-1};\draw[ink!17] (2.857,0)--(2.857,4.2);\node[below]at(2.857,0){0};\draw[ink!17] (4.286,0)--(4.286,4.2);\node[below]at(4.286,0){1};\draw[ink!17] (5.714,0)--(5.714,4.2);\node[below]at(5.714,0){2};\draw[ink!17] (7.143,0)--(7.143,4.2);\node[below]at(7.143,0){3};\draw[ink!17] (8.571,0)--(8.571,4.2);\node[below]at(8.571,0){4};\draw[ink!17] (10.000,0)--(10.000,4.2);\node[below]at(10.000,0){5};\draw[ink!17](0,0.891)--(10,0.891);\node[left]at(0,0.891){0};\draw[ink!17](0,2.164)--(10,2.164);\node[left]at(0,2.164){10};\draw[ink!17](0,3.436)--(10,3.436);\node[left]at(0,3.436){20};\draw[->](0,0.891)--(10.12,0.891)node[right]{$x$};\draw[->](2.857,0)--(2.857,4.3)node[above]{$y$};\clip (0,0)rectangle(10,4.2);\end{tikzpicture}}\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{PLOTTING \quad / \quad 07 \hfill \hyperlink{ix12}{Method index}}{Discontinuous graph}\hypertarget{case12p7}{}
+\sub{Question}
+2. Complete $f(x)=x^2-1/(3x)$ to 1 d.p. and draw the negative branch over $[-2,-0.1]$. Include the positive branch up to 2. Solve $x^2-1/(3x)+1=0$ graphically.\par
+\par\smallskip\centerline{\begingroup\small\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.3}\begin{tabular}{c|ccccccc}$x$&$-2$&$-1.5$&$-1$&$-0.75$&$-0.5$&$-0.25$&$-0.1$\\\hline $y$&$4.2$&$2.5$&$1.3$&\rule{5mm}{0.3pt}&\rule{5mm}{0.3pt}&$1.4$&$3.3$\\\end{tabular}\endgroup}\par
+\par\centerline{\begin{tikzpicture}[font=\scriptsize]\draw[ink!30](0,0)rectangle(10,4.2);\draw[ink!17] (0.000,0)--(0.000,4.2);\node[below]at(0.000,0){-2};\draw[ink!17] (1.250,0)--(1.250,4.2);\node[below]at(1.250,0){-1.5};\draw[ink!17] (2.500,0)--(2.500,4.2);\node[below]at(2.500,0){-1};\draw[ink!17] (3.750,0)--(3.750,4.2);\node[below]at(3.750,0){-0.5};\draw[ink!17] (5.000,0)--(5.000,4.2);\node[below]at(5.000,0){0};\draw[ink!17] (6.250,0)--(6.250,4.2);\node[below]at(6.250,0){0.5};\draw[ink!17] (7.500,0)--(7.500,4.2);\node[below]at(7.500,0){1};\draw[ink!17] (8.750,0)--(8.750,4.2);\node[below]at(8.750,0){1.5};\draw[ink!17] (10.000,0)--(10.000,4.2);\node[below]at(10.000,0){2};\draw[ink!17](0,0.000)--(10,0.000);\node[left]at(0,0.000){-2};\draw[ink!17](0,1.200)--(10,1.200);\node[left]at(0,1.200){0};\draw[ink!17](0,2.400)--(10,2.400);\node[left]at(0,2.400){2};\draw[ink!17](0,3.600)--(10,3.600);\node[left]at(0,3.600){4};\draw[->](0,1.200)--(10.12,1.200)node[right]{$x$};\draw[->](5.000,0)--(5.000,4.3)node[above]{$y$};\clip (0,0)rectangle(10,4.2);\draw[sea,very thick](5.050,-4.000)--(5.119,-3.009)--(5.188,-1.463)--(5.256,-0.745)--(5.325,-0.328)--(5.394,-0.055)--(5.463,0.139)--(5.531,0.286)--(5.600,0.401)--(5.669,0.495)--(5.737,0.574)--(5.806,0.642)--(5.875,0.702)--(5.944,0.756)--(6.013,0.805)--(6.081,0.850)--(6.150,0.892)--(6.219,0.932)--(6.288,0.971)--(6.356,1.008)--(6.425,1.044)--(6.494,1.079)--(6.562,1.114)--(6.631,1.149)--(6.700,1.183)--(6.769,1.218)--(6.837,1.252)--(6.906,1.287)--(6.975,1.321)--(7.044,1.356)--(7.112,1.392)--(7.181,1.428)--(7.250,1.464)--(7.319,1.501)--(7.388,1.538)--(7.456,1.576)--(7.525,1.614)--(7.594,1.653)--(7.662,1.693)--(7.731,1.733)--(7.800,1.774)--(7.869,1.816)--(7.938,1.858)--(8.006,1.901)--(8.075,1.945)--(8.144,1.990)--(8.213,2.035)--(8.281,2.081)--(8.350,2.128)--(8.419,2.176)--(8.488,2.224)--(8.556,2.274)--(8.625,2.324)--(8.694,2.374)--(8.762,2.426)--(8.831,2.479)--(8.900,2.532)--(8.969,2.586)--(9.038,2.641)--(9.106,2.697)--(9.175,2.754)--(9.244,2.811)--(9.312,2.869)--(9.381,2.929)--(9.450,2.989)--(9.519,3.050)--(9.588,3.111)--(9.656,3.174)--(9.725,3.237)--(9.794,3.302)--(9.862,3.367)--(9.931,3.433)--(10.000,3.500);\end{tikzpicture}}\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{PLOTTING \quad / \quad 08 \hfill \hyperlink{ix12}{Method index}}{Reciprocal minus a line}\hypertarget{case12p8}{}
+\sub{Question}
+5(a,b). Complete the table for $f(x)=1/(2x)-x/4$, $0.15\le x\le3.5$. Mark the points on the grid and sketch the curve.\par
+\par\smallskip\centerline{\begingroup\small\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.3}\begin{tabular}{c|ccccccccc}$x$&$0.15$&$0.2$&$0.5$&$1$&$1.5$&$2$&$2.5$&$3$&$3.5$\\\hline $y$&$3.30$&\rule{5mm}{0.3pt}&$0.88$&\rule{5mm}{0.3pt}&$-0.04$&\rule{5mm}{0.3pt}&$-0.43$&$-0.58$&$-0.73$\\\end{tabular}\endgroup}\par
+\par\centerline{\begin{tikzpicture}[font=\scriptsize]\draw[ink!30](0,0)rectangle(10,4.2);\draw[ink!17] (1.045,0)--(1.045,4.2);\node[below]at(1.045,0){0.5};\draw[ink!17] (2.537,0)--(2.537,4.2);\node[below]at(2.537,0){1};\draw[ink!17] (4.030,0)--(4.030,4.2);\node[below]at(4.030,0){1.5};\draw[ink!17] (5.522,0)--(5.522,4.2);\node[below]at(5.522,0){2};\draw[ink!17] (7.015,0)--(7.015,4.2);\node[below]at(7.015,0){2.5};\draw[ink!17] (8.507,0)--(8.507,4.2);\node[below]at(8.507,0){3};\draw[ink!17] (10.000,0)--(10.000,4.2);\node[below]at(10.000,0){3.5};\draw[ink!17](0,0.000)--(10,0.000);\node[left]at(0,0.000){-1};\draw[ink!17](0,0.933)--(10,0.933);\node[left]at(0,0.933){0};\draw[ink!17](0,1.867)--(10,1.867);\node[left]at(0,1.867){1};\draw[ink!17](0,2.800)--(10,2.800);\node[left]at(0,2.800){2};\draw[ink!17](0,3.733)--(10,3.733);\node[left]at(0,3.733){3};\draw[->](0,0.933)--(10.12,0.933)node[right]{$x$};\clip (0,0)rectangle(10,4.2);\end{tikzpicture}}\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{PLOTTING \quad / \quad 09 \hfill \hyperlink{ix12}{Method index}}{Construct the curve}\hypertarget{case12p9}{}
+\sub{Question}
+5(b). Draw the full graph of $1/(2x)-x/4$ over $[0.15,3.5]$ using the data below. Locate the horizontal-axis crossing.\par
+\par\smallskip\centerline{\begingroup\small\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.3}\begin{tabular}{c|ccccccccc}$x$&$0.15$&$0.2$&$0.5$&$1$&$1.5$&$2$&$2.5$&$3$&$3.5$\\\hline $y$&$3.30$&$2.45$&$0.88$&$0.25$&$-0.04$&$-0.25$&$-0.43$&$-0.58$&$-0.73$\\\end{tabular}\endgroup}\par
+\par\centerline{\begin{tikzpicture}[font=\scriptsize]\draw[ink!30](0,0)rectangle(10,4.2);\draw[ink!17] (1.045,0)--(1.045,4.2);\node[below]at(1.045,0){0.5};\draw[ink!17] (2.537,0)--(2.537,4.2);\node[below]at(2.537,0){1};\draw[ink!17] (4.030,0)--(4.030,4.2);\node[below]at(4.030,0){1.5};\draw[ink!17] (5.522,0)--(5.522,4.2);\node[below]at(5.522,0){2};\draw[ink!17] (7.015,0)--(7.015,4.2);\node[below]at(7.015,0){2.5};\draw[ink!17] (8.507,0)--(8.507,4.2);\node[below]at(8.507,0){3};\draw[ink!17] (10.000,0)--(10.000,4.2);\node[below]at(10.000,0){3.5};\draw[ink!17](0,0.000)--(10,0.000);\node[left]at(0,0.000){-1};\draw[ink!17](0,0.933)--(10,0.933);\node[left]at(0,0.933){0};\draw[ink!17](0,1.867)--(10,1.867);\node[left]at(0,1.867){1};\draw[ink!17](0,2.800)--(10,2.800);\node[left]at(0,2.800){2};\draw[ink!17](0,3.733)--(10,3.733);\node[left]at(0,3.733){3};\draw[->](0,0.933)--(10.12,0.933)node[right]{$x$};\clip (0,0)rectangle(10,4.2);\end{tikzpicture}}\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{PLOTTING \quad / \quad 10 \hfill \hyperlink{ix12}{Method index}}{Two auxiliary lines}\hypertarget{case12p10}{}
+\sub{Question}
+5(c,d). On $0.15\le x\le3.5$ solve $1/(2x)-x/4=1/2$. Draw $y=2-x$ and find both inputs for which it meets the same curve.\par
+\par\centerline{\begin{tikzpicture}[font=\scriptsize]\draw[ink!30](0,0)rectangle(10,4.2);\draw[ink!17] (1.045,0)--(1.045,4.2);\node[below]at(1.045,0){0.5};\draw[ink!17] (2.537,0)--(2.537,4.2);\node[below]at(2.537,0){1};\draw[ink!17] (4.030,0)--(4.030,4.2);\node[below]at(4.030,0){1.5};\draw[ink!17] (5.522,0)--(5.522,4.2);\node[below]at(5.522,0){2};\draw[ink!17] (7.015,0)--(7.015,4.2);\node[below]at(7.015,0){2.5};\draw[ink!17] (8.507,0)--(8.507,4.2);\node[below]at(8.507,0){3};\draw[ink!17] (10.000,0)--(10.000,4.2);\node[below]at(10.000,0){3.5};\draw[ink!17](0,0.000)--(10,0.000);\node[left]at(0,0.000){-1};\draw[ink!17](0,0.700)--(10,0.700);\node[left]at(0,0.700){-0.5};\draw[ink!17](0,1.400)--(10,1.400);\node[left]at(0,1.400){0};\draw[ink!17](0,2.100)--(10,2.100);\node[left]at(0,2.100){0.5};\draw[ink!17](0,2.800)--(10,2.800);\node[left]at(0,2.800){1};\draw[ink!17](0,3.500)--(10,3.500);\node[left]at(0,3.500){1.5};\draw[ink!17](0,4.200)--(10,4.200);\node[left]at(0,4.200){2};\draw[->](0,1.400)--(10.12,1.400)node[right]{$x$};\clip (0,0)rectangle(10,4.2);\draw[sea,very thick](0.000,6.014)--(0.139,4.893)--(0.278,4.195)--(0.417,3.716)--(0.556,3.365)--(0.694,3.095)--(0.833,2.881)--(0.972,2.705)--(1.111,2.558)--(1.250,2.432)--(1.389,2.322)--(1.528,2.226)--(1.667,2.140)--(1.806,2.063)--(1.944,1.993)--(2.083,1.929)--(2.222,1.870)--(2.361,1.815)--(2.500,1.763)--(2.639,1.715)--(2.778,1.670)--(2.917,1.627)--(3.056,1.586)--(3.194,1.547)--(3.333,1.509)--(3.472,1.473)--(3.611,1.439)--(3.750,1.406)--(3.889,1.373)--(4.028,1.342)--(4.167,1.312)--(4.306,1.282)--(4.444,1.254)--(4.583,1.225)--(4.722,1.198)--(4.861,1.171)--(5.000,1.145)--(5.139,1.119)--(5.278,1.094)--(5.417,1.069)--(5.556,1.044)--(5.694,1.020)--(5.833,0.996)--(5.972,0.973)--(6.111,0.950)--(6.250,0.927)--(6.389,0.904)--(6.528,0.882)--(6.667,0.860)--(6.806,0.838)--(6.944,0.816)--(7.083,0.794)--(7.222,0.773)--(7.361,0.752)--(7.500,0.731)--(7.639,0.710)--(7.778,0.690)--(7.917,0.669)--(8.056,0.649)--(8.194,0.628)--(8.333,0.608)--(8.472,0.588)--(8.611,0.569)--(8.750,0.549)--(8.889,0.529)--(9.028,0.510)--(9.167,0.490)--(9.306,0.471)--(9.444,0.451)--(9.583,0.432)--(9.722,0.413)--(9.861,0.394)--(10.000,0.375);\end{tikzpicture}}\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{PLOTTING \quad / \quad 11 \hfill \hyperlink{ix12}{Method index}}{Restricted branches}\hypertarget{case12p11}{}
+\sub{Question}
+6. Use $f(x)=x^2-3/(2x)$ on $[-3,-0.2]$ and $[0.2,3]$. Complete the table to 1 d.p., plot and solve $f(x)=24/5-2x$.\par
+\par\smallskip\centerline{\begingroup\small\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.3}\begin{tabular}{c|cccccccccc}$x$&$-3$&$-2$&$-1$&$-0.5$&$-0.2$&$0.2$&$0.5$&$1$&$2$&$3$\\\hline $y$&\rule{5mm}{0.3pt}&\rule{5mm}{0.3pt}&$2.5$&$3.3$&$7.5$&$-7.5$&$-2.8$&$-0.5$&$3.3$&\rule{5mm}{0.3pt}\\\end{tabular}\endgroup}\par
+\par\centerline{\begin{tikzpicture}[font=\scriptsize]\draw[ink!30](0,0)rectangle(10,4.2);\draw[ink!17] (0.000,0)--(0.000,4.2);\node[below]at(0.000,0){-3};\draw[ink!17] (1.667,0)--(1.667,4.2);\node[below]at(1.667,0){-2};\draw[ink!17] (3.333,0)--(3.333,4.2);\node[below]at(3.333,0){-1};\draw[ink!17] (5.000,0)--(5.000,4.2);\node[below]at(5.000,0){0};\draw[ink!17] (6.667,0)--(6.667,4.2);\node[below]at(6.667,0){1};\draw[ink!17] (8.333,0)--(8.333,4.2);\node[below]at(8.333,0){2};\draw[ink!17] (10.000,0)--(10.000,4.2);\node[below]at(10.000,0){3};\draw[ink!17](0,0.000)--(10,0.000);\node[left]at(0,0.000){-8};\draw[ink!17](0,0.933)--(10,0.933);\node[left]at(0,0.933){-4};\draw[ink!17](0,1.867)--(10,1.867);\node[left]at(0,1.867){0};\draw[ink!17](0,2.800)--(10,2.800);\node[left]at(0,2.800){4};\draw[ink!17](0,3.733)--(10,3.733);\node[left]at(0,3.733){8};\draw[->](0,1.867)--(10.12,1.867)node[right]{$x$};\draw[->](5.000,0)--(5.000,4.3)node[above]{$y$};\clip (0,0)rectangle(10,4.2);\end{tikzpicture}}\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{PLOTTING \quad / \quad 12 \hfill \hyperlink{ix12}{Method index}}{Translated exponential}\hypertarget{case12p12}{}
+\sub{Question}
+10. Complete the table and draw $y=2^x-3$ from $-2$ to 2.5. Solve $2^x-3=2$ and $2^x-x-1.5=0$ using the graph.\par
+\par\smallskip\centerline{\begingroup\small\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.3}\begin{tabular}{c|cccccccc}$x$&$-2$&$-1$&$0$&$0.5$&$1$&$1.5$&$2$&$2.5$\\\hline $y$&$-2.75$&\rule{5mm}{0.3pt}&\rule{5mm}{0.3pt}&$-1.58$&\rule{5mm}{0.3pt}&$-0.17$&$1$&$2.66$\\\end{tabular}\endgroup}\par
+\par\centerline{\begin{tikzpicture}[font=\scriptsize]\draw[ink!30](0,0)rectangle(10,4.2);\draw[ink!17] (0.000,0)--(0.000,4.2);\node[below]at(0.000,0){-2};\draw[ink!17] (1.111,0)--(1.111,4.2);\node[below]at(1.111,0){-1.5};\draw[ink!17] (2.222,0)--(2.222,4.2);\node[below]at(2.222,0){-1};\draw[ink!17] (3.333,0)--(3.333,4.2);\node[below]at(3.333,0){-0.5};\draw[ink!17] (4.444,0)--(4.444,4.2);\node[below]at(4.444,0){0};\draw[ink!17] (5.556,0)--(5.556,4.2);\node[below]at(5.556,0){0.5};\draw[ink!17] (6.667,0)--(6.667,4.2);\node[below]at(6.667,0){1};\draw[ink!17] (7.778,0)--(7.778,4.2);\node[below]at(7.778,0){1.5};\draw[ink!17] (8.889,0)--(8.889,4.2);\node[below]at(8.889,0){2};\draw[ink!17] (10.000,0)--(10.000,4.2);\node[below]at(10.000,0){2.5};\draw[ink!17](0,0.000)--(10,0.000);\node[left]at(0,0.000){-3};\draw[ink!17](0,0.700)--(10,0.700);\node[left]at(0,0.700){-2};\draw[ink!17](0,1.400)--(10,1.400);\node[left]at(0,1.400){-1};\draw[ink!17](0,2.100)--(10,2.100);\node[left]at(0,2.100){0};\draw[ink!17](0,2.800)--(10,2.800);\node[left]at(0,2.800){1};\draw[ink!17](0,3.500)--(10,3.500);\node[left]at(0,3.500){2};\draw[ink!17](0,4.200)--(10,4.200);\node[left]at(0,4.200){3};\draw[->](0,2.100)--(10.12,2.100)node[right]{$x$};\draw[->](4.444,0)--(4.444,4.3)node[above]{$y$};\clip (0,0)rectangle(10,4.2);\end{tikzpicture}}\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{PLOTTING \quad / \quad 13 \hfill \hyperlink{ix12}{Method index}}{Quadratic and line}\hypertarget{case12p13}{}
+\sub{Question}
+20. Complete and plot $3x^2-2x-1$ for $-1\le x\le1.5$. Draw a line to solve $3x^2-4x-2=0$ in this range.\par
+\par\smallskip\centerline{\begingroup\small\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.3}\begin{tabular}{c|cccccc}$x$&$-1$&$-0.5$&$0$&$0.5$&$1$&$1.5$\\\hline $y$&$4$&\rule{5mm}{0.3pt}&$-1$&\rule{5mm}{0.3pt}&$0$&$2.75$\\\end{tabular}\endgroup}\par
+\par\centerline{\begin{tikzpicture}[font=\scriptsize]\draw[ink!30](0,0)rectangle(10,4.2);\draw[ink!17] (0.000,0)--(0.000,4.2);\node[below]at(0.000,0){-1};\draw[ink!17] (1.000,0)--(1.000,4.2);\node[below]at(1.000,0){-0.75};\draw[ink!17] (2.000,0)--(2.000,4.2);\node[below]at(2.000,0){-0.5};\draw[ink!17] (3.000,0)--(3.000,4.2);\node[below]at(3.000,0){-0.25};\draw[ink!17] (4.000,0)--(4.000,4.2);\node[below]at(4.000,0){0};\draw[ink!17] (5.000,0)--(5.000,4.2);\node[below]at(5.000,0){0.25};\draw[ink!17] (6.000,0)--(6.000,4.2);\node[below]at(6.000,0){0.5};\draw[ink!17] (7.000,0)--(7.000,4.2);\node[below]at(7.000,0){0.75};\draw[ink!17] (8.000,0)--(8.000,4.2);\node[below]at(8.000,0){1};\draw[ink!17] (9.000,0)--(9.000,4.2);\node[below]at(9.000,0){1.25};\draw[ink!17] (10.000,0)--(10.000,4.2);\node[below]at(10.000,0){1.5};\draw[ink!17](0,0.000)--(10,0.000);\node[left]at(0,0.000){-2};\draw[ink!17](0,0.700)--(10,0.700);\node[left]at(0,0.700){-1};\draw[ink!17](0,1.400)--(10,1.400);\node[left]at(0,1.400){0};\draw[ink!17](0,2.100)--(10,2.100);\node[left]at(0,2.100){1};\draw[ink!17](0,2.800)--(10,2.800);\node[left]at(0,2.800){2};\draw[ink!17](0,3.500)--(10,3.500);\node[left]at(0,3.500){3};\draw[ink!17](0,4.200)--(10,4.200);\node[left]at(0,4.200){4};\draw[->](0,1.400)--(10.12,1.400)node[right]{$x$};\draw[->](4.000,0)--(4.000,4.3)node[above]{$y$};\clip (0,0)rectangle(10,4.2);\end{tikzpicture}}\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{PLOTTING \quad / \quad 14 \hfill \hyperlink{ix12}{Method index}}{Horizontal slices}\hypertarget{case12p14}{}
+\sub{Question}
+10. Complete and draw $2x^3+6x^2-2.5$ on $[-3,1]$. Solve $2x^3+6x^2=4.5$ graphically. Find two levels $k$ where the plotted function equals $k$ at exactly two distinct inputs.\par
+\par\smallskip\centerline{\begingroup\small\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.3}\begin{tabular}{c|ccccccccc}$x$&$-3$&$-2.5$&$-2$&$-1.5$&$-1$&$-0.5$&$0$&$0.5$&$1$\\\hline $y$&\rule{5mm}{0.3pt}&$3.75$&$5.5$&$4.25$&$1.5$&\rule{5mm}{0.3pt}&$-2.5$&$-0.75$&\rule{5mm}{0.3pt}\\\end{tabular}\endgroup}\par
+\par\centerline{\begin{tikzpicture}[font=\scriptsize]\draw[ink!30](0,0)rectangle(10,4.2);\draw[ink!17] (0.000,0)--(0.000,4.2);\node[below]at(0.000,0){-3};\draw[ink!17] (1.250,0)--(1.250,4.2);\node[below]at(1.250,0){-2.5};\draw[ink!17] (2.500,0)--(2.500,4.2);\node[below]at(2.500,0){-2};\draw[ink!17] (3.750,0)--(3.750,4.2);\node[below]at(3.750,0){-1.5};\draw[ink!17] (5.000,0)--(5.000,4.2);\node[below]at(5.000,0){-1};\draw[ink!17] (6.250,0)--(6.250,4.2);\node[below]at(6.250,0){-0.5};\draw[ink!17] (7.500,0)--(7.500,4.2);\node[below]at(7.500,0){0};\draw[ink!17] (8.750,0)--(8.750,4.2);\node[below]at(8.750,0){0.5};\draw[ink!17] (10.000,0)--(10.000,4.2);\node[below]at(10.000,0){1};\draw[ink!17](0,0.467)--(10,0.467);\node[left]at(0,0.467){-2};\draw[ink!17](0,1.400)--(10,1.400);\node[left]at(0,1.400){0};\draw[ink!17](0,2.333)--(10,2.333);\node[left]at(0,2.333){2};\draw[ink!17](0,3.267)--(10,3.267);\node[left]at(0,3.267){4};\draw[ink!17](0,4.200)--(10,4.200);\node[left]at(0,4.200){6};\draw[->](0,1.400)--(10.12,1.400)node[right]{$x$};\draw[->](7.500,0)--(7.500,4.3)node[above]{$y$};\clip (0,0)rectangle(10,4.2);\end{tikzpicture}}\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{PLOTTING \quad / \quad 15 \hfill \hyperlink{ix12}{Method index}}{Decay and range}\hypertarget{case12p15}{}
+\sub{Question}
+2. Tabulate and plot $f(x)=2(0.5)^x-1$ on $[-1,2]$. Solve $2(0.5)^x+2x-3.5=0$ there. For the full function find the largest integer $k$ for which $f(x)=k$ has no solution, and give its asymptote.\par
+\par\smallskip\centerline{\begingroup\small\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.3}\begin{tabular}{c|ccccccc}$x$&$-1$&$-0.5$&$0$&$0.5$&$1$&$1.5$&$2$\\\hline $y$&$3$&$1.83$&\rule{5mm}{0.3pt}&$0.41$&$0$&$-0.29$&\rule{5mm}{0.3pt}\\\end{tabular}\endgroup}\par
+\par\centerline{\begin{tikzpicture}[font=\scriptsize]\draw[ink!30](0,0)rectangle(10,4.2);\draw[ink!17] (0.000,0)--(0.000,4.2);\node[below]at(0.000,0){-1};\draw[ink!17] (1.667,0)--(1.667,4.2);\node[below]at(1.667,0){-0.5};\draw[ink!17] (3.333,0)--(3.333,4.2);\node[below]at(3.333,0){0};\draw[ink!17] (5.000,0)--(5.000,4.2);\node[below]at(5.000,0){0.5};\draw[ink!17] (6.667,0)--(6.667,4.2);\node[below]at(6.667,0){1};\draw[ink!17] (8.333,0)--(8.333,4.2);\node[below]at(8.333,0){1.5};\draw[ink!17] (10.000,0)--(10.000,4.2);\node[below]at(10.000,0){2};\draw[ink!17](0,0.000)--(10,0.000);\node[left]at(0,0.000){-1};\draw[ink!17](0,1.050)--(10,1.050);\node[left]at(0,1.050){0};\draw[ink!17](0,2.100)--(10,2.100);\node[left]at(0,2.100){1};\draw[ink!17](0,3.150)--(10,3.150);\node[left]at(0,3.150){2};\draw[ink!17](0,4.200)--(10,4.200);\node[left]at(0,4.200){3};\draw[->](0,1.050)--(10.12,1.050)node[right]{$x$};\draw[->](3.333,0)--(3.333,4.3)node[above]{$y$};\clip (0,0)rectangle(10,4.2);\end{tikzpicture}}\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{PLOTTING \quad / \quad 16 \hfill \hyperlink{ix12}{Method index}}{Cubic levels}\hypertarget{case12p16}{}
+\sub{Question}
+2. Complete and draw $f(x)=x^3+3x^2+2$ for $-3.5\le x\le1.5$. Solve $f(x)=0$ and $f(x)+2x=0$. Give an integer $k$ for which $f(x)=k$ has three solutions.\par
+\par\smallskip\centerline{\begingroup\small\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.3}\begin{tabular}{c|ccccccccccc}$x$&$-3.5$&$-3$&$-2.5$&$-2$&$-1.5$&$-1$&$-0.5$&$0$&$0.5$&$1$&$1.5$\\\hline $y$&$-4.1$&\rule{5mm}{0.3pt}&$5.1$&$6$&$5.4$&$4$&$2.6$&\rule{5mm}{0.3pt}&$2.9$&\rule{5mm}{0.3pt}&$12.1$\\\end{tabular}\endgroup}\par
+\par\centerline{\begin{tikzpicture}[font=\scriptsize]\draw[ink!30](0,0)rectangle(10,4.2);\draw[ink!17] (0.000,0)--(0.000,4.2);\node[below]at(0.000,0){-3.5};\draw[ink!17] (1.000,0)--(1.000,4.2);\node[below]at(1.000,0){-3};\draw[ink!17] (2.000,0)--(2.000,4.2);\node[below]at(2.000,0){-2.5};\draw[ink!17] (3.000,0)--(3.000,4.2);\node[below]at(3.000,0){-2};\draw[ink!17] (4.000,0)--(4.000,4.2);\node[below]at(4.000,0){-1.5};\draw[ink!17] (5.000,0)--(5.000,4.2);\node[below]at(5.000,0){-1};\draw[ink!17] (6.000,0)--(6.000,4.2);\node[below]at(6.000,0){-0.5};\draw[ink!17] (7.000,0)--(7.000,4.2);\node[below]at(7.000,0){0};\draw[ink!17] (8.000,0)--(8.000,4.2);\node[below]at(8.000,0){0.5};\draw[ink!17] (9.000,0)--(9.000,4.2);\node[below]at(9.000,0){1};\draw[ink!17] (10.000,0)--(10.000,4.2);\node[below]at(10.000,0){1.5};\draw[ink!17](0,0.233)--(10,0.233);\node[left]at(0,0.233){-4};\draw[ink!17](0,1.167)--(10,1.167);\node[left]at(0,1.167){0};\draw[ink!17](0,2.100)--(10,2.100);\node[left]at(0,2.100){4};\draw[ink!17](0,3.033)--(10,3.033);\node[left]at(0,3.033){8};\draw[ink!17](0,3.967)--(10,3.967);\node[left]at(0,3.967){12};\draw[->](0,1.167)--(10.12,1.167)node[right]{$x$};\draw[->](7.000,0)--(7.000,4.3)node[above]{$y$};\clip (0,0)rectangle(10,4.2);\end{tikzpicture}}\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{PLOTTING \quad / \quad 17 \hfill \hyperlink{ix12}{Method index}}{Count every crossing}\hypertarget{case12p17}{}
+\sub{Question}
+5. Complete and plot $f(x)=x^3-3x^2+3$ on $[-1,3]$. Draw a line to solve $x^3-3x^2+x+1=0$.\par
+\par\smallskip\centerline{\begingroup\small\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.3}\begin{tabular}{c|ccccccccc}$x$&$-1$&$-0.5$&$0$&$0.5$&$1$&$1.5$&$2$&$2.5$&$3$\\\hline $y$&\rule{5mm}{0.3pt}&$2.125$&$3$&$2.375$&$1$&\rule{5mm}{0.3pt}&$-1$&$-0.125$&\rule{5mm}{0.3pt}\\\end{tabular}\endgroup}\par
+\par\centerline{\begin{tikzpicture}[font=\scriptsize]\draw[ink!30](0,0)rectangle(10,4.2);\draw[ink!17] (0.000,0)--(0.000,4.2);\node[below]at(0.000,0){-1};\draw[ink!17] (1.250,0)--(1.250,4.2);\node[below]at(1.250,0){-0.5};\draw[ink!17] (2.500,0)--(2.500,4.2);\node[below]at(2.500,0){0};\draw[ink!17] (3.750,0)--(3.750,4.2);\node[below]at(3.750,0){0.5};\draw[ink!17] (5.000,0)--(5.000,4.2);\node[below]at(5.000,0){1};\draw[ink!17] (6.250,0)--(6.250,4.2);\node[below]at(6.250,0){1.5};\draw[ink!17] (7.500,0)--(7.500,4.2);\node[below]at(7.500,0){2};\draw[ink!17] (8.750,0)--(8.750,4.2);\node[below]at(8.750,0){2.5};\draw[ink!17] (10.000,0)--(10.000,4.2);\node[below]at(10.000,0){3};\draw[ink!17](0,0.420)--(10,0.420);\node[left]at(0,0.420){-1};\draw[ink!17](0,1.260)--(10,1.260);\node[left]at(0,1.260){0};\draw[ink!17](0,2.100)--(10,2.100);\node[left]at(0,2.100){1};\draw[ink!17](0,2.940)--(10,2.940);\node[left]at(0,2.940){2};\draw[ink!17](0,3.780)--(10,3.780);\node[left]at(0,3.780){3};\draw[->](0,1.260)--(10.12,1.260)node[right]{$x$};\draw[->](2.500,0)--(2.500,4.3)node[above]{$y$};\clip (0,0)rectangle(10,4.2);\end{tikzpicture}}\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{PLOTTING \quad / \quad 18 \hfill \hyperlink{ix12}{Method index}}{Largest integer level}\hypertarget{case12p18}{}
+\sub{Question}
+3. Tabulate and draw $x^3+x^2-5x$ on $[-3,3]$. Solve $x^3+x^2-5x=0$ and find the largest integer $k$ for which the curve meets $y=k$ three times.\par
+\par\smallskip\centerline{\begingroup\small\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.3}\begin{tabular}{c|cccccccccc}$x$&$-3$&$-2$&$-1.5$&$-1$&$0$&$1$&$1.5$&$2$&$2.5$&$3$\\\hline $y$&$-3$&$6$&$6.4$&\rule{5mm}{0.3pt}&$0$&\rule{5mm}{0.3pt}&$-1.9$&$2$&$9.4$&\rule{5mm}{0.3pt}\\\end{tabular}\endgroup}\par
+\par\centerline{\begin{tikzpicture}[font=\scriptsize]\draw[ink!30](0,0)rectangle(10,4.2);\draw[ink!17] (0.000,0)--(0.000,4.2);\node[below]at(0.000,0){-3};\draw[ink!17] (1.667,0)--(1.667,4.2);\node[below]at(1.667,0){-2};\draw[ink!17] (3.333,0)--(3.333,4.2);\node[below]at(3.333,0){-1};\draw[ink!17] (5.000,0)--(5.000,4.2);\node[below]at(5.000,0){0};\draw[ink!17] (6.667,0)--(6.667,4.2);\node[below]at(6.667,0){1};\draw[ink!17] (8.333,0)--(8.333,4.2);\node[below]at(8.333,0){2};\draw[ink!17] (10.000,0)--(10.000,4.2);\node[below]at(10.000,0){3};\draw[ink!17](0,0.000)--(10,0.000);\node[left]at(0,0.000){-5};\draw[ink!17](0,0.778)--(10,0.778);\node[left]at(0,0.778){0};\draw[ink!17](0,1.556)--(10,1.556);\node[left]at(0,1.556){5};\draw[ink!17](0,2.333)--(10,2.333);\node[left]at(0,2.333){10};\draw[ink!17](0,3.111)--(10,3.111);\node[left]at(0,3.111){15};\draw[ink!17](0,3.889)--(10,3.889);\node[left]at(0,3.889){20};\draw[->](0,0.778)--(10.12,0.778)node[right]{$x$};\draw[->](5.000,0)--(5.000,4.3)node[above]{$y$};\clip (0,0)rectangle(10,4.2);\end{tikzpicture}}\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{PLOTTING \quad / \quad 19 \hfill \hyperlink{ix12}{Method index}}{Opposite branches}\hypertarget{case12p19}{}
+\sub{Question}
+7(a,b). Complete $y=x^2+1/x$ to one decimal and draw the positive branch over $[0.2,2.5]$. Show the supplied negative branch on $[-2.5,-0.2]$ too.\par
+\par\smallskip\centerline{\begingroup\small\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.3}\begin{tabular}{c|ccccccc}$x$&$0.2$&$0.3$&$0.5$&$1$&$1.5$&$2$&$2.5$\\\hline $y$&$5.0$&$3.4$&$2.3$&\rule{5mm}{0.3pt}&$2.9$&\rule{5mm}{0.3pt}&$6.7$\\\end{tabular}\endgroup}\par
+\par\centerline{\begin{tikzpicture}[font=\scriptsize]\draw[ink!30](0,0)rectangle(10,4.2);\draw[ink!17] (0.000,0)--(0.000,4.2);\node[below]at(0.000,0){-2.5};\draw[ink!17] (1.000,0)--(1.000,4.2);\node[below]at(1.000,0){-2};\draw[ink!17] (2.000,0)--(2.000,4.2);\node[below]at(2.000,0){-1.5};\draw[ink!17] (3.000,0)--(3.000,4.2);\node[below]at(3.000,0){-1};\draw[ink!17] (4.000,0)--(4.000,4.2);\node[below]at(4.000,0){-0.5};\draw[ink!17] (5.000,0)--(5.000,4.2);\node[below]at(5.000,0){0};\draw[ink!17] (6.000,0)--(6.000,4.2);\node[below]at(6.000,0){0.5};\draw[ink!17] (7.000,0)--(7.000,4.2);\node[below]at(7.000,0){1};\draw[ink!17] (8.000,0)--(8.000,4.2);\node[below]at(8.000,0){1.5};\draw[ink!17] (9.000,0)--(9.000,4.2);\node[below]at(9.000,0){2};\draw[ink!17] (10.000,0)--(10.000,4.2);\node[below]at(10.000,0){2.5};\draw[ink!17](0,0.420)--(10,0.420);\node[left]at(0,0.420){-2};\draw[ink!17](0,1.260)--(10,1.260);\node[left]at(0,1.260){0};\draw[ink!17](0,2.100)--(10,2.100);\node[left]at(0,2.100){2};\draw[ink!17](0,2.940)--(10,2.940);\node[left]at(0,2.940){4};\draw[ink!17](0,3.780)--(10,3.780);\node[left]at(0,3.780){6};\draw[->](0,1.260)--(10.12,1.260)node[right]{$x$};\draw[->](5.000,0)--(5.000,4.3)node[above]{$y$};\clip (0,0)rectangle(10,4.2);\draw[sea,very thick](0.000,3.717)--(0.064,3.648)--(0.128,3.580)--(0.192,3.513)--(0.256,3.446)--(0.319,3.381)--(0.383,3.316)--(0.447,3.252)--(0.511,3.189)--(0.575,3.126)--(0.639,3.064)--(0.703,3.003)--(0.767,2.943)--(0.831,2.884)--(0.894,2.825)--(0.958,2.767)--(1.022,2.710)--(1.086,2.654)--(1.150,2.598)--(1.214,2.543)--(1.278,2.489)--(1.342,2.436)--(1.406,2.383)--(1.469,2.331)--(1.533,2.280)--(1.597,2.229)--(1.661,2.179)--(1.725,2.130)--(1.789,2.081)--(1.853,2.033)--(1.917,1.986)--(1.981,1.939)--(2.044,1.893)--(2.108,1.847)--(2.172,1.803)--(2.236,1.758)--(2.300,1.714)--(2.364,1.671)--(2.428,1.628)--(2.492,1.586)--(2.556,1.544)--(2.619,1.502)--(2.683,1.461)--(2.747,1.420)--(2.811,1.379)--(2.875,1.339)--(2.939,1.299)--(3.003,1.258)--(3.067,1.218)--(3.131,1.178)--(3.194,1.137)--(3.258,1.096)--(3.322,1.055)--(3.386,1.013)--(3.450,0.970)--(3.514,0.927)--(3.578,0.882)--(3.642,0.835)--(3.706,0.787)--(3.769,0.736)--(3.833,0.683)--(3.897,0.626)--(3.961,0.565)--(4.025,0.498)--(4.089,0.425)--(4.153,0.344)--(4.217,0.252)--(4.281,0.147)--(4.344,0.024)--(4.408,-0.123)--(4.472,-0.302)--(4.536,-0.528)--(4.600,-0.823);\end{tikzpicture}}\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{PLOTTING \quad / \quad 20 \hfill \hyperlink{ix12}{Method index}}{Levels and sloping lines}\hypertarget{case12p20}{}
+\sub{Questions}
+7(c,d). On $0.2\le \lvert x\rvert\le2.5$, solve $x^2+1/x=-2$ and $x^2+1/x+x-1=0$. Give an integer $k$ for which $x^2+1/x=k$ has three solutions.\par
+5(a). Complete the table below for $g(x)=x^2/2+1/x^2-2/x$ to 1 d.p.\par
+\par\smallskip\centerline{\begingroup\small\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.3}\begin{tabular}{c|ccccccccccc}$x$&$-3$&$-2$&$-1$&$-0.5$&$-0.3$&$0.2$&$0.3$&$0.5$&$1$&$2$&$3$\\\hline $y$&$5.3$&$3.3$&\rule{5mm}{0.3pt}&$8.1$&$17.8$&\rule{5mm}{0.3pt}&$4.5$&$0.1$&$-0.5$&$1.3$&\rule{5mm}{0.3pt}\\\end{tabular}\endgroup}\par
+\par\centerline{\begin{tikzpicture}[font=\scriptsize]\draw[ink!30](0,0)rectangle(10,4.2);\draw[ink!17] (0.000,0)--(0.000,4.2);\node[below]at(0.000,0){-2.5};\draw[ink!17] (1.000,0)--(1.000,4.2);\node[below]at(1.000,0){-2};\draw[ink!17] (2.000,0)--(2.000,4.2);\node[below]at(2.000,0){-1.5};\draw[ink!17] (3.000,0)--(3.000,4.2);\node[below]at(3.000,0){-1};\draw[ink!17] (4.000,0)--(4.000,4.2);\node[below]at(4.000,0){-0.5};\draw[ink!17] (5.000,0)--(5.000,4.2);\node[below]at(5.000,0){0};\draw[ink!17] (6.000,0)--(6.000,4.2);\node[below]at(6.000,0){0.5};\draw[ink!17] (7.000,0)--(7.000,4.2);\node[below]at(7.000,0){1};\draw[ink!17] (8.000,0)--(8.000,4.2);\node[below]at(8.000,0){1.5};\draw[ink!17] (9.000,0)--(9.000,4.2);\node[below]at(9.000,0){2};\draw[ink!17] (10.000,0)--(10.000,4.2);\node[below]at(10.000,0){2.5};\draw[ink!17](0,0.420)--(10,0.420);\node[left]at(0,0.420){-2};\draw[ink!17](0,1.260)--(10,1.260);\node[left]at(0,1.260){0};\draw[ink!17](0,2.100)--(10,2.100);\node[left]at(0,2.100){2};\draw[ink!17](0,2.940)--(10,2.940);\node[left]at(0,2.940){4};\draw[ink!17](0,3.780)--(10,3.780);\node[left]at(0,3.780){6};\draw[->](0,1.260)--(10.12,1.260)node[right]{$x$};\draw[->](5.000,0)--(5.000,4.3)node[above]{$y$};\clip (0,0)rectangle(10,4.2);\draw[sea,very thick](0.000,3.717)--(0.064,3.648)--(0.128,3.580)--(0.192,3.513)--(0.256,3.446)--(0.319,3.381)--(0.383,3.316)--(0.447,3.252)--(0.511,3.189)--(0.575,3.126)--(0.639,3.064)--(0.703,3.003)--(0.767,2.943)--(0.831,2.884)--(0.894,2.825)--(0.958,2.767)--(1.022,2.710)--(1.086,2.654)--(1.150,2.598)--(1.214,2.543)--(1.278,2.489)--(1.342,2.436)--(1.406,2.383)--(1.469,2.331)--(1.533,2.280)--(1.597,2.229)--(1.661,2.179)--(1.725,2.130)--(1.789,2.081)--(1.853,2.033)--(1.917,1.986)--(1.981,1.939)--(2.044,1.893)--(2.108,1.847)--(2.172,1.803)--(2.236,1.758)--(2.300,1.714)--(2.364,1.671)--(2.428,1.628)--(2.492,1.586)--(2.556,1.544)--(2.619,1.502)--(2.683,1.461)--(2.747,1.420)--(2.811,1.379)--(2.875,1.339)--(2.939,1.299)--(3.003,1.258)--(3.067,1.218)--(3.131,1.178)--(3.194,1.137)--(3.258,1.096)--(3.322,1.055)--(3.386,1.013)--(3.450,0.970)--(3.514,0.927)--(3.578,0.882)--(3.642,0.835)--(3.706,0.787)--(3.769,0.736)--(3.833,0.683)--(3.897,0.626)--(3.961,0.565)--(4.025,0.498)--(4.089,0.425)--(4.153,0.344)--(4.217,0.252)--(4.281,0.147)--(4.344,0.024)--(4.408,-0.123)--(4.472,-0.302)--(4.536,-0.528)--(4.600,-0.823);\draw[sea,very thick](5.400,3.377)--(5.464,3.093)--(5.528,2.881)--(5.592,2.716)--(5.656,2.586)--(5.719,2.482)--(5.783,2.397)--(5.847,2.327)--(5.911,2.269)--(5.975,2.221)--(6.039,2.182)--(6.103,2.149)--(6.167,2.123)--(6.231,2.102)--(6.294,2.085)--(6.358,2.072)--(6.422,2.063)--(6.486,2.057)--(6.550,2.054)--(6.614,2.054)--(6.678,2.056)--(6.742,2.061)--(6.806,2.068)--(6.869,2.076)--(6.933,2.087)--(6.997,2.099)--(7.061,2.114)--(7.125,2.129)--(7.189,2.147)--(7.253,2.166)--(7.317,2.186)--(7.381,2.208)--(7.444,2.231)--(7.508,2.256)--(7.572,2.281)--(7.636,2.308)--(7.700,2.337)--(7.764,2.366)--(7.828,2.397)--(7.892,2.428)--(7.956,2.461)--(8.019,2.495)--(8.083,2.531)--(8.147,2.567)--(8.211,2.604)--(8.275,2.643)--(8.339,2.682)--(8.403,2.723)--(8.467,2.764)--(8.531,2.807)--(8.594,2.850)--(8.658,2.895)--(8.722,2.940)--(8.786,2.987)--(8.850,3.035)--(8.914,3.083)--(8.978,3.133)--(9.042,3.183)--(9.106,3.234)--(9.169,3.287)--(9.233,3.340)--(9.297,3.394)--(9.361,3.450)--(9.425,3.506)--(9.489,3.563)--(9.553,3.621)--(9.617,3.680)--(9.681,3.740)--(9.744,3.801)--(9.808,3.862)--(9.872,3.925)--(9.936,3.989)--(10.000,4.053);\end{tikzpicture}}\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{PLOTTING \quad / \quad 21 \hfill \hyperlink{ix12}{Method index}}{Two local minima}\hypertarget{case12p21}{}
+\sub{Question}
+5(b). Draw $g(x)=x^2/2+1/x^2-2/x$ over $[-3,-0.3]$ and $[0.2,3]$. Use the completed table below and keep the branches distinct.\par
+\par\smallskip\centerline{\begingroup\small\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.3}\begin{tabular}{c|ccccccccccc}$x$&$-3$&$-2$&$-1$&$-0.5$&$-0.3$&$0.2$&$0.3$&$0.5$&$1$&$2$&$3$\\\hline $y$&$5.3$&$3.3$&$3.5$&$8.1$&$17.8$&$15.0$&$4.5$&$0.1$&$-0.5$&$1.3$&$3.9$\\\end{tabular}\endgroup}\par
+\par\centerline{\begin{tikzpicture}[font=\scriptsize]\draw[ink!30](0,0)rectangle(10,4.2);\draw[ink!17] (0.000,0)--(0.000,4.2);\node[below]at(0.000,0){-3};\draw[ink!17] (1.667,0)--(1.667,4.2);\node[below]at(1.667,0){-2};\draw[ink!17] (3.333,0)--(3.333,4.2);\node[below]at(3.333,0){-1};\draw[ink!17] (5.000,0)--(5.000,4.2);\node[below]at(5.000,0){0};\draw[ink!17] (6.667,0)--(6.667,4.2);\node[below]at(6.667,0){1};\draw[ink!17] (8.333,0)--(8.333,4.2);\node[below]at(8.333,0){2};\draw[ink!17] (10.000,0)--(10.000,4.2);\node[below]at(10.000,0){3};\draw[ink!17](0,0.420)--(10,0.420);\node[left]at(0,0.420){0};\draw[ink!17](0,1.260)--(10,1.260);\node[left]at(0,1.260){4};\draw[ink!17](0,2.100)--(10,2.100);\node[left]at(0,2.100){8};\draw[ink!17](0,2.940)--(10,2.940);\node[left]at(0,2.940){12};\draw[ink!17](0,3.780)--(10,3.780);\node[left]at(0,3.780){16};\draw[->](0,0.420)--(10.12,0.420)node[right]{$x$};\draw[->](5.000,0)--(5.000,4.3)node[above]{$y$};\clip (0,0)rectangle(10,4.2);\end{tikzpicture}}\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{PLOTTING \quad / \quad 22 \hfill \hyperlink{ix12}{Method index}}{Restrict the solutions}\hypertarget{case12p22}{}
+\sub{Question}
+5(d,e). For $g(x)=x^2/2+1/x^2-2/x$ on $[-3,-0.3]$ and $[0.2,3]$, find the smallest positive integer $k$ with two solutions to $g(x)=k$. Solve $g(x)=3x+1$ on these intervals.\par
+\par\centerline{\begin{tikzpicture}[font=\scriptsize]\draw[ink!30](0,0)rectangle(10,4.2);\draw[ink!17] (0.000,0)--(0.000,4.2);\node[below]at(0.000,0){-3};\draw[ink!17] (1.667,0)--(1.667,4.2);\node[below]at(1.667,0){-2};\draw[ink!17] (3.333,0)--(3.333,4.2);\node[below]at(3.333,0){-1};\draw[ink!17] (5.000,0)--(5.000,4.2);\node[below]at(5.000,0){0};\draw[ink!17] (6.667,0)--(6.667,4.2);\node[below]at(6.667,0){1};\draw[ink!17] (8.333,0)--(8.333,4.2);\node[below]at(8.333,0){2};\draw[ink!17] (10.000,0)--(10.000,4.2);\node[below]at(10.000,0){3};\draw[ink!17](0,0.000)--(10,0.000);\node[left]at(0,0.000){-2};\draw[ink!17](0,0.840)--(10,0.840);\node[left]at(0,0.840){0};\draw[ink!17](0,1.680)--(10,1.680);\node[left]at(0,1.680){2};\draw[ink!17](0,2.520)--(10,2.520);\node[left]at(0,2.520){4};\draw[ink!17](0,3.360)--(10,3.360);\node[left]at(0,3.360){6};\draw[ink!17](0,4.200)--(10,4.200);\node[left]at(0,4.200){8};\draw[->](0,0.840)--(10.12,0.840)node[right]{$x$};\draw[->](5.000,0)--(5.000,4.3)node[above]{$y$};\clip (0,0)rectangle(10,4.2);\draw[sea,very thick](0.000,3.057)--(0.063,3.014)--(0.125,2.973)--(0.187,2.932)--(0.250,2.892)--(0.312,2.853)--(0.375,2.814)--(0.438,2.777)--(0.500,2.740)--(0.562,2.703)--(0.625,2.668)--(0.688,2.633)--(0.750,2.600)--(0.812,2.567)--(0.875,2.534)--(0.938,2.503)--(1.000,2.473)--(1.063,2.443)--(1.125,2.414)--(1.187,2.386)--(1.250,2.359)--(1.313,2.333)--(1.375,2.308)--(1.437,2.284)--(1.500,2.261)--(1.562,2.239)--(1.625,2.218)--(1.688,2.198)--(1.750,2.180)--(1.813,2.162)--(1.875,2.146)--(1.938,2.131)--(2.000,2.117)--(2.062,2.104)--(2.125,2.093)--(2.188,2.083)--(2.250,2.075)--(2.313,2.068)--(2.375,2.064)--(2.438,2.060)--(2.500,2.059)--(2.562,2.060)--(2.625,2.063)--(2.688,2.068)--(2.750,2.075)--(2.813,2.086)--(2.875,2.099)--(2.938,2.115)--(3.000,2.134)--(3.062,2.157)--(3.125,2.184)--(3.188,2.216)--(3.250,2.252)--(3.313,2.295)--(3.375,2.343)--(3.438,2.398)--(3.500,2.462)--(3.562,2.535)--(3.625,2.618)--(3.688,2.714)--(3.750,2.825)--(3.812,2.953)--(3.875,3.102)--(3.938,3.276)--(4.000,3.482)--(4.062,3.727)--(4.125,4.022)--(4.188,4.380)--(4.250,4.823)--(4.313,5.380)--(4.375,6.096)--(4.438,7.040)--(4.500,8.200);\draw[sea,very thick](5.333,7.148)--(5.398,4.695)--(5.463,3.275)--(5.528,2.397)--(5.593,1.826)--(5.657,1.443)--(5.722,1.178)--(5.787,0.991)--(5.852,0.859)--(5.917,0.765)--(5.981,0.698)--(6.046,0.650)--(6.111,0.618)--(6.176,0.598)--(6.241,0.586)--(6.306,0.581)--(6.370,0.582)--(6.435,0.587)--(6.500,0.595)--(6.565,0.607)--(6.630,0.621)--(6.694,0.637)--(6.759,0.655)--(6.824,0.675)--(6.889,0.696)--(6.954,0.718)--(7.019,0.741)--(7.083,0.765)--(7.148,0.790)--(7.213,0.816)--(7.278,0.842)--(7.343,0.870)--(7.407,0.898)--(7.472,0.927)--(7.537,0.956)--(7.602,0.986)--(7.667,1.017)--(7.731,1.048)--(7.796,1.080)--(7.861,1.112)--(7.926,1.145)--(7.991,1.179)--(8.056,1.213)--(8.120,1.247)--(8.185,1.282)--(8.250,1.318)--(8.315,1.355)--(8.380,1.391)--(8.444,1.429)--(8.509,1.467)--(8.574,1.505)--(8.639,1.544)--(8.704,1.584)--(8.769,1.624)--(8.833,1.665)--(8.898,1.706)--(8.963,1.748)--(9.028,1.791)--(9.093,1.834)--(9.157,1.877)--(9.222,1.922)--(9.287,1.966)--(9.352,2.012)--(9.417,2.058)--(9.481,2.104)--(9.546,2.151)--(9.611,2.199)--(9.676,2.247)--(9.741,2.296)--(9.806,2.345)--(9.870,2.395)--(9.935,2.446)--(10.000,2.497);\end{tikzpicture}}\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{05 / SKETCHING}{Methods by source page}\pdfbookmark[1]{Sketching - methods}{m14}\hypertarget{ix14}{}Select a title to open its offline exercise. The left column identifies the page of the original booklet. Repeated question numbers are local to each extract.\par
+\hyperlink{case14p1}{\textbf{01} \quad Linear intercepts}\hfill {\small Sketching / 1}\par
+\hyperlink{case14p2}{\textbf{02} \quad Reflected parabola}\hfill {\small Sketching / 2}\par
+\hyperlink{case14p3}{\textbf{03} \quad Recover coefficients}\hfill {\small Sketching / 3}\par
+\hyperlink{case14p4}{\textbf{04} \quad Three intercepts}\hfill {\small Sketching / 4}\par
+\hyperlink{case14p5}{\textbf{05} \quad Repeated root}\hfill {\small Sketching / 5}\par
+\hyperlink{case14p6}{\textbf{06} \quad Negative leading term}\hfill {\small Sketching / 6}\par
+\hyperlink{case14p7}{\textbf{07} \quad Cubic and reciprocal}\hfill {\small Sketching / 7}\par
+\hyperlink{case14p8}{\textbf{08} \quad Inverse proportion}\hfill {\small Sketching / 8}\par
+\hyperlink{case14p9}{\textbf{09} \quad Growth and reciprocal}\hfill {\small Sketching / 9}\par
+\hyperlink{case14p10}{\textbf{10} \quad Three families}\hfill {\small Sketching / 10}\par
+\hyperlink{case14p11}{\textbf{11} \quad Reciprocal and decay}\hfill {\small Sketching / 11}\par
+\vfill\tip{Optional source comparison}{Past Paper Penguin, Sketching \quad \href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/Q-Sketching-Graphs-of-Functions.pdf\#page=1}{Questions} \quad \href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/A-Sketching-Graphs-of-Functions.pdf\#page=1}{Answers}}\par
+\pg{SKETCHING \quad / \quad 01 \hfill \hyperlink{ix14}{Method index}}{Linear intercepts}\hypertarget{case14p1}{}
+\sub{Question}
+10(a), 8(a). Sketch $y=x-3$ and $y=4-3x$ separately. Mark their intercepts.\par
+\par\centerline{\begin{tikzpicture}\draw[ink!15,step=.5](-2,-2) grid (2,2);\draw[->](-2,0)--(2.1,0);\draw[->](0,-2)--(0,2.1);\end{tikzpicture}\quad \begin{tikzpicture}\draw[ink!15,step=.5](-2,-2) grid (2,2);\draw[->](-2,0)--(2.1,0);\draw[->](0,-2)--(0,2.1);\end{tikzpicture}}\par\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{SKETCHING \quad / \quad 02 \hfill \hyperlink{ix14}{Method index}}{Reflected parabola}\hypertarget{case14p2}{}
+\sub{Question}
+(b) Sketch $y=-x^2$ with both axes shown.\par
+\par\centerline{\begin{tikzpicture}\draw[ink!15,step=.5](-2,-2) grid (2,2);\draw[->](-2,0)--(2.1,0);\draw[->](0,-2)--(0,2.1);\end{tikzpicture}}\par\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{SKETCHING \quad / \quad 03 \hfill \hyperlink{ix14}{Method index}}{Recover coefficients}\hypertarget{case14p3}{}
+\sub{Question}
+6. The graph $y=a+bx^2$ passes through $(0,4)$ and $(1,1)$. Determine both constants.\par
+\par\centerline{\begin{tikzpicture}[font=\scriptsize]\draw[ink!30](0,0)rectangle(10,4.2);\draw[ink!17] (0.000,0)--(0.000,4.2);\node[below]at(0.000,0){-2};\draw[ink!17] (1.250,0)--(1.250,4.2);\node[below]at(1.250,0){-1.5};\draw[ink!17] (2.500,0)--(2.500,4.2);\node[below]at(2.500,0){-1};\draw[ink!17] (3.750,0)--(3.750,4.2);\node[below]at(3.750,0){-0.5};\draw[ink!17] (5.000,0)--(5.000,4.2);\node[below]at(5.000,0){0};\draw[ink!17] (6.250,0)--(6.250,4.2);\node[below]at(6.250,0){0.5};\draw[ink!17] (7.500,0)--(7.500,4.2);\node[below]at(7.500,0){1};\draw[ink!17] (8.750,0)--(8.750,4.2);\node[below]at(8.750,0){1.5};\draw[ink!17] (10.000,0)--(10.000,4.2);\node[below]at(10.000,0){2};\draw[ink!17](0,0.000)--(10,0.000);\node[left]at(0,0.000){-2};\draw[ink!17](0,1.200)--(10,1.200);\node[left]at(0,1.200){0};\draw[ink!17](0,2.400)--(10,2.400);\node[left]at(0,2.400){2};\draw[ink!17](0,3.600)--(10,3.600);\node[left]at(0,3.600){4};\draw[->](0,1.200)--(10.12,1.200)node[right]{$x$};\draw[->](5.000,0)--(5.000,4.3)node[above]{$y$};\clip (0,0)rectangle(10,4.2);\draw[sea,very thick](0.000,-3.600)--(0.139,-3.206)--(0.278,-2.822)--(0.417,-2.450)--(0.556,-2.089)--(0.694,-1.739)--(0.833,-1.400)--(0.972,-1.072)--(1.111,-0.756)--(1.250,-0.450)--(1.389,-0.156)--(1.528,0.128)--(1.667,0.400)--(1.806,0.661)--(1.944,0.911)--(2.083,1.150)--(2.222,1.378)--(2.361,1.594)--(2.500,1.800)--(2.639,1.994)--(2.778,2.178)--(2.917,2.350)--(3.056,2.511)--(3.194,2.661)--(3.333,2.800)--(3.472,2.928)--(3.611,3.044)--(3.750,3.150)--(3.889,3.244)--(4.028,3.328)--(4.167,3.400)--(4.306,3.461)--(4.444,3.511)--(4.583,3.550)--(4.722,3.578)--(4.861,3.594)--(5.000,3.600)--(5.139,3.594)--(5.278,3.578)--(5.417,3.550)--(5.556,3.511)--(5.694,3.461)--(5.833,3.400)--(5.972,3.328)--(6.111,3.244)--(6.250,3.150)--(6.389,3.044)--(6.528,2.928)--(6.667,2.800)--(6.806,2.661)--(6.944,2.511)--(7.083,2.350)--(7.222,2.178)--(7.361,1.994)--(7.500,1.800)--(7.639,1.594)--(7.778,1.378)--(7.917,1.150)--(8.056,0.911)--(8.194,0.661)--(8.333,0.400)--(8.472,0.128)--(8.611,-0.156)--(8.750,-0.450)--(8.889,-0.756)--(9.028,-1.072)--(9.167,-1.400)--(9.306,-1.739)--(9.444,-2.089)--(9.583,-2.450)--(9.722,-2.822)--(9.861,-3.206)--(10.000,-3.600);\end{tikzpicture}}\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{SKETCHING \quad / \quad 04 \hfill \hyperlink{ix14}{Method index}}{Three intercepts}\hypertarget{case14p4}{}
+\sub{Question}
+10. On $y=x^2+3x-4$, let A and B be the left and right horizontal intercepts and C the vertical intercept. Find all three.\par
+\par\centerline{\begin{tikzpicture}\draw[ink!15,step=.5](-2,-2) grid (2,2);\draw[->](-2,0)--(2.1,0);\draw[->](0,-2)--(0,2.1);\end{tikzpicture}}\par\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{SKETCHING \quad / \quad 05 \hfill \hyperlink{ix14}{Method index}}{Repeated root}\hypertarget{case14p5}{}
+\sub{Question}
+(c) On common axes sketch $y=(x-1)^2$ and $y=x/2+1$ with intercepts.\par
+\par\centerline{\begin{tikzpicture}\draw[ink!15,step=.5](-2,-2) grid (2,2);\draw[->](-2,0)--(2.1,0);\draw[->](0,-2)--(0,2.1);\end{tikzpicture}}\par\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{SKETCHING \quad / \quad 06 \hfill \hyperlink{ix14}{Method index}}{Negative leading term}\hypertarget{case14p6}{}
+\sub{Question}
+11. For $y=18+5x-2x^2$ label the left horizontal intercept A, vertical intercept B and right horizontal intercept C. Find the coordinates.\par
+\par\centerline{\begin{tikzpicture}\draw[ink!15,step=.5](-2,-2) grid (2,2);\draw[->](-2,0)--(2.1,0);\draw[->](0,-2)--(0,2.1);\end{tikzpicture}}\par\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{SKETCHING \quad / \quad 07 \hfill \hyperlink{ix14}{Method index}}{Cubic and reciprocal}\hypertarget{case14p7}{}
+\sub{Questions}
+(b) Sketch $y=x^3-4x$.\par
+8. Sketch $y=1/x$ on separate axes.\par
+\par\centerline{\begin{tikzpicture}\draw[ink!15,step=.5](-2,-2) grid (2,2);\draw[->](-2,0)--(2.1,0);\draw[->](0,-2)--(0,2.1);\end{tikzpicture}\quad \begin{tikzpicture}\draw[ink!15,step=.5](-2,-2) grid (2,2);\draw[->](-2,0)--(2.1,0);\draw[->](0,-2)--(0,2.1);\end{tikzpicture}}\par\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{SKETCHING \quad / \quad 08 \hfill \hyperlink{ix14}{Method index}}{Inverse proportion}\hypertarget{case14p8}{}
+\sub{Question}
+14. A reciprocal curve has the coordinate axes as asymptotes and passes through $(4,2)$. Determine its equation.\par
+\par\centerline{\begin{tikzpicture}[font=\scriptsize]\draw[ink!30](0,0)rectangle(10,4.2);\draw[ink!17] (0.000,0)--(0.000,4.2);\node[below]at(0.000,0){-8};\draw[ink!17] (1.250,0)--(1.250,4.2);\node[below]at(1.250,0){-6};\draw[ink!17] (2.500,0)--(2.500,4.2);\node[below]at(2.500,0){-4};\draw[ink!17] (3.750,0)--(3.750,4.2);\node[below]at(3.750,0){-2};\draw[ink!17] (5.000,0)--(5.000,4.2);\node[below]at(5.000,0){0};\draw[ink!17] (6.250,0)--(6.250,4.2);\node[below]at(6.250,0){2};\draw[ink!17] (7.500,0)--(7.500,4.2);\node[below]at(7.500,0){4};\draw[ink!17] (8.750,0)--(8.750,4.2);\node[below]at(8.750,0){6};\draw[ink!17] (10.000,0)--(10.000,4.2);\node[below]at(10.000,0){8};\draw[ink!17](0,0.000)--(10,0.000);\node[left]at(0,0.000){-8};\draw[ink!17](0,1.050)--(10,1.050);\node[left]at(0,1.050){-4};\draw[ink!17](0,2.100)--(10,2.100);\node[left]at(0,2.100){0};\draw[ink!17](0,3.150)--(10,3.150);\node[left]at(0,3.150){4};\draw[ink!17](0,4.200)--(10,4.200);\node[left]at(0,4.200){8};\draw[->](0,2.100)--(10.12,2.100)node[right]{$x$};\draw[->](5.000,0)--(5.000,4.3)node[above]{$y$};\fill(7.5,2.625)circle(1.7pt)node[above right]{$(4,2)$};\clip (0,0)rectangle(10,4.2);\draw[sea,very thick](0.000,1.838)--(0.069,1.834)--(0.138,1.830)--(0.207,1.826)--(0.276,1.822)--(0.345,1.818)--(0.414,1.814)--(0.483,1.809)--(0.552,1.805)--(0.621,1.800)--(0.691,1.795)--(0.760,1.790)--(0.829,1.785)--(0.898,1.780)--(0.967,1.775)--(1.036,1.769)--(1.105,1.763)--(1.174,1.757)--(1.243,1.751)--(1.312,1.744)--(1.381,1.737)--(1.450,1.730)--(1.519,1.723)--(1.588,1.715)--(1.657,1.707)--(1.726,1.699)--(1.795,1.690)--(1.864,1.681)--(1.934,1.672)--(2.003,1.662)--(2.072,1.652)--(2.141,1.641)--(2.210,1.630)--(2.279,1.618)--(2.348,1.605)--(2.417,1.592)--(2.486,1.578)--(2.555,1.563)--(2.624,1.548)--(2.693,1.531)--(2.762,1.513)--(2.831,1.495)--(2.900,1.475)--(2.969,1.454)--(3.038,1.431)--(3.107,1.407)--(3.176,1.380)--(3.246,1.352)--(3.315,1.321)--(3.384,1.288)--(3.453,1.252)--(3.522,1.212)--(3.591,1.169)--(3.660,1.121)--(3.729,1.067)--(3.798,1.008)--(3.867,0.942)--(3.936,0.866)--(4.005,0.781)--(4.074,0.682)--(4.143,0.568)--(4.212,0.434)--(4.281,0.274)--(4.350,0.080)--(4.419,-0.161)--(4.488,-0.466)--(4.558,-0.866)--(4.627,-1.415)--(4.696,-2.213)--(4.765,-3.478)--(4.834,-4.000)--(4.903,-4.000)--(4.972,-4.000);\draw[sea,very thick](5.028,8.200)--(5.097,8.200)--(5.166,8.200)--(5.235,7.678)--(5.304,6.413)--(5.373,5.615)--(5.442,5.066)--(5.512,4.666)--(5.581,4.361)--(5.650,4.120)--(5.719,3.926)--(5.788,3.766)--(5.857,3.632)--(5.926,3.518)--(5.995,3.419)--(6.064,3.334)--(6.133,3.258)--(6.202,3.192)--(6.271,3.133)--(6.340,3.079)--(6.409,3.031)--(6.478,2.988)--(6.547,2.948)--(6.616,2.912)--(6.685,2.879)--(6.754,2.848)--(6.824,2.820)--(6.893,2.793)--(6.962,2.769)--(7.031,2.746)--(7.100,2.725)--(7.169,2.705)--(7.238,2.687)--(7.307,2.669)--(7.376,2.652)--(7.445,2.637)--(7.514,2.622)--(7.583,2.608)--(7.652,2.595)--(7.721,2.582)--(7.790,2.570)--(7.859,2.559)--(7.928,2.548)--(7.997,2.538)--(8.066,2.528)--(8.136,2.519)--(8.205,2.510)--(8.274,2.501)--(8.343,2.493)--(8.412,2.485)--(8.481,2.477)--(8.550,2.470)--(8.619,2.463)--(8.688,2.456)--(8.757,2.449)--(8.826,2.443)--(8.895,2.437)--(8.964,2.431)--(9.033,2.425)--(9.102,2.420)--(9.171,2.415)--(9.240,2.410)--(9.309,2.405)--(9.379,2.400)--(9.448,2.395)--(9.517,2.391)--(9.586,2.386)--(9.655,2.382)--(9.724,2.378)--(9.793,2.374)--(9.862,2.370)--(9.931,2.366)--(10.000,2.363);\end{tikzpicture}}\par
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{SKETCHING \quad / \quad 09 \hfill \hyperlink{ix14}{Method index}}{Growth and reciprocal}\hypertarget{case14p9}{}
+\sub{Question}
+21. On separate axes sketch $y=1/x$ and $y=4^x$.\par
+\par\centerline{\begin{tikzpicture}\draw[ink!15,step=.5](-2,-2) grid (2,2);\draw[->](-2,0)--(2.1,0);\draw[->](0,-2)--(0,2.1);\end{tikzpicture}\quad \begin{tikzpicture}\draw[ink!15,step=.5](-2,-2) grid (2,2);\draw[->](-2,0)--(2.1,0);\draw[->](0,-2)--(0,2.1);\end{tikzpicture}}\par\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{SKETCHING \quad / \quad 10 \hfill \hyperlink{ix14}{Method index}}{Three families}\hypertarget{case14p10}{}
+\sub{Question}
+9. Sketch each function on its own axes and label all intercepts. (i) $3x-4y=12$ (ii) $y=x^2-3x-4$ (iii) $y=6^x$.\par
+\par\centerline{\begin{tikzpicture}\draw[ink!15,step=.5](-2,-2) grid (2,2);\draw[->](-2,0)--(2.1,0);\draw[->](0,-2)--(0,2.1);\end{tikzpicture}\quad \begin{tikzpicture}\draw[ink!15,step=.5](-2,-2) grid (2,2);\draw[->](-2,0)--(2.1,0);\draw[->](0,-2)--(0,2.1);\end{tikzpicture}\quad \begin{tikzpicture}\draw[ink!15,step=.5](-2,-2) grid (2,2);\draw[->](-2,0)--(2.1,0);\draw[->](0,-2)--(0,2.1);\end{tikzpicture}}\par\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{SKETCHING \quad / \quad 11 \hfill \hyperlink{ix14}{Method index}}{Reciprocal and decay}\hypertarget{case14p11}{}
+\sub{Question}
+24. Sketch $y=2/x$ and $y=2^{-x}$ separately.\par
+\par\centerline{\begin{tikzpicture}\draw[ink!15,step=.5](-2,-2) grid (2,2);\draw[->](-2,0)--(2.1,0);\draw[->](0,-2)--(0,2.1);\end{tikzpicture}\quad \begin{tikzpicture}\draw[ink!15,step=.5](-2,-2) grid (2,2);\draw[->](-2,0)--(2.1,0);\draw[->](0,-2)--(0,2.1);\end{tikzpicture}}\par\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{06 / POLYGONS}{Methods by source page}\hypertarget{ch06}{}\pdfbookmark[0]{Interior and exterior angles}{top06}\pdfbookmark[1]{Polygons - methods}{m6}\hypertarget{ix6}{}Select a title to open its offline exercise. The left column identifies the page of the original booklet. Repeated question numbers are local to each extract.\par
+\hyperlink{case6p1}{\textbf{01} \quad Direct and inverse turns}\hfill {\small Polygons / 1}\par
+\hyperlink{case6p2}{\textbf{02} \quad Regular polygons}\hfill {\small Polygons / 2}\par
+\hyperlink{case6p3}{\textbf{03} \quad Reverse the turn}\hfill {\small Polygons / 3}\par
+\hyperlink{case6p4}{\textbf{04} \quad General formula}\hfill {\small Polygons / 4}\par
+\hyperlink{case6p5}{\textbf{05} \quad Ratios and shared vertices}\hfill {\small Polygons / 5}\par
+\hyperlink{case6p6}{\textbf{06} \quad Interior sum and gaps}\hfill {\small Polygons / 6}\par
+\hyperlink{case6p7}{\textbf{07} \quad Compare two polygons}\hfill {\small Polygons / 7}\par
+\hyperlink{case6p8}{\textbf{08} \quad Algebra at a vertex}\hfill {\small Polygons / 8}\par
+\hyperlink{case6p9}{\textbf{09} \quad Proof from a ratio}\hfill {\small Polygons / 9}\par
+\vfill\tip{Optional source comparison}{Past Paper Penguin, Polygons \quad \href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/Q-Angles-in-Polygons.pdf\#page=1}{Questions} \quad \href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/A-Angles-in-Polygons.pdf\#page=1}{Answers}}\par
+\pg{POLYGONS \quad / \quad 01 \hfill \hyperlink{ix6}{Method index}}{Direct and inverse turns}\hypertarget{case6p1}{}
+\sub{Questions}
+6. Find one exterior angle of a regular 15-gon.\par
+2. Find one interior angle of a regular 24-gon.\par
+7, 9. Determine the side count for a regular polygon with interior $140\dg$, then for one with exterior $24\dg$.\par
+\begin{center}\begin{tikzpicture}[font=\small,line join=round,line cap=round]\begin{scope}[xshift=0cm]\draw[sea,thick](90.0:1.55)--(114.0:1.55)--(138.0:1.55)--(162.0:1.55)--(186.0:1.55)--(210.0:1.55)--(234.0:1.55)--(258.0:1.55)--(282.0:1.55)--(306.0:1.55)--(330.0:1.55)--(354.0:1.55)--(378.0:1.55)--(402.0:1.55)--(426.0:1.55)--cycle;\draw[rust,dashed](90.0:1.55)--($(90.0:1.55)!1.8!(114.0:1.55)$);\end{scope}\end{tikzpicture}\end{center}
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{POLYGONS \quad / \quad 02 \hfill \hyperlink{ix6}{Method index}}{Regular polygons}\hypertarget{case6p2}{}
+\sub{Questions}
+6. Find the exterior of a regular 30-gon.\par
+7. Find the interior of a regular 20-gon.\par
+10. How many sides has a regular polygon with each interior angle $174\dg$?\par
+\begin{center}\begin{tikzpicture}[font=\small,line join=round,line cap=round]\begin{scope}[xshift=0cm]\draw[sea,thick](90.0:1.55)--(102.0:1.55)--(114.0:1.55)--(126.0:1.55)--(138.0:1.55)--(150.0:1.55)--(162.0:1.55)--(174.0:1.55)--(186.0:1.55)--(198.0:1.55)--(210.0:1.55)--(222.0:1.55)--(234.0:1.55)--(246.0:1.55)--(258.0:1.55)--(270.0:1.55)--(282.0:1.55)--(294.0:1.55)--(306.0:1.55)--(318.0:1.55)--(330.0:1.55)--(342.0:1.55)--(354.0:1.55)--(366.0:1.55)--(378.0:1.55)--(390.0:1.55)--(402.0:1.55)--(414.0:1.55)--(426.0:1.55)--(438.0:1.55)--cycle;\draw[rust,dashed](90.0:1.55)--($(90.0:1.55)!1.8!(102.0:1.55)$);\end{scope}\end{tikzpicture}\end{center}
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{POLYGONS \quad / \quad 03 \hfill \hyperlink{ix6}{Method index}}{Reverse the turn}\hypertarget{case6p3}{}
+\sub{Questions}
+9, 13. Find the side counts of regular polygons with interior angles $150\dg$ and $162\dg$ respectively.\par
+8. Find one interior angle of a regular 40-gon.\par
+\begin{center}\begin{tikzpicture}[font=\small,line join=round,line cap=round]\begin{scope}[xshift=0cm]\draw[sea,thick](90.0:1.55)--(120.0:1.55)--(150.0:1.55)--(180.0:1.55)--(210.0:1.55)--(240.0:1.55)--(270.0:1.55)--(300.0:1.55)--(330.0:1.55)--(360.0:1.55)--(390.0:1.55)--(420.0:1.55)--cycle;\draw[rust,dashed](90.0:1.55)--($(90.0:1.55)!1.8!(120.0:1.55)$);\end{scope}\end{tikzpicture}\end{center}
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{POLYGONS \quad / \quad 04 \hfill \hyperlink{ix6}{Method index}}{General formula}\hypertarget{case6p4}{}
+\sub{Questions}
+17. A regular polygon has interior angle $178.5\dg$. Find its side count.\par
+8. Find the total interior angle of a regular 12-gon. Express the side count of any regular polygon in terms of the interior angle $x$ in degrees.\par
+\begin{center}\begin{tikzpicture}[font=\small,line join=round,line cap=round]\begin{scope}[xshift=0cm]\draw[sea,thick](90.0:1.55)--(120.0:1.55)--(150.0:1.55)--(180.0:1.55)--(210.0:1.55)--(240.0:1.55)--(270.0:1.55)--(300.0:1.55)--(330.0:1.55)--(360.0:1.55)--(390.0:1.55)--(420.0:1.55)--cycle;\draw[ink!50](90.0:1.55)--(150.0:1.55);\draw[ink!50](90.0:1.55)--(180.0:1.55);\draw[ink!50](90.0:1.55)--(210.0:1.55);\draw[ink!50](90.0:1.55)--(240.0:1.55);\draw[ink!50](90.0:1.55)--(270.0:1.55);\draw[ink!50](90.0:1.55)--(300.0:1.55);\draw[ink!50](90.0:1.55)--(330.0:1.55);\draw[ink!50](90.0:1.55)--(360.0:1.55);\draw[ink!50](90.0:1.55)--(390.0:1.55);\end{scope}\end{tikzpicture}\end{center}
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{POLYGONS \quad / \quad 05 \hfill \hyperlink{ix6}{Method index}}{Ratios and shared vertices}\hypertarget{case6p5}{}
+\sub{Questions}
+12. A regular polygon has interior to exterior ratio $11:1$. How many sides are there?\par
+6. A regular hexagon A, a regular polygon B and a square C fill a vertex. Find the number of sides of B.\par
+\begin{center}\begin{tikzpicture}[font=\small,line join=round,line cap=round]\draw[sea,thick](0,0)rectangle(2,2) (0,2)--(-1,3.73) (2,2)--(3,3.73) (2,0)--(3,-1.73);\node at(1,3){A};\node at(1,1){C};\node at(3,1){B};\end{tikzpicture}\end{center}
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{POLYGONS \quad / \quad 06 \hfill \hyperlink{ix6}{Method index}}{Interior sum and gaps}\hypertarget{case6p6}{}
+\sub{Questions}
+12. A pentagon has interior angles in the ratio $4:5:5:7:9$. Find the largest.\par
+9. A regular polygon A and a regular hexagon B share a side. At one endpoint the unoccupied angle is $84\dg$. How many sides has A?\par
+\begin{center}\begin{tikzpicture}[font=\small,line join=round,line cap=round]\draw[sea,thick](-3,1)--(0,0)--(4,0)--(7,1) (0,0)--(-1,-1.73) (4,0)--(5,-1.73);\node at(2,1){A};\node at(2,-1){B};\node at(5.5,-.45){$84\dg$};\end{tikzpicture}\end{center}
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{POLYGONS \quad / \quad 07 \hfill \hyperlink{ix6}{Method index}}{Compare two polygons}\hypertarget{case6p7}{}
+\sub{Question}
+(c) Let $d$ be one exterior angle of a regular pentagon and $h$ one interior angle of a regular hexagon. Reduce $d/h$ to a fraction in lowest terms.\par
+\begin{center}\begin{tikzpicture}[font=\small,line join=round,line cap=round]\begin{scope}[xshift=0cm]\draw[sea,thick](90.0:1.55)--(162.0:1.55)--(234.0:1.55)--(306.0:1.55)--(378.0:1.55)--cycle;\draw[rust,dashed](90.0:1.55)--($(90.0:1.55)!1.8!(162.0:1.55)$);\end{scope}\begin{scope}[xshift=5cm]\draw[sea,thick](90.0:1.55)--(150.0:1.55)--(210.0:1.55)--(270.0:1.55)--(330.0:1.55)--(390.0:1.55)--cycle;\draw[rust,dashed](90.0:1.55)--($(90.0:1.55)!1.8!(150.0:1.55)$);\end{scope}\end{tikzpicture}\end{center}
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{POLYGONS \quad / \quad 08 \hfill \hyperlink{ix6}{Method index}}{Algebra at a vertex}\hypertarget{case6p8}{}
+\sub{Question}
+11. The adjacent interior and exterior of a regular polygon measure $(7x+44)\dg$ and $(x+8)\dg$. Find the side count.\par
+\begin{center}\begin{tikzpicture}[font=\small,line join=round,line cap=round]\draw[sea,thick](-4,0)--(0,0)--(3,1.6);\draw[dashed](0,0)--(4,0);\node at(-1.5,.55){$(7x+44)\dg$};\node at(2.45,.38){$(x+8)\dg$};\end{tikzpicture}\end{center}
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{POLYGONS \quad / \quad 09 \hfill \hyperlink{ix6}{Method index}}{Proof from a ratio}\hypertarget{case6p9}{}
+\sub{Question}
+10. Regular polygons A, B and C fill a point. Their respective interiors $a,b,c$ are in the ratio $3:4:5$. Prove that C has twice as many sides as B.\par
+\begin{center}\begin{tikzpicture}[font=\small,line join=round,line cap=round]\draw[thick,sea](-3,0)--(0,0)--(0,2) (0,0)--(2.6,-1.5);\node at(-.8,.7){$a$};\node at(.85,.5){$b$};\node at(-.3,-.8){$c$};\end{tikzpicture}\end{center}
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{07 / SINE AND COSINE}{Methods by source page}\hypertarget{ch07}{}\pdfbookmark[0]{Sine and cosine rules}{top07}\pdfbookmark[1]{Sine and cosine - methods}{m8}\hypertarget{ix8}{}Select a title to open its offline exercise. The left column identifies the page of the original booklet. Repeated question numbers are local to each extract.\par
+\hyperlink{case8p1}{\textbf{01} \quad Opposite pair}\hfill {\small Sine and cosine / 1}\par
+\hyperlink{case8p2}{\textbf{02} \quad Sine rule and area}\hfill {\small Sine and cosine / 2}\par
+\hyperlink{case8p3}{\textbf{03} \quad Obtuse angles}\hfill {\small Sine and cosine / 3}\par
+\hyperlink{case8p4}{\textbf{04} \quad Cosine rule}\hfill {\small Sine and cosine / 4}\par
+\hyperlink{case8p5}{\textbf{05} \quad Split a quadrilateral}\hfill {\small Sine and cosine / 5}\par
+\hyperlink{case8p6}{\textbf{06} \quad Missing angle first}\hfill {\small Sine and cosine / 6}\par
+\hyperlink{case8p7}{\textbf{07} \quad Reverse bearing}\hfill {\small Sine and cosine / 7}\par
+\hyperlink{case8p8}{\textbf{08} \quad Ships and ambiguity}\hfill {\small Sine and cosine / 8}\par
+\hyperlink{case8p9}{\textbf{09} \quad Opposite sides}\hfill {\small Sine and cosine / 9}\par
+\hyperlink{case8p10}{\textbf{10} \quad Isosceles bridge}\hfill {\small Sine and cosine / 10}\par
+\hyperlink{case8p11}{\textbf{11} \quad Diagonal and altitude}\hfill {\small Sine and cosine / 11}\par
+\hyperlink{case8p12}{\textbf{12} \quad Two triangles and area}\hfill {\small Sine and cosine / 12}\par
+\hyperlink{case8p13}{\textbf{13} \quad Bearing to triangle}\hfill {\small Sine and cosine / 13}\par
+\hyperlink{case8p14}{\textbf{14} \quad Vertical post}\hfill {\small Sine and cosine / 14}\par
+\hyperlink{case8p15}{\textbf{15} \quad Shared baseline}\hfill {\small Sine and cosine / 15}\par
+\hyperlink{case8p16}{\textbf{16} \quad Trapezium}\hfill {\small Sine and cosine / 16}\par
+\hyperlink{case8p17}{\textbf{17} \quad Field and projection}\hfill {\small Sine and cosine / 17}\par
+\hyperlink{case8p18}{\textbf{18} \quad Point on a side}\hfill {\small Sine and cosine / 18}\par
+\hyperlink{case8p19}{\textbf{19} \quad Back bearings}\hfill {\small Sine and cosine / 19}\par
+\hyperlink{case8p20}{\textbf{20} \quad Perimeter from a diagonal}\hfill {\small Sine and cosine / 20}\par
+\hyperlink{case8p21}{\textbf{21} \quad Interior point}\hfill {\small Sine and cosine / 21}\par
+\hyperlink{case8p22}{\textbf{22} \quad Compare largest angles}\hfill {\small Sine and cosine / 22}\par
+\hyperlink{case8p23}{\textbf{23} \quad Navigation}\hfill {\small Sine and cosine / 23}\par
+\hyperlink{case8p24}{\textbf{24} \quad Rhombus and midpoint}\hfill {\small Sine and cosine / 24}\par
+\hyperlink{case8p25}{\textbf{25} \quad Bearing from three sides}\hfill {\small Sine and cosine / 25}\par
+\hyperlink{case8p26}{\textbf{26} \quad Spatial triangle}\hfill {\small Sine and cosine / 26}\par
+\vfill\tip{Optional source comparison}{Past Paper Penguin, Sine and cosine \quad \href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/Q-Sine-and-Cosine-Rules.pdf\#page=1}{Questions} \quad \href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/A-Sine-and-Cosine-Rules.pdf\#page=1}{Answers}}\par
+\pg{SINE AND COSINE \quad / \quad 01 \hfill \hyperlink{ix8}{Method index}}{Opposite pair}\hypertarget{case8p1}{}
+\sub{Question}
+18. In ABC, $AB=16.2$ cm, $AC=8.3$ cm and $C=105\dg$. Find $y=\angle ABC$.\par
+\begin{center}\begin{tikzpicture}[font=\small,line join=round,line cap=round]\coordinate (A) at (0.0, 0.0);\coordinate (B) at (6.0, 0.0);\coordinate (C) at (2.15, 2.16);\draw[sea,thick](A)--(B)--(C)--(A);\fill (A) circle (1.1pt)node[below left]{$A$};\fill (B) circle (1.1pt)node[below right]{$B$};\fill (C) circle (1.1pt)node[above]{$C$};\path (A)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$16.2$}(B);\path (A)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$8.3$}(C);\draw[rust](C)++(-134.867:0.35) arc(-134.867:-29.294:0.35);\path(C)++(-82.081:0.68)node[font=\scriptsize,text=rust,inner sep=.2pt,fill=white]{$105\dg$};\draw[rust](B)++(180.000:0.55) arc(180.000:150.706:0.55);\path(B)++(165.353:0.95)node[font=\scriptsize,text=rust,inner sep=.2pt,fill=white]{$y$};\end{tikzpicture}\end{center}
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{SINE AND COSINE \quad / \quad 02 \hfill \hyperlink{ix8}{Method index}}{Sine rule and area}\hypertarget{case8p2}{}
+\sub{Question}
+19. Triangle ABC has $AB=9$ cm, $AC=8$ cm, $C=100\dg$. Find $x=\angle ABC$ and the area.\par
+\begin{center}\begin{tikzpicture}[font=\small,line join=round,line cap=round]\coordinate (A) at (0.0, 0.0);\coordinate (B) at (5.0, 0.0);\coordinate (C) at (4.2, 1.44);\draw[sea,thick](A)--(B)--(C)--(A);\fill (A) circle (1.1pt)node[below left]{$A$};\fill (B) circle (1.1pt)node[below right]{$B$};\fill (C) circle (1.1pt)node[above]{$C$};\path (A)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$9$}(B);\path (A)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$8$}(C);\draw[rust](C)++(-161.075:0.35) arc(-161.075:-60.945:0.35);\path(C)++(-111.010:0.68)node[font=\scriptsize,text=rust,inner sep=.2pt,fill=white]{$100\dg$};\draw[rust](B)++(180.000:0.35) arc(180.000:119.055:0.35);\path(B)++(149.527:0.68)node[font=\scriptsize,text=rust,inner sep=.2pt,fill=white]{$x$};\end{tikzpicture}\end{center}
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{SINE AND COSINE \quad / \quad 03 \hfill \hyperlink{ix8}{Method index}}{Obtuse angles}\hypertarget{case8p3}{}
+\sub{Questions}
+19. In PQR, $P=42\dg$, $RQ=13.5$ cm, $PQ=18$ cm. Find the obtuse angle PRQ.\par
+15. A triangle has sides 3, 5 and 7 cm. Find the greatest angle.\par
+\begin{center}\begin{tikzpicture}[font=\small,line join=round,line cap=round]\coordinate (P) at (0.0, 0.0);\coordinate (Q) at (6.0, 0.0);\coordinate (R) at (1.6, 1.45);\draw[sea,thick](P)--(Q)--(R)--(P);\fill (P) circle (1.1pt)node[below left]{$P$};\fill (Q) circle (1.1pt)node[below right]{$Q$};\fill (R) circle (1.1pt)node[above]{$R$};\path (P)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$18$}(Q);\path (R)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$13.5$}(Q);\draw[sea,thick](8,0)--node[below]{7}(12.2,0)--node[right]{5}(9.41,1.12)--node[left]{3}cycle;\draw[rust](P)++(42.184:0.55) arc(42.184:0.000:0.55);\path(P)++(21.092:0.95)node[font=\scriptsize,text=rust,inner sep=.2pt,fill=white]{$42\dg$};\draw[rust](R)++(-137.816:0.35) arc(-137.816:-18.239:0.35);\path(R)++(-78.027:0.56)node[font=\scriptsize,text=rust,inner sep=.2pt,fill=white]{$?$};\end{tikzpicture}\end{center}
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{SINE AND COSINE \quad / \quad 04 \hfill \hyperlink{ix8}{Method index}}{Cosine rule}\hypertarget{case8p4}{}
+\sub{Questions}
+23. Find the greatest angle of a triangle with sides 9, 10 and 11 cm.\par
+11. Sides of 8 and 10 cm meet at $60\dg$. The opposite side is $x$ cm. Find $x^2$.\par
+\begin{center}\begin{tikzpicture}[font=\small,line join=round,line cap=round]\coordinate (A) at (0.0, 0.0);\coordinate (B) at (4.0, 0.0);\coordinate (C) at (1.6, 2.77);\draw[sea,thick](A)--(B)--(C)--(A);\fill (A) circle (1.1pt)node[below left]{$A$};\fill (B) circle (1.1pt)node[below right]{$B$};\fill (C) circle (1.1pt)node[above left]{$C$};\path (A)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$10$}(B);\path (A)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$8$}(C);\path (B)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$x$}(C);\draw[sea,thick](7,0)--node[below]{11}(12.5,0)--node[right]{10}(9.32,3.85)--node[left]{9}cycle;\draw[rust](A)++(0.000:0.55) arc(0.000:59.989:0.55);\path(A)++(29.994:0.95)node[font=\scriptsize,text=rust,inner sep=.2pt,fill=white]{$60\dg$};\end{tikzpicture}\end{center}
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{SINE AND COSINE \quad / \quad 05 \hfill \hyperlink{ix8}{Method index}}{Split a quadrilateral}\hypertarget{case8p5}{}
+\sub{Question}
+13. In ABCD, AC separates B and D. $AB=12$, $BC=14$, $AD=15$ cm, $ABC=90\dg$, $DAC=62\dg$. Find $\angle BAC$, BD and the shortest distance from D to AC.\par
+\begin{center}\begin{tikzpicture}[font=\small,line join=round,line cap=round]\coordinate (A) at (0.0, 0.0);\coordinate (B) at (1.7, -2.0);\coordinate (C) at (4.1, 0.0);\coordinate (D) at (1.55, 2.92);\draw[sea,thick](A)--(B)--(C)--(D)--(A);\draw[sea,thick](A)--(C);\draw[rust,dashed](B)--(D);\fill (A) circle (1.1pt)node[below left]{$A$};\fill (B) circle (1.1pt)node[below left]{$B$};\fill (C) circle (1.1pt)node[below right]{$C$};\fill (D) circle (1.1pt)node[above left]{$D$};\path (A)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$12$}(B);\path (B)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$14$}(C);\path (A)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$15$}(D);\draw[rust,dashed](D)--(1.55,0)node[below]{$H$};\draw[rust](A)++(62.040:0.35) arc(62.040:-0.000:0.35);\path(A)++(31.020:0.68)node[font=\scriptsize,text=rust,inner sep=.2pt,fill=white]{$62\dg$};\draw[rust](B)++(130.365:0.35) arc(130.365:39.806:0.35);\path(B)++(85.085:0.68)node[font=\scriptsize,text=rust,inner sep=.2pt,fill=white]{$90\dg$};\end{tikzpicture}\end{center}
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{SINE AND COSINE \quad / \quad 06 \hfill \hyperlink{ix8}{Method index}}{Missing angle first}\hypertarget{case8p6}{}
+\sub{Question}
+18. In ABC the base AB measures 7 cm. Angles A and B are $115\dg$ and $35\dg$. Find BC.\par
+\begin{center}\begin{tikzpicture}[font=\small,line join=round,line cap=round]\coordinate (A) at (0.0, 0.0);\coordinate (B) at (4.0, 0.0);\coordinate (C) at (-1.4, 3.0);\draw[sea,thick](A)--(B)--(C)--(A);\fill (A) circle (1.1pt)node[below left]{$A$};\fill (B) circle (1.1pt)node[below right]{$B$};\fill (C) circle (1.1pt)node[above left]{$C$};\path (A)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$7$}(B);\draw[rust](A)++(115.017:0.35) arc(115.017:0.000:0.35);\path(A)++(57.508:0.68)node[font=\scriptsize,text=rust,inner sep=.2pt,fill=white]{$115\dg$};\draw[rust](B)++(180.000:0.55) arc(180.000:150.945:0.55);\path(B)++(165.473:0.95)node[font=\scriptsize,text=rust,inner sep=.2pt,fill=white]{$35\dg$};\end{tikzpicture}\end{center}
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{SINE AND COSINE \quad / \quad 07 \hfill \hyperlink{ix8}{Method index}}{Reverse bearing}\hypertarget{case8p7}{}
+\sub{Question}
+18. U is due west of V. $UV=27.3$ km, $UW=62.4$ km and $UVW=125\dg$. W is north-east of V. Find the bearing of U from W.\par
+\begin{center}\begin{tikzpicture}[font=\small,line join=round,line cap=round]\coordinate (U) at (0.0, 0.0);\coordinate (V) at (2.7, 0.0);\coordinate (W) at (4.8, 3.0);\draw[sea,thick](U)--(V)--(W)--(U);\draw[->,rust](W)--++(0,1.1)node[above]{$N$};\fill (U) circle (1.1pt)node[below left]{$U$};\fill (V) circle (1.1pt)node[below left]{$V$};\fill (W) circle (1.1pt)node[above right]{$W$};\path (U)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$27.3$}(V);\path (U)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$62.4$}(W);\draw[rust](V)++(180.000:0.35) arc(180.000:55.008:0.35);\path(V)++(117.504:0.68)node[font=\scriptsize,text=rust,inner sep=.2pt,fill=white]{$125\dg$};\end{tikzpicture}\end{center}
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{SINE AND COSINE \quad / \quad 08 \hfill \hyperlink{ix8}{Method index}}{Ships and ambiguity}\hypertarget{case8p8}{}
+\sub{Question}
+21. Ships A, B and C have $AC=17.6$ km, $BC=12.8$ km, $BAC=25\dg$. The bearing of C from B is $112\dg$ and ABC is obtuse. A lies south-west of B. Find the bearing of B from A.\par
+\begin{center}\begin{tikzpicture}[font=\small,line join=round,line cap=round]\coordinate (A) at (0.0, 0.0);\coordinate (B) at (1.45, 1.3);\coordinate (C) at (6.1, 0.36);\draw[sea,thick](A)--(B)--(C)--(A);\draw[->,rust](B)--++(0,1.1)node[above]{$N$};\fill (A) circle (1.1pt)node[below left]{$A$};\fill (B) circle (1.1pt)node[above left]{$B$};\fill (C) circle (1.1pt)node[below right]{$C$};\path (A)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$17.6$}(C);\path (B)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$12.8$}(C);\draw[rust](A)++(41.878:0.55) arc(41.878:3.377:0.55);\path(A)++(22.628:1.15)node[font=\scriptsize,text=rust,inner sep=.2pt,fill=white]{$25\dg$};\end{tikzpicture}\end{center}
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{SINE AND COSINE \quad / \quad 09 \hfill \hyperlink{ix8}{Method index}}{Opposite sides}\hypertarget{case8p9}{}
+\sub{Question}
+4(a). In ABC, $AB=45$, $AC=29.5$, $BC=35.3$ cm and $BAC=51.6\dg$. Find ABC.\par
+\begin{center}\begin{tikzpicture}[font=\small,line join=round,line cap=round]\coordinate (A) at (0.0, 0.0);\coordinate (B) at (5.3, 0.0);\coordinate (C) at (2.15, 2.72);\draw[sea,thick](A)--(B)--(C)--(A);\fill (A) circle (1.1pt)node[below left]{$A$};\fill (B) circle (1.1pt)node[below right]{$B$};\fill (C) circle (1.1pt)node[above left]{$C$};\path (A)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$45$}(B);\path (A)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$29.5$}(C);\path (B)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$35.3$}(C);\draw[rust](A)++(51.676:0.55) arc(51.676:0.000:0.55);\path(A)++(25.838:0.95)node[font=\scriptsize,text=rust,inner sep=.2pt,fill=white]{$51.6\dg$};\end{tikzpicture}\end{center}
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{SINE AND COSINE \quad / \quad 10 \hfill \hyperlink{ix8}{Method index}}{Isosceles bridge}\hypertarget{case8p10}{}
+\sub{Question}
+4(b). In PQRS, $PQ=PS=32$ cm, $SPQ=56\dg$, $QR=47$ cm and $SQR=60\dg$. Find SR.\par
+\begin{center}\begin{tikzpicture}[font=\small,line join=round,line cap=round]\coordinate (P) at (0.0, 0.0);\coordinate (Q) at (3.0, -0.6);\coordinate (R) at (6.0, 2.7);\coordinate (S) at (2.2, 2.1);\draw[sea,thick](P)--(Q)--(R)--(S)--(P);\draw[sea,thick](Q)--(S);\fill (P) circle (1.1pt)node[below left]{$P$};\fill (Q) circle (1.1pt)node[below left]{$Q$};\fill (R) circle (1.1pt)node[above right]{$R$};\fill (S) circle (1.1pt)node[above left]{$S$};\path (P)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$32$}(Q);\path (P)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$32$}(S);\path (Q)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$47$}(R);\draw[rust](P)++(43.668:0.55) arc(43.668:-11.310:0.55);\path(P)++(16.179:0.95)node[font=\scriptsize,text=rust,inner sep=.2pt,fill=white]{$56\dg$};\draw[rust](Q)++(106.504:0.55) arc(106.504:47.726:0.55);\path(Q)++(77.115:0.95)node[font=\scriptsize,text=rust,inner sep=.2pt,fill=white]{$60\dg$};\end{tikzpicture}\end{center}
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{SINE AND COSINE \quad / \quad 11 \hfill \hyperlink{ix8}{Method index}}{Diagonal and altitude}\hypertarget{case8p11}{}
+\sub{Question}
+5. In ABCD, $AB=4.4$, $AD=8.6$, $BD=9.7$ cm, $CBD=65\dg$, $BDC=42\dg$. Calculate ADB, DC and the shortest distance from C to BD.\par
+\begin{center}\begin{tikzpicture}[font=\small,line join=round,line cap=round]\coordinate (A) at (0.0, 0.0);\coordinate (B) at (1.1, 2.1);\coordinate (C) at (5.4, 2.7);\coordinate (D) at (4.25, -0.7);\draw[sea,thick](A)--(B)--(C)--(D)--(A);\draw[sea,thick](B)--(D);\fill (A) circle (1.1pt)node[below left]{$A$};\fill (B) circle (1.1pt)node[above left]{$B$};\fill (C) circle (1.1pt)node[above right]{$C$};\fill (D) circle (1.1pt)node[below right]{$D$};\path (A)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$4.4$}(B);\path (A)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$8.6$}(D);\path (B)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$9.7$}(D);\draw[rust,dashed](C)--($(B)!(C)!(D)$)node[left]{$H$};\draw[rust](B)++(7.943:0.55) arc(7.943:-41.634:0.55);\path(B)++(-16.845:0.95)node[font=\scriptsize,text=rust,inner sep=.2pt,fill=white]{$65\dg$};\draw[rust](D)++(138.366:0.35) arc(138.366:71.313:0.35);\path(D)++(104.840:0.68)node[font=\scriptsize,text=rust,inner sep=.2pt,fill=white]{$42\dg$};\end{tikzpicture}\end{center}
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{SINE AND COSINE \quad / \quad 12 \hfill \hyperlink{ix8}{Method index}}{Two triangles and area}\hypertarget{case8p12}{}
+\sub{Question}
+8. Diagonal QS divides PQRS. $QS=6$, $PQ=7.4$ cm, $QSR=25\dg$, $SRQ=72\dg$, $PQS=34\dg$. Find QR, PS and the area of PQRS.\par
+\begin{center}\begin{tikzpicture}[font=\small,line join=round,line cap=round]\coordinate (P) at (0.0, 0.0);\coordinate (Q) at (5.0, 0.0);\coordinate (R) at (5.8, 1.8);\coordinate (S) at (1.65, 2.26);\draw[sea,thick](P)--(Q)--(R)--(S)--(P);\draw[sea,thick](Q)--(S);\fill (P) circle (1.1pt)node[below left]{$P$};\fill (Q) circle (1.1pt)node[below right]{$Q$};\fill (R) circle (1.1pt)node[above right]{$R$};\fill (S) circle (1.1pt)node[above left]{$S$};\path (P)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$7.4$}(Q);\path (Q)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$6$}(S);\draw[rust](S)++(-34.005:0.55) arc(-34.005:-6.325:0.55);\path(S)++(-20.165:0.85)node[font=\scriptsize,text=rust,inner sep=.2pt,fill=white]{$25\dg$};\draw[rust](R)++(173.675:0.35) arc(173.675:246.038:0.35);\path(R)++(209.856:0.68)node[font=\scriptsize,text=rust,inner sep=.2pt,fill=white]{$72\dg$};\draw[rust](Q)++(180.000:0.55) arc(180.000:145.995:0.55);\path(Q)++(162.998:0.95)node[font=\scriptsize,text=rust,inner sep=.2pt,fill=white]{$34\dg$};\end{tikzpicture}\end{center}
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{SINE AND COSINE \quad / \quad 13 \hfill \hyperlink{ix8}{Method index}}{Bearing to triangle}\hypertarget{case8p13}{}
+\sub{Question}
+7. B is due east of A. C has bearing $038\dg$ from A. $AC=60$ km and $CB=87$ km. Show that ACB rounds to $95.1\dg$.\par
+\begin{center}\begin{tikzpicture}[font=\small,line join=round,line cap=round]\coordinate (A) at (0.0, 0.0);\coordinate (B) at (6.0, 0.0);\coordinate (C) at (2.15, 2.75);\draw[sea,thick](A)--(B)--(C)--(A);\draw[->,rust](A)--++(0,1.1)node[above]{$N$};\fill (A) circle (1.1pt)node[below left]{$A$};\fill (B) circle (1.1pt)node[below right]{$B$};\fill (C) circle (1.1pt)node[above left]{$C$};\path (A)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$60$}(C);\path (C)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$87$}(B);\end{tikzpicture}\end{center}
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{SINE AND COSINE \quad / \quad 14 \hfill \hyperlink{ix8}{Method index}}{Vertical post}\hypertarget{case8p14}{}
+\sub{Question}
+5. ABC is horizontal. A vertical post A-Y-X supports wires BX and CY. $AC=4.8$, $BC=5.6$, $AY=2.9$ m, $ACB=20.4\dg$ and $XBA=64\dg$. Find AB, AX and the area of YAC.\par
+\begin{center}\begin{tikzpicture}[font=\small,line join=round,line cap=round]\coordinate (A) at (2.0, 0.0);\coordinate (B) at (0.0, -1.2);\coordinate (C) at (5.0, -0.6);\coordinate (Y) at (2.0, 1.8);\coordinate (X) at (2.0, 3.2);\draw[sea,thick](A)--(B)--(C)--(A);\draw[sea,thick](A)--(X);\draw[sea,thick](B)--(X);\draw[sea,thick](Y)--(C);\fill (A) circle (1.1pt)node[below]{$A$};\fill (B) circle (1.1pt)node[below left]{$B$};\fill (C) circle (1.1pt)node[below right]{$C$};\fill (Y) circle (1.1pt)node[left]{$Y$};\fill (X) circle (1.1pt)node[above left]{$X$};\path (A)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$4.8$}(C);\path (B)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$5.6$}(C);\path (A)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$2.9$}(Y);\draw[rust](C)++(168.690:0.55) arc(168.690:186.843:0.55);\path(C)++(177.766:1.15)node[font=\scriptsize,text=rust,inner sep=.2pt,fill=white]{$20.4\dg$};\draw[rust](B)++(65.556:0.55) arc(65.556:30.964:0.55);\path(B)++(48.260:0.78)node[font=\scriptsize,text=rust,inner sep=.2pt,fill=white]{$64\dg$};\end{tikzpicture}\end{center}
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{SINE AND COSINE \quad / \quad 15 \hfill \hyperlink{ix8}{Method index}}{Shared baseline}\hypertarget{case8p15}{}
+\sub{Question}
+7. B and D are on opposite sides of AC. $AC=14$, $AD=9$, $DC=12$ km, $BAC=25\dg$, $ABC=123\dg$ and $ACB=32\dg$. Find ACD, show that BC is 7.05 km to two decimals and find the distance from B to AC.\par
+\begin{center}\begin{tikzpicture}[font=\small,line join=round,line cap=round]\coordinate (A) at (0.0, 0.0);\coordinate (B) at (2.8, -1.3);\coordinate (C) at (5.0, 0.0);\coordinate (D) at (1.58, 2.8);\draw[sea,thick](A)--(B)--(C)--(D)--(A);\draw[sea,thick](A)--(C);\fill (A) circle (1.1pt)node[below left]{$A$};\fill (B) circle (1.1pt)node[below left]{$B$};\fill (C) circle (1.1pt)node[below right]{$C$};\fill (D) circle (1.1pt)node[above left]{$D$};\path (A)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$9$}(D);\path (D)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$12$}(C);\path (A)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$14$}(C);\draw[rust](A)++(-24.905:0.55) arc(-24.905:-0.000:0.55);\path(A)++(-12.452:0.95)node[font=\scriptsize,text=rust,inner sep=.2pt,fill=white]{$25\dg$};\draw[rust](B)++(155.095:0.35) arc(155.095:30.579:0.35);\path(B)++(92.837:0.51)node[font=\scriptsize,text=rust,inner sep=.2pt,fill=white]{$123\dg$};\draw[rust](C)++(180.000:0.55) arc(180.000:210.579:0.55);\path(C)++(195.290:0.95)node[font=\scriptsize,text=rust,inner sep=.2pt,fill=white]{$32\dg$};\end{tikzpicture}\end{center}
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{SINE AND COSINE \quad / \quad 16 \hfill \hyperlink{ix8}{Method index}}{Trapezium}\hypertarget{case8p16}{}
+\sub{Question}
+4. In trapezium ABCD, $AB\parallel DC$, $DC=6.4$, $BD=10.9$ cm, $CDB=38\dg$, $DAB=45\dg$. Find CB, ADB, AB and the area.\par
+\begin{center}\begin{tikzpicture}[font=\small,line join=round,line cap=round]\coordinate (A) at (0.0, 0.0);\coordinate (B) at (6.0, 0.0);\coordinate (C) at (5.55, 2.65);\coordinate (D) at (2.65, 2.65);\draw[sea,thick](A)--(B)--(C)--(D)--(A);\draw[sea,thick](D)--(B);\fill (A) circle (1.1pt)node[below left]{$A$};\fill (B) circle (1.1pt)node[below right]{$B$};\fill (C) circle (1.1pt)node[above right]{$C$};\fill (D) circle (1.1pt)node[above left]{$D$};\path (D)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$6.4$}(C);\path (D)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$10.9$}(B);\draw[rust](D)++(0.000:0.55) arc(0.000:-38.346:0.55);\path(D)++(-19.173:0.95)node[font=\scriptsize,text=rust,inner sep=.2pt,fill=white]{$38\dg$};\draw[rust](A)++(45.000:0.55) arc(45.000:0.000:0.55);\path(A)++(22.500:0.95)node[font=\scriptsize,text=rust,inner sep=.2pt,fill=white]{$45\dg$};\end{tikzpicture}\end{center}
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{SINE AND COSINE \quad / \quad 17 \hfill \hyperlink{ix8}{Method index}}{Field and projection}\hypertarget{case8p17}{}
+\sub{Question}
+7. A triangular field has $AB=82$, $AC=55$ m and $BAC=76\dg$. Find BC and ACB. Gate G on AB is nearest to C. Find AG.\par
+\begin{center}\begin{tikzpicture}[font=\small,line join=round,line cap=round]\coordinate (A) at (0.0, 0.0);\coordinate (B) at (5.0, 0.0);\coordinate (C) at (0.81, -3.22);\coordinate (G) at (0.81, 0.0);\draw[sea,thick](A)--(B)--(C)--(A);\draw[rust,dashed](C)--(G);\fill (A) circle (1.1pt)node[below left]{$A$};\fill (B) circle (1.1pt)node[below right]{$B$};\fill (C) circle (1.1pt)node[below left]{$C$};\fill (G) circle (1.1pt)node[above]{$G$};\path (A)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$82$}(B);\path (A)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$55$}(C);\draw[rust](A)++(0.000:0.35) arc(0.000:-75.880:0.35);\path(A)++(-37.940:0.68)node[font=\scriptsize,text=rust,inner sep=.2pt,fill=white]{$76\dg$};\end{tikzpicture}\end{center}
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{SINE AND COSINE \quad / \quad 18 \hfill \hyperlink{ix8}{Method index}}{Point on a side}\hypertarget{case8p18}{}
+\sub{Question}
+5. X lies between B and C. $AX=10.6$, $XC=6.4$ cm, $ABC=58\dg$ and $AXB=78\dg$. Find AC, BX and the area of ABC.\par
+\begin{center}\begin{tikzpicture}[font=\small,line join=round,line cap=round]\coordinate (B) at (0.0, 0.0);\coordinate (X) at (2.5, 0.0);\coordinate (C) at (4.35, 0.0);\coordinate (A) at (1.85, 3.0);\draw[sea,thick](B)--(C)--(A);\draw[sea,thick](B)--(A)--(X);\fill (B) circle (1.1pt)node[below left]{$B$};\fill (X) circle (1.1pt)node[below]{$X$};\fill (C) circle (1.1pt)node[below right]{$C$};\fill (A) circle (1.1pt)node[above left]{$A$};\path (A)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$10.6$}(X);\path (X)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$6.4$}(C);\draw[rust](B)++(58.339:0.55) arc(58.339:0.000:0.55);\path(B)++(29.170:0.95)node[font=\scriptsize,text=rust,inner sep=.2pt,fill=white]{$58\dg$};\draw[rust](X)++(102.225:0.35) arc(102.225:180.000:0.35);\path(X)++(141.113:0.68)node[font=\scriptsize,text=rust,inner sep=.2pt,fill=white]{$78\dg$};\end{tikzpicture}\end{center}
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{SINE AND COSINE \quad / \quad 19 \hfill \hyperlink{ix8}{Method index}}{Back bearings}\hypertarget{case8p19}{}
+\sub{Question}
+17. C is on bearing $145\dg$ from A. $AC=65$, $BC=95$ m and $ACB=38\dg$. B lies west of A and BAC is obtuse. Find the bearing of B from C, prove $AB=59.3$ m to one decimal and find the bearing of B from A.\par
+\begin{center}\begin{tikzpicture}[font=\small,line join=round,line cap=round]\coordinate (A) at (2.0, 2.4);\coordinate (B) at (0.0, 1.48);\coordinate (C) at (3.85, 0.0);\draw[sea,thick](A)--(B)--(C)--(A);\draw[->,rust](A)--++(0,1.1)node[above]{$N$};\fill (A) circle (1.1pt)node[above left]{$A$};\fill (B) circle (1.1pt)node[below left]{$B$};\fill (C) circle (1.1pt)node[below right]{$C$};\path (A)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$65$}(C);\path (B)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$95$}(C);\draw[rust](C)++(127.626:0.55) arc(127.626:158.972:0.55);\path(C)++(143.299:0.95)node[font=\scriptsize,text=rust,inner sep=.2pt,fill=white]{$38\dg$};\end{tikzpicture}\end{center}
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{SINE AND COSINE \quad / \quad 20 \hfill \hyperlink{ix8}{Method index}}{Perimeter from a diagonal}\hypertarget{case8p20}{}
+\sub{Question}
+9. Quadrilateral ABCD has diagonal $BD=14$ cm. $DAB=90\dg$, $ABD=35\dg$, $DBC=45\dg$, $BDC=60\dg$. Find the perimeter.\par
+\begin{center}\begin{tikzpicture}[font=\small,line join=round,line cap=round]\coordinate (A) at (0.0, 0.0);\coordinate (B) at (4.2, 0.0);\coordinate (C) at (3.65, 3.7);\coordinate (D) at (0.0, 2.94);\draw[sea,thick](A)--(B)--(C)--(D)--(A);\draw[rust,dashed](B)--(D);\fill (A) circle (1.1pt)node[below left]{$A$};\fill (B) circle (1.1pt)node[below right]{$B$};\fill (C) circle (1.1pt)node[above right]{$C$};\fill (D) circle (1.1pt)node[above left]{$D$};\path (B)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$14$}(D);\draw[rust](A)++(90.000:0.35) arc(90.000:0.000:0.35);\path(A)++(45.000:0.68)node[font=\scriptsize,text=rust,inner sep=.2pt,fill=white]{$90\dg$};\draw[rust](B)++(180.000:0.55) arc(180.000:145.008:0.55);\path(B)++(162.504:0.84)node[font=\scriptsize,text=rust,inner sep=.2pt,fill=white]{$35\dg$};\draw[rust](B)++(145.008:0.55) arc(145.008:98.455:0.55);\path(B)++(121.732:1.08)node[font=\scriptsize,text=rust,inner sep=.2pt,fill=white]{$45\dg$};\draw[rust](D)++(-34.992:0.55) arc(-34.992:11.762:0.55);\path(D)++(-11.615:0.95)node[font=\scriptsize,text=rust,inner sep=.2pt,fill=white]{$60\dg$};\end{tikzpicture}\end{center}
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{SINE AND COSINE \quad / \quad 21 \hfill \hyperlink{ix8}{Method index}}{Interior point}\hypertarget{case8p21}{}
+\sub{Question}
+6. G is inside ABC. $CB=11$, $CG=5.3$, $BG=6.9$ cm, $CAB=42\dg$ and $ACG=54\dg$. Find $x=GCB$ and AC.\par
+\begin{center}\begin{tikzpicture}[font=\small,line join=round,line cap=round]\coordinate (A) at (0.0, 0.0);\coordinate (B) at (6.0, 0.0);\coordinate (C) at (2.95, 2.65);\coordinate (G) at (3.22, 0.99);\draw[sea,thick](A)--(B)--(C)--(A);\draw[sea,thick](C)--(G)--(B);\fill (A) circle (1.1pt)node[below left]{$A$};\fill (B) circle (1.1pt)node[below right]{$B$};\fill (C) circle (1.1pt)node[above left]{$C$};\fill (G) circle (1.1pt)node[left]{$G$};\path (C)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$11$}(B);\path (C)--node[pos=.72,fill=white,inner sep=1pt,font=\footnotesize]{$5.3$}(G);\path (G)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$6.9$}(B);\draw[rust](A)++(41.934:0.55) arc(41.934:0.000:0.55);\path(A)++(20.967:0.95)node[font=\scriptsize,text=rust,inner sep=.2pt,fill=white]{$42\dg$};\draw[rust](C)++(-138.066:0.55) arc(-138.066:-80.762:0.55);\path(C)++(-109.414:0.78)node[font=\scriptsize,text=rust,inner sep=.2pt,fill=white]{$54\dg$};\draw[rust](C)++(-80.762:0.55) arc(-80.762:-40.986:0.55);\path(C)++(-60.874:0.78)node[font=\scriptsize,text=rust,inner sep=.2pt,fill=white]{$x$};\end{tikzpicture}\end{center}
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{SINE AND COSINE \quad / \quad 22 \hfill \hyperlink{ix8}{Method index}}{Compare largest angles}\hypertarget{case8p22}{}
+\sub{Question}
+(c) Angles L, M and N of LMN have ratio $4:5:6$. In PQR, $PQ=6$, $PR=4$, $QR=5$ cm. Find the difference between the largest angles of the two triangles.\par
+\begin{center}\begin{tikzpicture}[font=\small,line join=round,line cap=round]\coordinate (L) at (0.0, 0.0);\coordinate (M) at (3.3, 0.0);\coordinate (N) at (1.9, 1.95);\coordinate (P) at (4.7, 0.0);\coordinate (Q) at (8.9, 0.0);\coordinate (R) at (6.25, 2.34);\draw[sea,thick](L)--(M)--(N)--(L);\draw[sea,thick](P)--(Q)--(R)--(P);\fill (L) circle (1.1pt)node[below left]{$L$};\fill (M) circle (1.1pt)node[below right]{$M$};\fill (N) circle (1.1pt)node[above left]{$N$};\fill (P) circle (1.1pt)node[below right]{$P$};\fill (Q) circle (1.1pt)node[below right]{$Q$};\fill (R) circle (1.1pt)node[above right]{$R$};\path (P)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$6$}(Q);\path (P)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$4$}(R);\path (R)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$5$}(Q);\end{tikzpicture}\end{center}
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{SINE AND COSINE \quad / \quad 23 \hfill \hyperlink{ix8}{Method index}}{Navigation}\hypertarget{case8p23}{}
+\sub{Question}
+(c) From K, lighthouse L is 112 km away on bearing $155\dg$. K has bearing $010\dg$ from M. $KML=96\dg$. M is west of L. Find the bearing and distance of M from L.\par
+\begin{center}\begin{tikzpicture}[font=\small,line join=round,line cap=round]\coordinate (K) at (0.6, 3.0);\coordinate (L) at (2.25, -0.45);\coordinate (M) at (0.0, 0.0);\draw[sea,thick](K)--(L)--(M)--(K);\draw[->,rust](K)--++(0,1.1)node[above]{$N$};\draw[->,rust](M)--++(0,1.1)node[above]{$N$};\fill (K) circle (1.1pt)node[right]{$K$};\fill (L) circle (1.1pt)node[below left]{$L$};\fill (M) circle (1.1pt)node[below]{$M$};\path (K)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$112$}(L);\draw[rust](M)++(78.690:0.35) arc(78.690:-11.310:0.35);\path(M)++(33.690:0.68)node[font=\scriptsize,text=rust,inner sep=.2pt,fill=white]{$96\dg$};\end{tikzpicture}\end{center}
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{SINE AND COSINE \quad / \quad 24 \hfill \hyperlink{ix8}{Method index}}{Rhombus and midpoint}\hypertarget{case8p24}{}
+\sub{Question}
+(b) Rhombus ABCD has perimeter 20 cm. M is the midpoint of DC. $DAM=20\dg$ and $y=ADC$ is obtuse. Find $y$.\par
+\begin{center}\begin{tikzpicture}[font=\small,line join=round,line cap=round]\coordinate (A) at (0.0, 0.0);\coordinate (B) at (3.0, 0.0);\coordinate (C) at (4.35, 2.68);\coordinate (D) at (1.35, 2.68);\coordinate (M) at (2.85, 2.68);\draw[sea,thick](A)--(B)--(C)--(D)--(A);\draw[sea,thick](A)--(M);\fill (A) circle (1.1pt)node[below left]{$A$};\fill (B) circle (1.1pt)node[below left]{$B$};\fill (C) circle (1.1pt)node[above right]{$C$};\fill (D) circle (1.1pt)node[above left]{$D$};\fill (M) circle (1.1pt)node[above]{$M$};\draw[sea](1.95,2.56)--(2.07,2.8) (3.6,2.56)--(3.72,2.8);\draw[rust](A)++(63.264:0.55) arc(63.264:43.239:0.55);\path(A)++(53.252:1.15)node[font=\scriptsize,text=rust,inner sep=.2pt,fill=white]{$20\dg$};\draw[rust](D)++(-116.736:0.35) arc(-116.736:-0.000:0.35);\path(D)++(-58.368:0.68)node[font=\scriptsize,text=rust,inner sep=.2pt,fill=white]{$y$};\end{tikzpicture}\end{center}
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{SINE AND COSINE \quad / \quad 25 \hfill \hyperlink{ix8}{Method index}}{Bearing from three sides}\hypertarget{case8p25}{}
+\sub{Question}
+6. Field ABCD has $BC=192$, $CD=287.9$, $BD=168$, $AD=205.8$ m. D is on bearing $038\dg$ from B and C is north-west of B. Show $CBD=106.0\dg$ to one decimal place. Find the bearing of C from B.\par
+\begin{center}\begin{tikzpicture}[font=\small,line join=round,line cap=round]\coordinate (A) at (6.0, 0.0);\coordinate (B) at (2.5, 0.0);\coordinate (C) at (0.0, 1.0);\coordinate (D) at (4.3, 2.3);\draw[sea,thick](A)--(B)--(C)--(D)--(A);\draw[rust,dashed](B)--(D);\draw[->,rust](B)--++(0,1.1)node[above]{$N$};\fill (A) circle (1.1pt)node[below right]{$A$};\fill (B) circle (1.1pt)node[below left]{$B$};\fill (C) circle (1.1pt)node[below left]{$C$};\fill (D) circle (1.1pt)node[above right]{$D$};\path (B)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$192$}(C);\path (C)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$287.9$}(D);\path (B)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$168$}(D);\path (A)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$205.8$}(D);\end{tikzpicture}\end{center}
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\pg{SINE AND COSINE \quad / \quad 26 \hfill \hyperlink{ix8}{Method index}}{Spatial triangle}\hypertarget{case8p26}{}
+\sub{Question}
+27. A cuboid has base ABCD with E, F, G and H directly above A, B, C and D. $AB=8$, $AD=DH=6$ cm. Calculate HAF.\par
+\begin{center}\begin{tikzpicture}[font=\small,line join=round,line cap=round]\coordinate (A) at (0.0, 0.0);\coordinate (B) at (4.0, 0.0);\coordinate (C) at (2.65, 1.0);\coordinate (D) at (-1.35, 1.0);\coordinate (E) at (0.0, 3.0);\coordinate (F) at (4.0, 3.0);\coordinate (G) at (2.65, 4.0);\coordinate (H) at (-1.35, 4.0);\draw[sea,thick](A)--(B)--(F)--(E)--(A);\draw[sea,thick](A)--(D)--(H)--(E);\draw[sea,thick](H)--(G)--(F);\draw[rust,dashed](D)--(C);\draw[rust,dashed](C)--(B);\draw[rust,dashed](C)--(G);\draw[rust,very thick](A)--(H)--(F)--(A);\fill (A) circle (1.1pt)node[below]{$A$};\fill (B) circle (1.1pt)node[below]{$B$};\fill (C) circle (1.1pt)node[below]{$C$};\fill (D) circle (1.1pt)node[left]{$D$};\fill (E) circle (1.1pt)node[above right]{$E$};\fill (F) circle (1.1pt)node[above right]{$F$};\fill (G) circle (1.1pt)node[above]{$G$};\fill (H) circle (1.1pt)node[above left]{$H$};\path (A)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$8$}(B);\path (A)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$6$}(D);\path (D)--node[midway,fill=white,inner sep=1pt,font=\footnotesize]{$6$}(H);\end{tikzpicture}\end{center}
+\vfill\sub{Working and conclusion}
+\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\par\vspace{7mm}{\color{ink!30}\hrule}\vfill\par
+\end{document}
