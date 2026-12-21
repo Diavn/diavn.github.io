@@ -1376,7 +1376,29 @@
       "independent_review": "pending",
       "live_release": "not_verified",
       "editorial_scope": "All eight exact chapter sources preserved; integrated EN/VI XeLaTeX masters, linked contents, unified glossary, notation and chapter-grouped reading directory. Corrected stale C05 review sentence and bookmark warnings. Source-body equality checked after documented wrapper/status edits; 166 exact bridge checks, 494 verification assertions, 312 assembly/source checks with some overlap. 208 pages contact-sheet inspected before bounded correction, final renders and spot checks. Original chapter verifiers not rerun. 94 distinct assessment/mentor PDFs include archived variants, not a count of new or current tasks. Both private stores raw byte-exact; Drive owner-only. No independent expert/classroom validation.",
-      "next_action": "Focused volume editorial, bibliography and controlled assessment review: reduce excessive whitespace, review latest assessment pairing and C08 A restricted outcome release, check citation metadata and terminology. Then VOL03-C01 recovery review; no public merge without scope and CI."
+      "next_action": "Bounded final volume editorial/reference and terminology audit; inspect remaining latest assessment pairings and reflow if warranted. C08 A restricted-release gap resolved by V3.8B supplement. Then VOL03-C01 recovery review; no public merge without scope and CI.",
+      "assessment_supplement": {
+        "version": "V3.8B",
+        "artifact_name": "VTalent_VOL02_V38B_Assessment_Supplement_Private.zip",
+        "status": "compiled_and_QA_assessment_checkpoint",
+        "chapters": [
+          "VOL02-C08"
+        ],
+        "new_outcome_cards": 12,
+        "new_plans": 2,
+        "new_mentor_keys": 2,
+        "new_pdf_pages": 16,
+        "retained_original_plan_pages": 2,
+        "private_storage_verified": true,
+        "owner_only_drive_verified": true,
+        "drive_and_library_byte_readback": true,
+        "manifest_entries": 56,
+        "reference_document_assertions": 346,
+        "finite_arithmetic_logic_assertions": 41,
+        "prior_manifest_entries": 230,
+        "rendered_new_pages_inspected": 16,
+        "scope": "Corrected A1 restricted outcome release and new A2 parallel synthetic thermal-controller variant with genuine ambiguity at a boundary pair. Exact two original planning PDFs retained. Six branch outcomes verified; separate mentor keys. Teaching master unchanged; no new chapter teaching pages, no validated equivalence, independent review or classroom validation."
+      }
     }
   }
 }
