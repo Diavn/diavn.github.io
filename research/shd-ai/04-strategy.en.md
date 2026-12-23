@@ -59,6 +59,8 @@ The roadmap is indicative; scope and timing depend on evidence, feasibility and 
 
 ## 16. DM-EJ — Digital Minds Epistemic Judgment
 
+**[Explore the dedicated DM-EJ Research Programme →](dm-ej/?lang=en)**
+
 **Research lead:** Tuan Minh Dang, PhD. **Status:** proposed research programme (24 December 2026).
 
 DM-EJ is a cross-cutting extension of SHD-AI, PGJ and PRIME-AI, connecting evidence evaluation in human development with human judgments about artificial minds. It does not assume that human competence and AI consciousness are equivalent.
