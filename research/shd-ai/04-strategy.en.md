@@ -55,3 +55,39 @@ The roadmap is indicative; scope and timing depend on evidence, feasibility and 
 - [UNESCO (2024). AI competency framework for teachers.](https://doi.org/10.54675/ZJTE2084)
 - [OECD (2026). Digital Education Outlook 2026.](https://doi.org/10.1787/062a7394-en)
 - [Dang (2026). Rethinking digital competence for pre-service teachers in the GenAI era.](https://doi.org/10.1080/21532974.2026.2701010)
+
+
+## 16. DM-EJ — Digital Minds Epistemic Judgment
+
+**Research lead:** Tuan Minh Dang, PhD. **Status:** proposed research programme (24 December 2026).
+
+DM-EJ is a cross-cutting extension of SHD-AI, PGJ and PRIME-AI, connecting evidence evaluation in human development with human judgments about artificial minds. It does not assume that human competence and AI consciousness are equivalent.
+
+### Core research question
+
+When do people mistake persuasive AI behaviour for sufficient evidence of consciousness, and can structured evidence evaluation improve reasoning under uncertainty?
+
+The programme distinguishes behavioural performance, AI self-reports and theory-relevant mechanistic evidence. It separates consciousness attribution from moral status and precautionary welfare decisions.
+
+| Workstream | Proposed focus |
+|---|---|
+| DM-EJ 01 | Evidence diagnosticity and competing theories of consciousness |
+| DM-EJ 02 | Experimental dissociation of persuasiveness and evidential relevance |
+| DM-EJ 03 | Evidence-evaluation intervention and transfer to unfamiliar scenarios |
+| DM-EJ 04 | Uncertainty, moral judgment and proportionate welfare precautions |
+
+### Methods and scientific boundaries
+
+A proposed mixed factorial vignette experiment varies persuasive cues and theory-relevant evidence, with random assignment to structured evidence evaluation or an active control. Outcomes include evidence sensitivity, alternative explanations, justification quality and confidence. Multilevel analysis, expert review, pilot testing and simulation-based power analysis precede confirmatory research. No claim of objectively calibrated consciousness probabilities is made without ground truth.
+
+### Roadmap and outputs
+
+2026–2027: literature and novelty audit, conceptual framework, expert-reviewed protocol and pilot materials. 2027–2029: subject to ethics approval and resources, preregistered experiments, replication and open research materials. Later work may examine transfer and societal implications.
+
+### Foundational reading
+
+- [Gray et al. (2007). Dimensions of mind perception.](https://doi.org/10.1126/science.1134475)
+- [Butlin et al. (2023). Consciousness in artificial intelligence.](https://arxiv.org/abs/2308.08708)
+- [Perez & Long (2023). Towards evaluating AI systems for moral status using self-reports.](https://arxiv.org/abs/2311.08576)
+
+DM-EJ is an independent proposed research direction, not an established finding or an institutional partnership. Novelty, funding and empirical feasibility remain to be established. The existing seven strands, 35 proposed studies and three flagship directions are unchanged.
