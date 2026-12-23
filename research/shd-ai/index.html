@@ -18,6 +18,7 @@
     <a href="https://diavn.github.io/about/#about" data-en="About" data-vi="Giới thiệu">About</a>
     <a href="https://diavn.github.io/about/#research" data-en="Research" data-vi="Nghiên cứu">Research</a>
     <a href="#" aria-current="page">SHD-AI</a>
+    <a id="dm-ej-link" href="dm-ej/">DM-EJ</a>
     <a href="https://diavn.github.io/about/#pgj">PGJ</a>
     <a href="https://diavn.github.io/about/#publications" data-en="Publications" data-vi="Công bố">Publications</a>
     <a href="https://diavn.github.io/blog/" data-blog-link>Blog</a>
@@ -52,6 +53,7 @@
 (function(){
   const lang=new URLSearchParams(location.search).get('lang')==='vi'?'vi':'en';
   document.documentElement.lang=lang;
+  document.getElementById('dm-ej-link').href='dm-ej/?lang='+lang;
   document.querySelectorAll('[data-blog-link]').forEach(a=>a.href='https://diavn.github.io/blog/'+(lang==='vi'?'vi/':''));
   document.title=lang==='vi'?'SHD-AI | Chương trình nghiên cứu 2026–2035 | TS. Đặng Minh Tuấn':'SHD-AI | Research Agenda 2026–2035 | Tuan Minh Dang, PhD';
   document.querySelectorAll('[data-en][data-vi]').forEach(el=>{el.textContent=el.dataset[lang]});
