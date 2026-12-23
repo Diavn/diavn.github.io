@@ -91,3 +91,43 @@ Thiết kế thực nghiệm tình huống hỗn hợp dự kiến thao tác tí
 - [Perez & Long (2023). Towards evaluating AI systems for moral status using self-reports.](https://arxiv.org/abs/2311.08576)
 
 DM-EJ là hướng nghiên cứu độc lập đang đề xuất, không phải kết quả đã kiểm định hay quan hệ hợp tác chính thức với tổ chức khác. Tính mới, nguồn tài trợ và khả năng triển khai thực nghiệm cần được xác lập. Giữ nguyên bảy trụ cột, 35 đề tài đề xuất và ba hướng chủ lực hiện có.
+
+
+### V2.0 — Phán đoán nhạy với bằng chứng trong điều kiện bất định lý thuyết (24/12/2026)
+
+**Tên nghiên cứu dự kiến:** Judging Digital Minds: Evidence Sensitivity, Persuasive Cues and Theory Uncertainty.
+
+#### Tổng quan có trọng tâm và kiểm tra tính mới
+
+| Nguồn | Hàm ý và giới hạn |
+|---|---|
+| [Gray và cộng sự (2007)](https://doi.org/10.1126/science.1134475) | Phân biệt năng lực hành động và trải nghiệm; quy gán tâm trí không phải vấn đề mới. |
+| [Perez & Long (2023), preprint](https://arxiv.org/abs/2311.08576) | Tự báo cáo có thể cung cấp thông tin nếu đáp ứng điều kiện tin cậy. |
+| [Pauketat và cộng sự (2025), preprint](https://arxiv.org/abs/2512.09085) | Tự chủ và cảm nhận tạo phản ứng xã hội khác nhau; chỉ nghiên cứu hiệu ứng quy gán chưa đủ mới. |
+| [Mental state attributions and trust (2025)](https://doi.org/10.1038/s44271-025-00262-1) | Quy gán trí thông minh và trải nghiệm liên hệ khác nhau với tiếp nhận lời khuyên. |
+| [Butlin và cộng sự (2026)](https://doi.org/10.1016/j.tics.2025.10.011) | Chỉ báo dựa trên lý thuyết không phải phép kiểm tra ý thức dứt khoát. |
+| [AI is not as conscious as humans (2026)](https://pubmed.ncbi.nlm.nih.gov/42822076/) | Thiên kiến về bản chất chủ thể là giải thích cạnh tranh: AI có thể bị quy gán ít ý thức hơn dù đáp ứng tương đương. |
+| [Wischnewski & Nguyen (2026)](https://research-portal.uu.nl/en/publications/does-how-we-talk-about-llms-matter-effects-of-mentalistic-and-mec/) | Thay đổi cách diễn đạt tâm trí/cơ chế có hiệu ứng hạn chế. |
+| [Metzgar và cộng sự (2026), preprint](https://arxiv.org/abs/2612.19509) | Quy gán tâm trí do LLM tạo ra là đối tượng nghiên cứu riêng, có thể mở rộng sau. |
+
+Đây là tổng quan chọn lọc, chưa phải tổng quan hệ thống. Tính mới tiềm năng nằm ở việc tách độ nhạy với bằng chứng khỏi sự thay đổi niềm tin theo một chiều, kiểm tra chuyển giao và bất định lý thuyết. Cần tiếp tục tìm nghiên cứu về giảm thiên kiến, đánh giá lập luận, cập nhật niềm tin và năng lực AI trước khi tuyên bố tính mới.
+
+#### Khung lý thuyết
+
+Phân biệt tín hiệu quan sát, độ tin cậy nguồn, mức liên quan theo lý thuyết ý thức, giả định ban đầu, cập nhật niềm tin và quyết định phúc lợi. Quy gán quá mức và phủ nhận quá mức đều có thể xảy ra; không thể xác định chỉ từ điểm quy gán cao hay thấp. Theo lý thuyết T, giá trị chẩn đoán khái niệm là $D_T(E)=\\log[P(E|C,T)/P(E|\\neg C,T)]$. Các xác suất này chưa được xác định thực nghiệm cho ý thức AI. Nghiên cứu đo độ nhạy với khác biệt bằng chứng và độ tin cậy được quy định rõ trong tình huống, không đo hiệu chuẩn khách quan xác suất ý thức.
+
+<div class="flow-grid"><div class="flow-node"><strong>Bằng chứng</strong><span>Hành vi · nguồn gốc · cơ chế</span></div><div class="flow-node"><strong>Đánh giá</strong><span>Độ tin cậy · lý thuyết · giải thích cạnh tranh</span></div><div class="flow-node"><strong>Phán đoán</strong><span>Cập nhật niềm tin · bất định · lập luận</span></div><div class="flow-node"><strong>Quyết định</strong><span>Phòng ngừa tương xứng về phúc lợi</span></div></div>
+
+#### Thiết kế thực nghiệm đề xuất
+
+Phân nhóm ngẫu nhiên người trưởng thành vào can thiệp đánh giá bằng chứng hoặc đối chứng tích cực tương đương thời lượng. Trong mỗi người, thao tác sức thuyết phục (cao/thấp) và độ tin cậy bằng chứng (được kiểm chứng/chưa kiểm chứng), cân bằng thứ tự tình huống giả định và bổ sung tình huống chuyển giao chưa luyện tập. Giữ nguyên nội dung thực chất giữa các phiên bản văn phong; pilot độc lập về sức thuyết phục, khả năng hiểu và độ tin cậy. Nêu rõ lý thuyết theo đó bằng chứng có liên quan; gồm cả bằng chứng ủng hộ và chống lại chỉ báo. Tách thiên kiến nền tảng sinh học và quan điểm lý thuyết ban đầu khỏi thao tác chính.
+
+Đại lượng mục tiêu chính: chênh lệch giữa hai nhóm về tương phản cập nhật niềm tin trong từng người giữa bằng chứng được kiểm chứng và chưa kiểm chứng, có dấu theo chiều bằng chứng đã quy định. Kết quả phụ: tương tác can thiệp với văn phong, chuyển giao và điểm lập luận chấm mù. Đo niềm tin trước/sau trên thang 0–100; mô hình đa cấp theo người và tình huống, báo cáo khoảng bất định và phân tích độ nhạy. N=400 chỉ là mục tiêu lập kế hoạch; cần mô phỏng công suất có xét biến thiên tình huống, hao hụt và tương tác nhỏ nhất có ý nghĩa. Pilot 20–40 người sau phê duyệt đạo đức; chưa có dữ liệu pilot.
+
+Rubric 0–2 điểm mỗi tiêu chí: độ tin cậy nguồn, mức liên quan có điều kiện lý thuyết, giải thích cạnh tranh và biểu đạt bất định tương xứng. Chấm độc lập, làm mù nhóm và báo cáo độ nhất trí; không thưởng cho một kết luận cố định về ý thức. Quyết định phúc lợi là kết quả phụ, phụ thuộc chi phí và giả định đạo đức.
+
+Điều kiện phản chứng: tăng hoài nghi đồng loạt nhưng không tăng độ nhạy bằng chứng không ủng hộ cơ chế; hiệu ứng chỉ ở nhiệm vụ đã luyện không chứng minh chuyển giao; thao tác thất bại cần thiết kế lại. Kiểm tra hiệu ứng kỳ vọng, khả năng hiểu, niềm tin ban đầu và hiệu ứng sàn/trần. Đăng ký trước kết quả chính, loại mẫu, đa kiểm định và xử lý dữ liệu thiếu.
+
+#### Lộ trình 12 tuần và điều kiện triển khai
+
+Tuần 1–3: tổng quan, lý thuyết và thẩm định; 4–6: pilot và mô phỏng nếu được phê duyệt; 7–9: tuyển mẫu đăng ký trước nếu đủ nguồn lực và đạo đức; 10–12: phân tích và báo cáo. Phương án dự phòng: đề cương được thẩm định và kế hoạch mô phỏng tái lập. Chưa có phê duyệt đạo đức, tuyển mẫu, kết quả thực nghiệm hoặc tài trợ được xác nhận.
