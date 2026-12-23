@@ -55,3 +55,39 @@ Lộ trình có tính định hướng; phạm vi và tiến độ phụ thuộc
 - [UNESCO (2024). AI competency framework for teachers.](https://doi.org/10.54675/ZJTE2084)
 - [OECD (2026). Digital Education Outlook 2026.](https://doi.org/10.1787/062a7394-en)
 - [Dang (2026). Rethinking digital competence for pre-service teachers in the GenAI era.](https://doi.org/10.1080/21532974.2026.2701010)
+
+
+## 16. DM-EJ — Phán đoán nhận thức về trí tuệ số (Digital Minds Epistemic Judgment)
+
+**Chủ trì nghiên cứu:** TS. Đặng Minh Tuấn. **Trạng thái:** chương trình nghiên cứu đề xuất (24/12/2026).
+
+DM-EJ là hướng nghiên cứu liên ngành mở rộng từ SHD-AI, PGJ và PRIME-AI, kết nối đánh giá bằng chứng trong phát triển con người với phán đoán của con người về tâm trí nhân tạo. Hướng nghiên cứu không đồng nhất năng lực con người với ý thức AI.
+
+### Câu hỏi nghiên cứu trung tâm
+
+Trong những điều kiện nào con người nhầm lẫn hành vi AI có sức thuyết phục với bằng chứng đủ để quy gán ý thức? Liệu hướng dẫn đánh giá bằng chứng có cấu trúc có thể cải thiện suy luận trong điều kiện bất định?
+
+Chương trình phân biệt biểu hiện hành vi, tự báo cáo của AI và bằng chứng cơ chế liên quan đến lý thuyết ý thức; đồng thời phân biệt quy gán ý thức, địa vị đạo đức và quyết định phòng ngừa liên quan đến phúc lợi AI.
+
+| Nhánh nghiên cứu | Trọng tâm đề xuất |
+|---|---|
+| DM-EJ 01 | Giá trị chẩn đoán của bằng chứng và các lý thuyết ý thức cạnh tranh |
+| DM-EJ 02 | Thực nghiệm phân biệt sức thuyết phục với giá trị bằng chứng |
+| DM-EJ 03 | Can thiệp đánh giá bằng chứng và chuyển giao sang tình huống mới |
+| DM-EJ 04 | Bất định, phán đoán đạo đức và biện pháp phòng ngừa tương xứng |
+
+### Phương pháp và giới hạn khoa học
+
+Thiết kế thực nghiệm tình huống hỗn hợp dự kiến thao tác tín hiệu thuyết phục và bằng chứng liên quan đến lý thuyết, phân nhóm ngẫu nhiên giữa can thiệp đánh giá bằng chứng và đối chứng tích cực. Các biến kết quả gồm độ nhạy với bằng chứng, nhận diện giải thích cạnh tranh, chất lượng lập luận và độ tự tin. Thẩm định chuyên gia, pilot, phân tích công suất bằng mô phỏng và mô hình đa cấp là các thành phần phương pháp dự kiến. Không khẳng định xác suất ý thức được hiệu chuẩn khách quan khi chưa có chuẩn sự thật độc lập.
+
+### Lộ trình và sản phẩm
+
+2026–2027: tổng quan và kiểm tra tính mới, khung lý thuyết, đề cương được thẩm định và công cụ pilot. 2027–2029: thực nghiệm đăng ký trước, tái lập và công bố tài liệu nghiên cứu mở nếu có phê duyệt đạo đức và nguồn lực. Giai đoạn sau có thể nghiên cứu khả năng chuyển giao và hệ quả xã hội.
+
+### Tài liệu nền tảng
+
+- [Gray và cộng sự (2007). Dimensions of mind perception.](https://doi.org/10.1126/science.1134475)
+- [Butlin và cộng sự (2023). Consciousness in artificial intelligence.](https://arxiv.org/abs/2308.08708)
+- [Perez & Long (2023). Towards evaluating AI systems for moral status using self-reports.](https://arxiv.org/abs/2311.08576)
+
+DM-EJ là hướng nghiên cứu độc lập đang đề xuất, không phải kết quả đã kiểm định hay quan hệ hợp tác chính thức với tổ chức khác. Tính mới, nguồn tài trợ và khả năng triển khai thực nghiệm cần được xác lập. Giữ nguyên bảy trụ cột, 35 đề tài đề xuất và ba hướng chủ lực hiện có.
