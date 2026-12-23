@@ -91,3 +91,43 @@ A proposed mixed factorial vignette experiment varies persuasive cues and theory
 - [Perez & Long (2023). Towards evaluating AI systems for moral status using self-reports.](https://arxiv.org/abs/2311.08576)
 
 DM-EJ is an independent proposed research direction, not an established finding or an institutional partnership. Novelty, funding and empirical feasibility remain to be established. The existing seven strands, 35 proposed studies and three flagship directions are unchanged.
+
+
+### V2.0 — Evidence-sensitive judgment under theory uncertainty (24 December 2026)
+
+**Working title:** Judging Digital Minds: Evidence Sensitivity, Persuasive Cues and Theory Uncertainty.
+
+#### Focused literature and novelty audit
+
+| Source | Implication and boundary |
+|---|---|
+| [Gray et al. (2007)](https://doi.org/10.1126/science.1134475) | Agency and experience are distinguishable; mind perception itself is not novel. |
+| [Perez & Long (2023), preprint](https://arxiv.org/abs/2311.08576) | Self-reports may be informative under appropriate reliability conditions; do not dismiss them categorically. |
+| [Pauketat et al. (2025), preprint](https://arxiv.org/abs/2512.09085) | Autonomy and sentience cues produce different social reactions; attribution effects alone are insufficient novelty. |
+| [Mental state attributions and trust (2025)](https://doi.org/10.1038/s44271-025-00262-1) | Intelligence and experience attributions relate differently to advice-taking. |
+| [Butlin et al. (2026)](https://doi.org/10.1016/j.tics.2025.10.011) | Theory-derived indicators offer a framework for evaluating AI systems, not a definitive consciousness test. |
+| [AI is not as conscious as humans (2026)](https://pubmed.ncbi.nlm.nih.gov/42822076/) | Essentialist attribution is a competing explanation: artificial substrate can reduce consciousness attribution despite equivalent responsiveness. |
+| [Wischnewski & Nguyen (2026)](https://research-portal.uu.nl/en/publications/does-how-we-talk-about-llms-matter-effects-of-mentalistic-and-mec/) | Mentalistic versus mechanistic wording showed limited effects; a wording-only intervention may fail. |
+| [Metzgar et al. (2026), preprint](https://arxiv.org/abs/2612.19509) | LLM-generated mind attribution is a distinct research object and a possible later extension. |
+
+This targeted review is not systematic or exhaustive. Candidate novelty is the experimental separation of evidential sensitivity from directional belief change, including transfer to unseen cases and explicit theory uncertainty. Priority searches must cover debiasing, argument evaluation, belief updating and AI literacy before any priority claim.
+
+#### Theoretical framework
+
+Distinguish (1) observed cue, (2) source reliability, (3) relevance conditional on a consciousness theory, (4) evaluator's prior assumptions, (5) belief revision, and (6) welfare decision. Over-attribution and under-attribution are both possible; neither can be established merely from high or low ratings. Under theory T, conceptual diagnosticity is $D_T(E)=\\log[P(E|C,T)/P(E|\\neg C,T)]$. These probabilities are not empirically identified for AI consciousness. The experiment instead measures sensitivity to explicitly stipulated evidence and reliability differences, not objective consciousness calibration.
+
+<div class="flow-grid"><div class="flow-node"><strong>Evidence</strong><span>Behaviour · provenance · mechanism</span></div><div class="flow-node"><strong>Evaluation</strong><span>Reliability · competing theories · alternatives</span></div><div class="flow-node"><strong>Judgment</strong><span>Belief revision · uncertainty · justification</span></div><div class="flow-node"><strong>Decision</strong><span>Proportionate welfare precautions</span></div></div>
+
+#### Experimental protocol (proposed)
+
+Randomize adults to structured evidence evaluation or time-matched active control. Within participants, cross persuasive style (high/low) with evidence reliability (corroborated/unverified), using counterbalanced hypothetical cases and held-out transfer cases. Keep substantive claims constant across style variants; pilot independent ratings of style, comprehension and reliability. Explicitly stipulate a theory under which the evidence is relevant; include cases with evidence for and against a proposed indicator. Separate substrate preference and prior theory endorsement from the primary manipulation. Avoid claiming that any actual system is conscious.
+
+Primary estimand: between-arm difference in the within-person contrast in belief updating between corroborated and unverified evidence, signed according to the stipulated direction of evidence. Secondary estimands: intervention-by-style interaction, held-out transfer, and blinded justification score. Record pre/post belief on a 0–100 scale; analyse repeated cases with participant and item effects, report uncertainty intervals and prespecified sensitivity analyses. A planning target of 400 adults is provisional; simulation-based power analysis must account for item variance, attrition and the smallest meaningful interaction. Pilot 20–40 adults after ethics approval; no pilot data yet.
+
+Rubric (0–2 each): source reliability, theory-conditional relevance, alternative explanations, and proportionate uncertainty. Use independent blinded raters and report agreement; do not reward a particular conclusion about consciousness. Welfare decisions are secondary and depend on costs and ethical assumptions, not just credence.
+
+Falsification: a uniform shift toward scepticism without improved evidence sensitivity does not support the mechanism; effects limited to trained items do not establish transfer; failed manipulation checks require redesign. Demand effects, comprehension, prior beliefs and ceiling/floor effects are rival explanations. Preregister primary outcome, exclusions, multiplicity and missing-data rules before confirmatory collection.
+
+#### Twelve-week plan and gates
+
+Weeks 1–3: literature, theory and expert review; 4–6: ethics-dependent pilot and simulation; 7–9: preregistered recruitment only if approved and funded; 10–12: analysis and report. Fallback: expert-reviewed protocol and reproducible simulation plan. No ethics approval, recruitment, empirical findings or confirmed funding are claimed.
