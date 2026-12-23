@@ -59,6 +59,8 @@ Lộ trình có tính định hướng; phạm vi và tiến độ phụ thuộc
 
 ## 16. DM-EJ — Phán đoán nhận thức về trí tuệ số (Digital Minds Epistemic Judgment)
 
+**[Khám phá trang nghiên cứu chuyên biệt DM-EJ →](dm-ej/?lang=vi)**
+
 **Chủ trì nghiên cứu:** TS. Đặng Minh Tuấn. **Trạng thái:** chương trình nghiên cứu đề xuất (24/12/2026).
 
 DM-EJ là hướng nghiên cứu liên ngành mở rộng từ SHD-AI, PGJ và PRIME-AI, kết nối đánh giá bằng chứng trong phát triển con người với phán đoán của con người về tâm trí nhân tạo. Hướng nghiên cứu không đồng nhất năng lực con người với ý thức AI.
