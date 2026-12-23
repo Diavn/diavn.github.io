@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://diavn.github.io/sitemap.xml
