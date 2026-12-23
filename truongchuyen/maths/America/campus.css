@@ -1,0 +1,43 @@
+/* V-TALENT America | Academic campus visual language. Scoped to four hubs. */
+.maths-site .campus-hero {
+  --campus-ink:#102e2c;--campus-gold:#e6c98d;--campus-paper:#faf6e9;
+  background-color:var(--campus-ink);
+  background-image:linear-gradient(90deg,rgba(9,35,33,.98) 0%,rgba(9,35,33,.95) 34%,rgba(9,35,33,.72) 60%,rgba(9,35,33,.26) 100%),var(--campus-photo);
+  background-repeat:no-repeat;background-position:center,center 49%;background-size:cover;
+  color:var(--campus-paper);border-bottom:4px solid #bd9858;overflow:hidden;
+}
+.maths-site .campus-harvard{--campus-photo:url("campus/harvard.webp")}
+.maths-site .campus-mit{--campus-photo:url("campus/mit.webp")}
+.maths-site .campus-stanford{--campus-photo:url("campus/stanford.webp")}
+.maths-site .campus-hero .m-hero-grid{min-height:450px;padding-top:62px;padding-bottom:52px;gap:clamp(20px,5vw,78px)}
+.maths-site .campus-hero h1{color:#fff8e9;letter-spacing:-.035em;max-width:860px;text-shadow:0 2px 15px #0a2422;font-weight:650}
+.maths-site .campus-hero h1 em{color:#e6c98d;font-weight:500}
+.maths-site .campus-hero .m-overline{color:#e6c98d;letter-spacing:.16em}
+.maths-site .campus-hero p{color:#f2eee4;text-shadow:0 1px 10px #0a2422;max-width:680px}
+.maths-site .campus-hero .am-bread,.maths-site .campus-hero .am-bread a{color:#f4e8d1}
+.maths-site .campus-hero .am-bread{padding-top:20px}
+.maths-site .campus-hero .m-btn{background:#e6c98d;color:#102e2c;border-color:#e6c98d;box-shadow:0 5px 15px #09252240}
+.maths-site .campus-hero .m-btn:hover{background:#f4dfaf;color:#102e2c}
+.maths-site .campus-hero .m-btn.m-btn-outline{background:#14332fd9;color:#fff8e9;border-color:#e6c98d}
+.maths-site .campus-hero .m-btn.m-btn-outline:hover{background:#214d46;color:#fff}
+.maths-site .campus-hero .m-hero-facts{border-color:#e6c98d66;gap:10px}
+.maths-site .campus-hero .m-hero-facts>div{border-color:#e6c98d40;padding:16px 6px}
+.maths-site .campus-hero .m-hero-facts strong{color:#e6c98d}
+.maths-site .campus-hero .m-hero-facts span{color:#faf6e9}
+.maths-site .campus-hero .am-diagram,.maths-site .campus-hero .am-art{background:rgba(253,249,237,.96);color:#173d38;border:1px solid #e6c98d;border-radius:9px;box-shadow:0 17px 50px #0a232740;padding:20px;max-width:400px;width:100%;margin:0 0 0 auto;box-sizing:border-box;align-self:center}
+.maths-site .campus-hero .am-diagram figcaption,.maths-site .campus-hero .am-art p{color:#254842;text-shadow:none}
+.maths-site .campus-hero .am-art .m-overline{color:#765b2d}
+.maths-site .campus-hub{padding:72px 0 58px;background-image:linear-gradient(95deg,rgba(9,35,33,.99),rgba(9,35,33,.90) 52%,rgba(9,35,33,.54)),var(--campus-photo)}
+.maths-site .campus-hub h1{max-width:950px;margin:12px 0 20px;font-size:clamp(38px,5.15vw,70px);font-family:var(--serif)}
+.maths-site .campus-hub p{font-size:16px;line-height:1.75}
+.maths-site .campus-paths{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:33px}
+.maths-site .campus-path{display:flex;min-height:230px;flex-direction:column;justify-content:flex-end;gap:6px;box-sizing:border-box;padding:20px;color:#fff7e6;background-color:#244a45;background-image:linear-gradient(180deg,rgba(8,32,30,.12) 0%,rgba(8,32,30,.95) 100%),var(--campus-photo);background-size:cover;background-position:center;border:1px solid #e6c98d66;border-radius:8px;text-decoration:none;box-shadow:0 8px 24px #09252266;transition:transform .2s ease,border-color .2s ease}
+.maths-site .campus-path:hover{transform:translateY(-3px);border-color:#e6c98d;color:white}
+.maths-site .campus-path strong{font:650 32px/1.1 var(--serif);color:#fff8e9;text-shadow:0 2px 10px #0a2422}
+.maths-site .campus-path small{color:#f1dfb8;font-size:12px;letter-spacing:.035em}
+.maths-site .campus-path span{color:#fff8e9;font-weight:600}
+.maths-site .campus-credits{background:#f7f1e2;color:#35544b;border-bottom:1px solid #e6dbc0;padding:10px 0;font-size:11px;line-height:1.7}
+.maths-site .campus-credits a{color:#356359;text-decoration:underline;text-underline-offset:2px}
+.maths-site .campus-hero a:focus-visible,.maths-site .campus-hero button:focus-visible{outline:3px solid #fff5d2;outline-offset:4px}
+@media(max-width:760px){.maths-site .campus-hero{background-image:linear-gradient(180deg,rgba(9,35,33,.93),rgba(9,35,33,.82) 50%,rgba(9,35,33,.71)),var(--campus-photo);background-position:center,center 28%}.maths-site .campus-hero .m-hero-grid{grid-template-columns:1fr;padding-top:34px;padding-bottom:34px;min-height:0;gap:20px}.maths-site .campus-hero h1{font-size:clamp(36px,10vw,53px)}.maths-site .campus-hub{padding:38px 0 32px}.maths-site .campus-paths{grid-template-columns:1fr;gap:13px;margin-top:20px}.maths-site .campus-path{min-height:160px}.maths-site .campus-hero .am-diagram,.maths-site .campus-hero .am-art{margin:0 auto}.maths-site .campus-hero .m-hero-facts{grid-template-columns:repeat(2,minmax(0,1fr))}.maths-site .campus-hero .m-hero-facts>div{padding:12px 5px;border:0}.maths-site .campus-credits{font-size:11px}}
+@media(prefers-reduced-motion:reduce){.maths-site .campus-path{transition:none}}
