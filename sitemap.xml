@@ -1,30 +1,80 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://diavn.github.io/research/shd-ai/</loc></url>
-<url><loc>https://diavn.github.io/research/shd-ai/dm-ej/</loc></url>
-<url><loc>https://diavn.github.io/truongchuyen/</loc></url>
-<url><loc>https://diavn.github.io/truongchuyen/Singapore/</loc></url>
-<url><loc>https://diavn.github.io/truongchuyen/maths/</loc></url>
-<url><loc>https://diavn.github.io/truongchuyen/physics.html</loc></url>
-<url><loc>https://diavn.github.io/truongchuyen/quocte/</loc></url>
-<url><loc>https://diavn.github.io/truongchuyen/maths/America/AMC8/</loc></url>
-<url><loc>https://diavn.github.io/truongchuyen/maths/America/AMC10/</loc></url>
-<url><loc>https://diavn.github.io/truongchuyen/maths/America/AMC12/</loc></url>
-<url><loc>https://diavn.github.io/research/shd-ai/learning-sciences/</loc></url>
-<url><loc>https://diavn.github.io/research/shd-ai/assessment-science/</loc></url>
-<url><loc>https://diavn.github.io/research/shd-ai/teacher-judgment/</loc></url>
-<url><loc>https://diavn.github.io/research/shd-ai/intellectual-development/</loc></url>
-<url><loc>https://diavn.github.io/research/shd-ai/educational-equity/</loc></url>
-<url><loc>https://diavn.github.io/research/shd-ai/relational-pedagogy/</loc></url>
-<url><loc>https://diavn.github.io/research/shd-ai/agentic-ai/</loc></url>
-<url><loc>https://diavn.github.io/research/shd-ai/dm-ej/library/</loc></url>
-<url><loc>https://diavn.github.io/research/shd-ai/dm-ej/theory-studio/</loc></url>
-<url><loc>https://diavn.github.io/research/shd-ai/dm-ej/instrument-lab/</loc></url>
-<url><loc>https://diavn.github.io/research/shd-ai/dm-ej/experimental-lab/</loc></url>
-<url><loc>https://diavn.github.io/research/shd-ai/dm-ej/open-science/</loc></url>
-<url><loc>https://diavn.github.io/research/shd-ai/dm-ej/publications/</loc></url>
-<url><loc>https://diavn.github.io/search/</loc></url>
-<url><loc>https://diavn.github.io/about/</loc></url>
-<url><loc>https://diavn.github.io/research/shd-ai/prime-v/</loc></url>
-<url><loc>https://diavn.github.io/research/shd-ai/hfe/</loc></url>
+  <url><loc>https://diavn.github.io/about/</loc></url>
+  <url><loc>https://diavn.github.io/research/shd-ai/</loc></url>
+  <url><loc>https://diavn.github.io/research/shd-ai/agentic-ai/</loc></url>
+  <url><loc>https://diavn.github.io/research/shd-ai/assessment-science/</loc></url>
+  <url><loc>https://diavn.github.io/research/shd-ai/dm-ej/</loc></url>
+  <url><loc>https://diavn.github.io/research/shd-ai/dm-ej/experimental-lab/</loc></url>
+  <url><loc>https://diavn.github.io/research/shd-ai/dm-ej/instrument-lab/</loc></url>
+  <url><loc>https://diavn.github.io/research/shd-ai/dm-ej/library/</loc></url>
+  <url><loc>https://diavn.github.io/research/shd-ai/dm-ej/open-science/</loc></url>
+  <url><loc>https://diavn.github.io/research/shd-ai/dm-ej/publications/</loc></url>
+  <url><loc>https://diavn.github.io/research/shd-ai/dm-ej/theory-studio/</loc></url>
+  <url><loc>https://diavn.github.io/research/shd-ai/educational-equity/</loc></url>
+  <url><loc>https://diavn.github.io/research/shd-ai/hfe/</loc></url>
+  <url><loc>https://diavn.github.io/research/shd-ai/intellectual-development/</loc></url>
+  <url><loc>https://diavn.github.io/research/shd-ai/learning-sciences/</loc></url>
+  <url><loc>https://diavn.github.io/research/shd-ai/prime-v/</loc></url>
+  <url><loc>https://diavn.github.io/research/shd-ai/relational-pedagogy/</loc></url>
+  <url><loc>https://diavn.github.io/research/shd-ai/teacher-judgment/</loc></url>
+  <url><loc>https://diavn.github.io/search/</loc></url>
+  <url><loc>https://diavn.github.io/truongchuyen/</loc></url>
+  <url><loc>https://diavn.github.io/truongchuyen/curriculum/</loc></url>
+  <url><loc>https://diavn.github.io/truongchuyen/deep-reasoning.html</loc></url>
+  <url><loc>https://diavn.github.io/truongchuyen/maths/</loc></url>
+  <url><loc>https://diavn.github.io/truongchuyen/maths/America/</loc></url>
+  <url><loc>https://diavn.github.io/truongchuyen/maths/America/AMC10/</loc></url>
+  <url><loc>https://diavn.github.io/truongchuyen/maths/America/AMC10/algebra/AMC10_A01a.html</loc></url>
+  <url><loc>https://diavn.github.io/truongchuyen/maths/America/AMC10/algebra/AMC10_A01b.html</loc></url>
+  <url><loc>https://diavn.github.io/truongchuyen/maths/America/AMC10/algebra/AMC10_A02a.html</loc></url>
+  <url><loc>https://diavn.github.io/truongchuyen/maths/America/AMC10/algebra/AMC10_A02b.html</loc></url>
+  <url><loc>https://diavn.github.io/truongchuyen/maths/America/AMC10/algebra/AMC10_A03a.html</loc></url>
+  <url><loc>https://diavn.github.io/truongchuyen/maths/America/AMC10/algebra/AMC10_A03b.html</loc></url>
+  <url><loc>https://diavn.github.io/truongchuyen/maths/America/AMC10/algebra/AMC10_A04.html</loc></url>
+  <url><loc>https://diavn.github.io/truongchuyen/maths/America/AMC10/algebra/AMC10_A05.html</loc></url>
+  <url><loc>https://diavn.github.io/truongchuyen/maths/America/AMC12/</loc></url>
+  <url><loc>https://diavn.github.io/truongchuyen/maths/America/AMC8/</loc></url>
+  <url><loc>https://diavn.github.io/truongchuyen/maths/library.html</loc></url>
+  <url><loc>https://diavn.github.io/truongchuyen/physics.html</loc></url>
+  <url><loc>https://diavn.github.io/truongchuyen/quocte/</loc></url>
+  <url><loc>https://diavn.github.io/truongchuyen/quocte/alevel-math.html</loc></url>
+  <url><loc>https://diavn.github.io/truongchuyen/quocte/alevel-physics.html</loc></url>
+  <url><loc>https://diavn.github.io/truongchuyen/quocte/further-math.html</loc></url>
+  <url><loc>https://diavn.github.io/truongchuyen/quocte/ib-aa-hl.html</loc></url>
+  <url><loc>https://diavn.github.io/truongchuyen/quocte/ib-aa-sl.html</loc></url>
+  <url><loc>https://diavn.github.io/truongchuyen/quocte/ib-ai-course.html</loc></url>
+  <url><loc>https://diavn.github.io/truongchuyen/quocte/ib-ai-hl.html</loc></url>
+  <url><loc>https://diavn.github.io/truongchuyen/quocte/ib-ai-sl.html</loc></url>
+  <url><loc>https://diavn.github.io/truongchuyen/quocte/ib-physics-hl.html</loc></url>
+  <url><loc>https://diavn.github.io/truongchuyen/quocte/ib-physics-sl.html</loc></url>
+  <url><loc>https://diavn.github.io/truongchuyen/quocte/ib-resources.html</loc></url>
+  <url><loc>https://diavn.github.io/truongchuyen/quocte/ibdp-curriculum.html</loc></url>
+  <url><loc>https://diavn.github.io/truongchuyen/quocte/igcse-add-math.html</loc></url>
+  <url><loc>https://diavn.github.io/truongchuyen/quocte/igcse-math.html</loc></url>
+  <url><loc>https://diavn.github.io/truongchuyen/quocte/igcse-physics.html</loc></url>
+  <url><loc>https://diavn.github.io/truongchuyen/quocte/myp-library.html</loc></url>
+  <url><loc>https://diavn.github.io/truongchuyen/quocte/myp-math.html</loc></url>
+  <url><loc>https://diavn.github.io/truongchuyen/quocte/myp-physics.html</loc></url>
+  <url><loc>https://diavn.github.io/truongchuyen/Singapore/</loc></url>
+  <url><loc>https://diavn.github.io/VERS/</loc></url>
+  <url><loc>https://diavn.github.io/VERS/about/</loc></url>
+  <url><loc>https://diavn.github.io/VERS/academy/</loc></url>
+  <url><loc>https://diavn.github.io/VERS/academy/scalevalidation/</loc></url>
+  <url><loc>https://diavn.github.io/VERS/community/</loc></url>
+  <url><loc>https://diavn.github.io/VERS/en/</loc></url>
+  <url><loc>https://diavn.github.io/VERS/en/about/</loc></url>
+  <url><loc>https://diavn.github.io/VERS/en/academy/</loc></url>
+  <url><loc>https://diavn.github.io/VERS/en/community/</loc></url>
+  <url><loc>https://diavn.github.io/VERS/en/partnerships/</loc></url>
+  <url><loc>https://diavn.github.io/VERS/en/passport/</loc></url>
+  <url><loc>https://diavn.github.io/VERS/en/research/</loc></url>
+  <url><loc>https://diavn.github.io/VERS/en/seminar/</loc></url>
+  <url><loc>https://diavn.github.io/VERS/en/seminar/2026-11-27-seminar-17/</loc></url>
+  <url><loc>https://diavn.github.io/VERS/partnerships/</loc></url>
+  <url><loc>https://diavn.github.io/VERS/passport/</loc></url>
+  <url><loc>https://diavn.github.io/VERS/research/</loc></url>
+  <url><loc>https://diavn.github.io/VERS/seminar/</loc></url>
+  <url><loc>https://diavn.github.io/VERS/seminar/2026-11-27-seminar-17/</loc></url>
+  <url><loc>https://diavn.github.io/VERS/services/</loc></url>
 </urlset>
