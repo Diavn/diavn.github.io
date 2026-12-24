@@ -99,7 +99,7 @@ DM-EJ là hướng nghiên cứu độc lập đang đề xuất, không phải 
 
 **Tên nghiên cứu dự kiến:** Judging Digital Minds: Evidence Sensitivity, Persuasive Cues and Theory Uncertainty.
 
-#### Tổng quan có trọng tâm và kiểm tra tính mới
+#### Nền tảng nghiên cứu và các hướng tiếp cận liên quan
 
 | Nguồn | Hàm ý và giới hạn |
 |---|---|
@@ -112,7 +112,7 @@ DM-EJ là hướng nghiên cứu độc lập đang đề xuất, không phải 
 | [Wischnewski & Nguyen (2026)](https://research-portal.uu.nl/en/publications/does-how-we-talk-about-llms-matter-effects-of-mentalistic-and-mec/) | Thay đổi cách diễn đạt tâm trí/cơ chế có hiệu ứng hạn chế. |
 | [Metzgar và cộng sự (2026), preprint](https://arxiv.org/abs/2612.19509) | Quy gán tâm trí do LLM tạo ra là đối tượng nghiên cứu riêng, có thể mở rộng sau. |
 
-Đây là tổng quan chọn lọc, chưa phải tổng quan hệ thống. Tính mới tiềm năng nằm ở việc tách độ nhạy với bằng chứng khỏi sự thay đổi niềm tin theo một chiều, kiểm tra chuyển giao và bất định lý thuyết. Cần tiếp tục tìm nghiên cứu về giảm thiên kiến, đánh giá lập luận, cập nhật niềm tin và năng lực AI trước khi tuyên bố tính mới.
+Đây là tổng quan chọn lọc, chưa phải tổng quan hệ thống. Tính mới tiềm năng nằm ở việc tách độ nhạy với bằng chứng khỏi sự thay đổi niềm tin theo một chiều, kiểm tra chuyển giao và bất định lý thuyết. Các nghiên cứu về giảm thiên kiến, đánh giá lập luận, cập nhật niềm tin và năng lực AI là những hướng đối chiếu quan trọng.
 
 #### Khung lý thuyết
 
@@ -130,20 +130,20 @@ Rubric 0–2 điểm mỗi tiêu chí: độ tin cậy nguồn, mức liên quan
 
 Điều kiện phản chứng: tăng hoài nghi đồng loạt nhưng không tăng độ nhạy bằng chứng không ủng hộ cơ chế; hiệu ứng chỉ ở nhiệm vụ đã luyện không chứng minh chuyển giao; thao tác thất bại cần thiết kế lại. Kiểm tra hiệu ứng kỳ vọng, khả năng hiểu, niềm tin ban đầu và hiệu ứng sàn/trần. Đăng ký trước kết quả chính, loại mẫu, đa kiểm định và xử lý dữ liệu thiếu.
 
-#### Lộ trình 12 tuần và điều kiện triển khai
+#### Trạng thái nghiên cứu
 
-Tuần 1–3: tổng quan, lý thuyết và thẩm định; 4–6: pilot và mô phỏng nếu được phê duyệt; 7–9: tuyển mẫu đăng ký trước nếu đủ nguồn lực và đạo đức; 10–12: phân tích và báo cáo. Phương án dự phòng: đề cương được thẩm định và kế hoạch mô phỏng tái lập. Chưa có phê duyệt đạo đức, tuyển mẫu, kết quả thực nghiệm hoặc tài trợ được xác nhận.
+Nghiên cứu đang ở giai đoạn thiết kế đề xuất, chưa có phê duyệt đạo đức, tuyển mẫu, kết quả thực nghiệm hoặc tài trợ được xác nhận.
 
 
-### V3.0 — Độ nhạy với bằng chứng có điều kiện lý thuyết (24/12/2026)
+### Độ nhạy với bằng chứng có điều kiện lý thuyết
 
-#### Mở rộng tổng quan phản biện
+#### Các nghiên cứu liên quan
 
 - [Morewedge và cộng sự (2015)](https://doi.org/10.1177/2372732215600886): can thiệp giảm thiên kiến và chuyển giao đã được nghiên cứu; không tự thân tạo tính mới.
 - [Belief updating in the face of misinformation (2025)](https://pubmed.ncbi.nlm.nih.gov/39986181/): bốn thực nghiệm cho thấy độ nhạy với độ tin cậy nguồn; đánh giá nguồn đơn thuần chưa đủ mới.
 - [Colombatto, Birch & Fleming (2025)](https://doi.org/10.1038/s44271-025-00262-1): quy gán trí thông minh và trải nghiệm có liên hệ khác nhau với tiếp nhận lời khuyên.
 - [Peters (2026), preprint](https://arxiv.org/abs/2607.20001): phân biệt các dạng cam kết nhận thức đằng sau những phát biểu quy gán ý thức tương tự nhau.
-- [Public Skepticism about AI Consciousness, hồ sơ kiểm tra preprint](https://lakens.github.io/psyarxiv_metacheck/wvbya_v3/): mức quy gán trung bình thấp và khác biệt cá nhân lớn thách thức giả định quy gán quá mức phổ quát; cần kiểm tra bản thảo gốc.
+- [Public Skepticism about AI Consciousness, hồ sơ kiểm tra preprint](https://lakens.github.io/psyarxiv_metacheck/wvbya_v3/): mức quy gán trung bình thấp và khác biệt cá nhân lớn thách thức giả định quy gán quá mức phổ quát (nhận định dựa trên hồ sơ kiểm tra preprint, chưa đối chiếu bản gốc).
 - [AI models as consciousness attributors (2026)](https://doi.org/10.3389/fpsyg.2026.1926286): quy tắc quy gán do LLM tạo ra là đối tượng nghiên cứu riêng.
 
 #### Đóng góp tiềm năng: độ nhạy với bằng chứng có điều kiện lý thuyết
@@ -152,10 +152,6 @@ Người đánh giá có điều chỉnh trọng số của cùng một quan sá
 
 #### Thiết kế nhận diện hiệu ứng
 
-Ưu tiên một thực nghiệm thay vì bổ sung thêm yếu tố vào V2. Phân nhóm ngẫu nhiên can thiệp và đối chứng tích cực. Trong mỗi người, cân bằng hai lý thuyết giả định được mô tả rõ và hai mức độ tin cậy nguồn. Dùng quan sát tương đương có liên quan theo một lý thuyết và không có giá trị chẩn đoán theo lý thuyết kia như đã quy định; cân bằng nhãn lý thuyết và phân bổ nhiệm vụ. Đo khả năng hiểu lý thuyết và mức tán thành ban đầu riêng biệt. Kiểm tra chuyển giao bằng nhiệm vụ chưa luyện. Văn phong thuyết phục và quyết định phúc lợi chuyển thành nghiên cứu tiếp nối.
+Phân nhóm ngẫu nhiên can thiệp và đối chứng tích cực. Trong mỗi người, cân bằng hai lý thuyết giả định được mô tả rõ và hai mức độ tin cậy nguồn. Dùng quan sát tương đương có liên quan theo một lý thuyết và không có giá trị chẩn đoán theo lý thuyết kia như đã quy định; cân bằng nhãn lý thuyết và phân bổ nhiệm vụ. Đo khả năng hiểu lý thuyết và mức tán thành ban đầu riêng biệt. Kiểm tra chuyển giao bằng nhiệm vụ chưa luyện. Văn phong thuyết phục và quyết định phúc lợi chuyển thành nghiên cứu tiếp nối.
 
 Đại lượng mục tiêu chính: tác động can thiệp lên chênh lệch tương phản độ tin cậy giữa điều kiện lý thuyết có liên quan và không có giá trị chẩn đoán (tương tác ba chiều). Dùng thay đổi niềm tin trước/sau có dấu, hiệu ứng người và nhiệm vụ, khoảng tin cậy. Chuẩn đánh giá có điều kiện theo mô hình giả định, không khẳng định ý thức AI thực tế. Giải thích cạnh tranh gồm khả năng đọc hiểu, hiệu ứng kỳ vọng và suy luận có điều kiện nói chung. Bổ sung nhiệm vụ tương đương ngoài AI để đánh giá tính đặc thù; không suy ra tính đặc thù chỉ từ tương phản không có ý nghĩa thống kê.
-
-#### Điều kiện triển khai tiếp theo
-
-Hoàn thiện nhật ký tìm kiếm và sàng lọc tái lập về khoa học ý thức, nhận thức luận, quy gán tâm trí, suy luận có điều kiện và giảm thiên kiến. Thẩm định độc lập mô tả lý thuyết và tương đương ngữ nghĩa. Phát triển ngân hàng nhiệm vụ và đối chứng tích cực; mô phỏng công suất cho tương tác chính trước khi chốt cỡ mẫu. Chưa tuyên bố hoàn thành tổng quan hệ thống, mô phỏng, thẩm định công cụ hoặc thực nghiệm.

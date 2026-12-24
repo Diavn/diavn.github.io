@@ -99,7 +99,7 @@ DM-EJ is an independent proposed research direction, not an established finding 
 
 **Working title:** Judging Digital Minds: Evidence Sensitivity, Persuasive Cues and Theory Uncertainty.
 
-#### Focused literature and novelty audit
+#### Research foundations and related approaches
 
 | Source | Implication and boundary |
 |---|---|
@@ -112,7 +112,7 @@ DM-EJ is an independent proposed research direction, not an established finding 
 | [Wischnewski & Nguyen (2026)](https://research-portal.uu.nl/en/publications/does-how-we-talk-about-llms-matter-effects-of-mentalistic-and-mec/) | Mentalistic versus mechanistic wording showed limited effects; a wording-only intervention may fail. |
 | [Metzgar et al. (2026), preprint](https://arxiv.org/abs/2612.19509) | LLM-generated mind attribution is a distinct research object and a possible later extension. |
 
-This targeted review is not systematic or exhaustive. Candidate novelty is the experimental separation of evidential sensitivity from directional belief change, including transfer to unseen cases and explicit theory uncertainty. Priority searches must cover debiasing, argument evaluation, belief updating and AI literacy before any priority claim.
+This targeted review is not systematic or exhaustive. Candidate novelty is the experimental separation of evidential sensitivity from directional belief change, including transfer to unseen cases and explicit theory uncertainty. Debiasing, argument evaluation, belief updating and AI literacy provide relevant comparative research contexts.
 
 #### Theoretical framework
 
@@ -130,20 +130,20 @@ Rubric (0–2 each): source reliability, theory-conditional relevance, alternati
 
 Falsification: a uniform shift toward scepticism without improved evidence sensitivity does not support the mechanism; effects limited to trained items do not establish transfer; failed manipulation checks require redesign. Demand effects, comprehension, prior beliefs and ceiling/floor effects are rival explanations. Preregister primary outcome, exclusions, multiplicity and missing-data rules before confirmatory collection.
 
-#### Twelve-week plan and gates
+#### Research status
 
-Weeks 1–3: literature, theory and expert review; 4–6: ethics-dependent pilot and simulation; 7–9: preregistered recruitment only if approved and funded; 10–12: analysis and report. Fallback: expert-reviewed protocol and reproducible simulation plan. No ethics approval, recruitment, empirical findings or confirmed funding are claimed.
+The study is at the proposed design stage; ethics approval, recruitment, empirical findings and funding have not been confirmed.
 
 
-### V3.0 — Theory-conditional evidence sensitivity (24 December 2026)
+### Theory-conditional evidence sensitivity
 
-#### Expanded critical literature audit
+#### Related research
 
 - [Morewedge et al. (2015), Debiasing Decisions](https://doi.org/10.1177/2372732215600886): training and transfer are established research topics, not standalone novelty.
 - [Belief updating in the face of misinformation (2025)](https://pubmed.ncbi.nlm.nih.gov/39986181/): four experiments show sensitivity to source reliability; source evaluation alone is insufficient novelty.
 - [Colombatto, Birch & Fleming (2025)](https://doi.org/10.1038/s44271-025-00262-1): intelligence and experience attributions have distinct associations with advice-taking.
 - [Peters (2026), preprint](https://arxiv.org/abs/2607.20001): distinguishes epistemic commitments underlying apparently similar consciousness attributions.
-- [Public Skepticism about AI Consciousness, preprint audit record](https://lakens.github.io/psyarxiv_metacheck/wvbya_v3/): low average attribution and substantial heterogeneity challenge a universal over-attribution account; primary manuscript verification remains pending.
+- [Public Skepticism about AI Consciousness, preprint audit record](https://lakens.github.io/psyarxiv_metacheck/wvbya_v3/): low average attribution and substantial heterogeneity challenge a universal over-attribution account (based on the preprint audit record rather than independent verification of the manuscript).
 - [AI models as consciousness attributors (2026)](https://doi.org/10.3389/fpsyg.2026.1926286): model-generated attribution rules are a distinct empirical object.
 
 #### Candidate contribution: theory-conditional evidence sensitivity
@@ -152,10 +152,6 @@ Can evaluators revise the evidential weight of an identical observation when the
 
 #### Identification design
 
-Prioritize one experiment rather than adding another factorial dimension to V2. Randomize intervention versus active control between participants. Within participants, counterbalance two explicitly stipulated hypothetical theories and two evidence reliability levels. Use matched observations that are relevant under one theory and stipulated non-diagnostic under the other; counterbalance theory labels and item assignment. Measure theory comprehension and prior endorsement separately. Use held-out items to assess transfer. Persuasive style and welfare decisions become secondary follow-up studies rather than primary factors.
+Randomize intervention versus active control between participants. Within participants, counterbalance two explicitly stipulated hypothetical theories and two evidence reliability levels. Use matched observations that are relevant under one theory and stipulated non-diagnostic under the other; counterbalance theory labels and item assignment. Measure theory comprehension and prior endorsement separately. Use held-out items to assess transfer. Persuasive style and welfare decisions become secondary follow-up studies rather than primary factors.
 
 Primary estimand: intervention effect on the within-person difference between reliability contrasts under relevant and non-diagnostic theory conditions (a three-way interaction). Use signed pre/post belief change, participant and item effects, and confidence intervals. The normative benchmark is conditional on the stipulated hypothetical model, not a claim about actual AI consciousness. Rival explanations include reading comprehension, demand effects and general conditional reasoning. Include a matched non-AI reasoning task to assess domain specificity; do not claim specificity from a nonsignificant contrast.
-
-#### Gates and next deliverables
-
-Complete a reproducible search and screening log across consciousness science, epistemology, mind perception, conditional reasoning and debiasing. Obtain independent expert review of theory descriptions and semantic equivalence. Develop item bank and active control; simulate power for the primary interaction before fixing sample size. No systematic review, simulation, validated instrument or empirical result is claimed at this stage.
