@@ -1,0 +1,23 @@
+name: Mathematical rendering audit
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '**/*.html'
+      - 'scripts/audit_math_rendering.py'
+      - '.github/workflows/math-rendering-audit.yml'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Static HTML and LaTeX audit
+        run: |
+          python3 scripts/audit_math_rendering.py > math-rendering-report.json
+          cat math-rendering-report.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: math-rendering-report
+          path: math-rendering-report.json
