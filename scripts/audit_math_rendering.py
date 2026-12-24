@@ -17,11 +17,21 @@ class Audit(HTMLParser):
         if not self.skip: self.parts.append(data)
 def check(s):
     issues=[]
-    for op,cl in [(r'\(',r'\)'),(r'\[',r'\]')]:
-        if s.count(op)!=s.count(cl): issues.append('unbalanced '+op+' '+cl)
-    for m in re.finditer(r'\\\((.*?)\\\)|\\\[(.*?)\\\]',s,re.S):
+    # Ignore TeX row breaks (\\) before parentheses, brackets or braces.
+    tokens=list(re.finditer(r'(?<!\\)(?:\\\\)*\\([()[\]])',s))
+    opened=None
+    for token in tokens:
+        c=token.group(1)
+        if c in '([':
+            if opened is not None: issues.append('nested math delimiter')
+            opened=c
+        elif opened is None or (opened,c) not in [('(',')'),('[',']')]:
+            issues.append('unexpected math closing delimiter')
+        else: opened=None
+    if opened is not None: issues.append('unclosed math delimiter')
+    for m in re.finditer(r'(?<!\\)\\\((.*?) (?<!\\)\\\)|(?<!\\)\\\[(.*?)(?<!\\)\\\]',s,re.S|re.X):
         t=m.group(1) if m.group(1) is not None else m.group(2)
-        t=re.sub(r'\\[{}]','',t)
+        t=re.sub(r'(?<!\\)\\[{}]','',t)
         depth=0
         for c in t:
             depth+=(c=='{')-(c=='}')
