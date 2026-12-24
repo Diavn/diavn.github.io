@@ -224,4 +224,4 @@
 </footer>
 <script defer src="./site.js"></script>
 <script defer src="./app.js"></script>
-</body></html>
+<script>(()=>{let pending=false;function refresh(){if(pending)return;pending=true;requestAnimationFrame(()=>{pending=false;const m=window.MathJax;if(m?.typesetPromise)Promise.resolve(m.startup?.promise).then(()=>m.typesetPromise()).catch(console.error)})}new MutationObserver(refresh).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});document.addEventListener('toggle',e=>{if(e.target.tagName==='DETAILS'&&e.target.open)refresh()},true);})();</script></body></html>
