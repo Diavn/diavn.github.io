@@ -9,7 +9,7 @@ const css=document.createElement('style');css.textContent=`
 @media print{.practice-page{break-inside:avoid;border:1px solid #aaa;background:white}.practice-flow{grid-template-columns:repeat(3,minmax(0,1fr))}.practice-step,.practice-evidence{background:#f4f4f4;color:#111}.practice-ref{color:#111}.practice-page{margin-top:14px}}
 `;document.head.append(css);
 const E=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=txt;return n};
-const ids={'1-32':'L01.01','1-33':'L04.03','1-34':'L05.02','1-35':'L08.01','1-36':'L08.06','1-37':'L02.07','1-38':'L01.08','1-39':'L08.09','1-40':'L10.09','1-41':'L11.05','1-42':'L08.09','1-43':'L08.12'};
+const ids={'1-35':'L01.01','1-36':'L04.03','1-37':'L05.02','1-38':'L08.01','1-39':'L08.06','1-40':'L02.07','1-41':'L01.08','1-42':'L08.09','1-43':'L10.09','1-44':'L11.05','1-45':'L08.09','1-46':'L08.12'};
 function page(a,lang){const m=a.id.match(/^p[01]([012])-(\d+)$/);if(!m)return null;const key=m[1]+'-'+m[2],d=window.PGJPracticeData[key]?.[lang];if(!d)return null;const vi=lang==='vi',T=(v,e)=>vi?v:e;
 const s=E('section','practice-page');s.setAttribute('aria-label',T('Trang thực hành và minh chứng','Practice and evidence page'));s.dataset.practiceKey=key;s.append(E('h3','',T('Từ hiểu đến làm: ca thực hành','From understanding to action: practice case')));
 const flow=E('div','practice-flow');d[0].forEach((v,i)=>{const card=E('div','practice-step');card.append(E('b','',T(['Bối cảnh','Quyết định','Kiểm tra'][i],['Context','Decision','Check'][i])),E('span','',v));flow.append(card)});s.append(flow);
