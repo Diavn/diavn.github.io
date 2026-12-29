@@ -3,6 +3,7 @@ on:
   push:
     branches: [design/book-studio-v2-chapters-20261229]
     paths:
+      - 'truongchuyen/books/book-studio.css'
       - 'truongchuyen/tools/book_studio_migrate.py'
       - 'truongchuyen/tests/book_studio_chapters_qa.py'
       - '.github/workflows/book-studio-chapters.yml'
