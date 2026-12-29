@@ -1,0 +1,3682 @@
+{
+  "source_pages": 366,
+  "catalog_entries": 300,
+  "by_group": {
+    "singapore": 40,
+    "amc": 26,
+    "math": 129,
+    "junior": 32,
+    "physics": 81,
+    "ib": 57,
+    "cambridge": 1
+  },
+  "language_status": {
+    "en": 38,
+    "embedded": 175,
+    "vi": 7,
+    "paired": 146
+  },
+  "all_source_bytes_reversible": true,
+  "pages": [
+    {
+      "path": "truongchuyen/Singapore/Scholarship/library/S1-C01.html",
+      "group": "singapore",
+      "title": "Number structure | V-TALENT Singapore",
+      "language": "en",
+      "peer": null,
+      "original_sha256": "cb9894f669ef5c574c6fe74a27750250bc47813fbc81ba71f67e8d072d2c52da",
+      "updated_sha256": "8c3fb1a9632ba2b8bedb1020347b883e46494fe4a91087d9309bb29782cc3516",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/Singapore/Scholarship/library/S1-C02.html",
+      "group": "singapore",
+      "title": "Real numbers, fractions and estimation | V-TALENT Singapore",
+      "language": "en",
+      "peer": null,
+      "original_sha256": "6e8c63ea3a8d3f5deccecfc5146875f24f271b90b8aedaeeb06f6f3b518e2da1",
+      "updated_sha256": "99d36d2a325887b159d009d805f4d4016f1eaae38c30de73d03d4d2c3c04a4aa",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/Singapore/Scholarship/library/S1-C03.html",
+      "group": "singapore",
+      "title": "Ratio, proportion and multi-stage models | V-TALENT Singapore",
+      "language": "en",
+      "peer": null,
+      "original_sha256": "afb1f626cc41f8431bc5b94e6c0e54eedf3dc5cd66a5fd647adab840e61ddb02",
+      "updated_sha256": "8328e15eef753668df37936662078ec8e9f40634d4d2bd7200976de399be585f",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/Singapore/Scholarship/library/S1-C04.html",
+      "group": "singapore",
+      "title": "Percentage and changing reference quantities | V-TALENT Singapore",
+      "language": "en",
+      "peer": null,
+      "original_sha256": "f1c48dd11d0cc21357785a00e4295a688702f48e4e6406af6eb22789ccf76bdc",
+      "updated_sha256": "370e74e4de8ec981484442aebdc1954d5e123284058744a63a165ef90594ced0",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/Singapore/Scholarship/library/S1-C05.html",
+      "group": "singapore",
+      "title": "Rates, speed and multi-stage models | V-TALENT Singapore",
+      "language": "en",
+      "peer": null,
+      "original_sha256": "4cdec17f6892647016476185fa54e8f12f1ec596837b865632365e08ca0e2b84",
+      "updated_sha256": "2d71ab9bfd1601f040bb225c2ed94975dd2db155b62fd6ffe5b1d49e13720d1b",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/Singapore/Scholarship/library/S1-C06.html",
+      "group": "singapore",
+      "title": "Algebraic thinking and structures | V-TALENT Singapore",
+      "language": "en",
+      "peer": null,
+      "original_sha256": "5f6ce5b8de1fae64c4a5c60d6649b9f9166003d53f9ed12526410e0366bfa20f",
+      "updated_sha256": "e6ec580305a3e7d23a88e78ee740eb44ed435b826288af42f489346627d05e4a",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/Singapore/Scholarship/library/S1-C07.html",
+      "group": "singapore",
+      "title": "Equations, sequences and mathematical modelling | V-TALENT Singapore",
+      "language": "en",
+      "peer": null,
+      "original_sha256": "a8547fb603920052a9fc16d7362d8062d5faedc81396b746e3bdde3b8747f980",
+      "updated_sha256": "d607a8c8d016ee6dae9a8f19d3db135a48a5418527241220548e615200c8218f",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/Singapore/Scholarship/library/S1-C08.html",
+      "group": "singapore",
+      "title": "Coordinates, graphs and geometric reasoning | V-TALENT Singapore",
+      "language": "en",
+      "peer": null,
+      "original_sha256": "8fac95b5ff977373b8847882abe0659d5de17ca83e36c4a58b9a54d95c4212fe",
+      "updated_sha256": "b00ed475622e6c74bf2d0cb974498887f3840edb481129412ad7cdc4f11d07e0",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/Singapore/Scholarship/library/S1-C09.html",
+      "group": "singapore",
+      "title": "Angles, polygons and visual proof | V-TALENT Singapore",
+      "language": "en",
+      "peer": null,
+      "original_sha256": "1fcf88d72433cd40bf80c46753f1eed36c6322992ffb8562da278280bf1fd7ab",
+      "updated_sha256": "bc7d02e2b245414fc01bc032e9d5f62610ee64e1d89b84f2da654a588e1781a5",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/Singapore/Scholarship/library/S1-C10.html",
+      "group": "singapore",
+      "title": "Advanced mensuration and spatial reasoning | V-TALENT Singapore",
+      "language": "en",
+      "peer": null,
+      "original_sha256": "ac6ddbbbfad19439791237e699be2a6c1a3ee9036c5642a6d78bc3c20188881b",
+      "updated_sha256": "477980084a6b935b34c8e163aba31b4a83c1256e4ee8fe860c4326105575e199",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/Singapore/Scholarship/library/S1-C11.html",
+      "group": "singapore",
+      "title": "Statistics and data literacy | V-TALENT Singapore",
+      "language": "en",
+      "peer": null,
+      "original_sha256": "43b35a90c0fb0f297b54e03b3a113281da0a7cbbfa3b4afd1370fac50aeb03ff",
+      "updated_sha256": "7fa80097dc70e0b6e80d3fc4258cb27552bd9b63d103aca7568948fd8268f28d",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/Singapore/Scholarship/library/S1-C12.html",
+      "group": "singapore",
+      "title": "Counting techniques and Olympiad reasoning (enrichment) | V-TALENT Singapore",
+      "language": "en",
+      "peer": null,
+      "original_sha256": "0f1e21363a921411a599032d4f2675ef6b480836ce9f155d11066aec5de7d1ca",
+      "updated_sha256": "3de0bafe2847ffeb4cf0f3489f762ec1a53a76f4f620decdffe80ce72cb805b6",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/Singapore/Scholarship/library/S2-C01.html",
+      "group": "singapore",
+      "title": "Algebraic structures, expansion and identities | V-TALENT Singapore",
+      "language": "en",
+      "peer": null,
+      "original_sha256": "8ea2ab2558c8b356c59313436bc4f32764d28321a678e950e2b96cbc3e9c0ec5",
+      "updated_sha256": "d626b3d2dec0c27ce92f420aab7329be1bc9a373e8a84d853f47c273eac3bc7d",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/Singapore/Scholarship/library/S2-C02.html",
+      "group": "singapore",
+      "title": "Factorisation, algebraic fractions and formulae | V-TALENT Singapore",
+      "language": "en",
+      "peer": null,
+      "original_sha256": "9e7d8bde5fa679bed31ad4f2372cddbb46e1467b8c476fa77233e17583fb37c5",
+      "updated_sha256": "9ae821d592ec1604735db23b797bc3971185a8814fd6cfcb0be31b90c56408a3",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/Singapore/Scholarship/library/S2-C03.html",
+      "group": "singapore",
+      "title": "Simultaneous equations and mathematical modelling | V-TALENT Singapore",
+      "language": "en",
+      "peer": null,
+      "original_sha256": "08a351ae681f9c7f6fa757236d859a82af2674c06793c5c279aedbb906df01da",
+      "updated_sha256": "8ad5e8882036e11a1f7db2aa078410400eb5bd79ce5244646f81f320ace1cc30",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/Singapore/Scholarship/library/S2-C04.html",
+      "group": "singapore",
+      "title": "Inequalities, feasible regions and integer optimisation | V-TALENT Singapore",
+      "language": "en",
+      "peer": null,
+      "original_sha256": "d7026437aa401c2deab15bec95726e23af69b303841151ccf223a068c5a3dda5",
+      "updated_sha256": "559c2ba9a451673eba7f466d286fdbe9dc825ffe5c643cc9f85122f11efdb2dd",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/Singapore/Scholarship/library/S2-C05.html",
+      "group": "singapore",
+      "title": "Quadratic equations, functions and graphs | V-TALENT Singapore",
+      "language": "en",
+      "peer": null,
+      "original_sha256": "1f10126023c7c5d418d6864b222d5cf898a3a5905007e1dde6da473986d34477",
+      "updated_sha256": "0cab8bb9a08213737d3f8664fde8582f41557bd9235c5d92ae5ab78b72adc530",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/Singapore/Scholarship/library/S2-C06.html",
+      "group": "singapore",
+      "title": "Direct, inverse and combined proportion | V-TALENT Singapore",
+      "language": "en",
+      "peer": null,
+      "original_sha256": "de9bfcebaea8a6218b43bc677e2292eb7dcf07b1688a73a7acbf5bb8ec495e70",
+      "updated_sha256": "76d96052210b57360071a19ac1a01906ba28f5f494f8a75230fb03d9e71415bf",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/Singapore/Scholarship/library/S2-C07.html",
+      "group": "singapore",
+      "title": "Congruence, similarity and geometric proof | V-TALENT Singapore",
+      "language": "en",
+      "peer": null,
+      "original_sha256": "3f64e2a19c9781e863ffed02636e85d376a087307a6da7226c1e9450a9c0dcd9",
+      "updated_sha256": "78e564c061c5bac7fecc9945880d841ac2485181f71141b15da0a0f29b442f47",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/Singapore/Scholarship/library/S2-C08.html",
+      "group": "singapore",
+      "title": "Pythagoras and advanced geometry | V-TALENT Singapore",
+      "language": "en",
+      "peer": null,
+      "original_sha256": "52c5e8a6d874a146832acb0c849b8b37b327c01a63e9a98bd31085d328b4acc9",
+      "updated_sha256": "d84b6ba2c4bc13fd81af4a5ea37fa44fcbae607a6fcc3e0eeac2b7368d1fd304",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/Singapore/Scholarship/library/S2-C09.html",
+      "group": "singapore",
+      "title": "Trigonometry and mathematical modelling | V-TALENT Singapore",
+      "language": "en",
+      "peer": null,
+      "original_sha256": "846bbb3d92574885cee21c8559553fb03c4920498e7715dfd679882465cfd4dc",
+      "updated_sha256": "004e83bc86770e54b5d8e3ebe2b6cd0be170507e019b0283d75ffc3db3ffe47b",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/Singapore/Scholarship/library/S2-C10.html",
+      "group": "singapore",
+      "title": "Advanced mensuration and solid geometry | V-TALENT Singapore",
+      "language": "en",
+      "peer": null,
+      "original_sha256": "ade5d725d4583e079e55bd9a4a100d38629e259e9e109e8fd120735bf73b8898",
+      "updated_sha256": "45a635843a584f70f1fde5242f8532e4d407d8cd1015295affb5668ffc1a42d2",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/Singapore/Scholarship/library/S2-C11.html",
+      "group": "singapore",
+      "title": "Statistics and probability | V-TALENT Singapore",
+      "language": "en",
+      "peer": null,
+      "original_sha256": "bfaff3caffc4c5ff9f111f50cc8265db3cc59b1b6db019b7782f00a3dc7763b9",
+      "updated_sha256": "330af139a1f1a04ba388eb7f23adf2825bec312af1a63b71c9985b1d20740afa",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/Singapore/Scholarship/library/S2-C12.html",
+      "group": "singapore",
+      "title": "Counting, number theory and scholarship transfer | V-TALENT Singapore",
+      "language": "en",
+      "peer": null,
+      "original_sha256": "1da19dcda41fb56b646c828cf6b83ab0762f07495915bace73d953caf94139d5",
+      "updated_sha256": "420f5e30765779426b1c8087f98ebc8f1756ceb0bfe71ab335775460010e0a94",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/Singapore/Scholarship/library/S3-C01.html",
+      "group": "singapore",
+      "title": "Indices, standard form and surds | V-TALENT Singapore",
+      "language": "en",
+      "peer": null,
+      "original_sha256": "107261545af3be826afab16eb2693fdf5b3280e44c1fe954e3f7d9b158e003d7",
+      "updated_sha256": "643b3018d6867a6d3d27246869af03c07a4630e269048641824949870a0f807f",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/Singapore/Scholarship/library/S3-C02.html",
+      "group": "singapore",
+      "title": "Advanced algebraic structures and equations | V-TALENT Singapore",
+      "language": "en",
+      "peer": null,
+      "original_sha256": "488e0531d4402ee52a3c3a9638c7b33c827979ddf5e753cc3e281a708b1319cd",
+      "updated_sha256": "142b7674203f189183fc87fd04cb2da94ca8fd68fdfd36f62c8e170a384e79f2",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/Singapore/Scholarship/library/S3-C03.html",
+      "group": "singapore",
+      "title": "Functions, quadratic graphs and parameters | V-TALENT Singapore",
+      "language": "en",
+      "peer": null,
+      "original_sha256": "dcb5030902d4d22fb05a330b13b5860ca3f11a8972f63c2f6adda5a0fa8d91dd",
+      "updated_sha256": "848bd5dc31e87e13624325648dc4235b3043bede569ab49b7f4fa727c5b0f350",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/Singapore/Scholarship/library/S3-C04.html",
+      "group": "singapore",
+      "title": "Inequalities, proof and optimisation | V-TALENT Singapore",
+      "language": "en",
+      "peer": null,
+      "original_sha256": "bf84e48fa4d8a910bd5c681dda728bbe863a016eea0c349b6e83a1e093c6cac6",
+      "updated_sha256": "b16ed4f6560b36e48b27f7a15cfdd0b777b7b9fe904a553a4b1f09e28f814e05",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/Singapore/Scholarship/library/S3-C05.html",
+      "group": "singapore",
+      "title": "Coordinate geometry | V-TALENT Singapore",
+      "language": "en",
+      "peer": null,
+      "original_sha256": "fcce32c1f21a84bc1183dec9d7912ef882b49e836ad3077b2876010f67b0f1ef",
+      "updated_sha256": "3ba92952e8aae1918c9340516e2a152a12f0976b7ed680c917f327edc0aabd86",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/Singapore/Scholarship/library/S3-C06.html",
+      "group": "singapore",
+      "title": "Advanced similarity and geometric proof | V-TALENT Singapore",
+      "language": "en",
+      "peer": null,
+      "original_sha256": "c1e2a79cce45453a0c08c41ccb33868a51428ecfc9cb636799624d3fcaa79cd5",
+      "updated_sha256": "7e9795b3bc94193870094224c4aaada56e7035e00ef3472a870c341d9129f68e",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/Singapore/Scholarship/library/S3-C07.html",
+      "group": "singapore",
+      "title": "Advanced trigonometry and mathematical modelling | V-TALENT Singapore",
+      "language": "en",
+      "peer": null,
+      "original_sha256": "2c9454c406b1d570d6e5452336f67243ddff1dc6bec611201a70f90cfb12c6ed",
+      "updated_sha256": "379e7ce2c292d59a3d11fd9e7dfe979151cc3f26ff4cd8c7dd04c0e626a59d40",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/Singapore/Scholarship/library/S3-C08.html",
+      "group": "singapore",
+      "title": "Circle geometry and auxiliary constructions | V-TALENT Singapore",
+      "language": "en",
+      "peer": null,
+      "original_sha256": "66ae87ccb78b89064c84058276ed4fed71d62d754d96c8db12f46270473ae225",
+      "updated_sha256": "3833b0ef4fc683a40c65742278ab63c8b46488fb31c9a0cadb8f879542b94c25",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/Singapore/Scholarship/library/S3-C09.html",
+      "group": "singapore",
+      "title": "Advanced mensuration and spatial geometry | V-TALENT Singapore",
+      "language": "en",
+      "peer": null,
+      "original_sha256": "e4178092e295d4ea9b30fcf119b7190dff0d427ff2cc5420c41fcefa613da79a",
+      "updated_sha256": "3c50012296743e1909deb6eecb819f5c690a96d64ffa4c1326981c4e2f012792",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/Singapore/Scholarship/library/S3-C10.html",
+      "group": "singapore",
+      "title": "Statistics, data analysis and probability | V-TALENT Singapore",
+      "language": "en",
+      "peer": null,
+      "original_sha256": "88e0b8170ddea986ce344b93697e3a4d07cab577eb15ed766fdb04ebce75aa33",
+      "updated_sha256": "2c9bfd5269e21a60ca65a156885a1f4abfafc3ff230fbe5728593af20d6032aa",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/Singapore/Scholarship/library/S3-C11.html",
+      "group": "singapore",
+      "title": "Advanced combinatorics and probability | V-TALENT Singapore",
+      "language": "en",
+      "peer": null,
+      "original_sha256": "6286cd8d9579241ada68599fd782d16b7ed7ce0b3601cd1b6ccef593999bd6a0",
+      "updated_sha256": "8e1e69068a477c12b8b36656a76ca5de98c4b1706fdd22a6d77f966c74e77703",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/Singapore/Scholarship/library/S3-C12.html",
+      "group": "singapore",
+      "title": "Number theory and Olympiad techniques | V-TALENT Singapore",
+      "language": "en",
+      "peer": null,
+      "original_sha256": "c6bc0175076ec27a5348e8992a48a5a15785d18e58d7c07a5fd8fb6d253c2e31",
+      "updated_sha256": "562ff594c37fb8eaa7629c72af570e39482515ad656323b9ae36db2161d1a51c",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/Singapore/Scholarship/library/S3-C13.html",
+      "group": "singapore",
+      "title": "Integrated scholarship problem solving | V-TALENT Singapore",
+      "language": "en",
+      "peer": null,
+      "original_sha256": "f9c211014bafdc4d665e123179052a81fe563784e770d509a507029c3ba8e5ee",
+      "updated_sha256": "4fd740933b3473bf04fb2bf11b5ee397593d75f3c2280508f9da7960201ee7ab",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/Singapore/Scholarship/library/SG-EXT-04.html",
+      "group": "singapore",
+      "title": "Elementary optimization and approximation | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "5858fb855abb08f994d9e56ef0f94978fcfa2ca78a93343201b56025d59357d4",
+      "updated_sha256": "94418cc1c796902d5ce98d881e4ed5f396fdcd604ce0f214e336d1d9174bb689",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/Singapore/Scholarship/library/SG-EXT-05.html",
+      "group": "singapore",
+      "title": "Ratios, integer constraints and inverse problems | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "ce5b8b6280cc943dfc2e03172255d805210ca7503acfd35c62288a8f7b592a16",
+      "updated_sha256": "5fd9a1329fb15fa8fd6bd9f5b4334bfaf43504bc35660449b82955f4d42c4b61",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/Singapore/Scholarship/library/SG-EXT-06.html",
+      "group": "singapore",
+      "title": "Invariants, parity and constructive proof | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "f9c06ceef8c02faca18e60d4126e94f851e2146a2cae12d73d6abc872cd39cf7",
+      "updated_sha256": "882bc4a63038af9dfc6a4dd2da9bc12341290ea6a5809ccd635fa1778ca90119",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/America/AMC10/algebra/AMC10_A01a.html",
+      "group": "amc",
+      "title": "AMC 10 Algebraic expressions | Biểu thức đại số | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "bd251be3d63bc6deb27cd86880be004f8aecdf8e574edb55465aad61a615a562",
+      "updated_sha256": "d03a17249c0f0f5b67f25e6d56a022b6413daa61086ba62b8b80542c9a7e675c",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/America/AMC10/algebra/AMC10_A01b.html",
+      "group": "amc",
+      "title": "AMC 10 Factorisation | Phân tích nhân tử | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "6278f7c8b2885a4e332eacbb97b9676950e2f08fba0c3be09b6f3c23fd87db1c",
+      "updated_sha256": "ceee76e98d4a1087f522f8663372398071885c01dbe0d665a14935acda8c57ed",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/America/AMC10/algebra/AMC10_A02a.html",
+      "group": "amc",
+      "title": "AMC 10 Equations and inequalities | Phương trình và bất phương trình | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "971bae3bf3a439bedf4bbed19c1f7b049ba49dc6dd71ad00d96bc1615137fd9a",
+      "updated_sha256": "936c82bc9f3446ccc28b3152fd9745c5bf9a877a4042f89efaa1669f3349e5c8",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/America/AMC10/algebra/AMC10_A02b.html",
+      "group": "amc",
+      "title": "AMC 10 Systems of equations | Hệ phương trình | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "fb80f6a9866f3d86a09eb2f4e5fac1ada687515147520053693d615e827ea88e",
+      "updated_sha256": "2852b55151daa2269de85f69b82dafa1fc162e40b10c5e0490099b75ea3278ce",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/America/AMC10/algebra/AMC10_A03a.html",
+      "group": "amc",
+      "title": "AMC 10 Quadratic equations | Phương trình bậc hai | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "5dbc44631a567d99e51a32db3bb8c1e845fc5bbff5176760620fc0421497b3bf",
+      "updated_sha256": "819f4345785189126049d4804e404245f19747412b1a8374f9de0e33b6b7da4c",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/America/AMC10/algebra/AMC10_A03b.html",
+      "group": "amc",
+      "title": "AMC 10 Vieta's formulas | Hệ thức Viète | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "33e195f7d61485da99d2d639355266977912e26f6c9baf68cf9907b0519d2fdb",
+      "updated_sha256": "6e4ca6df20253a99a1e5dab23dff5c16448a3108dcaf85b7716491dadeb5999e",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/America/AMC10/algebra/AMC10_A04.html",
+      "group": "amc",
+      "title": "AMC 10 Functions and graphs | Hàm số và đồ thị | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "71f0d12d6984026705d6a3a0954322bd55d10320da3943fd65a4045779c9b7da",
+      "updated_sha256": "4f5264e5cf22cf86406cdcfa5e6a675968e8917c346689b2df107e9ca8483b35",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/America/AMC10/algebra/AMC10_A05.html",
+      "group": "amc",
+      "title": "AMC 10 Sequences and finite sums | Dãy số và tổng hữu hạn | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "b51f535d329100d301eabcf7a574e949e200b15a83255ddc11934f184445993d",
+      "updated_sha256": "886515a9ca715b3be1454e98f86d15038cd19151696100273eac032eeaf46183",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/America/AMC10/chapter.html",
+      "group": "amc",
+      "title": "AMC 10 · C01 | V-TALENT 2045",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "5c13301ae52d781107e607727648bff67adf059fca3180ee727b4cfe5fb610c9",
+      "updated_sha256": "4d7085f58a87ae05b393005c5bc7a0b6e4e8eaa6a71bf446471270cadeeb1875",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/America/AMC10/counting/chapter.html",
+      "group": "amc",
+      "title": "AMC 10 · Counting Techniques | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "28940365199bbe0354a13c50e078ca306184925ce051e869ef19f22a1bf6c4d9",
+      "updated_sha256": "1e5878e22d37ff2a2553e916a970a3d2232c2c326900176f137c9365e643c921",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/America/AMC10/logic/mastery.html",
+      "group": "amc",
+      "title": "AMC 10 · Mastery and proof · V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "08e57bef18aecd6836ce0fd92d92fcb7088c79d143ca83290a1349d09accc5dc",
+      "updated_sha256": "5276649677d4d3d4a37904b3d7be354a0304de6d2e0bd70cf033c24636c42e6e",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/America/AMC10/logic/proof-algorithms.html",
+      "group": "amc",
+      "title": "AMC 10 Proof and algorithms · V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "b9f00927a1309cc79b65b6d862d02648768b23b2f1dabf9f7032d80b7efa3480",
+      "updated_sha256": "e4152e019f7c77e9c9adebb47922dd155d45ba5632d0a7a814b5a70c7e69384b",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/America/AMC10/number-theory/chapter.html",
+      "group": "amc",
+      "title": "AMC10 Number Theory V2.1A · V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "818d9b96416a723289548c27c804939396953247b7c7a7802d746e5681037b20",
+      "updated_sha256": "818b2b544dd452d90e893dd83953bf836fe7b7b026e906e8a5e8aed6085ae227",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/America/AMC10/number-theory/deep.html",
+      "group": "amc",
+      "title": "AMC 10 Deep Number Theory · V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "0172ed467902d2f8c81ace153c4304ffc950b583420e267ee58b10e7cd6f9b05",
+      "updated_sha256": "2af7adba09f1c0c0fcf9606abbf307bf4b922bbec08b02847205f85ecd35ce76",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/America/AMC12/chapter.html",
+      "group": "amc",
+      "title": "AMC 12 · C01 | V-TALENT 2045",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "a21bd3e8025ca98d0d62b317e7c0e47335ce58b94e9b16c4c78ae39342138361",
+      "updated_sha256": "067ba03f5ec1c6a2c04b22cdec3c5c6dc768bc43ec30a5a452d31a120f5f850e",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/America/AMC12/counting/chapter.html",
+      "group": "amc",
+      "title": "AMC 12 · Counting Techniques | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "633b3ce8f16f0ad8493328b1089ebab20630c3ef61985e612bc10c2434102a9f",
+      "updated_sha256": "ba89119bffc7052b4ab21e8c2aa46d0e6bb0991d2b7acdfa75e0c5c62bcc567d",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/America/AMC12/logic/mastery.html",
+      "group": "amc",
+      "title": "AMC 12 · Mastery and proof · V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "36237a369de770c5922ff7dbd4a111727d4645f22d2ca3e67660f4cdc06dc679",
+      "updated_sha256": "f5ab90319a226ce783fa7a886bfc3f22ecebbf47c0f8c1761aebc54f26ce7903",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/America/AMC12/logic/proof-algorithms.html",
+      "group": "amc",
+      "title": "AMC 12 Proof and algorithms · V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "0c2f554e9b4efefac9e989bc43c9753ad8be389e4d7b2e5b9a14d79095187075",
+      "updated_sha256": "b4aa70ad47edc21918d4b649cfbe1076c15acfeb502aa29cf3e888382f686b6a",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/America/AMC12/number-theory/chapter.html",
+      "group": "amc",
+      "title": "AMC12 Number Theory V2.1A · V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "2e4da801bc1a710ee5728ec1c0a600e9391bfd194a3005113466b7535709dffb",
+      "updated_sha256": "deb307ba5a037dd0f06c5c500c8ee778a5a0e88a3735aaa45e02431ded721d1d",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/America/AMC12/number-theory/deep.html",
+      "group": "amc",
+      "title": "AMC 12 Deep Number Theory · V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "eac17a24ab382eae0a8740ba3c8091679409a108f13b124036aef769b2c5a6d1",
+      "updated_sha256": "d9012b705ec5bf375c2ee16e530c62a82fb48fe17ec6b9bf7019228febe3d286",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/America/AMC8/chapter.html",
+      "group": "amc",
+      "title": "AMC 8 · C01 | V-TALENT 2045",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "d82d8c5833e47883aeae735157510f5c280870057e96e579db9c8a5ad611f8f0",
+      "updated_sha256": "8001a84c88cdd659ae35739197389dc60efa9abab2a3cf786a3f3503bc98b194",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/America/AMC8/counting/chapter.html",
+      "group": "amc",
+      "title": "AMC 8 · Counting Techniques | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "83cd6da472f7acc610a0ae09f9577f05e1f9d8dc1ab857571cb15301287191c8",
+      "updated_sha256": "ca7fccd3d6115aa10477f34c9258dc75dd8440a9172153d0168ba669465847de",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/America/AMC8/logic/mastery.html",
+      "group": "amc",
+      "title": "AMC 8 · Mastery and proof · V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "f2fee84749723220587dbc46d49e24706283edbf86bc83d7c1703c7fc4473f02",
+      "updated_sha256": "f8c98dd556ba13f5fc5aa876cc8738655c12a82eb722e468cad692f4e8401132",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/America/AMC8/logic/proof-algorithms.html",
+      "group": "amc",
+      "title": "AMC 8 Proof and algorithms · V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "0cddc2adc357e708b6d1f4161af9a156d4d30f1c5c33d85544c633dbd82b8d23",
+      "updated_sha256": "a37a6addd037480b39a9dc3ed8ea659fadd3d4f76419e9013437bd12a8343937",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/America/AMC8/number-theory/chapter.html",
+      "group": "amc",
+      "title": "AMC8 Number Theory V2.1A · V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "05554270e24d2684c4cc06a32e371eff79ca61d9c46ec966432b96ec4e579ece",
+      "updated_sha256": "7d1990da09852a5ef9a4e54adb95f5d46e697976a964894adab77058f8bc5e7c",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/America/AMC8/number-theory/deep.html",
+      "group": "amc",
+      "title": "AMC 8 Deep Number Theory · V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "2ca74d3274b546af9c93139b636c305e676a657078128b5bec56b74ad171fe46",
+      "updated_sha256": "9ea42c26020c51a3e11aae9f26a61ebe4590e32f6decdb9481bb77a495bced47",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/circle-advanced-proofs.html",
+      "group": "math",
+      "title": "A01-C02-S3 · Advanced Proof & STEM | V-TALENT",
+      "language": "vi",
+      "peer": null,
+      "original_sha256": "505a0b90180129b92713469c7a88234e38df3bb4e9c6d44d9630c0ec22e80de0",
+      "updated_sha256": "bc71f1f50ab590b2b56806635214331939b1521fdf979fe04c3288baac8d3f9a",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/circle-workbook.html",
+      "group": "math",
+      "title": "Advanced Circle Geometry · Proof Workbook | V-TALENT Mathematics",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "2ebd43096cc9fe8e74bcac109add8d287ec13230f2cb5a7d9cffe61b6d73e39e",
+      "updated_sha256": "bba2583eb99ee4d9284e970f768973ac2b19a6848d56dee01ab15327e783ff97",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/foundations-reader.html",
+      "group": "math",
+      "title": "Online Mathematics Chapter | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "385bc881c710b211de936e37ae31b1a8536a0cdf4baf477adb38692599185ccb",
+      "updated_sha256": "6e90a8e418fa9da86ac02580e55b532a4df0dd5d360a7c2571956b3fcadaee9a",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/invariants.html",
+      "group": "math",
+      "title": "Invariants and Colouring | V-TALENT Mathematics",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "6547d6dfd095a3abd0ce057c8961ca41459abde0cd774444baf09fece65e8b28",
+      "updated_sha256": "8649fe5ad8245cc3d3dd230e893babc66edb89c43c12186104cde5c86bc8f8f4",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/adv-alg-01-en.html",
+      "group": "math",
+      "title": "ADV-ALG-01 · Symmetric polynomials and Newton sums",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/adv-alg-01-vi.html",
+      "original_sha256": "8ca9792a6b6e820e5e1074e053262ed6868b75045c16f5c0e68b0b56a96a4028",
+      "updated_sha256": "d08ea564f11d87173f9ae95aaa231fb5fd4fb5346cb710ba70feeab8643edf85",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/adv-alg-01-vi.html",
+      "group": "math",
+      "title": "ADV-ALG-01 · Đa thức đối xứng và tổng Newton",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/adv-alg-01-en.html",
+      "original_sha256": "b6bc86fd1769e5adb3305b6274276cd645314624d423aba0ec116ab967aa1d94",
+      "updated_sha256": "4552e1a61e652154bac3950d420173014ed37fd71d61777670197fd53288a529",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/adv-alg-02-en.html",
+      "group": "math",
+      "title": "ADV-ALG-02 · The uvw method and feasible invariants",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/adv-alg-02-vi.html",
+      "original_sha256": "57a6a1acb0bc9b2d9762df05441ea5f69631c5ccb42f26b11c98358d1ebf0d7c",
+      "updated_sha256": "3ada5da878d0478d92f3427f5a8bd07b840eec432a6fa5e3e67a50414be3c250",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/adv-alg-02-vi.html",
+      "group": "math",
+      "title": "ADV-ALG-02 · Phương pháp uvw và miền bất biến khả thi",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/adv-alg-02-en.html",
+      "original_sha256": "3d09fc074981775210c50d26b0ea022e6f8b26d5165a2387540605bfc5f38df2",
+      "updated_sha256": "a485c78a561208d0cc857a5e284b97062d4962d609d0e97a937a57c82e85f0d4",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/adv-alg-03-en.html",
+      "group": "math",
+      "title": "ADV-ALG-03 · Homogeneity, normalization and Schur",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/adv-alg-03-vi.html",
+      "original_sha256": "58c8e8c2a2d4dbeb1595b303c299b58b91aac7abed17ce66909fdc819aa9d55a",
+      "updated_sha256": "e773042b7ab7488142a4e24617b8660239cde1a02e7b2ffd8c213235465dcd1e",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/adv-alg-03-vi.html",
+      "group": "math",
+      "title": "ADV-ALG-03 · Thuần nhất, chuẩn hóa và bất đẳng thức Schur",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/adv-alg-03-en.html",
+      "original_sha256": "dd47a5222354a3752ac8c4f3676a9acd10c0c9fead13f27bf08693ec6ec80c54",
+      "updated_sha256": "8ed75b31a6c32028d3e14038f9385bd943afaf144a7d2909341ff8ddbe75d48f",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/adv-alg-04-en.html",
+      "group": "math",
+      "title": "ADV-ALG-04 · Cauchy–Schwarz, Young and Hölder",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/adv-alg-04-vi.html",
+      "original_sha256": "b3bd7b5ba3336ef453f1de2b4a06b2ead4ab443b49b01cff332495ca716faf6b",
+      "updated_sha256": "ec024cfdbd3b2d3777c04581e04975858f37e5b100764cf1bb44639e7e423f9c",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/adv-alg-04-vi.html",
+      "group": "math",
+      "title": "ADV-ALG-04 · Cauchy–Schwarz, Young và Hölder",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/adv-alg-04-en.html",
+      "original_sha256": "4b574a9c8df8d7cb2986a698262aad44ec2b0c63f4ac57770502cb947fea56ae",
+      "updated_sha256": "48dde7f4ac7289c01265a21719737992d8f64640643e92acf8a6338e9f196ca9",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/adv-alg-05-en.html",
+      "group": "math",
+      "title": "ADV-ALG-05 · Convexity, Jensen and optimization",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/adv-alg-05-vi.html",
+      "original_sha256": "1bb2868197db6a9332a91b7bf8fb25f93fb1c9d7e27de8e2a65fd275bf5fcc6f",
+      "updated_sha256": "8a2ff307722845048ff290932869ecdc42ed225942147dacdf1f6d17e73baeb7",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/adv-alg-05-vi.html",
+      "group": "math",
+      "title": "ADV-ALG-05 · Hàm lồi, Jensen và cực trị",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/adv-alg-05-en.html",
+      "original_sha256": "f77df6a4928c1f488ad93b6eeee166a8937a8bb87c37b6b8783cbbc68d0eb931",
+      "updated_sha256": "19d6a86f3cff8478d823eea9a5fdc1d5c0495d4ec1a14ecef68e010ca6e6f05c",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/adv-alg-06-en.html",
+      "group": "math",
+      "title": "ADV-ALG-06 · Functional equations: structure and completeness",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/adv-alg-06-vi.html",
+      "original_sha256": "ae313dc2a40d31944f4f4bd5a3b8a03047bc072c0798a449e8508d5a9714a52a",
+      "updated_sha256": "43725ddecd05efd966ba662989adf88f84f6260f7b0ec99ba88642c797ba36f0",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/adv-alg-06-vi.html",
+      "group": "math",
+      "title": "ADV-ALG-06 · Phương trình hàm: cấu trúc và tính đầy đủ",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/adv-alg-06-en.html",
+      "original_sha256": "a448f1d9be54aba3eb85340755bba0bc4ca64849b54c1ce2defae0530bb5f86a",
+      "updated_sha256": "6bd4a7f36e8aa09ccb4d4250196305000ee1d981471e6e51c9715cbaa78d977d",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/adv-comb-01-en.html",
+      "group": "math",
+      "title": "ADV-COMB-01 · Recurrences and state models",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/adv-comb-01-vi.html",
+      "original_sha256": "9053254c58248b7bfe804c0ce0faa9797de3331b3e05f143d2edad3a4bbf6369",
+      "updated_sha256": "019b196f5e966b26c6d3a581f3cf6bb22c3bf20065c32f58e60e5c7112d23ab2",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/adv-comb-01-vi.html",
+      "group": "math",
+      "title": "ADV-COMB-01 · Truy hồi và mô hình trạng thái",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/adv-comb-01-en.html",
+      "original_sha256": "6163f1971d21241f818a37c4d101f562b6b56ed2949e5553f1299cd26090faab",
+      "updated_sha256": "28b1559ab64bc5f0d58d41505e5bd750780f66af41fdb8ade0679d9ca85d0f53",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/adv-comb-02-en.html",
+      "group": "math",
+      "title": "ADV-COMB-02 · Generating functions and coefficients",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/adv-comb-02-vi.html",
+      "original_sha256": "c294c09b57cc42b86726f26e75729b523f6d969f4d7abcee7c7d0ff31d956052",
+      "updated_sha256": "aea0bc13e6ffc9568fc80bde501a4a54cb55f9f4656ebdf853a4a18685dfb902",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/adv-comb-02-vi.html",
+      "group": "math",
+      "title": "ADV-COMB-02 · Hàm sinh và hệ số",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/adv-comb-02-en.html",
+      "original_sha256": "8009e4d32a8d3e7b28cb979404d208a04e9b8ca97d53003f093e9b7474336101",
+      "updated_sha256": "3eee65cedd9885852fef028c304503e7d670de165d784cd2fc73dd86ebcac0aa",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/adv-comb-03-en.html",
+      "group": "math",
+      "title": "ADV-COMB-03 · Catalan numbers and reflection",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/adv-comb-03-vi.html",
+      "original_sha256": "363d2f8e5273722a798cd54a3f7a1e31368fe2cd6ac2f2f469f072d7f479db33",
+      "updated_sha256": "df5d5b728d4badb4249bce125a0ad876fb5b00bd50b798e0d8a77a60e9c5be04",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/adv-comb-03-vi.html",
+      "group": "math",
+      "title": "ADV-COMB-03 · Số Catalan và phản xạ",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/adv-comb-03-en.html",
+      "original_sha256": "d5059cf11e5e64aca338c6807b03fc492b750e32f42b11bf530c132962d51f2b",
+      "updated_sha256": "19f9e9ef00b5900e6fd49f51ee96f879b7aad7fa13638246053903dbc8183fef",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/adv-comb-04-en.html",
+      "group": "math",
+      "title": "ADV-COMB-04 · Stirling numbers and partitions",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/adv-comb-04-vi.html",
+      "original_sha256": "39fb983e4b687fe767d5986e253d98f9454e12a42e3c6dff59f02dd9f42e9c52",
+      "updated_sha256": "05815de6e2387ea349510619819b9e195ec727bc507970aa486ff2fef6970e2a",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/adv-comb-04-vi.html",
+      "group": "math",
+      "title": "ADV-COMB-04 · Số Stirling và phân hoạch",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/adv-comb-04-en.html",
+      "original_sha256": "5ee278b57aa0c91e444a364112793aaf6debd21b3aeb76a8241e4fb3a6edb825",
+      "updated_sha256": "d82b2fe745590d87bc4b0a166953ef52adf30c05a9a2e30db22b0c638a398934",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/adv-comb-05-en.html",
+      "group": "math",
+      "title": "ADV-COMB-05 · Weights, expectation and existence",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/adv-comb-05-vi.html",
+      "original_sha256": "97ec69b91d2a8fddea1be91e1385b37c2894c0a837548d8ea152ce2046bc0013",
+      "updated_sha256": "d7c349c204a803e885bd99457d48b561601616ba398e7c6eb1ef0cdede4dee36",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/adv-comb-05-vi.html",
+      "group": "math",
+      "title": "ADV-COMB-05 · Kỳ vọng và chứng minh tồn tại",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/adv-comb-05-en.html",
+      "original_sha256": "7b51c5e735e36b96bd1e5c07e86d6be6d7a4872549bb9a97724ae18f0e44a63d",
+      "updated_sha256": "d5d1025211acc7fa0b5e8c0a8667423dbebb8882139bdda65840ca1de89b6979",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/adv-comb-06-en.html",
+      "group": "math",
+      "title": "ADV-COMB-06 · Extremal constructions and local improvement",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/adv-comb-06-vi.html",
+      "original_sha256": "6e227ececfa3f38e8f2840bf8428b224ce723e8a79705eb1055c3b52781b3269",
+      "updated_sha256": "ff4efba12bb335504e35e21e9635428642ad299f73175e16eb435080520b6824",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/adv-comb-06-vi.html",
+      "group": "math",
+      "title": "ADV-COMB-06 · Cực trị và cải thiện cục bộ",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/adv-comb-06-en.html",
+      "original_sha256": "723f4b880392a1924bde5a405d6f4cd8d9d3b5bbf38501f0045f7c88d20d2c2b",
+      "updated_sha256": "9ee4a98104a3041fb9e8ae14367ac764d6ff8866652bb0219d3881a1eef83bc6",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/alg-01-en.html",
+      "group": "math",
+      "title": "ALG-01 · Polynomials, identities and factorization",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/alg-01-vi.html",
+      "original_sha256": "82e7cc2b2181fafe88b634a221318d3f94b3c86ebe26cb64624147bbefcc5ce1",
+      "updated_sha256": "200d6270ba201bc04ed81e9aa938e11394073bebca6825ae29baaa2e02e40733",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/alg-01-vi.html",
+      "group": "math",
+      "title": "ALG-01 · Đa thức, hằng đẳng thức và phân tích nhân tử",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/alg-01-en.html",
+      "original_sha256": "23e8ac78da8a00fc82b0b5e7fb0cb104dd028daf0e1a6a12e05e6a039790fbc6",
+      "updated_sha256": "0d486768f4195fd82b4ea4cbd6618524d345ef45033113e38cc8f2928275a50f",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/alg-02-en.html",
+      "group": "math",
+      "title": "ALG-02 · Equations, systems and absolute value",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/alg-02-vi.html",
+      "original_sha256": "1b95abd75e90ef1d3f0169fb202d073b1a6f3c1c9ca69f7eda5411d7d3f095c5",
+      "updated_sha256": "95fe4c4a9c4b9cf7b0e804b8e8de92503da01ca7d1de75256694f03b46298433",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/alg-02-vi.html",
+      "group": "math",
+      "title": "ALG-02 · Phương trình, hệ và giá trị tuyệt đối",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/alg-02-en.html",
+      "original_sha256": "43cf05e69f77719b315bffcb446b97c9f2a974155d16e07956fd592958ea5809",
+      "updated_sha256": "232e935991e75ba917093e7fd6894adc0b3b12b9eb5f6b4ed1961f2e0edf902f",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/alg-03-en.html",
+      "group": "math",
+      "title": "ALG-03 · Radicals and conjugates",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/alg-03-vi.html",
+      "original_sha256": "3141293073bacbe6c057f6d5f8d68c67981c086dee2c92a3305c405a6b0154a7",
+      "updated_sha256": "4704beb58cc442da13279f8c2c39dd7a05ae3fa02c061b33067cf03909ed6bd4",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/alg-03-vi.html",
+      "group": "math",
+      "title": "ALG-03 · Căn thức và liên hợp",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/alg-03-en.html",
+      "original_sha256": "17b3f857cf62fe1e97fd378eb7761e4ba21caa9d2dd716d596240b3a790c1cd0",
+      "updated_sha256": "452669c6fde5e518a4dd204e2b1f7a126fbaf6cff053862d49c6e0e89a05cee9",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/alg-04-en.html",
+      "group": "math",
+      "title": "ALG-04 · Quadratics, Vieta and higher-degree equations",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/alg-04-vi.html",
+      "original_sha256": "43f4f8326bbcc0aacdd097b16799c483ec375054b9ba50fd34c27aae6d10dd7f",
+      "updated_sha256": "2e4089363161aa8283f8d17eb29d0a4e7f5d00a7a3c2e97f4751e45d463605dc",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/alg-04-vi.html",
+      "group": "math",
+      "title": "ALG-04 · Bậc hai, Viète và phương trình bậc cao",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/alg-04-en.html",
+      "original_sha256": "cb4ddbf5d72e96dc219251102b25f057670a1a91189d899a7cf21d172b98462b",
+      "updated_sha256": "149de0fd170804f3ef325b89ac285bfcd80251b9cc94a3902c3e37e7b61a4923",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/alg-05-en.html",
+      "group": "math",
+      "title": "ALG-05 · Exponential and logarithmic functions",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/alg-05-vi.html",
+      "original_sha256": "14c187112fa8e3a8a9dd22a1d03caaf13257cbc878d60b54622ea8457152bf4a",
+      "updated_sha256": "b0904947ff47766f356b0e0586c1521e7049140d4312f5750875685ece28de4f",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/alg-05-vi.html",
+      "group": "math",
+      "title": "ALG-05 · Hàm mũ và logarit",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/alg-05-en.html",
+      "original_sha256": "7995e387cda477edf6f03091a0ca812de511f981c2cbc5fb6227f91ebd2c1d67",
+      "updated_sha256": "e10ce94052670614fe17c012a4528237b7811bedd9ef72a9d44dea1ae932f4d9",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/alg-06-en.html",
+      "group": "math",
+      "title": "ALG-06 · Inequalities and extrema",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/alg-06-vi.html",
+      "original_sha256": "451a1b54a4c5b2012d79b568d2e950d6b8c4c6e04b7963cb23a6c6d82ac94178",
+      "updated_sha256": "e530bb6dac921f1aa68f54c1f235cfd899795d7f8bd1afc1a6e703997faccdbd",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/alg-06-vi.html",
+      "group": "math",
+      "title": "ALG-06 · Bất đẳng thức và cực trị",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/alg-06-en.html",
+      "original_sha256": "5ed7f4c445d9f157f907fedd6163daa678982bdf963be1f817ae05963e1afe05",
+      "updated_sha256": "c2ba595e37b5f824d183b2baab9237535da7992bc24f52f6270441986c4f59b5",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/alg-07-en.html",
+      "group": "math",
+      "title": "ALG-07 · Convexity and functional equations",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/alg-07-vi.html",
+      "original_sha256": "54b7b031a41d80d4d6cee046bcd56be56ff510ed63348233acc1fcf9157d9359",
+      "updated_sha256": "2c3a889b8f4598f4ee856aad16b16b21c7796f1423b6f7a0fcd66c8b5ed0745d",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/alg-07-vi.html",
+      "group": "math",
+      "title": "ALG-07 · Hàm lồi, lõm và phương trình hàm",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/alg-07-en.html",
+      "original_sha256": "ec5c70befbdd93e8c1cc4991a3e93ae44bd74a3291f1c09a9ab6a69c32b1d203",
+      "updated_sha256": "43128181c4722ed9e05e9ee0bc560f8ab8dfe545b6e497427a9000363a9ebded",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/comb-01a-en.html",
+      "group": "math",
+      "title": "COMB-01A · Counting, arrangements and selections",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/comb-01a-vi.html",
+      "original_sha256": "a715e8d40ac59948293e9935e6376410e0dd64f9d0cce9c5cb5168f867ee4a2b",
+      "updated_sha256": "9339ba57c551047e9639c8767175578ea89352ef78657152e69100510c66badd",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/comb-01a-vi.html",
+      "group": "math",
+      "title": "COMB-01A · Đếm, sắp xếp và lựa chọn",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/comb-01a-en.html",
+      "original_sha256": "74412e3440701d2c1302a5fb42abb514163d26f2d2b7d845a0c97d7d2d6e7abd",
+      "updated_sha256": "8b7d5d3251fc26feec9e307982367a547e449cc6fd9a297cf7a28c214fccacff",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/comb-01b-en.html",
+      "group": "math",
+      "title": "COMB-01B · Pigeonhole reasoning",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/comb-01b-vi.html",
+      "original_sha256": "82a9e7ea69e0257acb2694974e07ec2c50cf61fa84b63e802d243f1f01354c29",
+      "updated_sha256": "a89d424c29faf5699ca6ce99dfaf9975ec59e83ae73fd6ef1340432afc49f57c",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/comb-01b-vi.html",
+      "group": "math",
+      "title": "COMB-01B · Nguyên lý Dirichlet",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/comb-01b-en.html",
+      "original_sha256": "b9fc6c5be57bb22a44ca949a960027448fdb039d6762d651546a83798c97f5e5",
+      "updated_sha256": "ef306e1e3c448a97f2ba2738551fee25a029ec8adc823ec387d3845bab9bf845",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/comb-02-en.html",
+      "group": "math",
+      "title": "COMB-02 · Binomial theorem and inclusion–exclusion",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/comb-02-vi.html",
+      "original_sha256": "b6c3e60f67115f7346a61d61cedeffeb965b86a074515187a492cd87c17dfb06",
+      "updated_sha256": "46d4544bc7415b0c54e622cfb59ae4266f184601d750bf9190dddc4596b175f5",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/comb-02-vi.html",
+      "group": "math",
+      "title": "COMB-02 · Nhị thức Newton và bao hàm–loại trừ",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/comb-02-en.html",
+      "original_sha256": "ad34a6fcd6a95ba524431e4fa793a3f960bf435baad1f8aaf0b00c5a10a09c0d",
+      "updated_sha256": "0e512800242c3139ea4770bb1c0956ff5de6334b1197ea9b803553d7dff2d547",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/comb-03-en.html",
+      "group": "math",
+      "title": "COMB-03 · Bijections and double counting",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/comb-03-vi.html",
+      "original_sha256": "ab1c2fc7a83012a8c9fedebe2528868497db5bfd4cb1db2d0089f7951260f551",
+      "updated_sha256": "d7aaaffaee4f7879dfc012cbbb34a01d211625c1e9481c4daa90bdf024ac2877",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/comb-03-vi.html",
+      "group": "math",
+      "title": "COMB-03 · Song ánh và đếm hai cách",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/comb-03-en.html",
+      "original_sha256": "8ad82da7e35700e38c605b5a9930c1f6321587b3f537d2350fe2f059fa891a54",
+      "updated_sha256": "450ee5a9ef0ab1486f1f41ab5a23b2c4aaff7968ed6eec1ecf2ff26bf92a9bd2",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/comb-04a-en.html",
+      "group": "math",
+      "title": "COMB-04A · Coloring, invariants and monovariants",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/comb-04a-vi.html",
+      "original_sha256": "5456f8bfe1a7b8895fe760189dcb41eb6a43a09deb58d5e7cb82ef8b7b815dfc",
+      "updated_sha256": "5065e23e4b4512c3e416273dba16dc137cd204d6904377285bad3d477fd5cacb",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/comb-04a-vi.html",
+      "group": "math",
+      "title": "COMB-04A · Tô màu, bất biến và đơn biến",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/comb-04a-en.html",
+      "original_sha256": "b6b69e9d09b6663c1f159e64beab4a2417cd302d819c67fa11370ab49f27f13f",
+      "updated_sha256": "0a5b1b2618ce7c8845bd5d679799a04956ecca07995940eb4407a8019d505696",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/comb-04b-en.html",
+      "group": "math",
+      "title": "COMB-04B · Extremal reasoning and construction",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/comb-04b-vi.html",
+      "original_sha256": "92c4ea2d57a0ce000c1756a4797fbf9385b6553eceec59d8c978ebaf32eaa50c",
+      "updated_sha256": "899f02c5cd694e4a98c07360b575037a2bf8a1953f9a43b8c650f9079608343c",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/comb-04b-vi.html",
+      "group": "math",
+      "title": "COMB-04B · Cực hạn và xây dựng",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/comb-04b-en.html",
+      "original_sha256": "76731166e76ff81d8d1c9cfcdef2b26b555ebf2ce0898a5c6be4c6cf19527566",
+      "updated_sha256": "c57ee2328a1b9f791084091b63a84d71fc73ef64f75abff341faa2fa73b7f484",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/geo-ceva-menelaus-en.html",
+      "group": "math",
+      "title": "A01-C01-S3 · Ceva, Menelaus and Area-Ratio Reasoning",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/geo-ceva-menelaus-vi.html",
+      "original_sha256": "a834078ffa2ea796024d066410dfeeadf038b3036572c6d55f77815b6b7b1bec",
+      "updated_sha256": "709f23296287ad3a82e613cb6e0bd051677692dcdc48cd2f5d1e0ba7d9b74e88",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/geo-ceva-menelaus-vi.html",
+      "group": "math",
+      "title": "A01-C01-S3 · Ceva, Menelaus và phương pháp tỉ số diện tích",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/geo-ceva-menelaus-en.html",
+      "original_sha256": "203784f7e6fb2226afb578a81948782ff3db66b8f4b5fb165ffbffee62826ab3",
+      "updated_sha256": "cbf567c21049e7cadf14307fcbcbd795e83446a640a80d2be88ac7200aca722b",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/geo-circle-segments-en.html",
+      "group": "math",
+      "title": "A01-C02-S3 · Tangency, Chord Distance and Circular Segments",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/geo-circle-segments-vi.html",
+      "original_sha256": "7ba77ad1902246ce2f4a787f04612ad140c488851503825100502a285ec564e9",
+      "updated_sha256": "357a7f7f34fb6f7604a7673d23f958ea555c6bce5c048f42f43c0d41b595db16",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/geo-circle-segments-vi.html",
+      "group": "math",
+      "title": "A01-C02-S3 · Tiếp tuyến, khoảng cách đến dây và viên phân",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/geo-circle-segments-en.html",
+      "original_sha256": "b287b89897b64edcfd9564dfea75c34c2d4d075329ba8e92c8dd83de058461d5",
+      "updated_sha256": "4d98713774fd365bef21d1bfb89f078c95c4a2b8e61a11c4f372f4d79c55a67c",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/geo-similarity-en.html",
+      "group": "math",
+      "title": "A01-C03-S1 · Similarity, Area and the Geometry of Scale",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/geo-similarity-vi.html",
+      "original_sha256": "cee3169ddefa9e158d305e0ee9a087b793c77f61f72cf853ea9401189818dec7",
+      "updated_sha256": "328a81f3c9f60e601991166e5c91580ae2093ca2f58892a5daec99f018110a5b",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/geo-similarity-vi.html",
+      "group": "math",
+      "title": "A01-C03-S1 · Đồng dạng, diện tích và quy luật tỉ lệ",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/geo-similarity-en.html",
+      "original_sha256": "7cd16cd2024161616ae80b166a7e8d784ce7d90081d4eaf60d91518c2ca5350f",
+      "updated_sha256": "29e391f3d64cda46904915b2cee6d7129c74a7d06490ffcf2c734d6dbd20d7cd",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/geo-transformations-en.html",
+      "group": "math",
+      "title": "A01-C03-S2 · Homothety, Rotation and Transformation Strategy",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/geo-transformations-vi.html",
+      "original_sha256": "3be1566ce51f70a7dc19a36ab85fc1e51439bbe5cd3b3649eee6001527bb5eaf",
+      "updated_sha256": "df18ebc116c71190fa6b8aad79e628a919302667b97a67405e8a8012f8a999f1",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/geo-transformations-vi.html",
+      "group": "math",
+      "title": "A01-C03-S2 · Phép vị tự, phép quay và chiến lược biến hình",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/geo-transformations-en.html",
+      "original_sha256": "c68a3ebb6beb587abb81a4b12a7e9ea6c755302b98bff74234c14a1e3aff57e7",
+      "updated_sha256": "126ccb3b41501e7e46446a92ff65b9390b0cb3b7cc7284c360c3d3182adbbe42",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/geo-triangle-stewart-en.html",
+      "group": "math",
+      "title": "A01-C01-S2 · Angle Bisectors, Medians and Stewart's Theorem",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/geo-triangle-stewart-vi.html",
+      "original_sha256": "b746db4f656d0b647911c7478b8e7ad5a9f264b26e61e801e990bcbb0fd4f7d7",
+      "updated_sha256": "a97e4f96996c859f02d28c762421962b293441421791b6db05775d5e0a069e9d",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/geo-triangle-stewart-vi.html",
+      "group": "math",
+      "title": "A01-C01-S2 · Đường phân giác, trung tuyến và định lý Stewart",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/geo-triangle-stewart-en.html",
+      "original_sha256": "ba361d71be6522df001c58d6a7404abeee39b10cc3f706242931fcebc50c2766",
+      "updated_sha256": "fbba02a5b7a46090a3d60d19b17e807c0ed578ee47c4e84100b7def187227253",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/graph-g01-en.html",
+      "group": "math",
+      "title": "G01 · From relationships to graphs | V-TALENT",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/graph-g01-vi.html",
+      "original_sha256": "3aa77862544de5cf03aeefb813357bb52315cf01264bec1ba740d8c9ec332121",
+      "updated_sha256": "397addf93a38b2ba6b217b8f440302cb84018438842911bf2d81b2dc869e091c",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/graph-g01-vi.html",
+      "group": "math",
+      "title": "G01 · Từ quan hệ đến đồ thị | V-TALENT",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/graph-g01-en.html",
+      "original_sha256": "705b3e9a1771daa23758cd0e86a89311c706663fb236d8ca3d3037c541b986fc",
+      "updated_sha256": "dc6bf5fbe05a33672358e76ab7c32720ddbdbdd44a8ae2482f62d785f77b6f02",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/graph-g02-en.html",
+      "group": "math",
+      "title": "G02 · Trees, search and resilient networks | V-TALENT",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/graph-g02-vi.html",
+      "original_sha256": "e6fc326f57b7fbe8e59cfa04bba3113ac4b689c79d36c9b019107cccb9f87a23",
+      "updated_sha256": "ab3ecf29571965af20aab2d2b953418b2f8d5651c9bbbc52f2b451efec92d142",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/graph-g02-vi.html",
+      "group": "math",
+      "title": "G02 · Cây, tìm kiếm và mạng bền vững | V-TALENT",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/graph-g02-en.html",
+      "original_sha256": "503510c7f8043e1fb21dc4e6f9e232e20e4f1f55ba746a9920b421ef45870139",
+      "updated_sha256": "00e805cad8087afdb01064a53694ef3d731a7653daf475499705cc74efbb7106",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/graph-g03-en.html",
+      "group": "math",
+      "title": "G03 · Euler and Hamilton: two route problems | V-TALENT",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/graph-g03-vi.html",
+      "original_sha256": "1365b68339df5fba312117b0a874a5f2009b2731ed690e863a00bc6d058c8da1",
+      "updated_sha256": "21a59a7c12c3070307cd5c12593a2bfd7f2ca64f874fd41e90c9fd33fb930e75",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/graph-g03-vi.html",
+      "group": "math",
+      "title": "G03 · Euler và Hamilton: hai bài toán lộ trình | V-TALENT",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/graph-g03-en.html",
+      "original_sha256": "fc2558174984e8aeedb5162bfa85aec6fd2026ddf3866495bf0eb3bc066f7bb6",
+      "updated_sha256": "8775f2a5588f6df2e91f86c9beec6fb1fff359152d3b7714ea027bdc6ebfff93",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/graph-g04-en.html",
+      "group": "math",
+      "title": "G04 · Bipartite graphs, coloring and planarity | V-TALENT",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/graph-g04-vi.html",
+      "original_sha256": "7069c3ce615c02d655fdce92d1c8bc055e2ae1c02fd668dd0fa4f27253ffa28d",
+      "updated_sha256": "e1a52500892c940d001256636679745652950d1199486900b9f94f73d9523384",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/graph-g04-vi.html",
+      "group": "math",
+      "title": "G04 · Đồ thị hai phía, tô màu và tính phẳng | V-TALENT",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/graph-g04-en.html",
+      "original_sha256": "cc6f3b5fe779dbbef81933ce300ff239da80e61b9dc9903581df7f9a6ee8205f",
+      "updated_sha256": "154b27fd10903eccd2e8abc44147196459c4db660d13519444080a0a18286c15",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/graph-g05-en.html",
+      "group": "math",
+      "title": "G05 · Extremal graphs: Mantel, Turán and Ramsey | V-TALENT",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/graph-g05-vi.html",
+      "original_sha256": "2190cfde95aa038c06b93442c287ade13f96fcc993ddb3c31b8b5865665e2288",
+      "updated_sha256": "37cd7c417e4656585dd0934ad75fcf2a59d1e2a9b9f114bbffb6a25748e45e84",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/graph-g05-vi.html",
+      "group": "math",
+      "title": "G05 · Đồ thị cực trị: Mantel, Turán và Ramsey | V-TALENT",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/graph-g05-en.html",
+      "original_sha256": "25763c1bdd18969363fd9f464092f0a0cfa4e3d4eb700d3a6d707b254b59624b",
+      "updated_sha256": "a6fc0faf9e73fbc89edcb486a5120a9b32830fc9845c20e75527e84c8220c299",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/graph-g06-en.html",
+      "group": "math",
+      "title": "G06 · Directed graphs, tournaments and dependencies | V-TALENT",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/graph-g06-vi.html",
+      "original_sha256": "614223ae21a66041ae156cfb02da4443d8b5150d2c27454438c663f48e788cff",
+      "updated_sha256": "76ff69466256b457b6d12922386d4c9af63c56fb51bfbd3cebe7a1abe44b24e4",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/graph-g06-vi.html",
+      "group": "math",
+      "title": "G06 · Đồ thị có hướng, tournament và quan hệ phụ thuộc | V-TALENT",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/graph-g06-en.html",
+      "original_sha256": "68f5f25360308f78b235a6c6f4a1676c221d892be234f02f2f784530340a7824",
+      "updated_sha256": "0b8fb4b17a77670c840e65d9ae07e98438e03c397b53e8273cda96f2363797c1",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/graph-g07-en.html",
+      "group": "math",
+      "title": "G07 · Algorithms, invariants and research problems | V-TALENT",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/graph-g07-vi.html",
+      "original_sha256": "eb67d6ffdaaa192ccf71309c8c11a14230dfd1f6ed4f1e8fbb8fa0feb4ec3dd6",
+      "updated_sha256": "e75a771d22aa09b69170223b09afff9644fb1dc7ce053d3f19f1d716f4a59ba0",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/graph-g07-vi.html",
+      "group": "math",
+      "title": "G07 · Thuật toán, bất biến và bài toán nghiên cứu | V-TALENT",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/graph-g07-en.html",
+      "original_sha256": "94e2eae98f24d35546c4fbbd68e23c3a9a60ef0e2d97c47af0767a8a1d5349f4",
+      "updated_sha256": "497f8932fda7df21618ee99420c2d5d556ae2c9583b39bbfbaa2675f19634de7",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/nt-advanced-01-en.html",
+      "group": "math",
+      "title": "ADV-NUM-01 · Multiplicative order and periodicity",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/nt-advanced-01-vi.html",
+      "original_sha256": "ef32911358f568b85802f63c67f53bc716fa0308b56c16a4d006fafebc52d5dc",
+      "updated_sha256": "d849926892d56fc22feb61fc21e915130610db7c2943cc46e79cae5863010195",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/nt-advanced-01-vi.html",
+      "group": "math",
+      "title": "ADV-NUM-01 · Cấp của phần tử và tính tuần hoàn",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/nt-advanced-01-en.html",
+      "original_sha256": "1a5ce58d6599e5a4d427940f6304c83714fc513082714fb70cdb2c04705ae10f",
+      "updated_sha256": "e3878ec2516093d2d85ba9849e363ae6bceda777fed7db1672aa089bd4733109",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/nt-advanced-02-en.html",
+      "group": "math",
+      "title": "ADV-NUM-02 · Generalized Chinese remainder theorem",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/nt-advanced-02-vi.html",
+      "original_sha256": "194beff3bd6d32a4db5ef44d6327d0c84fddaa6d434c1d72cdb9d11639c7fbee",
+      "updated_sha256": "800479e0362db7d2832ccc07265296e23686823a712113331a56a45c36f9772f",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/nt-advanced-02-vi.html",
+      "group": "math",
+      "title": "ADV-NUM-02 · Định lý số dư Trung Hoa tổng quát",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/nt-advanced-02-en.html",
+      "original_sha256": "dd2aeee2d86b22f1347837bbc14cb33f5533e9e739f2af127825b00e8da20ae8",
+      "updated_sha256": "0f456f7b24a0f8f84f957f2ac7a04101d6270376e51a8f405a554df637660f4e",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/nt-advanced-03-en.html",
+      "group": "math",
+      "title": "ADV-NUM-03 · Nonlinear Diophantine equations and descent",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/nt-advanced-03-vi.html",
+      "original_sha256": "3d63934ff11f83bfee575e3cf5f7699cf1aa323edf740a38227d819af75e28b7",
+      "updated_sha256": "f2f5b971d92448d396284f0d90e3b8e4d6c36ff126579c09ae263d0d5b4f6d60",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/nt-advanced-03-vi.html",
+      "group": "math",
+      "title": "ADV-NUM-03 · Phương trình nghiệm nguyên phi tuyến và xuống thang",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/nt-advanced-03-en.html",
+      "original_sha256": "456f17ab0deb5d4076b8d7dce93e6ecccba358ba42b26c4111fcd0175d047240",
+      "updated_sha256": "751b271d66d87ce74d267482cfa2888cbeaf083c0a837e34f05feb9487082bc4",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/nt-advanced-04-en.html",
+      "group": "math",
+      "title": "ADV-NUM-04 · Primitive Pythagorean triples",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/nt-advanced-04-vi.html",
+      "original_sha256": "c86a77d03fdfeb9ef2604d58a904cef7ce7f16dc96090cf20041778be5baddc2",
+      "updated_sha256": "a51be819d117406ed6b51b319ac499350725ea7c66c2caa1ce77774cb0d62b2a",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/nt-advanced-04-vi.html",
+      "group": "math",
+      "title": "ADV-NUM-04 · Bộ ba Pythagore nguyên thủy",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/nt-advanced-04-en.html",
+      "original_sha256": "1c8046e0ff2d51579941c7a07c6311f067f410f8280bb61e39779fd0f718a149",
+      "updated_sha256": "129b3e6da362e52187b0c1ffd7e3bd706202e5cbd82fba14885d9d8a38ec7514",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/nt-advanced-05-en.html",
+      "group": "math",
+      "title": "ADV-NUM-05 · Pell equations and continued fractions",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/nt-advanced-05-vi.html",
+      "original_sha256": "030634b2a3ba2a74fda31f88041c4de8011cb3778d5e909c846b9ec8f23be38c",
+      "updated_sha256": "5831784a48876d737b2a85dd8a104d19b60a5a7ab5104e5d93368a4475450b82",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/nt-advanced-05-vi.html",
+      "group": "math",
+      "title": "ADV-NUM-05 · Phương trình Pell và phân số liên tục",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/nt-advanced-05-en.html",
+      "original_sha256": "5b38f81220535bfae87446daa428d9491b5abcd029525bfced4ba0136e7b9e7b",
+      "updated_sha256": "c84acaea7a84657c99de1cfb312c3ab0f0d02d2fbafc694ed42005ff3c9a1884",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/nt-advanced-06-en.html",
+      "group": "math",
+      "title": "ADV-NUM-06 · Quadratic residues and reciprocity",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/nt-advanced-06-vi.html",
+      "original_sha256": "f0fac6fca5c4e2ee82c35863765104e7cc771f73a3fd0bf7abdd4de3d35810ec",
+      "updated_sha256": "ec4f9e75bad0278c928313cc101310ccc8eac2070ec2f4c73b750a9fe72fcdfc",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/nt-advanced-06-vi.html",
+      "group": "math",
+      "title": "ADV-NUM-06 · Thặng dư bậc hai và luật tương hỗ",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/nt-advanced-06-en.html",
+      "original_sha256": "0518077e02b071a4693f31a5b9895947777597c46120777b9ee72c74c94d9604",
+      "updated_sha256": "ec1d2ec671f1b4e7de0450b3694299d84d941e1d1431553f98852cfc4df54548",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/num-01-en.html",
+      "group": "math",
+      "title": "NUM-01 · Rational numbers and efficient computation",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/num-01-vi.html",
+      "original_sha256": "f6295b1f30317823f734a730d6da2ef70db9a7acc1009b36bea10d544eb3c334",
+      "updated_sha256": "6dafe19d1f83c435afd1447f593d8580d38087ae59a477d3182cddeb73990464",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/num-01-vi.html",
+      "group": "math",
+      "title": "NUM-01 · Số hữu tỉ và tính nhanh",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/num-01-en.html",
+      "original_sha256": "f7faa3d7cdae36308672e4468f479093ed4b143887c2bb9830b1601d2a570b59",
+      "updated_sha256": "42bb700cd2854589a1d13a39ba258e07f9b203308f696b84240843de20bc41c6",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/num-02-en.html",
+      "group": "math",
+      "title": "NUM-02 · Divisibility, digits and bases",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/num-02-vi.html",
+      "original_sha256": "64d28fc762d7a70ac8acdb61882a0c947b25531337dce8f1792f6baacdf8cfac",
+      "updated_sha256": "43f7130496cc28d06c15e4ff91005ca7ff7e5330a6bde202907a88b34da61a15",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/num-02-vi.html",
+      "group": "math",
+      "title": "NUM-02 · Chia hết, chữ số và hệ cơ số",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/num-02-en.html",
+      "original_sha256": "4c5d7291361db90df8ca314b0ffa4d0009d93cf4aaa7a4b983debc6f90b26072",
+      "updated_sha256": "16214bafe5c97fb269a39c9f1d04734546db2f3db8562cd3b1fff4cc13941f0c",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/num-03-en.html",
+      "group": "math",
+      "title": "NUM-03 · GCD, LCM and primes",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/num-03-vi.html",
+      "original_sha256": "b9244a4c1174ebf7d7829eb061d653744c8983273466224f397d52c6afa6e99d",
+      "updated_sha256": "3ab19b3031ff0e6cf8154c9baa5c6931630b44b6adfe96371d09296eb8db4255",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/num-03-vi.html",
+      "group": "math",
+      "title": "NUM-03 · Ước chung, bội chung và số nguyên tố",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/num-03-en.html",
+      "original_sha256": "bcea2aff2807bd63f098c25519fd8ab0de57b8d3c1ce2ef0754e6e24b75b04db",
+      "updated_sha256": "472d187ed55c90f457d0457b57ab4e32ee2143563457e861ae80bb4165c2acd5",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/num-04-en.html",
+      "group": "math",
+      "title": "NUM-04 · Congruence and residue classes",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/num-04-vi.html",
+      "original_sha256": "304cc15c4c06409e1260e584e6bd52fa257354acb1f82f7501a4ecdda864aa6e",
+      "updated_sha256": "fc485ea4919898b12520ec5f8f2b3f06409c906d38870e8e2874600d03fd43ee",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/num-04-vi.html",
+      "group": "math",
+      "title": "NUM-04 · Đồng dư và lớp số dư",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/num-04-en.html",
+      "original_sha256": "0668b5b8ea7477a19d8b183d207dabc980b990e961bd4d9c9a927498ea736b9a",
+      "updated_sha256": "e112870482466a6ace55f62d268b0bc8dd1019c72c478e12f30201d3a696209e",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/num-05-en.html",
+      "group": "math",
+      "title": "NUM-05 · Fermat, Euler, Wilson and multiplicative order",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/num-05-vi.html",
+      "original_sha256": "a6673ebd4a96495d99f1fe54b23e80aa493aefb2d89f101cf283270a31f1c6ed",
+      "updated_sha256": "5beecc8ee9c4068f274216615d7a56fcae25d8c37f7f7cf97e1e631d3cd23eb2",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/num-05-vi.html",
+      "group": "math",
+      "title": "NUM-05 · Fermat, Euler, Wilson và cấp",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/num-05-en.html",
+      "original_sha256": "be7e87d22b02c53fdb7e968703b7a24b92668b23dc08630e01462aa1b20c1212",
+      "updated_sha256": "cd778c1962392d6b79a97914b287a365f74a429368fedea3996e3db1c99abdc8",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/num-06-en.html",
+      "group": "math",
+      "title": "NUM-06 · Diophantine equations",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/num-06-vi.html",
+      "original_sha256": "252f81136bfa93c779165389239c40a8a09944cd55f9faf0aeba7a931532e728",
+      "updated_sha256": "6bc8b06358200ec694e431b268e7e08050bebf787a210412952168339dbcf961",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/num-06-vi.html",
+      "group": "math",
+      "title": "NUM-06 · Phương trình nghiệm nguyên",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/num-06-en.html",
+      "original_sha256": "000d75626f5d82030e9b4246e0b44957e6d712324b9d63f4aa69e4d69fe646e2",
+      "updated_sha256": "3bfe8cbbbf3d99499a854a102893c236146f9785d28974f04cc1d53402994224",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/num-07-en.html",
+      "group": "math",
+      "title": "NUM-07 · CRT, Pythagorean triples, Pell and quadratic residues",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/num-07-vi.html",
+      "original_sha256": "02069c463819ad96bccc5e8048117e5d2e63212bd6e98b953669f6ea333a3342",
+      "updated_sha256": "2b363305edba5338af467b88129f253d9352f7c77b489c378be91fe64e34a0d7",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/num-07-vi.html",
+      "group": "math",
+      "title": "NUM-07 · CRT, bộ ba Pythagore, Pell và thặng dư",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/num-07-en.html",
+      "original_sha256": "e0320621cebeccea7e67bbb33c6f48dcb38ced53927fd7bee8572fbda840e538",
+      "updated_sha256": "0a587eb55d2737ae765908c7931d0e471fddffbd9e1ccae0ce220bdf6cfc4d7b",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/proof-02a-en.html",
+      "group": "math",
+      "title": "PROOF-02A · Ordinary, strong and step-size induction",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/proof-02a-vi.html",
+      "original_sha256": "96d72bd1f7e71ad55da7c05028ae015ad5c3c40d44122b5a6fb9b3ee601f2e1b",
+      "updated_sha256": "003d8bacc2c6f585e7bad0aea2c61f1ce317e43d69737aa65c0c2679d51e6fd6",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/proof-02a-vi.html",
+      "group": "math",
+      "title": "PROOF-02A · Quy nạp thường, mạnh và bước nhảy",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/proof-02a-en.html",
+      "original_sha256": "1a289c644098617b91311d83ed0f333c57e24dcf931cb206f2b61d32bcff8971",
+      "updated_sha256": "07394d4d1ef33b9a1ad16a7b8fd547ff2d7810595fde93bc84a731f04a702833",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/proof-02b-en.html",
+      "group": "math",
+      "title": "PROOF-02B · Well-ordering, descent and strengthening",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/proof-02b-vi.html",
+      "original_sha256": "6b3098f8f574ef46c8ffacea1b2925802f2ef8d8a678e8d2cc7c7927f013db06",
+      "updated_sha256": "44ae3273e76026c26c8b7b4d96085908313a469440f0617ea8e3e6f690d7416d",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/proof-02b-vi.html",
+      "group": "math",
+      "title": "PROOF-02B · Thứ tự tốt, xuống thang và tăng cường mệnh đề",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/proof-02b-en.html",
+      "original_sha256": "8c7fd64b271fa5e4e31fcdb41ed66cfa6aa0814016ef2db4095b086d9420bc09",
+      "updated_sha256": "d67abdc0c3780cc41c4cd9b6ed45a3429d946e192377a2d913b53913def530ed",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/seq-01a-en.html",
+      "group": "math",
+      "title": "SEQ-01A · Patterns, arithmetic and geometric sequences",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/seq-01a-vi.html",
+      "original_sha256": "776fbbe1be98472f404fd912a059ec1ebee2cda8dcb890d10904a47f125f016e",
+      "updated_sha256": "c27468c100e8defc11e52f4f1064a36cf69afbba254f6011192e325be712bf73",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/seq-01a-vi.html",
+      "group": "math",
+      "title": "SEQ-01A · Quy luật, cấp số cộng và cấp số nhân",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/seq-01a-en.html",
+      "original_sha256": "40d24b180d47baea5cf4f79ddd34bac7d658c4de5381f1f3fa602e02e0f5b428",
+      "updated_sha256": "e20eb2fe2c26ebbbbaf9e7a52638af6041115e3c3ab553c687ce207170d28956",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/seq-02a-en.html",
+      "group": "math",
+      "title": "SEQ-02A · Finite differences and binomial inversion",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/seq-02a-vi.html",
+      "original_sha256": "63d51c7036b957d031c0e5578bcf1993817b2a7a3703534abe53ebaa1849c11d",
+      "updated_sha256": "ed31d40dd00d4baeb0bdc06f1d156f1c9accc4bf4d7ce155ae6004b249326804",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/seq-02a-vi.html",
+      "group": "math",
+      "title": "SEQ-02A · Sai phân hữu hạn và nghịch đảo nhị thức",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/seq-02a-en.html",
+      "original_sha256": "699a25c187c9c5fb8dcc401362d8a5db367ea5bc5ad4052e5c691253530436a3",
+      "updated_sha256": "5c977252783954c53b38204494c2f8a362adc3419fd132793c75ce01ea982ea6",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/seq-02b-en.html",
+      "group": "math",
+      "title": "SEQ-02B · Linear and nonlinear recurrences",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/seq-02b-vi.html",
+      "original_sha256": "9c1e57d3f8dbf07f2b987181cde79773d9badc4c67841d9dacb464b5a974c66a",
+      "updated_sha256": "02587c31dea8b48310cc87f808f535f882232ecb1771e78ad4eddfcaf4859604",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/seq-02b-vi.html",
+      "group": "math",
+      "title": "SEQ-02B · Truy hồi tuyến tính và phi tuyến",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/seq-02b-en.html",
+      "original_sha256": "86e1d868e8b11784ea6665007fc0f1f19920835aea55835b7e197c84276bf9a2",
+      "updated_sha256": "3e626cbe408ef0e34196b5221dccd3f3196430251f8f89045549d50aa78f4df3",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/seq-02c-en.html",
+      "group": "math",
+      "title": "SEQ-02C · Periodicity and finite states",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/seq-02c-vi.html",
+      "original_sha256": "408053a3ee44cadc51cc92b7f2bc7c1cdb833389acc244557933715bc0b6b99b",
+      "updated_sha256": "8031a4d437426191a906cf86071b5fa5691e59975c17b51fad0614253106e575",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/seq-02c-vi.html",
+      "group": "math",
+      "title": "SEQ-02C · Tuần hoàn và trạng thái hữu hạn",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/seq-02c-en.html",
+      "original_sha256": "d32fa083018d4ed9d9a1e29311e9cb8392bf5079819542f508f15b3aaf61d962",
+      "updated_sha256": "4eea86debf1ba95fcef44b0b551ab5391eaeb1ed4244ff56082e36b03ea741ed",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/seq-02d-en.html",
+      "group": "math",
+      "title": "SEQ-02D / PROOF-02 · Fibonacci structure and designing induction",
+      "language": "en",
+      "peer": "truongchuyen/maths/series-v727/learn/seq-02d-vi.html",
+      "original_sha256": "868ccd0be194b3d308d0a93a1fe1322a261ba0810c8f923ea13a40ae9cd8d4f1",
+      "updated_sha256": "779dcd66675cd2c388631fb8bf62b3c678402f1dc5df5e6a22a9f6ef02e68f3c",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/seq-02d-vi.html",
+      "group": "math",
+      "title": "SEQ-02D / PROOF-02 · Fibonacci và thiết kế mệnh đề quy nạp",
+      "language": "vi",
+      "peer": "truongchuyen/maths/series-v727/learn/seq-02d-en.html",
+      "original_sha256": "50da40eaf3d0b3fac08b6277575c308e0e33202eedc5c020997bd84435749062",
+      "updated_sha256": "e829c7d78cbf8a74c724a3601bbded8d11c062dfc9d2d987ecd38428e28468bc",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/xg-01.html",
+      "group": "math",
+      "title": "XG-01 · Extremal structure & network optimization | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "aa000da9bf78f9ba2a292d4e17de451a7ddfbe9b6b614dbe586432d5b783f06b",
+      "updated_sha256": "4c1e694995cca5753f070b996c4dfa748fbdbc6bbeb9f23a5d89312c9147b635",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/xg-02.html",
+      "group": "math",
+      "title": "XG-02 · Dynamic programming | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "6e46e96e9ccf7dc02bfd7be8ade29bef06dec66b690a86b369197b2a5d09c911",
+      "updated_sha256": "73e766141cb81ee80823f54c9289ccce02ecc1f6983ad810c3b49b8152581f30",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/xg-03.html",
+      "group": "math",
+      "title": "XG-03 · Modular arithmetic and cryptography | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "102fa5b69a7b100aa49eb2ea5eb79b79e201642ae99c65bdfbd0b89f3ac282b6",
+      "updated_sha256": "5e621bdda7793fe4106b5ef16ed8e30dd3857bb7fca4329ab00ccfff0ed40906",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/xg-04.html",
+      "group": "math",
+      "title": "XG-04 · Mathematics of AI | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "9958baebad5f0ca2c2c9a6fb3062fdd1f2199e79f31a74f42a672aaee56f4583",
+      "updated_sha256": "b81d0ba3db765ecc82abe9742cc681e95e78e2e90bf3074c814a6de5daf3e624",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/xg-05.html",
+      "group": "math",
+      "title": "XG-05 · Geometry, Robotics and Computer Vision",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "4b983fb287194fc00ceeb54326f4f67add7ddd110a57d83e059866ba9020028e",
+      "updated_sha256": "ac01db3ed4fef155983aa787abfe6b1411a1b70be21458b9e82ed6e412562071",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/xg-06.html",
+      "group": "math",
+      "title": "XG-06 · Dynamical Systems | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "2352810dc50d44a82c80c7d6c32a05bca4399309f3bc2a17486ba235a2954823",
+      "updated_sha256": "77e046e86fedd85d9ef362e054e927e01a44e380662722442858c1a02fd44134",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/xg-07.html",
+      "group": "math",
+      "title": "XG-07 · Probability & Data Science | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "9809f968a1122366b0d840c0c8ccc8d5ca3ba40424c9d8209fab739b894f1a43",
+      "updated_sha256": "00ce3d8bd9e613e6d0d3a2ac4ca2317014160187a0e1e63599d54033e4cc5948",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/series-v727/learn/xg-08.html",
+      "group": "math",
+      "title": "XG-08 · Complex Systems | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "04fd139f39c3a9dc27fe17d23a34ffbf76e0c896eec77902325801e491ceeebb",
+      "updated_sha256": "0e38b76ecd9b6899db3c48916c97d2a1d5e3db60c3eeaf8b5dc0599590a7bfcb",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/similarity-workbook.html",
+      "group": "math",
+      "title": "Similarity, Area and Transformations · Proof Workbook | V-TALENT Mathematics",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "1c8a6aa84ea08b9a1e8a70d330ce900d5bfc0ee77330cb6448f964cdfe4664ff",
+      "updated_sha256": "444c9525c673db7bf4b2e14f42f4121e75d5ee534c71b0c7067596ce54b0f38c",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/transformation-workbook.html",
+      "group": "math",
+      "title": "Homothety and Rotation · Proof Workbook | V-TALENT Mathematics",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "234b6c73fb5fd8ff9c25ed6437ca6cc3a921e005d50d4c4396e86554c568a785",
+      "updated_sha256": "cc4aefef91e6c0ed9b2997406fd84f4f0106dcaed5d519089329575cce3a8d3e",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/triangle-workbook.html",
+      "group": "math",
+      "title": "Advanced Triangle Geometry · Proof Workbook | V-TALENT Mathematics",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "fb0d59369d45d7c8b51646d214fd0f8349d4cc61065ec9c9b346dc8dbf2e7b54",
+      "updated_sha256": "725a4a5a4af4d6c00a33b112fe58e56f7b72ddc48124c757f7d35f7d262390f1",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/vtalent-junior/c01-EN.html",
+      "group": "junior",
+      "title": "Counting and organising",
+      "language": "en",
+      "peer": "truongchuyen/maths/vtalent-junior/c01-VIE.html",
+      "original_sha256": "eb0c5b4bb484187a2dbaaf32eb1477dc42ec8bc64270f39d775349d011b4adac",
+      "updated_sha256": "5d82305b2e4abadfaa4496849863d5f46cc4935f21284275b765e22bd347f44b",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/vtalent-junior/c01-VIE.html",
+      "group": "junior",
+      "title": "Đếm và sắp xếp",
+      "language": "vi",
+      "peer": "truongchuyen/maths/vtalent-junior/c01-EN.html",
+      "original_sha256": "0a2a1a0a15adf5649b9ba1f1dba5a77bdfc4db2a5dc516cd114f951b626af0da",
+      "updated_sha256": "765248c975b658350824f83aa900c5918c7e7a4178310289e967327f7d825a89",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/vtalent-junior/c02-EN.html",
+      "group": "junior",
+      "title": "Digits and place value",
+      "language": "en",
+      "peer": "truongchuyen/maths/vtalent-junior/c02-VIE.html",
+      "original_sha256": "0454590bf385e59f2a49f0e47067c307290216ad24c8adfa60c9f13d0e545fac",
+      "updated_sha256": "34f5c19f8a781f5697df717ed62a179c5d404f6b823faa5b0b4aff796a90fc74",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/vtalent-junior/c02-VIE.html",
+      "group": "junior",
+      "title": "Chữ số và giá trị theo hàng",
+      "language": "vi",
+      "peer": "truongchuyen/maths/vtalent-junior/c02-EN.html",
+      "original_sha256": "cc22aa7c7974cb8d1afe8f4d6f899de2b47d98b97f0be5265bee4850f1aed49a",
+      "updated_sha256": "fd7a45f9109cf64d68ad36f87a1c0299bbbd4181aa5eba3b1fe3146fde9a3747",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/vtalent-junior/c03-EN.html",
+      "group": "junior",
+      "title": "Comparing and ordering",
+      "language": "en",
+      "peer": "truongchuyen/maths/vtalent-junior/c03-VIE.html",
+      "original_sha256": "549f43a355588d916d16dbfea3eda33715b0ece751b6f3ff37b364c8853b7ada",
+      "updated_sha256": "464663d775240683ee973ad8a0c7382a3fa931225fed83d0a80175048a4a2891",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/vtalent-junior/c03-VIE.html",
+      "group": "junior",
+      "title": "So sánh và sắp thứ tự",
+      "language": "vi",
+      "peer": "truongchuyen/maths/vtalent-junior/c03-EN.html",
+      "original_sha256": "47258b075b20b6181434c3b54c1e9279ab1f3892ec9598bbd12ae166dce62fa8",
+      "updated_sha256": "d28ffd96bbb32cc7dff68048485b2c5daa0b671d6bc5426b59657b4abbed11b1",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/vtalent-junior/c04-EN.html",
+      "group": "junior",
+      "title": "Addition and subtraction",
+      "language": "en",
+      "peer": "truongchuyen/maths/vtalent-junior/c04-VIE.html",
+      "original_sha256": "67fc6d85423c48cbde5d2bfd18e7021c7530e40aa2cd3cedc947666195bf9980",
+      "updated_sha256": "0b2e0a26a7de1c9ce7fa9e7b6b62f0326f00549108f0e900887dbc397b141016",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/vtalent-junior/c04-VIE.html",
+      "group": "junior",
+      "title": "Cộng và trừ",
+      "language": "vi",
+      "peer": "truongchuyen/maths/vtalent-junior/c04-EN.html",
+      "original_sha256": "75bbee000e9d4ecfcdbb026a6b96585149dd4f7eb90eb1e0d07624b88d3dd559",
+      "updated_sha256": "9ee77071f1398a2b87b40fd568034760a51dcbda8670a322282e3c3e136a0135",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/vtalent-junior/c05-EN.html",
+      "group": "junior",
+      "title": "Equal groups and fair sharing",
+      "language": "en",
+      "peer": "truongchuyen/maths/vtalent-junior/c05-VIE.html",
+      "original_sha256": "52f74ee86bafb64443fa9857d98887c14595562af3577bc7645d90fca0a9b273",
+      "updated_sha256": "265b9bb7232f41ad1c25698fd488af7e2d1f6e63d5bce81048ff1b25539e9dd2",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/vtalent-junior/c05-VIE.html",
+      "group": "junior",
+      "title": "Nhóm bằng nhau và chia đều",
+      "language": "vi",
+      "peer": "truongchuyen/maths/vtalent-junior/c05-EN.html",
+      "original_sha256": "c2a6f7d1c15fce68c2a4ea54996b45002cf115a8256e1f2010e95fc5f19c1c6b",
+      "updated_sha256": "febcc43e1a5311260c52d1376e1169bdb549c34eaeb43ad81b3109280e0f673d",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/vtalent-junior/c06-EN.html",
+      "group": "junior",
+      "title": "Shapes, solids and transformations",
+      "language": "en",
+      "peer": "truongchuyen/maths/vtalent-junior/c06-VIE.html",
+      "original_sha256": "4d65373981800e612b55875e06fe115771351e57a0304af9341404ca741d7195",
+      "updated_sha256": "2970732cf1e3bb749b37e5f210ae83a7240a96f574d91d2dd77cbbdd983ca2d0",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/vtalent-junior/c06-VIE.html",
+      "group": "junior",
+      "title": "Hình phẳng, hình khối và phép biến hình",
+      "language": "vi",
+      "peer": "truongchuyen/maths/vtalent-junior/c06-EN.html",
+      "original_sha256": "776ef3cf83ffee4a3d0ef738349df455768c606f2ea7c700cd819a581da18f43",
+      "updated_sha256": "a09bbfc46bb0d47c58391583322015a0b635278c9f62de186edb8b216c2874b8",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/vtalent-junior/c07-EN.html",
+      "group": "junior",
+      "title": "Position, order and robot routes",
+      "language": "en",
+      "peer": "truongchuyen/maths/vtalent-junior/c07-VIE.html",
+      "original_sha256": "9a3d40dc37c7bb1f13cb0965f3dc0ba44081324e183d9fb333291f353660c2ec",
+      "updated_sha256": "7778b76e11f60c8977dcdcd8e2de248dcfcf6c6e8029e0d0bdfc6a9ca5e3105f",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/vtalent-junior/c07-VIE.html",
+      "group": "junior",
+      "title": "Vị trí, thứ tự và đường đi rô-bốt",
+      "language": "vi",
+      "peer": "truongchuyen/maths/vtalent-junior/c07-EN.html",
+      "original_sha256": "aec8f25e17bf11b2d6d2c6aeadc1ea57637622076d862de932aa003bc8380473",
+      "updated_sha256": "efa773b732659f7bcd6cfb4d7e195df2d0af3689e4c122310b2d2379e90b4849",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/vtalent-junior/c08-EN.html",
+      "group": "junior",
+      "title": "Counting shapes and hidden blocks",
+      "language": "en",
+      "peer": "truongchuyen/maths/vtalent-junior/c08-VIE.html",
+      "original_sha256": "0913b4bf864f97433cb680bce43064e5966fc99613dab25a94e72e3b39f771e4",
+      "updated_sha256": "beae43ca7a4eb9669585dbc394ec5e0da3e1efd67436206a807a3fcc39adf877",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/vtalent-junior/c08-VIE.html",
+      "group": "junior",
+      "title": "Đếm hình và khối bị che",
+      "language": "vi",
+      "peer": "truongchuyen/maths/vtalent-junior/c08-EN.html",
+      "original_sha256": "fdbdafc7183246fe1c7952a17c89ec71fb1241f6928c40c4a47d1e4cd065eaea",
+      "updated_sha256": "25f3f51702df0613a1f238bc2ea468b89383a1c93f4be21665c949aea4e6580f",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/vtalent-junior/c09-EN.html",
+      "group": "junior",
+      "title": "Patterns and algorithms",
+      "language": "en",
+      "peer": "truongchuyen/maths/vtalent-junior/c09-VIE.html",
+      "original_sha256": "5a5e4f8e239079c517599c5672cb593f183d245cbb0cdfebdefdb87a354ea92d",
+      "updated_sha256": "6c80b02b2d61aa573b00b31963c72c090c818e30ed3c6d4763acd27b3ea03fb7",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/vtalent-junior/c09-VIE.html",
+      "group": "junior",
+      "title": "Quy luật và thuật toán",
+      "language": "vi",
+      "peer": "truongchuyen/maths/vtalent-junior/c09-EN.html",
+      "original_sha256": "4d418cbdf8f1dcdc6894d7bdcfe1fecc37e5515e7b03d472761995d468aed0dc",
+      "updated_sha256": "8af11c92bb6e0ff993a2b954d462b59bd3e013f76ad886ff964bb1ac48308ef1",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/vtalent-junior/c10-EN.html",
+      "group": "junior",
+      "title": "Time, clocks and calendars",
+      "language": "en",
+      "peer": "truongchuyen/maths/vtalent-junior/c10-VIE.html",
+      "original_sha256": "0765c480e00a0ef8d4a1d92e160f8b61f2768e5eb2144c3d8da322ce6bdbc1c5",
+      "updated_sha256": "2cf69b742eff6ed824d7ce252df89d7c2ae2e77827587c11020f8d5880ef5736",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/vtalent-junior/c10-VIE.html",
+      "group": "junior",
+      "title": "Thời gian, đồng hồ và lịch",
+      "language": "vi",
+      "peer": "truongchuyen/maths/vtalent-junior/c10-EN.html",
+      "original_sha256": "feb3f64860d6f2b9573d0fe0e8a97640ba505830742f8b8a20514e4fd2aada66",
+      "updated_sha256": "690a7b6ef259c0d6234b6c1f885cf5bf02428702d1d5768a69bf4cb463d37416",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/vtalent-junior/c11-EN.html",
+      "group": "junior",
+      "title": "Age, change and invariance",
+      "language": "en",
+      "peer": "truongchuyen/maths/vtalent-junior/c11-VIE.html",
+      "original_sha256": "ea1e4173170acf5a4d45e2a0730bfdcab106af7b670a6e1d19c8b1eb7d45d49e",
+      "updated_sha256": "80b763f1beacaa5bc188fabcb22b72cce4fc86695cb4fc8e110a6c17b643d68d",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/vtalent-junior/c11-VIE.html",
+      "group": "junior",
+      "title": "Tuổi, sự thay đổi và điều bất biến",
+      "language": "vi",
+      "peer": "truongchuyen/maths/vtalent-junior/c11-EN.html",
+      "original_sha256": "a309293a71c4dfa3a86479b7d7024a47ea5da245bb43395dcfd6a976acd56d12",
+      "updated_sha256": "f66a8f5da9aaf49eb49f5e592f25e96b8c65d467919abc345a53b1cf1c4392a3",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/vtalent-junior/c12-EN.html",
+      "group": "junior",
+      "title": "Equal spacing, trees and boundaries",
+      "language": "en",
+      "peer": "truongchuyen/maths/vtalent-junior/c12-VIE.html",
+      "original_sha256": "1734bb3860c1bf46644cb78fde908b0594d69ca22bd4986e13e46eb027a8bade",
+      "updated_sha256": "3fa7e4bb57bc99539dbf5ae4458929be630263057213257a9344f8435f94a291",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/vtalent-junior/c12-VIE.html",
+      "group": "junior",
+      "title": "Khoảng cách đều, trồng cây và điểm đầu cuối",
+      "language": "vi",
+      "peer": "truongchuyen/maths/vtalent-junior/c12-EN.html",
+      "original_sha256": "667b43e2850603927c6b677a1221bcdbf1fa6b4248b17ca0af1b012bfa82ca3c",
+      "updated_sha256": "a3fbd5c90c780adf6bb67c5f5ecd239fed4b87451b119635d3c49914ca558b9d",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/vtalent-junior/c13-EN.html",
+      "group": "junior",
+      "title": "Balance, comparison and substitution",
+      "language": "en",
+      "peer": "truongchuyen/maths/vtalent-junior/c13-VIE.html",
+      "original_sha256": "dbaa0173a090b879d3585fb7e9ece640ab64670938fdad31ccbcfa90f7b3b512",
+      "updated_sha256": "1801bf43e238a441feb651f6bc9356e4af7570c62abad4a63bc9a054cb7327a9",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/vtalent-junior/c13-VIE.html",
+      "group": "junior",
+      "title": "Cân bằng, so sánh và thay thế",
+      "language": "vi",
+      "peer": "truongchuyen/maths/vtalent-junior/c13-EN.html",
+      "original_sha256": "2842ce1628a97e9266fe62ca017ecf1d11b1f2111b3f508c2a5c7ada30abe60b",
+      "updated_sha256": "37976c9eebfba4e63de71eecfec7451a420280cbd9a437f8b32508ff22c1e561",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/vtalent-junior/c14-EN.html",
+      "group": "junior",
+      "title": "Logic, evidence and mathematical detective work",
+      "language": "en",
+      "peer": "truongchuyen/maths/vtalent-junior/c14-VIE.html",
+      "original_sha256": "90dacebf51c130dd429201034847d2b4a329487169760ca9cddf4d979ca174df",
+      "updated_sha256": "a60dc01e14057a785b1f616452d99b587b275805e0a0b029ab611cf7a074b191",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/vtalent-junior/c14-VIE.html",
+      "group": "junior",
+      "title": "Logic, bằng chứng và thám tử toán học",
+      "language": "vi",
+      "peer": "truongchuyen/maths/vtalent-junior/c14-EN.html",
+      "original_sha256": "3a15e5c8cb10bc94b25209c315425cad0f5ca53f5f125cfdfeff8e4d641af309",
+      "updated_sha256": "ac323d9fd5ce4453eeba0fb81eeb2763e58a8e801ed5bddd45c5b99826187479",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/vtalent-junior/c15-EN.html",
+      "group": "junior",
+      "title": "Exploration checkpoint A",
+      "language": "en",
+      "peer": "truongchuyen/maths/vtalent-junior/c15-VIE.html",
+      "original_sha256": "34961b635c9586b73c13f2498a820b3aaf1d806aa5fdc6a3a1ac3875c79dba4b",
+      "updated_sha256": "0cdb6ca9a5002b75aa76e9b640e21fd2bccdec7c40da156f209ce12fe761654c",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/vtalent-junior/c15-VIE.html",
+      "group": "junior",
+      "title": "Trạm thử thách A",
+      "language": "vi",
+      "peer": "truongchuyen/maths/vtalent-junior/c15-EN.html",
+      "original_sha256": "ebe34209f065a6a3924f407eb2c7aa34c1214b7c6efdacfb68c91cf7fa58549b",
+      "updated_sha256": "a0be804f6de0a119f891da58a89a39d3c629c7df2cd61cdc0965960ba551b37c",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/vtalent-junior/c16-EN.html",
+      "group": "junior",
+      "title": "Olympiad reasoning checkpoint B",
+      "language": "en",
+      "peer": "truongchuyen/maths/vtalent-junior/c16-VIE.html",
+      "original_sha256": "35769a547c4230e0672cd8ab95172caedf76fa867a111b85085bd0a7495ad6da",
+      "updated_sha256": "e1947eee177792bd186fb8d5b41aa10f26206e84e5829376aa0d74550c5c79cb",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/maths/vtalent-junior/c16-VIE.html",
+      "group": "junior",
+      "title": "Trạm thử thách Olympic B",
+      "language": "vi",
+      "peer": "truongchuyen/maths/vtalent-junior/c16-EN.html",
+      "original_sha256": "d1429ced90c6941068fbcbbd58bcf71138d2cc8bbc8f8e6748a63b4d391f1d4d",
+      "updated_sha256": "51baba88799ef4ac83284efbb52daea8fc0824df0d7de0ae43333c844a409714",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/foundations-cluster02-v723x.html",
+      "group": "physics",
+      "title": "V01–V02 Foundations · V7.2.3X",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "f857dafa1f14d10f852db4b1921a6719f28a51d78c3f8cd54b9bd45d1a63a868",
+      "updated_sha256": "4f8c7a9880e1f75c8c34f1d6d5e02cf9d1588afdd891e2e97cecb3e1ceafa37f",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/foundations-cluster03-v723y.html",
+      "group": "physics",
+      "title": "V01–V02 Cluster 03",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "90400907ae49debf6452a42b3bbfca69b47aa15c5a23cb58238a943668ff8b5e",
+      "updated_sha256": "a2ca13385d345a2e1459f47a68c5513488885e7df12d1c460d7e23a46bf52180",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/foundations-cluster04-v723z.html",
+      "group": "physics",
+      "title": "V02 · Advanced Newtonian Dynamics",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "e6fb4591176fa27775499fb92e05c7a02fff69be60857739de255ce065382da8",
+      "updated_sha256": "2024725073fe995ad6cefe16599eb26527ce90919c89bb4d9b6d15158c8d4703",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/kin-01.html",
+      "group": "physics",
+      "title": "PHY102-A / KIN-01",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "bb880f1e1fc48708a14d44267d3fddb52523c37eb64774845e12138d18d05ea7",
+      "updated_sha256": "1066ba0434e0f1907b24d7e08ca0d89a62215ff3953f8a679993e08eed0ffb6d",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/physics-asymptotics-v724p.html",
+      "group": "physics",
+      "title": "V7.2.4P · Mathematical Physics",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "6e151c4310fcc077b0ef15bfa9ed659f0334102e93ec671b714d6d6b56a47404",
+      "updated_sha256": "e88b692e19dbbe87e00c42dc51cf2202eb092399bcd461e0ef21971dc2d641f5",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/physics-electromagnetism-data-v725k.html",
+      "group": "physics",
+      "title": "V725K · Electrostatics and circuits",
+      "language": "vi",
+      "peer": null,
+      "original_sha256": "ea9bf7c002d4d9199e5a986d6ac95b6870d2905c5af372efb459de3f7f0e53fe",
+      "updated_sha256": "d5421bf318e19fbcf24c51dafd03af9bd27159f869a62d7b5a90d95761d93c35",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/physics-electromagnetism-v56.html",
+      "group": "physics",
+      "title": "V5.6 Illustrated Electricity and Electromagnetism",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "313105b4a28df6a0f6adeee4df2c55d25bdf9bd78a6ed81644db72571831a861",
+      "updated_sha256": "7185a3236e3713f13cdaeca41e99ab5cf7cbe575104f7122be923dd07685242d",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/physics-electromagnetism-v725a.html",
+      "group": "physics",
+      "title": "V06 · Advanced Electromagnetism | V7.2.5A",
+      "language": "vi",
+      "peer": null,
+      "original_sha256": "e98ba25cccb57e4278cc156452990028fee8e3e53d16e1a1c49a74b7a1940583",
+      "updated_sha256": "da9ada863f8c711e47108a4bee72a31a98f5d9a0fc1bc742ffbb2019720a02c4",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/physics-electrostatics-v724z.html",
+      "group": "physics",
+      "title": "V05 · V7.2.4Z · Advanced Electrostatics and Circuits",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "f25245e79d8808a78466686eeed7cb5b7dc44901c5fe839992a4b9efc679eb9d",
+      "updated_sha256": "5c03383edcfa46f955eb12a69fc789b3fc9be4fa39bdcb4629ae129d8cb3672c",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/physics-experimental-computational-v725e.html",
+      "group": "physics",
+      "title": "V10 · Experimental and Computational Physics · V7.2.5E",
+      "language": "vi",
+      "peer": null,
+      "original_sha256": "9eeca6326e850f8ebb0eddbc4c0efa900e14977e8a40fc3e86f710bb56e1bc67",
+      "updated_sha256": "a4bcf6756b09fc469aff47f9b4eb5e5bbede1f3d40a79a95898dbb6aaf1536eb",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/physics-integrated-olympiad-v725f.html",
+      "group": "physics",
+      "title": "V11 · Integrated Olympiad V725F",
+      "language": "vi",
+      "peer": null,
+      "original_sha256": "a2c7221814350796c006c894fe542b37bc917a41999d87a9f0d073f64fdd7498",
+      "updated_sha256": "84ed0f79c64be6023cd9e5821d1f5ac5202cbf2cc6f81b473e9d3f0749e07172",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/physics-integrated-olympiad-v725g.html",
+      "group": "physics",
+      "title": "V11 · Integrated Olympiad V725F",
+      "language": "vi",
+      "peer": null,
+      "original_sha256": "a576aa8981a7d05345e7b96a23cf643b679399a5d9f923b4687368a4c866f176",
+      "updated_sha256": "ae0d7cdee6d263f5ec868d880bdcda8ab4d5306ccbed5c6305bf567cfe9edc61",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/physics-mathematical-foundations-v724r.html",
+      "group": "physics",
+      "title": "Mathematical Foundations · V7.2.4R",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "dc18f75d64396f7da7ad84383cbc410fd3422685d184b1c9181d147d208aa5ac",
+      "updated_sha256": "5e995d30ab8b7926f975d6afcd2239e02c6ce389d3e8dff31c6399c8b018a0f2",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/physics-mathematical-methods-v724q.html",
+      "group": "physics",
+      "title": "Mathematical Methods for Physics · V7.2.4Q",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "139cb1e71764598586ee120a28a15af4a2623bbb52460a2f29136e88575ca369",
+      "updated_sha256": "c089396feb7559dc69f82be69ef10787626e7a5525670dff2a315b41f688ad4f",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/physics-mechanics-foundations-v722.html",
+      "group": "physics",
+      "title": "Mechanics foundations V7.2.2",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "27097a29c4b195abacc29908f1b7f245818b28821c9100cb7882be7c6a8ea7a5",
+      "updated_sha256": "9b24a5db767aa7c09df39a481f486399eb813eb899e651fae60051e1fefdf540",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/physics-mechanics-workshop-v723i.html",
+      "group": "physics",
+      "title": "Advanced mechanics workshop | V-TALENT 2045",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "4ecfbaabe0bee57da3a80b9b2128b827f5f2d61a9f07b70dc6e6aeb08f2f1ba8",
+      "updated_sha256": "0a6a6a4d045566ffc1636c8c605d96e1b9f993e7b71c1c946cde62e4881c8f92",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/physics-modern-physics-v725d.html",
+      "group": "physics",
+      "title": "V09 · Modern Physics & Materials · V7.2.5D",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "fbb53d0b11ef756e3b4a2b596f198f561bbaaefba453c91b2d988ef7880f2ecd",
+      "updated_sha256": "ecdffd5b963f08a909ecf4548b107b99b0474eda1820d2501e7b7df805f5d89a",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/physics-optics-photonics-v725c.html",
+      "group": "physics",
+      "title": "V08 · Optics and Photonics · V7.2.5C",
+      "language": "vi",
+      "peer": null,
+      "original_sha256": "6455c761f2d9cc5078c6ebb5e04f3cd13f71afd0a6a275410e0b12cd22b3434e",
+      "updated_sha256": "080f72e4e33d9f6216f78a9ada997b2ae4fc27cfe349cbc1f3d8972dc7ff5726",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/physics-oscillations-waves-v725b.html",
+      "group": "physics",
+      "title": "V07 · Advanced Oscillations, Waves and Acoustics · V7.2.5B",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "82f7736b5fe1e0d05b4d28116af137886281a33b37a1bafc3bd32c53b440f6e7",
+      "updated_sha256": "cfbde1b8cbad3a0e20d54959cb3203235dfe24928f2db61da834dcf0217cb777",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/physics-scaling-v724o.html",
+      "group": "physics",
+      "title": "V7.2.4O · Scaling & Similarity",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "e6a79f7388242da84fcb0f30891799f1149487e45ae428ff362bff8ea4abb68a",
+      "updated_sha256": "889497f70e92120fca603684e98a6d0b7d4e0978107d6a5c4263f6739190199e",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/physics-thermal-foundations-v723.html",
+      "group": "physics",
+      "title": "Thermal foundations V7.2.3",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "616b3fbc8f2413997d222f6bcc5bf3951d23a5abd375e1ebcefc6c5d3f4d1f20",
+      "updated_sha256": "410f547276ccb6d73baf84ec4adc94594af41caaa086365b7dc4143722a6f073",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/physics-volume01-v61.html",
+      "group": "physics",
+      "title": "V01 | V-TALENT Physics V6.2",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "bf99b96d01b5a51473d8eeacd81fad5a305e6535148bab8c58091659868b2600",
+      "updated_sha256": "7a01373fb35c3be23fc1e532db6b720e0dfbd0ee7cdaf8987e839c65530b415f",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/physics-volume02-v62.html",
+      "group": "physics",
+      "title": "V02 | V-TALENT Physics V6.2",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "45ab1133fca33c00e63cf2d6303996ae2ae174dcfcbb9e276202c8b4a45cf494",
+      "updated_sha256": "6584302ef95969ca6da6fe6daf818ab4324d008c8e2e44b3bad11bd2dd473142",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/physics-volume03-v62.html",
+      "group": "physics",
+      "title": "V03 | V-TALENT Physics V6.2",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "1bd8041b56317ec10fa9d1ca916666df89f0295cdf5cf407419c50a26a20982f",
+      "updated_sha256": "3befa7d00d62bec502db8a6c10487f0abed34750873d39f62df34c2bebe211ef",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/physics-volume04-v63.html",
+      "group": "physics",
+      "title": "V04 · Fluids, Thermal & Statistical Physics",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "c57909898097476c4377c1618556877a088db967f13ac318e3f47bbd7cc2a133",
+      "updated_sha256": "2d848af8621a77a26601a2f5792a9f6d8277f6720b8ec102f3ca189321b48b70",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/physics-volume05-v63.html",
+      "group": "physics",
+      "title": "V05 · Điện học và mạch điện / Electricity & Circuits",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "691c230583e5bb0189658f9089f4f6b104fae84785e1362c929644604107a5da",
+      "updated_sha256": "0e7a20c3150e427603e5912a7f971c9e8a5d791823c755377ee0856ae1c52244",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/physics-volume06-v63.html",
+      "group": "physics",
+      "title": "V06 · Từ học và điện từ học / Magnetism & Electromagnetism",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "e123a7948451a723467adbaf88013214c5d8d1d766033dd99d44327f82f16523",
+      "updated_sha256": "409c4df800b4884d98de4bef7dd5cc2834eb116bf06d3bb19413152b2412616f",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/physics-volume07-v64.html",
+      "group": "physics",
+      "title": "V07 · Dao động, sóng và âm học / Oscillations, waves and acoustics",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "308106497b2ca5f0517c7fe70b57c42e54d518d8185a188abc84a51ca39f97ac",
+      "updated_sha256": "7274c38d17092fb9506bf41501ee9ef95f8d5b8191fd94f0b7c0527290199017",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/physics-volume08-v64.html",
+      "group": "physics",
+      "title": "V08 · Quang học / Optics",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "63a28dab10b523e9185557c20502c5c143d10b6598a6311ead93e2d1c588af2e",
+      "updated_sha256": "2aadf127f385b6562ec61ddc8662d8a6b374cfeafc7ffde0e2e4b38eacedf97f",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/physics-volume09-v65.html",
+      "group": "physics",
+      "title": "V09 · Vật lý hiện đại và vật liệu / Modern physics and materials",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "23f8271d9efe329de680951606daee65e31493292af0d8a663e0edfa9f98db9e",
+      "updated_sha256": "5802f74e27b1671948ddd6c6c0baa2ec77f3d3b1bc8d50fc50b1aedaef889a5b",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/physics-volume10-v65.html",
+      "group": "physics",
+      "title": "V10 · Thực nghiệm và vật lý tính toán / Experimental and computational physics",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "0c6ded4e3dc7926b34f8d76dc1e2e537a1f0e350599fa616ef0b571e7dd75544",
+      "updated_sha256": "97f556f4491a8d9100558abe94f156dcbe5bea573318d00f922ea10af61cc45f",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/physics-volume11-v66.html",
+      "group": "physics",
+      "title": "V11 · Luyện thi chuyên và Olympic / Entrance and Olympiad problem solving",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "bbaa6f7873a13c83eeb20383e428a85dea784824dbcf27df7ed44ba0173fb4b5",
+      "updated_sha256": "5e2653a1fdcfa601e482e28c1b46d115d18b9d9eecad1a063a2a438b7ac7e208",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/topic-eng-mat01.html",
+      "group": "physics",
+      "title": "ENG-MAT01 · V-TALENT Physics",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "fa5069822b4411b171f3c27a04c755dc8ca700c8cb977f162c827df642af700e",
+      "updated_sha256": "f9d1eba3fa87de4d7446149d581fbf81448aef769b09e6b34458655a1c571598",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/topic-eng-mat02.html",
+      "group": "physics",
+      "title": "ENG-MAT02 · V-TALENT Physics",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "6a633afb669bfc017391868f206ff2097bd76f122cef6905a4623772a9bb0238",
+      "updated_sha256": "2209f29d4124ffe9c6f742e4e1d3fc4a49a14c52f9c115094e76fc7013c373b1",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/topic-phy101-a.html",
+      "group": "physics",
+      "title": "PHY101-A · Đơn vị, tỉ lệ và đại số / Units, scaling and algebra",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "c92ec9be0d3876bc01316f7be588586f5fcc768cd29850aac8b6141fd7af1ad3",
+      "updated_sha256": "35dc09df720c44a857707308ad08df97fffee2dfd711ff495ea1c36281e349b2",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/topic-phy101-b.html",
+      "group": "physics",
+      "title": "PHY101-B · Hình học, lượng giác và đồ thị / Geometry, trigonometry and graphs",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "fe43b91ef3e6bae066d967e9205477e1438c416730d732971591fe7ffc3c0074",
+      "updated_sha256": "337a046ca0f9a6d41bce87e4d7b5967b2f5f1d1c2fb39717bb410ae7ee6e78e1",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/topic-phy102-a.html",
+      "group": "physics",
+      "title": "PHY102-A · Chuyển động và vận tốc tương đối / Motion and relative velocity",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "f67ed08ffc4c41d9b0867aae16f8edc0e6c419bae9219af1fc2728f6f394204c",
+      "updated_sha256": "9199bd095b700ec690adc6fec15c6ad1b4217239d791a887295042e05e36f2c8",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/topic-phy102-b.html",
+      "group": "physics",
+      "title": "PHY102-B · Lực và cân bằng / Forces and equilibrium",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "5171d5f61868a91350bd51339454fbbea2d8086a6df304b3d937596e28d85511",
+      "updated_sha256": "84b628b80ba8c3e95702749925c6478be3ac53fa17f6514f65dba5369de28d52",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/topic-phy102-c.html",
+      "group": "physics",
+      "title": "PHY102-C · Áp suất và tải thủy tĩnh / Pressure and hydrostatic loading",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "ef9ceaf8ef7b90c5dd2a645d3114bc06ea11af7a3cdfe4feb748db800661b9e9",
+      "updated_sha256": "c296c9cc9ac4cb4ebbb9755a0b151e91ab40b4089445b12d35d6d26811f4641c",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/topic-phy102-d.html",
+      "group": "physics",
+      "title": "PHY102-D · Công và năng lượng / Work and energy",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "965e9e5f47645de27dbb019d90c8a6a19303291d19f3e244e780267ea73f64ce",
+      "updated_sha256": "96c0420e5f8dc7edc4a92e64be450384fd886f55c3a66a7481f8a1eca62539fa",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/topic-phy103-a.html",
+      "group": "physics",
+      "title": "PHY103-A · Nhiệt lượng và chuyển pha / Heat and phase change",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "96897676640306d7cc5f9fb4d15b35ccfdf4535e751ba34fcc1135394543351e",
+      "updated_sha256": "3b46f6e535bbfaa03b0193d17f744bc80aad670aeea640f602e99f43b9f01876",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/topic-phy103-b.html",
+      "group": "physics",
+      "title": "PHY103-B · Illustrated lessons",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "7dda7160065273eaddbf54ad85ea0e79342e20378b336a357f3e4fc83e613fa4",
+      "updated_sha256": "8528044e29ab57464f41848a5961acd524d564b3f6149cb4aae83f229d6a0a7a",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/topic-phy103-c.html",
+      "group": "physics",
+      "title": "PHY103-C · Quang hình học / Geometrical optics",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "a8766d87ded13e1dd17096307cbb9cc1ee25773a23f854f017a461cb35cb44e9",
+      "updated_sha256": "12aed039375a5cb4d0db46287f54f11516148a74dfe2bbd6acc00e5637d0914b",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/topic-phy103-d.html",
+      "group": "physics",
+      "title": "PHY103-D · Từ học, âm và sóng / Magnetism, sound and waves",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "dbd5efbe1a59d65513a66cdc3fd084363ca84d516213965683e80c221170e7da",
+      "updated_sha256": "5021dbc1cc2b22e0adb01eea02c5de60bd8fa6daf2af4b13776b32226659fee3",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/topic-phy104.html",
+      "group": "physics",
+      "title": "PHY104 · Luyện thi vào chuyên Lý / Specialized entrance preparation",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "34dd07b3e096ea9812a26ceeb83c6fc858f3c0b40ea25077d79ccc5d518969ca",
+      "updated_sha256": "0412fcc1db37652adba56ff2c41f1594d51d9251492534d9b26a4dfb015a15a5",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/topic-phy105.html",
+      "group": "physics",
+      "title": "PHY105 · Thực nghiệm nền tảng / Foundation laboratory",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "a2623f361a4505b913fe3ffbc2d028c488ecdf5659bf7a209f8af656cf2dfcc9",
+      "updated_sha256": "c1096f659da69a2d316a4efe4152f88981cdc4a1e851be4686211cf366d5ea08",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/topic-phy201-a.html",
+      "group": "physics",
+      "title": "PHY201-A · Vector, giải tích và xấp xỉ / Vectors, calculus and approximation",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "5e2069df4d9d7cd5cf8ba7729a92802d7d4851e6d9f8f6eeabbd03b78d65554a",
+      "updated_sha256": "a12ea6ac138a2f72d24158a57ba8943927c6d75b81e680bcc1cbf29e338619c7",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/topic-phy201-b.html",
+      "group": "physics",
+      "title": "PHY201-B · Phương trình vi phân và số phức / ODEs and complex numbers",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "14def1c870515eb756cd39c86a290c0495632439630a5a2a7af388b6ceb473a0",
+      "updated_sha256": "7d5299d4293e81814bed53a16c2f95560b084ba4642c668848b392bc236bbb20",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/topic-phy201-c.html",
+      "group": "physics",
+      "title": "PHY201-C · Đại số tuyến tính, xác suất và tính toán / Linear algebra, probability and numerics",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "65ae127db3168526b42aa74dde0cabfbf73aa81212f5bbe02fddc606432186eb",
+      "updated_sha256": "8645d9493187596e100e9550b3f286ef9b00df1e25d7c384c375484b85f30952",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/topic-phy202-a.html",
+      "group": "physics",
+      "title": "PHY202-A · Động lực học Newton / Newtonian dynamics",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "3b51cbda0f1e8e2c23d535d823f5e3a7f6b975ce7a3efe81a224fc8ce91f053e",
+      "updated_sha256": "441f28dcf55042d289ecbe47cf9dc264e8f0ee1198b8f34ce03fda4e0c955850",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/topic-phy202-b.html",
+      "group": "physics",
+      "title": "PHY202-B · Động lượng và va chạm / Momentum and collisions",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "af3a09a5a15fee67675f8c76fff38d4681f6f27a3a2cdbfdf3d0b48ddfd1dbff",
+      "updated_sha256": "ab5b3ceab181f1deae40dec0af44e90cdf7656eb9f77ef3b0a3b5e0889d1516d",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/topic-phy202-c.html",
+      "group": "physics",
+      "title": "PHY202-C · Năng lượng và lực thế / Energy and conservative forces",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "f5f36d6e1a61a378b541234ebd6168e998c2dfdb2033513d1091067e6238ae7d",
+      "updated_sha256": "c748aef1588d505e72af388c77279a291a4d23dc98ddbda6ea5ae1f544063fe0",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/topic-phy202-d.html",
+      "group": "physics",
+      "title": "PHY202-D · Chuyển động quay vật rắn / Rigid-body rotation",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "1273033cb5e94b69f9e71ec6ef9c9a0666c59dd3ad2b436ef712a9ee5c56dd28",
+      "updated_sha256": "e5592570f81dd8ab1f76140d8ae3531f834f34a907fd8a0d54bcb24fc9af5201",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/topic-phy202-e.html",
+      "group": "physics",
+      "title": "PHY202-E · Hấp dẫn và quỹ đạo / Gravitation and orbits",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "cf3747b76d9bf797487f68d7374ac75368e96fdfda803aaf3353372b57ba4ef2",
+      "updated_sha256": "e569e5b616b2250e504d1e81116e00a55f0acec6a5e055f412ad3ca70cca4c44",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/topic-phy202-f.html",
+      "group": "physics",
+      "title": "PHY202-F · Chất lưu nâng cao / Advanced fluid mechanics",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "f3cff72340e7d33a521bb8118a40047141203c48cd61fe301f2fef38c21ee1c7",
+      "updated_sha256": "7bc67760405b3e7af4f44c99198b92511029128574331eebd486a960ce2e1b1d",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/topic-phy203-a.html",
+      "group": "physics",
+      "title": "PHY203-A · Khí lý tưởng và động học phân tử / Ideal gases and kinetic theory",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "8bf473d4ab4c08eb741ebc7d009abcdac77d159b1b2f3a0483e2f16eee8bb762",
+      "updated_sha256": "cef79e46fbdaebe4bc993ca1317ad676fd46bdac441c0b4dc7eed9b01a5ef418",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/topic-phy203-b.html",
+      "group": "physics",
+      "title": "PHY203-B · Nhiệt động lực học và truyền nhiệt / Thermodynamics and heat transfer",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "bcee38ed3e10c729007287b3f6e3577ed62c1ba7ec57e3c26f19e9bcf649c845",
+      "updated_sha256": "027fb1e6f1c996e31eaf550a492ae2b6c5d083695fc14f9f06cf381921c45d70",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/topic-phy203-c.html",
+      "group": "physics",
+      "title": "PHY203-C · Entropy và vật lý thống kê / Entropy and statistical physics",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "2a735e9059c83b6216122778802a69d9e54151c786a977cd9a10bb2737fe3eee",
+      "updated_sha256": "79752093dd6a19037c760961a25bef8f6712aa8366970b4e47838a24f9043890",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/topic-phy204-a.html",
+      "group": "physics",
+      "title": "PHY204-A · Illustrated lessons",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "a62141147858c93aeeb6fcb7214bf53369a387ac23652021b0ac3722a6c6a712",
+      "updated_sha256": "bcd166472985de73252e75b2bb71dab762d9cba8e16d4af42ff288901424e543",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/topic-phy204-b.html",
+      "group": "physics",
+      "title": "PHY204-B · Illustrated lessons",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "f903101c3b5b01d56f2475ff7f03926a3e8be332f96eac6505b2bada744850c8",
+      "updated_sha256": "205d0f571f0f9db992493e3058a69f88c9012e2a29e4b2be4afa8477af91fe73",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/topic-phy204-c.html",
+      "group": "physics",
+      "title": "PHY204-C · Illustrated lessons",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "7cc854b854e74e17a1d8385928ae40f0b1da9c45a2cbcfc14356ec8c3a2d4594",
+      "updated_sha256": "6bf3da6704258d2b2933b78cb1af6fd3459e469a25a3872a202ab7413767416e",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/topic-phy204-d.html",
+      "group": "physics",
+      "title": "PHY204-D · Illustrated lessons",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "ec4bc6a01015b4f942fcf196f8d76304172c968b0437669c62be32f89b61a5b9",
+      "updated_sha256": "f461d141b81086f6c4a0e92436c0f1bcf1253cb561d4c290183288dbad1f0547",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/topic-phy204-e.html",
+      "group": "physics",
+      "title": "PHY204-E · Illustrated lessons",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "4d3592ca646bd8b124881fe3298cbd6c4bcf5a55a789bf1d47af7ec40afd440a",
+      "updated_sha256": "8854c93ec1c68b4debc474f1f231fea20f35be57d0b9d5658ec81e14689a7701",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/topic-phy205-a.html",
+      "group": "physics",
+      "title": "PHY205-A · Dao động và hệ ghép / Oscillations and coupled systems",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "2159d53aa0f146f2c52ed3a48ce724c28ab62471b446c3a212f679921d403c8b",
+      "updated_sha256": "7cb6321aef94ea62fb1ae47d557f55071daed84e7d9165757cd4c62f03c6ba7c",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/topic-phy205-b.html",
+      "group": "physics",
+      "title": "PHY205-B · Sóng cơ / Mechanical waves",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "280bd524630e8282800edabc923f3f8a3ed967a512efcb65b5379edc0c03666c",
+      "updated_sha256": "d822641719ffa59702e13e48ca4e08df49bbcee2861505b7a2faf80cfd93aecd",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/topic-phy205-c.html",
+      "group": "physics",
+      "title": "PHY205-C · Quang hình học nâng cao / Advanced ray optics",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "ea52b600e3982a689c7f5930235f8bbff94dad8ce2d36de3866bb4dd4f54a8f8",
+      "updated_sha256": "c6e2c2524faf4aa5e4f1a52510f83f7c3f76fb87c580bb8473ea2b186b81fad6",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/topic-phy205-d.html",
+      "group": "physics",
+      "title": "PHY205-D · Quang sóng / Wave optics",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "42748a7ae3ea17b78d0159c53d0e348c8c0a4549f70bd5dcb8a02631ea4d6237",
+      "updated_sha256": "59cb10068580c59dd3017e7bf605676bb5b4d19ad35c57030fdc4869d735e501",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/topic-phy206-a.html",
+      "group": "physics",
+      "title": "PHY206-A · Tương đối hẹp / Special relativity",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "f0e0362318dc89af286a5017cbacdab6b947feca46cb16a588eb74f4d7e283c1",
+      "updated_sha256": "2e9bdbb672e1b20716449e4739be0994852a6d6bf0c612db1d88e14312279784",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/topic-phy206-b.html",
+      "group": "physics",
+      "title": "PHY206-B · Lượng tử và nguyên tử / Quantum and atomic physics",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "849f2327f1a6b7a9bcd57b847715b7ae972f6f8b119f85020bb2783f7ca0f6cc",
+      "updated_sha256": "8e7edb7d28e104fd8de2abf1a9eacced7252cccbc2fdfa9f8fca891656392d36",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/topic-phy207-a.html",
+      "group": "physics",
+      "title": "PHY207-A · Chất rắn và vật liệu / Solid state and materials",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "c73d4eeabec9af0b32ca0040833efec5eb86a5aebbba09b08708d5fbd7be47ca",
+      "updated_sha256": "515fee6f431cacafa41dbeee8e9b051e4463f48642c9d3ff5c42a4ae397ed462",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/topic-phy207-b.html",
+      "group": "physics",
+      "title": "PHY207-B · Bán dẫn / Semiconductors",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "62a9bf1603b88d894dbc651b0fb597d7eb5cdb0881bfc002f85c771265c165e3",
+      "updated_sha256": "0f4f23cfde835326f669e4c2059dad0bf51ac8625c8edc44edd294e8d7bcf1ed",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/topic-phy207-c.html",
+      "group": "physics",
+      "title": "PHY207-C · Hạt nhân và hạt cơ bản / Nuclear and particle physics",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "c07481a9b13bf76e45a207507211ddd22e5e1e8ef6c7cbc2b1bb3725fb7d1d40",
+      "updated_sha256": "b41466edd6f105b8360a45813b082b7bcf70ca97d31958c372ad5352566fca42",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/topic-phy208-a.html",
+      "group": "physics",
+      "title": "PHY208-A · Đo lường và độ bất định / Measurement and uncertainty",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "a9f68c7ed6e749001981ee7fdf75d458983ce934a360bff87db0218a16596f8b",
+      "updated_sha256": "74d3b39a15ab62bb9792920b68ed1781b494f093efb712e4e622ad887e194efa",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/topic-phy208-b.html",
+      "group": "physics",
+      "title": "PHY208-B · Thực nghiệm Olympic / Olympiad experiments",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "dd797b9f3519dfb2e11cc4961c4c64f11394576661018b87de94294717a94a65",
+      "updated_sha256": "8028b958b307e750405bbf6f0fce874d4e8f403daf2ea4927d1a337d58e5a774",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/topic-phy209-a.html",
+      "group": "physics",
+      "title": "PHY209-A · Giải toán VPhO / VPhO problem solving",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "0cdba05e494b09875581699605514b799df56e9b12d91651a32aae054e3e55df",
+      "updated_sha256": "d9b6674e0dda11224323442cdcf5659aa4fed8ab3b3f40504aa8b632fa6655de",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/topic-phy209-b.html",
+      "group": "physics",
+      "title": "PHY209-B · Olympic quốc tế / International Olympiads",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "e66cdd815900d188c3bfbeb7dc1622a6417742cf6d7e7ff0c669ad9a12b40d5e",
+      "updated_sha256": "544bf1f49852985783e39a9943deac51b004496817649517f06bf36e932170e3",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/topic-phy210-a.html",
+      "group": "physics",
+      "title": "PHY210-A · Vật lý tính toán / Computational physics",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "f0b4221b47882d600b67bf1b0a4401fc221f0b6afc2b1f0f7241bc43e1c44d11",
+      "updated_sha256": "d45831146eaf2210bfa596724dabea8bd0bcda6ef191a9baa38caddbebdf14dd",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics/topic-phy210-b.html",
+      "group": "physics",
+      "title": "PHY210-B · Dự án nghiên cứu / Research projects",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "3be962a45e1e3ab4b9d904549c957d284fba26246e9c7790e3737aa44dd57007",
+      "updated_sha256": "3f990bcf8fcfba1819ee7b41d563a21886c69ccd708736dfe8ffeb355d8fb8b1",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics-volume01-v61.html",
+      "group": "physics",
+      "title": "V01 | V-TALENT Physics V6.2",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "7b96abe94f664ae3bb7f7decaa36e45f681accc58e31135376ebb1d7578c3f39",
+      "updated_sha256": "043226fcb8bee9d76ddf90328ba31c33fb02157ace7eb4f7aae2a9c03c995fd5",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics-volume02-v62.html",
+      "group": "physics",
+      "title": "V02 | V-TALENT Physics V6.2",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "52a23e033fe918303d5dd26f22fba3296dd2a5038c9e35e4cfc5abcc881b6cd2",
+      "updated_sha256": "3d287046314eff5b11d7f9a8e0c358c480651fdd0b45f34d73a2d8868c61fd11",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/physics-volume03-v62.html",
+      "group": "physics",
+      "title": "V03 | V-TALENT Physics V6.2",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "41dbeca53af776d11634e2eda50a647d52e650438d2a3d59ef4394e2fcf74ce5",
+      "updated_sha256": "fcdc30ff19926cfa6e2a9dff00106bbc01ddd726146f968997cf8589a8ac9605",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/assets/ib-ai/CH04_Reader_V2_21.html",
+      "group": "ib",
+      "title": "V-TALENT CH04",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "c092c7840547dce213dc61db3d1318508260836e71e703624036cd9d62581afe",
+      "updated_sha256": "f422c1f7701976a3df2897de8c24fcbd9a9c5f5410bcc561635fcf92b5c38204",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/assets/ib-ai/CH07_Reader_V2_22.html",
+      "group": "ib",
+      "title": "CH07 V2.0.22 | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "e6a5d26d47bec770ce4e83fff0f9808f3544ae61e133a8253c8b33ebf00dfbe2",
+      "updated_sha256": "1bd3a374d4e542527eda4f82dde55102ff00d2d3c7d00ca47392a58c997784be",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/assets/ib-ai/CH09_Reader_V2_24_QA1.html",
+      "group": "ib",
+      "title": "V-TALENT | CH09 supplement V2.0.24",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "5db40178ec8bd8060056b9d32b427024317a045f41896a6a5d8e1c06c7a0c630",
+      "updated_sha256": "6805c1e321ec708e48aa39ff7600f7752991bbff992c9d2b46dfae23de36bac2",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/assets/ib-ai/CH10_Reader_V2_25.html",
+      "group": "ib",
+      "title": "CH10 | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "ac5b0416e6d404c28580d0d84e3d010048eb2de9896732f38ca2755c7fa8684e",
+      "updated_sha256": "52cda6b2d21478c486c5a076bad9c56f24db5ff329fa002b519c3e21d7794c07",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/assets/ib-ai/CH11_Reader_V2_26.html",
+      "group": "ib",
+      "title": "CH11 | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "3f4f070f9ac2b4ce0ade29aa60c6be0f8b563359f4993a2731b5fb466e4de0e8",
+      "updated_sha256": "b994b73aae7c24eb12094069f6130965522045b0143c910beef9006b776d3c21",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/assets/ib-ai/CH12_Reader_V2_27.html",
+      "group": "ib",
+      "title": "CH12 | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "6f7dd44e36fa7826917562108312b1fcd1cf93f55a99102d50b3725433c1d3e7",
+      "updated_sha256": "2682eaae27ff4dc89efae3abb16e9a64515d6eab857eee6b0780c90b38571156",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/assets/ib-ai/CH13_Reader_V2_28.html",
+      "group": "ib",
+      "title": "V-TALENT | CH13 V2.0.28",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "4f3938d61c18d6741f1b0b8f757293f54194fdc600056145ad22226b852e3bfa",
+      "updated_sha256": "792588a57708181c14cb4d1603347595748b1c321c37a849159740f4cec72adb",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/assets/ib-ai/CH14_Reader_V2_29.html",
+      "group": "ib",
+      "title": "CH14 | V-TALENT 2045",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "9289f1bbbc85cc66435f79f7b04c39f611713842027ac5dd44f5a6704b0cae02",
+      "updated_sha256": "6340af23e4520d7b71aae05538c282ffc57941e05dacdd6f0c0d56a1f0e00864",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/assets/ib-ai/CH15_Reader_V2_30.html",
+      "group": "ib",
+      "title": "CH15 | V-TALENT Mathematics AI",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "14d7b235b85d3669a52bea9bac32c873bb48c11b821d0d008a36635a94fc23b8",
+      "updated_sha256": "812a17d1f56786507dfa46fd1c4dbca42415d907849dded68e96cc4153da38ed",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/assets/ib-ai/CH16_Reader_V2_31.html",
+      "group": "ib",
+      "title": "V-TALENT | CH16 Regression under bounded error",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "02f24dc712bdb6920962aba3db9f570f28943754cb400ee8fc9d4a54c25c7cc2",
+      "updated_sha256": "2fedb6ddd99688b007907b84f5a3fd8483d6c32bf672ef1b02f482be96b0dc7f",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/assets/ib-ai/CH17_Reader_V2_32.html",
+      "group": "ib",
+      "title": "V-TALENT | CH17 Dependence and joint probabilities",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "5281ef34ad7a6795ddb9eddf47a482d6e2ad952d204173542300ccbccf7801f4",
+      "updated_sha256": "c496375dac7296b1fdf9200ee6c8229385d7727e67ab4662b660e7a74827da34",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/assets/ib-ai/CH22_Reader_V2_33.html",
+      "group": "ib",
+      "title": "CH22 · Differentiation | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "cae299f0cb190e4fc59ab0dc8da095c88b74c2397ddc094a8715476b6b272a9c",
+      "updated_sha256": "a0bdfcc84a07d34a9ea87a6501d8cddf95a306266a7cd7f54c07e0daf9220f8a",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/assets/ib-ai/CH23_Reader_V2_34.html",
+      "group": "ib",
+      "title": "CH23 · Optimization | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "a07897977d899465e7e70d734b3671a5125fd405c439205f2611f53af385c68c",
+      "updated_sha256": "834964cc20f3866087a08de5c1b1e79343e855a008563198b422f693b7e8f487",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/assets/ib-ai/CH24_Reader_V2_35.html",
+      "group": "ib",
+      "title": "V-TALENT CH24 • Integration under uncertainty",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "5716669eef61ef8b489f3cda26cb62f8c97278b9921f6d68f00a15bde6907906",
+      "updated_sha256": "2fb0889181c0f723e3d207a61dc75f41b4501aa5e548ee62766c671c96ce1d2a",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/assets/ib-ai/CH25_Reader_V2_36.html",
+      "group": "ib",
+      "title": "V-TALENT CH25 V2.0.36",
+      "language": "en",
+      "peer": null,
+      "original_sha256": "d72d67a5543c5cda67c32152d05d26da6977779d4a92f5261dd7628cd7ddc124",
+      "updated_sha256": "b7817e9287a7b0a6f7f80316573a6422b375758292a02efa640698e2c0986550",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/assets/ib-ai/CH26_Reader_V2_37.html",
+      "group": "ib",
+      "title": "V-TALENT | CH26 V2.0.37",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "52f5d42d73785284fbb55951180e65e09a30c31050fedae0f5cf781aaa7dbf0d",
+      "updated_sha256": "057e37e0522f3636a0e76c76c557ff51cbf441e5d8d4d8804dca8be0b1d72719",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/assets/ib-ai/IB_AI_CH03_Reader_V2_20_QA1.html",
+      "group": "ib",
+      "title": "V-TALENT CH03 supplement",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "c26db93000b39a457dc281f3d1df4595c6596d4f7d6ceb956f8628755eec7626",
+      "updated_sha256": "3e34b0b0042b830d4b26271364fb90cb57398b61c67dab320fc1a1df45740edc",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/assets/ib-ai/IB_AI_CH21_Reader_V2_16.html",
+      "group": "ib",
+      "title": "V-TALENT CH21 V2.0.16",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "548e91ddfbde4bf27221e83605feed2c2f1509749e5b0cc716e3b68a4103a03b",
+      "updated_sha256": "ae14f9b24c9ec385ea5a5039f9a1a533c0597122a735cee23b6eb64745015f1f",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/assets/ib-ai/Reader_CH18_CH20_V2_40.html",
+      "group": "ib",
+      "title": "V-TALENT · Statistics bridge V2.0.40",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "52dd94a3a7bc579958109194c79048bc9cf1b46da43b22918d10dd7322f501e6",
+      "updated_sha256": "787097f2bafb4c9866fb99874cf505e341f3ced747cc8c9c943c4d6255dc1e65",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/ib-ai-ch02-v2-19.html",
+      "group": "ib",
+      "title": "V-TALENT CH02 V2.0.19",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "d43a314a6aa440ab529e0c4c8427bbada9e3ec004460db9d59bfda3cc84fe2b7",
+      "updated_sha256": "09b89002aed344cc0d2e779f4afa175437280416a97bee26e85c2e93d6b1b4b6",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/ib-ai-ch19-v2-13.html",
+      "group": "ib",
+      "title": "V-TALENT | Chapter 19",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "d82c1f73ac67817ba011e313e0368a73ad95f3d1093a1c121201f9d2b5bde376",
+      "updated_sha256": "d9827c37534b949af0675467df5a0928bd4d8bddfaa82ac555318ea6f4bf8b55",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/ib-ai-course.html",
+      "group": "ib",
+      "title": "IB Mathematics AI · V-TALENT 2045",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "729df955529486d71b8079f189c113292cd5a48d18e97393eb0951271a2f06fd",
+      "updated_sha256": "cf143201bbcc62e698409b578079bef735fcdaccbfe15cc09794dd39c4e98628",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/ibdp-calculus-b.html",
+      "group": "ib",
+      "title": "Differential equations and numerical models | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "d03a268ce72bfd5104d58bc1eac63272e0589a075d4fe7e87665824c7f707580",
+      "updated_sha256": "04fc391e0a597da9c6daba087bd482bba5124d3f4521661c807aa158bf578cd2",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/ibdp-calculus-c.html",
+      "group": "ib",
+      "title": "Taylor approximation and rigorous bounds | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "545cb64cd3048b9b29abdfd7ffec803a6f8cb5ac11d92cb05b853276adb7e24c",
+      "updated_sha256": "53955896a582d66eeaa3857fe7c12ebcbf1e00048c25aeaafb697d9096f59425",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/ibdp-calculus.html",
+      "group": "ib",
+      "title": "Calculus: rates, accumulation and optimization | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "adfcbf85a9ca36991d3d706029417f7e9e1d540a08534de56f3b58ccf8ed1d93",
+      "updated_sha256": "b27ca7e40c14c044db75c70010dffc997fb7955708e5df015abdeaef61fed1bc",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/ibdp-circuits.html",
+      "group": "ib",
+      "title": "Current, circuits and sensor systems | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "f6456f9f72aaa8f6ec4b77b62b721c03d95b26830b85523c04f5f454d68d6b43",
+      "updated_sha256": "5f29bc7886b55d163ae6277c49a3920788dfa1ee437b27f6571ad74fb18760cc",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/ibdp-doppler.html",
+      "group": "ib",
+      "title": "Doppler effect and velocity inference | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "b9633a7726996b9a190e50e2e401aab05ff04b1621252d8ae4d011376f042d77",
+      "updated_sha256": "752a6ff8c0b1638a15a91ca25eb077306c4c3683375b5035bb7749355ce5457b",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/ibdp-functions.html",
+      "group": "ib",
+      "title": "Functions: structure, representation and modelling | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "5f62690bcdb54c79d57238e066fedc19c3e57f533be87d606eeffdf4d6d5aee9",
+      "updated_sha256": "77ec3b4b6d728ce1b7c83ab9abd0d7199d2bbdf5bea329484595075de05bb48d",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/ibdp-geometry-trig.html",
+      "group": "ib",
+      "title": "Geometry, trigonometry and spatial modelling | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "8c39ee34a68861444b8e707d9425b8fb99a6211a84155141ddefb753e2acb0ca",
+      "updated_sha256": "581c3438c4e93b5b7b82e8ec462d5abd2b750a52b0e17558c54a09e66e43291d",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/ibdp-gravitation.html",
+      "group": "ib",
+      "title": "Gravitational fields, potential and orbits | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "dad375c1978241e768a1376f7f3d8a1cb3c333a7361d97128ea8f6bd38051ae3",
+      "updated_sha256": "f3c2547f536af0d2f9131df1edf96d3f2c7b922a47aa6d913ae00bcc182a95a0",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/ibdp-number-algebra.html",
+      "group": "ib",
+      "title": "Number and algebra · AA/AI | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "b3cfbb2d9f9113bd3bd6a2b8343b8b7e91002be7223e8221c56f1b525442c35b",
+      "updated_sha256": "3f4a4e639ac8e1fb8ffaa892da1b4011886943b64da8f2e0cbe4f04636a51f9e",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/ibdp-p-a1.html",
+      "group": "ib",
+      "title": "A.1 Kinematics · SL/HL foundations | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "019e87536b585673019309f407e03be1b8e366682c31ed221f64d77a4927e695",
+      "updated_sha256": "1308e7dc24255830277b488e4abb9a718c4fccb161c05c2501a77eea3b64489a",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/ibdp-p-a2.html",
+      "group": "ib",
+      "title": "A.2 Forces and momentum: mechanics and engineering | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "fb333418cd16084ddca8229b203f0e3c25cf5b1b16c726b10f26670f10efa162",
+      "updated_sha256": "52cb11651efe9056af20e7f282c1ba39b77e704e75987ff53dabae78f43a7a9e",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/ibdp-p-a3.html",
+      "group": "ib",
+      "title": "A.3 Work, energy and power | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "ea6b596a0538ad22b76402f071819df0f4bbad3df7c4a5a5353b73a09edeecd0",
+      "updated_sha256": "23ed0fc9d79bb8c4bbe00365f85fc1f7196371e3ce99ece4e0543a73b4a07738",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/ibdp-p-a4.html",
+      "group": "ib",
+      "title": "Rigid body mechanics: equilibrium and rotation | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "8373c78343a4892d60a4ac3b1960ec38d9370c2fdc1c5677f318ecbefb94cc2e",
+      "updated_sha256": "dad4a36795fcdfdb8c53f051cb3d7ed8a5e538bcb91552a71bce1fac4ab24643",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/ibdp-p-a5.html",
+      "group": "ib",
+      "title": "Galilean and special relativity: frames and invariants | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "759f7cf95672693474029b73941ea6e7197a89a7e5bd584ffefd314f2df8279c",
+      "updated_sha256": "13d811991521ab419c24799316d5debf20b016c5ff4bc26e3f20980f99e28e0b",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/ibdp-radiation-climate.html",
+      "group": "ib",
+      "title": "Radiation, planetary energy balance and greenhouse effect | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "6bf5c6f5ad66473f5a77b86fb62d88848588b3419843c519033288cc236c11b1",
+      "updated_sha256": "c770df4bee7f65fa985024a13586a285bc86540edd10d8b7b26a6eae4a3967c5",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/ibdp-shm.html",
+      "group": "ib",
+      "title": "Periodic functions and simple harmonic motion | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "c32900e8c71b305ecc0901ceb18b9a126d074484d5eebc9604c20bc538b3b482",
+      "updated_sha256": "876b8c790e3e0712f54b8ebeb9fd3d66858d0e6daf3e458e2b6efa6485975f3f",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/ibdp-standing-resonance.html",
+      "group": "ib",
+      "title": "Standing waves, boundaries and resonance | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "7bc1f3fc9b452f8ab42988bceb80aadc4d8c813a2ce1c18b6ffa07c3a4d6a38d",
+      "updated_sha256": "8a5601237740b6f83efc3bce3106fc9e08fc14bda2d81339ff23dcfb467ed38d",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/ibdp-statistical-inference.html",
+      "group": "ib",
+      "title": "Distributions and statistical inference | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "9cbdaaca9344d9a2e419c1f9fab27304b998efff2f14e8b061d96c3fedea4d10",
+      "updated_sha256": "2d60775be6ef91d6f94033e78ad94d778160c3aec033b0ca7d4e00325b761cf7",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/ibdp-statistics-probability.html",
+      "group": "ib",
+      "title": "Statistics, probability and evidence-based decisions | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "f765bcbb1a359c7f7e162ca787b5fd4d82c3a48912429427b4dbcef7b6658294",
+      "updated_sha256": "e707742677c99201c0a1e12ef37fe219db6887f1385f11bf6e54436219dccb82",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/ibdp-thermal-gas.html",
+      "group": "ib",
+      "title": "Thermal energy and gas models | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "7ec394896294e5121b87ff5d4d9799e94edb7642d557610a649076984959e1fd",
+      "updated_sha256": "6b9e0259664b79785174fc9e6cebfcabb324560abf9a128a662ef9375babfd05",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/ibdp-thermodynamics.html",
+      "group": "ib",
+      "title": "Thermodynamics and limits of heat engines | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "4fdb7f1b3c4d5f24b850b5a9ec1896a07d0a13b2170a22c3053ad266c94543c1",
+      "updated_sha256": "ac4abb708111ecb469c251074b783e130c3d349eea482d0aaf3c86653a8c6fc1",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/ibdp-wave-model.html",
+      "group": "ib",
+      "title": "Wave models and energy transport | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "0837d4278143ed0caf38db3809433a86aaa23dc40a13fefa7ce0546dbd0b4bb0",
+      "updated_sha256": "15a7b696a28633dd4b8056538692c56824c38111e00666525f696e910fa1949e",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/ibdp-wave-phenomena.html",
+      "group": "ib",
+      "title": "Interference, diffraction and polarization | V-TALENT",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "5d8e9ef3d6380d8b260b47954ae9868c61aed651ad29eee6f008336d1b13c93a",
+      "updated_sha256": "46e6e2c565950c9270dd27c5037997d1e24e1d3e22ae7a522a8f4c5f9ab0878a",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/myp-m01.html",
+      "group": "ib",
+      "title": "Number, algebra and linear functions | V-TALENT International",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "8a13ba4188466e456581f65021c5d6914a7c4333993070e804b6db8a29ae6725",
+      "updated_sha256": "dcb1cd3b484149fd6367a6ec4cdb6867355582cb58d7c47aaa25f382eab8628d",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/myp-m02.html",
+      "group": "ib",
+      "title": "Quadratics | V-TALENT International",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "5a3644363fcac08c464f61332a318c468717e23b05858c1cbb8da13375bc1c84",
+      "updated_sha256": "fc5efa948ff817743a06662e698c4c50f6c0bf8fb0786b180bb4261f5d1ea3c5",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/myp-m03.html",
+      "group": "ib",
+      "title": "Geometry and trigonometry | V-TALENT International",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "72c630f761d12eb1c5fd862628d6a5226d9fec012e672e62374c456238ebf2ee",
+      "updated_sha256": "18e462e51224817a32fd11f0daa24c5d9b6cfae0ab51161de69c886854bd037e",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/myp-m04.html",
+      "group": "ib",
+      "title": "Patterns and proof | V-TALENT International",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "adf755a200cb0deb1ebb9fe03468ddec8daeaece4b7187f476eeed4548d682bd",
+      "updated_sha256": "a98efd95751d7e213cb0b6c09ac82a7afbf09ae0e62c36f0d31935e3172d72f7",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/myp-m05.html",
+      "group": "ib",
+      "title": "Statistics and probability | V-TALENT International",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "b6773725c80aef421d7fd7bbdc70193bb132e63b80c9521ddf0b5ffa2b71e9c3",
+      "updated_sha256": "c80e77c2f14d81db13882a6261e334729764930c42c919da1bca4081cd22dd21",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/myp-m06.html",
+      "group": "ib",
+      "title": "Modelling and transfer | V-TALENT International",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "b0ab324cca1b91cb567d099bee88640fba00ebb2824edccbb479382742a868f4",
+      "updated_sha256": "b28bf4eb9f4642f17951385e492faa360d4e4af19ad40777e770fed97fa78fb8",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/myp-p01.html",
+      "group": "ib",
+      "title": "Measurement and uncertainty | V-TALENT International",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "e413ae478b75057d3675af127303e2e05ad4bdafcad7842374cff5ec51b18230",
+      "updated_sha256": "5135fba6aaa632167094a81bf3895279fa98f8d87d8d4e89de1ce14d7a515d1f",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/myp-p02.html",
+      "group": "ib",
+      "title": "Motion and forces | V-TALENT International",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "557509004f82ecd6ccfa6cb24aeb78e087d99bd734edd6d2dcfa1317aa7058ac",
+      "updated_sha256": "95c99739e801dacd01ef730f92438af0b152707bae31d78d3a8dbba0a62d767c",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/myp-p03.html",
+      "group": "ib",
+      "title": "Energy and thermal physics | V-TALENT International",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "3da975d3258b8f41d98870b4ae881ff5b5176f32a9140d22aa20d14ec302bffb",
+      "updated_sha256": "0d50db083330eb69e7322a7661051dbde4ac058c8914401a6d5ed16a0ed5d809",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/myp-p04.html",
+      "group": "ib",
+      "title": "Waves, light and sound | V-TALENT International",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "81645d381829b4cf856aee3e570652f63cbff2db3b98abefaf79268247f19c6d",
+      "updated_sha256": "34e3fba196dd2f543f4a17e5142a608f6f2108e72099deff7642fdec91676615",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/myp-p05.html",
+      "group": "ib",
+      "title": "Electricity and magnetism | V-TALENT International",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "78a24157464bdfcdb18ebc8411fc69251f4fb5577ad18f6b240a88f88c819d71",
+      "updated_sha256": "aed44dc056b8b86888585650424db871d3267034469d6987e61bab8dfd7a53a4",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/myp-p06.html",
+      "group": "ib",
+      "title": "Scientific inquiry | V-TALENT International",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "670704b16bb4f325ade5f54fa1b700ba1f8ae6f3a41c3bba22239e85b0b48eb2",
+      "updated_sha256": "2b29ec2b3ce19a021dfb155e9ccf87a05aa756bcea7dd7e648ca65c747001d7f",
+      "source_preserved": true
+    },
+    {
+      "path": "truongchuyen/quocte/quadratics.html",
+      "group": "cambridge",
+      "title": "MYP Unit 2 · Quadratics | V-TALENT International",
+      "language": "embedded",
+      "peer": null,
+      "original_sha256": "1f793973653ba9007ea0e23bfe71db467d5e8e3753d1adb64e4f2487c0c25b85",
+      "updated_sha256": "6b8d4263b6059c6d2163d51d4e5dd01c3bf807a277391117ba7543c59443e0a3",
+      "source_preserved": true
+    }
+  ]
+}
