@@ -1,0 +1,54 @@
+name: V-TALENT chapter migration and acceptance
+on:
+  push:
+    branches: [design/book-studio-v2-chapters-20261229]
+    paths:
+      - 'truongchuyen/books/book-studio.css'
+      - 'truongchuyen/tools/book_studio_migrate.py'
+      - 'truongchuyen/tests/book_studio_chapters_qa.py'
+      - '.github/workflows/book-studio-chapters.yml'
+permissions:
+  contents: write
+concurrency:
+  group: book-studio-chapters-migration
+  cancel-in-progress: false
+jobs:
+  generate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build chapter index and verify reversible source changes
+        run: python truongchuyen/tools/book_studio_migrate.py
+      - name: Browser acceptance
+        run: |
+          python -m pip install playwright==1.57.0
+          python -m playwright install --with-deps chromium
+          python truongchuyen/tests/book_studio_qa.py
+          python truongchuyen/tests/book_studio_chapters_qa.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: vtalent-chapter-acceptance
+          path: |
+            book-studio-qa/
+            truongchuyen/books/chapter-manifest.json
+      - name: Commit verified generated pages to migration branch only
+        run: |
+          test "${GITHUB_REF}" = refs/heads/design/book-studio-v2-chapters-20261229
+          python - <<'PY'
+          import json,subprocess
+          from pathlib import Path
+          m=json.loads(Path('truongchuyen/books/chapter-manifest.json').read_text())
+          assert m['all_source_bytes_reversible']
+          paths=[p['path'] for p in m['pages']]+['truongchuyen/books/index.html','truongchuyen/books/chapters.html','truongchuyen/books/chapter-manifest.json']
+          assert all(p.startswith('truongchuyen/') for p in paths)
+          subprocess.run(['git','add','--',*paths],check=True)
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git diff --cached --quiet || git commit -m "Generate verified bilingual chapter library and additive readers"
+          git push origin HEAD:refs/heads/design/book-studio-v2-chapters-20261229
