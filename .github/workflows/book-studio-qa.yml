@@ -1,0 +1,33 @@
+name: V-TALENT Book Studio acceptance
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+    paths:
+      - 'truongchuyen/books/**'
+      - 'truongchuyen/tests/book_studio_qa.py'
+      - '.github/workflows/book-studio-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: book-studio-qa-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  preview:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install playwright==1.57.0
+          python -m playwright install --with-deps chromium
+      - run: python truongchuyen/tests/book_studio_qa.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: book-studio-qa
+          path: book-studio-qa/
+          retention-days: 14
