@@ -1,0 +1,20 @@
+.vt-reader .sg-main{max-width:980px}.vt-reader .sg-nav{justify-content:space-between}.sg-controls{display:flex;align-items:center;gap:7px;flex-wrap:wrap}.sg-controls select{max-width:100%}.sg-toc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,185px),1fr));gap:8px;margin:20px 0}.sg-toc a{background:#e5eee2;border:1px solid #d4dfd5;padding:12px;text-decoration:none;border-radius:5px}.sg-toc a:hover{text-decoration:underline}.sg-math{overflow-x:auto;max-width:100%;padding:4px 0}.sg-figure{max-width:590px;margin:16px auto;text-align:center}.sg-figure svg{width:100%;max-height:280px;height:auto;background:white;border:1px solid #d4dfd5;border-radius:6px}.sg-figure figcaption{font-size:.87em;color:#526b63;margin:6px 0}.sg-table th,.sg-table td{text-align:left!important;vertical-align:top}.sg-table tr.sg-log-row td{height:44px}.sg-example{--vt-bg:#fffaf0}.sg-practice li,.vt-solution li{margin:8px 0}.vt-reader .sg-main h3{margin-top:19px}.vt-reader .sg-main .vt-box h3{margin-top:0}.sg-main [data-en],.sg-main [data-vi]{min-width:0}.sg-main .vt-unit{scroll-margin-top:110px}.sg-top{display:block;text-align:right;margin:16px 0}.sg-controls button{min-width:44px}.sg-info{font-size:.85em}.vt-reader .sg-math mjx-container{max-width:100%;overflow-x:auto;overflow-y:hidden}.vt-reader mjx-container[display=true]{margin:.5em 0!important}.sg-main .vt-focus .sg-toc{display:none}
+@media(max-width:650px){.vt-reader .sg-main{padding:12px}.sg-controls{gap:5px}.vt-reader .sg-main .vt-unit{scroll-margin-top:150px}.sg-toc{grid-template-columns:1fr 1fr}.sg-table{min-width:450px}.sg-figure{margin:10px auto}.sg-nav{padding:9px 12px!important}}
+@media print{.sg-toc,.sg-top,.sg-controls{display:none!important}.vt-reader .sg-main{padding:0}.vt-reader .vt-hero{background:#fff;color:#173d38}.vt-reader .vt-hero small{color:#526b63}}
+/* V1.2: containment of display and long inline mathematics, including 320px phones. */
+.vt-reader .sg-main{width:100%;min-width:0}
+.vt-reader .sg-main .vt-unit,.vt-reader .sg-main .vt-box,.vt-reader .sg-main details{min-width:0;max-width:100%}
+.vt-reader .sg-main .sg-math{display:block;width:100%;max-width:100%;overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain}
+.vt-reader .sg-main mjx-container[display="true"]{display:block;max-width:100%;overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain}
+.vt-reader .sg-main mjx-container:not([display="true"]){display:inline-block!important;max-width:100%;overflow-x:auto;overflow-y:hidden;vertical-align:middle;scrollbar-width:thin}
+.vt-reader .sg-main .sg-volume-nav{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+.vt-reader .sg-main .sg-volume-nav a{display:inline-block;padding:8px 12px;border:1px solid #d4dfd5;border-radius:5px;background:#eaf2ec}
+.vt-reader .sg-main .sg-volume-nav a[aria-current="page"]{background:#173d38;color:white}
+.sg-math-status{margin:12px 0;padding:10px 12px;background:#fff4dd;border:1px solid #e5d3a7;border-radius:5px;font-size:.9em}
+.sg-controls button,.sg-controls select{min-height:44px}
+.vt-reader .sg-main mjx-container[display="true"].sg-overflow{text-align:left!important;scrollbar-width:thin}
+.sg-math.sg-overflow::after{display:block;position:sticky;left:0;width:max-content;max-width:100%;font:600 .73rem/1.4 system-ui,sans-serif;color:#526b63;margin:4px 0 1px}
+html[lang=en] .sg-math.sg-overflow::after{content:"Scroll formula horizontally →"}
+html[lang=vi] .sg-math.sg-overflow::after{content:"Vuốt ngang để xem hết công thức →"}
+@media(max-width:430px){.sg-toc{grid-template-columns:1fr}.vt-reader .sg-nav{position:static}.vt-reader .sg-main .vt-unit{scroll-margin-top:16px}.vt-reader .sg-main .vt-box{padding:12px}.vt-reader .sg-main .sg-figure{max-width:100%}.sg-controls{width:100%}}
+@media print{.sg-volume-nav,.sg-math-status{display:none!important}.vt-reader .sg-main mjx-container[display=true]{overflow:visible}.vt-reader .sg-math{overflow:visible}}
