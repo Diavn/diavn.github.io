@@ -59,6 +59,64 @@ for topic, kind, n_sections, n_math in (("02","guide",17,129),("02","workbook",1
     assert f'href="{kind}-{topic}-vi.html"' in en and f'href="{kind}-{topic}.html"' in vi
     tot["vi_sections"]+=n_sections;tot["vi_math"]+=n_math
 assert tot["vi_sections"]==123 and tot["vi_math"]==857,tot
+# V2.1d.1: partial topic 05; never count it as a complete bilingual chapter.
+for kind,n_sections,n_math,n_fig in (("guide",26,361,15),("workbook",21,61,4)):
+    en=(web/f"{kind}-05.html").read_text()
+    vi=(web/f"{kind}-05-vi.html").read_text()
+    extract=lambda x:[html.unescape(t) for t in re.findall(r'data-tex="([^"]*)"',x)]
+    source=lambda x:re.findall(r'<summary>Exact original LaTeX / LaTeX gốc</summary><pre>([\s\S]*?)</pre>',x)
+    assert len(extract(vi))==n_math and extract(vi)==extract(en)[:n_math]
+    assert len(source(vi))==n_sections and source(vi)==source(en)[:n_sections]
+    ids=re.findall(r'\bid="([^"]+)"',vi)
+    sections=re.findall(r'<article class="page" id="([^"]+)"',vi)
+    assert len(ids)==len(set(ids)) and len(sections)==n_sections
+    assert all(a in ids for a in re.findall(r'href="#([^"]+)"',vi))
+    toc=re.search(r'<nav aria-label="Mục lục">([\s\S]*?)</nav>',vi)[1]
+    assert re.findall(r'href="#([^"]+)"',toc)==sections
+    images=re.findall(r'<img src="(figures/[^"]+)"',vi)
+    assert len(images)==n_fig and all((web/x).is_file() for x in images)
+    assert images==re.findall(r'<img src="(figures/[^"]+)"',en)[:n_fig]
+    assert f'href="{kind}-05-vi.html"' in en and f'href="{kind}-05.html"' in vi
+    tot["vi_partial_sections"]+=n_sections;tot["vi_partial_math"]+=n_math;tot["vi_partial_figures"]+=n_fig
+
+from fractions import Fraction as F
+def line(p,q):
+    m=F(q[1]-p[1],q[0]-p[0]); return m,p[1]-m*p[0]
+def at(l,x): return l[0]*x+l[1]
+def mid(p,q): return tuple(F(a+b,2) for a,b in zip(p,q))
+def norm(p,m): return -1/m,p[1]+p[0]/m
+def intersect(a,b):
+    x=(b[1]-a[1])/(a[0]-b[0]); return x,at(a,x)
+checks=[
+("p1 parabola crossings", all(x*x+2*x==3 for x in [-3,1]) and (-1)**2+2*(-1)==-1),
+("p2 slope and intercept", line((-1,13),(3,1))==(-3,10)),
+("p3 line intersection",intersect((F(-1),7),(F(2),1))==(2,5)),
+("p3 parabola roots and vertex", all(x*x+3*x-4==0 for x in [-4,1]) and F(-3,2)**2+3*F(-3,2)-4==F(-25,4)),
+("p4 practice line",at((2,-7),4)==1),
+("p4 practice parabola",3**2-6*3+5==-4 and all(x*x-6*x+5==5 for x in [0,6])),
+("p5 quadratic equivalent forms",all(2*x*x-8*x+6==2*(x-1)*(x-3)==2*(x-2)**2-2 for x in range(-4,8))),
+("p7 parallelogram",mid((-7,5),(3,3))==mid((-1,1),(-3,7))),
+("p8 rectangle and crossing", (4+F(7,2),5-2)==(F(15,2),3) and (F(15,2)+2,3+F(7,2))==(F(19,2),F(13,2)) and intersect((F(2),-5),(F(0),3))==(4,3)),
+("p9 lines",line((-1,13),(3,1))==(-3,10) and line((5,7),(9,-1))==(-2,17)),
+("p10 slopes",line((2,-2),(3,10))==(12,-26) and 3*0-8*F(5,2)+20==0),
+("p11 midpoint run",F(12+27,2)==F(39,2) and F(15,5)==3 and F(-1,2)*2==-1),
+("p12 perpendicular",line((3,16),(8,31))==(3,7) and F(1,2)*(-2)==-1 and F(4,3)*F(-3,4)==-1),
+("p13 intercept and normal",at((5,12),F(-12,5))==0 and norm((0,6),F(-5))==(F(1,5),6)),
+("p14-15 line",line((-6,5),(-2,-3))==(-2,-7) and norm((0,0),F(-2))==(F(1,2),0)),
+("p16 distance and normal",(-12)**2+6**2==180 and norm((-1,3),F(-1,2))==(2,5)),
+("p17 graph and normal",line((0,2),(4,-1))==(F(-3,4),2) and norm((12,-7),F(-3,4))==(F(4,3),-23)),
+("p18 integer coefficients",norm((1,3),F(-5))==(F(1,5),F(14,5)) and norm(mid((6,1),(2,7)),F(-3,2))==(F(2,3),F(4,3))),
+("p19 bisector",norm(mid((1,7),(4,1)),F(-2))==(F(1,2),F(11,4))),
+("p20 parallel and bisector",at((F(-5,6),4),6)==-1 and norm(mid((-3,8),(9,-2)),F(-5,6))==(F(6,5),F(-3,5))),
+("p21 endpoint",mid((2,3),(22,11))==(12,7) and norm((12,7),F(2,5))==(F(-5,2),37)),
+("p22 bisector",norm(mid((5,-1),(13,15)),F(2))==(F(-1,2),F(23,2))),
+("p23 perpendicular",norm((1,-2),F(-3,2))==(F(2,3),F(-8,3)) and norm((2,3),F(-1,2))==(2,-1)),
+("p24 rhombus",line((-3,10),(4,-4))==(-2,4) and norm(mid((-3,10),(4,-4)),F(-2))==(F(1,2),F(11,4)) and 7**2+14**2==245),
+("p25 kite and crossing",norm((-2,-5),F(4))==(F(-1,4),F(-11,2)) and intersect((F(1,3),1),(F(-3),9))==(F(12,5),F(9,5))),
+("p26 perpendicular foot",intersect(line((2,3),(6,5)),norm((2,F(11,2)),F(1,2)))==(3,F(7,2)) and -1*4+2*2==0)]
+for label,ok in checks: assert ok,label
+print(f"Topic 05 prefix: {len(checks)} exact arithmetic checks passed (not visual QA)")
+
 class Quiet(SimpleHTTPRequestHandler):
     def log_message(self,*args):pass
 server=ThreadingHTTPServer(("127.0.0.1",0),Quiet)
@@ -96,6 +154,23 @@ try:
                     assert page.locator("textarea").count()==17
                 if p.name=="workbook-04-vi.html":
                     assert page.locator("textarea").count()==23
+                if p.name in ("guide-05-vi.html","workbook-05-vi.html"):
+                    expected=(26,361,15) if p.name.startswith("guide") else (21,61,4)
+                    assert page.locator("article.page").count()==expected[0]
+                    page.wait_for_function("window.MathJax && MathJax.startup && MathJax.startup.document && document.querySelector('mjx-container')",timeout=30000)
+                    page.evaluate("MathJax.startup.promise")
+                    assert page.locator("mjx-merror").count()==0,(p,width)
+                    assert page.locator("mjx-container").count()>=expected[1],(p,width)
+                    assert page.locator(".diagram img").count()==expected[2]
+                    for image in page.locator(".diagram img").all():
+                        image.scroll_into_view_if_needed()
+                        assert image.evaluate("(img) => img.decode().then(()=>img.naturalWidth > 0)")
+                    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),(p,width)
+                    if p.name.startswith("workbook"):
+                        assert page.locator("textarea").count()==20
+                    page.locator(f'nav[aria-label="Mục lục"] a[href="#p{expected[0]}"]').click()
+                    assert page.evaluate("location.hash")==f"#p{expected[0]}"
+                    page.screenshot(path=str(out/f"cambridge-05-{p.stem}-{width}.png"))
                 if p.name=="guide-04-vi.html":
                     assert page.locator("article.page").count()==29
                     page.wait_for_function("window.MathJax && MathJax.startup && MathJax.startup.document && document.querySelector('mjx-container')",timeout=30000)
