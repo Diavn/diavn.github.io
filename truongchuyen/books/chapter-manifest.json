@@ -3686,7 +3686,7 @@
       "source_preserved": true
     }
   ],
-  "revision": "2.1a",
+  "revision": "2.1b",
   "derived_web_readers": [
     {
       "kind": "guide",
@@ -3709,7 +3709,10 @@
       "math": 160,
       "diagrams": 1,
       "tables": 0,
-      "translation": "pending"
+      "translation": "complete topic draft; independent academic review pending",
+      "translation_sections": 23,
+      "translation_math_verified": 160,
+      "translation_path": "truongchuyen/quocte/topics-v3/web/guide-03-vi.html"
     },
     {
       "kind": "guide",
@@ -3772,7 +3775,10 @@
       "math": 2,
       "diagrams": 0,
       "tables": 0,
-      "translation": "pending"
+      "translation": "complete topic draft; independent academic review pending",
+      "translation_sections": 18,
+      "translation_math_verified": 2,
+      "translation_path": "truongchuyen/quocte/topics-v3/web/workbook-03-vi.html"
     },
     {
       "kind": "workbook",
