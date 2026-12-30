@@ -1,0 +1,700 @@
+{
+  "scope": "Symbolic/exact checks of selected source outcomes covering all 23 method blocks, worked practice and real-domain boundary cases. For exponent comparisons, uniqueness requires positive base other than one. Quotients and reciprocal bases require nonzero denominators. Not independent peer review.",
+  "count": 99,
+  "pass": 99,
+  "checks": [
+    {
+      "label": "01 2^4",
+      "lhs": "16",
+      "rhs": "16",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "01 zero exponent",
+      "lhs": "1",
+      "rhs": "1",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "01 quotient",
+      "lhs": "d**6",
+      "rhs": "d**6",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "01 product",
+      "lhs": "p**6",
+      "rhs": "p**6",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "01 m quotient",
+      "lhs": "m**10",
+      "rhs": "m**10",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "01 power of power",
+      "lhs": "k**15",
+      "rhs": "k**15",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "01 exponent solution",
+      "lhs": "28",
+      "rhs": "28",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "02 reciprocal quotient",
+      "lhs": "a**(-4)",
+      "rhs": "a**(-4)",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "02 numerator product",
+      "lhs": "a**6",
+      "rhs": "a**6",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "02 w solution",
+      "lhs": "25",
+      "rhs": "25",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "02 minus denominator exponent",
+      "lhs": "x**9*y**4",
+      "rhs": "x**9*y**4",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "02 y quotient",
+      "lhs": "y**(-2)",
+      "rhs": "y**(-2)",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "02 zero power coefficient",
+      "lhs": "7",
+      "rhs": "7",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "03 n product",
+      "lhs": "n**6",
+      "rhs": "n**6",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "03 coefficient quotient",
+      "lhs": "4*x**4",
+      "rhs": "4*x**4",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "03 coefficient product 1",
+      "lhs": "12*x**7",
+      "rhs": "12*x**7",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "03 coefficient product 2",
+      "lhs": "20*x**9",
+      "rhs": "20*x**9",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "03 t quotient",
+      "lhs": "2*t**4",
+      "rhs": "2*t**4",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "04 t",
+      "lhs": "6*t**25",
+      "rhs": "6*t**25",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "04 x",
+      "lhs": "2*x**9",
+      "rhs": "2*x**9",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "04 g",
+      "lhs": "8*g**28",
+      "rhs": "8*g**28",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "05 product",
+      "lhs": "1977326743",
+      "rhs": "1977326743",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "05 quotient",
+      "lhs": "282475249",
+      "rhs": "282475249",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "05 sum",
+      "lhs": "49",
+      "rhs": "49",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "05 cube product",
+      "lhs": "1000*x**9*y**12",
+      "rhs": "1000*x**9*y**12",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "05 w cube",
+      "lhs": "27*w**9",
+      "rhs": "27*w**9",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "05 zero",
+      "lhs": "1",
+      "rhs": "1",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "05 cube root",
+      "lhs": "4",
+      "rhs": "4",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "05 principal root",
+      "lhs": "7",
+      "rhs": "7",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "06 fourth root",
+      "lhs": "2",
+      "rhs": "2",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "06 exponent k",
+      "lhs": "50",
+      "rhs": "50",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "06 32 fractional",
+      "lhs": "4",
+      "rhs": "4",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "06 64 fractional",
+      "lhs": "16",
+      "rhs": "16",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "07 fifth root",
+      "lhs": "7**(1/5)",
+      "rhs": "7**(1/5)",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "07 4^1.5",
+      "lhs": "8",
+      "rhs": "8",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "07 huge exponent",
+      "lhs": "5*w**625",
+      "rhs": "5*w**625",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "07 cube root and square",
+      "lhs": "49*x**6",
+      "rhs": "49*x**6",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "08 81",
+      "lhs": "27*x**9",
+      "rhs": "27*x**9",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "08 216",
+      "lhs": "36*y**144",
+      "rhs": "36*y**144",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "08 25",
+      "lhs": "125*x**24",
+      "rhs": "125*x**24",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "08 64",
+      "lhs": "16*y**18",
+      "rhs": "16*y**18",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "08 243",
+      "lhs": "27*y**6",
+      "rhs": "27*y**6",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "09 cube",
+      "lhs": "125*x**12",
+      "rhs": "125*x**12",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "09 eighth root",
+      "lhs": "8*x**96",
+      "rhs": "8*x**96",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "09 quotient",
+      "lhs": "5*w**12",
+      "rhs": "5*w**12",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "09 cube root",
+      "lhs": "25*y**4",
+      "rhs": "25*y**4",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "10 identity substitution",
+      "lhs": "x**(1/6)",
+      "rhs": "x**(1/6)",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "10 h",
+      "lhs": "3**(1/5)",
+      "rhs": "3**(1/5)",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "10 cube",
+      "lhs": "64*x**9",
+      "rhs": "64*x**9",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "11 fraction power",
+      "lhs": "x**3/8",
+      "rhs": "x**3/8",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "11 reciprocal",
+      "lhs": "1/16",
+      "rhs": "1/16",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "11 exponent solution",
+      "lhs": "1/64",
+      "rhs": "1/64",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "12 product",
+      "lhs": "h**7",
+      "rhs": "h**7",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "12 inverse cube",
+      "lhs": "x**3/343",
+      "rhs": "x**3/343",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "12 p solution",
+      "lhs": "a**2",
+      "rhs": "a**2",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "12 reciprocal base",
+      "lhs": "8",
+      "rhs": "8",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "12 negative root",
+      "lhs": "1/5",
+      "rhs": "1/5",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "13 4 negative",
+      "lhs": "1/8",
+      "rhs": "1/8",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "13 27 negative",
+      "lhs": "1/9",
+      "rhs": "1/9",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "13 64 negative",
+      "lhs": "1/16",
+      "rhs": "1/16",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "13 125 positive",
+      "lhs": "25",
+      "rhs": "25",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "13 4 negative 5/2",
+      "lhs": "1/32",
+      "rhs": "1/32",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "14 81",
+      "lhs": "27*x**12",
+      "rhs": "27*x**12",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "14 inverse root",
+      "lhs": "y",
+      "rhs": "y",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "14 p",
+      "lhs": "p**14",
+      "rhs": "p**14",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "14 m",
+      "lhs": "6*m**4",
+      "rhs": "6*m**4",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "14 fraction",
+      "lhs": "4/(3*x**3*y**9)",
+      "rhs": "4/(3*x**3*y**9)",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "15 cube product",
+      "lhs": "27*x**6*y**12",
+      "rhs": "27*x**6*y**12",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "15 inverted fraction",
+      "lhs": "x**24*y**12/64",
+      "rhs": "x**24*y**12/64",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "15 k solution",
+      "lhs": "32",
+      "rhs": "32",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "16 p solution",
+      "lhs": "729",
+      "rhs": "729",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "16 fifth root",
+      "lhs": "2*x**2",
+      "rhs": "2*x**2",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "16 fifth root squared",
+      "lhs": "9*y**8",
+      "rhs": "9*y**8",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "16 p negative",
+      "lhs": "128",
+      "rhs": "128",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "17 fourth power",
+      "lhs": "256*a**4*b**20",
+      "rhs": "256*a**4*b**20",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "17 p cube root",
+      "lhs": "6",
+      "rhs": "6",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "17 t solution",
+      "lhs": "9",
+      "rhs": "9",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "17 x solution",
+      "lhs": "1/27",
+      "rhs": "1/27",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "18 x solution",
+      "lhs": "16",
+      "rhs": "16",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "18 prime base",
+      "lhs": "243*27**(2*n)",
+      "rhs": "3**(6*n + 5)",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "19 cube",
+      "lhs": "64*x**3*y**6",
+      "rhs": "64*x**3*y**6",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "19 exponent",
+      "lhs": "25",
+      "rhs": "25",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "20 m solution",
+      "lhs": "1/3",
+      "rhs": "1/3",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "20 five identical terms",
+      "lhs": "5*5**n",
+      "rhs": "5**(n + 1)",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "21 quotient",
+      "lhs": "x**(-2)",
+      "rhs": "x**(-2)",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "21 k solution",
+      "lhs": "16",
+      "rhs": "16",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "21 x solution",
+      "lhs": "3",
+      "rhs": "3",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "22 linear identity",
+      "lhs": "16**(3*n + 1/2)/4",
+      "rhs": "64**(2*n)",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "22 x solution",
+      "lhs": "262144",
+      "rhs": "262144",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "23 rearranged identity",
+      "lhs": "3**(2*x - 1)",
+      "rhs": "3**(4*x - 1)/3**(2*x)",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "domain principal square root",
+      "lhs": "Abs(q)",
+      "rhs": "Abs(q)",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "domain fourth root negative x",
+      "lhs": "27*(q**8*Abs(q))",
+      "rhs": "27*q**8*Abs(q)",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "domain fraction raised to 3/2",
+      "lhs": "(q**2*Abs(q))/8",
+      "rhs": "q**2*Abs(q)/8",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "domain inverse sqrt",
+      "lhs": "Abs(qn)",
+      "rhs": "Abs(qn)",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "domain parentheses",
+      "lhs": "-16",
+      "rhs": "-16",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "domain negative base",
+      "lhs": "16",
+      "rhs": "16",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "practice reciprocal",
+      "lhs": "1/9",
+      "rhs": "1/9",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "practice square",
+      "lhs": "4*a**6/b**2",
+      "rhs": "4*a**6/b**2",
+      "difference": "0",
+      "pass": true
+    },
+    {
+      "label": "practice equation",
+      "lhs": "4096",
+      "rhs": "4096",
+      "difference": "0",
+      "pass": true
+    }
+  ]
+}

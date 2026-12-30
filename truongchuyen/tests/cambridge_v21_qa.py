@@ -44,7 +44,7 @@ for kind,source in sources.items():
         assert all(a in ids for a in re.findall(r'href="#([^"]+)"',text)),p
     assert actual==expected,(kind,len(actual),len(expected))
 assert tot=={"sections":324,"math":3014,"figures":179},tot
-for topic, kind, n_sections, n_math in (("02","guide",17,129),("02","workbook",12,8),("03","guide",23,160),("03","workbook",18,2)):
+for topic, kind, n_sections, n_math in (("02","guide",17,129),("02","workbook",12,8),("03","guide",23,160),("03","workbook",18,2),("04","guide",29,457),("04","workbook",24,101)):
     en=(web/f"{kind}-{topic}.html").read_text()
     vi=(web/f"{kind}-{topic}-vi.html").read_text()
     extract=lambda x:[html.unescape(t) for t in re.findall(r'data-tex="([^"]*)"',x)]
@@ -58,7 +58,7 @@ for topic, kind, n_sections, n_math in (("02","guide",17,129),("02","workbook",1
     assert all(a in ids for a in re.findall(r'href="#([^"]+)"',vi)),kind
     assert f'href="{kind}-{topic}-vi.html"' in en and f'href="{kind}-{topic}.html"' in vi
     tot["vi_sections"]+=n_sections;tot["vi_math"]+=n_math
-assert tot["vi_sections"]==70 and tot["vi_math"]==299,tot
+assert tot["vi_sections"]==123 and tot["vi_math"]==857,tot
 class Quiet(SimpleHTTPRequestHandler):
     def log_message(self,*args):pass
 server=ThreadingHTTPServer(("127.0.0.1",0),Quiet)
@@ -94,6 +94,18 @@ try:
                     assert page.locator("textarea").count()==11
                 if p.name=="workbook-03-vi.html":
                     assert page.locator("textarea").count()==17
+                if p.name=="workbook-04-vi.html":
+                    assert page.locator("textarea").count()==23
+                if p.name=="guide-04-vi.html":
+                    assert page.locator("article.page").count()==29
+                    page.wait_for_function("window.MathJax && MathJax.startup && MathJax.startup.document && document.querySelector('mjx-container')",timeout=30000)
+                    page.evaluate("MathJax.startup.promise")
+                    assert page.locator("mjx-merror").count()==0,(p,width,"MathJax error")
+                    assert page.locator("mjx-container").count()>=457,(p,width,"formula rendering")
+                    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),(p,width,"after math rendering")
+                    page.locator('nav[aria-label="Mục lục"] a[href="#p29"]').click()
+                    assert page.evaluate("location.hash")=="#p29"
+                    page.screenshot(path=str(out/f"cambridge-04-vi-{width}.png"))
                 if p.name in ("guide-03.html","guide-03-vi.html"):
                     page.wait_for_function("window.MathJax && MathJax.startup && MathJax.startup.document && document.querySelector('mjx-container')",timeout=30000)
                     page.evaluate("MathJax.startup.promise")
