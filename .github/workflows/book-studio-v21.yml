@@ -1,0 +1,44 @@
+name: Cambridge V2.1 render and QA
+on:
+  push:
+    branches: [book-studio-v21-cambridge]
+    paths:
+      - 'truongchuyen/tools/cambridge_v21_figures.py'
+      - 'truongchuyen/tests/cambridge_v21_qa.py'
+      - '.github/workflows/book-studio-v21.yml'
+permissions:
+  contents: write
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Render original diagrams
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends texlive-latex-base texlive-latex-extra texlive-pictures poppler-utils
+          python truongchuyen/tools/cambridge_v21_figures.py
+      - name: Verify source and responsive UI
+        run: |
+          python -m pip install playwright==1.57.0
+          python -m playwright install --with-deps chromium
+          python truongchuyen/tests/cambridge_v21_qa.py
+          python truongchuyen/tests/book_studio_chapters_qa.py
+          python truongchuyen/tests/book_studio_qa.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cambridge-v21-qa
+          path: book-studio-qa/
+      - name: Commit only verified derived web pages
+        run: |
+          test "$GITHUB_REF" = refs/heads/book-studio-v21-cambridge
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add truongchuyen/quocte/topics-v3/web/
+          git diff --cached --quiet || git commit -m "Render 179 original TikZ diagrams and pass V2.1 acceptance"
+          git push origin HEAD:refs/heads/book-studio-v21-cambridge
