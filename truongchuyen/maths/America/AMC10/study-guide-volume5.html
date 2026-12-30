@@ -1,0 +1,731 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AMC 10 Study Guide · Volume 5 | Hướng dẫn ôn tập song ngữ | V-TALENT</title>
+<meta name="description" content="Bilingual AMC 10 Volume 5 study guide: factors, equations, systems, roots and solid geometry. 17 worked examples, 15 practice problems and solutions.">
+<link rel="canonical" href="https://diavn.github.io/truongchuyen/maths/America/AMC10/study-guide-volume5.html"><link rel="stylesheet" href="../learning-boxes.css">
+<style>
+.vt-reader .sg-main{max-width:980px}.vt-reader .sg-nav{justify-content:space-between}.sg-controls{display:flex;align-items:center;gap:7px;flex-wrap:wrap}.sg-controls select{max-width:100%}.sg-toc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,185px),1fr));gap:8px;margin:20px 0}.sg-toc a{background:#e5eee2;border:1px solid #d4dfd5;padding:12px;text-decoration:none;border-radius:5px}.sg-toc a:hover{text-decoration:underline}.sg-math{overflow-x:auto;max-width:100%;padding:4px 0}.sg-figure{max-width:590px;margin:16px auto;text-align:center}.sg-figure svg{width:100%;max-height:280px;height:auto;background:white;border:1px solid #d4dfd5;border-radius:6px}.sg-figure figcaption{font-size:.87em;color:#526b63;margin:6px 0}.sg-table th,.sg-table td{text-align:left!important;vertical-align:top}.sg-table tr.sg-log-row td{height:44px}.sg-example{--vt-bg:#fffaf0}.sg-practice li,.vt-solution li{margin:8px 0}.vt-reader .sg-main h3{margin-top:19px}.vt-reader .sg-main .vt-box h3{margin-top:0}.sg-main [data-en],.sg-main [data-vi]{min-width:0}.sg-main .vt-unit{scroll-margin-top:110px}.sg-top{display:block;text-align:right;margin:16px 0}.sg-controls button{min-width:44px}.sg-info{font-size:.85em}.vt-reader .sg-math mjx-container{max-width:100%;overflow-x:auto;overflow-y:hidden}.vt-reader mjx-container[display=true]{margin:.5em 0!important}.sg-main .vt-focus .sg-toc{display:none}
+@media(max-width:650px){.vt-reader .sg-main{padding:12px}.sg-controls{gap:5px}.vt-reader .sg-main .vt-unit{scroll-margin-top:150px}.sg-toc{grid-template-columns:1fr 1fr}.sg-table{min-width:450px}.sg-figure{margin:10px auto}.sg-nav{padding:9px 12px!important}}
+@media print{.sg-toc,.sg-top,.sg-controls{display:none!important}.vt-reader .sg-main{padding:0}.vt-reader .vt-hero{background:#fff;color:#173d38}.vt-reader .vt-hero small{color:#526b63}}
+</style>
+<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},startup:{typeset:false},options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head><body class="vt-reader">
+<nav class="vt-nav sg-nav" aria-label="Reader controls"><a id="back" href="index.html">← AMC 10 · V-TALENT</a><div class="sg-controls"><button type="button" id="vi" aria-pressed="true" lang="vi">VIE</button><button type="button" id="en" aria-pressed="false" lang="en">EN</button><label for="size"><span data-en hidden lang="en">Text size</span><span data-vi lang="vi">Cỡ chữ</span></label><select id="size"><option value="normal">A</option><option value="large">A+</option><option value="xl">A++</option></select><button id="print" type="button"><span data-en hidden lang="en">Print</span><span data-vi lang="vi">In</span></button></div></nav>
+<main class="vt-wrap sg-main" id="reader"><header class="vt-hero"><small>V-TALENT · AMC 10 · VOLUME 5</small><h1><span data-en hidden lang="en">Study Guide: Chapters 24–28</span><span data-vi lang="vi">Hướng dẫn ôn tập: Chương 24–28</span></h1><p><span data-en hidden lang="en">Five chapters, 17 worked examples and 15 retrieval problems with solutions. Learn the method, then test independent reasoning.</span><span data-vi lang="vi">Năm chương, 17 ví dụ có lời giải và 15 bài tự luyện kèm hướng dẫn giải. Nắm phương pháp, sau đó kiểm tra khả năng suy luận độc lập.</span></p></header>
+<nav class="sg-toc" aria-label="Table of contents"><a href="#overview"><span data-en hidden lang="en">Study plan</span><span data-vi lang="vi">Kế hoạch ôn tập</span></a><a href="#ch24"><span data-en hidden lang="en">24 · Factors and divisors</span><span data-vi lang="vi">24 · Thừa số và ước số</span></a><a href="#ch25"><span data-en hidden lang="en">25 · Equations</span><span data-vi lang="vi">25 · Phương trình</span></a><a href="#ch26"><span data-en hidden lang="en">26 · Systems</span><span data-vi lang="vi">26 · Hệ phương trình</span></a><a href="#ch27"><span data-en hidden lang="en">27 · Roots</span><span data-vi lang="vi">27 · Tổng và tích nghiệm</span></a><a href="#ch28"><span data-en hidden lang="en">28 · Solid geometry</span><span data-vi lang="vi">28 · Hình học không gian</span></a><a href="#review"><span data-en hidden lang="en">Final review</span><span data-vi lang="vi">Ôn tập cuối</span></a></nav>
+<section id="overview" class="vt-unit"><div data-en hidden lang="en"><aside class="vt-box vt-key"><strong>Goal.</strong> Recognize the structure of a problem, select an efficient method, justify every step, and verify the answer under time pressure.</aside>
+<h3>What this guide covers</h3>
+<div class="vt-scroll" tabindex="0" role="region" aria-label="Mathematical table"><table class="sg-table">
+<thead>
+<tr><th scope="col">Chapter</th><th scope="col">Book pp.</th><th scope="col">Competencies to demonstrate</th></tr>
+</thead><tbody>
+<tr><td>24</td><td>1–29</td><td>Prime factorization, restricted divisors, perfect powers, divisibility and integer constraints.</td></tr>
+<tr><td>25</td><td>30–57</td><td>Literal, quadratic, absolute-value, radical and rational equations; admissible roots.</td></tr>
+<tr><td>26</td><td>58–85</td><td>Elimination, substitution, completing the square, word problems and nonlinear systems.</td></tr>
+<tr><td>27</td><td>86–119</td><td>Vieta's theorem, constructing polynomials, symmetric expressions and parameter constraints.</td></tr>
+<tr><td>28</td><td>120–154</td><td>Solids, nets, sections, distance, similarity, volume, surface area and tangency.</td></tr>
+</tbody></table></div>
+<h3>Suggested study sequence</h3>
+<ol>
+<li>Chapter 24: build an exponent table and count without listing every divisor.</li>
+<li>Chapter 25: solve equations and explicitly check their domains.</li>
+<li>Chapter 26: choose elimination or substitution; solve for the requested expression when possible.</li>
+<li>Chapter 27: replace individual roots by their symmetric sums.</li>
+<li>Chapter 28: learn solid formulas, then draw axial and planar sections.</li>
+<li>Sit the 90-minute mock test. Mark uncertainty, not just wrong answers.</li>
+<li>Review the full solutions. Redo missed or guessed problems from scratch after at least one day.</li>
+</ol>
+<h3>Four-question checkpoint</h3>
+<ol>
+<li>What quantities are given, what is asked, and what restrictions apply?</li>
+<li>What representation makes the structure visible: prime exponents, equation, symmetric sums, or diagram?</li>
+<li>Can I find the requested quantity without solving everything?</li>
+<li>Can I check the result by substitution, a second method, units, or a bound?</li>
+</ol>
+<h3>Source and scope</h3>
+<p>Based on the uploaded <em>American Mathematics Competitions (AMC 10) Preparation, Volume 5</em> (MyMathCounts; date not stated). The scan has 172 PDF pages including a repeated end section and index. References above use printed numbering. The explanations and practice tasks are independently written and prioritize concepts rather than every original exercise.</p></div><div data-vi lang="vi"><aside class="vt-box vt-key">Mục tiêu: Nhận ra cấu trúc bài toán, lựa chọn phương pháp hiệu quả, giải thích từng bước và kiểm tra kết quả trong thời gian giới hạn.</aside>
+<h3>Nội dung của tài liệu</h3>
+<div class="vt-scroll" tabindex="0" role="region" aria-label="Bảng kiến thức"><table class="sg-table">
+<thead>
+<tr><th scope="col">Chương</th><th scope="col">Trang sách</th><th scope="col">Năng lực cần thể hiện</th></tr>
+</thead><tbody>
+<tr><td>24</td><td>1–29</td><td>Phân tích thừa số nguyên tố, ước số có điều kiện, lũy thừa hoàn chỉnh, tính chia hết và ràng buộc nguyên.</td></tr>
+<tr><td>25</td><td>30–57</td><td>Phương trình chứa tham số, phương trình bậc hai, giá trị tuyệt đối, phương trình căn thức và phân thức; nghiệm thỏa mãn điều kiện.</td></tr>
+<tr><td>26</td><td>58–85</td><td>Phương pháp khử, thế, hoàn thành bình phương, bài toán thực tế và hệ phi tuyến.</td></tr>
+<tr><td>27</td><td>86–119</td><td>Định lý Viète, lập đa thức, biểu thức đối xứng và điều kiện tham số.</td></tr>
+<tr><td>28</td><td>120–154</td><td>Khối hình, hình triển khai, mặt cắt, khoảng cách, đồng dạng, thể tích, diện tích bề mặt và tiếp xúc.</td></tr>
+</tbody></table></div>
+<h3>Trình tự ôn tập đề xuất</h3>
+<ol>
+<li>Chương 24: lập bảng số mũ và đếm mà không cần liệt kê mọi ước.</li>
+<li>Chương 25: giải phương trình và kiểm tra rõ điều kiện xác định.</li>
+<li>Chương 26: chọn phương pháp khử hoặc thế; ưu tiên tính trực tiếp biểu thức cần tìm nếu có thể.</li>
+<li>Chương 27: thay việc tính từng nghiệm bằng tổng đối xứng của chúng.</li>
+<li>Chương 28: nắm công thức hình khối, sau đó vẽ mặt cắt qua trục và mặt cắt phẳng.</li>
+<li>Làm bài thi thử 90 phút. Ghi lại cả những câu chưa chắc chắn, không chỉ câu sai.</li>
+<li>Xem lời giải đầy đủ. Tự làm lại các bài sai hoặc đoán đáp án sau ít nhất một ngày.</li>
+</ol>
+<h3>Bốn câu hỏi tự kiểm tra</h3>
+<ol>
+<li>Đề bài cho đại lượng nào, yêu cầu gì và có điều kiện nào?</li>
+<li>Cách biểu diễn nào làm rõ cấu trúc bài toán: số mũ nguyên tố, phương trình, tổng đối xứng hay hình vẽ?</li>
+<li>Có thể tìm đại lượng được hỏi mà không cần giải tất cả các ẩn không?</li>
+<li>Có thể kiểm tra bằng phép thế, phương pháp thứ hai, đơn vị hoặc một cận không?</li>
+</ol>
+<h3>Nguồn và phạm vi</h3>
+<p>Dựa trên tài liệu American Mathematics Competitions (AMC 10) Preparation, Volume 5 (MyMathCounts; không ghi năm). Bản scan gồm 172 trang PDF, trong đó có phần cuối và chỉ mục tra cứu lặp lại. Số trang ở bảng trên theo số in trong sách. Diễn giải và bài tập được biên soạn độc lập, tập trung vào các khái niệm thay vì sao chép toàn bộ bài tập gốc.</p></div></section>
+<section id="ch24" class="vt-unit"><div data-en hidden lang="en"><h2>24  ·  Factors and Divisors</h2>
+<article class="vt-box vt-theory"><h3>A. Prime exponents: the master representation</h3>
+<p>Every integer \(N\gt 1\) has a unique prime factorization \(N=\prod_{i=1}^k p_i^{a_i}\). Every positive divisor is \(\prod p_i^{b_i}\) where \(0\le b_i\le a_i\) are integers. Since the choices are independent,</p>
+<div class="sg-math">\[
+\tau(N)=\prod_{i=1}^k(a_i+1),\qquad
+\sigma(N)=\prod_{i=1}^k(1+p_i+\cdots+p_i^{a_i}).
+\]</div>
+<p>The sum factor is \((p_i^{a_i+1}-1)/(p_i-1)\). Pairing \(d\) with \(N/d\) gives the product of all divisors \(N^{\tau(N)/2}\), including the middle divisor when \(N\) is a square.</p>
+</article>
+<article class="vt-box vt-theory"><h3>B. Restricted divisor counts</h3>
+<div class="vt-scroll" tabindex="0" role="region" aria-label="Mathematical table"><table class="sg-table">
+<thead>
+<tr><th scope="col">Restriction</th><th scope="col">Method</th></tr>
+</thead><tbody>
+<tr><td>Odd divisors</td><td>Omit the power of \(2\); even count is total minus odd.</td></tr>
+<tr><td>Multiple of \(m\)</td><td>If \(m\mid N\), count \(\tau(N/m)\); otherwise zero.</td></tr>
+<tr><td>Perfect \(k\)th powers</td><td>Choose exponents \(0,k,2k,\ldots\); count \(\prod_i(\lfloor a_i/k\rfloor+1)\).</td></tr>
+<tr><td>Smallest multiplier</td><td>For \(Nm\) a perfect \(k\)th power, increase each exponent to the next multiple of \(k\).</td></tr>
+<tr><td>Factorial</td><td>\(v_p(n!)=\lfloor n/p\rfloor+\lfloor n/p^2\rfloor+\cdots\).</td></tr>
+</tbody></table></div>
+</article>
+<article class="vt-box vt-theory"><h3>C. Integer restrictions and fractions</h3>
+<p>If \(d\mid A\) and \(d\mid B\), then \(d\mid uA+vB\) for integers \(u,v\). Use this to simplify the gcd of two algebraic expressions. For \(\frac{an+b}{cn+d}\) with \(c\ne0\), the denominator divides the constant \(bc-ad\) if the quotient is an integer, because \(c(an+b)-a(cn+d)=bc-ad\). Enumerate divisors of the constant and check the original expression; the implication need not reverse. If the constant is zero, handle that case directly.</p>
+</article>
+<article class="vt-box vt-theory"><h3>D. GCD, LCM and ordered factors</h3>
+<p>For each prime, gcd uses the smaller exponent and lcm the larger. In particular \(\gcd(a,b)\operatorname{lcm}(a,b)=ab\) for positive integers. If \(\gcd(u,v)=1\), assign every full prime power of \(uv\) exclusively to one factor. For unrestricted ordered triples with product \(N\), distribute each exponent \(a_i\) into three nonnegative parts; the count is \(\prod_i\binom{a_i+2}{2}\).</p>
+</article>
+<aside class="vt-box vt-pitfall"><strong>Common traps:</strong> \(1\) is a divisor but is not prime; square divisors require every exponent even; for exactly \(k\) divisors consider every factorization of \(k\) into exponent-plus-one factors.</aside>
+<h2>24  ·  Worked examples and retrieval</h2>
+<article class="vt-box vt-question sg-example"><h3>Example 1. Three restrictions on the same integer</h3>
+<p>Let \(N=2^5\cdot3^4\cdot7^2\). Find the total number of divisors, odd square divisors, and smallest \(m\) with \(Nm\) a cube.</p>
+<p>Total: \((5+1)(4+1)(2+1)=90\). Odd squares require exponent of \(2\) zero, exponent of \(3\) in \(0,2,4\), and exponent of \(7\) in \(0,2\). Thus \(3\cdot2=6\). To reach multiples of three, add exponents \(1,2,1\), so \(m=2\cdot3^2\cdot7=126\).</p>
+</article>
+<article class="vt-box vt-question sg-example"><h3>Example 2. An integer-valued fraction</h3>
+<p>Find positive integers \(n\) for which \((5n+7)/(n+2)\) is an integer.</p>
+<div class="sg-math">\[
+\frac{5n+7}{n+2}=5-\frac{3}{n+2}.
+\]</div>
+<p>Therefore \(n+2\) is a positive divisor of \(3\) at least \(3\). The only possibility is \(n+2=3\), hence \(n=1\). Check: \(12/3=4\).</p>
+</article>
+<article class="vt-box vt-question sg-example"><h3>Example 3. Minimum with a prescribed divisor count</h3>
+<p>The least positive integer with \(12\) positive divisors is found by considering exponent-plus-one factorizations \(12\), \(6\cdot2\), \(4\cdot3\), or \(3\cdot2\cdot2\). Use the smallest primes with larger powers on smaller primes: \(2^{11}=2048\), \(2^5\cdot3=96\), \(2^3\cdot3^2=72\), and \(2^2\cdot3\cdot5=60\). The answer is \(60\).</p>
+</article>
+<article class="vt-box vt-question sg-practice"><h3>Retrieval checks — attempt before reading the solutions</h3>
+<ol>
+<li>How many positive square divisors does \(2^6\cdot3^3\cdot5^2\) have?</li>
+<li>Find the largest exponent \(k\) for which \(3^k\) divides \(25!\).</li>
+<li>For how many positive integers \(n\) is \((3n+20)/(n+3)\) an integer?</li>
+</ol>
+</article>
+<details class="vt-box vt-solution"><summary>Check your reasoning</summary>
+<ol>
+<li>Exponents can be \(0,2,4,6\); \(0,2\); and \(0,2\). \(4\cdot2\cdot2=\boxed{16}\).</li>
+<li>Multiples of \(3,9,27\) contribute \(8,2,0\), so \(k=\boxed{10}\).</li>
+<li>Rewrite as \(3+11/(n+3)\). The denominator is at least \(4\) and divides \(11\), so \(n=8\). There is \(\boxed{1}\) value.</li>
+</ol>
+</details></div><div data-vi lang="vi"><h2>24. Thừa số và ước số</h2>
+<article class="vt-box vt-theory"><h3>A. Số mũ nguyên tố: cách biểu diễn chủ đạo</h3>
+<p>Mọi số nguyên \(N\gt 1\) đều có phân tích thừa số nguyên tố duy nhất \(N=\prod_{i=1}^k p_i^{a_i}\). Mỗi ước dương có dạng \(\prod p_i^{b_i}\), trong đó \(0\le b_i\le a_i\) là các số nguyên. Do các lựa chọn độc lập với nhau,</p>
+<div class="sg-math">\[
+\tau(N)=\prod_{i=1}^k(a_i+1),\qquad
+\sigma(N)=\prod_{i=1}^k(1+p_i+\cdots+p_i^{a_i}).
+\]</div>
+<p>Mỗi thừa số trong công thức tổng ước là \((p_i^{a_i+1}-1)/(p_i-1)\). Ghép \(d\) với \(N/d\) cho tích của mọi ước là \(N^{\tau(N)/2}\), kể cả ước nằm giữa nếu \(N\) là số chính phương.</p>
+</article>
+<article class="vt-box vt-theory"><h3>B. Đếm ước số thỏa mãn điều kiện</h3>
+<div class="vt-scroll" tabindex="0" role="region" aria-label="Bảng kiến thức"><table class="sg-table">
+<thead>
+<tr><th scope="col">Điều kiện</th><th scope="col">Phương pháp</th></tr>
+</thead><tbody>
+<tr><td>Ước lẻ</td><td>Bỏ lũy thừa của \(2\); số ước chẵn bằng tổng số ước trừ số ước lẻ.</td></tr>
+<tr><td>Bội của \(m\)</td><td>Nếu \(m\mid N\), đếm \(\tau(N/m)\); nếu không, kết quả bằng 0.</td></tr>
+<tr><td>Lũy thừa bậc \(k\) hoàn chỉnh</td><td>Chọn các số mũ \(0,k,2k,\ldots\); số cách là \(\prod_i(\lfloor a_i/k\rfloor+1)\).</td></tr>
+<tr><td>Thừa số nhỏ nhất</td><td>Để \(Nm\) là lũy thừa bậc \(k\) hoàn chỉnh, tăng mỗi số mũ đến bội tiếp theo của \(k\) (giữ nguyên nếu đã là bội).</td></tr>
+<tr><td>Giai thừa</td><td>\(v_p(n!)=\lfloor n/p\rfloor+\lfloor n/p^2\rfloor+\cdots\).</td></tr>
+</tbody></table></div>
+</article>
+<article class="vt-box vt-theory"><h3>C. Ràng buộc nguyên và phân thức</h3>
+<p>Nếu \(d\mid A\) và \(d\mid B\) thì \(d\mid uA+vB\) với các số nguyên \(u,v\). Dùng tính chất này để đơn giản hóa ước chung lớn nhất của hai biểu thức đại số. Xét \(\frac{an+b}{cn+d}\) với \(c\ne0\); nếu thương là số nguyên thì mẫu là ước của hằng số \(bc-ad\), bởi vì \(c(an+b)-a(cn+d)=bc-ad\). Liệt kê các ước của hằng số rồi kiểm tra lại biểu thức gốc; mệnh đề đảo không nhất thiết đúng. Nếu hằng số bằng 0, xét riêng trường hợp đó.</p>
+</article>
+<article class="vt-box vt-theory"><h3>D. ƯCLN, BCNN và các thừa số có thứ tự</h3>
+<p>Với mỗi số nguyên tố, ƯCLN chọn số mũ nhỏ hơn, BCNN chọn số mũ lớn hơn. Đặc biệt, \(\gcd(a,b)\operatorname{lcm}(a,b)=ab\) với hai số nguyên dương. Nếu \(\gcd(u,v)=1\), phân mỗi lũy thừa nguyên tố đầy đủ của \(uv\) hoàn toàn vào một thừa số. Đối với bộ ba có thứ tự không ràng buộc có tích bằng \(N\), chia mỗi số mũ \(a_i\) thành ba số nguyên không âm; số bộ là \(\prod_i\binom{a_i+2}{2}\).</p>
+</article>
+<aside class="vt-box vt-pitfall">Lỗi thường gặp: \(1\) là ước nhưng không phải số nguyên tố; ước chính phương đòi hỏi mọi số mũ đều chẵn; để có đúng \(k\) ước cần xét mọi cách phân tích \(k\) thành tích các thừa số dạng số mũ cộng một.</aside>
+<h2>Ví dụ có lời giải và tự luyện</h2>
+<article class="vt-box vt-question sg-example"><h3>Ví dụ 1. Ba điều kiện trên cùng một số nguyên</h3>
+<p>Cho \(N=2^5\cdot3^4\cdot7^2\). Tìm số ước dương, số ước chính phương lẻ và số \(m\) nhỏ nhất sao cho \(Nm\) là lập phương.</p>
+<p>Tổng số ước: \((5+1)(4+1)(2+1)=90\). Ước chính phương lẻ yêu cầu số mũ của \(2\) bằng 0, số mũ của \(3\) thuộc \(0,2,4\), và số mũ của \(7\) thuộc \(0,2\). Do đó \(3\cdot2=6\). Để đạt các bội của ba, tăng các số mũ tương ứng thêm \(1,2,1\), suy ra \(m=2\cdot3^2\cdot7=126\).</p>
+</article>
+<article class="vt-box vt-question sg-example"><h3>Ví dụ 2. Phân thức nhận giá trị nguyên</h3>
+<p>Tìm các số nguyên dương \(n\) để \((5n+7)/(n+2)\) là số nguyên.</p>
+<div class="sg-math">\[
+\frac{5n+7}{n+2}=5-\frac{3}{n+2}.
+\]</div>
+<p>Vì vậy \(n+2\) là ước dương của \(3\) không nhỏ hơn \(3\). Khả năng duy nhất là \(n+2=3\), do đó \(n=1\). Kiểm tra: \(12/3=4\).</p>
+</article>
+<article class="vt-box vt-question sg-example"><h3>Ví dụ 3. Số nhỏ nhất có số ước cho trước</h3>
+<p>Để tìm số nguyên dương nhỏ nhất có \(12\) ước dương, xét các cách phân tích số mũ cộng một: \(12\), \(6\cdot2\), \(4\cdot3\), hoặc \(3\cdot2\cdot2\). Dùng các số nguyên tố nhỏ nhất, gán số mũ lớn hơn cho số nguyên tố nhỏ hơn: \(2^{11}=2048\), \(2^5\cdot3=96\), \(2^3\cdot3^2=72\) và \(2^2\cdot3\cdot5=60\). Đáp án là \(60\).</p>
+</article>
+<article class="vt-box vt-question sg-practice"><h3>Bài tự luyện – tự giải trước khi xem lời giải</h3>
+<ol>
+<li>Số \(2^6\cdot3^3\cdot5^2\) có bao nhiêu ước dương là số chính phương?</li>
+<li>Tìm số mũ \(k\) lớn nhất sao cho \(3^k\) là ước của \(25!\).</li>
+<li>Có bao nhiêu số nguyên dương \(n\) để \((3n+20)/(n+3)\) là số nguyên?</li>
+</ol>
+</article>
+<details class="vt-box vt-solution"><summary>Kiểm tra lời giải của em</summary>
+<ol>
+<li>Các số mũ tương ứng có thể là \(0,2,4,6\); \(0,2\); và \(0,2\). Kết quả \(4\cdot2\cdot2=\boxed{16}\).</li>
+<li>Các bội của \(3,9,27\) đóng góp lần lượt \(8,2,0\), suy ra \(k=\boxed{10}\).</li>
+<li>Viết lại thành \(3+11/(n+3)\). Mẫu số không nhỏ hơn \(4\) và là ước của \(11\), nên \(n=8\). Có \(\boxed{1}\) giá trị.</li>
+</ol>
+</details></div></section>
+<section id="ch25" class="vt-unit"><div data-en hidden lang="en"><h2>25  ·  Equation-Solving Skills</h2>
+<article class="vt-box vt-theory"><h3>A. Literal and linear equations</h3>
+<p>For \(Ax=B\), if \(A\ne0\) the unique solution is \(x=B/A\); if \(A=B=0\), every real \(x\) satisfies it; if \(A=0\), \(B\ne0\), no real solution exists. When a coefficient is a parameter, treat its zero case separately. For equal ratios, set every ratio equal to \(k\), cross-multiply in the original domain, and add equations if that eliminates structure.</p>
+</article>
+<article class="vt-box vt-theory"><h3>B. Quadratics and hidden quadratics</h3>
+<div class="sg-math">\[
+ax^2+bx+c=0,\quad a\ne0,\qquad
+x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}.
+\]</div>
+<p>The discriminant \(\Delta=b^2-4ac\) is positive for two distinct real roots, zero for one repeated real root, and negative for no real roots. First try factoring or completing the square. If quadratic in \(x^2\), put \(u=x^2\ge0\), solve for \(u\), then recover \(x=\pm\sqrt u\). For reciprocal equations consider \(t=x+1/x\) with \(x\ne0\).</p>
+</article>
+<article class="vt-box vt-theory"><h3>C. Absolute values</h3>
+<p>\(|f(x)|=g(x)\) requires \(g(x)\ge0\) and is equivalent to \(f(x)=g(x)\) or \(f(x)=-g(x)\) under that restriction. For multiple absolute values, mark all zeros of expressions inside the bars on a number line. On each interval, signs are fixed. Solve the simplified equation, retaining only solutions in that interval.</p>
+<figure class="sg-figure"><svg viewBox="0 0 620 128" role="img" aria-label="Sign chart: negative negative, positive negative, positive positive"><path d="M30 62H586L576 55M586 62L576 69" fill="none" stroke="#285f56" stroke-width="2"/><path d="M204 52V72M445 52V72" stroke="#285f56" stroke-width="2"/><g font-size="18" text-anchor="middle" fill="#173d38"><text x="204" y="93">−1</text><text x="445" y="93">2</text><text x="110" y="43">(−, −)</text><text x="324" y="43">(+, −)</text><text x="520" y="43">(+, +)</text></g></svg><figcaption>Sign pattern for \((x+1,x-2)\). Check endpoints once.</figcaption></figure>
+</article>
+<article class="vt-box vt-theory"><h3>D. Radical and rational equations</h3>
+<p>For \(\sqrt{f(x)}=g(x)\), require \(f(x)\ge0\) and \(g(x)\ge0\); square to generate candidates, then test each in the original. For rational equations, exclude denominator zeros before multiplying by the common denominator. Never divide by a variable expression before separately considering its zero case.</p>
+</article>
+<aside class="vt-box vt-key"><strong>Checkpoint:</strong> Always write a domain line, a candidate line, and a verified solution line. If asked for a sum or product, find every admissible root first.</aside>
+<h2>25  ·  Worked examples and retrieval</h2>
+<article class="vt-box vt-question sg-example"><h3>Example 1. A hidden quadratic</h3>
+<p>Solve \(x^4-13x^2+36=0\). Put \(u=x^2\ge0\). Then \((u-4)(u-9)=0\), so \(u=4\) or \(9\). Therefore \(x\in\{-3,-2,2,3\}\). Each value satisfies the equation because both steps are reversible.</p>
+</article>
+<article class="vt-box vt-question sg-example"><h3>Example 2. Absolute value branches</h3>
+<p>Solve \(|x+2|=2x-1\). Since the right side is nonnegative, \(x\ge1/2\). On this domain \(x+2\gt 0\), so \(x+2=2x-1\), giving \(x=3\). Check: both sides equal \(5\).</p>
+</article>
+<article class="vt-box vt-question sg-example"><h3>Example 3. Radical elimination</h3>
+<p>Solve \(\sqrt{x+16}-\sqrt{x}=2\). Domain \(x\ge0\). Move the second radical: \(\sqrt{x+16}=2+\sqrt{x}\). Squaring gives \(x+16=x+4+4\sqrt{x}\), so \(\sqrt{x}=3\) and \(x=9\). Check: \(5-3=2\).</p>
+</article>
+<article class="vt-box vt-question sg-example"><h3>Example 4. Rational equation and a canceled root</h3>
+<p>Solve \(\frac{x^2-9}{x-3}=8\). Exclude \(x=3\). On the domain, \(x+3=8\), giving \(x=5\), which is allowed. If the right side were \(6\), the candidate \(x=3\) would be excluded, so no solution would exist.</p>
+</article>
+<article class="vt-box vt-question sg-practice"><h3>Retrieval checks</h3>
+<ol>
+<li>For which real \(k\) does \(kx^2-4x+1=0\) have exactly one real solution? Include the linear case.</li>
+<li>Solve \(|x-2|+|x+3|=7\).</li>
+<li>Solve \(\sqrt{2x+3}=x\).</li>
+</ol>
+</article>
+<details class="vt-box vt-solution"><summary>Check your reasoning</summary>
+<ol>
+<li>If \(k=0\), the equation is linear with solution \(1/4\). If \(k\ne0\), require \(16-4k=0\), so \(k=4\). Thus \(\boxed{k=0,4}\).</li>
+<li>On \(x\lt -3\), the left side is \(-2x-1\), giving \(x=-4\). Between \(-3\) and \(2\), it is always \(5\), so no solution. On \(x\gt 2\), it is \(2x+1\), giving \(x=3\). Both check: \(\boxed{-4,3}\).</li>
+<li>Require \(x\ge0\). Squaring gives \(x^2-2x-3=(x-3)(x+1)=0\). Reject \(-1\); \(x=3\) gives \(\sqrt9=3\). Answer \(\boxed{3}\).</li>
+</ol>
+</details></div><div data-vi lang="vi"><h2>25. Kỹ năng giải phương trình</h2>
+<article class="vt-box vt-theory"><h3>A. Phương trình chứa chữ và phương trình bậc nhất</h3>
+<p>Với \(Ax=B\), nếu \(A\ne0\) thì nghiệm duy nhất là \(x=B/A\); nếu \(A=B=0\), mọi số thực \(x\) đều thỏa mãn; nếu \(A=0\), \(B\ne0\), phương trình vô nghiệm thực. Khi hệ số là tham số, xét riêng trường hợp hệ số bằng 0. Với các tỷ số bằng nhau, đặt mỗi tỷ số bằng \(k\), nhân chéo trong miền xác định ban đầu và cộng phương trình nếu làm vậy giúp đơn giản hóa cấu trúc.</p>
+</article>
+<article class="vt-box vt-theory"><h3>B. Phương trình bậc hai và phương trình quy về bậc hai</h3>
+<div class="sg-math">\[
+ax^2+bx+c=0,\quad a\ne0,\qquad
+x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}.
+\]</div>
+<p>Biệt thức \(\Delta=b^2-4ac\) dương khi có hai nghiệm thực phân biệt, bằng 0 khi có nghiệm thực kép, âm khi vô nghiệm thực. Trước hết thử phân tích nhân tử hoặc hoàn thành bình phương. Nếu phương trình bậc hai theo \(x^2\), đặt \(u=x^2\ge0\), giải theo \(u\), rồi suy ra \(x=\pm\sqrt u\). Với phương trình có nghịch đảo, cân nhắc đặt \(t=x+1/x\) với \(x\ne0\).</p>
+</article>
+<article class="vt-box vt-theory"><h3>C. Giá trị tuyệt đối</h3>
+<p>Phương trình \(|f(x)|=g(x)\) yêu cầu \(g(x)\ge0\) và tương đương với \(f(x)=g(x)\) hoặc \(f(x)=-g(x)\) dưới điều kiện đó. Nếu có nhiều giá trị tuyệt đối, đánh dấu tất cả điểm không của biểu thức trong dấu giá trị tuyệt đối trên trục số. Trên mỗi khoảng, dấu của từng biểu thức không đổi. Giải phương trình đã đơn giản hóa và chỉ giữ nghiệm thuộc khoảng đó.</p>
+<figure class="sg-figure"><svg viewBox="0 0 620 128" role="img" aria-label="Sign chart: negative negative, positive negative, positive positive"><path d="M30 62H586L576 55M586 62L576 69" fill="none" stroke="#285f56" stroke-width="2"/><path d="M204 52V72M445 52V72" stroke="#285f56" stroke-width="2"/><g font-size="18" text-anchor="middle" fill="#173d38"><text x="204" y="93">−1</text><text x="445" y="93">2</text><text x="110" y="43">(−, −)</text><text x="324" y="43">(+, −)</text><text x="520" y="43">(+, +)</text></g></svg><figcaption>Bảng dấu của \((x+1,x-2)\). Mỗi điểm biên chỉ cần kiểm tra một lần.</figcaption></figure>
+</article>
+<article class="vt-box vt-theory"><h3>D. Phương trình căn thức và phân thức</h3>
+<p>Với \(\sqrt{f(x)}=g(x)\), cần \(f(x)\ge0\) và \(g(x)\ge0\); bình phương để tìm nghiệm ứng viên, sau đó thử lại vào phương trình ban đầu. Với phương trình phân thức, loại các giá trị làm mẫu bằng 0 trước khi nhân với mẫu chung. Không chia cho biểu thức chứa biến trước khi xét riêng trường hợp biểu thức đó bằng 0.</p>
+</article>
+<aside class="vt-box vt-key">Điểm kiểm tra: luôn ghi điều kiện xác định, các nghiệm ứng viên và các nghiệm đã kiểm tra. Nếu hỏi tổng hoặc tích, trước hết tìm tất cả nghiệm thỏa mãn.</aside>
+<h2>Ví dụ có lời giải và tự luyện</h2>
+<article class="vt-box vt-question sg-example"><h3>Ví dụ 1. Phương trình quy về bậc hai</h3>
+<p>Giải \(x^4-13x^2+36=0\). Đặt \(u=x^2\ge0\). Khi đó \((u-4)(u-9)=0\), nên \(u=4\) hoặc \(9\). Vì vậy \(x\in\{-3,-2,2,3\}\). Mỗi giá trị đều thỏa mãn vì hai bước biến đổi đều tương đương.</p>
+</article>
+<article class="vt-box vt-question sg-example"><h3>Ví dụ 2. Xét các trường hợp giá trị tuyệt đối</h3>
+<p>Giải \(|x+2|=2x-1\). Vì vế phải không âm, \(x\ge1/2\). Trên miền này \(x+2\gt 0\), nên \(x+2=2x-1\), suy ra \(x=3\). Kiểm tra: cả hai vế đều bằng \(5\).</p>
+</article>
+<article class="vt-box vt-question sg-example"><h3>Ví dụ 3. Khử căn thức</h3>
+<p>Giải \(\sqrt{x+16}-\sqrt{x}=2\). Điều kiện: \(x\ge0\). Chuyển căn thứ hai sang vế phải: \(\sqrt{x+16}=2+\sqrt{x}\). Bình phương được \(x+16=x+4+4\sqrt{x}\), nên \(\sqrt{x}=3\) và \(x=9\). Kiểm tra: \(5-3=2\).</p>
+</article>
+<article class="vt-box vt-question sg-example"><h3>Ví dụ 4. Phân thức và nghiệm bị loại khi rút gọn</h3>
+<p>Giải \(\frac{x^2-9}{x-3}=8\). Loại \(x=3\). Trên miền xác định, \(x+3=8\), suy ra \(x=5\), thỏa mãn điều kiện. Nếu vế phải bằng \(6\), nghiệm ứng viên \(x=3\) bị loại, nên phương trình vô nghiệm.</p>
+</article>
+<article class="vt-box vt-question sg-practice"><h3>Bài tự luyện</h3>
+<ol>
+<li>Với giá trị thực nào của \(k\) thì \(kx^2-4x+1=0\) có đúng một nghiệm thực? Xét cả trường hợp phương trình bậc nhất.</li>
+<li>Giải \(|x-2|+|x+3|=7\).</li>
+<li>Giải \(\sqrt{2x+3}=x\).</li>
+</ol>
+</article>
+<details class="vt-box vt-solution"><summary>Kiểm tra lời giải của em</summary>
+<ol>
+<li>Nếu \(k=0\), phương trình bậc nhất có nghiệm \(1/4\). Nếu \(k\ne0\), cần \(16-4k=0\), suy ra \(k=4\). Vậy \(\boxed{k=0,4}\).</li>
+<li>Khi \(x\lt -3\), vế trái là \(-2x-1\), suy ra \(x=-4\). Giữa \(-3\) và \(2\), vế trái luôn bằng \(5\), nên vô nghiệm. Khi \(x\gt 2\), biểu thức là \(2x+1\), suy ra \(x=3\). Cả hai nghiệm đều thỏa mãn: \(\boxed{-4,3}\).</li>
+<li>Điều kiện \(x\ge0\). Bình phương được \(x^2-2x-3=(x-3)(x+1)=0\). Loại \(-1\); với \(x=3\) ta có \(\sqrt9=3\). Đáp án \(\boxed{3}\).</li>
+</ol>
+</details></div></section>
+<section id="ch26" class="vt-unit"><div data-en hidden lang="en"><h2>26  ·  Systems of Equations</h2>
+<article class="vt-box vt-theory"><h3>A. Choose the method deliberately</h3>
+<div class="vt-scroll" tabindex="0" role="region" aria-label="Mathematical table"><table class="sg-table">
+<thead>
+<tr><th scope="col">Signal</th><th scope="col">Strategy</th></tr>
+</thead><tbody>
+<tr><td>Matching coefficients</td><td>Add or subtract; scale equations only if needed.</td></tr>
+<tr><td>A variable already isolated</td><td>Substitute into the other equation.</td></tr>
+<tr><td>Asked for a combination</td><td>Combine equations directly to obtain it; avoid unnecessary solving.</td></tr>
+<tr><td>Several pairwise sums/products</td><td>Add equations; use a new variable for the common sum or product.</td></tr>
+<tr><td>Squares and nonnegative terms</td><td>Complete squares; a sum of real squares is zero only when each term is zero.</td></tr>
+<tr><td>Repeated nonlinear expression</td><td>Substitute an auxiliary variable and track its possible values.</td></tr>
+</tbody></table></div>
+</article>
+<article class="vt-box vt-theory"><h3>B. Nonlinear product systems</h3>
+<p>When \(xy=A\), \(yz=B\), \(zx=C\) and none is zero, multiply the three equations:</p>
+<div class="sg-math">\[
+(xyz)^2=ABC,\quad x^2=\frac{AC}{B},\quad
+y^2=\frac{AB}{C},\quad z^2=\frac{BC}{A}.
+\]</div>
+<p>For real solutions, check signs and all original equations; for positive variables, take positive square roots. If a product vanishes, handle the zero case separately. An expression \(xy+x+y\) becomes \((x+1)(y+1)-1\).</p>
+</article>
+<article class="vt-box vt-theory"><h3>C. Completing the square</h3>
+<div class="sg-math">\[
+x^2+bx=\left(x+\frac b2\right)^2-\frac{b^2}{4}.
+\]</div>
+<p>For example, \(x^2+y^2-4x+6y=-13\) becomes \((x-2)^2+(y+3)^2=0\), so the unique real pair is \((2,-3)\). If the right side were negative after rearranging, no real pair would exist. If positive, the equation alone generally describes infinitely many pairs.</p>
+</article>
+<article class="vt-box vt-theory"><h3>D. Word problems and modeling</h3>
+<p>Define variables with units. For a purchase, use total number and total cost. For work, if a worker takes \(t\) hours for one job, their rate is \(1/t\) jobs/hour. Independent simultaneous rates add if productivity is constant. For motion at constant speed, \(d=vt\); distinguish rates, times, and quantities. In mixtures, conserve total volume and amount of solute.</p>
+</article>
+<article class="vt-box vt-theory"><h3>E. Counting solutions</h3>
+<p>Elimination may produce an equation in one variable with multiple roots. Reconstruct the other variables, check all original constraints, and count ordered pairs (not just different individual values). If equations are dependent, check for infinitely many solutions instead of assuming uniqueness.</p>
+</article>
+<h2>26  ·  Worked examples and retrieval</h2>
+<article class="vt-box vt-question sg-example"><h3>Example 1. Obtain the target directly</h3>
+<p>If \(2x+5y=31\) and \(5x+2y=25\), find \(x+y\).</p>
+<p>Add the equations to obtain \(7(x+y)=56\), so \(x+y=8\). No need to calculate \(x\) or \(y\) separately.</p>
+</article>
+<article class="vt-box vt-question sg-example"><h3>Example 2. Pairwise products</h3>
+<p>Positive numbers \(a,b,c\) satisfy \(ab=15\), \(bc=35\), and \(ca=21\). Compute \(a^2+b^2+c^2\).</p>
+<div class="sg-math">\[
+ a^2=\frac{15\cdot21}{35}=9,\quad
+ b^2=\frac{15\cdot35}{21}=25,\quad
+ c^2=\frac{35\cdot21}{15}=49.
+\]</div>
+<p>The sum is \(83\). Check by reconstructing \((3,5,7)\).</p>
+</article>
+<article class="vt-box vt-question sg-example"><h3>Example 3. Combined work rates</h3>
+<p>A and B together complete a job in \(4\) hours, B and C in \(6\), and C and A in \(3\). What is the time if all three work together? Let rates be \(a,b,c\) jobs per hour. Adding yields</p>
+<div class="sg-math">\[
+2(a+b+c)=\frac14+\frac16+\frac13=\frac34,\quad a+b+c=\frac38.
+\]</div>
+<p>Time is \(1/(3/8)=8/3\) hours. The individual rates are positive: \(a=5/24\), \(b=1/24\), \(c=1/8\).</p>
+</article>
+<article class="vt-box vt-question sg-practice"><h3>Retrieval checks</h3>
+<ol>
+<li>Solve \(2p+q=13\), \(p+3q=14\).</li>
+<li>How many real ordered pairs satisfy \(x^2+y^2+6x-8y+25=0\)?</li>
+<li>A jar has \(18\) coins, each worth either \(5\) or \(20\) cents. Total value is \(225\) cents. How many \(20\)-cent coins are there?</li>
+</ol>
+</article>
+<details class="vt-box vt-solution"><summary>Check your reasoning</summary>
+<ol>
+<li>Substitute \(q=13-2p\) into the second equation: \(p+39-6p=14\), so \(p=5\), \(q=3\). Answer \(\boxed{(5,3)}\).</li>
+<li>Complete squares: \((x+3)^2+(y-4)^2=0\). Therefore the only pair is \((-3,4)\) and the count is \(\boxed{1}\).</li>
+<li>If all were \(5\) cents, total would be \(90\) cents. Each upgrade adds \(15\) cents, so \((225-90)/15=\boxed{9}\).</li>
+</ol>
+</details></div><div data-vi lang="vi"><h2>26. Hệ phương trình</h2>
+<article class="vt-box vt-theory"><h3>A. Lựa chọn phương pháp có chủ đích</h3>
+<div class="vt-scroll" tabindex="0" role="region" aria-label="Bảng kiến thức"><table class="sg-table">
+<thead>
+<tr><th scope="col">Dấu hiệu</th><th scope="col">Chiến lược</th></tr>
+</thead><tbody>
+<tr><td>Các hệ số trùng nhau</td><td>Cộng hoặc trừ; chỉ nhân phương trình với hệ số khi cần.</td></tr>
+<tr><td>Đã cô lập một ẩn</td><td>Thế vào phương trình còn lại.</td></tr>
+<tr><td>Đề hỏi một tổ hợp</td><td>Kết hợp trực tiếp các phương trình để thu được tổ hợp đó; tránh giải thừa.</td></tr>
+<tr><td>Nhiều tổng hoặc tích từng cặp</td><td>Cộng các phương trình; đặt ẩn phụ cho tổng hoặc tích chung.</td></tr>
+<tr><td>Bình phương và các số hạng không âm</td><td>Hoàn thành bình phương; tổng các bình phương thực bằng 0 khi và chỉ khi từng số hạng bằng 0.</td></tr>
+<tr><td>Biểu thức phi tuyến lặp lại</td><td>Đặt ẩn phụ và theo dõi các giá trị có thể nhận.</td></tr>
+</tbody></table></div>
+</article>
+<article class="vt-box vt-theory"><h3>B. Hệ phương trình tích phi tuyến</h3>
+<p>Khi \(xy=A\), \(yz=B\), \(zx=C\) và không tích nào bằng 0, nhân ba phương trình:</p>
+<div class="sg-math">\[
+(xyz)^2=ABC,\quad x^2=\frac{AC}{B},\quad
+y^2=\frac{AB}{C},\quad z^2=\frac{BC}{A}.
+\]</div>
+<p>Đối với nghiệm thực, kiểm tra dấu và mọi phương trình ban đầu; với biến dương, chọn căn bậc hai dương. Nếu một tích bằng 0, xét riêng trường hợp đó. Biểu thức \(xy+x+y\) trở thành \((x+1)(y+1)-1\).</p>
+</article>
+<article class="vt-box vt-theory"><h3>C. Hoàn thành bình phương</h3>
+<div class="sg-math">\[
+x^2+bx=\left(x+\frac b2\right)^2-\frac{b^2}{4}.
+\]</div>
+<p>Ví dụ, \(x^2+y^2-4x+6y=-13\) trở thành \((x-2)^2+(y+3)^2=0\), nên cặp nghiệm thực duy nhất là \((2,-3)\). Nếu sau biến đổi vế phải âm, không có cặp nghiệm thực. Nếu vế phải dương, một phương trình như vậy thường có vô số cặp nghiệm.</p>
+</article>
+<article class="vt-box vt-theory"><h3>D. Bài toán thực tế và mô hình hóa</h3>
+<p>Xác định các biến kèm đơn vị. Bài toán mua hàng dùng tổng số lượng và tổng chi phí. Bài toán công việc: nếu một người cần \(t\) giờ để hoàn thành công việc thì năng suất là \(1/t\) công việc/giờ. Năng suất của các người làm việc độc lập được cộng khi năng suất không đổi. Chuyển động đều: \(d=vt\); phân biệt tốc độ, thời gian và đại lượng. Với bài toán pha trộn, bảo toàn thể tích tổng và lượng chất tan.</p>
+</article>
+<article class="vt-box vt-theory"><h3>E. Đếm số nghiệm</h3>
+<p>Phương pháp khử có thể cho phương trình một ẩn có nhiều nghiệm. Khôi phục các biến còn lại, kiểm tra các điều kiện ban đầu và đếm các cặp có thứ tự (không chỉ đếm các giá trị riêng lẻ). Nếu các phương trình phụ thuộc nhau, xét khả năng vô số nghiệm thay vì giả sử nghiệm duy nhất.</p>
+</article>
+<h2>Ví dụ có lời giải và tự luyện</h2>
+<article class="vt-box vt-question sg-example"><h3>Ví dụ 1. Tính trực tiếp đại lượng cần tìm</h3>
+<p>Nếu \(2x+5y=31\) và \(5x+2y=25\), tìm \(x+y\).</p>
+<p>Cộng hai phương trình được \(7(x+y)=56\), nên \(x+y=8\). Không cần tính riêng \(x\) hoặc \(y\).</p>
+</article>
+<article class="vt-box vt-question sg-example"><h3>Ví dụ 2. Tích từng cặp</h3>
+<p>Các số dương \(a,b,c\) thỏa mãn \(ab=15\), \(bc=35\) và \(ca=21\). Tính \(a^2+b^2+c^2\).</p>
+<div class="sg-math">\[
+ a^2=\frac{15\cdot21}{35}=9,\quad
+ b^2=\frac{15\cdot35}{21}=25,\quad
+ c^2=\frac{35\cdot21}{15}=49.
+\]</div>
+<p>Tổng bằng \(83\). Kiểm tra bằng cách khôi phục bộ \((3,5,7)\).</p>
+</article>
+<article class="vt-box vt-question sg-example"><h3>Ví dụ 3. Năng suất làm chung</h3>
+<p>A và B cùng làm xong công việc trong \(4\) giờ, B và C trong \(6\) giờ, C và A trong \(3\) giờ. Nếu cả ba cùng làm thì cần bao lâu? Gọi năng suất tương ứng là \(a,b,c\) công việc/giờ. Cộng các phương trình:</p>
+<div class="sg-math">\[
+2(a+b+c)=\frac14+\frac16+\frac13=\frac34,\quad a+b+c=\frac38.
+\]</div>
+<p>Thời gian là \(1/(3/8)=8/3\) giờ. Các năng suất riêng đều dương: \(a=5/24\), \(b=1/24\), \(c=1/8\).</p>
+</article>
+<article class="vt-box vt-question sg-practice"><h3>Bài tự luyện</h3>
+<ol>
+<li>Giải hệ \(2p+q=13\), \(p+3q=14\).</li>
+<li>Có bao nhiêu cặp số thực có thứ tự thỏa mãn \(x^2+y^2+6x-8y+25=0\)?</li>
+<li>Một lọ có \(18\) đồng xu, mỗi đồng trị giá \(5\) hoặc \(20\) cent. Tổng giá trị là \(225\) cent. Có bao nhiêu đồng xu loại \(20\) cent?</li>
+</ol>
+</article>
+<details class="vt-box vt-solution"><summary>Kiểm tra lời giải của em</summary>
+<ol>
+<li>Thế \(q=13-2p\) vào phương trình thứ hai: \(p+39-6p=14\), nên \(p=5\), \(q=3\). Đáp án \(\boxed{(5,3)}\).</li>
+<li>Hoàn thành bình phương: \((x+3)^2+(y-4)^2=0\). Do đó cặp duy nhất là \((-3,4)\) và số cặp bằng \(\boxed{1}\).</li>
+<li>Nếu tất cả đều là loại \(5\) cent, tổng giá trị là \(90\) cent. Mỗi lần thay một đồng nhỏ bằng đồng lớn tăng thêm \(15\) cent, nên \((225-90)/15=\boxed{9}\).</li>
+</ol>
+</details></div></section>
+<section id="ch27" class="vt-unit"><div data-en hidden lang="en"><h2>27  ·  Sum and Products of Roots</h2>
+<article class="vt-box vt-theory"><h3>A. Vieta's theorem</h3>
+<p>For \(ax^2+bx+c=0\), \(a\ne0\), whose roots are \(r,s\) (counting multiplicity),</p>
+<div class="sg-math">\[
+S=r+s=-\frac ba,\qquad P=rs=\frac ca.
+\]</div>
+<p>This follows from \(a(x-r)(x-s)=ax^2-a(r+s)x+ars\). Conversely, numbers with sum \(S\) and product \(P\) solve \(t^2-St+P=0\). For real numbers to exist, \(S^2-4P\ge0\).</p>
+</article>
+<article class="vt-box vt-theory"><h3>B. Essential symmetric identities</h3>
+<div class="sg-math">\[
+\begin{array}{rlrl}
+r^2+s^2&amp;=S^2-2P,&amp; r^3+s^3&amp;=S^3-3PS,\\
+(r-s)^2&amp;=S^2-4P,&amp; r^2s+rs^2&amp;=PS,\\
+r^4+s^4&amp;=(S^2-2P)^2-2P^2,&amp;
+\frac1r+\frac1s&amp;=\frac SP\quad(P\ne0).
+\end{array}
+\]</div>
+<p>For a symmetric pair of equations, set \(S=x+y\), \(P=xy\), express equations in \(S,P\), solve for them, and reconstruct \(x,y\) with the converse. Count both orders only when the roots are distinct.</p>
+</article>
+<article class="vt-box vt-theory"><h3>C. Cubics and higher degrees</h3>
+<p>If \(a,b,c\) are roots of \(t^3-At^2+Bt-C=0\), then</p>
+<div class="sg-math">\[
+a+b+c=A,\quad ab+bc+ca=B,\quad abc=C.
+\]</div>
+<p>Useful consequences are \(a^2+b^2+c^2=A^2-2B\), \(a^3+b^3+c^3=A^3-3AB+3C\), and \(a^2b^2+b^2c^2+c^2a^2=B^2-2AC\). For a monic polynomial of degree \(n\), coefficients alternate signs of elementary symmetric sums: \(t^n-e_1t^{n-1}+e_2t^{n-2}-\cdots+(-1)^ne_n\). Divide by the leading coefficient first if nonmonic.</p>
+</article>
+<article class="vt-box vt-theory"><h3>D. Parameter conditions and constructed roots</h3>
+<p>If a quadratic has positive real roots, require \(S\gt 0\), \(P\gt 0\), and \(\Delta\ge0\). Opposite signs require \(P\lt 0\). Distinct real roots require \(\Delta\gt 0\). When roots are transformed (e.g. \(r+1,s+1\) or \(1/r,1/s\)), find their new sum and product instead of solving for the old roots.</p>
+</article>
+<aside class="vt-box vt-pitfall"><strong>Common traps:</strong> signs alternate; coefficient ratios matter for nonmonic polynomials; Vieta identities alone do not guarantee real or positive roots. Never take \(\sqrt{(r-s)^2}\) as \(r-s\) without considering order.</aside>
+<h2>27  ·  Worked examples and retrieval</h2>
+<article class="vt-box vt-question sg-example"><h3>Example 1. Shifted roots</h3>
+<p>The roots of \(2t^2-8t+3=0\) are \(a,b\). Find the monic quadratic whose roots are \(a+2,b+2\).</p>
+<p>Vieta: \(a+b=4\), \(ab=3/2\). The new sum is \(8\) and product is \(ab+2(a+b)+4=27/2\). Thus the equation is \(u^2-8u+27/2=0\).</p>
+</article>
+<article class="vt-box vt-question sg-example"><h3>Example 2. Symmetric system</h3>
+<p>Find all real ordered pairs with \(x+y=9\) and \(x^2+y^2=45\). Then \(2xy=9^2-45=36\), so \(xy=18\). The quadratic \(t^2-9t+18=(t-3)(t-6)\) has roots \(3,6\). Hence the pairs are \((3,6)\) and \((6,3)\).</p>
+</article>
+<article class="vt-box vt-question sg-example"><h3>Example 3. Cubic symmetric sums</h3>
+<p>The roots of \(t^3-7t^2+14t-8=0\) are \(u,v,w\). Find \(u^3+v^3+w^3\). With \(A=7\), \(B=14\), \(C=8\), we obtain \(343-3(7)(14)+3(8)=73\). Check: roots \(1,2,4\) have cubes summing to \(73\).</p>
+</article>
+<article class="vt-box vt-question sg-example"><h3>Example 4. Parameter and repeated roots</h3>
+<p>For which positive \(m\) does \(t^2-mt+16=0\) have equal real roots? The discriminant is \(m^2-64\), so \(m=8\). The repeated root is \(4\). If two distinct positive roots were required, use \(m\gt 8\) instead.</p>
+</article>
+<article class="vt-box vt-question sg-practice"><h3>Retrieval checks</h3>
+<ol>
+<li>Roots \(a,b\) satisfy \(3t^2-12t+5=0\). Find \(a^2+b^2\).</li>
+<li>Positive reals \(x,y\) have \(xy=12\), \(x+y=7\). Find \(|x-y|\).</li>
+<li>The roots of \(t^3-5t^2+6t-1=0\) are \(a,b,c\). Find \(a^2b^2+b^2c^2+c^2a^2\).</li>
+</ol>
+</article>
+<details class="vt-box vt-solution"><summary>Check your reasoning</summary>
+<ol>
+<li>\(S=4,P=5/3\); \(16-10/3=\boxed{38/3}\).</li>
+<li>Squared difference is \(49-48=1\), so absolute value is \(\boxed{1}\).</li>
+<li>\(A=5,B=6,C=1\); \(B^2-2AC=36-10=\boxed{26}\).</li>
+</ol>
+</details></div><div data-vi lang="vi"><h2>27. Tổng và tích các nghiệm</h2>
+<article class="vt-box vt-theory"><h3>A. Định lý Viète</h3>
+<p>Cho phương trình \(ax^2+bx+c=0\), \(a\ne0\), có hai nghiệm \(r,s\) (tính cả bội nghiệm),</p>
+<div class="sg-math">\[
+S=r+s=-\frac ba,\qquad P=rs=\frac ca.
+\]</div>
+<p>Điều này suy ra từ \(a(x-r)(x-s)=ax^2-a(r+s)x+ars\). Ngược lại, hai số có tổng \(S\) và tích \(P\) là nghiệm của \(t^2-St+P=0\). Để tồn tại các số thực, cần \(S^2-4P\ge0\).</p>
+</article>
+<article class="vt-box vt-theory"><h3>B. Các hằng đẳng thức đối xứng quan trọng</h3>
+<div class="sg-math">\[
+\begin{array}{rlrl}
+r^2+s^2&amp;=S^2-2P,&amp; r^3+s^3&amp;=S^3-3PS,\\
+(r-s)^2&amp;=S^2-4P,&amp; r^2s+rs^2&amp;=PS,\\
+r^4+s^4&amp;=(S^2-2P)^2-2P^2,&amp;
+\frac1r+\frac1s&amp;=\frac SP\quad(P\ne0).
+\end{array}
+\]</div>
+<p>Với một hệ hai phương trình đối xứng, đặt \(S=x+y\), \(P=xy\), biểu diễn các phương trình theo \(S,P\), giải hệ mới rồi khôi phục \(x,y\) bằng định lý Viète đảo. Chỉ đếm hai thứ tự khác nhau nếu hai nghiệm phân biệt.</p>
+</article>
+<article class="vt-box vt-theory"><h3>C. Phương trình bậc ba và bậc cao hơn</h3>
+<p>Nếu \(a,b,c\) là các nghiệm của \(t^3-At^2+Bt-C=0\), thì</p>
+<div class="sg-math">\[
+a+b+c=A,\quad ab+bc+ca=B,\quad abc=C.
+\]</div>
+<p>Các hệ quả hữu ích gồm \(a^2+b^2+c^2=A^2-2B\), \(a^3+b^3+c^3=A^3-3AB+3C\) và \(a^2b^2+b^2c^2+c^2a^2=B^2-2AC\). Với đa thức bậc \(n\) có hệ số cao nhất bằng 1, các hệ số lần lượt là tổng đối xứng sơ cấp với dấu luân phiên: \(t^n-e_1t^{n-1}+e_2t^{n-2}-\cdots+(-1)^ne_n\). Nếu hệ số cao nhất khác 1, trước hết chia cho hệ số đó.</p>
+</article>
+<article class="vt-box vt-theory"><h3>D. Điều kiện tham số và xây dựng nghiệm mới</h3>
+<p>Nếu phương trình bậc hai có hai nghiệm thực dương, cần \(S\gt 0\), \(P\gt 0\) và \(\Delta\ge0\). Hai nghiệm trái dấu khi \(P\lt 0\). Hai nghiệm thực phân biệt cần \(\Delta\gt 0\). Khi biến đổi nghiệm (chẳng hạn \(r+1,s+1\) hoặc \(1/r,1/s\)), tính tổng và tích mới thay vì giải tìm nghiệm cũ.</p>
+</article>
+<aside class="vt-box vt-pitfall">Lỗi thường gặp: các dấu luân phiên; phải dùng tỷ số hệ số khi hệ số cao nhất không bằng 1; chỉ các hệ thức Viète chưa đảm bảo nghiệm thực hoặc nghiệm dương. Không đồng nhất \(\sqrt{(r-s)^2}\) với \(r-s\) khi chưa xét thứ tự hai nghiệm.</aside>
+<h2>Ví dụ có lời giải và tự luyện</h2>
+<article class="vt-box vt-question sg-example"><h3>Ví dụ 1. Dịch chuyển nghiệm</h3>
+<p>Các nghiệm của \(2t^2-8t+3=0\) là \(a,b\). Tìm phương trình bậc hai có hệ số cao nhất bằng 1 với các nghiệm \(a+2,b+2\).</p>
+<p>Theo Viète: \(a+b=4\), \(ab=3/2\). Tổng mới là \(8\) và tích mới là \(ab+2(a+b)+4=27/2\). Vậy phương trình là \(u^2-8u+27/2=0\).</p>
+</article>
+<article class="vt-box vt-question sg-example"><h3>Ví dụ 2. Hệ đối xứng</h3>
+<p>Tìm tất cả cặp số thực có thứ tự thỏa mãn \(x+y=9\) và \(x^2+y^2=45\). Khi đó \(2xy=9^2-45=36\), nên \(xy=18\). Phương trình bậc hai \(t^2-9t+18=(t-3)(t-6)\) có nghiệm \(3,6\). Do đó các cặp là \((3,6)\) và \((6,3)\).</p>
+</article>
+<article class="vt-box vt-question sg-example"><h3>Ví dụ 3. Tổng đối xứng bậc ba</h3>
+<p>Các nghiệm của \(t^3-7t^2+14t-8=0\) là \(u,v,w\). Tìm \(u^3+v^3+w^3\). Với \(A=7\), \(B=14\), \(C=8\), ta được \(343-3(7)(14)+3(8)=73\). Kiểm tra: các nghiệm \(1,2,4\) có tổng lập phương bằng \(73\).</p>
+</article>
+<article class="vt-box vt-question sg-example"><h3>Ví dụ 4. Tham số và nghiệm kép</h3>
+<p>Với số dương \(m\) nào thì \(t^2-mt+16=0\) có nghiệm kép thực? Biệt thức là \(m^2-64\), suy ra \(m=8\). Nghiệm kép bằng \(4\). Nếu yêu cầu hai nghiệm dương phân biệt thì cần \(m\gt 8\).</p>
+</article>
+<article class="vt-box vt-question sg-practice"><h3>Bài tự luyện</h3>
+<ol>
+<li>Các nghiệm \(a,b\) thỏa mãn \(3t^2-12t+5=0\). Tính \(a^2+b^2\).</li>
+<li>Hai số thực dương \(x,y\) thỏa mãn \(xy=12\), \(x+y=7\). Tính \(|x-y|\).</li>
+<li>Các nghiệm của \(t^3-5t^2+6t-1=0\) là \(a,b,c\). Tính \(a^2b^2+b^2c^2+c^2a^2\).</li>
+</ol>
+</article>
+<details class="vt-box vt-solution"><summary>Kiểm tra lời giải của em</summary>
+<ol>
+<li>\(S=4,P=5/3\); \(16-10/3=\boxed{38/3}\).</li>
+<li>Bình phương của hiệu bằng \(49-48=1\), do đó trị tuyệt đối của hiệu là \(\boxed{1}\).</li>
+<li>\(A=5,B=6,C=1\); \(B^2-2AC=36-10=\boxed{26}\).</li>
+</ol>
+</details></div></section>
+<section id="ch28" class="vt-unit"><div data-en hidden lang="en"><h2>28  ·  Solid Geometry</h2>
+<article class="vt-box vt-theory"><h3>A. Formula sheet</h3>
+<div class="vt-scroll" tabindex="0" role="region" aria-label="Mathematical table"><table class="sg-table">
+<thead>
+<tr><th scope="col">Solid</th><th scope="col">Volume</th><th scope="col">Total surface area</th></tr>
+</thead><tbody>
+<tr><td>Box (\(a,b,c\))</td><td>\(abc\)</td><td>\(2(ab+bc+ca)\)</td></tr>
+<tr><td>Cube (\(a\))</td><td>\(a^3\)</td><td>\(6a^2\)</td></tr>
+<tr><td>Cylinder (\(r,h\))</td><td>\(\pi r^2h\)</td><td>\(2\pi r(h+r)\)</td></tr>
+<tr><td>Pyramid (base \(B\), altitude \(h\))</td><td>\(Bh/3\)</td><td>base plus triangular faces</td></tr>
+<tr><td>Cone (\(r,h\))</td><td>\(\pi r^2h/3\)</td><td>\(\pi r(r+\ell)\), \(\ell=\sqrt{r^2+h^2}\)</td></tr>
+<tr><td>Sphere (\(r\))</td><td>\(4\pi r^3/3\)</td><td>\(4\pi r^2\)</td></tr>
+<tr><td>Regular tetrahedron (\(a\))</td><td>\(\sqrt2\,a^3/12\)</td><td>\(\sqrt3\,a^2\)</td></tr>
+<tr><td>Regular octahedron (\(a\))</td><td>\(\sqrt2\,a^3/3\)</td><td>\(2\sqrt3\,a^2\)</td></tr>
+</tbody></table></div>
+</article>
+<article class="vt-box vt-theory"><h3>B. Cross sections, distances and similarity</h3>
+<p>For a box the space diagonal is \(d=\sqrt{a^2+b^2+c^2}\) and the sum of all edges is \(4(a+b+c)\). Its surface area is \((a+b+c)^2-d^2\). Any point-to-point distance in a box follows from three perpendicular coordinate changes. A regular tetrahedron has altitude \(a\sqrt{2/3}\). Draw the actual shape of a planar section before calculating its area.</p>
+<figure class="sg-figure"><svg viewBox="0 0 620 270" role="img" aria-label="Rectangular box with diagonal d, and right circular cone with radius r, altitude h, slant height l"><g stroke="#173d38" stroke-width="2" fill="none"><path d="M42 191H215L270 148V25L97 25L42 68V191M42 68H215L270 25M215 68V191"/><path d="M42 191L97 148H270M97 148V25" stroke-dasharray="6 5"/><path d="M42 191L270 25" stroke="#a7814d" stroke-width="3"/><path d="M385 192L472 38L559 192"/><path d="M385 192A87 19 0 0 0 559 192"/><path d="M385 192A87 19 0 0 1 559 192" stroke-dasharray="6 5"/><path d="M472 38V192" stroke="#285f56" stroke-dasharray="6 5"/><path d="M472 192H559" stroke="#285f56"/></g><g font-size="17" fill="#173d38"><text x="122" y="212">a</text><text x="247" y="181">b</text><text x="276" y="90">c</text><text x="145" y="96" fill="#896320">d</text><text x="480" y="116">h</text><text x="512" y="183">r</text><text x="534" y="116">ℓ</text></g></svg><figcaption>Box: three perpendicular lengths and a space diagonal; cone: altitude, radius and slant height.</figcaption></figure>
+</article>
+<article class="vt-box vt-theory"><h3>C. Scale, frustums and tangency</h3>
+<p>Under linear scale \(k\), areas scale as \(k^2\) and volumes as \(k^3\). A cone frustum with height \(h\) and radii \(R,r\) has volume \(\pi h(R^2+Rr+r^2)/3\). A similar-base pyramid frustum has volume \(h(B_1+\sqrt{B_1B_2}+B_2)/3\). Derive these by subtracting the smaller solid. A spherical cap of height \(h\) on a sphere of radius \(R\) has volume \(\pi h^2(R-h/3)\), or \(\pi h(3a^2+h^2)/6\) for base radius \(a\). A sphere's great-circle area is \(\pi R^2\), not \(4\pi R^2\). When finding distances between skew edges, seek a segment perpendicular to both lines, often by projecting them onto an appropriate plane. Check whether the perpendicular feet actually lie on the segments.</p>
+</article>
+<h2>28  ·  Worked examples and retrieval</h2>
+<article class="vt-box vt-question sg-example"><h3>Example 1. Cone from a sector</h3>
+<p>A sector of radius \(15\) and angle \(144^\circ\) is rolled into a cone. Find its volume. The sector radius becomes slant height \(\ell=15\). Arc length equals \(2\pi r\):</p>
+<div class="sg-math">\[
+2\pi r=\frac{144}{360}(2\pi\cdot15),\quad r=6.
+\]</div>
+<p>Altitude \(\sqrt{15^2-6^2}=3\sqrt{21}\), hence \(V=\pi(36)(3\sqrt{21})/3=36\pi\sqrt{21}\).</p>
+</article>
+<article class="vt-box vt-question sg-example"><h3>Example 2. Three-dimensional points and sections</h3>
+<p>A cube of side \(8\) has a vertex at the origin with edges along positive coordinate axes. Cut by the plane \(x+y+z=8\). The section has vertices \((8,0,0),(0,8,0),(0,0,8)\): an equilateral triangle of side \(8\sqrt2\), so its area is \(\sqrt3(8\sqrt2)^2/4=32\sqrt3\). The corner pyramid has volume \((8^2/2)\cdot8/3=256/3\), one-sixth of the cube.</p>
+<figure class="sg-figure"><svg viewBox="0 0 620 310" role="img" aria-label="The section x+y+z=8 is an equilateral triangle with vertices on three positive axes"><g stroke="#285f56" stroke-width="2" fill="none"><path d="M245 200H549M245 200L65 280M245 200V22"/><path d="M549 200L538 193M549 200L538 207M65 280L72 267M65 280L79 282M245 22L238 34M245 22L252 34"/></g><path d="M487 200L93 267L245 61Z" fill="#c7ddd8" fill-opacity=".62" stroke="#285f56" stroke-width="2.6"/><g stroke="#285f56" stroke-width="1.7" stroke-dasharray="6 5"><path d="M245 200H487M245 200L93 267M245 200V61"/></g><g font-size="17" fill="#173d38"><text x="552" y="205">x</text><text x="48" y="293">y</text><text x="254" y="27">z</text><text x="252" y="218">O</text><text x="493" y="194">(8,0,0)</text><text x="20" y="256">(0,8,0)</text><text x="255" y="60">(0,0,8)</text></g></svg><figcaption>The plane \(x+y+z=8\) cuts out an equilateral triangle.</figcaption></figure>
+</article>
+<article class="vt-box vt-question sg-example"><h3>Example 3. Nested solids and tangent spheres</h3>
+<p>A sphere inscribed in a cube of side \(10\) has radius \(5\); it touches all six faces. The sphere/cube volume ratio is \((4\pi 5^3/3)/10^3=\pi/6\). For externally tangent spheres, center distance is the sum of radii; use these distances and a planar triangle to resolve heights.</p>
+</article>
+<article class="vt-box vt-question sg-practice"><h3>Retrieval checks</h3>
+<ol>
+<li>A rectangular box has edges \(2,3,6\). Find its space diagonal and surface area.</li>
+<li>A regular tetrahedron has edge length \(6\). Find its total area and volume.</li>
+<li>A plane parallel to the base of a pyramid passes halfway from apex to base. What fraction of the volume remains in the frustum?</li>
+</ol>
+</article>
+<details class="vt-box vt-solution"><summary>Check your reasoning</summary>
+<ol>
+<li>\(d=\sqrt{4+9+36}=\boxed{7}\); \(S=2(6+18+12)=\boxed{72}\).</li>
+<li>\(S=\sqrt3(6)^2=\boxed{36\sqrt3}\); \(V=\sqrt2(6)^3/12=\boxed{18\sqrt2}\).</li>
+<li>Removed similar pyramid scale \(1/2\), volume fraction \(1/8\). Remaining fraction: \(\boxed{7/8}\).</li>
+</ol>
+</details></div><div data-vi lang="vi"><h2>28. Hình học không gian</h2>
+<article class="vt-box vt-theory"><h3>A. Bảng công thức</h3>
+<div class="vt-scroll" tabindex="0" role="region" aria-label="Bảng kiến thức"><table class="sg-table">
+<thead>
+<tr><th scope="col">Khối hình</th><th scope="col">Thể tích</th><th scope="col">Diện tích toàn phần</th></tr>
+</thead><tbody>
+<tr><td>Hình hộp chữ nhật (\(a,b,c\))</td><td>\(abc\)</td><td>\(2(ab+bc+ca)\)</td></tr>
+<tr><td>Hình lập phương (\(a\))</td><td>\(a^3\)</td><td>\(6a^2\)</td></tr>
+<tr><td>Hình trụ (\(r,h\))</td><td>\(\pi r^2h\)</td><td>\(2\pi r(h+r)\)</td></tr>
+<tr><td>Hình chóp (diện tích đáy \(B\), chiều cao \(h\))</td><td>\(Bh/3\)</td><td>Diện tích đáy cộng diện tích các mặt bên tam giác</td></tr>
+<tr><td>Hình nón (\(r,h\))</td><td>\(\pi r^2h/3\)</td><td>\(\pi r(r+\ell)\), \(\ell=\sqrt{r^2+h^2}\)</td></tr>
+<tr><td>Hình cầu (\(r\))</td><td>\(4\pi r^3/3\)</td><td>\(4\pi r^2\)</td></tr>
+<tr><td>Tứ diện đều (\(a\))</td><td>\(\sqrt2\,a^3/12\)</td><td>\(\sqrt3\,a^2\)</td></tr>
+<tr><td>Bát diện đều (\(a\))</td><td>\(\sqrt2\,a^3/3\)</td><td>\(2\sqrt3\,a^2\)</td></tr>
+</tbody></table></div>
+</article>
+<article class="vt-box vt-theory"><h3>B. Mặt cắt, khoảng cách và đồng dạng</h3>
+<p>Với hình hộp chữ nhật, đường chéo không gian là \(d=\sqrt{a^2+b^2+c^2}\) và tổng độ dài các cạnh là \(4(a+b+c)\). Diện tích toàn phần là \((a+b+c)^2-d^2\). Khoảng cách giữa hai điểm bất kỳ trong hình hộp được suy ra từ độ chênh tọa độ theo ba phương vuông góc. Tứ diện đều có chiều cao \(a\sqrt{2/3}\). Hãy vẽ đúng hình dạng của mặt cắt phẳng trước khi tính diện tích.</p>
+<figure class="sg-figure"><svg viewBox="0 0 620 270" role="img" aria-label="Rectangular box with diagonal d, and right circular cone with radius r, altitude h, slant height l"><g stroke="#173d38" stroke-width="2" fill="none"><path d="M42 191H215L270 148V25L97 25L42 68V191M42 68H215L270 25M215 68V191"/><path d="M42 191L97 148H270M97 148V25" stroke-dasharray="6 5"/><path d="M42 191L270 25" stroke="#a7814d" stroke-width="3"/><path d="M385 192L472 38L559 192"/><path d="M385 192A87 19 0 0 0 559 192"/><path d="M385 192A87 19 0 0 1 559 192" stroke-dasharray="6 5"/><path d="M472 38V192" stroke="#285f56" stroke-dasharray="6 5"/><path d="M472 192H559" stroke="#285f56"/></g><g font-size="17" fill="#173d38"><text x="122" y="212">a</text><text x="247" y="181">b</text><text x="276" y="90">c</text><text x="145" y="96" fill="#896320">d</text><text x="480" y="116">h</text><text x="512" y="183">r</text><text x="534" y="116">ℓ</text></g></svg><figcaption>Hình hộp: ba kích thước vuông góc và đường chéo không gian; hình nón: chiều cao, bán kính và đường sinh.</figcaption></figure>
+</article>
+<article class="vt-box vt-theory"><h3>C. Tỷ lệ đồng dạng, khối cụt và tiếp xúc</h3>
+<p>Khi tỉ số độ dài là \(k\), diện tích thay đổi theo \(k^2\) và thể tích theo \(k^3\). Hình nón cụt có chiều cao \(h\), bán kính hai đáy \(R,r\), thể tích \(\pi h(R^2+Rr+r^2)/3\). Hình chóp cụt có hai đáy đồng dạng có thể tích \(h(B_1+\sqrt{B_1B_2}+B_2)/3\). Suy ra các công thức bằng cách trừ đi khối nhỏ hơn. Chỏm cầu cao \(h\) thuộc mặt cầu bán kính \(R\) có thể tích \(\pi h^2(R-h/3)\), hoặc \(\pi h(3a^2+h^2)/6\) với bán kính đáy \(a\). Diện tích hình tròn lớn của mặt cầu là \(\pi R^2\), không phải \(4\pi R^2\). Khi tìm khoảng cách giữa hai cạnh chéo nhau, tìm đoạn vuông góc với cả hai đường thẳng, thường bằng cách chiếu lên mặt phẳng thích hợp. Kiểm tra xem chân đường vuông góc có thực sự thuộc các đoạn thẳng hay không.</p>
+</article>
+<h2>Ví dụ có lời giải và tự luyện</h2>
+<article class="vt-box vt-question sg-example"><h3>Ví dụ 1. Tạo hình nón từ hình quạt</h3>
+<p>Một hình quạt bán kính \(15\) và góc ở tâm \(144^\circ\) được cuộn thành hình nón. Tìm thể tích. Bán kính hình quạt trở thành đường sinh \(\ell=15\). Độ dài cung bằng \(2\pi r\):</p>
+<div class="sg-math">\[
+2\pi r=\frac{144}{360}(2\pi\cdot15),\quad r=6.
+\]</div>
+<p>Chiều cao \(\sqrt{15^2-6^2}=3\sqrt{21}\), do đó \(V=\pi(36)(3\sqrt{21})/3=36\pi\sqrt{21}\).</p>
+</article>
+<article class="vt-box vt-question sg-example"><h3>Ví dụ 2. Tọa độ ba chiều và mặt cắt</h3>
+<p>Một hình lập phương cạnh \(8\) có một đỉnh tại gốc tọa độ, các cạnh theo chiều dương của các trục. Cắt bởi mặt phẳng \(x+y+z=8\). Mặt cắt có các đỉnh \((8,0,0),(0,8,0),(0,0,8)\): đó là tam giác đều cạnh \(8\sqrt2\), diện tích \(\sqrt3(8\sqrt2)^2/4=32\sqrt3\). Hình chóp ở góc có thể tích \((8^2/2)\cdot8/3=256/3\), bằng một phần sáu thể tích lập phương.</p>
+<figure class="sg-figure"><svg viewBox="0 0 620 310" role="img" aria-label="The section x+y+z=8 is an equilateral triangle with vertices on three positive axes"><g stroke="#285f56" stroke-width="2" fill="none"><path d="M245 200H549M245 200L65 280M245 200V22"/><path d="M549 200L538 193M549 200L538 207M65 280L72 267M65 280L79 282M245 22L238 34M245 22L252 34"/></g><path d="M487 200L93 267L245 61Z" fill="#c7ddd8" fill-opacity=".62" stroke="#285f56" stroke-width="2.6"/><g stroke="#285f56" stroke-width="1.7" stroke-dasharray="6 5"><path d="M245 200H487M245 200L93 267M245 200V61"/></g><g font-size="17" fill="#173d38"><text x="552" y="205">x</text><text x="48" y="293">y</text><text x="254" y="27">z</text><text x="252" y="218">O</text><text x="493" y="194">(8,0,0)</text><text x="20" y="256">(0,8,0)</text><text x="255" y="60">(0,0,8)</text></g></svg><figcaption>Mặt phẳng \(x+y+z=8\) tạo mặt cắt hình tam giác đều.</figcaption></figure>
+</article>
+<article class="vt-box vt-question sg-example"><h3>Ví dụ 3. Khối lồng nhau và các mặt cầu tiếp xúc</h3>
+<p>Hình cầu nội tiếp hình lập phương cạnh \(10\) có bán kính \(5\); nó tiếp xúc với cả sáu mặt. Tỷ số thể tích hình cầu/hình lập phương là \((4\pi 5^3/3)/10^3=\pi/6\). Với các mặt cầu tiếp xúc ngoài, khoảng cách giữa hai tâm bằng tổng bán kính; dùng các khoảng cách này và một tam giác phẳng để xác định chiều cao.</p>
+</article>
+<article class="vt-box vt-question sg-practice"><h3>Bài tự luyện</h3>
+<ol>
+<li>Hình hộp chữ nhật có các cạnh \(2,3,6\). Tìm độ dài đường chéo không gian và diện tích toàn phần.</li>
+<li>Tứ diện đều có độ dài cạnh \(6\). Tìm diện tích toàn phần và thể tích.</li>
+<li>Một mặt phẳng song song đáy của hình chóp đi qua trung điểm chiều cao tính từ đỉnh đến đáy. Hình chóp cụt còn lại chiếm bao nhiêu phần thể tích ban đầu?</li>
+</ol>
+</article>
+<details class="vt-box vt-solution"><summary>Kiểm tra lời giải của em</summary>
+<ol>
+<li>\(d=\sqrt{4+9+36}=\boxed{7}\); \(S=2(6+18+12)=\boxed{72}\).</li>
+<li>\(S=\sqrt3(6)^2=\boxed{36\sqrt3}\); \(V=\sqrt2(6)^3/12=\boxed{18\sqrt2}\).</li>
+<li>Hình chóp đồng dạng bị cắt bỏ có tỷ số \(1/2\), chiếm phần thể tích \(1/8\). Phần còn lại: \(\boxed{7/8}\).</li>
+</ol>
+</details></div></section>
+<section id="review" class="vt-unit"><div data-en hidden lang="en"><h2>Final review and error log</h2>
+<h3>Rapid recall: write each from memory</h3>
+<ol>
+<li>Divisor count and sum formulas, perfect-power divisor count.</li>
+<li>Quadratic discriminant; domain restrictions for radicals and fractions.</li>
+<li>Two elimination strategies and the complete-square identity.</li>
+<li>Quadratic/cubic Vieta identities and a symmetric expression.</li>
+<li>Surface areas and volumes; space diagonal; similarity scale factors.</li>
+</ol>
+<h3>Before the mock</h3>
+<div class="vt-scroll" tabindex="0" role="region" aria-label="Mathematical table"><table class="sg-table">
+<thead>
+<tr><th scope="col">Competency</th><th scope="col">Confident</th><th scope="col">Review</th></tr>
+</thead><tbody>
+<tr><td>Count restricted divisors from prime exponents</td><td>\(\square\)</td><td>\(\square\)</td></tr>
+<tr><td>Check all candidate roots against an original equation</td><td>\(\square\)</td><td>\(\square\)</td></tr>
+<tr><td>Solve an unfamiliar system using a valid method</td><td>\(\square\)</td><td>\(\square\)</td></tr>
+<tr><td>Evaluate symmetric expressions without solving for roots</td><td>\(\square\)</td><td>\(\square\)</td></tr>
+<tr><td>Convert a 3D problem into a relevant plane section</td><td>\(\square\)</td><td>\(\square\)</td></tr>
+</tbody></table></div>
+<h3>After the mock</h3>
+<p>Record the type of error and a concrete action. A correct guess is also a useful error-log entry. Use the five chapter scores from the Full Solutions to choose priority topics.</p>
+<div class="vt-scroll" tabindex="0" role="region" aria-label="Mathematical table"><table class="sg-table">
+<thead>
+<tr><th scope="col">Q</th><th scope="col">Error type</th><th scope="col">What I missed</th><th scope="col">What I will do next</th></tr>
+</thead><tbody>
+<tr class="sg-log-row"><td></td><td></td><td></td><td></td></tr>
+<tr class="sg-log-row"><td></td><td></td><td></td><td></td></tr>
+<tr class="sg-log-row"><td></td><td></td><td></td><td></td></tr>
+<tr class="sg-log-row"><td></td><td></td><td></td><td></td></tr>
+<tr class="sg-log-row"><td></td><td></td><td></td><td></td></tr>
+</tbody></table></div>
+<h3>Retest</h3>
+<p>Redo each missed question without assistance after one day. Then solve a new problem testing the same idea. A remembered answer does not establish mastery; a valid method on an unfamiliar problem is stronger evidence.</p></div><div data-vi lang="vi"><h2>Ôn tập cuối và nhật ký lỗi</h2>
+<h3>Nhớ nhanh: tự viết từng nội dung từ trí nhớ</h3>
+<ol>
+<li>Công thức đếm ước, tổng ước và đếm ước là lũy thừa hoàn chỉnh.</li>
+<li>Biệt thức bậc hai; điều kiện xác định của căn thức và phân thức.</li>
+<li>Hai chiến lược khử và hằng đẳng thức hoàn thành bình phương.</li>
+<li>Hệ thức Viète bậc hai/bậc ba và một biểu thức đối xứng.</li>
+<li>Diện tích toàn phần và thể tích; đường chéo không gian; tỷ số đồng dạng.</li>
+</ol>
+<h3>Trước khi thi thử</h3>
+<div class="vt-scroll" tabindex="0" role="region" aria-label="Bảng kiến thức"><table class="sg-table">
+<thead>
+<tr><th scope="col">Năng lực</th><th scope="col">Tự tin</th><th scope="col">Cần ôn</th></tr>
+</thead><tbody>
+<tr><td>Đếm ước có điều kiện từ số mũ nguyên tố</td><td>\(\square\)</td><td>\(\square\)</td></tr>
+<tr><td>Kiểm tra tất cả nghiệm ứng viên với phương trình gốc</td><td>\(\square\)</td><td>\(\square\)</td></tr>
+<tr><td>Giải hệ phương trình mới bằng phương pháp hợp lệ</td><td>\(\square\)</td><td>\(\square\)</td></tr>
+<tr><td>Tính biểu thức đối xứng mà không giải từng nghiệm</td><td>\(\square\)</td><td>\(\square\)</td></tr>
+<tr><td>Chuyển bài toán không gian thành mặt cắt phẳng thích hợp</td><td>\(\square\)</td><td>\(\square\)</td></tr>
+</tbody></table></div>
+<h3>Sau khi thi thử</h3>
+<p>Ghi loại lỗi và hành động khắc phục cụ thể. Một câu đoán đúng cũng nên được ghi lại. Dùng điểm theo năm chương trong phần lời giải đầy đủ để chọn chủ đề ưu tiên.</p>
+<div class="vt-scroll" tabindex="0" role="region" aria-label="Bảng kiến thức"><table class="sg-table">
+<thead>
+<tr><th scope="col">Câu</th><th scope="col">Loại lỗi</th><th scope="col">Điều chưa hiểu</th><th scope="col">Hành động tiếp theo</th></tr>
+</thead><tbody>
+<tr class="sg-log-row"><td></td><td></td><td></td><td></td></tr>
+<tr class="sg-log-row"><td></td><td></td><td></td><td></td></tr>
+<tr class="sg-log-row"><td></td><td></td><td></td><td></td></tr>
+<tr class="sg-log-row"><td></td><td></td><td></td><td></td></tr>
+<tr class="sg-log-row"><td></td><td></td><td></td><td></td></tr>
+</tbody></table></div>
+<h3>Kiểm tra lại</h3>
+<p>Tự làm lại mỗi câu sai sau một ngày, không xem trợ giúp. Sau đó giải bài mới kiểm tra cùng ý tưởng. Nhớ đáp án không chứng minh đã thành thạo; phương pháp hợp lệ trên một bài mới là minh chứng tốt hơn.</p></div></section>
+<p class="sg-top"><a href="#reader"><span data-en hidden lang="en">Back to top ↑</span><span data-vi lang="vi">Về đầu trang ↑</span></a></p>
+<footer><span data-en hidden lang="en">Original V-TALENT learning material; independent of MAA. The study sequence and worked examples are educational guidance, not a calibrated AMC assessment.</span><span data-vi lang="vi">Học liệu V-TALENT biên soạn độc lập, không liên kết chính thức với MAA. Lộ trình và bài tập dùng để ôn luyện, không phải công cụ đánh giá AMC đã được hiệu chuẩn.</span></footer></main>
+<script>
+(()=>{
+ const buttons={vi:document.getElementById('vi'),en:document.getElementById('en')};
+ const reader=document.getElementById('reader');let current='vi',queue=Promise.resolve();
+ function visibleMath(){return [...document.querySelectorAll('[data-'+current+']')].filter(x=>!x.hidden&&!x.closest('[hidden]'))}
+ function typeset(){
+  if(!window.MathJax?.startup?.promise)return;
+  queue=queue.catch(()=>{}).then(()=>MathJax.startup.promise).then(()=>MathJax.typesetPromise(visibleMath())).catch(e=>console.error('Math rendering:',e));
+ }
+ function setLang(l,update=true){
+  current=l;document.documentElement.lang=l;
+  document.querySelectorAll('[data-vi]').forEach(x=>x.hidden=l!=='vi');
+  document.querySelectorAll('[data-en]').forEach(x=>x.hidden=l!=='en');
+  for(const k of ['vi','en'])buttons[k].setAttribute('aria-pressed',String(k===l));
+  const url=new URL(location.href);if(update){url.searchParams.set('lang',l);history.replaceState(null,'',url)}
+  const back=new URL('index.html',location.href);back.searchParams.set('lang',l);document.getElementById('back').href=back.href;
+  typeset();
+ }
+ buttons.vi.addEventListener('click',()=>setLang('vi'));buttons.en.addEventListener('click',()=>setLang('en'));
+ document.getElementById('size').addEventListener('change',e=>{reader.dataset.size=e.target.value});
+ document.getElementById('print').addEventListener('click',()=>window.print());
+ document.querySelectorAll('details').forEach(x=>x.addEventListener('toggle',()=>{if(x.open&&!x.closest('[hidden]'))typeset()}));
+ setLang(new URLSearchParams(location.search).get('lang')==='en'?'en':'vi');
+ window.addEventListener('load',typeset);
+})();
+</script></body></html>
