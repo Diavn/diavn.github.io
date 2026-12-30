@@ -24,7 +24,7 @@ for kind,source in sources.items():
     source_sections=re.split(r"(?=\\pg\{)",original)[1:]
     expected=source_sections[1:] # cover remains in original downloadable files
     actual=[]
-    for p in sorted(web.glob(f"{kind}-*.html")):
+    for p in sorted(web.glob(f"{kind}-??.html")):
         text=p.read_text()
         sections=[html.unescape(x) for x in re.findall(r"<summary>Exact original LaTeX / LaTeX gốc</summary><pre>([\s\S]*?)</pre>",text)]
         actual.extend(sections)
@@ -35,10 +35,29 @@ for kind,source in sources.items():
         assert len(diagrams)==sum(x.count(r"\begin{tikzpicture}") for x in sections),p
         assert all((web/x).is_file() for x in diagrams)
         tot["figures"]+=len(diagrams)
-        ids=set(re.findall(r'\bid="([^"]+)"',text))
+        id_list=re.findall(r'\bid="([^"]+)"',text)
+        ids=set(id_list)
+        assert len(id_list)==len(ids),(p,"duplicate IDs")
+        section_ids=re.findall(r'<article class="page" id="([^"]+)"',text)
+        toc=re.search(r'<nav aria-label="Contents">([\s\S]*?)</nav>',text)[1]
+        assert re.findall(r'href="#([^"]+)"',toc)==section_ids,(p,"TOC targets")
         assert all(a in ids for a in re.findall(r'href="#([^"]+)"',text)),p
     assert actual==expected,(kind,len(actual),len(expected))
 assert tot=={"sections":324,"math":3014,"figures":179},tot
+for kind, n_sections, n_math in (("guide",17,129),("workbook",12,8)):
+    en=(web/f"{kind}-02.html").read_text()
+    vi=(web/f"{kind}-02-vi.html").read_text()
+    extract=lambda x:[html.unescape(t) for t in re.findall(r'data-tex="([^"]*)"',x)]
+    assert len(extract(vi))==n_math and extract(vi)==extract(en),kind
+    section_ids=re.findall(r'<article class="page" id="([^"]+)"',vi)
+    assert len(section_ids)==n_sections,kind
+    ids=re.findall(r'\bid="([^"]+)"',vi)
+    assert len(ids)==len(set(ids)),kind
+    toc=re.search(r'<nav aria-label="Mục lục">([\s\S]*?)</nav>',vi)[1]
+    assert re.findall(r'href="#([^"]+)"',toc)==section_ids,kind
+    assert all(a in ids for a in re.findall(r'href="#([^"]+)"',vi)),kind
+    assert f'href="{kind}-02-vi.html"' in en and f'href="{kind}-02.html"' in vi
+    tot["vi_sections"]+=n_sections;tot["vi_math"]+=n_math
 class Quiet(SimpleHTTPRequestHandler):
     def log_message(self,*args):pass
 server=ThreadingHTTPServer(("127.0.0.1",0),Quiet)
@@ -60,10 +79,18 @@ try:
                 assert page.goto(base+p.name,wait_until="domcontentloaded").ok
                 assert page.locator("article.page").count()>0
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),(p,width)
-                assert page.locator("article.page details summary").first.is_visible()
+                if not p.name.endswith("-vi.html"):
+                    assert page.locator("article.page details summary").first.is_visible()
                 if p.name=="guide-02.html":
-                    assert page.locator("section[lang=vi]").count()==1
+                    assert page.locator('a[href="guide-02-vi.html"]').first.is_visible()
                     page.screenshot(path=str(out/f"cambridge-{width}.png"))
+                if p.name=="guide-02-vi.html":
+                    assert page.locator("article.page").count()==17
+                    page.locator('nav[aria-label="Mục lục"] a[href="#p17"]').click()
+                    assert page.evaluate("location.hash")== "#p17"
+                    page.screenshot(path=str(out/f"cambridge-vi-{width}.png"))
+                if p.name=="workbook-02-vi.html":
+                    assert page.locator("textarea").count()==11
             assert not errors,errors
         browser.close()
 finally:server.shutdown()

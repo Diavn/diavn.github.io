@@ -6,6 +6,9 @@ on:
       - 'truongchuyen/tools/cambridge_v21_figures.py'
       - 'truongchuyen/tests/cambridge_v21_qa.py'
       - '.github/workflows/book-studio-v21.yml'
+concurrency:
+  group: cambridge-v21-acceptance
+  cancel-in-progress: true
 permissions:
   contents: write
 jobs:
@@ -39,6 +42,8 @@ jobs:
           test "$GITHUB_REF" = refs/heads/book-studio-v21-cambridge
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin book-studio-v21-cambridge
+          test "$(git rev-parse HEAD)" = "$(git rev-parse origin/book-studio-v21-cambridge)"
           git add truongchuyen/quocte/topics-v3/web/
           git diff --cached --quiet || git commit -m "Render 179 original TikZ diagrams and pass V2.1 acceptance"
           git push origin HEAD:refs/heads/book-studio-v21-cambridge

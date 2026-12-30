@@ -4,7 +4,7 @@ import re, html, subprocess, tempfile, xml.etree.ElementTree as ET
 web=Path("truongchuyen/quocte/topics-v3/web")
 figs=web/"figures"; figs.mkdir(exist_ok=True)
 pattern=re.compile(r'<figure class="diagram">(.*?)<pre>(.*?)</pre></details></figure>',re.S)
-pages=sorted(web.glob("guide-*.html"))+sorted(web.glob("workbook-*.html"))
+pages=sorted(web.glob("guide-??.html"))+sorted(web.glob("workbook-??.html"))
 items=[]
 for page in pages:
     text=page.read_text()
@@ -25,7 +25,8 @@ with tempfile.TemporaryDirectory() as tmp:
 \begin{document}
 """+"\n".join(x[2] for x in items)+"\n"+r"\end{document}"
     (d/"figs.tex").write_text(tex)
-    subprocess.run(["pdflatex","-interaction=nonstopmode","-halt-on-error","figs.tex"],cwd=d,check=True,stdout=subprocess.DEVNULL)
+    proc=subprocess.run(["pdflatex","-interaction=nonstopmode","-halt-on-error","figs.tex"],cwd=d,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True)
+    if proc.returncode: print(proc.stdout[-12000:]); proc.check_returncode()
     info=subprocess.check_output(["pdfinfo",str(d/"figs.pdf")],text=True)
     assert int(re.search(r"Pages:\s+(\d+)",info)[1])==len(items),info
     for n,(page,idx,_) in enumerate(items,1):
