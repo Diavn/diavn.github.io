@@ -1,0 +1,3 @@
+# V2.1f: Sine and cosine rules
+
+Complete bilingual source coverage: 32 study-guide and 27 workbook sections, 472 exact LaTeX expressions and 53 original SVG figures; 26 workbook working areas. Original PDF and TeX unchanged. 62 independently recomputed numerical and boundary checks passed, including SSA zero/one/two solutions, cosine/area identities, bearings, rounding and spatial triangles. Verified SVG paths in the Git tree. Browser and responsive QA required before merge. Independent academic review pending. The six topics now contain 324 bilingual source sections and 3014 math expressions per language.
