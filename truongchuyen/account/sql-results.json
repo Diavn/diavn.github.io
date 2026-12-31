@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Anonymous submission denied",
+    "result": "PASS"
+  },
+  {
+    "name": "Unverified email denied",
+    "result": "PASS"
+  },
+  {
+    "name": "Require synthetic consent",
+    "result": "PASS"
+  },
+  {
+    "name": "Reject invalid phone",
+    "result": "PASS"
+  },
+  {
+    "name": "Reject role injection",
+    "result": "PASS"
+  },
+  {
+    "name": "Reject unknown programme",
+    "result": "PASS"
+  },
+  {
+    "name": "Reject missing grade",
+    "result": "PASS"
+  },
+  {
+    "name": "Guardian registration saves",
+    "result": "PASS"
+  },
+  {
+    "name": "Second account isolated and teacher registration works",
+    "result": "PASS"
+  },
+  {
+    "name": "Reader AAL2 admin list denied",
+    "result": "PASS"
+  },
+  {
+    "name": "Admin AAL1 list denied",
+    "result": "PASS"
+  },
+  {
+    "name": "Admin AAL2 sees two synthetic profiles",
+    "result": "PASS"
+  },
+  {
+    "name": "Admin AAL2 manual phone confirmation",
+    "result": "PASS"
+  },
+  {
+    "name": "Changed phone clears verification",
+    "result": "PASS"
+  },
+  {
+    "name": "Direct table read denied",
+    "result": "PASS"
+  },
+  {
+    "name": "Reader cannot confirm phone",
+    "result": "PASS"
+  },
+  {
+    "name": "Suspended account cannot resubmit",
+    "result": "PASS"
+  },
+  {
+    "name": "Admin revoked loses list even with AAL2",
+    "result": "PASS"
+  }
+]
