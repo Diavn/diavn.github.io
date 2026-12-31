@@ -123,6 +123,44 @@ for kind,n_sections,n_math,n_fig in (("guide",32,364,27),("workbook",27,108,26))
     assert re.findall(r"<table[\s\S]*?</table>",vi)==re.findall(r"<table[\s\S]*?</table>",en)
     tot["vi_topic07_sections"]+=n_sections;tot["vi_topic07_math"]+=n_math;tot["vi_topic07_figures"]+=n_fig
 
+
+# V2.2a: per-section source parity, exact figures, and bidirectional navigation.
+from urllib.parse import urlsplit
+def sections(value):
+    return dict(re.findall(r'<article class="page" id="(p\d+)">([\s\S]*?)</article>',value))
+def extracts(value):
+    return (
+        re.findall(r'<summary>Exact original LaTeX / LaTeX gốc</summary><pre>([\s\S]*?)</pre>',value),
+        re.findall(r'data-tex="([^"]*)"',value),
+        re.findall(r'<img src="(figures/[^"]+)"',value),
+    )
+def action(body,role):
+    return re.search(r'<a href="([^"]+)"[^>]* data-role="'+role+r'"',body)[1]
+readers={p.name:p.read_text() for p in [*web.glob("guide-*.html"),*web.glob("workbook-*.html")]}
+assert len(readers)==24
+for name,value in readers.items():
+    pages=sections(value)
+    vi=name.endswith("-vi.html")
+    counterpart=name.replace("-vi.html",".html") if vi else name.replace(".html","-vi.html")
+    companion=name.replace("guide-","workbook-") if name.startswith("guide-") else name.replace("workbook-","guide-")
+    opposite=sections(readers[counterpart])
+    assert list(pages)==list(opposite),name
+    for i,(pid,body) in enumerate(pages.items(),1):
+        assert extracts(body)==extracts(opposite[pid]),(name,pid,"section parity")
+        assert len(extracts(body)[0])==1,(name,pid,"exact source")
+        assert action(body,"language")==counterpart+"#"+pid
+        assert action(body,"contents")=="#reader-contents"
+        assert action(body,"previous")==f"#p{i-1}" if i>1 else 'data-role="previous"' not in body
+        assert action(body,"next")==f"#p{i+1}" if i<len(pages) else 'data-role="next"' not in body
+        anchor=next((x for x in re.findall(r'<span id="((?:case|ix)[^"]+)"',body) if f'id="{x}"' in readers[companion]),None)
+        assert action(body,"companion")==companion+("#"+anchor if anchor else "")
+    for href in re.findall(r'href="([^"]*#[^"]+)"',value):
+        target=urlsplit(href)
+        if not target.path or target.path in readers:
+            dest=readers[target.path] if target.path else value
+            assert target.fragment in re.findall(r'\bid="([^"]+)"',dest),(name,href)
+print("V2.2a exact source, formula, figure and navigation parity: 324 bilingual section pairs")
+
 from fractions import Fraction as F
 def line(p,q):
     m=F(q[1]-p[1],q[0]-p[0]); return m,p[1]-m*p[0]
@@ -185,6 +223,20 @@ try:
             for p in sorted(web.glob("guide-*.html"))+sorted(web.glob("workbook-*.html")):
                 assert page.goto(base+p.name,wait_until="domcontentloaded").ok
                 assert page.locator("article.page").count()>0
+                page.locator("#reader-search").wait_for()
+                assert page.locator(".section-actions").count()==page.locator("article.page").count()
+                if p.name in ("guide-02-vi.html","guide-07-vi.html"):
+                    query="r-h/2" if p.name=="guide-02-vi.html" else "goc tu"
+                    target="#p1" if p.name=="guide-02-vi.html" else "#p9"
+                    page.locator("#reader-search").fill(query)
+                    assert page.locator(f'nav a[href="{target}"]').is_visible()
+                    assert page.locator("nav li:visible").count()<page.locator("nav li").count()
+                    page.locator(".reader-filter button").click()
+                    assert page.locator("nav li:visible").count()==page.locator("nav li").count()
+                if p.name in ("guide-02-vi.html","guide-03-vi.html","guide-04-vi.html"):
+                    image=page.locator(".diagram img").first
+                    image.scroll_into_view_if_needed()
+                    assert image.evaluate("(img) => img.decode().then(()=>img.naturalWidth > 0)")
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),(p,width)
                 if not p.name.endswith("-vi.html"):
                     assert page.locator("article.page details summary").first.is_visible()
