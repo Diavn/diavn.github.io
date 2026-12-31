@@ -1,0 +1,11 @@
+import assert from 'node:assert/strict';
+import {privatePdf} from './private-download.mjs';
+let allowed=true, revokeMid=false, urls=[],calls=0;
+const client={rpc:async()=>({data:allowed?'qa.pdf':null,error:null}),auth:{getSession:async()=>({data:{session:{access_token:'synthetic-token'}}})}};
+const cfg={url:'https://example.invalid',publishableKey:'synthetic-key'};
+globalThis.fetch=async(url,options)=>{calls++;urls.push(String(url));assert.equal(options.cache,'no-store');assert.equal(options.redirect,'error');if(revokeMid)allowed=false;return new Response(new Blob(['%PDF-1.4'],{type:'application/pdf'}),{headers:{'Content-Type':'application/pdf'}})};
+const results=[];
+await privatePdf(client,cfg,'qa');await privatePdf(client,cfg,'qa');assert.notEqual(urls[0],urls[1]);results.push('PASS cache nonce unique and no-store');
+allowed=false;await assert.rejects(()=>privatePdf(client,cfg,'qa'));assert.equal(calls,2);results.push('PASS suspended preflight denied before fetch');
+allowed=true;revokeMid=true;await assert.rejects(()=>privatePdf(client,cfg,'qa'));assert.equal(calls,3);results.push('PASS revoked mid-download cannot deliver blob');
+console.log(JSON.stringify(results,null,2));
