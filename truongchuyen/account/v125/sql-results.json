@@ -1,0 +1,110 @@
+[
+  {
+    "name": "Anonymous denied registration",
+    "result": "PASS"
+  },
+  {
+    "name": "Uninvited verified email denied",
+    "result": "PASS"
+  },
+  {
+    "name": "Unverified email denied",
+    "result": "PASS"
+  },
+  {
+    "name": "Guardian adds two distinct children",
+    "result": "PASS"
+  },
+  {
+    "name": "Real-like free text rejected by server",
+    "result": "PASS"
+  },
+  {
+    "name": "Separate family and teacher profile",
+    "result": "PASS"
+  },
+  {
+    "name": "Unapproved account cannot request",
+    "result": "PASS"
+  },
+  {
+    "name": "Admin AAL2 approves pending tester accounts",
+    "result": "PASS"
+  },
+  {
+    "name": "Child A request allowed, other family cannot request it",
+    "result": "PASS"
+  },
+  {
+    "name": "Teacher cannot request learner programme",
+    "result": "PASS"
+  },
+  {
+    "name": "Admin AAL1 denied policy and queue",
+    "result": "PASS"
+  },
+  {
+    "name": "Admin AAL2 assigns MOD AMC8 and configures AMC10 paid",
+    "result": "PASS"
+  },
+  {
+    "name": "MOD AAL1 denied",
+    "result": "PASS"
+  },
+  {
+    "name": "MOD AAL2 only assigned programme",
+    "result": "PASS"
+  },
+  {
+    "name": "PDF grant only child A1, not sibling or other family",
+    "result": "PASS"
+  },
+  {
+    "name": "Paid programme blocked until verified payment",
+    "result": "PASS"
+  },
+  {
+    "name": "Refund / reversal revokes paid learning immediately",
+    "result": "PASS"
+  },
+  {
+    "name": "Storage predicate and path scope",
+    "result": "PASS"
+  },
+  {
+    "name": "MOD revocation denies same actor using same JWT claims",
+    "result": "PASS"
+  },
+  {
+    "name": "Explicit individual block also overrides registered free PDF",
+    "result": "PASS"
+  },
+  {
+    "name": "Closed programme denied even with prior grant",
+    "result": "PASS"
+  },
+  {
+    "name": "Suspended account denied",
+    "result": "PASS"
+  },
+  {
+    "name": "Admin revokes MOD scope",
+    "result": "PASS"
+  },
+  {
+    "name": "Direct private table read denied",
+    "result": "PASS"
+  },
+  {
+    "name": "Anonymous health exposes only readiness metadata",
+    "result": "PASS"
+  },
+  {
+    "name": "Admin AAL1 cannot approve or view accounts",
+    "result": "PASS"
+  },
+  {
+    "name": "Existing library remains untouched",
+    "result": "PASS"
+  }
+]
