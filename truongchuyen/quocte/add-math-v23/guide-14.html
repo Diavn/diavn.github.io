@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Differentiation and stationary points — Study guide</title>
+  <link rel="stylesheet" href="../topics-v3/web/reader.css">
+  <script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],macros:{dg:'^{\\circ}'}},options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};</script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+  <script defer src="../topics-v3/web/reader-tools.js"></script>
+</head>
+<body>
+<header><a href="index.html">0606 pilot</a> · <a href="../../books/chapters.html">Chapter library</a> · <a href="guide-14-vi.html">Tiếng Việt</a></header>
+<main>
+  <div class="intro">
+    <h1>Differentiation and stationary points — Study guide</h1>
+    <p>V2.3 • independent original supplement; academic peer review pending. Not an official Cambridge textbook.</p>
+    <p><a href="chapter-source.json">Bilingual authoring source (JSON)</a></p>
+  </div>
+  <span id="reader-contents"></span>
+  <nav aria-label="Contents">
+    <h2>Contents</h2>
+    <ul><li><a href="#p1">Derivative as a rate of change</a></li><li><a href="#p2">Worked example: stationary points</a></li><li><a href="#p3">Tangent and normal</a></li><li><a href="#p4">Boundary case: zero second derivative</a></li><li><a href="#p5">Independent transfer: particle motion</a></li><li><a href="#p6">Independent practice: exact algebra</a></li></ul>
+  </nav>
+  <article class="page" id="p1">
+  
+  <div class="kicker">0606 • original learning supplement</div>
+  <h2>Derivative as a rate of change</h2>
+  <p>For a function <span class="math" data-tex="f">\(f\)</span>, the derivative measures the limiting gradient of a secant line as the two points approach one another: <span class="math" data-tex="f'(x)=\lim_{h\to0}\frac{f(x+h)-f(x)}h">\(f'(x)=\lim_{h\to0}\frac{f(x+h)-f(x)}h\)</span>. It is defined where that finite limit exists.</p><p>For polynomial terms, <span class="math" data-tex="\frac{d}{dx}x^n=nx^{n-1}">\(\frac{d}{dx}x^n=nx^{n-1}\)</span> for positive integer <span class="math" data-tex="n">\(n\)</span>; a constant has derivative zero. Differentiate sums term by term. For example, if <span class="math" data-tex="y=4x^3-2x+7">\(y=4x^3-2x+7\)</span>, then <span class="math" data-tex="y'=12x^2-2">\(y'=12x^2-2\)</span>.</p><p>A positive derivative on an interval implies increasing behaviour; a negative derivative implies decreasing behaviour. At an interior stationary point, <span class="math" data-tex="f'(x)=0">\(f'(x)=0\)</span>. A zero derivative alone does not classify the point.</p><p>If <span class="math" data-tex="f'(a)=0">\(f'(a)=0\)</span> and <span class="math" data-tex="f''(a)&gt;0">\(f''(a)&gt;0\)</span>, the point is a strict local minimum; if <span class="math" data-tex="f''(a)&lt;0">\(f''(a)&lt;0\)</span>, it is a strict local maximum, assuming the second derivative exists in the usual neighbourhood sense. If <span class="math" data-tex="f''(a)=0">\(f''(a)=0\)</span>, inspect the sign of <span class="math" data-tex="f'">\(f'\)</span> on both sides.</p>
+  <div class="section-actions" aria-label="Section navigation">
+    
+    <a href="#reader-contents" data-role="contents">Contents</a>
+    <a href="guide-14-vi.html#p1" hreflang="vi" data-role="language">Tiếng Việt</a>
+    <a href="workbook-14.html" data-role="companion">Practice workbook</a>
+    <a href="#p2" data-role="next">Next</a>
+  </div>
+  
+</article>
+
+<article class="page" id="p2">
+  <span id="case0606d01"></span>
+  <div class="kicker">0606 • original learning supplement</div>
+  <h2>Worked example: stationary points</h2>
+  <p class="practice-question"><strong>Question.</strong> For <span class="math" data-tex="y=x^3-6x^2+9x">\(y=x^3-6x^2+9x\)</span>, locate and classify the stationary points.</p><label class="work-label" for="work-case0606d01">Your working (not saved)</label><textarea class="work-field" id="work-case0606d01" rows="4" style="width:100%;box-sizing:border-box"></textarea><details class="practice-solutions"><summary>Reveal worked solution</summary><p>Differentiate: <span class="math" data-tex="y'=3x^2-12x+9=3(x-1)(x-3)">\(y'=3x^2-12x+9=3(x-1)(x-3)\)</span>. Setting it equal to zero gives <span class="math" data-tex="x=1">\(x=1\)</span> or <span class="math" data-tex="x=3">\(x=3\)</span>. Substitute in the original function: <span class="math" data-tex="y(1)=4">\(y(1)=4\)</span>, <span class="math" data-tex="y(3)=0">\(y(3)=0\)</span>.</p><p>Use <span class="math" data-tex="y''=6x-12">\(y''=6x-12\)</span>. At <span class="math" data-tex="x=1">\(x=1\)</span>, <span class="math" data-tex="y''=-6">\(y''=-6\)</span> so <span class="math" data-tex="(1,4)">\((1,4)\)</span> is a local maximum. At <span class="math" data-tex="x=3">\(x=3\)</span>, <span class="math" data-tex="y''=6">\(y''=6\)</span> so <span class="math" data-tex="(3,0)">\((3,0)\)</span> is a local minimum.</p><p><strong>Check.</strong> The sign of <span class="math" data-tex="y'">\(y'\)</span> is positive before 1, negative between 1 and 3 and positive after 3. This independently confirms both classifications; the cubic does not have a global maximum or minimum on the real line.</p></details>
+  <div class="section-actions" aria-label="Section navigation">
+    <a href="#p1" data-role="previous">Previous</a>
+    <a href="#reader-contents" data-role="contents">Contents</a>
+    <a href="guide-14-vi.html#p2" hreflang="vi" data-role="language">Tiếng Việt</a>
+    <a href="workbook-14.html#case0606d01" data-role="companion">Practice workbook</a>
+    <a href="#p3" data-role="next">Next</a>
+  </div>
+  
+</article>
+
+<article class="page" id="p3">
+  <span id="case0606d02"></span>
+  <div class="kicker">0606 • original learning supplement</div>
+  <h2>Tangent and normal</h2>
+  <p class="practice-question"><strong>Question.</strong> Find the tangent and normal to <span class="math" data-tex="y=x^2+2x">\(y=x^2+2x\)</span> at <span class="math" data-tex="x=1">\(x=1\)</span>.</p><label class="work-label" for="work-case0606d02">Your working (not saved)</label><textarea class="work-field" id="work-case0606d02" rows="4" style="width:100%;box-sizing:border-box"></textarea><details class="practice-solutions"><summary>Reveal worked solution</summary><p>The point is <span class="math" data-tex="(1,3)">\((1,3)\)</span>. Because <span class="math" data-tex="y'=2x+2">\(y'=2x+2\)</span>, the tangent gradient is 4. Its equation is <span class="math" data-tex="y-3=4(x-1)">\(y-3=4(x-1)\)</span>, or <span class="math" data-tex="y=4x-1">\(y=4x-1\)</span>.</p><p>The normal gradient is <span class="math" data-tex="-1/4">\(-1/4\)</span>, so <span class="math" data-tex="y-3=-\frac14(x-1)">\(y-3=-\frac14(x-1)\)</span>.</p><p><strong>Check.</strong> Both lines pass through <span class="math" data-tex="(1,3)">\((1,3)\)</span> and their gradient product is <span class="math" data-tex="-1">\(-1\)</span>. If the tangent is horizontal, the normal is vertical instead; do not divide by zero.</p></details>
+  <div class="section-actions" aria-label="Section navigation">
+    <a href="#p2" data-role="previous">Previous</a>
+    <a href="#reader-contents" data-role="contents">Contents</a>
+    <a href="guide-14-vi.html#p3" hreflang="vi" data-role="language">Tiếng Việt</a>
+    <a href="workbook-14.html#case0606d02" data-role="companion">Practice workbook</a>
+    <a href="#p4" data-role="next">Next</a>
+  </div>
+  
+</article>
+
+<article class="page" id="p4">
+  <span id="case0606d03"></span>
+  <div class="kicker">0606 • original learning supplement</div>
+  <h2>Boundary case: zero second derivative</h2>
+  <p class="practice-question"><strong>Question.</strong> Classify the stationary point of <span class="math" data-tex="f(x)=x^3">\(f(x)=x^3\)</span>. Compare with <span class="math" data-tex="g(x)=x^4">\(g(x)=x^4\)</span>.</p><label class="work-label" for="work-case0606d03">Your working (not saved)</label><textarea class="work-field" id="work-case0606d03" rows="4" style="width:100%;box-sizing:border-box"></textarea><details class="practice-solutions"><summary>Reveal worked solution</summary><p>For the cubic, <span class="math" data-tex="f'(x)=3x^2">\(f'(x)=3x^2\)</span> and <span class="math" data-tex="f''(x)=6x">\(f''(x)=6x\)</span>. At <span class="math" data-tex="x=0">\(x=0\)</span> both vanish. The first derivative is positive on both sides: the function increases through the point, which is a stationary point of inflection.</p><p>For the quartic, <span class="math" data-tex="g'(x)=4x^3">\(g'(x)=4x^3\)</span> and <span class="math" data-tex="g''(x)=12x^2">\(g''(x)=12x^2\)</span>. Again both vanish at <span class="math" data-tex="x=0">\(x=0\)</span>, but <span class="math" data-tex="g'">\(g'\)</span> changes from negative to positive; the origin is a minimum.</p><p><strong>Check.</strong> A zero second derivative is inconclusive. Compare the signs of the first derivative or actual neighbouring function values rather than guessing.</p></details>
+  <div class="section-actions" aria-label="Section navigation">
+    <a href="#p3" data-role="previous">Previous</a>
+    <a href="#reader-contents" data-role="contents">Contents</a>
+    <a href="guide-14-vi.html#p4" hreflang="vi" data-role="language">Tiếng Việt</a>
+    <a href="workbook-14.html#case0606d03" data-role="companion">Practice workbook</a>
+    <a href="#p5" data-role="next">Next</a>
+  </div>
+  
+</article>
+
+<article class="page" id="p5">
+  <span id="case0606d04"></span>
+  <div class="kicker">0606 • original learning supplement</div>
+  <h2>Independent transfer: particle motion</h2>
+  <p class="practice-question"><strong>Question.</strong> A particle moves along a straight line with displacement <span class="math" data-tex="s(t)=t^3-6t^2+9t">\(s(t)=t^3-6t^2+9t\)</span> metres for <span class="math" data-tex="0\le t\le4">\(0\le t\le4\)</span>, where <span class="math" data-tex="t">\(t\)</span> is in seconds. Find velocity and acceleration, when it is at rest, and total distance travelled during the interval.</p><label class="work-label" for="work-case0606d04">Your working (not saved)</label><textarea class="work-field" id="work-case0606d04" rows="4" style="width:100%;box-sizing:border-box"></textarea><details class="practice-solutions"><summary>Reveal worked solution</summary><p>Velocity: <span class="math" data-tex="v(t)=3t^2-12t+9=3(t-1)(t-3)">\(v(t)=3t^2-12t+9=3(t-1)(t-3)\)</span> metres per second. Acceleration: <span class="math" data-tex="a(t)=6t-12">\(a(t)=6t-12\)</span> metres per second squared. Rest occurs at <span class="math" data-tex="t=1">\(t=1\)</span> and <span class="math" data-tex="t=3">\(t=3\)</span>.</p><p>The displacement values are <span class="math" data-tex="s(0)=0">\(s(0)=0\)</span>, <span class="math" data-tex="s(1)=4">\(s(1)=4\)</span>, <span class="math" data-tex="s(3)=0">\(s(3)=0\)</span>, <span class="math" data-tex="s(4)=4">\(s(4)=4\)</span>. The sign of <span class="math" data-tex="v">\(v\)</span> is positive, negative and positive on the three successive intervals. Distance is <span class="math" data-tex="|4-0|+|0-4|+|4-0|=12">\(|4-0|+|0-4|+|4-0|=12\)</span> metres.</p><p><strong>Check.</strong> Net displacement is 4 metres, not 12 metres. Total distance sums magnitudes when motion changes direction; velocity is signed, speed is nonnegative.</p></details>
+  <div class="section-actions" aria-label="Section navigation">
+    <a href="#p4" data-role="previous">Previous</a>
+    <a href="#reader-contents" data-role="contents">Contents</a>
+    <a href="guide-14-vi.html#p5" hreflang="vi" data-role="language">Tiếng Việt</a>
+    <a href="workbook-14.html#case0606d04" data-role="companion">Practice workbook</a>
+    <a href="#p6" data-role="next">Next</a>
+  </div>
+  
+</article>
+
+<article class="page" id="p6">
+  <span id="case0606d05"></span>
+  <div class="kicker">0606 • original learning supplement</div>
+  <h2>Independent practice: exact algebra</h2>
+  <p class="practice-question"><strong>Question.</strong> A. Differentiate <span class="math" data-tex="y=2x^4-5x^2+3">\(y=2x^4-5x^2+3\)</span>. B. Find the stationary points of <span class="math" data-tex="y=x^3-3x">\(y=x^3-3x\)</span>. C. Find the tangent to <span class="math" data-tex="y=x^2">\(y=x^2\)</span> at <span class="math" data-tex="x=-2">\(x=-2\)</span>.</p><label class="work-label" for="work-case0606d05">Your working (not saved)</label><textarea class="work-field" id="work-case0606d05" rows="4" style="width:100%;box-sizing:border-box"></textarea><details class="practice-solutions"><summary>Reveal worked solution</summary><p>A. Apply the power rule termwise: <span class="math" data-tex="y'=8x^3-10x">\(y'=8x^3-10x\)</span>. B. <span class="math" data-tex="y'=3x^2-3=0">\(y'=3x^2-3=0\)</span> gives <span class="math" data-tex="x=-1,1">\(x=-1,1\)</span>. Substitute to obtain <span class="math" data-tex="(-1,2),(1,-2)">\((-1,2),(1,-2)\)</span>. Because <span class="math" data-tex="y''=6x">\(y''=6x\)</span>, the first is a local maximum and the second a local minimum.</p><p>C. At <span class="math" data-tex="x=-2">\(x=-2\)</span>, the point is <span class="math" data-tex="(-2,4)">\((-2,4)\)</span> and gradient is <span class="math" data-tex="-4">\(-4\)</span>. The tangent is <span class="math" data-tex="y-4=-4(x+2)">\(y-4=-4(x+2)\)</span>, hence <span class="math" data-tex="y=-4x-4">\(y=-4x-4\)</span>.</p><p><strong>Check.</strong> Check each coordinate in the original function. The tangent must pass through the point of contact. Try the three tasks again without referring to the answer.</p></details>
+  <div class="section-actions" aria-label="Section navigation">
+    <a href="#p5" data-role="previous">Previous</a>
+    <a href="#reader-contents" data-role="contents">Contents</a>
+    <a href="guide-14-vi.html#p6" hreflang="vi" data-role="language">Tiếng Việt</a>
+    <a href="workbook-14.html#case0606d05" data-role="companion">Practice workbook</a>
+    
+  </div>
+  
+</article>
+
+</main>
+<footer>V-TALENT • independent learning material. Example 1 expands the existing public 0606 practice; other questions are original.</footer>
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Đạo hàm và điểm dừng — Giáo trình</title>
+  <link rel="stylesheet" href="../topics-v3/web/reader.css">
+  <script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],macros:{dg:'^{\\circ}'}},options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};</script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+  <script defer src="../topics-v3/web/reader-tools.js"></script>
+</head>
+<body>
+<header><a href="index.html">0606 thí điểm</a> · <a href="../../books/chapters.html">Thư viện chương</a> · <a href="guide-14.html">English</a></header>
+<main>
+  <div class="intro">
+    <h1>Đạo hàm và điểm dừng — Giáo trình</h1>
+    <p>V2.3 • học liệu bổ trợ độc lập; chờ phản biện học thuật. Không phải sách chính thức của Cambridge.</p>
+    <p><a href="chapter-source.json">Nguồn biên soạn song ngữ (JSON)</a></p>
+  </div>
+  <span id="reader-contents"></span>
+  <nav aria-label="Mục lục">
+    <h2>Mục lục</h2>
+    <ul><li><a href="#p1">Đạo hàm là tốc độ biến thiên</a></li><li><a href="#p2">Ví dụ: điểm dừng và cực trị</a></li><li><a href="#p3">Tiếp tuyến và pháp tuyến</a></li><li><a href="#p4">Trường hợp biên: đạo hàm bậc hai bằng không</a></li><li><a href="#p5">Vận dụng độc lập: chuyển động chất điểm</a></li><li><a href="#p6">Luyện tập độc lập: đại số chính xác</a></li></ul>
+  </nav>
+  <article class="page" id="p1">
+  
+  <div class="kicker">0606 • học liệu bổ trợ tự biên soạn</div>
+  <h2>Đạo hàm là tốc độ biến thiên</h2>
+  <p>Với hàm số <span class="math" data-tex="f">\(f\)</span>, đạo hàm là giới hạn của hệ số góc cát tuyến khi hai điểm tiến lại gần nhau: <span class="math" data-tex="f'(x)=\lim_{h\to0}\frac{f(x+h)-f(x)}h">\(f'(x)=\lim_{h\to0}\frac{f(x+h)-f(x)}h\)</span>. Đạo hàm xác định tại những điểm có giới hạn hữu hạn này.</p><p>Với các đơn thức đa thức, <span class="math" data-tex="\frac{d}{dx}x^n=nx^{n-1}">\(\frac{d}{dx}x^n=nx^{n-1}\)</span> khi <span class="math" data-tex="n">\(n\)</span> là số nguyên dương; đạo hàm của hằng số bằng không. Lấy đạo hàm từng số hạng của tổng. Ví dụ, nếu <span class="math" data-tex="y=4x^3-2x+7">\(y=4x^3-2x+7\)</span>, thì <span class="math" data-tex="y'=12x^2-2">\(y'=12x^2-2\)</span>.</p><p>Đạo hàm dương trên một khoảng cho biết hàm số đồng biến; đạo hàm âm cho biết hàm số nghịch biến. Tại điểm dừng trong miền xác định, <span class="math" data-tex="f'(x)=0">\(f'(x)=0\)</span>. Chỉ riêng điều kiện đạo hàm bằng không chưa đủ để phân loại điểm.</p><p>Nếu <span class="math" data-tex="f'(a)=0">\(f'(a)=0\)</span> và <span class="math" data-tex="f''(a)&gt;0">\(f''(a)&gt;0\)</span>, điểm đó là cực tiểu địa phương nghiêm ngặt; nếu <span class="math" data-tex="f''(a)&lt;0">\(f''(a)&lt;0\)</span>, điểm đó là cực đại địa phương nghiêm ngặt, với giả thiết đạo hàm bậc hai tồn tại theo nghĩa thông thường ở lân cận. Nếu <span class="math" data-tex="f''(a)=0">\(f''(a)=0\)</span>, xét dấu của <span class="math" data-tex="f'">\(f'\)</span> ở hai phía.</p>
+  <div class="section-actions" aria-label="Điều hướng mục">
+    
+    <a href="#reader-contents" data-role="contents">Mục lục</a>
+    <a href="guide-14.html#p1" hreflang="en" data-role="language">English</a>
+    <a href="workbook-14-vi.html" data-role="companion">Sách bài tập</a>
+    <a href="#p2" data-role="next">Tiếp</a>
+  </div>
+  
+</article>
+
+<article class="page" id="p2">
+  <span id="case0606d01"></span>
+  <div class="kicker">0606 • học liệu bổ trợ tự biên soạn</div>
+  <h2>Ví dụ: điểm dừng và cực trị</h2>
+  <p class="practice-question"><strong>Bài toán.</strong> Cho <span class="math" data-tex="y=x^3-6x^2+9x">\(y=x^3-6x^2+9x\)</span>. Tìm và phân loại các điểm dừng.</p><label class="work-label" for="work-case0606d01">Các bước giải của em (không lưu)</label><textarea class="work-field" id="work-case0606d01" rows="4" style="width:100%;box-sizing:border-box"></textarea><details class="practice-solutions"><summary>Mở lời giải chi tiết</summary><p>Lấy đạo hàm: <span class="math" data-tex="y'=3x^2-12x+9=3(x-1)(x-3)">\(y'=3x^2-12x+9=3(x-1)(x-3)\)</span>. Cho đạo hàm bằng không được <span class="math" data-tex="x=1">\(x=1\)</span> hoặc <span class="math" data-tex="x=3">\(x=3\)</span>. Thay vào hàm số gốc: <span class="math" data-tex="y(1)=4">\(y(1)=4\)</span>, <span class="math" data-tex="y(3)=0">\(y(3)=0\)</span>.</p><p>Dùng <span class="math" data-tex="y''=6x-12">\(y''=6x-12\)</span>. Tại <span class="math" data-tex="x=1">\(x=1\)</span>, <span class="math" data-tex="y''=-6">\(y''=-6\)</span> nên <span class="math" data-tex="(1,4)">\((1,4)\)</span> là điểm cực đại địa phương. Tại <span class="math" data-tex="x=3">\(x=3\)</span>, <span class="math" data-tex="y''=6">\(y''=6\)</span> nên <span class="math" data-tex="(3,0)">\((3,0)\)</span> là điểm cực tiểu địa phương.</p><p><strong>Kiểm tra.</strong> Dấu của <span class="math" data-tex="y'">\(y'\)</span> dương trước 1, âm giữa 1 và 3 và dương sau 3. Điều này xác nhận độc lập cách phân loại; hàm bậc ba không có giá trị lớn nhất hoặc nhỏ nhất trên toàn trục số thực.</p></details>
+  <div class="section-actions" aria-label="Điều hướng mục">
+    <a href="#p1" data-role="previous">Trước</a>
+    <a href="#reader-contents" data-role="contents">Mục lục</a>
+    <a href="guide-14.html#p2" hreflang="en" data-role="language">English</a>
+    <a href="workbook-14-vi.html#case0606d01" data-role="companion">Sách bài tập</a>
+    <a href="#p3" data-role="next">Tiếp</a>
+  </div>
+  
+</article>
+
+<article class="page" id="p3">
+  <span id="case0606d02"></span>
+  <div class="kicker">0606 • học liệu bổ trợ tự biên soạn</div>
+  <h2>Tiếp tuyến và pháp tuyến</h2>
+  <p class="practice-question"><strong>Bài toán.</strong> Tìm tiếp tuyến và pháp tuyến của <span class="math" data-tex="y=x^2+2x">\(y=x^2+2x\)</span> tại <span class="math" data-tex="x=1">\(x=1\)</span>.</p><label class="work-label" for="work-case0606d02">Các bước giải của em (không lưu)</label><textarea class="work-field" id="work-case0606d02" rows="4" style="width:100%;box-sizing:border-box"></textarea><details class="practice-solutions"><summary>Mở lời giải chi tiết</summary><p>Điểm tiếp xúc là <span class="math" data-tex="(1,3)">\((1,3)\)</span>. Vì <span class="math" data-tex="y'=2x+2">\(y'=2x+2\)</span>, hệ số góc tiếp tuyến bằng 4. Phương trình là <span class="math" data-tex="y-3=4(x-1)">\(y-3=4(x-1)\)</span>, hay <span class="math" data-tex="y=4x-1">\(y=4x-1\)</span>.</p><p>Hệ số góc pháp tuyến bằng <span class="math" data-tex="-1/4">\(-1/4\)</span>, vì vậy <span class="math" data-tex="y-3=-\frac14(x-1)">\(y-3=-\frac14(x-1)\)</span>.</p><p><strong>Kiểm tra.</strong> Hai đường thẳng cùng đi qua <span class="math" data-tex="(1,3)">\((1,3)\)</span> và tích hệ số góc bằng <span class="math" data-tex="-1">\(-1\)</span>. Nếu tiếp tuyến nằm ngang thì pháp tuyến thẳng đứng; không chia cho không.</p></details>
+  <div class="section-actions" aria-label="Điều hướng mục">
+    <a href="#p2" data-role="previous">Trước</a>
+    <a href="#reader-contents" data-role="contents">Mục lục</a>
+    <a href="guide-14.html#p3" hreflang="en" data-role="language">English</a>
+    <a href="workbook-14-vi.html#case0606d02" data-role="companion">Sách bài tập</a>
+    <a href="#p4" data-role="next">Tiếp</a>
+  </div>
+  
+</article>
+
+<article class="page" id="p4">
+  <span id="case0606d03"></span>
+  <div class="kicker">0606 • học liệu bổ trợ tự biên soạn</div>
+  <h2>Trường hợp biên: đạo hàm bậc hai bằng không</h2>
+  <p class="practice-question"><strong>Bài toán.</strong> Phân loại điểm dừng của <span class="math" data-tex="f(x)=x^3">\(f(x)=x^3\)</span>. So sánh với <span class="math" data-tex="g(x)=x^4">\(g(x)=x^4\)</span>.</p><label class="work-label" for="work-case0606d03">Các bước giải của em (không lưu)</label><textarea class="work-field" id="work-case0606d03" rows="4" style="width:100%;box-sizing:border-box"></textarea><details class="practice-solutions"><summary>Mở lời giải chi tiết</summary><p>Với hàm bậc ba, <span class="math" data-tex="f'(x)=3x^2">\(f'(x)=3x^2\)</span> và <span class="math" data-tex="f''(x)=6x">\(f''(x)=6x\)</span>. Tại <span class="math" data-tex="x=0">\(x=0\)</span> cả hai bằng không. Đạo hàm bậc nhất dương ở cả hai phía: hàm số đồng biến qua điểm này, là điểm uốn có tiếp tuyến nằm ngang.</p><p>Với hàm bậc bốn, <span class="math" data-tex="g'(x)=4x^3">\(g'(x)=4x^3\)</span> và <span class="math" data-tex="g''(x)=12x^2">\(g''(x)=12x^2\)</span>. Cả hai cũng bằng không tại <span class="math" data-tex="x=0">\(x=0\)</span>, nhưng <span class="math" data-tex="g'">\(g'\)</span> đổi dấu từ âm sang dương; gốc tọa độ là điểm cực tiểu.</p><p><strong>Kiểm tra.</strong> Đạo hàm bậc hai bằng không không cho kết luận. Hãy so sánh dấu của đạo hàm bậc nhất hoặc giá trị hàm ở các điểm lân cận thay vì suy đoán.</p></details>
+  <div class="section-actions" aria-label="Điều hướng mục">
+    <a href="#p3" data-role="previous">Trước</a>
+    <a href="#reader-contents" data-role="contents">Mục lục</a>
+    <a href="guide-14.html#p4" hreflang="en" data-role="language">English</a>
+    <a href="workbook-14-vi.html#case0606d03" data-role="companion">Sách bài tập</a>
+    <a href="#p5" data-role="next">Tiếp</a>
+  </div>
+  
+</article>
+
+<article class="page" id="p5">
+  <span id="case0606d04"></span>
+  <div class="kicker">0606 • học liệu bổ trợ tự biên soạn</div>
+  <h2>Vận dụng độc lập: chuyển động chất điểm</h2>
+  <p class="practice-question"><strong>Bài toán.</strong> Một chất điểm chuyển động trên đường thẳng có độ dời <span class="math" data-tex="s(t)=t^3-6t^2+9t">\(s(t)=t^3-6t^2+9t\)</span> mét với <span class="math" data-tex="0\le t\le4">\(0\le t\le4\)</span>, trong đó <span class="math" data-tex="t">\(t\)</span> tính bằng giây. Tìm vận tốc, gia tốc, các thời điểm đứng yên và tổng quãng đường trong khoảng thời gian này.</p><label class="work-label" for="work-case0606d04">Các bước giải của em (không lưu)</label><textarea class="work-field" id="work-case0606d04" rows="4" style="width:100%;box-sizing:border-box"></textarea><details class="practice-solutions"><summary>Mở lời giải chi tiết</summary><p>Vận tốc: <span class="math" data-tex="v(t)=3t^2-12t+9=3(t-1)(t-3)">\(v(t)=3t^2-12t+9=3(t-1)(t-3)\)</span> mét mỗi giây. Gia tốc: <span class="math" data-tex="a(t)=6t-12">\(a(t)=6t-12\)</span> mét mỗi giây bình phương. Chất điểm đứng yên tại <span class="math" data-tex="t=1">\(t=1\)</span> và <span class="math" data-tex="t=3">\(t=3\)</span>.</p><p>Các giá trị độ dời là <span class="math" data-tex="s(0)=0">\(s(0)=0\)</span>, <span class="math" data-tex="s(1)=4">\(s(1)=4\)</span>, <span class="math" data-tex="s(3)=0">\(s(3)=0\)</span>, <span class="math" data-tex="s(4)=4">\(s(4)=4\)</span>. Dấu của <span class="math" data-tex="v">\(v\)</span> lần lượt dương, âm, dương trên ba khoảng liên tiếp. Quãng đường là <span class="math" data-tex="|4-0|+|0-4|+|4-0|=12">\(|4-0|+|0-4|+|4-0|=12\)</span> mét.</p><p><strong>Kiểm tra.</strong> Độ dời tổng cộng bằng 4 mét, không phải 12 mét. Quãng đường cộng các độ lớn khi chuyển động đổi hướng; vận tốc có dấu, tốc độ không âm.</p></details>
+  <div class="section-actions" aria-label="Điều hướng mục">
+    <a href="#p4" data-role="previous">Trước</a>
+    <a href="#reader-contents" data-role="contents">Mục lục</a>
+    <a href="guide-14.html#p5" hreflang="en" data-role="language">English</a>
+    <a href="workbook-14-vi.html#case0606d04" data-role="companion">Sách bài tập</a>
+    <a href="#p6" data-role="next">Tiếp</a>
+  </div>
+  
+</article>
+
+<article class="page" id="p6">
+  <span id="case0606d05"></span>
+  <div class="kicker">0606 • học liệu bổ trợ tự biên soạn</div>
+  <h2>Luyện tập độc lập: đại số chính xác</h2>
+  <p class="practice-question"><strong>Bài toán.</strong> A. Tính đạo hàm của <span class="math" data-tex="y=2x^4-5x^2+3">\(y=2x^4-5x^2+3\)</span>. B. Tìm các điểm dừng của <span class="math" data-tex="y=x^3-3x">\(y=x^3-3x\)</span>. C. Tìm tiếp tuyến của <span class="math" data-tex="y=x^2">\(y=x^2\)</span> tại <span class="math" data-tex="x=-2">\(x=-2\)</span>.</p><label class="work-label" for="work-case0606d05">Các bước giải của em (không lưu)</label><textarea class="work-field" id="work-case0606d05" rows="4" style="width:100%;box-sizing:border-box"></textarea><details class="practice-solutions"><summary>Mở lời giải chi tiết</summary><p>A. Áp dụng quy tắc lũy thừa cho từng số hạng: <span class="math" data-tex="y'=8x^3-10x">\(y'=8x^3-10x\)</span>. B. <span class="math" data-tex="y'=3x^2-3=0">\(y'=3x^2-3=0\)</span> cho <span class="math" data-tex="x=-1,1">\(x=-1,1\)</span>. Thay vào được <span class="math" data-tex="(-1,2),(1,-2)">\((-1,2),(1,-2)\)</span>. Vì <span class="math" data-tex="y''=6x">\(y''=6x\)</span>, điểm thứ nhất là cực đại địa phương, điểm thứ hai là cực tiểu địa phương.</p><p>C. Tại <span class="math" data-tex="x=-2">\(x=-2\)</span>, điểm tiếp xúc là <span class="math" data-tex="(-2,4)">\((-2,4)\)</span> và hệ số góc bằng <span class="math" data-tex="-4">\(-4\)</span>. Tiếp tuyến là <span class="math" data-tex="y-4=-4(x+2)">\(y-4=-4(x+2)\)</span>, suy ra <span class="math" data-tex="y=-4x-4">\(y=-4x-4\)</span>.</p><p><strong>Kiểm tra.</strong> Thay từng tọa độ vào hàm số gốc. Tiếp tuyến phải đi qua điểm tiếp xúc. Giải lại ba bài mà không nhìn đáp án.</p></details>
+  <div class="section-actions" aria-label="Điều hướng mục">
+    <a href="#p5" data-role="previous">Trước</a>
+    <a href="#reader-contents" data-role="contents">Mục lục</a>
+    <a href="guide-14.html#p6" hreflang="en" data-role="language">English</a>
+    <a href="workbook-14-vi.html#case0606d05" data-role="companion">Sách bài tập</a>
+    
+  </div>
+  
+</article>
+
+</main>
+<footer>V-TALENT • học liệu độc lập. Ví dụ 1 phát triển bài luyện 0606 đã công khai; các bài khác được tự biên soạn.</footer>
+</body>
+</html>
