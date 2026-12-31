@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="{{LANG}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{{ESCAPED_TITLE}}</title>
+  <link rel="stylesheet" href="{{READER_CSS}}">
+  <script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],macros:{dg:'^{\\circ}'}},options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};</script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+  <script defer src="{{READER_JS}}"></script>
+</head>
+<body>
+<header>{{LIBRARY_LINKS}}</header>
+<main>
+  <div class="intro">
+    <h1>{{ESCAPED_CHAPTER_TITLE}}</h1>
+    <p>{{EDITION_AND_REVIEW_STATUS}}</p>
+    <p>{{AUTHORIZED_SOURCE_LINKS}}</p>
+  </div>
+  <span id="reader-contents"></span>
+  <nav aria-label="{{CONTENTS_LABEL}}">
+    <h2>{{CONTENTS_LABEL}}</h2>
+    <ul>{{ORDERED_SECTION_LINKS}}</ul>
+  </nav>
+  {{ARTICLES}}
+</main>
+<footer>{{ATTRIBUTION}}</footer>
+</body>
+</html>

@@ -161,6 +161,61 @@ for name,value in readers.items():
             assert target.fragment in re.findall(r'\bid="([^"]+)"',dest),(name,href)
 print("V2.2a exact source, formula, figure and navigation parity: 324 bilingual section pairs")
 
+
+# V2.2b: glossary provenance and self-study acceptance.
+glossary=(web/"glossary.html").read_text()
+catalog=json.loads((web/"glossary-data.json").read_text())
+assert len(catalog["topics"])==6
+terms=[(topic["id"],term) for topic in catalog["topics"] for term in topic["terms"]]
+assert len(terms)==58 and len({term["id"] for _,term in terms})==58
+for topic,term in terms:
+    assert f'id="{term["id"]}"' in glossary
+    for lang in ("","-vi"):
+        target=f'guide-{topic}{lang}.html#{term["section"]}'
+        assert f'href="{target}"' in glossary
+        file,anchor=target.split("#")
+        assert anchor in sections(readers[file])
+    for key in ("english","vietnamese","definitionEn","definitionVi"):
+        assert term[key].strip()
+for name,value in readers.items():
+    topic=name.split("-")[1].split(".")[0]
+    assert f'href="glossary.html#topic-{topic}"' in value
+    if name.startswith("guide-"):
+        p4=sections(value)["p4"]
+        assert '<details class="practice-solutions">' in p4 and '<textarea ' in p4
+    else:
+        for body in sections(value).values():
+            if re.search(r'<span id="case[^"]+"',body):
+                assert '<textarea ' in body and ("not saved" in body or "không tự lưu" in body),name
+print("V2.2b glossary: 58 entries, 116 valid section links; practice and workbook fields verified")
+
+# Recompute the 18 independent practice answers (one check per question).
+from fractions import Fraction as Q
+from math import acos,asin,cos,radians,degrees,isclose
+practice_checks = [
+    ("02.1", Q("6.40")-Q(".005")==Q("6.395") and Q("6.40")+Q(".005")==Q("6.405")),
+    ("02.2",Q("7.5")*Q("4.5")==Q("33.75") and Q("8.5")*Q("5.5")==Q("46.75")),
+    ("02.3",Q(125)/Q("1.95")==Q(2500,39) and round(float(Q(2500,39)),5)==64.10256),
+    ("03.1",800*Q("1.05")**2-800==82),
+    ("03.2",1452/Q("1.1")**2==1200),
+    ("03.3",1000*Q("1.1")**3==1331),
+    ("04.1",Q(1,3)**2==Q(1,9) and 3**3==27),
+    ("04.2",all((2*Q(a)**3/Q(b))**2==4*Q(a)**6/Q(b)**2 for a in (-2,0,3) for b in (-3,2))),
+    ("04.3",4**6==8**4 and 2*5+2==3*5-3),
+    ("05.1",2*4-7==1),
+    ("05.2",all(x*x-6*x+5==(x-3)**2-4 for x in range(-10,11))),
+    ("05.3",all(x*x-6*x+5==5 for x in (0,6))),
+    ("06.1",180-Q(360,10)==144),
+    ("06.2",Q(360,180-155)==Q(72,5) and Q(72,5).denominator!=1),
+    ("06.3",180*(5-2)-sum([100,110,95,125])==110),
+    ("07.1",isclose(5**2+8**2-2*5*8*cos(radians(60)),49)),
+    ("07.2",round(degrees(acos((7**2+8**2-9**2)/(2*7*8))),1)==73.4),
+    ("07.3",round(degrees(asin(.8)),2)==53.13 and 180-30-(180-degrees(asin(.8)))>0)
+]
+assert len(practice_checks)==18
+for name,passed in practice_checks: assert passed,name
+print("V2.2b independent practice: 18 recalculated checks passed")
+
 from fractions import Fraction as F
 def line(p,q):
     m=F(q[1]-p[1],q[0]-p[0]); return m,p[1]-m*p[0]
@@ -219,12 +274,39 @@ try:
             page.set_viewport_size({"width":width,"height":900})
             assert page.goto(base+"index.html",wait_until="domcontentloaded").ok
             assert page.locator("main .page").count()==6
+            assert page.goto(base+"glossary.html",wait_until="domcontentloaded").ok
+            assert page.locator(".glossary-row").count()==58
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1")
+            page.locator("#glossary-search").fill("he so goc")
+            assert page.locator(".glossary-row:visible").count()>=1
+            assert page.get_by_text("gradient / slope",exact=True).is_visible()
+            assert page.locator(".glossary-row:visible").count()<58
+            page.locator("#glossary-search").fill("zzznomatchzzz")
+            assert page.locator(".glossary-row:visible").count()==0
+            page.locator(".reader-filter button").click()
+            assert page.locator(".glossary-row:visible").count()==58
+            page.screenshot(path=str(out/f"cambridge-glossary-{width}.png"))
+
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1")
             for p in sorted(web.glob("guide-*.html"))+sorted(web.glob("workbook-*.html")):
                 assert page.goto(base+p.name,wait_until="domcontentloaded").ok
                 assert page.locator("article.page").count()>0
                 page.locator("#reader-search").wait_for()
                 assert page.locator(".section-actions").count()==page.locator("article.page").count()
+                if p.name.startswith("guide-"):
+                    solution=page.locator("#p4 .practice-solutions")
+                    assert solution.count()==1 and solution.get_attribute("open") is None
+                    field=page.locator("#p4 textarea")
+                    field.fill("QA: attempted independently")
+                    assert field.input_value()=="QA: attempted independently"
+                    solution.locator("summary").click()
+                    assert solution.get_attribute("open") is not None
+                    solution.locator("summary").click()
+                    assert solution.get_attribute("open") is None
+                    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1")
+                elif p.name.startswith("workbook-"):
+                    assert page.locator("textarea").count()>0
+
                 if p.name in ("guide-02-vi.html","guide-07-vi.html"):
                     query="r-h/2" if p.name=="guide-02-vi.html" else "goc tu"
                     target="#p1" if p.name=="guide-02-vi.html" else "#p9"
