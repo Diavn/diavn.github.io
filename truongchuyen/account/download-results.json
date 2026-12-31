@@ -1,0 +1,5 @@
+[
+  "PASS cache nonce unique and no-store",
+  "PASS suspended preflight denied before fetch",
+  "PASS revoked mid-download cannot deliver blob"
+]
