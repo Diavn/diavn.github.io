@@ -40,3 +40,8 @@ Public reader remains unchanged for specialist maths, physics, America AMC8/10/1
 - Actual Google page returned Error 400 redirect_uri_mismatch, request details callback https://ueayrksfbqwwokchzmes.supabase.co/auth/v1/callback. Google Cloud Console was unavailable in this browser (HTTP 403). Owner must add this exact URI to the matching Web application OAuth client, not to Authorized JavaScript origins; do not change Client Secret or publish test application merely to fix this issue.
 - Synthetic object registered as published QA resource qa-v122-synthetic; actual signed-in download, digest and revocation tests pending successful OAuth. No real PDF or student data moved.
 - route-audit-v122.json records 10 entry-point source files and 136 relative PDF anchors (not unique PDFs; deeper/dynamic references not included). Full inventory required. Draft PR stays unmerged.
+
+
+## V1.2.3 intake candidate — supersedes previous OAuth status
+Google live verification, Reader active synthetic download and SHA-256 match, Reader/Admin AAL1 rejection verified in V1.2.2. Live suspended download unexpectedly remained accessible; release blocked. See QA-V123.md for the new registration schema, responsive bilingual form, administrator dashboard and cache-bypass candidate. The new branch is disabled by default; no new live registration or real student data.
+
