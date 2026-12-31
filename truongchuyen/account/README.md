@@ -31,3 +31,12 @@ Public reader remains unchanged for specialist maths, physics, America AMC8/10/1
 - Synthetic PDF uploaded into private staging bucket (1,453 bytes). Source SHA-256 afa73591954080f7fb26794e0ae33503e8c01db9017f3b2598122a9524cac450. The dashboard listed the object; server-side byte hash not rechecked. Anonymous public-object URL returned NoSuchBucket (404 JSON); authenticated endpoint without Authorization returned InvalidRequest (400 JSON). These are real HTTP denials, not a successful authenticated PDF download. No real teaching PDF uploaded.
 - Desktop 1440×900 and mobile 390×844 browser QA using local synthetic SDK adapter: initial disabled state, no overflow, language change, AAL1 dashboard blocked, invalid OTP blocked, AAL2 dashboard, admin approval mock, TOTP enrollment secret cleared, reader isolation. Not real OAuth/MFA.
 - Library backup is private; migration of actual publicly deployed PDFs remains blocked pending full repo enumeration, rights verification and authenticated byte/download QA. No source PDF removal.
+
+
+## V1.2.2 real OAuth checkpoint
+- Confirmed Google credentials were populated but provider disabled. Enabled the provider in the Free project; Google Enabled verified, nonce checks retained and email required.
+- Added one exact authorized Supabase redirect: https://diavn.github.io/truongchuyen/staging-auth-v122/ (no wildcard or default Site URL change).
+- Isolated QA harness deployed on main at the above unlinked URL; only two new files, no existing reader or account links modified. Uses publishable key and PKCE/sessionStorage; no service role or OAuth secret. Verified live page and initiated actual Google authorization.
+- Actual Google page returned Error 400 redirect_uri_mismatch, request details callback https://ueayrksfbqwwokchzmes.supabase.co/auth/v1/callback. Google Cloud Console was unavailable in this browser (HTTP 403). Owner must add this exact URI to the matching Web application OAuth client, not to Authorized JavaScript origins; do not change Client Secret or publish test application merely to fix this issue.
+- Synthetic object registered as published QA resource qa-v122-synthetic; actual signed-in download, digest and revocation tests pending successful OAuth. No real PDF or student data moved.
+- route-audit-v122.json records 10 entry-point source files and 136 relative PDF anchors (not unique PDFs; deeper/dynamic references not included). Full inventory required. Draft PR stays unmerged.
