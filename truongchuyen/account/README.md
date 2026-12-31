@@ -25,3 +25,9 @@ Public reader remains unchanged for specialist maths, physics, America AMC8/10/1
 - Optional learner section uses the V1.1 own-subject status, heatmap and sessions endpoints only for active student accounts with confirmed pilot consent. learningEnabled remains false; MLI cloud schema not deployed, learner role provisioned separately. No student data collected; no claim of calibrated competence.
 - Backup inventory: AMC8 V1.2 / AMC10 V1.4 32 local copies, 16 unique SHA-256 hashes, 1,511,012 unique bytes; verified private backup. This is not a complete repository inventory and no PDF uploaded/moved/removed. Free limit 1 GB Storage (check actual use before uploads); reserve headroom and do not upgrade.
 - No public-reader, PDF-link, deployment, or main branch changes. Keep PR draft until real Google multi-account login, Storage HTTP tests with a synthetic object, Moodle-free standalone profile consent mapping and full source inventory are complete.
+
+
+### V1.2.1 verification delta
+- Synthetic PDF uploaded into private staging bucket (1,453 bytes). Source SHA-256 afa73591954080f7fb26794e0ae33503e8c01db9017f3b2598122a9524cac450. The dashboard listed the object; server-side byte hash not rechecked. Anonymous public-object URL returned NoSuchBucket (404 JSON); authenticated endpoint without Authorization returned InvalidRequest (400 JSON). These are real HTTP denials, not a successful authenticated PDF download. No real teaching PDF uploaded.
+- Desktop 1440×900 and mobile 390×844 browser QA using local synthetic SDK adapter: initial disabled state, no overflow, language change, AAL1 dashboard blocked, invalid OTP blocked, AAL2 dashboard, admin approval mock, TOTP enrollment secret cleared, reader isolation. Not real OAuth/MFA.
+- Library backup is private; migration of actual publicly deployed PDFs remains blocked pending full repo enumeration, rights verification and authenticated byte/download QA. No source PDF removal.
