@@ -59,14 +59,14 @@ for topic, kind, n_sections, n_math in (("02","guide",17,129),("02","workbook",1
     assert f'href="{kind}-{topic}-vi.html"' in en and f'href="{kind}-{topic}.html"' in vi
     tot["vi_sections"]+=n_sections;tot["vi_math"]+=n_math
 assert tot["vi_sections"]==123 and tot["vi_math"]==857,tot
-# V2.1d.1: partial topic 05; never count it as a complete bilingual chapter.
-for kind,n_sections,n_math,n_fig in (("guide",26,361,15),("workbook",21,61,4)):
+# V2.1d: complete Topic 05: exact source, formula, figure and table parity.
+for kind,n_sections,n_math,n_fig in (("guide",61,1073,61),("workbook",56,451,43)):
     en=(web/f"{kind}-05.html").read_text()
     vi=(web/f"{kind}-05-vi.html").read_text()
     extract=lambda x:[html.unescape(t) for t in re.findall(r'data-tex="([^"]*)"',x)]
     source=lambda x:re.findall(r'<summary>Exact original LaTeX / LaTeX gốc</summary><pre>([\s\S]*?)</pre>',x)
-    assert len(extract(vi))==n_math and extract(vi)==extract(en)[:n_math]
-    assert len(source(vi))==n_sections and source(vi)==source(en)[:n_sections]
+    assert len(extract(vi))==n_math and extract(vi)==extract(en)
+    assert len(source(vi))==n_sections and source(vi)==source(en)
     ids=re.findall(r'\bid="([^"]+)"',vi)
     sections=re.findall(r'<article class="page" id="([^"]+)"',vi)
     assert len(ids)==len(set(ids)) and len(sections)==n_sections
@@ -75,9 +75,11 @@ for kind,n_sections,n_math,n_fig in (("guide",26,361,15),("workbook",21,61,4)):
     assert re.findall(r'href="#([^"]+)"',toc)==sections
     images=re.findall(r'<img src="(figures/[^"]+)"',vi)
     assert len(images)==n_fig and all((web/x).is_file() for x in images)
-    assert images==re.findall(r'<img src="(figures/[^"]+)"',en)[:n_fig]
+    assert images==re.findall(r'<img src="(figures/[^"]+)"',en)
     assert f'href="{kind}-05-vi.html"' in en and f'href="{kind}-05.html"' in vi
-    tot["vi_partial_sections"]+=n_sections;tot["vi_partial_math"]+=n_math;tot["vi_partial_figures"]+=n_fig
+    assert re.findall(r"<table[\s\S]*?</table>",vi)==re.findall(r"<table[\s\S]*?</table>",en)
+    assert "qa-note" in en and "qa-note" in vi
+    tot["vi_topic05_sections"]+=n_sections;tot["vi_topic05_math"]+=n_math;tot["vi_topic05_figures"]+=n_fig
 
 from fractions import Fraction as F
 def line(p,q):
@@ -115,8 +117,10 @@ checks=[
 ("p25 kite and crossing",norm((-2,-5),F(4))==(F(-1,4),F(-11,2)) and intersect((F(1,3),1),(F(-3),9))==(F(12,5),F(9,5))),
 ("p26 perpendicular foot",intersect(line((2,3),(6,5)),norm((2,F(11,2)),F(1,2)))==(3,F(7,2)) and -1*4+2*2==0)]
 for label,ok in checks: assert ok,label
-print(f"Topic 05 prefix: {len(checks)} exact arithmetic checks passed (not visual QA)")
+print(f"Topic 05 theory and straight lines: {len(checks)} exact arithmetic checks passed (not visual QA)")
 
+import runpy
+runpy.run_path('truongchuyen/tests/cambridge_v21d_graph_audit.py')
 class Quiet(SimpleHTTPRequestHandler):
     def log_message(self,*args):pass
 server=ThreadingHTTPServer(("127.0.0.1",0),Quiet)
@@ -155,7 +159,7 @@ try:
                 if p.name=="workbook-04-vi.html":
                     assert page.locator("textarea").count()==23
                 if p.name in ("guide-05-vi.html","workbook-05-vi.html"):
-                    expected=(26,361,15) if p.name.startswith("guide") else (21,61,4)
+                    expected=(61,1073,61) if p.name.startswith("guide") else (56,451,43)
                     assert page.locator("article.page").count()==expected[0]
                     page.wait_for_function("window.MathJax && MathJax.startup && MathJax.startup.document && document.querySelector('mjx-container')",timeout=30000)
                     page.evaluate("MathJax.startup.promise")
@@ -167,7 +171,7 @@ try:
                         assert image.evaluate("(img) => img.decode().then(()=>img.naturalWidth > 0)")
                     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),(p,width)
                     if p.name.startswith("workbook"):
-                        assert page.locator("textarea").count()==20
+                        assert page.locator("textarea").count()==53
                     page.locator(f'nav[aria-label="Mục lục"] a[href="#p{expected[0]}"]').click()
                     assert page.evaluate("location.hash")==f"#p{expected[0]}"
                     page.screenshot(path=str(out/f"cambridge-05-{p.stem}-{width}.png"))
