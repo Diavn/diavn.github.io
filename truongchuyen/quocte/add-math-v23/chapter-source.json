@@ -1,0 +1,175 @@
+{
+  "revision": "2.3",
+  "course": "0606",
+  "scope": "Differentiation only; original supplement; not a complete textbook",
+  "sections": [
+    {
+      "id": "p1",
+      "en": "Derivative as a rate of change",
+      "vi": "Đạo hàm là tốc độ biến thiên",
+      "blocks": [
+        [
+          "p",
+          "For a function $f$, the derivative measures the limiting gradient of a secant line as the two points approach one another: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}h$. It is defined where that finite limit exists.",
+          "Với hàm số $f$, đạo hàm là giới hạn của hệ số góc cát tuyến khi hai điểm tiến lại gần nhau: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}h$. Đạo hàm xác định tại những điểm có giới hạn hữu hạn này."
+        ],
+        [
+          "p",
+          "For polynomial terms, $\\frac{d}{dx}x^n=nx^{n-1}$ for positive integer $n$; a constant has derivative zero. Differentiate sums term by term. For example, if $y=4x^3-2x+7$, then $y'=12x^2-2$.",
+          "Với các đơn thức đa thức, $\\frac{d}{dx}x^n=nx^{n-1}$ khi $n$ là số nguyên dương; đạo hàm của hằng số bằng không. Lấy đạo hàm từng số hạng của tổng. Ví dụ, nếu $y=4x^3-2x+7$, thì $y'=12x^2-2$."
+        ],
+        [
+          "p",
+          "A positive derivative on an interval implies increasing behaviour; a negative derivative implies decreasing behaviour. At an interior stationary point, $f'(x)=0$. A zero derivative alone does not classify the point.",
+          "Đạo hàm dương trên một khoảng cho biết hàm số đồng biến; đạo hàm âm cho biết hàm số nghịch biến. Tại điểm dừng trong miền xác định, $f'(x)=0$. Chỉ riêng điều kiện đạo hàm bằng không chưa đủ để phân loại điểm."
+        ],
+        [
+          "p",
+          "If $f'(a)=0$ and $f''(a)>0$, the point is a strict local minimum; if $f''(a)<0$, it is a strict local maximum, assuming the second derivative exists in the usual neighbourhood sense. If $f''(a)=0$, inspect the sign of $f'$ on both sides.",
+          "Nếu $f'(a)=0$ và $f''(a)>0$, điểm đó là cực tiểu địa phương nghiêm ngặt; nếu $f''(a)<0$, điểm đó là cực đại địa phương nghiêm ngặt, với giả thiết đạo hàm bậc hai tồn tại theo nghĩa thông thường ở lân cận. Nếu $f''(a)=0$, xét dấu của $f'$ ở hai phía."
+        ]
+      ]
+    },
+    {
+      "id": "p2",
+      "case": "case0606d01",
+      "en": "Worked example: stationary points",
+      "vi": "Ví dụ: điểm dừng và cực trị",
+      "source": "Existing public 0606 starter exercise; reasoning expanded.",
+      "blocks": [
+        [
+          "question",
+          "For $y=x^3-6x^2+9x$, locate and classify the stationary points.",
+          "Cho $y=x^3-6x^2+9x$. Tìm và phân loại các điểm dừng."
+        ],
+        [
+          "solution",
+          "Differentiate: $y'=3x^2-12x+9=3(x-1)(x-3)$. Setting it equal to zero gives $x=1$ or $x=3$. Substitute in the original function: $y(1)=4$, $y(3)=0$.",
+          "Lấy đạo hàm: $y'=3x^2-12x+9=3(x-1)(x-3)$. Cho đạo hàm bằng không được $x=1$ hoặc $x=3$. Thay vào hàm số gốc: $y(1)=4$, $y(3)=0$."
+        ],
+        [
+          "solution",
+          "Use $y''=6x-12$. At $x=1$, $y''=-6$ so $(1,4)$ is a local maximum. At $x=3$, $y''=6$ so $(3,0)$ is a local minimum.",
+          "Dùng $y''=6x-12$. Tại $x=1$, $y''=-6$ nên $(1,4)$ là điểm cực đại địa phương. Tại $x=3$, $y''=6$ nên $(3,0)$ là điểm cực tiểu địa phương."
+        ],
+        [
+          "check",
+          "The sign of $y'$ is positive before 1, negative between 1 and 3 and positive after 3. This independently confirms both classifications; the cubic does not have a global maximum or minimum on the real line.",
+          "Dấu của $y'$ dương trước 1, âm giữa 1 và 3 và dương sau 3. Điều này xác nhận độc lập cách phân loại; hàm bậc ba không có giá trị lớn nhất hoặc nhỏ nhất trên toàn trục số thực."
+        ]
+      ]
+    },
+    {
+      "id": "p3",
+      "case": "case0606d02",
+      "en": "Tangent and normal",
+      "vi": "Tiếp tuyến và pháp tuyến",
+      "blocks": [
+        [
+          "question",
+          "Find the tangent and normal to $y=x^2+2x$ at $x=1$.",
+          "Tìm tiếp tuyến và pháp tuyến của $y=x^2+2x$ tại $x=1$."
+        ],
+        [
+          "solution",
+          "The point is $(1,3)$. Because $y'=2x+2$, the tangent gradient is 4. Its equation is $y-3=4(x-1)$, or $y=4x-1$.",
+          "Điểm tiếp xúc là $(1,3)$. Vì $y'=2x+2$, hệ số góc tiếp tuyến bằng 4. Phương trình là $y-3=4(x-1)$, hay $y=4x-1$."
+        ],
+        [
+          "solution",
+          "The normal gradient is $-1/4$, so $y-3=-\\frac14(x-1)$.",
+          "Hệ số góc pháp tuyến bằng $-1/4$, vì vậy $y-3=-\\frac14(x-1)$."
+        ],
+        [
+          "check",
+          "Both lines pass through $(1,3)$ and their gradient product is $-1$. If the tangent is horizontal, the normal is vertical instead; do not divide by zero.",
+          "Hai đường thẳng cùng đi qua $(1,3)$ và tích hệ số góc bằng $-1$. Nếu tiếp tuyến nằm ngang thì pháp tuyến thẳng đứng; không chia cho không."
+        ]
+      ]
+    },
+    {
+      "id": "p4",
+      "case": "case0606d03",
+      "en": "Boundary case: zero second derivative",
+      "vi": "Trường hợp biên: đạo hàm bậc hai bằng không",
+      "blocks": [
+        [
+          "question",
+          "Classify the stationary point of $f(x)=x^3$. Compare with $g(x)=x^4$.",
+          "Phân loại điểm dừng của $f(x)=x^3$. So sánh với $g(x)=x^4$."
+        ],
+        [
+          "solution",
+          "For the cubic, $f'(x)=3x^2$ and $f''(x)=6x$. At $x=0$ both vanish. The first derivative is positive on both sides: the function increases through the point, which is a stationary point of inflection.",
+          "Với hàm bậc ba, $f'(x)=3x^2$ và $f''(x)=6x$. Tại $x=0$ cả hai bằng không. Đạo hàm bậc nhất dương ở cả hai phía: hàm số đồng biến qua điểm này, là điểm uốn có tiếp tuyến nằm ngang."
+        ],
+        [
+          "solution",
+          "For the quartic, $g'(x)=4x^3$ and $g''(x)=12x^2$. Again both vanish at $x=0$, but $g'$ changes from negative to positive; the origin is a minimum.",
+          "Với hàm bậc bốn, $g'(x)=4x^3$ và $g''(x)=12x^2$. Cả hai cũng bằng không tại $x=0$, nhưng $g'$ đổi dấu từ âm sang dương; gốc tọa độ là điểm cực tiểu."
+        ],
+        [
+          "check",
+          "A zero second derivative is inconclusive. Compare the signs of the first derivative or actual neighbouring function values rather than guessing.",
+          "Đạo hàm bậc hai bằng không không cho kết luận. Hãy so sánh dấu của đạo hàm bậc nhất hoặc giá trị hàm ở các điểm lân cận thay vì suy đoán."
+        ]
+      ]
+    },
+    {
+      "id": "p5",
+      "case": "case0606d04",
+      "en": "Independent transfer: particle motion",
+      "vi": "Vận dụng độc lập: chuyển động chất điểm",
+      "blocks": [
+        [
+          "question",
+          "A particle moves along a straight line with displacement $s(t)=t^3-6t^2+9t$ metres for $0\\le t\\le4$, where $t$ is in seconds. Find velocity and acceleration, when it is at rest, and total distance travelled during the interval.",
+          "Một chất điểm chuyển động trên đường thẳng có độ dời $s(t)=t^3-6t^2+9t$ mét với $0\\le t\\le4$, trong đó $t$ tính bằng giây. Tìm vận tốc, gia tốc, các thời điểm đứng yên và tổng quãng đường trong khoảng thời gian này."
+        ],
+        [
+          "solution",
+          "Velocity: $v(t)=3t^2-12t+9=3(t-1)(t-3)$ metres per second. Acceleration: $a(t)=6t-12$ metres per second squared. Rest occurs at $t=1$ and $t=3$.",
+          "Vận tốc: $v(t)=3t^2-12t+9=3(t-1)(t-3)$ mét mỗi giây. Gia tốc: $a(t)=6t-12$ mét mỗi giây bình phương. Chất điểm đứng yên tại $t=1$ và $t=3$."
+        ],
+        [
+          "solution",
+          "The displacement values are $s(0)=0$, $s(1)=4$, $s(3)=0$, $s(4)=4$. The sign of $v$ is positive, negative and positive on the three successive intervals. Distance is $|4-0|+|0-4|+|4-0|=12$ metres.",
+          "Các giá trị độ dời là $s(0)=0$, $s(1)=4$, $s(3)=0$, $s(4)=4$. Dấu của $v$ lần lượt dương, âm, dương trên ba khoảng liên tiếp. Quãng đường là $|4-0|+|0-4|+|4-0|=12$ mét."
+        ],
+        [
+          "check",
+          "Net displacement is 4 metres, not 12 metres. Total distance sums magnitudes when motion changes direction; velocity is signed, speed is nonnegative.",
+          "Độ dời tổng cộng bằng 4 mét, không phải 12 mét. Quãng đường cộng các độ lớn khi chuyển động đổi hướng; vận tốc có dấu, tốc độ không âm."
+        ]
+      ]
+    },
+    {
+      "id": "p6",
+      "case": "case0606d05",
+      "en": "Independent practice: exact algebra",
+      "vi": "Luyện tập độc lập: đại số chính xác",
+      "blocks": [
+        [
+          "question",
+          "A. Differentiate $y=2x^4-5x^2+3$. B. Find the stationary points of $y=x^3-3x$. C. Find the tangent to $y=x^2$ at $x=-2$.",
+          "A. Tính đạo hàm của $y=2x^4-5x^2+3$. B. Tìm các điểm dừng của $y=x^3-3x$. C. Tìm tiếp tuyến của $y=x^2$ tại $x=-2$."
+        ],
+        [
+          "solution",
+          "A. Apply the power rule termwise: $y'=8x^3-10x$. B. $y'=3x^2-3=0$ gives $x=-1,1$. Substitute to obtain $(-1,2),(1,-2)$. Because $y''=6x$, the first is a local maximum and the second a local minimum.",
+          "A. Áp dụng quy tắc lũy thừa cho từng số hạng: $y'=8x^3-10x$. B. $y'=3x^2-3=0$ cho $x=-1,1$. Thay vào được $(-1,2),(1,-2)$. Vì $y''=6x$, điểm thứ nhất là cực đại địa phương, điểm thứ hai là cực tiểu địa phương."
+        ],
+        [
+          "solution",
+          "C. At $x=-2$, the point is $(-2,4)$ and gradient is $-4$. The tangent is $y-4=-4(x+2)$, hence $y=-4x-4$.",
+          "C. Tại $x=-2$, điểm tiếp xúc là $(-2,4)$ và hệ số góc bằng $-4$. Tiếp tuyến là $y-4=-4(x+2)$, suy ra $y=-4x-4$."
+        ],
+        [
+          "check",
+          "Check each coordinate in the original function. The tangent must pass through the point of contact. Try the three tasks again without referring to the answer.",
+          "Thay từng tọa độ vào hàm số gốc. Tiếp tuyến phải đi qua điểm tiếp xúc. Giải lại ba bài mà không nhìn đáp án."
+        ]
+      ]
+    }
+  ]
+}

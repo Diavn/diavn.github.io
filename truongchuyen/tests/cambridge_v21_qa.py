@@ -417,3 +417,6 @@ try:
 finally:server.shutdown()
 (out/"cambridge-v21.json").write_text(json.dumps(dict(tot),indent=2))
 print("Cambridge V2.1 source, formula, figure, anchor and responsive layout checks passed",tot)
+
+import runpy
+runpy.run_path("truongchuyen/tests/cambridge_0606_v23_qa.py")
