@@ -1,0 +1,541 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>03 · Compound interest | Cambridge 0580</title><link rel="stylesheet" href="reader.css"><script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],macros:{dg:'^{\\circ}'}},options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script></head><body><header><a href="/truongchuyen/books/chapters.html">Chapter library / Thư viện</a> · <a href="index.html">Cambridge 0580</a> · <a lang="vi" hreflang="vi" href="guide-03-vi.html">Tiếng Việt (VI)</a></header><main><div class="intro"><div class="kicker">V-TALENT · Study guide V3 · Web edition V2.1</div><h1>03 · Compound interest</h1><p lang="vi">Lãi kép</p><p>Dr. Dang Minh Tuan · Original English source. Vietnamese edition available for all Topic 03 sections.</p><p><a href="../IGCSE_0580_Topics_02_07_V3.pdf">Original PDF (all diagrams)</a> · <a href="../IGCSE_0580_Topics_02_07_V3.tex">Original LaTeX</a> · <a href="workbook-03.html">Workbook</a></p><p class="kicker">Diagrams are rendered from exact original TikZ source; the original PDF is also available. This web edition does not replace the original PDF.</p></div><nav aria-label="Contents"><h2>Contents / Mục lục</h2><ul><li><a href="#p1">Compound interest</a></li><li><a href="#p2">Worked examples</a></li><li><a href="#p3">Further applications</a></li><li><a href="#p4">Independent practice</a></li><li><a href="#p5">Reasoning and boundary cases</a></li><li><a href="#p6">Methods by source page</a></li><li><a href="#p7">Simple interest</a></li><li><a href="#p8">Compare balances</a></li><li><a href="#p9">Compound growth</a></li><li><a href="#p10">Period matching</a></li><li><a href="#p11">Repeated decay</a></li><li><a href="#p12">Decay and rounding</a></li><li><a href="#p13">Changing rates and thresholds</a></li><li><a href="#p14">Half-life</a></li><li><a href="#p15">Two accounts</a></li><li><a href="#p16">First crossover</a></li><li><a href="#p17">Recover rates</a></li><li><a href="#p18">Annual roots</a></li><li><a href="#p19">Reverse multipliers</a></li><li><a href="#p20">Growth and doubling</a></li><li><a href="#p21">Relative change</a></li><li><a href="#p22">Reverse growth and matching</a></li><li><a href="#p23">Spending and extrapolation</a></li></ul></nav><article class="page" id="p1"><div class="kicker">TOPIC 03   /   IGCSE MATHEMATICS · Source section 1</div><h2>Compound interest</h2><div lang="en"><span id="ch03"></span>
+<strong>Dr. Dang Minh Tuan</strong>  Offline study guide V3<br>
+<h3>What earns interest in year two?</h3>
+Simple interest applies the rate to the starting amount every year. Compound interest applies it to the current balance. With principal <span class="math" data-tex="P">\(P\)</span>, annual decimal rate <span class="math" data-tex="r">\(r\)</span> and <span class="math" data-tex="n">\(n\)</span> years, the respective balances are <span class="math" data-tex="P(1+nr)">\(P(1+nr)\)</span> and <span class="math" data-tex="P(1+r)^n">\(P(1+r)^n\)</span>.
+<div class="center"><figure class="diagram"><img src="figures/guide-03-001.svg" loading="lazy" alt="Original TikZ diagram 1 — see source and PDF"><figcaption>Original TikZ figure 1 · <a href="../IGCSE_0580_Topics_02_07_V3.pdf">View original PDF</a></figcaption><details><summary>Original diagram source / Mã hình gốc</summary><pre>\begin{tikzpicture}
+\foreach \x/\t in {0/100,3/110,6/121}{\node[draw=sea,rounded corners,minimum width=1.4cm] at (\x,0){$\t$};}\foreach \x in{0,3}{\draw[-&gt;,thick](\x+.8,0)--node[above]{$\times1.1$}(\x+2.2,0);}\node at(3,-.8){Interest earned in successive years is 10, then 11.};
+\end{tikzpicture}</pre></details></figure></div>
+<h3>Derive the multiplier</h3>
+After one year <span class="math" data-tex="A_1=P+rP=P(1+r)">\(A_1=P+rP=P(1+r)\)</span>. Repeating gives <span class="math" data-tex="A_2=P(1+r)^2">\(A_2=P(1+r)^2\)</span>. Every new period contributes one factor. The total interest is <span class="math" data-tex="A_n-P">\(A_n-P\)</span>. Convert a percentage to a decimal before adding one.
+<h3>Work backwards</h3>
+Starting balance <span class="math" data-tex="P=A_n/(1+r)^n">\(P=A_n/(1+r)^n\)</span>. For an unknown annual rate, <span class="math" data-tex="r=(A_n/P)^{1/n}-1">\(r=(A_n/P)^{1/n}-1\)</span>. Multiply by 100 for a percentage. For a target year, try consecutive whole powers and confirm that the previous year falls short.
+<br><aside><strong>Match the period</strong> Use the rate for one compounding period and count those periods. A 5 percent decrease gives factor 0.95. Carry full precision until the final money answer.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{TOPIC 03 \quad / \quad IGCSE MATHEMATICS}{Compound interest}\hypertarget{ch03}{}\pdfbookmark[0]{Compound interest}{top03}
+\textbf{Dr. Dang Minh Tuan}\hfill Offline study guide V3\par
+\sub{What earns interest in year two?}
+Simple interest applies the rate to the starting amount every year. Compound interest applies it to the current balance. With principal $P$, annual decimal rate $r$ and $n$ years, the respective balances are $P(1+nr)$ and $P(1+r)^n$.
+\begin{center}\begin{tikzpicture}
+\foreach \x/\t in {0/100,3/110,6/121}{\node[draw=sea,rounded corners,minimum width=1.4cm] at (\x,0){$\t$};}\foreach \x in{0,3}{\draw[-&gt;,thick](\x+.8,0)--node[above]{$\times1.1$}(\x+2.2,0);}\node at(3,-.8){Interest earned in successive years is 10, then 11.};
+\end{tikzpicture}\end{center}
+\sub{Derive the multiplier}
+After one year $A_1=P+rP=P(1+r)$. Repeating gives $A_2=P(1+r)^2$. Every new period contributes one factor. The total interest is $A_n-P$. Convert a percentage to a decimal before adding one.
+\sub{Work backwards}
+Starting balance $P=A_n/(1+r)^n$. For an unknown annual rate, $r=(A_n/P)^{1/n}-1$. Multiply by 100 for a percentage. For a target year, try consecutive whole powers and confirm that the previous year falls short.
+\vfill\tip{Match the period}{Use the rate for one compounding period and count those periods. A 5 percent decrease gives factor 0.95. Carry full precision until the final money answer.}
+</pre></details></article><article class="page" id="p2"><div class="kicker">03   /   Compound interest · Source section 2</div><h2>Worked examples</h2><div lang="en">
+<h3>1   Find the closing balance</h3>
+ Past Paper Penguin   /   Interest p. 3   <a href="https://pastpaperpenguin.com/wp-content/uploads/2026/09/Q-Simple-and-Compound-Interest.pdf#page=3">Question</a>   <a href="https://pastpaperpenguin.com/wp-content/uploads/2026/09/A-Simple-and-Compound-Interest.pdf#page=3">Source solution</a><br>
+Invest 1800 at 2.1 percent compounded annually for 15 years. Find the final value.<br><br><strong>Solution</strong>   Each year retains the principal and adds <span class="math" data-tex="0.021">\(0.021\)</span> of it. Thus <span class="math" data-tex="A=1800(1.021)^{15}=2458.434468\ldots">\(A=1800(1.021)^{15}=2458.434468\ldots\)</span>. Round only at the end.
+<aside><strong>Answer</strong> 2458.43 currency units</aside>
+<strong>Check</strong>   Simple growth would add <span class="math" data-tex="1800(0.021)(15)=567">\(1800(0.021)(15)=567\)</span>. The compound gain is larger.
+<br>
+<h3>2   Interest earned versus total value</h3>
+ Past Paper Penguin   /   Interest p. 3   <a href="https://pastpaperpenguin.com/wp-content/uploads/2026/09/Q-Simple-and-Compound-Interest.pdf#page=3">Question</a>   <a href="https://pastpaperpenguin.com/wp-content/uploads/2026/09/A-Simple-and-Compound-Interest.pdf#page=3">Source solution</a><br>
+An initial 4000 grows at 2.6 percent compounded annually over three years. Find the interest earned.<br><br><strong>Solution</strong>   The multiplier is 1.026. The final balance is <span class="math" data-tex="4000(1.026)^3=4320.182304">\(4000(1.026)^3=4320.182304\)</span>. Subtract the original 4000 before reporting the gain.
+<aside><strong>Answer</strong> 320.18 currency units</aside>
+<strong>Check</strong>   Three years of simple interest would give 312. The extra 8.18 comes from interest on previous interest.
+<br>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{03 \quad / \quad Compound interest}{Worked examples}
+\sub{1 \quad Find the closing balance}
+{\small Past Paper Penguin \enspace / \enspace Interest p. 3 \hfill \href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/Q-Simple-and-Compound-Interest.pdf\#page=3}{Question} \quad \href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/A-Simple-and-Compound-Interest.pdf\#page=3}{Source solution}}\par
+Invest 1800 at 2.1 percent compounded annually for 15 years. Find the final value.
+
+\textbf{Solution} \enspace Each year retains the principal and adds $0.021$ of it. Thus $A=1800(1.021)^{15}=2458.434468\ldots$. Round only at the end.
+\tip{Answer}{2458.43 currency units}
+\textbf{Check} \enspace Simple growth would add $1800(0.021)(15)=567$. The compound gain is larger.
+\vfill
+\sub{2 \quad Interest earned versus total value}
+{\small Past Paper Penguin \enspace / \enspace Interest p. 3 \hfill \href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/Q-Simple-and-Compound-Interest.pdf\#page=3}{Question} \quad \href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/A-Simple-and-Compound-Interest.pdf\#page=3}{Source solution}}\par
+An initial 4000 grows at 2.6 percent compounded annually over three years. Find the interest earned.
+
+\textbf{Solution} \enspace The multiplier is 1.026. The final balance is $4000(1.026)^3=4320.182304$. Subtract the original 4000 before reporting the gain.
+\tip{Answer}{320.18 currency units}
+\textbf{Check} \enspace Three years of simple interest would give 312. The extra 8.18 comes from interest on previous interest.
+\vfill
+</pre></details></article><article class="page" id="p3"><div class="kicker">03   /   Compound interest · Source section 3</div><h2>Further applications</h2><div lang="en">
+<h3>3   Compare unlike rates</h3>
+ Past Paper Penguin   /   Interest p. 9   <a href="https://pastpaperpenguin.com/wp-content/uploads/2026/09/Q-Simple-and-Compound-Interest.pdf#page=9">Question</a>   <a href="https://pastpaperpenguin.com/wp-content/uploads/2026/09/A-Simple-and-Compound-Interest.pdf#page=9">Source solution</a><br>
+Compare 500 at 2 percent simple interest with 500 at 1.8 percent compound interest over five years.<br><br><strong>Solution</strong>   Simple interest adds <span class="math" data-tex="500(0.02)=10">\(500(0.02)=10\)</span> per year, giving <span class="math" data-tex="500+50=550">\(500+50=550\)</span>. Compound growth gives <span class="math" data-tex="500(1.018)^5=546.6494\ldots">\(500(1.018)^5=546.6494\ldots\)</span>. Subtract the two balances.
+<aside><strong>Answer</strong> The simple account leads by 3.35 after five years.</aside>
+<strong>Check</strong>   The higher balance depends on the time horizon. Compound growth alone does not guarantee a larger five-year result.
+<br>
+<h3>4   Successive increases in spending</h3>
+ Past Paper Penguin   /   Interest p. 17   <a href="https://pastpaperpenguin.com/wp-content/uploads/2026/09/Q-Simple-and-Compound-Interest.pdf#page=17">Question</a>   <a href="https://pastpaperpenguin.com/wp-content/uploads/2026/09/A-Simple-and-Compound-Interest.pdf#page=17">Source solution</a><br>
+Starting with 100, a shopper spends <span class="math" data-tex="x">\(x\)</span> in February and increases monthly spending by 10 percent twice. The final balance is 33.80. Find <span class="math" data-tex="x">\(x\)</span>.<br><br><strong>Solution</strong>   The three expenses are <span class="math" data-tex="x,1.1x,1.21x">\(x,1.1x,1.21x\)</span>. Their sum is <span class="math" data-tex="100-33.80=66.20">\(100-33.80=66.20\)</span>. Hence <span class="math" data-tex="3.31x=66.20">\(3.31x=66.20\)</span> and <span class="math" data-tex="x=66.20/3.31">\(x=66.20/3.31\)</span>.
+<aside><strong>Answer</strong> <span class="math" data-tex="x=20">\(x=20\)</span></aside>
+<strong>Check</strong>   The payments are 20, 22 and 24.20. They sum to 66.20. The multiplier acts on the monthly expense.
+<br>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{03 \quad / \quad Compound interest}{Further applications}
+\sub{3 \quad Compare unlike rates}
+{\small Past Paper Penguin \enspace / \enspace Interest p. 9 \hfill \href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/Q-Simple-and-Compound-Interest.pdf\#page=9}{Question} \quad \href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/A-Simple-and-Compound-Interest.pdf\#page=9}{Source solution}}\par
+Compare 500 at 2 percent simple interest with 500 at 1.8 percent compound interest over five years.
+
+\textbf{Solution} \enspace Simple interest adds $500(0.02)=10$ per year, giving $500+50=550$. Compound growth gives $500(1.018)^5=546.6494\ldots$. Subtract the two balances.
+\tip{Answer}{The simple account leads by 3.35 after five years.}
+\textbf{Check} \enspace The higher balance depends on the time horizon. Compound growth alone does not guarantee a larger five-year result.
+\vfill
+\sub{4 \quad Successive increases in spending}
+{\small Past Paper Penguin \enspace / \enspace Interest p. 17 \hfill \href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/Q-Simple-and-Compound-Interest.pdf\#page=17}{Question} \quad \href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/A-Simple-and-Compound-Interest.pdf\#page=17}{Source solution}}\par
+Starting with 100, a shopper spends $x$ in February and increases monthly spending by 10 percent twice. The final balance is 33.80. Find $x$.
+
+\textbf{Solution} \enspace The three expenses are $x,1.1x,1.21x$. Their sum is $100-33.80=66.20$. Hence $3.31x=66.20$ and $x=66.20/3.31$.
+\tip{Answer}{$x=20$}
+\textbf{Check} \enspace The payments are 20, 22 and 24.20. They sum to 66.20. The multiplier acts on the monthly expense.
+\vfill
+</pre></details></article><article class="page" id="p4"><div class="kicker">03   /   Compound interest · Source section 4</div><h2>Independent practice</h2><div lang="en">
+Allow eight minutes. Record your calculation and one reason for the method. Cover the solutions until you have attempted all three problems.
+<br><br><strong>1.</strong> A balance of 800 earns 5 percent compounded for two years. Find the gain.<br><br><br>
+<br><br><strong>2.</strong> After two annual increases of 10 percent a balance is 1452. Recover the principal.<br><br><br>
+<br><br><strong>3.</strong> A sum rises from 1000 to 1331 in three years. Find the constant annual rate.<br><br><br>
+<br><h3>Solutions and checks</h3>
+<br><strong>1.</strong> <span class="math" data-tex="800(1.05)^2-800=82">\(800(1.05)^2-800=82\)</span>.
+<br><strong>2.</strong> Divide by both multipliers. <span class="math" data-tex="1452/1.21=1200">\(1452/1.21=1200\)</span>.
+<br><strong>3.</strong> <span class="math" data-tex="1+r=(1331/1000)^{1/3}=1.1">\(1+r=(1331/1000)^{1/3}=1.1\)</span>. The rate is 10 percent.
+<br><aside><strong>Next attempt</strong> Choose a new question from the method index. Record where your first attempt went wrong, then solve it again without using the answer sheet.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{03 \quad / \quad Compound interest}{Independent practice}
+Allow eight minutes. Record your calculation and one reason for the method. Cover the solutions until you have attempted all three problems.
+\par\medskip\textbf{1.} A balance of 800 earns 5 percent compounded for two years. Find the gain.\par\vspace{9mm}\hrule\vspace{8mm}\hrule
+\par\medskip\textbf{2.} After two annual increases of 10 percent a balance is 1452. Recover the principal.\par\vspace{9mm}\hrule\vspace{8mm}\hrule
+\par\medskip\textbf{3.} A sum rises from 1000 to 1331 in three years. Find the constant annual rate.\par\vspace{9mm}\hrule\vspace{8mm}\hrule
+\vfill\sub{Solutions and checks}
+\par\textbf{1.} $800(1.05)^2-800=82$.
+\par\textbf{2.} Divide by both multipliers. $1452/1.21=1200$.
+\par\textbf{3.} $1+r=(1331/1000)^{1/3}=1.1$. The rate is 10 percent.
+\vfill\tip{Next attempt}{Choose a new question from the method index. Record where your first attempt went wrong, then solve it again without using the answer sheet.}
+</pre></details></article><article class="page" id="p5"><div class="kicker">03 / THEORY · Source section 5</div><h2>Reasoning and boundary cases</h2><div lang="en">
+<h3>Why compounding grows faster</h3>Let <span class="math" data-tex="P">\(P\)</span> be the deposit and <span class="math" data-tex="r">\(r\)</span> the rate as a decimal. One year adds <span class="math" data-tex="rP">\(rP\)</span>. The next adds <span class="math" data-tex="rP(1+r)">\(rP(1+r)\)</span>. After two years the difference from simple interest is <span class="math" data-tex="Pr^2">\(Pr^2\)</span>. This term measures the return on the first year's interest.<br><br>
+<h3>Reverse the process</h3>For final balance <span class="math" data-tex="A">\(A\)</span>, undo every multiplier, <span class="math" data-tex="P=A/(1+r)^n">\(P=A/(1+r)^n\)</span>. For an unknown rate first divide by <span class="math" data-tex="P">\(P\)</span>, then take the positive <span class="math" data-tex="n">\(n\)</span>th root. A rise from 800 to 882 in two years gives <span class="math" data-tex="\sqrt{882/800}-1=0.05">\(\sqrt{882/800}-1=0.05\)</span>.<br><br>
+<h3>Thresholds and changing rates</h3>If <span class="math" data-tex="100(1.08)^n&gt;130">\(100(1.08)^n&gt;130\)</span>, successive balances at years 3 and 4 are 125.97 and 136.05. The first complete year is 4. If rates change, multiply the factors. A rise of 20 percent followed by a fall of 20 percent leaves <span class="math" data-tex="1.2(0.8)=0.96">\(1.2(0.8)=0.96\)</span> of the original.<br><br>
+<h3>Timing matters</h3>A deposit of 50 at the end of each year obeys <span class="math" data-tex="B_{n+1}=1.05B_n+50">\(B_{n+1}=1.05B_n+50\)</span>. At the start it obeys <span class="math" data-tex="B_{n+1}=1.05(B_n+50)">\(B_{n+1}=1.05(B_n+50)\)</span>. The difference after one year is 2.50.<br><br>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{03 / THEORY}{Reasoning and boundary cases}
+\sub{Why compounding grows faster}Let $P$ be the deposit and $r$ the rate as a decimal. One year adds $rP$. The next adds $rP(1+r)$. After two years the difference from simple interest is $Pr^2$. This term measures the return on the first year's interest.\par\vfill
+\sub{Reverse the process}For final balance $A$, undo every multiplier, $P=A/(1+r)^n$. For an unknown rate first divide by $P$, then take the positive $n$th root. A rise from 800 to 882 in two years gives $\sqrt{882/800}-1=0.05$.\par\vfill
+\sub{Thresholds and changing rates}If $100(1.08)^n&gt;130$, successive balances at years 3 and 4 are 125.97 and 136.05. The first complete year is 4. If rates change, multiply the factors. A rise of 20 percent followed by a fall of 20 percent leaves $1.2(0.8)=0.96$ of the original.\par\vfill
+\sub{Timing matters}A deposit of 50 at the end of each year obeys $B_{n+1}=1.05B_n+50$. At the start it obeys $B_{n+1}=1.05(B_n+50)$. The difference after one year is 2.50.\par\vfill
+</pre></details></article><article class="page" id="p6"><div class="kicker">03 / INTEREST · Source section 6</div><h2>Methods by source page</h2><div lang="en"><span id="ix2"></span>Select a title to open its offline exercise. The left column identifies the page of the original booklet. Repeated question numbers are local to each extract.<br>
+<a href="#case2p1"><strong>01</strong>   Simple interest</a>   Interest / 1<br>
+<a href="#case2p2"><strong>02</strong>   Compare balances</a>   Interest / 2<br>
+<a href="#case2p3"><strong>03</strong>   Compound growth</a>   Interest / 3<br>
+<a href="#case2p4"><strong>04</strong>   Period matching</a>   Interest / 4<br>
+<a href="#case2p5"><strong>05</strong>   Repeated decay</a>   Interest / 5<br>
+<a href="#case2p6"><strong>06</strong>   Decay and rounding</a>   Interest / 6<br>
+<a href="#case2p7"><strong>07</strong>   Changing rates and thresholds</a>   Interest / 7<br>
+<a href="#case2p8"><strong>08</strong>   Half-life</a>   Interest / 8<br>
+<a href="#case2p9"><strong>09</strong>   Two accounts</a>   Interest / 9<br>
+<a href="#case2p10"><strong>10</strong>   First crossover</a>   Interest / 10<br>
+<a href="#case2p11"><strong>11</strong>   Recover rates</a>   Interest / 11<br>
+<a href="#case2p12"><strong>12</strong>   Annual roots</a>   Interest / 12<br>
+<a href="#case2p13"><strong>13</strong>   Reverse multipliers</a>   Interest / 13<br>
+<a href="#case2p14"><strong>14</strong>   Growth and doubling</a>   Interest / 14<br>
+<a href="#case2p15"><strong>15</strong>   Relative change</a>   Interest / 15<br>
+<a href="#case2p16"><strong>16</strong>   Reverse growth and matching</a>   Interest / 16<br>
+<a href="#case2p17"><strong>17</strong>   Spending and extrapolation</a>   Interest / 17<br>
+<br><aside><strong>Optional source comparison</strong> Past Paper Penguin, Interest   <a href="https://pastpaperpenguin.com/wp-content/uploads/2026/09/Q-Simple-and-Compound-Interest.pdf#page=1">Questions</a>   <a href="https://pastpaperpenguin.com/wp-content/uploads/2026/09/A-Simple-and-Compound-Interest.pdf#page=1">Answers</a></aside><br>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{03 / INTEREST}{Methods by source page}\pdfbookmark[1]{Interest - methods}{m2}\hypertarget{ix2}{}Select a title to open its offline exercise. The left column identifies the page of the original booklet. Repeated question numbers are local to each extract.\par
+\hyperlink{case2p1}{\textbf{01} \quad Simple interest}\hfill {\small Interest / 1}\par
+\hyperlink{case2p2}{\textbf{02} \quad Compare balances}\hfill {\small Interest / 2}\par
+\hyperlink{case2p3}{\textbf{03} \quad Compound growth}\hfill {\small Interest / 3}\par
+\hyperlink{case2p4}{\textbf{04} \quad Period matching}\hfill {\small Interest / 4}\par
+\hyperlink{case2p5}{\textbf{05} \quad Repeated decay}\hfill {\small Interest / 5}\par
+\hyperlink{case2p6}{\textbf{06} \quad Decay and rounding}\hfill {\small Interest / 6}\par
+\hyperlink{case2p7}{\textbf{07} \quad Changing rates and thresholds}\hfill {\small Interest / 7}\par
+\hyperlink{case2p8}{\textbf{08} \quad Half-life}\hfill {\small Interest / 8}\par
+\hyperlink{case2p9}{\textbf{09} \quad Two accounts}\hfill {\small Interest / 9}\par
+\hyperlink{case2p10}{\textbf{10} \quad First crossover}\hfill {\small Interest / 10}\par
+\hyperlink{case2p11}{\textbf{11} \quad Recover rates}\hfill {\small Interest / 11}\par
+\hyperlink{case2p12}{\textbf{12} \quad Annual roots}\hfill {\small Interest / 12}\par
+\hyperlink{case2p13}{\textbf{13} \quad Reverse multipliers}\hfill {\small Interest / 13}\par
+\hyperlink{case2p14}{\textbf{14} \quad Growth and doubling}\hfill {\small Interest / 14}\par
+\hyperlink{case2p15}{\textbf{15} \quad Relative change}\hfill {\small Interest / 15}\par
+\hyperlink{case2p16}{\textbf{16} \quad Reverse growth and matching}\hfill {\small Interest / 16}\par
+\hyperlink{case2p17}{\textbf{17} \quad Spending and extrapolation}\hfill {\small Interest / 17}\par
+\vfill\tip{Optional source comparison}{Past Paper Penguin, Interest \quad \href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/Q-Simple-and-Compound-Interest.pdf\#page=1}{Questions} \quad \href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/A-Simple-and-Compound-Interest.pdf\#page=1}{Answers}}\par
+</pre></details></article><article class="page" id="p7"><div class="kicker">INTEREST   /   01   <a href="#ix2">Method index</a> · Source section 7</div><h2>Simple interest</h2><div lang="en"><span id="case2p1"></span>
+<h3>Questions</h3>
+5 and 4. Find simple interest only on 600 dollars at 1.5 percent for 7 years, then on 750 at 1.8 percent for 5 years.<br>
+12. Find the closing balances for 700 at 2.5 percent over 6 years and 600 at 2 percent over 5 years. All rates are annual and simple.<br>
+<br><h3>1   Set up the problem</h3>
+Divide each percentage by 100. Use <span class="math" data-tex="I=Prn">\(I=Prn\)</span> because the annual payment stays fixed. For a closing balance add the original principal once.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle I=P\frac{r}{100}n,\qquad A=P+I\qquad(r\text{ in percent})">\(\displaystyle I=P\frac{r}{100}n,\qquad A=P+I\qquad(r\text{ in percent})\)</span></div><br><br>
+ <strong>A</strong>  5. Annual interest <span class="math" data-tex="600(0.015)=9">\(600(0.015)=9\)</span>. Seven years earn <span class="math" data-tex="7(9)=63">\(7(9)=63\)</span>.<br>
+ <strong>B</strong>  4. Annual interest <span class="math" data-tex="750(0.018)=13.50">\(750(0.018)=13.50\)</span>. Five years earn 67.50.<br>
+ <strong>C</strong>  12(a). Include the principal. <span class="math" data-tex="700+6(700)(0.025)=805">\(700+6(700)(0.025)=805\)</span>.<br>
+ <strong>D</strong>  (b). Annual gain is <span class="math" data-tex="600(0.02)=12">\(600(0.02)=12\)</span>. Five years give <span class="math" data-tex="600+60=660">\(600+60=660\)</span>.<br>
+<br><aside><strong>3   Check</strong> The last two interest amounts are 105 and 60. Adding back the deposits explains why the corresponding balances exceed 700 and 600.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{INTEREST \quad / \quad 01 \hfill \hyperlink{ix2}{Method index}}{Simple interest}\hypertarget{case2p1}{}
+\sub{Questions}
+5 and 4. Find simple interest only on 600 dollars at 1.5 percent for 7 years, then on 750 at 1.8 percent for 5 years.\par
+12. Find the closing balances for 700 at 2.5 percent over 6 years and 600 at 2 percent over 5 years. All rates are annual and simple.\par
+\vfill\sub{1 \quad Set up the problem}
+Divide each percentage by 100. Use $I=Prn$ because the annual payment stays fixed. For a closing balance add the original principal once.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle I=P\frac{r}{100}n,\qquad A=P+I\qquad(r\text{ in percent})$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace 5. Annual interest $600(0.015)=9$. Seven years earn $7(9)=63$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}B}\enspace 4. Annual interest $750(0.018)=13.50$. Five years earn 67.50.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}C}\enspace 12(a). Include the principal. $700+6(700)(0.025)=805$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}D}\enspace (b). Annual gain is $600(0.02)=12$. Five years give $600+60=660$.\par
+\vfill\tip{3 \quad Check}{The last two interest amounts are 105 and 60. Adding back the deposits explains why the corresponding balances exceed 700 and 600.}
+</pre></details></article><article class="page" id="p8"><div class="kicker">INTEREST   /   02   <a href="#ix2">Method index</a> · Source section 8</div><h2>Compare balances</h2><div lang="en"><span id="case2p2"></span>
+<h3>Questions</h3>
+3. Deposit 1500 at 3 percent simple interest annually for six years. What is the balance?<br>
+5. Invest 500 at 3 percent annually for seven years. Compare interest earned using simple and annual compound interest.<br>
+<br><h3>1   Set up the problem</h3>
+The first year earns 15 on 500 in either account. In year two the compound account earns <span class="math" data-tex="515(0.03)=15.45">\(515(0.03)=15.45\)</span>, whereas simple interest still earns 15.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle I_s=500(0.03)(7),\qquad I_c=500[(1.03)^7-1]">\(\displaystyle I_s=500(0.03)(7),\qquad I_c=500[(1.03)^7-1]\)</span></div><br><br>
+ <strong>A</strong>  3. Annual gain is <span class="math" data-tex="1500(0.03)=45">\(1500(0.03)=45\)</span>, hence <span class="math" data-tex="1500+6(45)=1770">\(1500+6(45)=1770\)</span>.<br>
+ <strong>B</strong>  5(a)(i). Simple gain <span class="math" data-tex="500(0.03)(7)=105">\(500(0.03)(7)=105\)</span>.<br>
+ <strong>C</strong>  (ii). Compound balance <span class="math" data-tex="500(1.03)^7=614.936\ldots">\(500(1.03)^7=614.936\ldots\)</span>. Deduct 500 for interest of 114.94.<br>
+<br><aside><strong>3   Check</strong> The additional interest from compounding is about <span class="math" data-tex="114.94-105=9.94">\(114.94-105=9.94\)</span>. Comparing a balance with interest alone would overstate the benefit by 500.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{INTEREST \quad / \quad 02 \hfill \hyperlink{ix2}{Method index}}{Compare balances}\hypertarget{case2p2}{}
+\sub{Questions}
+3. Deposit 1500 at 3 percent simple interest annually for six years. What is the balance?\par
+5. Invest 500 at 3 percent annually for seven years. Compare interest earned using simple and annual compound interest.\par
+\vfill\sub{1 \quad Set up the problem}
+The first year earns 15 on 500 in either account. In year two the compound account earns $515(0.03)=15.45$, whereas simple interest still earns 15.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle I_s=500(0.03)(7),\qquad I_c=500[(1.03)^7-1]$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace 3. Annual gain is $1500(0.03)=45$, hence $1500+6(45)=1770$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}B}\enspace 5(a)(i). Simple gain $500(0.03)(7)=105$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}C}\enspace (ii). Compound balance $500(1.03)^7=614.936\ldots$. Deduct 500 for interest of 114.94.\par
+\vfill\tip{3 \quad Check}{The additional interest from compounding is about $114.94-105=9.94$. Comparing a balance with interest alone would overstate the benefit by 500.}
+</pre></details></article><article class="page" id="p9"><div class="kicker">INTEREST   /   03   <a href="#ix2">Method index</a> · Source section 9</div><h2>Compound growth</h2><div lang="en"><span id="case2p3"></span>
+<h3>Questions</h3>
+(d) Find the balance on 1800 after 15 years at 2.1 percent compounded yearly.<br>
+12. Find interest alone on 4000 after 3 years at 2.6 percent compounded yearly.<br>
+(d) A charity raises 1.6 million in 2015. With annual growth of 2.4 percent, what does it raise in 2020 in millions?<br>
+<br><h3>1   Set up the problem</h3>
+The three yearly multipliers are <span class="math" data-tex="1.021,1.026,1.024">\(1.021,1.026,1.024\)</span>. Use <span class="math" data-tex="A=Pg^n">\(A=Pg^n\)</span> for the first and third, and <span class="math" data-tex="A-P">\(A-P\)</span> for the second.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle 1800(1.021)^{15},\quad 4000(1.026)^3-4000,\quad 1.6(1.024)^{2020-2015}">\(\displaystyle 1800(1.021)^{15},\quad 4000(1.026)^3-4000,\quad 1.6(1.024)^{2020-2015}\)</span></div><br><br>
+ <strong>A</strong>  (d). Apply 15 annual factors. <span class="math" data-tex="1800(1.021)^{15}=2458.43">\(1800(1.021)^{15}=2458.43\)</span> to cents.<br>
+ <strong>B</strong>  12. Deduct the principal. <span class="math" data-tex="4000[(1.026)^3-1]=320.18">\(4000[(1.026)^3-1]=320.18\)</span> to cents.<br>
+ <strong>C</strong>  (d). Five growth periods separate 2015 and 2020. <span class="math" data-tex="1.6(1.024)^5\approx1.80">\(1.6(1.024)^5\approx1.80\)</span> million.<br>
+<br><aside><strong>3   Check</strong> The simple gain in the middle case would be <span class="math" data-tex="4000(0.026)(3)=312">\(4000(0.026)(3)=312\)</span>. The compound gain should be slightly larger.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{INTEREST \quad / \quad 03 \hfill \hyperlink{ix2}{Method index}}{Compound growth}\hypertarget{case2p3}{}
+\sub{Questions}
+(d) Find the balance on 1800 after 15 years at 2.1 percent compounded yearly.\par
+12. Find interest alone on 4000 after 3 years at 2.6 percent compounded yearly.\par
+(d) A charity raises 1.6 million in 2015. With annual growth of 2.4 percent, what does it raise in 2020 in millions?\par
+\vfill\sub{1 \quad Set up the problem}
+The three yearly multipliers are $1.021,1.026,1.024$. Use $A=Pg^n$ for the first and third, and $A-P$ for the second.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle 1800(1.021)^{15},\quad 4000(1.026)^3-4000,\quad 1.6(1.024)^{2020-2015}$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace (d). Apply 15 annual factors. $1800(1.021)^{15}=2458.43$ to cents.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}B}\enspace 12. Deduct the principal. $4000[(1.026)^3-1]=320.18$ to cents.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}C}\enspace (d). Five growth periods separate 2015 and 2020. $1.6(1.024)^5\approx1.80$ million.\par
+\vfill\tip{3 \quad Check}{The simple gain in the middle case would be $4000(0.026)(3)=312$. The compound gain should be slightly larger.}
+</pre></details></article><article class="page" id="p10"><div class="kicker">INTEREST   /   04   <a href="#ix2">Method index</a> · Source section 10</div><h2>Period matching</h2><div lang="en"><span id="case2p4"></span>
+<h3>Questions</h3>
+10. A town of 45000 grows by 1.6 percent each year. Estimate its population after five years to the nearest hundred.<br>
+(c) Find ten years of simple interest on 500 at 1.7 percent annually. Then find the balance on 200 compounded daily at 0.0035 percent per day for 365 days.<br>
+<br><h3>1   Set up the problem</h3>
+Match the exponent to the rate period. The last account earns <span class="math" data-tex="200(0.0035/100)=0.007">\(200(0.0035/100)=0.007\)</span> on day one. Retain this fraction of a cent in the model.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle 1+\frac{0.0035}{100}=1.000035,\qquad A=200(1.000035)^{365}">\(\displaystyle 1+\frac{0.0035}{100}=1.000035,\qquad A=200(1.000035)^{365}\)</span></div><br><br>
+ <strong>A</strong>  10. Growth factor 1.016 gives <span class="math" data-tex="45000(1.016)^5\approx48717">\(45000(1.016)^5\approx48717\)</span>, hence 48700 to hundreds.<br>
+ <strong>B</strong>  (c)(i). Simple gain <span class="math" data-tex="500(0.017)(10)=85">\(500(0.017)(10)=85\)</span>.<br>
+ <strong>C</strong>  (ii). The daily decimal rate is 0.000035. <span class="math" data-tex="200(1.000035)^{365}\approx202.57">\(200(1.000035)^{365}\approx202.57\)</span>.<br>
+<br><aside><strong>3   Check</strong> A daily simple estimate is <span class="math" data-tex="365(0.007)=2.555">\(365(0.007)=2.555\)</span>. Compound interest should add a little more than this amount.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{INTEREST \quad / \quad 04 \hfill \hyperlink{ix2}{Method index}}{Period matching}\hypertarget{case2p4}{}
+\sub{Questions}
+10. A town of 45000 grows by 1.6 percent each year. Estimate its population after five years to the nearest hundred.\par
+(c) Find ten years of simple interest on 500 at 1.7 percent annually. Then find the balance on 200 compounded daily at 0.0035 percent per day for 365 days.\par
+\vfill\sub{1 \quad Set up the problem}
+Match the exponent to the rate period. The last account earns $200(0.0035/100)=0.007$ on day one. Retain this fraction of a cent in the model.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle 1+\frac{0.0035}{100}=1.000035,\qquad A=200(1.000035)^{365}$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace 10. Growth factor 1.016 gives $45000(1.016)^5\approx48717$, hence 48700 to hundreds.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}B}\enspace (c)(i). Simple gain $500(0.017)(10)=85$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}C}\enspace (ii). The daily decimal rate is 0.000035. $200(1.000035)^{365}\approx202.57$.\par
+\vfill\tip{3 \quad Check}{A daily simple estimate is $365(0.007)=2.555$. Compound interest should add a little more than this amount.}
+</pre></details></article><article class="page" id="p11"><div class="kicker">INTEREST   /   05   <a href="#ix2">Method index</a> · Source section 11</div><h2>Repeated decay</h2><div lang="en"><span id="case2p5"></span>
+<h3>Questions</h3>
+13. Starting with 27000 rhinos at end 2021, assume annual decline of 3 percent. Estimate the end-2025 count to a whole number.<br>
+13. At end 2014 there were 125.9 million butterflies. Find the end-2019 number in millions at 34 percent annual decline.<br>
+15. Eleven years ago a forest had 980 trees. Estimate today's whole count at 1.75 percent annual decline.<br>
+<br><h3>1   Set up the problem</h3>
+Subtract each loss fraction from 1. The time gaps are <span class="math" data-tex="2025-2021=4">\(2025-2021=4\)</span>, <span class="math" data-tex="2019-2014=5">\(2019-2014=5\)</span> and 11. Use the same retention factor each year.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle 27000(1-0.03)^4,\quad125.9(1-0.34)^5,\quad980(1-0.0175)^{11}">\(\displaystyle 27000(1-0.03)^4,\quad125.9(1-0.34)^5,\quad980(1-0.0175)^{11}\)</span></div><br><br>
+ <strong>A</strong>  13. Four years retain <span class="math" data-tex="0.97^4">\(0.97^4\)</span> of 27000, giving 23903 rhinos after rounding.<br>
+ <strong>B</strong>  13. Five years retain <span class="math" data-tex="0.66^5">\(0.66^5\)</span> of 125.9 million, giving 15.8 million to three significant figures.<br>
+ <strong>C</strong>  15. Eleven annual factors give <span class="math" data-tex="980(0.9825)^{11}\approx807">\(980(0.9825)^{11}\approx807\)</span> trees.<br>
+<br><aside><strong>3   Check</strong> The butterfly population retains <span class="math" data-tex="0.66^5\approx0.1252">\(0.66^5\approx0.1252\)</span> of its former size. Subtracting five lots of 34 percent would predict a negative population.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{INTEREST \quad / \quad 05 \hfill \hyperlink{ix2}{Method index}}{Repeated decay}\hypertarget{case2p5}{}
+\sub{Questions}
+13. Starting with 27000 rhinos at end 2021, assume annual decline of 3 percent. Estimate the end-2025 count to a whole number.\par
+13. At end 2014 there were 125.9 million butterflies. Find the end-2019 number in millions at 34 percent annual decline.\par
+15. Eleven years ago a forest had 980 trees. Estimate today's whole count at 1.75 percent annual decline.\par
+\vfill\sub{1 \quad Set up the problem}
+Subtract each loss fraction from 1. The time gaps are $2025-2021=4$, $2019-2014=5$ and 11. Use the same retention factor each year.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle 27000(1-0.03)^4,\quad125.9(1-0.34)^5,\quad980(1-0.0175)^{11}$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace 13. Four years retain $0.97^4$ of 27000, giving 23903 rhinos after rounding.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}B}\enspace 13. Five years retain $0.66^5$ of 125.9 million, giving 15.8 million to three significant figures.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}C}\enspace 15. Eleven annual factors give $980(0.9825)^{11}\approx807$ trees.\par
+\vfill\tip{3 \quad Check}{The butterfly population retains $0.66^5\approx0.1252$ of its former size. Subtracting five lots of 34 percent would predict a negative population.}
+</pre></details></article><article class="page" id="p12"><div class="kicker">INTEREST   /   06   <a href="#ix2">Method index</a> · Source section 12</div><h2>Decay and rounding</h2><div lang="en"><span id="case2p6"></span>
+<h3>Questions</h3>
+12. A town starts with 250000 residents and loses 1.7 percent yearly. Give the five-year prediction to the nearest hundred.<br>
+12. A company earns 9500 in 2014. What is its profit in 2019 after annual decreases of 0.9 percent?<br>
+<br><h3>1   Set up the problem</h3>
+Convert the loss rates to <span class="math" data-tex="0.017">\(0.017\)</span> and <span class="math" data-tex="0.009">\(0.009\)</span>. The second multiplier is <span class="math" data-tex="1-0.009=0.991">\(1-0.009=0.991\)</span>. Both cases use five periods.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle 250000(1-0.017)^5,\qquad9500(1-0.009)^{2019-2014}">\(\displaystyle 250000(1-0.017)^5,\qquad9500(1-0.009)^{2019-2014}\)</span></div><br><br>
+ <strong>A</strong>  12. Retain 98.3 percent yearly. <span class="math" data-tex="250000(0.983)^5\approx229460">\(250000(0.983)^5\approx229460\)</span>, giving 229500 to hundreds.<br>
+ <strong>B</strong>  12. There are five intervals from 2014 to 2019. Profit is <span class="math" data-tex="9500(0.991)^5\approx9080.13">\(9500(0.991)^5\approx9080.13\)</span>.<br>
+<br><aside><strong>3   Check</strong> At the hundred boundary compare 229460 with 229450. Although the model describes continuous decay between observations, round only the final output.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{INTEREST \quad / \quad 06 \hfill \hyperlink{ix2}{Method index}}{Decay and rounding}\hypertarget{case2p6}{}
+\sub{Questions}
+12. A town starts with 250000 residents and loses 1.7 percent yearly. Give the five-year prediction to the nearest hundred.\par
+12. A company earns 9500 in 2014. What is its profit in 2019 after annual decreases of 0.9 percent?\par
+\vfill\sub{1 \quad Set up the problem}
+Convert the loss rates to $0.017$ and $0.009$. The second multiplier is $1-0.009=0.991$. Both cases use five periods.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle 250000(1-0.017)^5,\qquad9500(1-0.009)^{2019-2014}$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace 12. Retain 98.3 percent yearly. $250000(0.983)^5\approx229460$, giving 229500 to hundreds.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}B}\enspace 12. There are five intervals from 2014 to 2019. Profit is $9500(0.991)^5\approx9080.13$.\par
+\vfill\tip{3 \quad Check}{At the hundred boundary compare 229460 with 229450. Although the model describes continuous decay between observations, round only the final output.}
+</pre></details></article><article class="page" id="p13"><div class="kicker">INTEREST   /   07   <a href="#ix2">Method index</a> · Source section 13</div><h2>Changing rates and thresholds</h2><div lang="en"><span id="case2p7"></span>
+<h3>Questions</h3>
+12. An investment drops 35 percent in year one then gains 40 percent on its reduced balance. Find the overall percentage change.<br>
+(c) Deposit 3500 with 2.4 percent annual compounding. Find interest after five years and the first complete year with at least 5000.<br>
+<br><h3>1   Set up the problem</h3>
+Use 100 as a reference amount for the first case. It becomes 65, so the second gain is <span class="math" data-tex="0.4(65)=26">\(0.4(65)=26\)</span>. For the deposit solve <span class="math" data-tex="3500(1.024)^n\ge5000">\(3500(1.024)^n\ge5000\)</span> using successive integer trials.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle \frac{5000}{3500}\approx1.42857,\qquad 1.024^{15}&lt;\frac{5000}{3500}&lt;1.024^{16}">\(\displaystyle \frac{5000}{3500}\approx1.42857,\qquad 1.024^{15}&lt;\frac{5000}{3500}&lt;1.024^{16}\)</span></div><br><br>
+ <strong>A</strong>  12. The net factor is <span class="math" data-tex="0.65(1.40)=0.91">\(0.65(1.40)=0.91\)</span>, leaving a 9 percent decrease.<br>
+ <strong>B</strong>  (c)(i). Interest <span class="math" data-tex="3500(1.024^5-1)\approx440.65">\(3500(1.024^5-1)\approx440.65\)</span>.<br>
+ <strong>C</strong>  (ii). Balances at years 15 and 16 are about 4995.37 and 5115.26. The increasing balance first reaches 5000 after 16 years.<br>
+<br><aside><strong>3   Check</strong> A threshold needs two checks. Year 15 fails and year 16 succeeds. Annual growth is positive, so all earlier years also fail.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{INTEREST \quad / \quad 07 \hfill \hyperlink{ix2}{Method index}}{Changing rates and thresholds}\hypertarget{case2p7}{}
+\sub{Questions}
+12. An investment drops 35 percent in year one then gains 40 percent on its reduced balance. Find the overall percentage change.\par
+(c) Deposit 3500 with 2.4 percent annual compounding. Find interest after five years and the first complete year with at least 5000.\par
+\vfill\sub{1 \quad Set up the problem}
+Use 100 as a reference amount for the first case. It becomes 65, so the second gain is $0.4(65)=26$. For the deposit solve $3500(1.024)^n\ge5000$ using successive integer trials.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle \frac{5000}{3500}\approx1.42857,\qquad 1.024^{15}&lt;\frac{5000}{3500}&lt;1.024^{16}$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace 12. The net factor is $0.65(1.40)=0.91$, leaving a 9 percent decrease.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}B}\enspace (c)(i). Interest $3500(1.024^5-1)\approx440.65$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}C}\enspace (ii). Balances at years 15 and 16 are about 4995.37 and 5115.26. The increasing balance first reaches 5000 after 16 years.\par
+\vfill\tip{3 \quad Check}{A threshold needs two checks. Year 15 fails and year 16 succeeds. Annual growth is positive, so all earlier years also fail.}
+</pre></details></article><article class="page" id="p14"><div class="kicker">INTEREST   /   08   <a href="#ix2">Method index</a> · Source section 14</div><h2>Half-life</h2><div lang="en"><span id="case2p8"></span>
+<h3>Question</h3>
+(d) A radioactive sample loses 3 percent of its remaining mass daily. Find the percentage decrease in ten days and the first whole day at which at most half remains.<br>
+<br><h3>1   Set up the problem</h3>
+Choose an initial mass <span class="math" data-tex="M">\(M\)</span>. On day <span class="math" data-tex="n">\(n\)</span> the mass is <span class="math" data-tex="M(0.97)^n">\(M(0.97)^n\)</span>. Dividing by <span class="math" data-tex="M">\(M\)</span> removes the unknown starting value. Compare the remaining fraction with <span class="math" data-tex="0.5">\(0.5\)</span>.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle M_{10}/M_0=(1-0.03)^{10},\qquad M_n/M_0\le\tfrac12">\(\displaystyle M_{10}/M_0=(1-0.03)^{10},\qquad M_n/M_0\le\tfrac12\)</span></div><br><br>
+ <strong>A</strong>  (d)(i). After 10 days the retained proportion is <span class="math" data-tex="0.97^{10}">\(0.97^{10}\)</span>. The loss is <span class="math" data-tex="100(1-0.97^{10})\approx26.3">\(100(1-0.97^{10})\approx26.3\)</span> percent.<br>
+ <strong>B</strong>  (ii). <span class="math" data-tex="0.97^{22}\approx0.512">\(0.97^{22}\approx0.512\)</span> while <span class="math" data-tex="0.97^{23}\approx0.496">\(0.97^{23}\approx0.496\)</span>. Day 23 is the first whole day at or below half.<br>
+<br><aside><strong>3   Check</strong> The ten-day remaining percentage is about 73.7. Adding the decrease should restore 100. The half-life lies between days 22 and 23.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{INTEREST \quad / \quad 08 \hfill \hyperlink{ix2}{Method index}}{Half-life}\hypertarget{case2p8}{}
+\sub{Question}
+(d) A radioactive sample loses 3 percent of its remaining mass daily. Find the percentage decrease in ten days and the first whole day at which at most half remains.\par
+\vfill\sub{1 \quad Set up the problem}
+Choose an initial mass $M$. On day $n$ the mass is $M(0.97)^n$. Dividing by $M$ removes the unknown starting value. Compare the remaining fraction with $0.5$.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle M_{10}/M_0=(1-0.03)^{10},\qquad M_n/M_0\le\tfrac12$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace (d)(i). After 10 days the retained proportion is $0.97^{10}$. The loss is $100(1-0.97^{10})\approx26.3$ percent.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}B}\enspace (ii). $0.97^{22}\approx0.512$ while $0.97^{23}\approx0.496$. Day 23 is the first whole day at or below half.\par
+\vfill\tip{3 \quad Check}{The ten-day remaining percentage is about 73.7. Adding the decrease should restore 100. The half-life lies between days 22 and 23.}
+</pre></details></article><article class="page" id="p15"><div class="kicker">INTEREST   /   09   <a href="#ix2">Method index</a> · Source section 15</div><h2>Two accounts</h2><div lang="en"><span id="case2p9"></span>
+<h3>Question</h3>
+4(a). Zak and Yasmin each deposit 500. Zak gets 2 percent simple interest annually and Yasmin gets 1.8 percent compounded annually. Find both balances after five years.<br>
+<br><h3>1   Set up the problem</h3>
+Let <span class="math" data-tex="n">\(n\)</span> count completed years. Zak gains <span class="math" data-tex="500(0.02)">\(500(0.02)\)</span> each year. Yasmin multiplies her current balance by 1.018 each year. Write <span class="math" data-tex="Z_n=500+10n">\(Z_n=500+10n\)</span> and <span class="math" data-tex="Y_n=500(1.018)^n">\(Y_n=500(1.018)^n\)</span>.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle Z_5=500[1+5(0.02)],\qquad Y_5=500(1+0.018)^5">\(\displaystyle Z_5=500[1+5(0.02)],\qquad Y_5=500(1+0.018)^5\)</span></div><br><br>
+ <strong>A</strong>  4(a)(i). Simple annual interest <span class="math" data-tex="500(0.02)=10">\(500(0.02)=10\)</span>. The five-year balance is 550.<br>
+ <strong>B</strong>  (ii). Apply the annual factor five times. <span class="math" data-tex="500(1.018)^5\approx546.65">\(500(1.018)^5\approx546.65\)</span>.<br>
+<br><aside><strong>3   Check</strong> At year five Zak leads by about 3.35. A larger annual rate wins over this period, but the difference is changing.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{INTEREST \quad / \quad 09 \hfill \hyperlink{ix2}{Method index}}{Two accounts}\hypertarget{case2p9}{}
+\sub{Question}
+4(a). Zak and Yasmin each deposit 500. Zak gets 2 percent simple interest annually and Yasmin gets 1.8 percent compounded annually. Find both balances after five years.\par
+\vfill\sub{1 \quad Set up the problem}
+Let $n$ count completed years. Zak gains $500(0.02)$ each year. Yasmin multiplies her current balance by 1.018 each year. Write $Z_n=500+10n$ and $Y_n=500(1.018)^n$.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle Z_5=500[1+5(0.02)],\qquad Y_5=500(1+0.018)^5$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace 4(a)(i). Simple annual interest $500(0.02)=10$. The five-year balance is 550.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}B}\enspace (ii). Apply the annual factor five times. $500(1.018)^5\approx546.65$.\par
+\vfill\tip{3 \quad Check}{At year five Zak leads by about 3.35. A larger annual rate wins over this period, but the difference is changing.}
+</pre></details></article><article class="page" id="p16"><div class="kicker">INTEREST   /   10   <a href="#ix2">Method index</a> · Source section 16</div><h2>First crossover</h2><div lang="en"><span id="case2p10"></span>
+<h3>Question</h3>
+4(a)(iii). Starting five years after the two deposits of 500, how many more full years until the 1.8 percent compound account first overtakes the 2 percent simple account?<br>
+<br><h3>1   Set up the problem</h3>
+Compare <span class="math" data-tex="Y_n-Z_n">\(Y_n-Z_n\)</span> at successive whole years. An estimate at year 10 gives <span class="math" data-tex="597.65-600&lt;0">\(597.65-600&lt;0\)</span>. At year 11 the compound account is about 608.41 versus 610.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle Y_n&gt;Z_n\iff(1.018)^n&gt;1+0.02n">\(\displaystyle Y_n&gt;Z_n\iff(1.018)^n&gt;1+0.02n\)</span></div><br><br>
+ <strong>A</strong>  4(a)(iii). Compare <span class="math" data-tex="500+10n">\(500+10n\)</span> with <span class="math" data-tex="500(1.018)^n">\(500(1.018)^n\)</span>. At year 12 the balances are 620 and 619.36. At year 13 they are 630 and 630.51. Compound annual gains increase, so after falling behind there can be only one crossover. From year 5 the wait is <span class="math" data-tex="13-5=8">\(13-5=8\)</span> more years.<br>
+<br><aside><strong>3   Check</strong> The compound increment is <span class="math" data-tex="9(1.018)^n">\(9(1.018)^n\)</span> from year <span class="math" data-tex="n">\(n\)</span> to the next. Once it exceeds 10 the difference grows permanently. Always subtract the five years already elapsed.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{INTEREST \quad / \quad 10 \hfill \hyperlink{ix2}{Method index}}{First crossover}\hypertarget{case2p10}{}
+\sub{Question}
+4(a)(iii). Starting five years after the two deposits of 500, how many more full years until the 1.8 percent compound account first overtakes the 2 percent simple account?\par
+\vfill\sub{1 \quad Set up the problem}
+Compare $Y_n-Z_n$ at successive whole years. An estimate at year 10 gives $597.65-600&lt;0$. At year 11 the compound account is about 608.41 versus 610.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle Y_n&gt;Z_n\iff(1.018)^n&gt;1+0.02n$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace 4(a)(iii). Compare $500+10n$ with $500(1.018)^n$. At year 12 the balances are 620 and 619.36. At year 13 they are 630 and 630.51. Compound annual gains increase, so after falling behind there can be only one crossover. From year 5 the wait is $13-5=8$ more years.\par
+\vfill\tip{3 \quad Check}{The compound increment is $9(1.018)^n$ from year $n$ to the next. Once it exceeds 10 the difference grows permanently. Always subtract the five years already elapsed.}
+</pre></details></article><article class="page" id="p17"><div class="kicker">INTEREST   /   11   <a href="#ix2">Method index</a> · Source section 17</div><h2>Recover rates</h2><div lang="en"><span id="case2p11"></span>
+<h3>Questions</h3>
+9. Two deposits of 8000 each reach 12800 in 12 years. Find the annual simple rate for one and the annual compound rate for the other.<br>
+A city starts at 260000 and grows by 1.8 percent yearly. When does it first exceed 300000 in whole years?<br>
+<br><h3>1   Set up the problem</h3>
+The total factor is <span class="math" data-tex="12800/8000=1.6">\(12800/8000=1.6\)</span>. Simple growth solves <span class="math" data-tex="1+12r=1.6">\(1+12r=1.6\)</span>. Compound growth solves <span class="math" data-tex="(1+r)^{12}=1.6">\((1+r)^{12}=1.6\)</span>. For the city compare <span class="math" data-tex="1.018^n">\(1.018^n\)</span> with <span class="math" data-tex="300000/260000">\(300000/260000\)</span>.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle r_s=\frac{1.6-1}{12},\qquad r_c=\sqrt[12]{1.6}-1">\(\displaystyle r_s=\frac{1.6-1}{12},\qquad r_c=\sqrt[12]{1.6}-1\)</span></div><br><br>
+ <strong>A</strong>  9(a)(i). Total gain 4800 over 12 years means 400 per year. <span class="math" data-tex="100(400/8000)=5">\(100(400/8000)=5\)</span> percent.<br>
+ <strong>B</strong>  (ii). Undo 12 factors. <span class="math" data-tex="100[(12800/8000)^{1/12}-1]\approx3.99">\(100[(12800/8000)^{1/12}-1]\approx3.99\)</span> percent.<br>
+ <strong>C</strong>  (b). Compare <span class="math" data-tex="260000(1.018)^n">\(260000(1.018)^n\)</span> with 300000. Years 8 and 9 give about 299886 and 305284, so 9 years.<br>
+<br><aside><strong>3   Check</strong> The compound rate should be smaller than the simple rate because earlier interest earns more interest. For the city the inequality is strict.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{INTEREST \quad / \quad 11 \hfill \hyperlink{ix2}{Method index}}{Recover rates}\hypertarget{case2p11}{}
+\sub{Questions}
+9. Two deposits of 8000 each reach 12800 in 12 years. Find the annual simple rate for one and the annual compound rate for the other.\par
+A city starts at 260000 and grows by 1.8 percent yearly. When does it first exceed 300000 in whole years?\par
+\vfill\sub{1 \quad Set up the problem}
+The total factor is $12800/8000=1.6$. Simple growth solves $1+12r=1.6$. Compound growth solves $(1+r)^{12}=1.6$. For the city compare $1.018^n$ with $300000/260000$.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle r_s=\frac{1.6-1}{12},\qquad r_c=\sqrt[12]{1.6}-1$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace 9(a)(i). Total gain 4800 over 12 years means 400 per year. $100(400/8000)=5$ percent.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}B}\enspace (ii). Undo 12 factors. $100[(12800/8000)^{1/12}-1]\approx3.99$ percent.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}C}\enspace (b). Compare $260000(1.018)^n$ with 300000. Years 8 and 9 give about 299886 and 305284, so 9 years.\par
+\vfill\tip{3 \quad Check}{The compound rate should be smaller than the simple rate because earlier interest earns more interest. For the city the inequality is strict.}
+</pre></details></article><article class="page" id="p18"><div class="kicker">INTEREST   /   12   <a href="#ix2">Method index</a> · Source section 18</div><h2>Annual roots</h2><div lang="en"><span id="case2p12"></span>
+<h3>Questions</h3>
+(c) An investment of 6130 grows to 6669 over five years. Find its annual compound rate.<br>
+13. A deposit of 6000 earns 621.70 interest in eight years with annual compounding. Find the annual percentage rate.<br>
+<br><h3>1   Set up the problem</h3>
+Write <span class="math" data-tex="A/P=g^n">\(A/P=g^n\)</span>. Taking the positive <span class="math" data-tex="n">\(n\)</span>th root isolates the annual multiplier. Subtract one before converting to percent. In the second part the final amount includes the deposit.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle g_1=\sqrt[5]{6669/6130},\qquad g_2=\sqrt[8]{(6000+621.70)/6000}">\(\displaystyle g_1=\sqrt[5]{6669/6130},\qquad g_2=\sqrt[8]{(6000+621.70)/6000}\)</span></div><br><br>
+ <strong>A</strong>  (c). Solve <span class="math" data-tex="6130g^5=6669">\(6130g^5=6669\)</span>. Then <span class="math" data-tex="100[(6669/6130)^{1/5}-1]\approx1.70">\(100[(6669/6130)^{1/5}-1]\approx1.70\)</span> percent.<br>
+ <strong>B</strong>  13. Add the interest before taking the eighth root. <span class="math" data-tex="100[(6621.70/6000)^{1/8}-1]\approx1.24">\(100[(6621.70/6000)^{1/8}-1]\approx1.24\)</span> percent.<br>
+<br><aside><strong>3   Check</strong> Both balances exceed their deposits, so each multiplier must exceed one. Dividing 621.70 by 6000 as the full growth factor would imply a loss.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{INTEREST \quad / \quad 12 \hfill \hyperlink{ix2}{Method index}}{Annual roots}\hypertarget{case2p12}{}
+\sub{Questions}
+(c) An investment of 6130 grows to 6669 over five years. Find its annual compound rate.\par
+13. A deposit of 6000 earns 621.70 interest in eight years with annual compounding. Find the annual percentage rate.\par
+\vfill\sub{1 \quad Set up the problem}
+Write $A/P=g^n$. Taking the positive $n$th root isolates the annual multiplier. Subtract one before converting to percent. In the second part the final amount includes the deposit.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle g_1=\sqrt[5]{6669/6130},\qquad g_2=\sqrt[8]{(6000+621.70)/6000}$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace (c). Solve $6130g^5=6669$. Then $100[(6669/6130)^{1/5}-1]\approx1.70$ percent.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}B}\enspace 13. Add the interest before taking the eighth root. $100[(6621.70/6000)^{1/8}-1]\approx1.24$ percent.\par
+\vfill\tip{3 \quad Check}{Both balances exceed their deposits, so each multiplier must exceed one. Dividing 621.70 by 6000 as the full growth factor would imply a loss.}
+</pre></details></article><article class="page" id="p19"><div class="kicker">INTEREST   /   13   <a href="#ix2">Method index</a> · Source section 19</div><h2>Reverse multipliers</h2><div lang="en"><span id="case2p13"></span>
+<h3>Questions</h3>
+14. A deposit of 4540 earns 1328.54 in compound interest over ten years. Find the yearly percentage rate.<br>
+(b) A car loses 10 percent of its value every year. It is now worth 6269.40. Find its value three years ago.<br>
+<br><h3>1   Set up the problem</h3>
+In the investment, solve <span class="math" data-tex="4540g^{10}=4540+1328.54">\(4540g^{10}=4540+1328.54\)</span>. For the car the original value <span class="math" data-tex="P">\(P\)</span> satisfies <span class="math" data-tex="0.9^3P=6269.40">\(0.9^3P=6269.40\)</span>.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle g=\sqrt[10]{1+1328.54/4540},\qquad P=6269.40\div(1-0.10)^3">\(\displaystyle g=\sqrt[10]{1+1328.54/4540},\qquad P=6269.40\div(1-0.10)^3\)</span></div><br><br>
+ <strong>A</strong>  14. The balance is <span class="math" data-tex="4540+1328.54=5868.54">\(4540+1328.54=5868.54\)</span>. The rate is <span class="math" data-tex="100[(5868.54/4540)^{1/10}-1]\approx2.60">\(100[(5868.54/4540)^{1/10}-1]\approx2.60\)</span> percent.<br>
+ <strong>B</strong>  (b). Three reductions leave <span class="math" data-tex="0.9^3">\(0.9^3\)</span> of the original. Divide <span class="math" data-tex="6269.40/0.729=8600">\(6269.40/0.729=8600\)</span>.<br>
+<br><aside><strong>3   Check</strong> Verify the reverse calculation by applying the losses in order. The car values are 8600, 7740, 6966 and 6269.40.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{INTEREST \quad / \quad 13 \hfill \hyperlink{ix2}{Method index}}{Reverse multipliers}\hypertarget{case2p13}{}
+\sub{Questions}
+14. A deposit of 4540 earns 1328.54 in compound interest over ten years. Find the yearly percentage rate.\par
+(b) A car loses 10 percent of its value every year. It is now worth 6269.40. Find its value three years ago.\par
+\vfill\sub{1 \quad Set up the problem}
+In the investment, solve $4540g^{10}=4540+1328.54$. For the car the original value $P$ satisfies $0.9^3P=6269.40$.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle g=\sqrt[10]{1+1328.54/4540},\qquad P=6269.40\div(1-0.10)^3$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace 14. The balance is $4540+1328.54=5868.54$. The rate is $100[(5868.54/4540)^{1/10}-1]\approx2.60$ percent.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}B}\enspace (b). Three reductions leave $0.9^3$ of the original. Divide $6269.40/0.729=8600$.\par
+\vfill\tip{3 \quad Check}{Verify the reverse calculation by applying the losses in order. The car values are 8600, 7740, 6966 and 6269.40.}
+</pre></details></article><article class="page" id="p20"><div class="kicker">INTEREST   /   14   <a href="#ix2">Method index</a> · Source section 20</div><h2>Growth and doubling</h2><div lang="en"><span id="case2p14"></span>
+<h3>Questions</h3>
+11. Find the five-year balance on 1500 at 4.2 percent compounded yearly. What constant annual percentage doubles an investment in 11 years?<br>
+(b) A deposit of 5000 reaches 7566 in 15 years. Find the annual compound percentage.<br>
+<br><h3>1   Set up the problem</h3>
+Use a known multiplier in the first part. In the next two divide the final amount by the initial amount, obtaining 2 and 1.5132 respectively. The principal cancels when comparing a doubled balance.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle A_5=1500(1.042)^5,\quad g_1=\sqrt[11]{2},\quad g_2=\sqrt[15]{7566/5000}">\(\displaystyle A_5=1500(1.042)^5,\quad g_1=\sqrt[11]{2},\quad g_2=\sqrt[15]{7566/5000}\)</span></div><br><br>
+ <strong>A</strong>  11(a). <span class="math" data-tex="1500(1.042)^5\approx1842.59">\(1500(1.042)^5\approx1842.59\)</span> after five factors.<br>
+ <strong>B</strong>  (b). Cancelling the original principal gives <span class="math" data-tex="g^{11}=2">\(g^{11}=2\)</span>, so <span class="math" data-tex="100(2^{1/11}-1)\approx6.50">\(100(2^{1/11}-1)\approx6.50\)</span> percent.<br>
+ <strong>C</strong>  (b). <span class="math" data-tex="5000g^{15}=7566">\(5000g^{15}=7566\)</span> gives <span class="math" data-tex="100[(7566/5000)^{1/15}-1]\approx2.80">\(100[(7566/5000)^{1/15}-1]\approx2.80\)</span> percent.<br>
+<br><aside><strong>3   Check</strong> A rough doubling check is <span class="math" data-tex="1.065^{11}\approx2">\(1.065^{11}\approx2\)</span>. Dividing a 100 percent increase by 11 would describe simple growth.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{INTEREST \quad / \quad 14 \hfill \hyperlink{ix2}{Method index}}{Growth and doubling}\hypertarget{case2p14}{}
+\sub{Questions}
+11. Find the five-year balance on 1500 at 4.2 percent compounded yearly. What constant annual percentage doubles an investment in 11 years?\par
+(b) A deposit of 5000 reaches 7566 in 15 years. Find the annual compound percentage.\par
+\vfill\sub{1 \quad Set up the problem}
+Use a known multiplier in the first part. In the next two divide the final amount by the initial amount, obtaining 2 and 1.5132 respectively. The principal cancels when comparing a doubled balance.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle A_5=1500(1.042)^5,\quad g_1=\sqrt[11]{2},\quad g_2=\sqrt[15]{7566/5000}$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace 11(a). $1500(1.042)^5\approx1842.59$ after five factors.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}B}\enspace (b). Cancelling the original principal gives $g^{11}=2$, so $100(2^{1/11}-1)\approx6.50$ percent.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}C}\enspace (b). $5000g^{15}=7566$ gives $100[(7566/5000)^{1/15}-1]\approx2.80$ percent.\par
+\vfill\tip{3 \quad Check}{A rough doubling check is $1.065^{11}\approx2$. Dividing a 100 percent increase by 11 would describe simple growth.}
+</pre></details></article><article class="page" id="p21"><div class="kicker">INTEREST   /   15   <a href="#ix2">Method index</a> · Source section 21</div><h2>Relative change</h2><div lang="en"><span id="case2p15"></span>
+<h3>Questions</h3>
+(c) A fund grows by 2.5 percent in year one and by 6.6 percent over both years together. Find its second-year rate.<br>
+(e) A campsite appreciates by 1.5 percent annually over 30 years. Express its current value as a percentage of its opening value.<br>
+<br><h3>1   Set up the problem</h3>
+Set each starting value to 100. In the first case the second year goes from 102.5 to 106.6. Divide the gain by 102.5. In the second case apply thirty factors of 1.015.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle 1.025(1+r)=1.066,\qquad A_{30}/A_0=(1.015)^{30}">\(\displaystyle 1.025(1+r)=1.066,\qquad A_{30}/A_0=(1.015)^{30}\)</span></div><br><br>
+ <strong>A</strong>  (c). The total growth factor is 1.066. The second factor is <span class="math" data-tex="1.066/1.025=1.04">\(1.066/1.025=1.04\)</span>, so the second rate is 4 percent.<br>
+ <strong>B</strong>  (e). The value as a percentage of its starting value is <span class="math" data-tex="100(1.015)^{30}\approx156.3">\(100(1.015)^{30}\approx156.3\)</span> percent. Report 156 percent to three significant figures.<br>
+<br><aside><strong>3   Check</strong> An increase of about 56.3 percent corresponds to a final value of about 156.3 percent. Read carefully which is requested.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{INTEREST \quad / \quad 15 \hfill \hyperlink{ix2}{Method index}}{Relative change}\hypertarget{case2p15}{}
+\sub{Questions}
+(c) A fund grows by 2.5 percent in year one and by 6.6 percent over both years together. Find its second-year rate.\par
+(e) A campsite appreciates by 1.5 percent annually over 30 years. Express its current value as a percentage of its opening value.\par
+\vfill\sub{1 \quad Set up the problem}
+Set each starting value to 100. In the first case the second year goes from 102.5 to 106.6. Divide the gain by 102.5. In the second case apply thirty factors of 1.015.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle 1.025(1+r)=1.066,\qquad A_{30}/A_0=(1.015)^{30}$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace (c). The total growth factor is 1.066. The second factor is $1.066/1.025=1.04$, so the second rate is 4 percent.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}B}\enspace (e). The value as a percentage of its starting value is $100(1.015)^{30}\approx156.3$ percent. Report 156 percent to three significant figures.\par
+\vfill\tip{3 \quad Check}{An increase of about 56.3 percent corresponds to a final value of about 156.3 percent. Read carefully which is requested.}
+</pre></details></article><article class="page" id="p22"><div class="kicker">INTEREST   /   16   <a href="#ix2">Method index</a> · Source section 22</div><h2>Reverse growth and matching</h2><div lang="en"><span id="case2p16"></span>
+<h3>Questions</h3>
+(iv) Attendance grows by 4 percent annually from 2016 to 2019, reaching 1631. Estimate attendance in 2016.<br>
+16. Two deposits of 2000 have equal balances after five years. One earns 1.25 percent simple interest yearly. Find the annual compound percentage on the other.<br>
+<br><h3>1   Set up the problem</h3>
+Reverse three multiplications for attendance. For the investments, set <span class="math" data-tex="2000(1+5\cdot0.0125)=2000g^5">\(2000(1+5\cdot0.0125)=2000g^5\)</span>. Divide through by 2000 before taking the fifth root.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle A_{2016}(1.04)^3=1631,\qquad g=\sqrt[5]{1.0625}">\(\displaystyle A_{2016}(1.04)^3=1631,\qquad g=\sqrt[5]{1.0625}\)</span></div><br><br>
+ <strong>A</strong>  (iv). Divide by three annual multipliers. <span class="math" data-tex="1631/1.04^3\approx1449.95">\(1631/1.04^3\approx1449.95\)</span>, hence 1450 people.<br>
+ <strong>B</strong>  16. The simple account reaches <span class="math" data-tex="2000[1+5(0.0125)]=2125">\(2000[1+5(0.0125)]=2125\)</span>. Match with <span class="math" data-tex="2000g^5=2125">\(2000g^5=2125\)</span>. The annual percentage is <span class="math" data-tex="100[(2125/2000)^{1/5}-1]\approx1.22">\(100[(2125/2000)^{1/5}-1]\approx1.22\)</span>.<br>
+<br><aside><strong>3   Check</strong> Four calendar labels mark three intervals. The compound rate must be slightly below 1.25 percent to reach the same total.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{INTEREST \quad / \quad 16 \hfill \hyperlink{ix2}{Method index}}{Reverse growth and matching}\hypertarget{case2p16}{}
+\sub{Questions}
+(iv) Attendance grows by 4 percent annually from 2016 to 2019, reaching 1631. Estimate attendance in 2016.\par
+16. Two deposits of 2000 have equal balances after five years. One earns 1.25 percent simple interest yearly. Find the annual compound percentage on the other.\par
+\vfill\sub{1 \quad Set up the problem}
+Reverse three multiplications for attendance. For the investments, set $2000(1+5\cdot0.0125)=2000g^5$. Divide through by 2000 before taking the fifth root.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle A_{2016}(1.04)^3=1631,\qquad g=\sqrt[5]{1.0625}$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace (iv). Divide by three annual multipliers. $1631/1.04^3\approx1449.95$, hence 1450 people.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}B}\enspace 16. The simple account reaches $2000[1+5(0.0125)]=2125$. Match with $2000g^5=2125$. The annual percentage is $100[(2125/2000)^{1/5}-1]\approx1.22$.\par
+\vfill\tip{3 \quad Check}{Four calendar labels mark three intervals. The compound rate must be slightly below 1.25 percent to reach the same total.}
+</pre></details></article><article class="page" id="p23"><div class="kicker">INTEREST   /   17   <a href="#ix2">Method index</a> · Source section 23</div><h2>Spending and extrapolation</h2><div lang="en"><span id="case2p17"></span>
+<h3>Questions</h3>
+(b) From a budget of 100, February spending is <span class="math" data-tex="x">\(x\)</span>. March spending rises 10 percent and April rises another 10 percent over March. There is 33.80 left. Find <span class="math" data-tex="x">\(x\)</span>.<br>
+(c) At a fixed annual compound rate, 500 becomes 700.13 after 17 years. Find the balance after 20 years.<br>
+<br><h3>1   Set up the problem</h3>
+Use factors <span class="math" data-tex="1,1.10,1.10^2">\(1,1.10,1.10^2\)</span> on the same unknown February amount. For the second problem write <span class="math" data-tex="g=(700.13/500)^{1/17}">\(g=(700.13/500)^{1/17}\)</span> and apply it three more times to the observed balance.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle (1+1.1+1.21)x=66.20,\qquad A_{20}=700.13\left(\frac{700.13}{500}\right)^{3/17}">\(\displaystyle (1+1.1+1.21)x=66.20,\qquad A_{20}=700.13\left(\frac{700.13}{500}\right)^{3/17}\)</span></div><br><br>
+ <strong>A</strong>  (b). Spending is <span class="math" data-tex="x+1.1x+1.21x=100-33.80">\(x+1.1x+1.21x=100-33.80\)</span>. Divide 66.20 by 3.31 to get 20.<br>
+ <strong>B</strong>  (c). Let <span class="math" data-tex="g^{17}=700.13/500">\(g^{17}=700.13/500\)</span>. Use the exact multiplier to get <span class="math" data-tex="500(700.13/500)^{20/17}\approx742.99">\(500(700.13/500)^{20/17}\approx742.99\)</span> after 20 years.<br>
+<br><aside><strong>3   Check</strong> The spending amounts 20, 22 and 24.20 total 66.20. For the investment an annual factor near 1.02 is a useful estimate, but keep the exact root for cents.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{INTEREST \quad / \quad 17 \hfill \hyperlink{ix2}{Method index}}{Spending and extrapolation}\hypertarget{case2p17}{}
+\sub{Questions}
+(b) From a budget of 100, February spending is $x$. March spending rises 10 percent and April rises another 10 percent over March. There is 33.80 left. Find $x$.\par
+(c) At a fixed annual compound rate, 500 becomes 700.13 after 17 years. Find the balance after 20 years.\par
+\vfill\sub{1 \quad Set up the problem}
+Use factors $1,1.10,1.10^2$ on the same unknown February amount. For the second problem write $g=(700.13/500)^{1/17}$ and apply it three more times to the observed balance.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle (1+1.1+1.21)x=66.20,\qquad A_{20}=700.13\left(\frac{700.13}{500}\right)^{3/17}$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace (b). Spending is $x+1.1x+1.21x=100-33.80$. Divide 66.20 by 3.31 to get 20.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}B}\enspace (c). Let $g^{17}=700.13/500$. Use the exact multiplier to get $500(700.13/500)^{20/17}\approx742.99$ after 20 years.\par
+\vfill\tip{3 \quad Check}{The spending amounts 20, 22 and 24.20 total 66.20. For the investment an annual factor near 1.02 is a useful estimate, but keep the exact root for cents.}
+</pre></details></article><nav><a href="guide-02.html">← Previous</a> · <a href="index.html">All topics</a> · <a href="guide-04.html">Next →</a></nav></main><footer>V-TALENT · Cambridge 0580 · <a href="../IGCSE_0580_Topics_02_07_V3.pdf">Original PDF</a></footer></body></html>

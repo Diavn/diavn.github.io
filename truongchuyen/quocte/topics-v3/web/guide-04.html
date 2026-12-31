@@ -1,0 +1,729 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>04 · Laws of indices | Cambridge 0580</title><link rel="stylesheet" href="reader.css"><script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],macros:{dg:'^{\\circ}'}},options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script></head><body><header><a href="/truongchuyen/books/chapters.html">Chapter library / Thư viện</a> · <a href="index.html">Cambridge 0580</a> · <a lang="vi" hreflang="vi" href="guide-04-vi.html">Tiếng Việt (VI)</a></header><main><div class="intro"><div class="kicker">V-TALENT · Study guide V3 · Web edition V2.1</div><h1>04 · Laws of indices</h1><p lang="vi">Các quy tắc lũy thừa</p><p>Dr. Dang Minh Tuan · Original English source. Vietnamese edition available for all Topic 04 sections.</p><p><a href="../IGCSE_0580_Topics_02_07_V3.pdf">Original PDF (all diagrams)</a> · <a href="../IGCSE_0580_Topics_02_07_V3.tex">Original LaTeX</a> · <a href="workbook-04.html">Workbook</a></p><p class="kicker">Diagrams are rendered from exact original TikZ source; the original PDF is also available. This web edition does not replace the original PDF.</p></div><nav aria-label="Contents"><h2>Contents / Mục lục</h2><ul><li><a href="#p1">Laws of indices</a></li><li><a href="#p2">Worked examples</a></li><li><a href="#p3">Further applications</a></li><li><a href="#p4">Independent practice</a></li><li><a href="#p5">Reasoning and boundary cases</a></li><li><a href="#p6">Methods by source page</a></li><li><a href="#p7">Basic laws</a></li><li><a href="#p8">Quotients</a></li><li><a href="#p9">Coefficients</a></li><li><a href="#p10">Monomial division</a></li><li><a href="#p11">Single powers and roots</a></li><li><a href="#p12">Fractional indices</a></li><li><a href="#p13">Taking roots first</a></li><li><a href="#p14">Powers of products</a></li><li><a href="#p15">Mixed powers</a></li><li><a href="#p16">Root identities</a></li><li><a href="#p17">Negative exponents</a></li><li><a href="#p18">Reciprocal bases</a></li><li><a href="#p19">Exact non-calculator values</a></li><li><a href="#p20">Power of a fraction</a></li><li><a href="#p21">Distribute and invert</a></li><li><a href="#p22">Equate exponents</a></li><li><a href="#p23">Change the base</a></li><li><a href="#p24">Rewrite in prime bases</a></li><li><a href="#p25">Powers of five</a></li><li><a href="#p26">Unknown base</a></li><li><a href="#p27">Rational exponents</a></li><li><a href="#p28">Linear equations in the indices</a></li><li><a href="#p29">Rearrange an identity</a></li></ul></nav><article class="page" id="p1"><div class="kicker">TOPIC 04   /   IGCSE MATHEMATICS · Source section 1</div><h2>Laws of indices</h2><div lang="en"><span id="ch04"></span>
+<strong>Dr. Dang Minh Tuan</strong>  Offline study guide V3<br>
+<h3>What does an exponent count?</h3>
+For a positive integer exponent, count equal factors. Joining two products with the same base adds their counts. Cancelling factors subtracts the counts. Repeating an entire product multiplies them.
+<div class="center"><figure class="diagram"><img src="figures/guide-04-001.svg" loading="lazy" alt="Original TikZ diagram 1 — see source and PDF"><figcaption>Original TikZ figure 1 · <a href="../IGCSE_0580_Topics_02_07_V3.pdf">View original PDF</a></figcaption><details><summary>Original diagram source / Mã hình gốc</summary><pre>\begin{tikzpicture}
+\node at(0,.8){$(a^3)^2$};\draw[-&gt;](0,.5)--(0,.1);\node at(0,-.2){$\underbrace{a\cdot a\cdot a}_{3}\quad\underbrace{a\cdot a\cdot a}_{3}=a^6$};
+\end{tikzpicture}</pre></details></figure></div>
+<h3>Extend the laws consistently</h3>
+For <span class="math" data-tex="a\ne0">\(a\ne0\)</span>, <span class="math" data-tex="a^m/a^m=1">\(a^m/a^m=1\)</span> forces <span class="math" data-tex="a^0=1">\(a^0=1\)</span>. Similarly <span class="math" data-tex="a^{-k}=1/a^k">\(a^{-k}=1/a^k\)</span>. A negative exponent indicates a reciprocal. The sign of the value depends on the base and the power.
+<h3>Fractional powers</h3>
+For <span class="math" data-tex="a&gt;0">\(a&gt;0\)</span>, <span class="math" data-tex="a^{m/n}=(\sqrt[n]{a})^m">\(a^{m/n}=(\sqrt[n]{a})^m\)</span>. The denominator gives the root because raising <span class="math" data-tex="a^{1/n}">\(a^{1/n}\)</span> to power <span class="math" data-tex="n">\(n\)</span> recovers <span class="math" data-tex="a">\(a\)</span>. For example <span class="math" data-tex="16^{-3/4}=1/2^3=1/8">\(16^{-3/4}=1/2^3=1/8\)</span>. Over the reals, even roots require a non-negative radicand.
+<br><aside><strong>Check the operation first</strong> <span class="math" data-tex="a^2a^3=a^5">\(a^2a^3=a^5\)</span>, but <span class="math" data-tex="a^2+a^3=a^2(1+a)">\(a^2+a^3=a^2(1+a)\)</span>. Parentheses matter too. <span class="math" data-tex="(-2)^4=16">\((-2)^4=16\)</span> whereas <span class="math" data-tex="-2^4=-16">\(-2^4=-16\)</span>.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{TOPIC 04 \quad / \quad IGCSE MATHEMATICS}{Laws of indices}\hypertarget{ch04}{}\pdfbookmark[0]{Laws of indices}{top04}
+\textbf{Dr. Dang Minh Tuan}\hfill Offline study guide V3\par
+\sub{What does an exponent count?}
+For a positive integer exponent, count equal factors. Joining two products with the same base adds their counts. Cancelling factors subtracts the counts. Repeating an entire product multiplies them.
+\begin{center}\begin{tikzpicture}
+\node at(0,.8){$(a^3)^2$};\draw[-&gt;](0,.5)--(0,.1);\node at(0,-.2){$\underbrace{a\cdot a\cdot a}_{3}\quad\underbrace{a\cdot a\cdot a}_{3}=a^6$};
+\end{tikzpicture}\end{center}
+\sub{Extend the laws consistently}
+For $a\ne0$, $a^m/a^m=1$ forces $a^0=1$. Similarly $a^{-k}=1/a^k$. A negative exponent indicates a reciprocal. The sign of the value depends on the base and the power.
+\sub{Fractional powers}
+For $a&gt;0$, $a^{m/n}=(\sqrt[n]{a})^m$. The denominator gives the root because raising $a^{1/n}$ to power $n$ recovers $a$. For example $16^{-3/4}=1/2^3=1/8$. Over the reals, even roots require a non-negative radicand.
+\vfill\tip{Check the operation first}{$a^2a^3=a^5$, but $a^2+a^3=a^2(1+a)$. Parentheses matter too. $(-2)^4=16$ whereas $-2^4=-16$.}
+</pre></details></article><article class="page" id="p2"><div class="kicker">04   /   Laws of indices · Source section 2</div><h2>Worked examples</h2><div lang="en">
+<h3>1   Positive and zero powers</h3>
+ Past Paper Penguin   /   Indices p. 1   <a href="https://pastpaperpenguin.com/wp-content/uploads/2026/09/Q-Index-Laws-Non-Calc.pdf#page=1">Question</a>   <a href="https://pastpaperpenguin.com/wp-content/uploads/2026/09/A-Index-Laws-Non-Calc.pdf#page=1">Source solution</a><br>
+Evaluate <span class="math" data-tex="2^4">\(2^4\)</span> and <span class="math" data-tex="9^0">\(9^0\)</span> without a calculator.<br><br><strong>Solution</strong>   Four equal factors give <span class="math" data-tex="2\cdot2\cdot2\cdot2=16">\(2\cdot2\cdot2\cdot2=16\)</span>. For the second expression, <span class="math" data-tex="9^3/9^3=9^{3-3}=9^0">\(9^3/9^3=9^{3-3}=9^0\)</span> and a nonzero number divided by itself is one.
+<aside><strong>Answer</strong> <span class="math" data-tex="16">\(16\)</span> and <span class="math" data-tex="1">\(1\)</span></aside>
+<strong>Check</strong>   The zero rule assumes a nonzero base. It does not assign a value to <span class="math" data-tex="0^0">\(0^0\)</span>.
+<br>
+<h3>2   Products and quotients</h3>
+ Past Paper Penguin   /   Indices p. 1   <a href="https://pastpaperpenguin.com/wp-content/uploads/2026/09/Q-Index-Laws-Non-Calc.pdf#page=1">Question</a>   <a href="https://pastpaperpenguin.com/wp-content/uploads/2026/09/A-Index-Laws-Non-Calc.pdf#page=1">Source solution</a><br>
+Simplify <span class="math" data-tex="d^8/d^2">\(d^8/d^2\)</span> and <span class="math" data-tex="p^2p^4">\(p^2p^4\)</span>.<br><br><strong>Solution</strong>   Cancel two factors of <span class="math" data-tex="d">\(d\)</span> from numerator and denominator. This gives <span class="math" data-tex="d^{8-2}=d^6">\(d^{8-2}=d^6\)</span> with <span class="math" data-tex="d\ne0">\(d\ne0\)</span>. In the product, count all six factors of <span class="math" data-tex="p">\(p\)</span>, so <span class="math" data-tex="p^{2+4}=p^6">\(p^{2+4}=p^6\)</span>.
+<aside><strong>Answer</strong> <span class="math" data-tex="d^6">\(d^6\)</span> and <span class="math" data-tex="p^6">\(p^6\)</span></aside>
+<strong>Check</strong>   The answers have the same exponent for different reasons. Multiplication of exponents belongs to a power raised to a power.
+<br>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{04 \quad / \quad Laws of indices}{Worked examples}
+\sub{1 \quad Positive and zero powers}
+{\small Past Paper Penguin \enspace / \enspace Indices p. 1 \hfill \href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/Q-Index-Laws-Non-Calc.pdf\#page=1}{Question} \quad \href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/A-Index-Laws-Non-Calc.pdf\#page=1}{Source solution}}\par
+Evaluate $2^4$ and $9^0$ without a calculator.
+
+\textbf{Solution} \enspace Four equal factors give $2\cdot2\cdot2\cdot2=16$. For the second expression, $9^3/9^3=9^{3-3}=9^0$ and a nonzero number divided by itself is one.
+\tip{Answer}{$16$ and $1$}
+\textbf{Check} \enspace The zero rule assumes a nonzero base. It does not assign a value to $0^0$.
+\vfill
+\sub{2 \quad Products and quotients}
+{\small Past Paper Penguin \enspace / \enspace Indices p. 1 \hfill \href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/Q-Index-Laws-Non-Calc.pdf\#page=1}{Question} \quad \href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/A-Index-Laws-Non-Calc.pdf\#page=1}{Source solution}}\par
+Simplify $d^8/d^2$ and $p^2p^4$.
+
+\textbf{Solution} \enspace Cancel two factors of $d$ from numerator and denominator. This gives $d^{8-2}=d^6$ with $d\ne0$. In the product, count all six factors of $p$, so $p^{2+4}=p^6$.
+\tip{Answer}{$d^6$ and $p^6$}
+\textbf{Check} \enspace The answers have the same exponent for different reasons. Multiplication of exponents belongs to a power raised to a power.
+\vfill
+</pre></details></article><article class="page" id="p3"><div class="kicker">04   /   Laws of indices · Source section 3</div><h2>Further applications</h2><div lang="en">
+<h3>3   Identify a root index</h3>
+ Past Paper Penguin   /   Indices p. 10   <a href="https://pastpaperpenguin.com/wp-content/uploads/2026/09/Q-Index-Laws-Non-Calc.pdf#page=10">Question</a>   <a href="https://pastpaperpenguin.com/wp-content/uploads/2026/09/A-Index-Laws-Non-Calc.pdf#page=10">Source solution</a><br>
+For positive variables, <span class="math" data-tex="\sqrt[3]{y^2}=\sqrt[6]{x}">\(\sqrt[3]{y^2}=\sqrt[6]{x}\)</span> and <span class="math" data-tex="y=\sqrt[n]{x}">\(y=\sqrt[n]{x}\)</span>. Find <span class="math" data-tex="n">\(n\)</span> as an identity in <span class="math" data-tex="x">\(x\)</span>.<br><br><strong>Solution</strong>   Write <span class="math" data-tex="y^{2/3}=x^{1/6}">\(y^{2/3}=x^{1/6}\)</span>. Raise each side to the reciprocal power <span class="math" data-tex="3/2">\(3/2\)</span>. This gives <span class="math" data-tex="y=x^{(1/6)(3/2)}=x^{1/4}">\(y=x^{(1/6)(3/2)}=x^{1/4}\)</span>.
+<aside><strong>Answer</strong> <span class="math" data-tex="n=4">\(n=4\)</span></aside>
+<strong>Check</strong>   Substitute back. <span class="math" data-tex="(x^{1/4})^{2/3}=x^{1/6}">\((x^{1/4})^{2/3}=x^{1/6}\)</span>. A single numerical test at <span class="math" data-tex="x=1">\(x=1\)</span> cannot identify the index.
+<br>
+<h3>4   Make the bases agree</h3>
+ Past Paper Penguin   /   Indices p. 23   <a href="https://pastpaperpenguin.com/wp-content/uploads/2026/09/Q-Index-Laws-Non-Calc.pdf#page=23">Question</a>   <a href="https://pastpaperpenguin.com/wp-content/uploads/2026/09/A-Index-Laws-Non-Calc.pdf#page=23">Source solution</a><br>
+Solve <span class="math" data-tex="3^{2x-1}=9^{-x}3^{2y-x}">\(3^{2x-1}=9^{-x}3^{2y-x}\)</span> for <span class="math" data-tex="y">\(y\)</span>.<br><br><strong>Solution</strong>   Use <span class="math" data-tex="9=3^2">\(9=3^2\)</span>, giving <span class="math" data-tex="9^{-x}=3^{-2x}">\(9^{-x}=3^{-2x}\)</span>. The right side becomes <span class="math" data-tex="3^{2y-3x}">\(3^{2y-3x}\)</span>. Since powers of 3 are one-to-one, <span class="math" data-tex="2x-1=2y-3x">\(2x-1=2y-3x\)</span>. Add <span class="math" data-tex="3x">\(3x\)</span> and divide by 2.
+<aside><strong>Answer</strong> <span class="math" data-tex="y=(5x-1)/2">\(y=(5x-1)/2\)</span></aside>
+<strong>Check</strong>   With <span class="math" data-tex="x=1">\(x=1\)</span>, the formula gives <span class="math" data-tex="y=2">\(y=2\)</span>. The right side is <span class="math" data-tex="3^3/9=3">\(3^3/9=3\)</span>, matching the left side.
+<br>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{04 \quad / \quad Laws of indices}{Further applications}
+\sub{3 \quad Identify a root index}
+{\small Past Paper Penguin \enspace / \enspace Indices p. 10 \hfill \href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/Q-Index-Laws-Non-Calc.pdf\#page=10}{Question} \quad \href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/A-Index-Laws-Non-Calc.pdf\#page=10}{Source solution}}\par
+For positive variables, $\sqrt[3]{y^2}=\sqrt[6]{x}$ and $y=\sqrt[n]{x}$. Find $n$ as an identity in $x$.
+
+\textbf{Solution} \enspace Write $y^{2/3}=x^{1/6}$. Raise each side to the reciprocal power $3/2$. This gives $y=x^{(1/6)(3/2)}=x^{1/4}$.
+\tip{Answer}{$n=4$}
+\textbf{Check} \enspace Substitute back. $(x^{1/4})^{2/3}=x^{1/6}$. A single numerical test at $x=1$ cannot identify the index.
+\vfill
+\sub{4 \quad Make the bases agree}
+{\small Past Paper Penguin \enspace / \enspace Indices p. 23 \hfill \href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/Q-Index-Laws-Non-Calc.pdf\#page=23}{Question} \quad \href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/A-Index-Laws-Non-Calc.pdf\#page=23}{Source solution}}\par
+Solve $3^{2x-1}=9^{-x}3^{2y-x}$ for $y$.
+
+\textbf{Solution} \enspace Use $9=3^2$, giving $9^{-x}=3^{-2x}$. The right side becomes $3^{2y-3x}$. Since powers of 3 are one-to-one, $2x-1=2y-3x$. Add $3x$ and divide by 2.
+\tip{Answer}{$y=(5x-1)/2$}
+\textbf{Check} \enspace With $x=1$, the formula gives $y=2$. The right side is $3^3/9=3$, matching the left side.
+\vfill
+</pre></details></article><article class="page" id="p4"><div class="kicker">04   /   Laws of indices · Source section 4</div><h2>Independent practice</h2><div lang="en">
+Allow eight minutes. Record your calculation and one reason for the method. Cover the solutions until you have attempted all three problems.
+<br><br><strong>1.</strong> Evaluate <span class="math" data-tex="27^{-2/3}">\(27^{-2/3}\)</span>.<br><br><br>
+<br><br><strong>2.</strong> Simplify <span class="math" data-tex="(2a^3b^{-1})^2">\((2a^3b^{-1})^2\)</span> for <span class="math" data-tex="b\ne0">\(b\ne0\)</span>.<br><br><br>
+<br><br><strong>3.</strong> Solve <span class="math" data-tex="4^{x+1}=8^{x-1}">\(4^{x+1}=8^{x-1}\)</span>.<br><br><br>
+<br><h3>Solutions and checks</h3>
+<br><strong>1.</strong> Take the cube root, square and invert. The result is <span class="math" data-tex="1/9">\(1/9\)</span>.
+<br><strong>2.</strong> Square every factor. <span class="math" data-tex="4a^6b^{-2}=4a^6/b^2">\(4a^6b^{-2}=4a^6/b^2\)</span>.
+<br><strong>3.</strong> Base 2 gives <span class="math" data-tex="2x+2=3x-3">\(2x+2=3x-3\)</span>, hence <span class="math" data-tex="x=5">\(x=5\)</span>.
+<br><aside><strong>Next attempt</strong> Choose a new question from the method index. Record where your first attempt went wrong, then solve it again without using the answer sheet.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{04 \quad / \quad Laws of indices}{Independent practice}
+Allow eight minutes. Record your calculation and one reason for the method. Cover the solutions until you have attempted all three problems.
+\par\medskip\textbf{1.} Evaluate $27^{-2/3}$.\par\vspace{9mm}\hrule\vspace{8mm}\hrule
+\par\medskip\textbf{2.} Simplify $(2a^3b^{-1})^2$ for $b\ne0$.\par\vspace{9mm}\hrule\vspace{8mm}\hrule
+\par\medskip\textbf{3.} Solve $4^{x+1}=8^{x-1}$.\par\vspace{9mm}\hrule\vspace{8mm}\hrule
+\vfill\sub{Solutions and checks}
+\par\textbf{1.} Take the cube root, square and invert. The result is $1/9$.
+\par\textbf{2.} Square every factor. $4a^6b^{-2}=4a^6/b^2$.
+\par\textbf{3.} Base 2 gives $2x+2=3x-3$, hence $x=5$.
+\vfill\tip{Next attempt}{Choose a new question from the method index. Record where your first attempt went wrong, then solve it again without using the answer sheet.}
+</pre></details></article><article class="page" id="p5"><div class="kicker">04 / THEORY · Source section 5</div><h2>Reasoning and boundary cases</h2><div lang="en">
+<h3>Why the index laws extend</h3>For positive <span class="math" data-tex="a">\(a\)</span>, insist that <span class="math" data-tex="a^u a^v=a^{u+v}">\(a^u a^v=a^{u+v}\)</span>. Dividing by <span class="math" data-tex="a^u">\(a^u\)</span> forces <span class="math" data-tex="a^0=1">\(a^0=1\)</span>. Making the sum zero forces <span class="math" data-tex="a^{-u}=1/a^u">\(a^{-u}=1/a^u\)</span>. Finally <span class="math" data-tex="(a^{1/n})^n=a">\((a^{1/n})^n=a\)</span>, so the denominator tells you which root to take.<br><br>
+<h3>Scope of a power</h3>Compare <span class="math" data-tex="-2^4=-16">\(-2^4=-16\)</span> and <span class="math" data-tex="(-2)^4=16">\((-2)^4=16\)</span>. In <span class="math" data-tex="(3x^2)^3">\((3x^2)^3\)</span> both factors are cubed. In <span class="math" data-tex="3(x^2)^3">\(3(x^2)^3\)</span> only the variable factor is cubed. Substituting <span class="math" data-tex="x=1">\(x=1\)</span> exposes the difference between 27 and 3.<br><br>
+<h3>When can we equate indices?</h3>For <span class="math" data-tex="a&gt;0">\(a&gt;0\)</span> and <span class="math" data-tex="a\ne1">\(a\ne1\)</span> the function <span class="math" data-tex="a^x">\(a^x\)</span> is strictly increasing or strictly decreasing. Equal outputs force equal inputs. Thus <span class="math" data-tex="8^{x-1}=4^{x+1}">\(8^{x-1}=4^{x+1}\)</span> gives <span class="math" data-tex="3x-3=2x+2">\(3x-3=2x+2\)</span>, hence <span class="math" data-tex="x=5">\(x=5\)</span>. At base 1 this argument fails.<br><br>
+<h3>Domain check</h3>Even roots give the nonnegative root. For <span class="math" data-tex="x=-3">\(x=-3\)</span>, <span class="math" data-tex="\sqrt{x^2}=3">\(\sqrt{x^2}=3\)</span>. In general <span class="math" data-tex="\sqrt{x^2}=\lvert x\rvert">\(\sqrt{x^2}=\lvert x\rvert\)</span>. Keep exclusions even after cancellation, so <span class="math" data-tex="x^3/x=x^2">\(x^3/x=x^2\)</span> still requires <span class="math" data-tex="x\ne0">\(x\ne0\)</span>.<br><br>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{04 / THEORY}{Reasoning and boundary cases}
+\sub{Why the index laws extend}For positive $a$, insist that $a^u a^v=a^{u+v}$. Dividing by $a^u$ forces $a^0=1$. Making the sum zero forces $a^{-u}=1/a^u$. Finally $(a^{1/n})^n=a$, so the denominator tells you which root to take.\par\vfill
+\sub{Scope of a power}Compare $-2^4=-16$ and $(-2)^4=16$. In $(3x^2)^3$ both factors are cubed. In $3(x^2)^3$ only the variable factor is cubed. Substituting $x=1$ exposes the difference between 27 and 3.\par\vfill
+\sub{When can we equate indices?}For $a&gt;0$ and $a\ne1$ the function $a^x$ is strictly increasing or strictly decreasing. Equal outputs force equal inputs. Thus $8^{x-1}=4^{x+1}$ gives $3x-3=2x+2$, hence $x=5$. At base 1 this argument fails.\par\vfill
+\sub{Domain check}Even roots give the nonnegative root. For $x=-3$, $\sqrt{x^2}=3$. In general $\sqrt{x^2}=\lvert x\rvert$. Keep exclusions even after cancellation, so $x^3/x=x^2$ still requires $x\ne0$.\par\vfill
+</pre></details></article><article class="page" id="p6"><div class="kicker">04 / INDICES · Source section 6</div><h2>Methods by source page</h2><div lang="en"><span id="ix4"></span>Select a title to open its offline exercise. The left column identifies the page of the original booklet. Repeated question numbers are local to each extract.<br>
+<a href="#case4p1"><strong>01</strong>   Basic laws</a>   Indices / 1<br>
+<a href="#case4p2"><strong>02</strong>   Quotients</a>   Indices / 2<br>
+<a href="#case4p3"><strong>03</strong>   Coefficients</a>   Indices / 3<br>
+<a href="#case4p4"><strong>04</strong>   Monomial division</a>   Indices / 4<br>
+<a href="#case4p5"><strong>05</strong>   Single powers and roots</a>   Indices / 5<br>
+<a href="#case4p6"><strong>06</strong>   Fractional indices</a>   Indices / 6<br>
+<a href="#case4p7"><strong>07</strong>   Taking roots first</a>   Indices / 7<br>
+<a href="#case4p8"><strong>08</strong>   Powers of products</a>   Indices / 8<br>
+<a href="#case4p9"><strong>09</strong>   Mixed powers</a>   Indices / 9<br>
+<a href="#case4p10"><strong>10</strong>   Root identities</a>   Indices / 10<br>
+<a href="#case4p11"><strong>11</strong>   Negative exponents</a>   Indices / 11<br>
+<a href="#case4p12"><strong>12</strong>   Reciprocal bases</a>   Indices / 12<br>
+<a href="#case4p13"><strong>13</strong>   Exact non-calculator values</a>   Indices / 13<br>
+<a href="#case4p14"><strong>14</strong>   Power of a fraction</a>   Indices / 14<br>
+<a href="#case4p15"><strong>15</strong>   Distribute and invert</a>   Indices / 15<br>
+<a href="#case4p16"><strong>16</strong>   Equate exponents</a>   Indices / 16<br>
+<a href="#case4p17"><strong>17</strong>   Change the base</a>   Indices / 17<br>
+<a href="#case4p18"><strong>18</strong>   Rewrite in prime bases</a>   Indices / 18<br>
+<a href="#case4p19"><strong>19</strong>   Powers of five</a>   Indices / 19<br>
+<a href="#case4p20"><strong>20</strong>   Unknown base</a>   Indices / 20<br>
+<a href="#case4p21"><strong>21</strong>   Rational exponents</a>   Indices / 21<br>
+<a href="#case4p22"><strong>22</strong>   Linear equations in the indices</a>   Indices / 22<br>
+<a href="#case4p23"><strong>23</strong>   Rearrange an identity</a>   Indices / 23<br>
+<br><aside><strong>Optional source comparison</strong> Past Paper Penguin, Indices   <a href="https://pastpaperpenguin.com/wp-content/uploads/2026/09/Q-Index-Laws-Non-Calc.pdf#page=1">Questions</a>   <a href="https://pastpaperpenguin.com/wp-content/uploads/2026/09/A-Index-Laws-Non-Calc.pdf#page=1">Answers</a></aside><br>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{04 / INDICES}{Methods by source page}\pdfbookmark[1]{Indices - methods}{m4}\hypertarget{ix4}{}Select a title to open its offline exercise. The left column identifies the page of the original booklet. Repeated question numbers are local to each extract.\par
+\hyperlink{case4p1}{\textbf{01} \quad Basic laws}\hfill {\small Indices / 1}\par
+\hyperlink{case4p2}{\textbf{02} \quad Quotients}\hfill {\small Indices / 2}\par
+\hyperlink{case4p3}{\textbf{03} \quad Coefficients}\hfill {\small Indices / 3}\par
+\hyperlink{case4p4}{\textbf{04} \quad Monomial division}\hfill {\small Indices / 4}\par
+\hyperlink{case4p5}{\textbf{05} \quad Single powers and roots}\hfill {\small Indices / 5}\par
+\hyperlink{case4p6}{\textbf{06} \quad Fractional indices}\hfill {\small Indices / 6}\par
+\hyperlink{case4p7}{\textbf{07} \quad Taking roots first}\hfill {\small Indices / 7}\par
+\hyperlink{case4p8}{\textbf{08} \quad Powers of products}\hfill {\small Indices / 8}\par
+\hyperlink{case4p9}{\textbf{09} \quad Mixed powers}\hfill {\small Indices / 9}\par
+\hyperlink{case4p10}{\textbf{10} \quad Root identities}\hfill {\small Indices / 10}\par
+\hyperlink{case4p11}{\textbf{11} \quad Negative exponents}\hfill {\small Indices / 11}\par
+\hyperlink{case4p12}{\textbf{12} \quad Reciprocal bases}\hfill {\small Indices / 12}\par
+\hyperlink{case4p13}{\textbf{13} \quad Exact non-calculator values}\hfill {\small Indices / 13}\par
+\hyperlink{case4p14}{\textbf{14} \quad Power of a fraction}\hfill {\small Indices / 14}\par
+\hyperlink{case4p15}{\textbf{15} \quad Distribute and invert}\hfill {\small Indices / 15}\par
+\hyperlink{case4p16}{\textbf{16} \quad Equate exponents}\hfill {\small Indices / 16}\par
+\hyperlink{case4p17}{\textbf{17} \quad Change the base}\hfill {\small Indices / 17}\par
+\hyperlink{case4p18}{\textbf{18} \quad Rewrite in prime bases}\hfill {\small Indices / 18}\par
+\hyperlink{case4p19}{\textbf{19} \quad Powers of five}\hfill {\small Indices / 19}\par
+\hyperlink{case4p20}{\textbf{20} \quad Unknown base}\hfill {\small Indices / 20}\par
+\hyperlink{case4p21}{\textbf{21} \quad Rational exponents}\hfill {\small Indices / 21}\par
+\hyperlink{case4p22}{\textbf{22} \quad Linear equations in the indices}\hfill {\small Indices / 22}\par
+\hyperlink{case4p23}{\textbf{23} \quad Rearrange an identity}\hfill {\small Indices / 23}\par
+\vfill\tip{Optional source comparison}{Past Paper Penguin, Indices \quad \href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/Q-Index-Laws-Non-Calc.pdf\#page=1}{Questions} \quad \href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/A-Index-Laws-Non-Calc.pdf\#page=1}{Answers}}\par
+</pre></details></article><article class="page" id="p7"><div class="kicker">INDICES   /   01   <a href="#ix4">Method index</a> · Source section 7</div><h2>Basic laws</h2><div lang="en"><span id="case4p1"></span>
+<h3>Questions</h3>
+1, 5. Evaluate <span class="math" data-tex="2^4,9^0">\(2^4,9^0\)</span> and simplify <span class="math" data-tex="d^8\div d^2">\(d^8\div d^2\)</span>.<br>
+6. Simplify <span class="math" data-tex="p^2p^4">\(p^2p^4\)</span>, <span class="math" data-tex="m^{15}\div m^5">\(m^{15}\div m^5\)</span> and <span class="math" data-tex="(k^3)^5">\((k^3)^5\)</span>.<br>
+11. Solve <span class="math" data-tex="6^p\times6^4=6^{28}">\(6^p\times6^4=6^{28}\)</span>.<br>
+<br><h3>1   Set up the problem</h3>
+A product joins identical factors. A quotient removes them. An outer power repeats a whole group. For instance <span class="math" data-tex="(k^3)^5">\((k^3)^5\)</span> contains five groups of three factors.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle p^2p^4=p^{2+4},\quad m^{15}/m^5=m^{15-5},\quad(k^3)^5=k^{3+3+3+3+3}">\(\displaystyle p^2p^4=p^{2+4},\quad m^{15}/m^5=m^{15-5},\quad(k^3)^5=k^{3+3+3+3+3}\)</span></div><br><br>
+ <strong>A</strong>  1. Repeated multiplication gives <span class="math" data-tex="2^4=2(2)(2)(2)=16">\(2^4=2(2)(2)(2)=16\)</span>.<br>
+ <strong>B</strong>  5. <span class="math" data-tex="9^0=9/9=1">\(9^0=9/9=1\)</span>.<br>
+ <strong>C</strong>  5. Cancel two factors to get <span class="math" data-tex="d^{8-2}=d^6">\(d^{8-2}=d^6\)</span>.<br>
+ <strong>D</strong>  6(a). Add exponents, <span class="math" data-tex="p^{2+4}=p^6">\(p^{2+4}=p^6\)</span>. (b) Subtract, <span class="math" data-tex="m^{15-5}=m^{10}">\(m^{15-5}=m^{10}\)</span>. (c) Multiply, <span class="math" data-tex="k^{3(5)}=k^{15}">\(k^{3(5)}=k^{15}\)</span>.<br>
+ <strong>E</strong>  11. Equal bases give <span class="math" data-tex="p+4=28">\(p+4=28\)</span>, so <span class="math" data-tex="p=24">\(p=24\)</span>.<br>
+<br><aside><strong>3   Check</strong> The quotient rule also proves the zero-power rule. Divide a nonzero number by itself to get <span class="math" data-tex="9^{1-1}=1">\(9^{1-1}=1\)</span>.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{INDICES \quad / \quad 01 \hfill \hyperlink{ix4}{Method index}}{Basic laws}\hypertarget{case4p1}{}
+\sub{Questions}
+1, 5. Evaluate $2^4,9^0$ and simplify $d^8\div d^2$.\par
+6. Simplify $p^2p^4$, $m^{15}\div m^5$ and $(k^3)^5$.\par
+11. Solve $6^p\times6^4=6^{28}$.\par
+\vfill\sub{1 \quad Set up the problem}
+A product joins identical factors. A quotient removes them. An outer power repeats a whole group. For instance $(k^3)^5$ contains five groups of three factors.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle p^2p^4=p^{2+4},\quad m^{15}/m^5=m^{15-5},\quad(k^3)^5=k^{3+3+3+3+3}$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace 1. Repeated multiplication gives $2^4=2(2)(2)(2)=16$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}B}\enspace 5. $9^0=9/9=1$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}C}\enspace 5. Cancel two factors to get $d^{8-2}=d^6$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}D}\enspace 6(a). Add exponents, $p^{2+4}=p^6$. (b) Subtract, $m^{15-5}=m^{10}$. (c) Multiply, $k^{3(5)}=k^{15}$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}E}\enspace 11. Equal bases give $p+4=28$, so $p=24$.\par
+\vfill\tip{3 \quad Check}{The quotient rule also proves the zero-power rule. Divide a nonzero number by itself to get $9^{1-1}=1$.}
+</pre></details></article><article class="page" id="p8"><div class="kicker">INDICES   /   02   <a href="#ix4">Method index</a> · Source section 8</div><h2>Quotients</h2><div lang="en"><span id="case4p2"></span>
+<h3>Questions</h3>
+4. Simplify <span class="math" data-tex="a^2\div a^6">\(a^2\div a^6\)</span> and <span class="math" data-tex="a^3a^7/a^4">\(a^3a^7/a^4\)</span>.<br>
+10. Solve <span class="math" data-tex="5^w\div5^{13}=25">\(5^w\div5^{13}=25\)</span>.<br>
+3. Simplify <span class="math" data-tex="(x^8y^7)\div(x^{-1}y^3)">\((x^8y^7)\div(x^{-1}y^3)\)</span>.<br>
+6. Simplify <span class="math" data-tex="y^3\div y^5">\(y^3\div y^5\)</span> and <span class="math" data-tex="7x^0">\(7x^0\)</span>.<br>
+<br><h3>1   Set up the problem</h3>
+Subtract the entire denominator exponent including its sign. In question 3 dividing by <span class="math" data-tex="x^{-1}">\(x^{-1}\)</span> is the same as multiplying by <span class="math" data-tex="x">\(x\)</span>.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle \frac{x^8y^7}{x^{-1}y^3}=x^{8-(-1)}y^{7-3}">\(\displaystyle \frac{x^8y^7}{x^{-1}y^3}=x^{8-(-1)}y^{7-3}\)</span></div><br><br>
+ <strong>A</strong>  4. <span class="math" data-tex="a^{2-6}=a^{-4}=1/a^4">\(a^{2-6}=a^{-4}=1/a^4\)</span>.<br>
+ <strong>B</strong>  4. Combine the numerator first, then subtract the denominator index. <span class="math" data-tex="a^{3+7-4}=a^6">\(a^{3+7-4}=a^6\)</span>.<br>
+ <strong>C</strong>  10. <span class="math" data-tex="25=5^2">\(25=5^2\)</span> implies <span class="math" data-tex="w-13=2">\(w-13=2\)</span>, hence <span class="math" data-tex="w=15">\(w=15\)</span>.<br>
+ <strong>D</strong>  3. Subtract separately. <span class="math" data-tex="x^{8-(-1)}y^{7-3}=x^9y^4">\(x^{8-(-1)}y^{7-3}=x^9y^4\)</span>.<br>
+ <strong>E</strong>  6(a). <span class="math" data-tex="y^{3-5}=y^{-2}">\(y^{3-5}=y^{-2}\)</span>. (b) <span class="math" data-tex="7x^0=7(1)=7">\(7x^0=7(1)=7\)</span>.<br>
+<br><aside><strong>3   Check</strong> Multiply <span class="math" data-tex="x^9y^4">\(x^9y^4\)</span> by <span class="math" data-tex="x^{-1}y^3">\(x^{-1}y^3\)</span> to recover <span class="math" data-tex="x^8y^7">\(x^8y^7\)</span>. Keep denominator variables nonzero.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{INDICES \quad / \quad 02 \hfill \hyperlink{ix4}{Method index}}{Quotients}\hypertarget{case4p2}{}
+\sub{Questions}
+4. Simplify $a^2\div a^6$ and $a^3a^7/a^4$.\par
+10. Solve $5^w\div5^{13}=25$.\par
+3. Simplify $(x^8y^7)\div(x^{-1}y^3)$.\par
+6. Simplify $y^3\div y^5$ and $7x^0$.\par
+\vfill\sub{1 \quad Set up the problem}
+Subtract the entire denominator exponent including its sign. In question 3 dividing by $x^{-1}$ is the same as multiplying by $x$.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle \frac{x^8y^7}{x^{-1}y^3}=x^{8-(-1)}y^{7-3}$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace 4. $a^{2-6}=a^{-4}=1/a^4$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}B}\enspace 4. Combine the numerator first, then subtract the denominator index. $a^{3+7-4}=a^6$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}C}\enspace 10. $25=5^2$ implies $w-13=2$, hence $w=15$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}D}\enspace 3. Subtract separately. $x^{8-(-1)}y^{7-3}=x^9y^4$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}E}\enspace 6(a). $y^{3-5}=y^{-2}$. (b) $7x^0=7(1)=7$.\par
+\vfill\tip{3 \quad Check}{Multiply $x^9y^4$ by $x^{-1}y^3$ to recover $x^8y^7$. Keep denominator variables nonzero.}
+</pre></details></article><article class="page" id="p9"><div class="kicker">INDICES   /   03   <a href="#ix4">Method index</a> · Source section 9</div><h2>Coefficients</h2><div lang="en"><span id="case4p3"></span>
+<h3>Questions</h3>
+10. Simplify <span class="math" data-tex="n^5n^1">\(n^5n^1\)</span> and <span class="math" data-tex="8x^6\div2x^2">\(8x^6\div2x^2\)</span> (divide the two monomials).<br>
+11, 9, 13. Simplify <span class="math" data-tex="(3x^3)(4x^4)">\((3x^3)(4x^4)\)</span>, <span class="math" data-tex="(4x^4)(5x^5)">\((4x^4)(5x^5)\)</span> and <span class="math" data-tex="8t^8/(4t^4)">\(8t^8/(4t^4)\)</span>.<br>
+<br><h3>1   Set up the problem</h3>
+Make two calculations per expression. Multiply or divide the numerical coefficients first. Then add or subtract exponents attached to the same variable.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle (3x^3)(4x^4)=(3\cdot4)(x^3x^4),\qquad\frac{8t^8}{4t^4}=\frac84\cdot\frac{t^8}{t^4}">\(\displaystyle (3x^3)(4x^4)=(3\cdot4)(x^3x^4),\qquad\frac{8t^8}{4t^4}=\frac84\cdot\frac{t^8}{t^4}\)</span></div><br><br>
+ <strong>A</strong>  10(a). <span class="math" data-tex="n^{5+1}=n^6">\(n^{5+1}=n^6\)</span>. (b) Divide coefficients and subtract powers. <span class="math" data-tex="(8/2)x^{6-2}=4x^4">\((8/2)x^{6-2}=4x^4\)</span>.<br>
+ <strong>B</strong>  11. <span class="math" data-tex="(3\times4)x^{3+4}=12x^7">\((3\times4)x^{3+4}=12x^7\)</span>.<br>
+ <strong>C</strong>  9. <span class="math" data-tex="(4\times5)x^{4+5}=20x^9">\((4\times5)x^{4+5}=20x^9\)</span>.<br>
+ <strong>D</strong>  13. <span class="math" data-tex="(8/4)t^{8-4}=2t^4">\((8/4)t^{8-4}=2t^4\)</span>.<br>
+<br><aside><strong>3   Check</strong> Put <span class="math" data-tex="x=1">\(x=1\)</span> to check the first three numerical coefficients involving <span class="math" data-tex="x">\(x\)</span>. You should get 4, 12 and 20. A value of 1 checks coefficients only.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{INDICES \quad / \quad 03 \hfill \hyperlink{ix4}{Method index}}{Coefficients}\hypertarget{case4p3}{}
+\sub{Questions}
+10. Simplify $n^5n^1$ and $8x^6\div2x^2$ (divide the two monomials).\par
+11, 9, 13. Simplify $(3x^3)(4x^4)$, $(4x^4)(5x^5)$ and $8t^8/(4t^4)$.\par
+\vfill\sub{1 \quad Set up the problem}
+Make two calculations per expression. Multiply or divide the numerical coefficients first. Then add or subtract exponents attached to the same variable.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle (3x^3)(4x^4)=(3\cdot4)(x^3x^4),\qquad\frac{8t^8}{4t^4}=\frac84\cdot\frac{t^8}{t^4}$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace 10(a). $n^{5+1}=n^6$. (b) Divide coefficients and subtract powers. $(8/2)x^{6-2}=4x^4$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}B}\enspace 11. $(3\times4)x^{3+4}=12x^7$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}C}\enspace 9. $(4\times5)x^{4+5}=20x^9$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}D}\enspace 13. $(8/4)t^{8-4}=2t^4$.\par
+\vfill\tip{3 \quad Check}{Put $x=1$ to check the first three numerical coefficients involving $x$. You should get 4, 12 and 20. A value of 1 checks coefficients only.}
+</pre></details></article><article class="page" id="p10"><div class="kicker">INDICES   /   04   <a href="#ix4">Method index</a> · Source section 10</div><h2>Monomial division</h2><div lang="en"><span id="case4p4"></span>
+<h3>Question</h3>
+7, 10, 7. Simplify <span class="math" data-tex="\dfrac{30t^{30}}{5t^5}">\(\dfrac{30t^{30}}{5t^5}\)</span>, <span class="math" data-tex="\dfrac{18x^{18}}{9x^9}">\(\dfrac{18x^{18}}{9x^9}\)</span> and <span class="math" data-tex="\dfrac{32g^{32}}{4g^4}">\(\dfrac{32g^{32}}{4g^4}\)</span>.<br>
+<br><h3>1   Set up the problem</h3>
+For each quotient write <span class="math" data-tex="\frac{Au^m}{Bu^n}=\frac AB u^{m-n}">\(\frac{Au^m}{Bu^n}=\frac AB u^{m-n}\)</span>. The numbers appear both as coefficients and as indices, but their roles are different.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle \frac{30t^{30}}{5t^5}=\frac{30}{5}\cdot\frac{t^5t^{25}}{t^5}">\(\displaystyle \frac{30t^{30}}{5t^5}=\frac{30}{5}\cdot\frac{t^5t^{25}}{t^5}\)</span></div><br><br>
+ <strong>A</strong>  7. Divide 30 by 5 and cancel five factors. <span class="math" data-tex="6t^{30-5}=6t^{25}">\(6t^{30-5}=6t^{25}\)</span>.<br>
+ <strong>B</strong>  10. <span class="math" data-tex="(18/9)x^{18-9}=2x^9">\((18/9)x^{18-9}=2x^9\)</span>.<br>
+ <strong>C</strong>  7. <span class="math" data-tex="(32/4)g^{32-4}=8g^{28}">\((32/4)g^{32-4}=8g^{28}\)</span>.<br>
+<br><aside><strong>3   Check</strong> For the third answer multiply <span class="math" data-tex="8g^{28}">\(8g^{28}\)</span> by <span class="math" data-tex="4g^4">\(4g^4\)</span>. Both <span class="math" data-tex="32">\(32\)</span> and the exponent <span class="math" data-tex="28+4=32">\(28+4=32\)</span> must return.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{INDICES \quad / \quad 04 \hfill \hyperlink{ix4}{Method index}}{Monomial division}\hypertarget{case4p4}{}
+\sub{Question}
+7, 10, 7. Simplify $\dfrac{30t^{30}}{5t^5}$, $\dfrac{18x^{18}}{9x^9}$ and $\dfrac{32g^{32}}{4g^4}$.\par
+\vfill\sub{1 \quad Set up the problem}
+For each quotient write $\frac{Au^m}{Bu^n}=\frac AB u^{m-n}$. The numbers appear both as coefficients and as indices, but their roles are different.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle \frac{30t^{30}}{5t^5}=\frac{30}{5}\cdot\frac{t^5t^{25}}{t^5}$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace 7. Divide 30 by 5 and cancel five factors. $6t^{30-5}=6t^{25}$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}B}\enspace 10. $(18/9)x^{18-9}=2x^9$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}C}\enspace 7. $(32/4)g^{32-4}=8g^{28}$.\par
+\vfill\tip{3 \quad Check}{For the third answer multiply $8g^{28}$ by $4g^4$. Both $32$ and the exponent $28+4=32$ must return.}
+</pre></details></article><article class="page" id="p11"><div class="kicker">INDICES   /   05   <a href="#ix4">Method index</a> · Source section 11</div><h2>Single powers and roots</h2><div lang="en"><span id="case4p5"></span>
+<h3>Questions</h3>
+3. Express <span class="math" data-tex="7^5\times7^6">\(7^5\times7^6\)</span>, <span class="math" data-tex="7^{15}\div7^5">\(7^{15}\div7^5\)</span> and <span class="math" data-tex="42+7">\(42+7\)</span> as powers of 7. Simplify <span class="math" data-tex="(5x^2\times2xy^4)^3">\((5x^2\times2xy^4)^3\)</span>.<br>
+9. Simplify <span class="math" data-tex="(3w^3)^3">\((3w^3)^3\)</span>.<br>
+5, 8. Evaluate <span class="math" data-tex="64^0,64^{1/3},49^{1/2}">\(64^0,64^{1/3},49^{1/2}\)</span>.<br>
+<br><h3>1   Set up the problem</h3>
+The rules for exponents apply to products and quotients. For the sum first calculate its value. In the bracket combine <span class="math" data-tex="x^2x=x^3">\(x^2x=x^3\)</span> before raising the whole product to a power.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle (5x^2\cdot2xy^4)^3=10^3(x^3)^3(y^4)^3">\(\displaystyle (5x^2\cdot2xy^4)^3=10^3(x^3)^3(y^4)^3\)</span></div><br><br>
+ <strong>A</strong>  3(a). (i) <span class="math" data-tex="7^{5+6}=7^{11}">\(7^{5+6}=7^{11}\)</span>. (ii) <span class="math" data-tex="7^{15-5}=7^{10}">\(7^{15-5}=7^{10}\)</span>. (iii) Addition requires actual arithmetic, <span class="math" data-tex="42+7=49=7^2">\(42+7=49=7^2\)</span>.<br>
+ <strong>B</strong>  (b). Inside the bracket obtain <span class="math" data-tex="10x^3y^4">\(10x^3y^4\)</span>. Cubing every factor gives <span class="math" data-tex="1000x^9y^{12}">\(1000x^9y^{12}\)</span>.<br>
+ <strong>C</strong>  9. <span class="math" data-tex="(3w^3)^3=3^3w^9=27w^9">\((3w^3)^3=3^3w^9=27w^9\)</span>.<br>
+ <strong>D</strong>  5(a). <span class="math" data-tex="64^0=1">\(64^0=1\)</span>. (b) <span class="math" data-tex="64^{1/3}=4">\(64^{1/3}=4\)</span> since <span class="math" data-tex="4^3=64">\(4^3=64\)</span>.<br>
+ <strong>E</strong>  8. The positive square root of 49 is 7.<br>
+<br><aside><strong>3   Check</strong> A cube root is checked by cubing, so <span class="math" data-tex="4^3=64">\(4^3=64\)</span>. The principal square root is positive for 49, even though the equation <span class="math" data-tex="z^2=49">\(z^2=49\)</span> has two solutions.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{INDICES \quad / \quad 05 \hfill \hyperlink{ix4}{Method index}}{Single powers and roots}\hypertarget{case4p5}{}
+\sub{Questions}
+3. Express $7^5\times7^6$, $7^{15}\div7^5$ and $42+7$ as powers of 7. Simplify $(5x^2\times2xy^4)^3$.\par
+9. Simplify $(3w^3)^3$.\par
+5, 8. Evaluate $64^0,64^{1/3},49^{1/2}$.\par
+\vfill\sub{1 \quad Set up the problem}
+The rules for exponents apply to products and quotients. For the sum first calculate its value. In the bracket combine $x^2x=x^3$ before raising the whole product to a power.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle (5x^2\cdot2xy^4)^3=10^3(x^3)^3(y^4)^3$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace 3(a). (i) $7^{5+6}=7^{11}$. (ii) $7^{15-5}=7^{10}$. (iii) Addition requires actual arithmetic, $42+7=49=7^2$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}B}\enspace (b). Inside the bracket obtain $10x^3y^4$. Cubing every factor gives $1000x^9y^{12}$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}C}\enspace 9. $(3w^3)^3=3^3w^9=27w^9$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}D}\enspace 5(a). $64^0=1$. (b) $64^{1/3}=4$ since $4^3=64$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}E}\enspace 8. The positive square root of 49 is 7.\par
+\vfill\tip{3 \quad Check}{A cube root is checked by cubing, so $4^3=64$. The principal square root is positive for 49, even though the equation $z^2=49$ has two solutions.}
+</pre></details></article><article class="page" id="p12"><div class="kicker">INDICES   /   06   <a href="#ix4">Method index</a> · Source section 12</div><h2>Fractional indices</h2><div lang="en"><span id="case4p6"></span>
+<h3>Questions</h3>
+10. Evaluate <span class="math" data-tex="16^{1/4}">\(16^{1/4}\)</span>.<br>
+12. Find <span class="math" data-tex="k">\(k\)</span> if <span class="math" data-tex="\sqrt{10^{400}/(10^{220}\times10^{80})}=10^k">\(\sqrt{10^{400}/(10^{220}\times10^{80})}=10^k\)</span>.<br>
+12, 11. Evaluate <span class="math" data-tex="32^{2/5}">\(32^{2/5}\)</span> and <span class="math" data-tex="64^{2/3}">\(64^{2/3}\)</span>.<br>
+<br><h3>1   Set up the problem</h3>
+Use the denominator of the fractional power as the root index. For the expression with powers of 10, combine the entire radicand into one power before halving its index.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle k=\tfrac12[400-(220+80)]">\(\displaystyle k=\tfrac12[400-(220+80)]\)</span></div><br><br>
+ <strong>A</strong>  10. <span class="math" data-tex="16^{1/4}=2">\(16^{1/4}=2\)</span> because <span class="math" data-tex="2^4=16">\(2^4=16\)</span>.<br>
+ <strong>B</strong>  12. Add the denominator exponents, <span class="math" data-tex="220+80=300">\(220+80=300\)</span>. The quotient is <span class="math" data-tex="10^{400-300}=10^{100}">\(10^{400-300}=10^{100}\)</span>. Its square root is <span class="math" data-tex="10^{50}">\(10^{50}\)</span>, so <span class="math" data-tex="k=50">\(k=50\)</span>.<br>
+ <strong>C</strong>  12. <span class="math" data-tex="32^{2/5}=(2^5)^{2/5}=4">\(32^{2/5}=(2^5)^{2/5}=4\)</span>.<br>
+ <strong>D</strong>  11. <span class="math" data-tex="64^{2/3}=4^2=16">\(64^{2/3}=4^2=16\)</span>.<br>
+<br><aside><strong>3   Check</strong> Squaring <span class="math" data-tex="10^{50}">\(10^{50}\)</span> gives <span class="math" data-tex="10^{100}">\(10^{100}\)</span>. Multiplication by <span class="math" data-tex="10^{300}">\(10^{300}\)</span> restores the numerator.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{INDICES \quad / \quad 06 \hfill \hyperlink{ix4}{Method index}}{Fractional indices}\hypertarget{case4p6}{}
+\sub{Questions}
+10. Evaluate $16^{1/4}$.\par
+12. Find $k$ if $\sqrt{10^{400}/(10^{220}\times10^{80})}=10^k$.\par
+12, 11. Evaluate $32^{2/5}$ and $64^{2/3}$.\par
+\vfill\sub{1 \quad Set up the problem}
+Use the denominator of the fractional power as the root index. For the expression with powers of 10, combine the entire radicand into one power before halving its index.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle k=\tfrac12[400-(220+80)]$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace 10. $16^{1/4}=2$ because $2^4=16$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}B}\enspace 12. Add the denominator exponents, $220+80=300$. The quotient is $10^{400-300}=10^{100}$. Its square root is $10^{50}$, so $k=50$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}C}\enspace 12. $32^{2/5}=(2^5)^{2/5}=4$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}D}\enspace 11. $64^{2/3}=4^2=16$.\par
+\vfill\tip{3 \quad Check}{Squaring $10^{50}$ gives $10^{100}$. Multiplication by $10^{300}$ restores the numerator.}
+</pre></details></article><article class="page" id="p13"><div class="kicker">INDICES   /   07   <a href="#ix4">Method index</a> · Source section 13</div><h2>Taking roots first</h2><div lang="en"><span id="case4p7"></span>
+<h3>Questions</h3>
+(b) Find <span class="math" data-tex="n">\(n\)</span> where <span class="math" data-tex="7^n=\sqrt[5]{7}">\(7^n=\sqrt[5]{7}\)</span>.<br>
+5. Evaluate <span class="math" data-tex="4^{3/2}">\(4^{3/2}\)</span>.<br>
+15, 18. Simplify <span class="math" data-tex="(3125w^{3125})^{1/5}">\((3125w^{3125})^{1/5}\)</span> and <span class="math" data-tex="(343x^9)^{2/3}">\((343x^9)^{2/3}\)</span>.<br>
+<br><h3>1   Set up the problem</h3>
+For a power <span class="math" data-tex="m/n">\(m/n\)</span> take the <span class="math" data-tex="n">\(n\)</span>th root first, then raise it to <span class="math" data-tex="m">\(m\)</span>. In the last part the cube root of the entire product is <span class="math" data-tex="7x^3">\(7x^3\)</span>.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle (343x^9)^{2/3}=\left(\sqrt[3]{7^3(x^3)^3}\right)^2">\(\displaystyle (343x^9)^{2/3}=\left(\sqrt[3]{7^3(x^3)^3}\right)^2\)</span></div><br><br>
+ <strong>A</strong>  (b). The fifth root of 7 is <span class="math" data-tex="7^{1/5}">\(7^{1/5}\)</span>, so <span class="math" data-tex="n=1/5">\(n=1/5\)</span>.<br>
+ <strong>B</strong>  5. <span class="math" data-tex="4^{3/2}=(\sqrt4)^3=8">\(4^{3/2}=(\sqrt4)^3=8\)</span>.<br>
+ <strong>C</strong>  15. <span class="math" data-tex="3125=5^5">\(3125=5^5\)</span>. Divide the variable exponent by five, giving <span class="math" data-tex="5w^{3125/5}=5w^{625}">\(5w^{3125/5}=5w^{625}\)</span>.<br>
+ <strong>D</strong>  18. <span class="math" data-tex="343=7^3">\(343=7^3\)</span>. Raise to <span class="math" data-tex="2/3">\(2/3\)</span> to obtain <span class="math" data-tex="7^2x^{9(2/3)}=49x^6">\(7^2x^{9(2/3)}=49x^6\)</span>.<br>
+<br><aside><strong>3   Check</strong> Raise <span class="math" data-tex="5w^{625}">\(5w^{625}\)</span> to power five. Its coefficient returns to 3125 and its variable exponent to <span class="math" data-tex="625(5)=3125">\(625(5)=3125\)</span>.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{INDICES \quad / \quad 07 \hfill \hyperlink{ix4}{Method index}}{Taking roots first}\hypertarget{case4p7}{}
+\sub{Questions}
+(b) Find $n$ where $7^n=\sqrt[5]{7}$.\par
+5. Evaluate $4^{3/2}$.\par
+15, 18. Simplify $(3125w^{3125})^{1/5}$ and $(343x^9)^{2/3}$.\par
+\vfill\sub{1 \quad Set up the problem}
+For a power $m/n$ take the $n$th root first, then raise it to $m$. In the last part the cube root of the entire product is $7x^3$.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle (343x^9)^{2/3}=\left(\sqrt[3]{7^3(x^3)^3}\right)^2$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace (b). The fifth root of 7 is $7^{1/5}$, so $n=1/5$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}B}\enspace 5. $4^{3/2}=(\sqrt4)^3=8$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}C}\enspace 15. $3125=5^5$. Divide the variable exponent by five, giving $5w^{3125/5}=5w^{625}$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}D}\enspace 18. $343=7^3$. Raise to $2/3$ to obtain $7^2x^{9(2/3)}=49x^6$.\par
+\vfill\tip{3 \quad Check}{Raise $5w^{625}$ to power five. Its coefficient returns to 3125 and its variable exponent to $625(5)=3125$.}
+</pre></details></article><article class="page" id="p14"><div class="kicker">INDICES   /   08   <a href="#ix4">Method index</a> · Source section 14</div><h2>Powers of products</h2><div lang="en"><span id="case4p8"></span>
+<h3>Questions</h3>
+17, 22. Simplify <span class="math" data-tex="(81x^{12})^{3/4}">\((81x^{12})^{3/4}\)</span> and <span class="math" data-tex="(216y^{216})^{2/3}">\((216y^{216})^{2/3}\)</span>.<br>
+14, 17(a), 21. Simplify <span class="math" data-tex="(25x^{16})^{3/2}">\((25x^{16})^{3/2}\)</span>, <span class="math" data-tex="(64y^{27})^{2/3}">\((64y^{27})^{2/3}\)</span> and <span class="math" data-tex="(243y^{10})^{3/5}">\((243y^{10})^{3/5}\)</span>.<br>
+<br><h3>1   Set up the problem</h3>
+First roots in order are <span class="math" data-tex="3x^3">\(3x^3\)</span>, <span class="math" data-tex="6y^{72}">\(6y^{72}\)</span>, <span class="math" data-tex="5x^8">\(5x^8\)</span>, <span class="math" data-tex="4y^9">\(4y^9\)</span> and <span class="math" data-tex="3y^2">\(3y^2\)</span> under the positive-variable convention. Apply the numerator of each outer exponent to these simpler expressions.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle (243y^{10})^{3/5}=\left(\sqrt[5]{3^5(y^2)^5}\right)^3">\(\displaystyle (243y^{10})^{3/5}=\left(\sqrt[5]{3^5(y^2)^5}\right)^3\)</span></div><br><br>
+ <strong>A</strong>  17. <span class="math" data-tex="81^{3/4}x^{12(3/4)}=3^3x^9=27x^9">\(81^{3/4}x^{12(3/4)}=3^3x^9=27x^9\)</span>.<br>
+ <strong>B</strong>  22. <span class="math" data-tex="216^{2/3}y^{216(2/3)}=6^2y^{144}=36y^{144}">\(216^{2/3}y^{216(2/3)}=6^2y^{144}=36y^{144}\)</span>.<br>
+ <strong>C</strong>  14. <span class="math" data-tex="25^{3/2}x^{16(3/2)}=5^3x^{24}=125x^{24}">\(25^{3/2}x^{16(3/2)}=5^3x^{24}=125x^{24}\)</span>.<br>
+ <strong>D</strong>  17(a). <span class="math" data-tex="64^{2/3}y^{27(2/3)}=4^2y^{18}=16y^{18}">\(64^{2/3}y^{27(2/3)}=4^2y^{18}=16y^{18}\)</span>.<br>
+ <strong>E</strong>  21. <span class="math" data-tex="243^{3/5}y^{10(3/5)}=3^3y^6=27y^6">\(243^{3/5}y^{10(3/5)}=3^3y^6=27y^6\)</span>.<br>
+<br><aside><strong>3   Check</strong> For an unrestricted real <span class="math" data-tex="x">\(x\)</span> the fourth root of <span class="math" data-tex="x^{12}">\(x^{12}\)</span> is <span class="math" data-tex="\lvert x^3\rvert">\(\lvert x^3\rvert\)</span>. The first result then becomes <span class="math" data-tex="27\lvert x\rvert^9">\(27\lvert x\rvert^9\)</span>.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{INDICES \quad / \quad 08 \hfill \hyperlink{ix4}{Method index}}{Powers of products}\hypertarget{case4p8}{}
+\sub{Questions}
+17, 22. Simplify $(81x^{12})^{3/4}$ and $(216y^{216})^{2/3}$.\par
+14, 17(a), 21. Simplify $(25x^{16})^{3/2}$, $(64y^{27})^{2/3}$ and $(243y^{10})^{3/5}$.\par
+\vfill\sub{1 \quad Set up the problem}
+First roots in order are $3x^3$, $6y^{72}$, $5x^8$, $4y^9$ and $3y^2$ under the positive-variable convention. Apply the numerator of each outer exponent to these simpler expressions.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle (243y^{10})^{3/5}=\left(\sqrt[5]{3^5(y^2)^5}\right)^3$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace 17. $81^{3/4}x^{12(3/4)}=3^3x^9=27x^9$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}B}\enspace 22. $216^{2/3}y^{216(2/3)}=6^2y^{144}=36y^{144}$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}C}\enspace 14. $25^{3/2}x^{16(3/2)}=5^3x^{24}=125x^{24}$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}D}\enspace 17(a). $64^{2/3}y^{27(2/3)}=4^2y^{18}=16y^{18}$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}E}\enspace 21. $243^{3/5}y^{10(3/5)}=3^3y^6=27y^6$.\par
+\vfill\tip{3 \quad Check}{For an unrestricted real $x$ the fourth root of $x^{12}$ is $\lvert x^3\rvert$. The first result then becomes $27\lvert x\rvert^9$.}
+</pre></details></article><article class="page" id="p15"><div class="kicker">INDICES   /   09   <a href="#ix4">Method index</a> · Source section 15</div><h2>Mixed powers</h2><div lang="en"><span id="case4p9"></span>
+<h3>Questions</h3>
+21. Simplify <span class="math" data-tex="(5x^4)^3">\((5x^4)^3\)</span> and <span class="math" data-tex="(256x^{256})^{3/8}">\((256x^{256})^{3/8}\)</span>.<br>
+7. Simplify <span class="math" data-tex="15w^{15}/(3w^3)">\(15w^{15}/(3w^3)\)</span> and <span class="math" data-tex="(125y^6)^{2/3}">\((125y^6)^{2/3}\)</span>.<br>
+<br><h3>1   Set up the problem</h3>
+For 21(b), take an eighth root to get <span class="math" data-tex="2x^{32}">\(2x^{32}\)</span>. For 7(b), take a cube root to get <span class="math" data-tex="5y^2">\(5y^2\)</span>. The remaining powers are three and two respectively.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle (256x^{256})^{3/8}=\left(\sqrt[8]{2^8(x^{32})^8}\right)^3">\(\displaystyle (256x^{256})^{3/8}=\left(\sqrt[8]{2^8(x^{32})^8}\right)^3\)</span></div><br><br>
+ <strong>A</strong>  21(a). <span class="math" data-tex="5^3x^{4(3)}=125x^{12}">\(5^3x^{4(3)}=125x^{12}\)</span>. (b) Since <span class="math" data-tex="256=2^8">\(256=2^8\)</span>, the power <span class="math" data-tex="3/8">\(3/8\)</span> gives <span class="math" data-tex="2^3x^{256(3/8)}=8x^{96}">\(2^3x^{256(3/8)}=8x^{96}\)</span>.<br>
+ <strong>B</strong>  7(a). <span class="math" data-tex="(15/3)w^{15-3}=5w^{12}">\((15/3)w^{15-3}=5w^{12}\)</span>. (b) <span class="math" data-tex="125^{2/3}y^{6(2/3)}=25y^4">\(125^{2/3}y^{6(2/3)}=25y^4\)</span>.<br>
+<br><aside><strong>3   Check</strong> The coefficient of the eighth-root problem must be <span class="math" data-tex="2^3=8">\(2^3=8\)</span>. A coefficient of 32 would suggest a different outer power.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{INDICES \quad / \quad 09 \hfill \hyperlink{ix4}{Method index}}{Mixed powers}\hypertarget{case4p9}{}
+\sub{Questions}
+21. Simplify $(5x^4)^3$ and $(256x^{256})^{3/8}$.\par
+7. Simplify $15w^{15}/(3w^3)$ and $(125y^6)^{2/3}$.\par
+\vfill\sub{1 \quad Set up the problem}
+For 21(b), take an eighth root to get $2x^{32}$. For 7(b), take a cube root to get $5y^2$. The remaining powers are three and two respectively.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle (256x^{256})^{3/8}=\left(\sqrt[8]{2^8(x^{32})^8}\right)^3$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace 21(a). $5^3x^{4(3)}=125x^{12}$. (b) Since $256=2^8$, the power $3/8$ gives $2^3x^{256(3/8)}=8x^{96}$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}B}\enspace 7(a). $(15/3)w^{15-3}=5w^{12}$. (b) $125^{2/3}y^{6(2/3)}=25y^4$.\par
+\vfill\tip{3 \quad Check}{The coefficient of the eighth-root problem must be $2^3=8$. A coefficient of 32 would suggest a different outer power.}
+</pre></details></article><article class="page" id="p16"><div class="kicker">INDICES   /   10   <a href="#ix4">Method index</a> · Source section 16</div><h2>Root identities</h2><div lang="en"><span id="case4p10"></span>
+<h3>Questions</h3>
+26. For positive variables satisfying <span class="math" data-tex="\sqrt[3]{y^2}=\sqrt[6]x">\(\sqrt[3]{y^2}=\sqrt[6]x\)</span> and <span class="math" data-tex="y=\sqrt[n]x">\(y=\sqrt[n]x\)</span> identically, find <span class="math" data-tex="n">\(n\)</span>.<br>
+21. Find <span class="math" data-tex="h">\(h\)</span> if <span class="math" data-tex="\sqrt[5]3=3^h">\(\sqrt[5]3=3^h\)</span>, then simplify <span class="math" data-tex="(4x^3)^3">\((4x^3)^3\)</span>.<br>
+<br><h3>1   Set up the problem</h3>
+Convert all three radical signs to fractional exponents. To undo multiplication by <span class="math" data-tex="2/3">\(2/3\)</span> on an exponent, multiply it by <span class="math" data-tex="3/2">\(3/2\)</span>. Thus the new exponent is <span class="math" data-tex="(1/6)(3/2)">\((1/6)(3/2)\)</span>.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle y=(x^{1/6})^{3/2}=x^{(1/6)(3/2)}">\(\displaystyle y=(x^{1/6})^{3/2}=x^{(1/6)(3/2)}\)</span></div><br><br>
+ <strong>A</strong>  26. Rewrite as <span class="math" data-tex="y^{2/3}=x^{1/6}">\(y^{2/3}=x^{1/6}\)</span>. Raise to <span class="math" data-tex="3/2">\(3/2\)</span> to obtain <span class="math" data-tex="y=x^{1/4}">\(y=x^{1/4}\)</span>, so <span class="math" data-tex="n=4">\(n=4\)</span>.<br>
+ <strong>B</strong>  21(a). <span class="math" data-tex="\sqrt[5]{3}=3^{1/5}">\(\sqrt[5]{3}=3^{1/5}\)</span> gives <span class="math" data-tex="h=1/5">\(h=1/5\)</span>. (b) Cube both factors. <span class="math" data-tex="4^3x^{3(3)}=64x^9">\(4^3x^{3(3)}=64x^9\)</span>.<br>
+<br><aside><strong>3   Check</strong> Try <span class="math" data-tex="x=64">\(x=64\)</span>. Then <span class="math" data-tex="y=64^{1/4}">\(y=64^{1/4}\)</span> gives <span class="math" data-tex="y^2=8">\(y^2=8\)</span>. Both original radicals equal 2. A test at <span class="math" data-tex="x=1">\(x=1\)</span> would reveal nothing about <span class="math" data-tex="n">\(n\)</span>.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{INDICES \quad / \quad 10 \hfill \hyperlink{ix4}{Method index}}{Root identities}\hypertarget{case4p10}{}
+\sub{Questions}
+26. For positive variables satisfying $\sqrt[3]{y^2}=\sqrt[6]x$ and $y=\sqrt[n]x$ identically, find $n$.\par
+21. Find $h$ if $\sqrt[5]3=3^h$, then simplify $(4x^3)^3$.\par
+\vfill\sub{1 \quad Set up the problem}
+Convert all three radical signs to fractional exponents. To undo multiplication by $2/3$ on an exponent, multiply it by $3/2$. Thus the new exponent is $(1/6)(3/2)$.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle y=(x^{1/6})^{3/2}=x^{(1/6)(3/2)}$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace 26. Rewrite as $y^{2/3}=x^{1/6}$. Raise to $3/2$ to obtain $y=x^{1/4}$, so $n=4$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}B}\enspace 21(a). $\sqrt[5]{3}=3^{1/5}$ gives $h=1/5$. (b) Cube both factors. $4^3x^{3(3)}=64x^9$.\par
+\vfill\tip{3 \quad Check}{Try $x=64$. Then $y=64^{1/4}$ gives $y^2=8$. Both original radicals equal 2. A test at $x=1$ would reveal nothing about $n$.}
+</pre></details></article><article class="page" id="p17"><div class="kicker">INDICES   /   11   <a href="#ix4">Method index</a> · Source section 17</div><h2>Negative exponents</h2><div lang="en"><span id="case4p11"></span>
+<h3>Questions</h3>
+23. Simplify <span class="math" data-tex="(x^2/4)^{3/2}">\((x^2/4)^{3/2}\)</span>.<br>
+8. Express <span class="math" data-tex="4^{-2}">\(4^{-2}\)</span> as a fraction.<br>
+15. Solve <span class="math" data-tex="4^x=1/64">\(4^x=1/64\)</span>.<br>
+<br><h3>1   Set up the problem</h3>
+The square root of <span class="math" data-tex="x^2/4">\(x^2/4\)</span> is <span class="math" data-tex="\lvert x\rvert/2">\(\lvert x\rvert/2\)</span>. Cube this quotient. In the other two questions the minus sign on a power means take the reciprocal.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle \left(\frac{x^2}{4}\right)^{3/2}=\left(\frac{\lvert x\rvert}{2}\right)^3">\(\displaystyle \left(\frac{x^2}{4}\right)^{3/2}=\left(\frac{\lvert x\rvert}{2}\right)^3\)</span></div><br><br>
+ <strong>A</strong>  23(a). Raise numerator and denominator to <span class="math" data-tex="3/2">\(3/2\)</span>. For positive variables get <span class="math" data-tex="x^{2(3/2)}/4^{3/2}=x^3/8">\(x^{2(3/2)}/4^{3/2}=x^3/8\)</span>. For unrestricted real <span class="math" data-tex="x">\(x\)</span> use the absolute value of <span class="math" data-tex="x^3">\(x^3\)</span>.<br>
+ <strong>B</strong>  8. <span class="math" data-tex="4^{-2}=1/4^2=1/16">\(4^{-2}=1/4^2=1/16\)</span>.<br>
+ <strong>C</strong>  15. <span class="math" data-tex="1/64=1/4^3=4^{-3}">\(1/64=1/4^3=4^{-3}\)</span>, hence <span class="math" data-tex="x=-3">\(x=-3\)</span>.<br>
+<br><aside><strong>3   Check</strong> A positive base raised to a negative exponent stays positive. In particular <span class="math" data-tex="4^{-2}">\(4^{-2}\)</span> cannot equal <span class="math" data-tex="-16">\(-16\)</span>.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{INDICES \quad / \quad 11 \hfill \hyperlink{ix4}{Method index}}{Negative exponents}\hypertarget{case4p11}{}
+\sub{Questions}
+23. Simplify $(x^2/4)^{3/2}$.\par
+8. Express $4^{-2}$ as a fraction.\par
+15. Solve $4^x=1/64$.\par
+\vfill\sub{1 \quad Set up the problem}
+The square root of $x^2/4$ is $\lvert x\rvert/2$. Cube this quotient. In the other two questions the minus sign on a power means take the reciprocal.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle \left(\frac{x^2}{4}\right)^{3/2}=\left(\frac{\lvert x\rvert}{2}\right)^3$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace 23(a). Raise numerator and denominator to $3/2$. For positive variables get $x^{2(3/2)}/4^{3/2}=x^3/8$. For unrestricted real $x$ use the absolute value of $x^3$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}B}\enspace 8. $4^{-2}=1/4^2=1/16$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}C}\enspace 15. $1/64=1/4^3=4^{-3}$, hence $x=-3$.\par
+\vfill\tip{3 \quad Check}{A positive base raised to a negative exponent stays positive. In particular $4^{-2}$ cannot equal $-16$.}
+</pre></details></article><article class="page" id="p18"><div class="kicker">INDICES   /   12   <a href="#ix4">Method index</a> · Source section 18</div><h2>Reciprocal bases</h2><div lang="en"><span id="case4p12"></span>
+<h3>Questions</h3>
+13. Simplify <span class="math" data-tex="h^2h^5">\(h^2h^5\)</span> and <span class="math" data-tex="(7/x)^{-3}">\((7/x)^{-3}\)</span>. Find <span class="math" data-tex="p">\(p\)</span> in <span class="math" data-tex="a^8/a^p=a^2">\(a^8/a^p=a^2\)</span> as an identity.<br>
+8. Evaluate <span class="math" data-tex="(1/2)^{-3}">\((1/2)^{-3}\)</span> and <span class="math" data-tex="125^{-1/3}">\(125^{-1/3}\)</span>.<br>
+<br><h3>1   Set up the problem</h3>
+Invert the whole base first. The exponent becomes positive. For the last expression this gives the cube root of <span class="math" data-tex="1/125">\(1/125\)</span>.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle (7/x)^{-3}=1/(7/x)^3=(x/7)^3">\(\displaystyle (7/x)^{-3}=1/(7/x)^3=(x/7)^3\)</span></div><br><br>
+ <strong>A</strong>  13(a). <span class="math" data-tex="h^{2+5}=h^7">\(h^{2+5}=h^7\)</span>. (b) Invert before cubing, <span class="math" data-tex="(x/7)^3=x^3/343">\((x/7)^3=x^3/343\)</span>. (c) <span class="math" data-tex="8-p=2">\(8-p=2\)</span> implies <span class="math" data-tex="p=6">\(p=6\)</span>.<br>
+ <strong>B</strong>  8. <span class="math" data-tex="(1/2)^{-3}=2^3=8">\((1/2)^{-3}=2^3=8\)</span>.<br>
+ <strong>C</strong>  8. <span class="math" data-tex="125^{-1/3}=1/\sqrt[3]{125}=1/5">\(125^{-1/3}=1/\sqrt[3]{125}=1/5\)</span>.<br>
+<br><aside><strong>3   Check</strong> The reciprocal of a fraction below 1 exceeds 1. This predicts why <span class="math" data-tex="(1/2)^{-3}">\((1/2)^{-3}\)</span> is large whereas <span class="math" data-tex="125^{-1/3}">\(125^{-1/3}\)</span> is small.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{INDICES \quad / \quad 12 \hfill \hyperlink{ix4}{Method index}}{Reciprocal bases}\hypertarget{case4p12}{}
+\sub{Questions}
+13. Simplify $h^2h^5$ and $(7/x)^{-3}$. Find $p$ in $a^8/a^p=a^2$ as an identity.\par
+8. Evaluate $(1/2)^{-3}$ and $125^{-1/3}$.\par
+\vfill\sub{1 \quad Set up the problem}
+Invert the whole base first. The exponent becomes positive. For the last expression this gives the cube root of $1/125$.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle (7/x)^{-3}=1/(7/x)^3=(x/7)^3$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace 13(a). $h^{2+5}=h^7$. (b) Invert before cubing, $(x/7)^3=x^3/343$. (c) $8-p=2$ implies $p=6$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}B}\enspace 8. $(1/2)^{-3}=2^3=8$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}C}\enspace 8. $125^{-1/3}=1/\sqrt[3]{125}=1/5$.\par
+\vfill\tip{3 \quad Check}{The reciprocal of a fraction below 1 exceeds 1. This predicts why $(1/2)^{-3}$ is large whereas $125^{-1/3}$ is small.}
+</pre></details></article><article class="page" id="p19"><div class="kicker">INDICES   /   13   <a href="#ix4">Method index</a> · Source section 19</div><h2>Exact non-calculator values</h2><div lang="en"><span id="case4p13"></span>
+<h3>Questions</h3>
+11, 19, 4. Evaluate <span class="math" data-tex="4^{-3/2}">\(4^{-3/2}\)</span>, <span class="math" data-tex="27^{-2/3}">\(27^{-2/3}\)</span> and <span class="math" data-tex="64^{-2/3}">\(64^{-2/3}\)</span>.<br>
+17. Evaluate <span class="math" data-tex="125^{2/3}">\(125^{2/3}\)</span> and <span class="math" data-tex="4^{-5/2}">\(4^{-5/2}\)</span> without a calculator.<br>
+<br><h3>1   Set up the problem</h3>
+Write the bases as <span class="math" data-tex="2^2,3^3,4^3,5^3,2^2">\(2^2,3^3,4^3,5^3,2^2\)</span> respectively. Multiply the inner and outer exponents to cancel the denominator in each fraction.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle 27^{-2/3}=\frac1{(\sqrt[3]{27})^2},\qquad 4^{-5/2}=\frac1{(\sqrt4)^5}">\(\displaystyle 27^{-2/3}=\frac1{(\sqrt[3]{27})^2},\qquad 4^{-5/2}=\frac1{(\sqrt4)^5}\)</span></div><br><br>
+ <strong>A</strong>  11. <span class="math" data-tex="4^{-3/2}=1/2^3=1/8">\(4^{-3/2}=1/2^3=1/8\)</span>.<br>
+ <strong>B</strong>  19. <span class="math" data-tex="27^{-2/3}=1/3^2=1/9">\(27^{-2/3}=1/3^2=1/9\)</span>.<br>
+ <strong>C</strong>  4. <span class="math" data-tex="64^{-2/3}=1/4^2=1/16">\(64^{-2/3}=1/4^2=1/16\)</span>.<br>
+ <strong>D</strong>  17(a). <span class="math" data-tex="125^{2/3}=5^2=25">\(125^{2/3}=5^2=25\)</span>. (b) <span class="math" data-tex="4^{-5/2}=1/2^5=1/32">\(4^{-5/2}=1/2^5=1/32\)</span>.<br>
+<br><aside><strong>3   Check</strong> The four negative exponents give results strictly between 0 and 1. Only the fourth expression has a positive exponent.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{INDICES \quad / \quad 13 \hfill \hyperlink{ix4}{Method index}}{Exact non-calculator values}\hypertarget{case4p13}{}
+\sub{Questions}
+11, 19, 4. Evaluate $4^{-3/2}$, $27^{-2/3}$ and $64^{-2/3}$.\par
+17. Evaluate $125^{2/3}$ and $4^{-5/2}$ without a calculator.\par
+\vfill\sub{1 \quad Set up the problem}
+Write the bases as $2^2,3^3,4^3,5^3,2^2$ respectively. Multiply the inner and outer exponents to cancel the denominator in each fraction.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle 27^{-2/3}=\frac1{(\sqrt[3]{27})^2},\qquad 4^{-5/2}=\frac1{(\sqrt4)^5}$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace 11. $4^{-3/2}=1/2^3=1/8$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}B}\enspace 19. $27^{-2/3}=1/3^2=1/9$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}C}\enspace 4. $64^{-2/3}=1/4^2=1/16$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}D}\enspace 17(a). $125^{2/3}=5^2=25$. (b) $4^{-5/2}=1/2^5=1/32$.\par
+\vfill\tip{3 \quad Check}{The four negative exponents give results strictly between 0 and 1. Only the fourth expression has a positive exponent.}
+</pre></details></article><article class="page" id="p20"><div class="kicker">INDICES   /   14   <a href="#ix4">Method index</a> · Source section 20</div><h2>Power of a fraction</h2><div lang="en"><span id="case4p14"></span>
+<h3>Questions</h3>
+20. Simplify <span class="math" data-tex="(81x^{16})^{3/4}">\((81x^{16})^{3/4}\)</span> and <span class="math" data-tex="(1/y^2)^{-1/2}">\((1/y^2)^{-1/2}\)</span>.<br>
+2. Simplify <span class="math" data-tex="p^3p^{11}">\(p^3p^{11}\)</span>, <span class="math" data-tex="18m^6/(3m^2)">\(18m^6/(3m^2)\)</span> and <span class="math" data-tex="\left(27x^9y^{27}/64\right)^{-1/3}">\(\left(27x^9y^{27}/64\right)^{-1/3}\)</span>.<br>
+<br><h3>1   Set up the problem</h3>
+The negative exponents act on each entire fraction. The last expression becomes the cube root of <span class="math" data-tex="64/(27x^9y^{27})">\(64/(27x^9y^{27})\)</span>. Factor 64 and 27 as exact cubes.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle \left(\frac{27x^9y^{27}}{64}\right)^{-1/3}=\sqrt[3]{\frac{64}{27x^9y^{27}}}">\(\displaystyle \left(\frac{27x^9y^{27}}{64}\right)^{-1/3}=\sqrt[3]{\frac{64}{27x^9y^{27}}}\)</span></div><br><br>
+ <strong>A</strong>  20(a). <span class="math" data-tex="81^{3/4}x^{16(3/4)}=27x^{12}">\(81^{3/4}x^{16(3/4)}=27x^{12}\)</span>. (b) Invert then take the square root of <span class="math" data-tex="y^2">\(y^2\)</span>, giving <span class="math" data-tex="y">\(y\)</span> for positive <span class="math" data-tex="y">\(y\)</span> and its absolute value in general.<br>
+ <strong>B</strong>  2(a)(i). <span class="math" data-tex="p^{3+11}=p^{14}">\(p^{3+11}=p^{14}\)</span>. (ii) <span class="math" data-tex="(18/3)m^{6-2}=6m^4">\((18/3)m^{6-2}=6m^4\)</span>. (iii) Invert and take cube roots.<br> <span class="math" data-tex="64^{1/3}/(27^{1/3}x^{9/3}y^{27/3})=4/(3x^3y^9)">\(64^{1/3}/(27^{1/3}x^{9/3}y^{27/3})=4/(3x^3y^9)\)</span>.<br>
+<br><aside><strong>3   Check</strong> Cubing the last answer must give the reciprocal of the original fraction. Remember the restrictions <span class="math" data-tex="x,y\ne0">\(x,y\ne0\)</span> in this part.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{INDICES \quad / \quad 14 \hfill \hyperlink{ix4}{Method index}}{Power of a fraction}\hypertarget{case4p14}{}
+\sub{Questions}
+20. Simplify $(81x^{16})^{3/4}$ and $(1/y^2)^{-1/2}$.\par
+2. Simplify $p^3p^{11}$, $18m^6/(3m^2)$ and $\left(27x^9y^{27}/64\right)^{-1/3}$.\par
+\vfill\sub{1 \quad Set up the problem}
+The negative exponents act on each entire fraction. The last expression becomes the cube root of $64/(27x^9y^{27})$. Factor 64 and 27 as exact cubes.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle \left(\frac{27x^9y^{27}}{64}\right)^{-1/3}=\sqrt[3]{\frac{64}{27x^9y^{27}}}$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace 20(a). $81^{3/4}x^{16(3/4)}=27x^{12}$. (b) Invert then take the square root of $y^2$, giving $y$ for positive $y$ and its absolute value in general.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}B}\enspace 2(a)(i). $p^{3+11}=p^{14}$. (ii) $(18/3)m^{6-2}=6m^4$. (iii) Invert and take cube roots.\par $64^{1/3}/(27^{1/3}x^{9/3}y^{27/3})=4/(3x^3y^9)$.\par
+\vfill\tip{3 \quad Check}{Cubing the last answer must give the reciprocal of the original fraction. Remember the restrictions $x,y\ne0$ in this part.}
+</pre></details></article><article class="page" id="p21"><div class="kicker">INDICES   /   15   <a href="#ix4">Method index</a> · Source section 21</div><h2>Distribute and invert</h2><div lang="en"><span id="case4p15"></span>
+<h3>Question</h3>
+9. Simplify <span class="math" data-tex="(3x^2y^4)^3">\((3x^2y^4)^3\)</span> and <span class="math" data-tex="\left(16/(x^{16}y^8)\right)^{-3/2}">\(\left(16/(x^{16}y^8)\right)^{-3/2}\)</span>. Solve <span class="math" data-tex="2^{12}\div2^{k/2}=32">\(2^{12}\div2^{k/2}=32\)</span>.<br>
+<br><h3>1   Set up the problem</h3>
+In the second part inversion leaves the square root <span class="math" data-tex="x^8y^4/4">\(x^8y^4/4\)</span> before the final cube. In the equation combine the powers on the left to obtain a single power of 2.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle \left(\frac{16}{x^{16}y^8}\right)^{-3/2}=\left(\frac{x^8y^4}{4}\right)^3">\(\displaystyle \left(\frac{16}{x^{16}y^8}\right)^{-3/2}=\left(\frac{x^8y^4}{4}\right)^3\)</span></div><br><br>
+ <strong>A</strong>  9(a)(i). Cube each factor. <span class="math" data-tex="3^3x^{2(3)}y^{4(3)}=27x^6y^{12}">\(3^3x^{2(3)}y^{4(3)}=27x^6y^{12}\)</span>.<br>
+ <strong>B</strong>  (ii). Invert to get <span class="math" data-tex="(x^{16}y^8/16)^{3/2}">\((x^{16}y^8/16)^{3/2}\)</span>. Take square roots then cube, giving <span class="math" data-tex="x^{24}y^{12}/64">\(x^{24}y^{12}/64\)</span>.<br>
+ <strong>C</strong>  (b). Express 32 as <span class="math" data-tex="2^5">\(2^5\)</span>. Comparing indices gives <span class="math" data-tex="12-k/2=5">\(12-k/2=5\)</span>, so <span class="math" data-tex="k=14">\(k=14\)</span>.<br>
+<br><aside><strong>3   Check</strong> When <span class="math" data-tex="k=14">\(k=14\)</span>, <span class="math" data-tex="2^{12}/2^7=2^5=32">\(2^{12}/2^7=2^5=32\)</span>. Subtract the denominator exponent even when it is itself a fraction.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{INDICES \quad / \quad 15 \hfill \hyperlink{ix4}{Method index}}{Distribute and invert}\hypertarget{case4p15}{}
+\sub{Question}
+9. Simplify $(3x^2y^4)^3$ and $\left(16/(x^{16}y^8)\right)^{-3/2}$. Solve $2^{12}\div2^{k/2}=32$.\par
+\vfill\sub{1 \quad Set up the problem}
+In the second part inversion leaves the square root $x^8y^4/4$ before the final cube. In the equation combine the powers on the left to obtain a single power of 2.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle \left(\frac{16}{x^{16}y^8}\right)^{-3/2}=\left(\frac{x^8y^4}{4}\right)^3$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace 9(a)(i). Cube each factor. $3^3x^{2(3)}y^{4(3)}=27x^6y^{12}$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}B}\enspace (ii). Invert to get $(x^{16}y^8/16)^{3/2}$. Take square roots then cube, giving $x^{24}y^{12}/64$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}C}\enspace (b). Express 32 as $2^5$. Comparing indices gives $12-k/2=5$, so $k=14$.\par
+\vfill\tip{3 \quad Check}{When $k=14$, $2^{12}/2^7=2^5=32$. Subtract the denominator exponent even when it is itself a fraction.}
+</pre></details></article><article class="page" id="p22"><div class="kicker">INDICES   /   16   <a href="#ix4">Method index</a> · Source section 22</div><h2>Equate exponents</h2><div lang="en"><span id="case4p16"></span>
+<h3>Questions</h3>
+13. Solve <span class="math" data-tex="3^{3p}3^{2p}=729">\(3^{3p}3^{2p}=729\)</span>. Simplify <span class="math" data-tex="(32x^{10})^{1/5}">\((32x^{10})^{1/5}\)</span> and <span class="math" data-tex="(243y^{20})^{2/5}">\((243y^{20})^{2/5}\)</span>.<br>
+6. Solve <span class="math" data-tex="2^6/4^p=2^7">\(2^6/4^p=2^7\)</span>.<br>
+<br><h3>1   Set up the problem</h3>
+Both unknown indices become linear after a change of base. In the last question the quotient is larger than its numerator, so the denominator must be between zero and one.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle 3^{3p+2p}=3^6,\qquad 2^{6-2p}=2^7\quad\text{(separate equations)}">\(\displaystyle 3^{3p+2p}=3^6,\qquad 2^{6-2p}=2^7\quad\text{(separate equations)}\)</span></div><br><br>
+ <strong>A</strong>  13(a). <span class="math" data-tex="729=3^6">\(729=3^6\)</span>, so <span class="math" data-tex="3p+2p=6">\(3p+2p=6\)</span> and <span class="math" data-tex="p=6/5">\(p=6/5\)</span>.<br>
+ <strong>B</strong>  (b). The fifth root gives <span class="math" data-tex="32^{1/5}x^{10/5}=2x^2">\(32^{1/5}x^{10/5}=2x^2\)</span>. (c) <span class="math" data-tex="243^{2/5}y^{20(2/5)}=9y^8">\(243^{2/5}y^{20(2/5)}=9y^8\)</span>.<br>
+ <strong>C</strong>  6. Since <span class="math" data-tex="4^p=2^{2p}">\(4^p=2^{2p}\)</span>, <span class="math" data-tex="6-2p=7">\(6-2p=7\)</span>, so <span class="math" data-tex="p=-1/2">\(p=-1/2\)</span>.<br>
+<br><aside><strong>3   Check</strong> With <span class="math" data-tex="p=-1/2">\(p=-1/2\)</span>, <span class="math" data-tex="4^p=1/2">\(4^p=1/2\)</span>, so <span class="math" data-tex="64/(1/2)=128">\(64/(1/2)=128\)</span>. The two equations use independent unknowns.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{INDICES \quad / \quad 16 \hfill \hyperlink{ix4}{Method index}}{Equate exponents}\hypertarget{case4p16}{}
+\sub{Questions}
+13. Solve $3^{3p}3^{2p}=729$. Simplify $(32x^{10})^{1/5}$ and $(243y^{20})^{2/5}$.\par
+6. Solve $2^6/4^p=2^7$.\par
+\vfill\sub{1 \quad Set up the problem}
+Both unknown indices become linear after a change of base. In the last question the quotient is larger than its numerator, so the denominator must be between zero and one.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle 3^{3p+2p}=3^6,\qquad 2^{6-2p}=2^7\quad\text{(separate equations)}$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace 13(a). $729=3^6$, so $3p+2p=6$ and $p=6/5$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}B}\enspace (b). The fifth root gives $32^{1/5}x^{10/5}=2x^2$. (c) $243^{2/5}y^{20(2/5)}=9y^8$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}C}\enspace 6. Since $4^p=2^{2p}$, $6-2p=7$, so $p=-1/2$.\par
+\vfill\tip{3 \quad Check}{With $p=-1/2$, $4^p=1/2$, so $64/(1/2)=128$. The two equations use independent unknowns.}
+</pre></details></article><article class="page" id="p23"><div class="kicker">INDICES   /   17   <a href="#ix4">Method index</a> · Source section 23</div><h2>Change the base</h2><div lang="en"><span id="case4p17"></span>
+<h3>Questions</h3>
+11. Simplify <span class="math" data-tex="(4ab^5)^4">\((4ab^5)^4\)</span>. Solve <span class="math" data-tex="2p^{1/3}=6">\(2p^{1/3}=6\)</span> and <span class="math" data-tex="81^2/3^t=9">\(81^2/3^t=9\)</span>.<br>
+17. Solve <span class="math" data-tex="3^x=27^{x+2}">\(3^x=27^{x+2}\)</span>.<br>
+<br><h3>1   Set up the problem</h3>
+Apply the fourth power to each factor, including the implicit <span class="math" data-tex="a^1">\(a^1\)</span>. For question 17 use <span class="math" data-tex="27=3^3">\(27=3^3\)</span> and multiply the entire bracket <span class="math" data-tex="x+2">\(x+2\)</span> by three.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle 3^x=(3^3)^{x+2}=3^{3x+6}">\(\displaystyle 3^x=(3^3)^{x+2}=3^{3x+6}\)</span></div><br><br>
+ <strong>A</strong>  11(a). <span class="math" data-tex="4^4a^{4}b^{5(4)}=256a^{4}b^{20}">\(4^4a^{4}b^{5(4)}=256a^{4}b^{20}\)</span>.<br>
+ <strong>B</strong>  (b). Divide by two, <span class="math" data-tex="p^{1/3}=3">\(p^{1/3}=3\)</span>. Cubing gives <span class="math" data-tex="p=27">\(p=27\)</span>.<br>
+ <strong>C</strong>  (c). <span class="math" data-tex="81^2=3^8">\(81^2=3^8\)</span> and <span class="math" data-tex="9=3^2">\(9=3^2\)</span>. Thus <span class="math" data-tex="8-t=2">\(8-t=2\)</span> gives <span class="math" data-tex="t=6">\(t=6\)</span>.<br>
+ <strong>D</strong>  17. <span class="math" data-tex="27=3^3">\(27=3^3\)</span> implies <span class="math" data-tex="x=3(x+2)">\(x=3(x+2)\)</span>. Hence <span class="math" data-tex="-2x=6">\(-2x=6\)</span> and <span class="math" data-tex="x=-3">\(x=-3\)</span>.<br>
+<br><aside><strong>3   Check</strong> Putting <span class="math" data-tex="x=-3">\(x=-3\)</span> gives <span class="math" data-tex="3^{-3}=27^{-1}=1/27">\(3^{-3}=27^{-1}=1/27\)</span>. The factor on <span class="math" data-tex="a">\(a\)</span> in the first expression has exponent 4.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{INDICES \quad / \quad 17 \hfill \hyperlink{ix4}{Method index}}{Change the base}\hypertarget{case4p17}{}
+\sub{Questions}
+11. Simplify $(4ab^5)^4$. Solve $2p^{1/3}=6$ and $81^2/3^t=9$.\par
+17. Solve $3^x=27^{x+2}$.\par
+\vfill\sub{1 \quad Set up the problem}
+Apply the fourth power to each factor, including the implicit $a^1$. For question 17 use $27=3^3$ and multiply the entire bracket $x+2$ by three.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle 3^x=(3^3)^{x+2}=3^{3x+6}$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace 11(a). $4^4a^{4}b^{5(4)}=256a^{4}b^{20}$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}B}\enspace (b). Divide by two, $p^{1/3}=3$. Cubing gives $p=27$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}C}\enspace (c). $81^2=3^8$ and $9=3^2$. Thus $8-t=2$ gives $t=6$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}D}\enspace 17. $27=3^3$ implies $x=3(x+2)$. Hence $-2x=6$ and $x=-3$.\par
+\vfill\tip{3 \quad Check}{Putting $x=-3$ gives $3^{-3}=27^{-1}=1/27$. The factor on $a$ in the first expression has exponent 4.}
+</pre></details></article><article class="page" id="p24"><div class="kicker">INDICES   /   18   <a href="#ix4">Method index</a> · Source section 24</div><h2>Rewrite in prime bases</h2><div lang="en"><span id="case4p18"></span>
+<h3>Questions</h3>
+16. Solve <span class="math" data-tex="8^{4/3}=32^x">\(8^{4/3}=32^x\)</span>.<br>
+13. Write <span class="math" data-tex="243\times27^{2n}">\(243\times27^{2n}\)</span> as a single power of 3.<br>
+<br><h3>1   Set up the problem</h3>
+Recognise <span class="math" data-tex="8=2^3">\(8=2^3\)</span> and <span class="math" data-tex="32=2^5">\(32=2^5\)</span>. In the second question rewrite the two factors as powers of 3 before adding their exponents.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle (2^3)^{4/3}=(2^5)^x,\qquad 3^5(3^3)^{2n}=3^{5+3(2n)}">\(\displaystyle (2^3)^{4/3}=(2^5)^x,\qquad 3^5(3^3)^{2n}=3^{5+3(2n)}\)</span></div><br><br>
+ <strong>A</strong>  16. <span class="math" data-tex="8^{4/3}=2^4">\(8^{4/3}=2^4\)</span> and <span class="math" data-tex="32^x=2^{5x}">\(32^x=2^{5x}\)</span>. Thus <span class="math" data-tex="5x=4">\(5x=4\)</span>, giving <span class="math" data-tex="x=4/5">\(x=4/5\)</span>.<br>
+ <strong>B</strong>  13(a). <span class="math" data-tex="243=3^5">\(243=3^5\)</span> and <span class="math" data-tex="27^{2n}=3^{6n}">\(27^{2n}=3^{6n}\)</span>. Multiplication adds indices, giving <span class="math" data-tex="3^{5+6n}">\(3^{5+6n}\)</span>.<br>
+<br><aside><strong>3   Check</strong> For <span class="math" data-tex="n=1">\(n=1\)</span> the expression becomes <span class="math" data-tex="243(729)=3^{11}">\(243(729)=3^{11}\)</span>. That agrees with <span class="math" data-tex="5+6(1)=11">\(5+6(1)=11\)</span>.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{INDICES \quad / \quad 18 \hfill \hyperlink{ix4}{Method index}}{Rewrite in prime bases}\hypertarget{case4p18}{}
+\sub{Questions}
+16. Solve $8^{4/3}=32^x$.\par
+13. Write $243\times27^{2n}$ as a single power of 3.\par
+\vfill\sub{1 \quad Set up the problem}
+Recognise $8=2^3$ and $32=2^5$. In the second question rewrite the two factors as powers of 3 before adding their exponents.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle (2^3)^{4/3}=(2^5)^x,\qquad 3^5(3^3)^{2n}=3^{5+3(2n)}$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace 16. $8^{4/3}=2^4$ and $32^x=2^{5x}$. Thus $5x=4$, giving $x=4/5$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}B}\enspace 13(a). $243=3^5$ and $27^{2n}=3^{6n}$. Multiplication adds indices, giving $3^{5+6n}$.\par
+\vfill\tip{3 \quad Check}{For $n=1$ the expression becomes $243(729)=3^{11}$. That agrees with $5+6(1)=11$.}
+</pre></details></article><article class="page" id="p25"><div class="kicker">INDICES   /   19   <a href="#ix4">Method index</a> · Source section 25</div><h2>Powers of five</h2><div lang="en"><span id="case4p19"></span>
+<h3>Question</h3>
+18. Simplify <span class="math" data-tex="(4xy^2)^3">\((4xy^2)^3\)</span>. Find <span class="math" data-tex="k">\(k\)</span> if <span class="math" data-tex="25=125^k">\(25=125^k\)</span>.<br>
+<br><h3>1   Set up the problem</h3>
+The first cube distributes over a product. In the second part take a cube root of 125 to get 5, then ask which power of 5 makes 25.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle 5^2=(5^3)^k=5^{3k}">\(\displaystyle 5^2=(5^3)^k=5^{3k}\)</span></div><br><br>
+ <strong>A</strong>  18(a). Cube every factor, <span class="math" data-tex="4^3x^3y^{2(3)}=64x^3y^6">\(4^3x^3y^{2(3)}=64x^3y^6\)</span>.<br>
+ <strong>B</strong>  (b). <span class="math" data-tex="25=5^2">\(25=5^2\)</span> and <span class="math" data-tex="125^k=5^{3k}">\(125^k=5^{3k}\)</span>. Thus <span class="math" data-tex="3k=2">\(3k=2\)</span> and <span class="math" data-tex="k=2/3">\(k=2/3\)</span>.<br>
+<br><aside><strong>3   Check</strong> Evaluate <span class="math" data-tex="125^{2/3}=(\sqrt[3]{125})^2=25">\(125^{2/3}=(\sqrt[3]{125})^2=25\)</span>. This reverses the exponent comparison.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{INDICES \quad / \quad 19 \hfill \hyperlink{ix4}{Method index}}{Powers of five}\hypertarget{case4p19}{}
+\sub{Question}
+18. Simplify $(4xy^2)^3$. Find $k$ if $25=125^k$.\par
+\vfill\sub{1 \quad Set up the problem}
+The first cube distributes over a product. In the second part take a cube root of 125 to get 5, then ask which power of 5 makes 25.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle 5^2=(5^3)^k=5^{3k}$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace 18(a). Cube every factor, $4^3x^3y^{2(3)}=64x^3y^6$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}B}\enspace (b). $25=5^2$ and $125^k=5^{3k}$. Thus $3k=2$ and $k=2/3$.\par
+\vfill\tip{3 \quad Check}{Evaluate $125^{2/3}=(\sqrt[3]{125})^2=25$. This reverses the exponent comparison.}
+</pre></details></article><article class="page" id="p26"><div class="kicker">INDICES   /   20   <a href="#ix4">Method index</a> · Source section 26</div><h2>Unknown base</h2><div lang="en"><span id="case4p20"></span>
+<h3>Questions</h3>
+25. Find the positive <span class="math" data-tex="m">\(m\)</span> satisfying <span class="math" data-tex="m^{-1/4}=27m^{-1}">\(m^{-1/4}=27m^{-1}\)</span>.<br>
+(d) Five equal terms <span class="math" data-tex="5^n">\(5^n\)</span> add to <span class="math" data-tex="5^m">\(5^m\)</span>. Express <span class="math" data-tex="m">\(m\)</span> in terms of <span class="math" data-tex="n">\(n\)</span>.<br>
+<br><h3>1   Set up the problem</h3>
+In the first question remove <span class="math" data-tex="m^{-1}">\(m^{-1}\)</span> by multiplying both sides by <span class="math" data-tex="m">\(m\)</span>. In the second factor out the common term <span class="math" data-tex="5^n">\(5^n\)</span>, leaving a coefficient of five.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle m\cdot m^{-1/4}=27m\cdot m^{-1}\implies m^{1-1/4}=27">\(\displaystyle m\cdot m^{-1/4}=27m\cdot m^{-1}\implies m^{1-1/4}=27\)</span></div><br><br>
+ <strong>A</strong>  25. Multiply by <span class="math" data-tex="m">\(m\)</span> to obtain <span class="math" data-tex="m^{3/4}=27">\(m^{3/4}=27\)</span>. The fourth root of <span class="math" data-tex="m">\(m\)</span> is therefore 3. Raise to the fourth power to get <span class="math" data-tex="m=81">\(m=81\)</span>.<br>
+ <strong>B</strong>  (d). Five identical terms sum to <span class="math" data-tex="5\cdot5^n=5^{1+n}">\(5\cdot5^n=5^{1+n}\)</span>, hence <span class="math" data-tex="m=n+1">\(m=n+1\)</span>.<br>
+<br><aside><strong>3   Check</strong> At 81 the first equation reads <span class="math" data-tex="1/3=27/81">\(1/3=27/81\)</span>. For <span class="math" data-tex="n=2">\(n=2\)</span> the sum is <span class="math" data-tex="5(25)=125=5^3">\(5(25)=125=5^3\)</span>, confirming the second rule.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{INDICES \quad / \quad 20 \hfill \hyperlink{ix4}{Method index}}{Unknown base}\hypertarget{case4p20}{}
+\sub{Questions}
+25. Find the positive $m$ satisfying $m^{-1/4}=27m^{-1}$.\par
+(d) Five equal terms $5^n$ add to $5^m$. Express $m$ in terms of $n$.\par
+\vfill\sub{1 \quad Set up the problem}
+In the first question remove $m^{-1}$ by multiplying both sides by $m$. In the second factor out the common term $5^n$, leaving a coefficient of five.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle m\cdot m^{-1/4}=27m\cdot m^{-1}\implies m^{1-1/4}=27$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace 25. Multiply by $m$ to obtain $m^{3/4}=27$. The fourth root of $m$ is therefore 3. Raise to the fourth power to get $m=81$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}B}\enspace (d). Five identical terms sum to $5\cdot5^n=5^{1+n}$, hence $m=n+1$.\par
+\vfill\tip{3 \quad Check}{At 81 the first equation reads $1/3=27/81$. For $n=2$ the sum is $5(25)=125=5^3$, confirming the second rule.}
+</pre></details></article><article class="page" id="p27"><div class="kicker">INDICES   /   21   <a href="#ix4">Method index</a> · Source section 27</div><h2>Rational exponents</h2><div lang="en"><span id="case4p21"></span>
+<h3>Question</h3>
+22. Simplify <span class="math" data-tex="x^{2/3}/x^{8/3}">\(x^{2/3}/x^{8/3}\)</span>. Solve <span class="math" data-tex="16=64^k">\(16=64^k\)</span> and <span class="math" data-tex="3^{3x}(1/9)^{4-3x}=3">\(3^{3x}(1/9)^{4-3x}=3\)</span>.<br>
+<br><h3>1   Set up the problem</h3>
+Use base 4 in the first equation and base 3 in the second. Pay attention to the bracket. The product <span class="math" data-tex="-2(4-3x)">\(-2(4-3x)\)</span> expands to <span class="math" data-tex="-8+6x">\(-8+6x\)</span>.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle 3^{3x}(3^{-2})^{4-3x}=3^{3x-8+6x}=3^1">\(\displaystyle 3^{3x}(3^{-2})^{4-3x}=3^{3x-8+6x}=3^1\)</span></div><br><br>
+ <strong>A</strong>  22(a). <span class="math" data-tex="x^{2/3-8/3}=x^{-2}=1/x^2">\(x^{2/3-8/3}=x^{-2}=1/x^2\)</span>.<br>
+ <strong>B</strong>  (b). <span class="math" data-tex="16=4^2">\(16=4^2\)</span> and <span class="math" data-tex="64^k=4^{3k}">\(64^k=4^{3k}\)</span> imply <span class="math" data-tex="k=2/3">\(k=2/3\)</span>.<br>
+ <strong>C</strong>  (c). Write <span class="math" data-tex="1/9=3^{-2}">\(1/9=3^{-2}\)</span>. Comparing indices gives <span class="math" data-tex="3x-2(4-3x)=1">\(3x-2(4-3x)=1\)</span>. Hence <span class="math" data-tex="9x=9">\(9x=9\)</span>, so <span class="math" data-tex="x=1">\(x=1\)</span>.<br>
+<br><aside><strong>3   Check</strong> Substitute <span class="math" data-tex="x=1">\(x=1\)</span> in the last equation. It becomes <span class="math" data-tex="27(1/9)^1=3">\(27(1/9)^1=3\)</span>, as required.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{INDICES \quad / \quad 21 \hfill \hyperlink{ix4}{Method index}}{Rational exponents}\hypertarget{case4p21}{}
+\sub{Question}
+22. Simplify $x^{2/3}/x^{8/3}$. Solve $16=64^k$ and $3^{3x}(1/9)^{4-3x}=3$.\par
+\vfill\sub{1 \quad Set up the problem}
+Use base 4 in the first equation and base 3 in the second. Pay attention to the bracket. The product $-2(4-3x)$ expands to $-8+6x$.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle 3^{3x}(3^{-2})^{4-3x}=3^{3x-8+6x}=3^1$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace 22(a). $x^{2/3-8/3}=x^{-2}=1/x^2$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}B}\enspace (b). $16=4^2$ and $64^k=4^{3k}$ imply $k=2/3$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}C}\enspace (c). Write $1/9=3^{-2}$. Comparing indices gives $3x-2(4-3x)=1$. Hence $9x=9$, so $x=1$.\par
+\vfill\tip{3 \quad Check}{Substitute $x=1$ in the last equation. It becomes $27(1/9)^1=3$, as required.}
+</pre></details></article><article class="page" id="p28"><div class="kicker">INDICES   /   22   <a href="#ix4">Method index</a> · Source section 28</div><h2>Linear equations in the indices</h2><div lang="en"><span id="case4p22"></span>
+<h3>Questions</h3>
+21. If <span class="math" data-tex="16^{5m}/4=64^{2n}">\(16^{5m}/4=64^{2n}\)</span>, express <span class="math" data-tex="m">\(m\)</span> in terms of <span class="math" data-tex="n">\(n\)</span>.<br>
+(b) Solve <span class="math" data-tex="16^x(1/2)^x=4^{x+3}">\(16^x(1/2)^x=4^{x+3}\)</span>.<br>
+<br><h3>1   Set up the problem</h3>
+In base 4 the numerator is <span class="math" data-tex="4^{10m}">\(4^{10m}\)</span> and the denominator is <span class="math" data-tex="4^1">\(4^1\)</span>. For the next equation <span class="math" data-tex="16^x(1/2)^x=8^x">\(16^x(1/2)^x=8^x\)</span>, so the left side is <span class="math" data-tex="2^{3x}">\(2^{3x}\)</span>.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle 4^{2(5m)-1}=4^{3(2n)},\qquad 2^{4x-x}=2^{2(x+3)}">\(\displaystyle 4^{2(5m)-1}=4^{3(2n)},\qquad 2^{4x-x}=2^{2(x+3)}\)</span></div><br><br>
+ <strong>A</strong>  21. Express 16 and 64 as powers of 4. Then <span class="math" data-tex="10m-1=6n">\(10m-1=6n\)</span>, giving <span class="math" data-tex="m=(6n+1)/10">\(m=(6n+1)/10\)</span>.<br>
+ <strong>B</strong>  (b). In base 2, the exponents satisfy <span class="math" data-tex="4x-x=2(x+3)">\(4x-x=2(x+3)\)</span>. Subtract <span class="math" data-tex="2x">\(2x\)</span> to obtain <span class="math" data-tex="x=6">\(x=6\)</span>.<br>
+<br><aside><strong>3   Check</strong> For <span class="math" data-tex="x=6">\(x=6\)</span> the exponents in base 2 are 18 on both sides. In the first question <span class="math" data-tex="n=0">\(n=0\)</span> gives <span class="math" data-tex="m=1/10">\(m=1/10\)</span> and a quotient of 1.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{INDICES \quad / \quad 22 \hfill \hyperlink{ix4}{Method index}}{Linear equations in the indices}\hypertarget{case4p22}{}
+\sub{Questions}
+21. If $16^{5m}/4=64^{2n}$, express $m$ in terms of $n$.\par
+(b) Solve $16^x(1/2)^x=4^{x+3}$.\par
+\vfill\sub{1 \quad Set up the problem}
+In base 4 the numerator is $4^{10m}$ and the denominator is $4^1$. For the next equation $16^x(1/2)^x=8^x$, so the left side is $2^{3x}$.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle 4^{2(5m)-1}=4^{3(2n)},\qquad 2^{4x-x}=2^{2(x+3)}$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace 21. Express 16 and 64 as powers of 4. Then $10m-1=6n$, giving $m=(6n+1)/10$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}B}\enspace (b). In base 2, the exponents satisfy $4x-x=2(x+3)$. Subtract $2x$ to obtain $x=6$.\par
+\vfill\tip{3 \quad Check}{For $x=6$ the exponents in base 2 are 18 on both sides. In the first question $n=0$ gives $m=1/10$ and a quotient of 1.}
+</pre></details></article><article class="page" id="p29"><div class="kicker">INDICES   /   23   <a href="#ix4">Method index</a> · Source section 29</div><h2>Rearrange an identity</h2><div lang="en"><span id="case4p23"></span>
+<h3>Question</h3>
+(e) Given <span class="math" data-tex="3^{2x-1}=\dfrac{1}{9^x}3^{2y-x}">\(3^{2x-1}=\dfrac{1}{9^x}3^{2y-x}\)</span>, make <span class="math" data-tex="y">\(y\)</span> the subject.<br>
+<br><h3>1   Set up the problem</h3>
+Write the reciprocal as <span class="math" data-tex="(3^2)^{-x}">\((3^2)^{-x}\)</span>. Multiplication of the two powers of 3 adds the indices <span class="math" data-tex="-2x">\(-2x\)</span> and <span class="math" data-tex="2y-x">\(2y-x\)</span>. Only after collecting these terms can the bases be removed.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle 3^{2x-1}=3^{-2x}3^{2y-x}=3^{2y-3x}">\(\displaystyle 3^{2x-1}=3^{-2x}3^{2y-x}=3^{2y-3x}\)</span></div><br><br>
+ <strong>A</strong>  (e). Rewrite the reciprocal of <span class="math" data-tex="9^x">\(9^x\)</span> as <span class="math" data-tex="3^{-2x}">\(3^{-2x}\)</span>. The right side becomes <span class="math" data-tex="3^{-2x+2y-x}">\(3^{-2x+2y-x}\)</span>. Equating exponents gives <span class="math" data-tex="2x-1=2y-3x">\(2x-1=2y-3x\)</span>. Add <span class="math" data-tex="3x">\(3x\)</span> and divide by two, giving <span class="math" data-tex="y=(5x-1)/2">\(y=(5x-1)/2\)</span>.<br>
+<br><aside><strong>3   Check</strong> Take <span class="math" data-tex="x=1">\(x=1\)</span>. The formula gives <span class="math" data-tex="y=2">\(y=2\)</span>, and the right side becomes <span class="math" data-tex="3^3/9=3">\(3^3/9=3\)</span>. This matches <span class="math" data-tex="3^{2-1}">\(3^{2-1}\)</span>.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{INDICES \quad / \quad 23 \hfill \hyperlink{ix4}{Method index}}{Rearrange an identity}\hypertarget{case4p23}{}
+\sub{Question}
+(e) Given $3^{2x-1}=\dfrac{1}{9^x}3^{2y-x}$, make $y$ the subject.\par
+\vfill\sub{1 \quad Set up the problem}
+Write the reciprocal as $(3^2)^{-x}$. Multiplication of the two powers of 3 adds the indices $-2x$ and $2y-x$. Only after collecting these terms can the bases be removed.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle 3^{2x-1}=3^{-2x}3^{2y-x}=3^{2y-3x}$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace (e). Rewrite the reciprocal of $9^x$ as $3^{-2x}$. The right side becomes $3^{-2x+2y-x}$. Equating exponents gives $2x-1=2y-3x$. Add $3x$ and divide by two, giving $y=(5x-1)/2$.\par
+\vfill\tip{3 \quad Check}{Take $x=1$. The formula gives $y=2$, and the right side becomes $3^3/9=3$. This matches $3^{2-1}$.}
+</pre></details></article><nav><a href="guide-03.html">← Previous</a> · <a href="index.html">All topics</a> · <a href="guide-05.html">Next →</a></nav></main><footer>V-TALENT · Cambridge 0580 · <a href="../IGCSE_0580_Topics_02_07_V3.pdf">Original PDF</a></footer></body></html>

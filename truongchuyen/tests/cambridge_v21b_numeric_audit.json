@@ -1,0 +1,473 @@
+{
+  "approx": [
+    {
+      "l": "1800",
+      "x": 2458.4344689908835,
+      "a": 2458.434468,
+      "n": 6,
+      "ok": true,
+      "note": "Source uses ellipsis indicating truncation, not rounding"
+    },
+    {
+      "l": "4000",
+      "x": 4320.182304,
+      "a": 4320.182304,
+      "n": 6,
+      "ok": true
+    },
+    {
+      "l": "500",
+      "x": 546.6494233847841,
+      "a": 546.6494,
+      "n": 4,
+      "ok": true
+    },
+    {
+      "l": "threshold yr3",
+      "x": 125.97120000000001,
+      "a": 125.97,
+      "n": 2,
+      "ok": true
+    },
+    {
+      "l": "threshold yr4",
+      "x": 136.04889600000004,
+      "a": 136.05,
+      "n": 2,
+      "ok": true
+    },
+    {
+      "l": "7y",
+      "x": 614.9369327124351,
+      "a": 614.936,
+      "n": 3,
+      "ok": true,
+      "note": "Source uses ellipsis indicating truncation, not rounding"
+    },
+    {
+      "l": "charity",
+      "x": 1.8014398509481986,
+      "a": 1.8,
+      "n": 2,
+      "ok": true
+    },
+    {
+      "l": "town",
+      "x": 48717.05799278592,
+      "a": 48717,
+      "n": 0,
+      "ok": true
+    },
+    {
+      "l": "daily",
+      "x": 202.57134449498412,
+      "a": 202.57,
+      "n": 2,
+      "ok": true
+    },
+    {
+      "l": "rhinos",
+      "x": 23902.90587,
+      "a": 23903,
+      "n": 0,
+      "ok": true
+    },
+    {
+      "l": "butterflies",
+      "x": 15.766867131840005,
+      "a": 15.8,
+      "n": 1,
+      "ok": true
+    },
+    {
+      "l": "trees",
+      "x": 807.0198651698712,
+      "a": 807,
+      "n": 0,
+      "ok": true
+    },
+    {
+      "l": "butterflies retained",
+      "x": 0.12523325760000004,
+      "a": 0.1252,
+      "n": 4,
+      "ok": true
+    },
+    {
+      "l": "town decline",
+      "x": 229460.32154628573,
+      "a": 229460,
+      "n": 0,
+      "ok": true
+    },
+    {
+      "l": "profit",
+      "x": 9080.126056086534,
+      "a": 9080.13,
+      "n": 2,
+      "ok": true
+    },
+    {
+      "l": "deposit interest",
+      "x": 440.6496739491843,
+      "a": 440.65,
+      "n": 2,
+      "ok": true
+    },
+    {
+      "l": "deposit y15",
+      "x": 4995.366924470861,
+      "a": 4995.37,
+      "n": 2,
+      "ok": true
+    },
+    {
+      "l": "deposit y16",
+      "x": 5115.255730658162,
+      "a": 5115.26,
+      "n": 2,
+      "ok": true
+    },
+    {
+      "l": "mass loss",
+      "x": 26.25758731050719,
+      "a": 26.3,
+      "n": 1,
+      "ok": true
+    },
+    {
+      "l": "day22",
+      "x": 0.5116560972597762,
+      "a": 0.512,
+      "n": 3,
+      "ok": true
+    },
+    {
+      "l": "day23",
+      "x": 0.49630641434198286,
+      "a": 0.496,
+      "n": 3,
+      "ok": true
+    },
+    {
+      "l": "crossover y10",
+      "x": 597.6511841738338,
+      "a": 597.65,
+      "n": 2,
+      "ok": true
+    },
+    {
+      "l": "crossover y11",
+      "x": 608.4089054889628,
+      "a": 608.41,
+      "n": 2,
+      "ok": true
+    },
+    {
+      "l": "crossover y12",
+      "x": 619.3602657877642,
+      "a": 619.36,
+      "n": 2,
+      "ok": true
+    },
+    {
+      "l": "crossover y13",
+      "x": 630.5087505719439,
+      "a": 630.51,
+      "n": 2,
+      "ok": true
+    },
+    {
+      "l": "rate 12y",
+      "x": 3.994410769050427,
+      "a": 3.99,
+      "n": 2,
+      "ok": true
+    },
+    {
+      "l": "city y8",
+      "x": 299885.5722441954,
+      "a": 299886,
+      "n": 0,
+      "ok": true
+    },
+    {
+      "l": "city y9",
+      "x": 305283.51254459086,
+      "a": 305284,
+      "n": 0,
+      "ok": true
+    },
+    {
+      "l": "6130 rate",
+      "x": 1.6997882276649667,
+      "a": 1.7,
+      "n": 2,
+      "ok": true
+    },
+    {
+      "l": "6000 rate",
+      "x": 1.2400337613491352,
+      "a": 1.24,
+      "n": 2,
+      "ok": true
+    },
+    {
+      "l": "4540 rate",
+      "x": 2.600014374749171,
+      "a": 2.6,
+      "n": 2,
+      "ok": true
+    },
+    {
+      "l": "1500 balance",
+      "x": 1842.5948537568484,
+      "a": 1842.59,
+      "n": 2,
+      "ok": true
+    },
+    {
+      "l": "doubling",
+      "x": 6.504108943996267,
+      "a": 6.5,
+      "n": 2,
+      "ok": true
+    },
+    {
+      "l": "7566 rate",
+      "x": 2.7999938887604214,
+      "a": 2.8,
+      "n": 2,
+      "ok": true
+    },
+    {
+      "l": "campsite",
+      "x": 156.30802204908514,
+      "a": 156.3,
+      "n": 1,
+      "ok": true
+    },
+    {
+      "l": "attendance",
+      "x": 1449.953060992262,
+      "a": 1449.95,
+      "n": 2,
+      "ok": true
+    },
+    {
+      "l": "matched rate",
+      "x": 1.2198729249942586,
+      "a": 1.22,
+      "n": 2,
+      "ok": true
+    },
+    {
+      "l": "balance 20",
+      "x": 742.9852968860787,
+      "a": 742.99,
+      "n": 2,
+      "ok": true
+    }
+  ],
+  "exact": [
+    {
+      "label": "simple 1800",
+      "computed": 567.0000000000001,
+      "source": 567,
+      "ok": true
+    },
+    {
+      "label": "interest earned 4000",
+      "computed": 320.18230399999993,
+      "source": 320.182304,
+      "ok": true
+    },
+    {
+      "label": "simple 4000",
+      "computed": 312,
+      "source": 312,
+      "ok": true
+    },
+    {
+      "label": "simple comparison",
+      "computed": 550,
+      "source": 550,
+      "ok": true
+    },
+    {
+      "label": "difference rounded cents",
+      "computed": 3.35,
+      "source": 3.35,
+      "ok": true
+    },
+    {
+      "label": "spending",
+      "computed": 66.2,
+      "source": 66.2,
+      "ok": true
+    },
+    {
+      "label": "monthly x",
+      "computed": 20,
+      "source": 20,
+      "ok": true
+    },
+    {
+      "label": "monthly verification",
+      "computed": 66.2,
+      "source": 66.2,
+      "ok": true
+    },
+    {
+      "label": "practice gain",
+      "computed": 82,
+      "source": 82,
+      "ok": true
+    },
+    {
+      "label": "reverse principal",
+      "computed": 1200,
+      "source": 1200,
+      "ok": true
+    },
+    {
+      "label": "annual rate",
+      "computed": 0.10000000000000009,
+      "source": 0.1,
+      "ok": true
+    },
+    {
+      "label": "reverse rate",
+      "computed": 0.050000000000000044,
+      "source": 0.05,
+      "ok": true
+    },
+    {
+      "label": "rise then fall",
+      "computed": 0.96,
+      "source": 0.96,
+      "ok": true
+    },
+    {
+      "label": "deposit timing",
+      "computed": 2.5,
+      "source": 2.5,
+      "ok": true
+    },
+    {
+      "label": "simple 600",
+      "computed": 63,
+      "source": 63,
+      "ok": true
+    },
+    {
+      "label": "simple 750",
+      "computed": 67.49999999999999,
+      "source": 67.5,
+      "ok": true
+    },
+    {
+      "label": "balance 700",
+      "computed": 805,
+      "source": 805,
+      "ok": true
+    },
+    {
+      "label": "balance 600",
+      "computed": 660,
+      "source": 660,
+      "ok": true
+    },
+    {
+      "label": "year2 515",
+      "computed": 15.45,
+      "source": 15.45,
+      "ok": true
+    },
+    {
+      "label": "balance 1500",
+      "computed": 1770,
+      "source": 1770,
+      "ok": true
+    },
+    {
+      "label": "simple 500",
+      "computed": 105,
+      "source": 105,
+      "ok": true
+    },
+    {
+      "label": "extra 500",
+      "computed": 9.94,
+      "source": 9.94,
+      "ok": true
+    },
+    {
+      "label": "daily simple",
+      "computed": 2.555,
+      "source": 2.555,
+      "ok": true
+    },
+    {
+      "label": "simple 500 10yr",
+      "computed": 85,
+      "source": 85,
+      "ok": true
+    },
+    {
+      "label": "35 fall 40 rise",
+      "computed": 0.9099999999999999,
+      "source": 0.91,
+      "ok": true
+    },
+    {
+      "label": "first deposit threshold",
+      "computed": 16,
+      "source": 16,
+      "ok": true
+    },
+    {
+      "label": "first half life threshold",
+      "computed": 23,
+      "source": 23,
+      "ok": true
+    },
+    {
+      "label": "first crossover",
+      "computed": 13,
+      "source": 13,
+      "ok": true
+    },
+    {
+      "label": "simple rate 12y",
+      "computed": 5,
+      "source": 5,
+      "ok": true
+    },
+    {
+      "label": "first city threshold",
+      "computed": 9,
+      "source": 9,
+      "ok": true
+    },
+    {
+      "label": "original car",
+      "computed": 8599.999999999998,
+      "source": 8600,
+      "ok": true
+    },
+    {
+      "label": "second annual rate",
+      "computed": 1.0400000000000003,
+      "source": 1.04,
+      "ok": true
+    },
+    {
+      "label": "matched balance",
+      "computed": 2125,
+      "source": 2125,
+      "ok": true
+    }
+  ],
+  "scope": "Checks selected numeric values, thresholds and arithmetic in source; not independent academic peer review."
+}

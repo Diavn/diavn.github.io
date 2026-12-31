@@ -1,6 +1,6 @@
 {
   "source_pages": 366,
-  "catalog_entries": 300,
+  "catalog_entries": 301,
   "by_group": {
     "singapore": 40,
     "amc": 26,
@@ -11,9 +11,8 @@
     "cambridge": 1
   },
   "language_status": {
-    "en": 38,
-    "embedded": 175,
-    "vi": 7,
+    "en": 37,
+    "embedded": 183,
     "paired": 146
   },
   "all_source_bytes_reversible": true,
@@ -682,11 +681,12 @@
       "path": "truongchuyen/maths/circle-advanced-proofs.html",
       "group": "math",
       "title": "A01-C02-S3 · Advanced Proof & STEM | V-TALENT",
-      "language": "vi",
+      "language": "embedded",
       "peer": null,
       "original_sha256": "505a0b90180129b92713469c7a88234e38df3bb4e9c6d44d9630c0ec22e80de0",
       "updated_sha256": "bc71f1f50ab590b2b56806635214331939b1521fdf979fe04c3288baac8d3f9a",
-      "source_preserved": true
+      "source_preserved": true,
+      "language_evidence": "Existing bilingual JavaScript question and solution arrays"
     },
     {
       "path": "truongchuyen/maths/circle-workbook.html",
@@ -2342,11 +2342,12 @@
       "path": "truongchuyen/physics/physics-electromagnetism-data-v725k.html",
       "group": "physics",
       "title": "V725K · Electrostatics and circuits",
-      "language": "vi",
+      "language": "embedded",
       "peer": null,
       "original_sha256": "ea9bf7c002d4d9199e5a986d6ac95b6870d2905c5af372efb459de3f7f0e53fe",
       "updated_sha256": "d5421bf318e19fbcf24c51dafd03af9bd27159f869a62d7b5a90d95761d93c35",
-      "source_preserved": true
+      "source_preserved": true,
+      "language_evidence": "Existing data-language=en and data-language=vi sections"
     },
     {
       "path": "truongchuyen/physics/physics-electromagnetism-v56.html",
@@ -2362,11 +2363,12 @@
       "path": "truongchuyen/physics/physics-electromagnetism-v725a.html",
       "group": "physics",
       "title": "V06 · Advanced Electromagnetism | V7.2.5A",
-      "language": "vi",
+      "language": "embedded",
       "peer": null,
       "original_sha256": "e98ba25cccb57e4278cc156452990028fee8e3e53d16e1a1c49a74b7a1940583",
       "updated_sha256": "da9ada863f8c711e47108a4bee72a31a98f5d9a0fc1bc742ffbb2019720a02c4",
-      "source_preserved": true
+      "source_preserved": true,
+      "language_evidence": "Existing data-language=en and data-language=vi sections"
     },
     {
       "path": "truongchuyen/physics/physics-electrostatics-v724z.html",
@@ -2382,31 +2384,34 @@
       "path": "truongchuyen/physics/physics-experimental-computational-v725e.html",
       "group": "physics",
       "title": "V10 · Experimental and Computational Physics · V7.2.5E",
-      "language": "vi",
+      "language": "embedded",
       "peer": null,
       "original_sha256": "9eeca6326e850f8ebb0eddbc4c0efa900e14977e8a40fc3e86f710bb56e1bc67",
       "updated_sha256": "a4bcf6756b09fc469aff47f9b4eb5e5bbede1f3d40a79a95898dbb6aaf1536eb",
-      "source_preserved": true
+      "source_preserved": true,
+      "language_evidence": "Existing data-language=en and data-language=vi sections"
     },
     {
       "path": "truongchuyen/physics/physics-integrated-olympiad-v725f.html",
       "group": "physics",
       "title": "V11 · Integrated Olympiad V725F",
-      "language": "vi",
+      "language": "embedded",
       "peer": null,
       "original_sha256": "a2c7221814350796c006c894fe542b37bc917a41999d87a9f0d073f64fdd7498",
       "updated_sha256": "84ed0f79c64be6023cd9e5821d1f5ac5202cbf2cc6f81b473e9d3f0749e07172",
-      "source_preserved": true
+      "source_preserved": true,
+      "language_evidence": "Existing data-language=en and data-language=vi sections"
     },
     {
       "path": "truongchuyen/physics/physics-integrated-olympiad-v725g.html",
       "group": "physics",
       "title": "V11 · Integrated Olympiad V725F",
-      "language": "vi",
+      "language": "embedded",
       "peer": null,
       "original_sha256": "a576aa8981a7d05345e7b96a23cf643b679399a5d9f923b4687368a4c866f176",
       "updated_sha256": "ae0d7cdee6d263f5ec868d880bdcda8ab4d5306ccbed5c6305bf567cfe9edc61",
-      "source_preserved": true
+      "source_preserved": true,
+      "language_evidence": "Existing data-language=en and data-language=vi sections"
     },
     {
       "path": "truongchuyen/physics/physics-mathematical-foundations-v724r.html",
@@ -2462,11 +2467,12 @@
       "path": "truongchuyen/physics/physics-optics-photonics-v725c.html",
       "group": "physics",
       "title": "V08 · Optics and Photonics · V7.2.5C",
-      "language": "vi",
+      "language": "embedded",
       "peer": null,
       "original_sha256": "6455c761f2d9cc5078c6ebb5e04f3cd13f71afd0a6a275410e0b12cd22b3434e",
       "updated_sha256": "080f72e4e33d9f6216f78a9ada997b2ae4fc27cfe349cbc1f3d8972dc7ff5726",
-      "source_preserved": true
+      "source_preserved": true,
+      "language_evidence": "Existing data-language=en and data-language=vi sections"
     },
     {
       "path": "truongchuyen/physics/physics-oscillations-waves-v725b.html",
@@ -3242,11 +3248,12 @@
       "path": "truongchuyen/quocte/assets/ib-ai/CH25_Reader_V2_36.html",
       "group": "ib",
       "title": "V-TALENT CH25 V2.0.36",
-      "language": "en",
+      "language": "embedded",
       "peer": null,
       "original_sha256": "d72d67a5543c5cda67c32152d05d26da6977779d4a92f5261dd7628cd7ddc124",
       "updated_sha256": "b7817e9287a7b0a6f7f80316573a6422b375758292a02efa640698e2c0986550",
-      "source_preserved": true
+      "source_preserved": true,
+      "language_evidence": "Existing unquoted lang=en and lang=vi sections"
     },
     {
       "path": "truongchuyen/quocte/assets/ib-ai/CH26_Reader_V2_37.html",
@@ -3678,5 +3685,147 @@
       "updated_sha256": "6b8d4263b6059c6d2163d51d4e5dd01c3bf807a277391117ba7543c59443e0a3",
       "source_preserved": true
     }
-  ]
+  ],
+  "revision": "2.1c",
+  "derived_web_readers": [
+    {
+      "kind": "guide",
+      "id": "02",
+      "sections": 17,
+      "rendered": 17,
+      "math": 129,
+      "diagrams": 1,
+      "tables": 0,
+      "translation": "complete topic draft; independent academic review pending",
+      "translation_sections": 17,
+      "translation_math_verified": 129,
+      "translation_path": "truongchuyen/quocte/topics-v3/web/guide-02-vi.html"
+    },
+    {
+      "kind": "guide",
+      "id": "03",
+      "sections": 23,
+      "rendered": 23,
+      "math": 160,
+      "diagrams": 1,
+      "tables": 0,
+      "translation": "complete topic draft; independent academic review pending",
+      "translation_sections": 23,
+      "translation_math_verified": 160,
+      "translation_path": "truongchuyen/quocte/topics-v3/web/guide-03-vi.html"
+    },
+    {
+      "kind": "guide",
+      "id": "04",
+      "sections": 29,
+      "rendered": 29,
+      "math": 457,
+      "diagrams": 1,
+      "tables": 0,
+      "translation": "complete topic draft; independent academic review pending",
+      "translation_sections": 29,
+      "translation_math_verified": 457,
+      "translation_path": "truongchuyen/quocte/topics-v3/web/guide-04-vi.html"
+    },
+    {
+      "kind": "guide",
+      "id": "05",
+      "sections": 61,
+      "rendered": 61,
+      "math": 1073,
+      "diagrams": 61,
+      "tables": 17,
+      "translation": "pending"
+    },
+    {
+      "kind": "guide",
+      "id": "06",
+      "sections": 15,
+      "rendered": 15,
+      "math": 144,
+      "diagrams": 10,
+      "tables": 0,
+      "translation": "pending"
+    },
+    {
+      "kind": "guide",
+      "id": "07",
+      "sections": 32,
+      "rendered": 32,
+      "math": 364,
+      "diagrams": 27,
+      "tables": 0,
+      "translation": "pending"
+    },
+    {
+      "kind": "workbook",
+      "id": "02",
+      "sections": 12,
+      "rendered": 12,
+      "math": 8,
+      "diagrams": 0,
+      "tables": 0,
+      "translation": "complete topic draft; independent academic review pending",
+      "translation_sections": 12,
+      "translation_math_verified": 8,
+      "translation_path": "truongchuyen/quocte/topics-v3/web/workbook-02-vi.html"
+    },
+    {
+      "kind": "workbook",
+      "id": "03",
+      "sections": 18,
+      "rendered": 18,
+      "math": 2,
+      "diagrams": 0,
+      "tables": 0,
+      "translation": "complete topic draft; independent academic review pending",
+      "translation_sections": 18,
+      "translation_math_verified": 2,
+      "translation_path": "truongchuyen/quocte/topics-v3/web/workbook-03-vi.html"
+    },
+    {
+      "kind": "workbook",
+      "id": "04",
+      "sections": 24,
+      "rendered": 24,
+      "math": 101,
+      "diagrams": 0,
+      "tables": 0,
+      "translation": "complete topic draft; independent academic review pending",
+      "translation_sections": 24,
+      "translation_math_verified": 101,
+      "translation_path": "truongchuyen/quocte/topics-v3/web/workbook-04-vi.html"
+    },
+    {
+      "kind": "workbook",
+      "id": "05",
+      "sections": 56,
+      "rendered": 56,
+      "math": 451,
+      "diagrams": 43,
+      "tables": 17,
+      "translation": "pending"
+    },
+    {
+      "kind": "workbook",
+      "id": "06",
+      "sections": 10,
+      "rendered": 10,
+      "math": 17,
+      "diagrams": 9,
+      "tables": 0,
+      "translation": "pending"
+    },
+    {
+      "kind": "workbook",
+      "id": "07",
+      "sections": 27,
+      "rendered": 27,
+      "math": 108,
+      "diagrams": 26,
+      "tables": 0,
+      "translation": "pending"
+    }
+  ],
+  "original_catalog_entries": 300
 }

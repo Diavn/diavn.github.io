@@ -1,0 +1,355 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>06 · Interior and exterior angles | Cambridge 0580</title><link rel="stylesheet" href="reader.css"><script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],macros:{dg:'^{\\circ}'}},options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script></head><body><header><a href="/truongchuyen/books/chapters.html">Chapter library / Thư viện</a> · <a href="index.html">Cambridge 0580</a></header><main><div class="intro"><div class="kicker">V-TALENT · Study guide V3 · Web edition V2.1</div><h1>06 · Interior and exterior angles</h1><p lang="vi">Góc trong và góc ngoài</p><p>Dr. Dang Minh Tuan · Original English source. Vietnamese translation pending.</p><p><a href="../IGCSE_0580_Topics_02_07_V3.pdf">Original PDF (all diagrams)</a> · <a href="../IGCSE_0580_Topics_02_07_V3.tex">Original LaTeX</a> · <a href="workbook-06.html">Workbook</a></p><p class="kicker">Diagrams are rendered from exact original TikZ source; the original PDF is also available. This web edition does not replace the original PDF.</p></div><nav aria-label="Contents"><h2>Contents / Mục lục</h2><ul><li><a href="#p1">Interior and exterior angles</a></li><li><a href="#p2">Worked examples</a></li><li><a href="#p3">Further applications</a></li><li><a href="#p4">Independent practice</a></li><li><a href="#p5">Reasoning and boundary cases</a></li><li><a href="#p6">Methods by source page</a></li><li><a href="#p7">Direct and inverse turns</a></li><li><a href="#p8">Regular polygons</a></li><li><a href="#p9">Reverse the turn</a></li><li><a href="#p10">General formula</a></li><li><a href="#p11">Ratios and shared vertices</a></li><li><a href="#p12">Interior sum and gaps</a></li><li><a href="#p13">Compare two polygons</a></li><li><a href="#p14">Algebra at a vertex</a></li><li><a href="#p15">Proof from a ratio</a></li></ul></nav><article class="page" id="p1"><div class="kicker">TOPIC 06   /   IGCSE MATHEMATICS · Source section 1</div><h2>Interior and exterior angles</h2><div lang="en"><span id="ch06"></span>
+<strong>Dr. Dang Minh Tuan</strong>  Offline study guide V3<br>
+<h3>Why does the exterior sum stay fixed?</h3>
+Walk around a convex polygon. At each corner turn through the exterior angle. On returning to your original direction you have made one complete turn. The sum is <span class="math" data-tex="360\dg">\(360\dg\)</span>, independent of the number of sides.
+<div class="center"><figure class="diagram"><img src="figures/guide-06-001.svg" loading="lazy" alt="Original TikZ diagram 1 — see source and PDF"><figcaption>Original TikZ figure 1 · <a href="../IGCSE_0580_Topics_02_07_V3.pdf">View original PDF</a></figcaption><details><summary>Original diagram source / Mã hình gốc</summary><pre>\begin{tikzpicture}
+\foreach \i in {0,...,5}{\coordinate (P\i) at ({60*\i}:1.4);}\draw[sea,thick](P0)--(P1)--(P2)--(P3)--(P4)--(P5)--cycle;\draw[-&gt;](P5)--($(P5)!1.8!(P0)$);\draw[rust,thick](P0)++(60:.55)arc(60:120:.55);\node at(1.4,.85){$60\dg$};\node at(.55,0){$120\dg$};\draw[dashed](P3)--(P1)(P3)--(P0)(P3)--(P5);
+\end{tikzpicture}</pre></details></figure></div>
+<h3>Derive the interior sum</h3>
+At each corner the interior and exterior angles form a straight line. Summing gives <span class="math" data-tex="180n-360=180(n-2)">\(180n-360=180(n-2)\)</span> degrees inside. Alternatively, draw all diagonals from one vertex of a convex polygon. They partition it into <span class="math" data-tex="n-2">\(n-2\)</span> triangles.
+<h3>Reverse the calculation</h3>
+For a regular polygon, <span class="math" data-tex="e=360\dg/n">\(e=360\dg/n\)</span> and <span class="math" data-tex="i=180\dg-e">\(i=180\dg-e\)</span>. Given <span class="math" data-tex="i">\(i\)</span>, subtract from <span class="math" data-tex="180\dg">\(180\dg\)</span> first. Then divide <span class="math" data-tex="360\dg">\(360\dg\)</span> by the exterior angle. A regular polygon requires a whole number <span class="math" data-tex="n\ge3">\(n\ge3\)</span>.
+<br><aside><strong>Recognise the local sum</strong> Angles along a line total <span class="math" data-tex="180\dg">\(180\dg\)</span>. Angles around a point total <span class="math" data-tex="360\dg">\(360\dg\)</span>. Equal division requires equal angles. A polygon with unequal angles still has the same total for its number of sides.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{TOPIC 06 \quad / \quad IGCSE MATHEMATICS}{Interior and exterior angles}\hypertarget{ch06}{}\pdfbookmark[0]{Interior and exterior angles}{top06}
+\textbf{Dr. Dang Minh Tuan}\hfill Offline study guide V3\par
+\sub{Why does the exterior sum stay fixed?}
+Walk around a convex polygon. At each corner turn through the exterior angle. On returning to your original direction you have made one complete turn. The sum is $360\dg$, independent of the number of sides.
+\begin{center}\begin{tikzpicture}
+\foreach \i in {0,...,5}{\coordinate (P\i) at ({60*\i}:1.4);}\draw[sea,thick](P0)--(P1)--(P2)--(P3)--(P4)--(P5)--cycle;\draw[-&gt;](P5)--($(P5)!1.8!(P0)$);\draw[rust,thick](P0)++(60:.55)arc(60:120:.55);\node at(1.4,.85){$60\dg$};\node at(.55,0){$120\dg$};\draw[dashed](P3)--(P1)(P3)--(P0)(P3)--(P5);
+\end{tikzpicture}\end{center}
+\sub{Derive the interior sum}
+At each corner the interior and exterior angles form a straight line. Summing gives $180n-360=180(n-2)$ degrees inside. Alternatively, draw all diagonals from one vertex of a convex polygon. They partition it into $n-2$ triangles.
+\sub{Reverse the calculation}
+For a regular polygon, $e=360\dg/n$ and $i=180\dg-e$. Given $i$, subtract from $180\dg$ first. Then divide $360\dg$ by the exterior angle. A regular polygon requires a whole number $n\ge3$.
+\vfill\tip{Recognise the local sum}{Angles along a line total $180\dg$. Angles around a point total $360\dg$. Equal division requires equal angles. A polygon with unequal angles still has the same total for its number of sides.}
+</pre></details></article><article class="page" id="p2"><div class="kicker">06   /   Interior and exterior angles · Source section 2</div><h2>Worked examples</h2><div lang="en">
+<h3>1   One full turn</h3>
+ Past Paper Penguin   /   Polygons p. 1   <a href="https://pastpaperpenguin.com/wp-content/uploads/2026/09/Q-Angles-in-Polygons.pdf#page=1">Question</a>   <a href="https://pastpaperpenguin.com/wp-content/uploads/2026/09/A-Angles-in-Polygons.pdf#page=1">Source solution</a><br>
+Find the exterior angle of a regular 15-sided polygon.<br><br><strong>Solution</strong>   Each of the 15 turns is equal. Therefore <span class="math" data-tex="15e=360\dg">\(15e=360\dg\)</span>. Divide by 15 to obtain <span class="math" data-tex="e=24\dg">\(e=24\dg\)</span>.
+<aside><strong>Answer</strong> <span class="math" data-tex="24\dg">\(24\dg\)</span></aside>
+<strong>Check</strong>   The interior angle is <span class="math" data-tex="156\dg">\(156\dg\)</span>. Together the two angles form a straight line.
+<br>
+<h3>2   Use the complement to a straight angle</h3>
+ Past Paper Penguin   /   Polygons p. 1   <a href="https://pastpaperpenguin.com/wp-content/uploads/2026/09/Q-Angles-in-Polygons.pdf#page=1">Question</a>   <a href="https://pastpaperpenguin.com/wp-content/uploads/2026/09/A-Angles-in-Polygons.pdf#page=1">Source solution</a><br>
+Find one interior angle of a regular 24-sided polygon.<br><br><strong>Solution</strong>   Each exterior angle is <span class="math" data-tex="360\dg/24=15\dg">\(360\dg/24=15\dg\)</span>. Subtract this from <span class="math" data-tex="180\dg">\(180\dg\)</span> to obtain <span class="math" data-tex="165\dg">\(165\dg\)</span>.
+<aside><strong>Answer</strong> <span class="math" data-tex="165\dg">\(165\dg\)</span></aside>
+<strong>Check</strong>   The interior sum is <span class="math" data-tex="22(180\dg)=3960\dg">\(22(180\dg)=3960\dg\)</span>. Dividing by 24 confirms the result.
+<br>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{06 \quad / \quad Interior and exterior angles}{Worked examples}
+\sub{1 \quad One full turn}
+{\small Past Paper Penguin \enspace / \enspace Polygons p. 1 \hfill \href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/Q-Angles-in-Polygons.pdf\#page=1}{Question} \quad \href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/A-Angles-in-Polygons.pdf\#page=1}{Source solution}}\par
+Find the exterior angle of a regular 15-sided polygon.
+
+\textbf{Solution} \enspace Each of the 15 turns is equal. Therefore $15e=360\dg$. Divide by 15 to obtain $e=24\dg$.
+\tip{Answer}{$24\dg$}
+\textbf{Check} \enspace The interior angle is $156\dg$. Together the two angles form a straight line.
+\vfill
+\sub{2 \quad Use the complement to a straight angle}
+{\small Past Paper Penguin \enspace / \enspace Polygons p. 1 \hfill \href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/Q-Angles-in-Polygons.pdf\#page=1}{Question} \quad \href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/A-Angles-in-Polygons.pdf\#page=1}{Source solution}}\par
+Find one interior angle of a regular 24-sided polygon.
+
+\textbf{Solution} \enspace Each exterior angle is $360\dg/24=15\dg$. Subtract this from $180\dg$ to obtain $165\dg$.
+\tip{Answer}{$165\dg$}
+\textbf{Check} \enspace The interior sum is $22(180\dg)=3960\dg$. Dividing by 24 confirms the result.
+\vfill
+</pre></details></article><article class="page" id="p3"><div class="kicker">06   /   Interior and exterior angles · Source section 3</div><h2>Further applications</h2><div lang="en">
+<h3>3   Translate a ratio</h3>
+ Past Paper Penguin   /   Polygons p. 5   <a href="https://pastpaperpenguin.com/wp-content/uploads/2026/09/Q-Angles-in-Polygons.pdf#page=5">Question</a>   <a href="https://pastpaperpenguin.com/wp-content/uploads/2026/09/A-Angles-in-Polygons.pdf#page=5">Source solution</a><br>
+In a regular polygon, the ratio of interior to exterior angle is <span class="math" data-tex="11:1">\(11:1\)</span>. How many sides does it have?<br><br><strong>Solution</strong>   Set the angles to <span class="math" data-tex="11k">\(11k\)</span> and <span class="math" data-tex="k">\(k\)</span>. At a single corner <span class="math" data-tex="12k=180\dg">\(12k=180\dg\)</span>, so <span class="math" data-tex="k=15\dg">\(k=15\dg\)</span>. One full turn then requires <span class="math" data-tex="360/15=24">\(360/15=24\)</span> equal turns.
+<aside><strong>Answer</strong> 24 sides</aside>
+<strong>Check</strong>   The ratio describes a single vertex. Using <span class="math" data-tex="360\dg">\(360\dg\)</span> to split the ratio would double the exterior angle.
+<br>
+<h3>4   Prove a relationship</h3>
+ Past Paper Penguin   /   Polygons p. 9   <a href="https://pastpaperpenguin.com/wp-content/uploads/2026/09/Q-Angles-in-Polygons.pdf#page=9">Question</a>   <a href="https://pastpaperpenguin.com/wp-content/uploads/2026/09/A-Angles-in-Polygons.pdf#page=9">Source solution</a><br>
+Three regular polygons meet without a gap. Their interior angles at the common vertex are in ratio <span class="math" data-tex="3:4:5">\(3:4:5\)</span>. Compare the side counts of the second and third.<br><br><strong>Solution</strong>   The 12 shares total <span class="math" data-tex="360\dg">\(360\dg\)</span>, so each share is <span class="math" data-tex="30\dg">\(30\dg\)</span>. The interior angles are <span class="math" data-tex="90\dg,120\dg,150\dg">\(90\dg,120\dg,150\dg\)</span>. For the last two, the exterior angles are <span class="math" data-tex="60\dg">\(60\dg\)</span> and <span class="math" data-tex="30\dg">\(30\dg\)</span>. Thus <span class="math" data-tex="n_B=360/60=6">\(n_B=360/60=6\)</span> and <span class="math" data-tex="n_C=360/30=12">\(n_C=360/30=12\)</span>.
+<aside><strong>Answer</strong> <span class="math" data-tex="n_C=2n_B">\(n_C=2n_B\)</span></aside>
+<strong>Check</strong>   The larger interior angle leaves a smaller turn. Halving the turn doubles the side count.
+<br>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{06 \quad / \quad Interior and exterior angles}{Further applications}
+\sub{3 \quad Translate a ratio}
+{\small Past Paper Penguin \enspace / \enspace Polygons p. 5 \hfill \href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/Q-Angles-in-Polygons.pdf\#page=5}{Question} \quad \href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/A-Angles-in-Polygons.pdf\#page=5}{Source solution}}\par
+In a regular polygon, the ratio of interior to exterior angle is $11:1$. How many sides does it have?
+
+\textbf{Solution} \enspace Set the angles to $11k$ and $k$. At a single corner $12k=180\dg$, so $k=15\dg$. One full turn then requires $360/15=24$ equal turns.
+\tip{Answer}{24 sides}
+\textbf{Check} \enspace The ratio describes a single vertex. Using $360\dg$ to split the ratio would double the exterior angle.
+\vfill
+\sub{4 \quad Prove a relationship}
+{\small Past Paper Penguin \enspace / \enspace Polygons p. 9 \hfill \href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/Q-Angles-in-Polygons.pdf\#page=9}{Question} \quad \href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/A-Angles-in-Polygons.pdf\#page=9}{Source solution}}\par
+Three regular polygons meet without a gap. Their interior angles at the common vertex are in ratio $3:4:5$. Compare the side counts of the second and third.
+
+\textbf{Solution} \enspace The 12 shares total $360\dg$, so each share is $30\dg$. The interior angles are $90\dg,120\dg,150\dg$. For the last two, the exterior angles are $60\dg$ and $30\dg$. Thus $n_B=360/60=6$ and $n_C=360/30=12$.
+\tip{Answer}{$n_C=2n_B$}
+\textbf{Check} \enspace The larger interior angle leaves a smaller turn. Halving the turn doubles the side count.
+\vfill
+</pre></details></article><article class="page" id="p4"><div class="kicker">06   /   Interior and exterior angles · Source section 4</div><h2>Independent practice</h2><div lang="en">
+Allow eight minutes. Record your calculation and one reason for the method. Cover the solutions until you have attempted all three problems.
+<br><br><strong>1.</strong> Find the interior angle of a regular decagon.<br><br><br>
+<br><br><strong>2.</strong> Can a regular polygon have interior angle <span class="math" data-tex="155\dg">\(155\dg\)</span>?<br><br><br>
+<br><br><strong>3.</strong> A pentagon has four angles of <span class="math" data-tex="100\dg,110\dg,95\dg,125\dg">\(100\dg,110\dg,95\dg,125\dg\)</span>. Find the fifth.<br><br><br>
+<br><h3>Solutions and checks</h3>
+<br><strong>1.</strong> <span class="math" data-tex="180\dg-360\dg/10=144\dg">\(180\dg-360\dg/10=144\dg\)</span>.
+<br><strong>2.</strong> The turn is <span class="math" data-tex="25\dg">\(25\dg\)</span>, so <span class="math" data-tex="360/25=14.4">\(360/25=14.4\)</span>. A fractional side count is impossible.
+<br><strong>3.</strong> The sum is <span class="math" data-tex="540\dg">\(540\dg\)</span>. Subtract <span class="math" data-tex="430\dg">\(430\dg\)</span> to obtain <span class="math" data-tex="110\dg">\(110\dg\)</span>.
+<br><aside><strong>Next attempt</strong> Choose a new question from the method index. Record where your first attempt went wrong, then solve it again without using the answer sheet.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{06 \quad / \quad Interior and exterior angles}{Independent practice}
+Allow eight minutes. Record your calculation and one reason for the method. Cover the solutions until you have attempted all three problems.
+\par\medskip\textbf{1.} Find the interior angle of a regular decagon.\par\vspace{9mm}\hrule\vspace{8mm}\hrule
+\par\medskip\textbf{2.} Can a regular polygon have interior angle $155\dg$?\par\vspace{9mm}\hrule\vspace{8mm}\hrule
+\par\medskip\textbf{3.} A pentagon has four angles of $100\dg,110\dg,95\dg,125\dg$. Find the fifth.\par\vspace{9mm}\hrule\vspace{8mm}\hrule
+\vfill\sub{Solutions and checks}
+\par\textbf{1.} $180\dg-360\dg/10=144\dg$.
+\par\textbf{2.} The turn is $25\dg$, so $360/25=14.4$. A fractional side count is impossible.
+\par\textbf{3.} The sum is $540\dg$. Subtract $430\dg$ to obtain $110\dg$.
+\vfill\tip{Next attempt}{Choose a new question from the method index. Record where your first attempt went wrong, then solve it again without using the answer sheet.}
+</pre></details></article><article class="page" id="p5"><div class="kicker">06 / THEORY · Source section 5</div><h2>Reasoning and boundary cases</h2><div lang="en">
+<h3>Two different angle sums</h3>From one vertex of a convex polygon, draw the <span class="math" data-tex="n-3">\(n-3\)</span> diagonals to non-neighbours. This produces <span class="math" data-tex="n-2">\(n-2\)</span> triangles. The interior sum is <span class="math" data-tex="180(n-2)">\(180(n-2)\)</span> degrees. Walking round the boundary instead produces one complete turn of 360 degrees.<br><br>
+<h3>Regularity is an assumption</h3>A quadrilateral with angles 80, 100, 80 and 100 degrees has the correct total. Dividing by four gives only the mean. Equal turns allow <span class="math" data-tex="e=360/n">\(e=360/n\)</span> even when the sides have different lengths.<br><br>
+<h3>Test existence before rounding</h3>If an interior angle is 157 degrees, its exterior is 23 degrees. Since <span class="math" data-tex="360/23">\(360/23\)</span> is not an integer, no regular polygon has that exact angle. Rounding the side count changes the question.<br><br>
+<h3>Shared vertex proof</h3>For three regular polygons of orders <span class="math" data-tex="p,q,r">\(p,q,r\)</span> fitting around one point, add their interiors to get <span class="math" data-tex="1/p+1/q+1/r=1/2">\(1/p+1/q+1/r=1/2\)</span>. With 4 and 6 this leaves <span class="math" data-tex="1/r=1/12">\(1/r=1/12\)</span>. Check <span class="math" data-tex="90+120+150=360">\(90+120+150=360\)</span> degrees.<br><br>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{06 / THEORY}{Reasoning and boundary cases}
+\sub{Two different angle sums}From one vertex of a convex polygon, draw the $n-3$ diagonals to non-neighbours. This produces $n-2$ triangles. The interior sum is $180(n-2)$ degrees. Walking round the boundary instead produces one complete turn of 360 degrees.\par\vfill
+\sub{Regularity is an assumption}A quadrilateral with angles 80, 100, 80 and 100 degrees has the correct total. Dividing by four gives only the mean. Equal turns allow $e=360/n$ even when the sides have different lengths.\par\vfill
+\sub{Test existence before rounding}If an interior angle is 157 degrees, its exterior is 23 degrees. Since $360/23$ is not an integer, no regular polygon has that exact angle. Rounding the side count changes the question.\par\vfill
+\sub{Shared vertex proof}For three regular polygons of orders $p,q,r$ fitting around one point, add their interiors to get $1/p+1/q+1/r=1/2$. With 4 and 6 this leaves $1/r=1/12$. Check $90+120+150=360$ degrees.\par\vfill
+</pre></details></article><article class="page" id="p6"><div class="kicker">06 / POLYGONS · Source section 6</div><h2>Methods by source page</h2><div lang="en"><span id="ix6"></span>Select a title to open its offline exercise. The left column identifies the page of the original booklet. Repeated question numbers are local to each extract.<br>
+<a href="#case6p1"><strong>01</strong>   Direct and inverse turns</a>   Polygons / 1<br>
+<a href="#case6p2"><strong>02</strong>   Regular polygons</a>   Polygons / 2<br>
+<a href="#case6p3"><strong>03</strong>   Reverse the turn</a>   Polygons / 3<br>
+<a href="#case6p4"><strong>04</strong>   General formula</a>   Polygons / 4<br>
+<a href="#case6p5"><strong>05</strong>   Ratios and shared vertices</a>   Polygons / 5<br>
+<a href="#case6p6"><strong>06</strong>   Interior sum and gaps</a>   Polygons / 6<br>
+<a href="#case6p7"><strong>07</strong>   Compare two polygons</a>   Polygons / 7<br>
+<a href="#case6p8"><strong>08</strong>   Algebra at a vertex</a>   Polygons / 8<br>
+<a href="#case6p9"><strong>09</strong>   Proof from a ratio</a>   Polygons / 9<br>
+<br><aside><strong>Optional source comparison</strong> Past Paper Penguin, Polygons   <a href="https://pastpaperpenguin.com/wp-content/uploads/2026/09/Q-Angles-in-Polygons.pdf#page=1">Questions</a>   <a href="https://pastpaperpenguin.com/wp-content/uploads/2026/09/A-Angles-in-Polygons.pdf#page=1">Answers</a></aside><br>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{06 / POLYGONS}{Methods by source page}\pdfbookmark[1]{Polygons - methods}{m6}\hypertarget{ix6}{}Select a title to open its offline exercise. The left column identifies the page of the original booklet. Repeated question numbers are local to each extract.\par
+\hyperlink{case6p1}{\textbf{01} \quad Direct and inverse turns}\hfill {\small Polygons / 1}\par
+\hyperlink{case6p2}{\textbf{02} \quad Regular polygons}\hfill {\small Polygons / 2}\par
+\hyperlink{case6p3}{\textbf{03} \quad Reverse the turn}\hfill {\small Polygons / 3}\par
+\hyperlink{case6p4}{\textbf{04} \quad General formula}\hfill {\small Polygons / 4}\par
+\hyperlink{case6p5}{\textbf{05} \quad Ratios and shared vertices}\hfill {\small Polygons / 5}\par
+\hyperlink{case6p6}{\textbf{06} \quad Interior sum and gaps}\hfill {\small Polygons / 6}\par
+\hyperlink{case6p7}{\textbf{07} \quad Compare two polygons}\hfill {\small Polygons / 7}\par
+\hyperlink{case6p8}{\textbf{08} \quad Algebra at a vertex}\hfill {\small Polygons / 8}\par
+\hyperlink{case6p9}{\textbf{09} \quad Proof from a ratio}\hfill {\small Polygons / 9}\par
+\vfill\tip{Optional source comparison}{Past Paper Penguin, Polygons \quad \href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/Q-Angles-in-Polygons.pdf\#page=1}{Questions} \quad \href{https://pastpaperpenguin.com/wp-content/uploads/2026/09/A-Angles-in-Polygons.pdf\#page=1}{Answers}}\par
+</pre></details></article><article class="page" id="p7"><div class="kicker">POLYGONS   /   01   <a href="#ix6">Method index</a> · Source section 7</div><h2>Direct and inverse turns</h2><div lang="en"><span id="case6p1"></span>
+<h3>Questions</h3>
+6. Find one exterior angle of a regular 15-gon.<br>
+2. Find one interior angle of a regular 24-gon.<br>
+7, 9. Determine the side count for a regular polygon with interior <span class="math" data-tex="140\dg">\(140\dg\)</span>, then for one with exterior <span class="math" data-tex="24\dg">\(24\dg\)</span>.<br>
+<div class="center"><figure class="diagram"><img src="figures/guide-06-002.svg" loading="lazy" alt="Original TikZ diagram 2 — see source and PDF"><figcaption>Original TikZ figure 2 · <a href="../IGCSE_0580_Topics_02_07_V3.pdf">View original PDF</a></figcaption><details><summary>Original diagram source / Mã hình gốc</summary><pre>\begin{tikzpicture}[font=\small,line join=round,line cap=round]\begin{scope}[xshift=0cm]\draw[sea,thick](90.0:1.55)--(114.0:1.55)--(138.0:1.55)--(162.0:1.55)--(186.0:1.55)--(210.0:1.55)--(234.0:1.55)--(258.0:1.55)--(282.0:1.55)--(306.0:1.55)--(330.0:1.55)--(354.0:1.55)--(378.0:1.55)--(402.0:1.55)--(426.0:1.55)--cycle;\draw[rust,dashed](90.0:1.55)--($(90.0:1.55)!1.8!(114.0:1.55)$);\end{scope}\end{tikzpicture}</pre></details></figure></div>
+<br><h3>1   Set up the problem</h3>
+Trace a complete walk round the boundary. Each turn is <span class="math" data-tex="e=360\dg/n">\(e=360\dg/n\)</span>. The inside angle <span class="math" data-tex="i">\(i\)</span> and turn <span class="math" data-tex="e">\(e\)</span> form a straight angle. Use <span class="math" data-tex="i+e=180\dg">\(i+e=180\dg\)</span>.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle ne=360\dg,\qquad i=180\dg-e,\qquad n=\frac{360\dg}{180\dg-i}">\(\displaystyle ne=360\dg,\qquad i=180\dg-e,\qquad n=\frac{360\dg}{180\dg-i}\)</span></div><br><br>
+ <strong>A</strong>  6. Equal turns give <span class="math" data-tex="360/15=24">\(360/15=24\)</span> degrees.<br>
+ <strong>B</strong>  2. The turn is <span class="math" data-tex="360/24=15">\(360/24=15\)</span> degrees, so the interior is <span class="math" data-tex="180-15=165">\(180-15=165\)</span> degrees.<br>
+ <strong>C</strong>  7. The turn is <span class="math" data-tex="180-140=40">\(180-140=40\)</span> degrees. Thus <span class="math" data-tex="n=360/40=9">\(n=360/40=9\)</span>.<br>
+ <strong>D</strong>  9. The exterior is 24 degrees. Divide a full turn by 24 to obtain 15 sides.<br>
+<br><aside><strong>3   Check</strong> Questions 6 and 9 undo one another. Substitute the final side count into <span class="math" data-tex="360\dg/n">\(360\dg/n\)</span>.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{POLYGONS \quad / \quad 01 \hfill \hyperlink{ix6}{Method index}}{Direct and inverse turns}\hypertarget{case6p1}{}
+\sub{Questions}
+6. Find one exterior angle of a regular 15-gon.\par
+2. Find one interior angle of a regular 24-gon.\par
+7, 9. Determine the side count for a regular polygon with interior $140\dg$, then for one with exterior $24\dg$.\par
+\begin{center}\begin{tikzpicture}[font=\small,line join=round,line cap=round]\begin{scope}[xshift=0cm]\draw[sea,thick](90.0:1.55)--(114.0:1.55)--(138.0:1.55)--(162.0:1.55)--(186.0:1.55)--(210.0:1.55)--(234.0:1.55)--(258.0:1.55)--(282.0:1.55)--(306.0:1.55)--(330.0:1.55)--(354.0:1.55)--(378.0:1.55)--(402.0:1.55)--(426.0:1.55)--cycle;\draw[rust,dashed](90.0:1.55)--($(90.0:1.55)!1.8!(114.0:1.55)$);\end{scope}\end{tikzpicture}\end{center}
+\vfill\sub{1 \quad Set up the problem}
+Trace a complete walk round the boundary. Each turn is $e=360\dg/n$. The inside angle $i$ and turn $e$ form a straight angle. Use $i+e=180\dg$.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle ne=360\dg,\qquad i=180\dg-e,\qquad n=\frac{360\dg}{180\dg-i}$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace 6. Equal turns give $360/15=24$ degrees.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}B}\enspace 2. The turn is $360/24=15$ degrees, so the interior is $180-15=165$ degrees.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}C}\enspace 7. The turn is $180-140=40$ degrees. Thus $n=360/40=9$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}D}\enspace 9. The exterior is 24 degrees. Divide a full turn by 24 to obtain 15 sides.\par
+\vfill\tip{3 \quad Check}{Questions 6 and 9 undo one another. Substitute the final side count into $360\dg/n$.}
+</pre></details></article><article class="page" id="p8"><div class="kicker">POLYGONS   /   02   <a href="#ix6">Method index</a> · Source section 8</div><h2>Regular polygons</h2><div lang="en"><span id="case6p2"></span>
+<h3>Questions</h3>
+6. Find the exterior of a regular 30-gon.<br>
+7. Find the interior of a regular 20-gon.<br>
+10. How many sides has a regular polygon with each interior angle <span class="math" data-tex="174\dg">\(174\dg\)</span>?<br>
+<div class="center"><figure class="diagram"><img src="figures/guide-06-003.svg" loading="lazy" alt="Original TikZ diagram 3 — see source and PDF"><figcaption>Original TikZ figure 3 · <a href="../IGCSE_0580_Topics_02_07_V3.pdf">View original PDF</a></figcaption><details><summary>Original diagram source / Mã hình gốc</summary><pre>\begin{tikzpicture}[font=\small,line join=round,line cap=round]\begin{scope}[xshift=0cm]\draw[sea,thick](90.0:1.55)--(102.0:1.55)--(114.0:1.55)--(126.0:1.55)--(138.0:1.55)--(150.0:1.55)--(162.0:1.55)--(174.0:1.55)--(186.0:1.55)--(198.0:1.55)--(210.0:1.55)--(222.0:1.55)--(234.0:1.55)--(246.0:1.55)--(258.0:1.55)--(270.0:1.55)--(282.0:1.55)--(294.0:1.55)--(306.0:1.55)--(318.0:1.55)--(330.0:1.55)--(342.0:1.55)--(354.0:1.55)--(366.0:1.55)--(378.0:1.55)--(390.0:1.55)--(402.0:1.55)--(414.0:1.55)--(426.0:1.55)--(438.0:1.55)--cycle;\draw[rust,dashed](90.0:1.55)--($(90.0:1.55)!1.8!(102.0:1.55)$);\end{scope}\end{tikzpicture}</pre></details></figure></div>
+<br><h3>1   Set up the problem</h3>
+Use the exterior as an intermediate result. With 20 sides the turn is <span class="math" data-tex="18\dg">\(18\dg\)</span>. With an interior of <span class="math" data-tex="174\dg">\(174\dg\)</span> the turn is only <span class="math" data-tex="6\dg">\(6\dg\)</span>.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle 30e=360\dg,\qquad20(180\dg-i)=360\dg,\qquad n(180\dg-174\dg)=360\dg">\(\displaystyle 30e=360\dg,\qquad20(180\dg-i)=360\dg,\qquad n(180\dg-174\dg)=360\dg\)</span></div><br><br>
+ <strong>A</strong>  6. <span class="math" data-tex="30e=360">\(30e=360\)</span> gives <span class="math" data-tex="e=12">\(e=12\)</span> degrees.<br>
+ <strong>B</strong>  7. The interior is <span class="math" data-tex="180-360/20=162">\(180-360/20=162\)</span> degrees.<br>
+ <strong>C</strong>  10. Each turn is <span class="math" data-tex="180-174=6">\(180-174=6\)</span> degrees. There are <span class="math" data-tex="360/6=60">\(360/6=60\)</span> sides.<br>
+<br><aside><strong>3   Check</strong> Tripling the side count divides the turn by three. The 60-gon therefore has one third of the turn of the 20-gon.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{POLYGONS \quad / \quad 02 \hfill \hyperlink{ix6}{Method index}}{Regular polygons}\hypertarget{case6p2}{}
+\sub{Questions}
+6. Find the exterior of a regular 30-gon.\par
+7. Find the interior of a regular 20-gon.\par
+10. How many sides has a regular polygon with each interior angle $174\dg$?\par
+\begin{center}\begin{tikzpicture}[font=\small,line join=round,line cap=round]\begin{scope}[xshift=0cm]\draw[sea,thick](90.0:1.55)--(102.0:1.55)--(114.0:1.55)--(126.0:1.55)--(138.0:1.55)--(150.0:1.55)--(162.0:1.55)--(174.0:1.55)--(186.0:1.55)--(198.0:1.55)--(210.0:1.55)--(222.0:1.55)--(234.0:1.55)--(246.0:1.55)--(258.0:1.55)--(270.0:1.55)--(282.0:1.55)--(294.0:1.55)--(306.0:1.55)--(318.0:1.55)--(330.0:1.55)--(342.0:1.55)--(354.0:1.55)--(366.0:1.55)--(378.0:1.55)--(390.0:1.55)--(402.0:1.55)--(414.0:1.55)--(426.0:1.55)--(438.0:1.55)--cycle;\draw[rust,dashed](90.0:1.55)--($(90.0:1.55)!1.8!(102.0:1.55)$);\end{scope}\end{tikzpicture}\end{center}
+\vfill\sub{1 \quad Set up the problem}
+Use the exterior as an intermediate result. With 20 sides the turn is $18\dg$. With an interior of $174\dg$ the turn is only $6\dg$.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle 30e=360\dg,\qquad20(180\dg-i)=360\dg,\qquad n(180\dg-174\dg)=360\dg$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace 6. $30e=360$ gives $e=12$ degrees.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}B}\enspace 7. The interior is $180-360/20=162$ degrees.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}C}\enspace 10. Each turn is $180-174=6$ degrees. There are $360/6=60$ sides.\par
+\vfill\tip{3 \quad Check}{Tripling the side count divides the turn by three. The 60-gon therefore has one third of the turn of the 20-gon.}
+</pre></details></article><article class="page" id="p9"><div class="kicker">POLYGONS   /   03   <a href="#ix6">Method index</a> · Source section 9</div><h2>Reverse the turn</h2><div lang="en"><span id="case6p3"></span>
+<h3>Questions</h3>
+9, 13. Find the side counts of regular polygons with interior angles <span class="math" data-tex="150\dg">\(150\dg\)</span> and <span class="math" data-tex="162\dg">\(162\dg\)</span> respectively.<br>
+8. Find one interior angle of a regular 40-gon.<br>
+<div class="center"><figure class="diagram"><img src="figures/guide-06-004.svg" loading="lazy" alt="Original TikZ diagram 4 — see source and PDF"><figcaption>Original TikZ figure 4 · <a href="../IGCSE_0580_Topics_02_07_V3.pdf">View original PDF</a></figcaption><details><summary>Original diagram source / Mã hình gốc</summary><pre>\begin{tikzpicture}[font=\small,line join=round,line cap=round]\begin{scope}[xshift=0cm]\draw[sea,thick](90.0:1.55)--(120.0:1.55)--(150.0:1.55)--(180.0:1.55)--(210.0:1.55)--(240.0:1.55)--(270.0:1.55)--(300.0:1.55)--(330.0:1.55)--(360.0:1.55)--(390.0:1.55)--(420.0:1.55)--cycle;\draw[rust,dashed](90.0:1.55)--($(90.0:1.55)!1.8!(120.0:1.55)$);\end{scope}\end{tikzpicture}</pre></details></figure></div>
+<br><h3>1   Set up the problem</h3>
+Convert both given interiors to turns by subtraction. For the last problem work in the opposite order, dividing a full revolution into equal shares before subtracting.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle n_1=\frac{360}{180-150},\quad n_2=\frac{360}{180-162},\quad i_3=180\dg-\frac{360\dg}{40}">\(\displaystyle n_1=\frac{360}{180-150},\quad n_2=\frac{360}{180-162},\quad i_3=180\dg-\frac{360\dg}{40}\)</span></div><br><br>
+ <strong>A</strong>  9. The exterior is <span class="math" data-tex="180-150=30">\(180-150=30\)</span> degrees, so <span class="math" data-tex="n=360/30=12">\(n=360/30=12\)</span>.<br>
+ <strong>B</strong>  13. The exterior is <span class="math" data-tex="180-162=18">\(180-162=18\)</span> degrees, so <span class="math" data-tex="n=360/18=20">\(n=360/18=20\)</span>.<br>
+ <strong>C</strong>  8. Each turn is <span class="math" data-tex="360/40=9">\(360/40=9\)</span> degrees. Its supplement is 171 degrees.<br>
+<br><aside><strong>3   Check</strong> A 40-gon turns half as much at each corner as a 20-gon. Its interior angle is therefore closer to <span class="math" data-tex="180\dg">\(180\dg\)</span>.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{POLYGONS \quad / \quad 03 \hfill \hyperlink{ix6}{Method index}}{Reverse the turn}\hypertarget{case6p3}{}
+\sub{Questions}
+9, 13. Find the side counts of regular polygons with interior angles $150\dg$ and $162\dg$ respectively.\par
+8. Find one interior angle of a regular 40-gon.\par
+\begin{center}\begin{tikzpicture}[font=\small,line join=round,line cap=round]\begin{scope}[xshift=0cm]\draw[sea,thick](90.0:1.55)--(120.0:1.55)--(150.0:1.55)--(180.0:1.55)--(210.0:1.55)--(240.0:1.55)--(270.0:1.55)--(300.0:1.55)--(330.0:1.55)--(360.0:1.55)--(390.0:1.55)--(420.0:1.55)--cycle;\draw[rust,dashed](90.0:1.55)--($(90.0:1.55)!1.8!(120.0:1.55)$);\end{scope}\end{tikzpicture}\end{center}
+\vfill\sub{1 \quad Set up the problem}
+Convert both given interiors to turns by subtraction. For the last problem work in the opposite order, dividing a full revolution into equal shares before subtracting.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle n_1=\frac{360}{180-150},\quad n_2=\frac{360}{180-162},\quad i_3=180\dg-\frac{360\dg}{40}$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace 9. The exterior is $180-150=30$ degrees, so $n=360/30=12$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}B}\enspace 13. The exterior is $180-162=18$ degrees, so $n=360/18=20$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}C}\enspace 8. Each turn is $360/40=9$ degrees. Its supplement is 171 degrees.\par
+\vfill\tip{3 \quad Check}{A 40-gon turns half as much at each corner as a 20-gon. Its interior angle is therefore closer to $180\dg$.}
+</pre></details></article><article class="page" id="p10"><div class="kicker">POLYGONS   /   04   <a href="#ix6">Method index</a> · Source section 10</div><h2>General formula</h2><div lang="en"><span id="case6p4"></span>
+<h3>Questions</h3>
+17. A regular polygon has interior angle <span class="math" data-tex="178.5\dg">\(178.5\dg\)</span>. Find its side count.<br>
+8. Find the total interior angle of a regular 12-gon. Express the side count of any regular polygon in terms of the interior angle <span class="math" data-tex="x">\(x\)</span> in degrees.<br>
+<div class="center"><figure class="diagram"><img src="figures/guide-06-005.svg" loading="lazy" alt="Original TikZ diagram 5 — see source and PDF"><figcaption>Original TikZ figure 5 · <a href="../IGCSE_0580_Topics_02_07_V3.pdf">View original PDF</a></figcaption><details><summary>Original diagram source / Mã hình gốc</summary><pre>\begin{tikzpicture}[font=\small,line join=round,line cap=round]\begin{scope}[xshift=0cm]\draw[sea,thick](90.0:1.55)--(120.0:1.55)--(150.0:1.55)--(180.0:1.55)--(210.0:1.55)--(240.0:1.55)--(270.0:1.55)--(300.0:1.55)--(330.0:1.55)--(360.0:1.55)--(390.0:1.55)--(420.0:1.55)--cycle;\draw[ink!50](90.0:1.55)--(150.0:1.55);\draw[ink!50](90.0:1.55)--(180.0:1.55);\draw[ink!50](90.0:1.55)--(210.0:1.55);\draw[ink!50](90.0:1.55)--(240.0:1.55);\draw[ink!50](90.0:1.55)--(270.0:1.55);\draw[ink!50](90.0:1.55)--(300.0:1.55);\draw[ink!50](90.0:1.55)--(330.0:1.55);\draw[ink!50](90.0:1.55)--(360.0:1.55);\draw[ink!50](90.0:1.55)--(390.0:1.55);\end{scope}\end{tikzpicture}</pre></details></figure></div>
+<br><h3>1   Set up the problem</h3>
+Distinguish one angle from the sum. One turn is <span class="math" data-tex="180-x">\(180-x\)</span> degrees. For the sum draw diagonals from one vertex and count the triangles.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle n(180-x)=360,\qquad S_{12}=(12-2)180\dg">\(\displaystyle n(180-x)=360,\qquad S_{12}=(12-2)180\dg\)</span></div><br><br>
+ <strong>A</strong>  17. Each turn measures <span class="math" data-tex="180-178.5=1.5">\(180-178.5=1.5\)</span> degrees. Hence <span class="math" data-tex="n=360/1.5=240">\(n=360/1.5=240\)</span>.<br>
+ <strong>B</strong>  8(a). A dodecagon splits into ten triangles, giving <span class="math" data-tex="10(180)=1800">\(10(180)=1800\)</span> degrees.<br>
+ <strong>C</strong>  (b). With interior angle <span class="math" data-tex="x">\(x\)</span> degrees the turn is <span class="math" data-tex="180-x">\(180-x\)</span>. Thus <span class="math" data-tex="n=360/(180-x)">\(n=360/(180-x)\)</span>.<br>
+<br><aside><strong>3   Check</strong> Insert <span class="math" data-tex="x=150">\(x=150\)</span> into the expression. The resulting 12 sides have a total angle of <span class="math" data-tex="12(150)=1800">\(12(150)=1800\)</span> degrees.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{POLYGONS \quad / \quad 04 \hfill \hyperlink{ix6}{Method index}}{General formula}\hypertarget{case6p4}{}
+\sub{Questions}
+17. A regular polygon has interior angle $178.5\dg$. Find its side count.\par
+8. Find the total interior angle of a regular 12-gon. Express the side count of any regular polygon in terms of the interior angle $x$ in degrees.\par
+\begin{center}\begin{tikzpicture}[font=\small,line join=round,line cap=round]\begin{scope}[xshift=0cm]\draw[sea,thick](90.0:1.55)--(120.0:1.55)--(150.0:1.55)--(180.0:1.55)--(210.0:1.55)--(240.0:1.55)--(270.0:1.55)--(300.0:1.55)--(330.0:1.55)--(360.0:1.55)--(390.0:1.55)--(420.0:1.55)--cycle;\draw[ink!50](90.0:1.55)--(150.0:1.55);\draw[ink!50](90.0:1.55)--(180.0:1.55);\draw[ink!50](90.0:1.55)--(210.0:1.55);\draw[ink!50](90.0:1.55)--(240.0:1.55);\draw[ink!50](90.0:1.55)--(270.0:1.55);\draw[ink!50](90.0:1.55)--(300.0:1.55);\draw[ink!50](90.0:1.55)--(330.0:1.55);\draw[ink!50](90.0:1.55)--(360.0:1.55);\draw[ink!50](90.0:1.55)--(390.0:1.55);\end{scope}\end{tikzpicture}\end{center}
+\vfill\sub{1 \quad Set up the problem}
+Distinguish one angle from the sum. One turn is $180-x$ degrees. For the sum draw diagonals from one vertex and count the triangles.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle n(180-x)=360,\qquad S_{12}=(12-2)180\dg$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace 17. Each turn measures $180-178.5=1.5$ degrees. Hence $n=360/1.5=240$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}B}\enspace 8(a). A dodecagon splits into ten triangles, giving $10(180)=1800$ degrees.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}C}\enspace (b). With interior angle $x$ degrees the turn is $180-x$. Thus $n=360/(180-x)$.\par
+\vfill\tip{3 \quad Check}{Insert $x=150$ into the expression. The resulting 12 sides have a total angle of $12(150)=1800$ degrees.}
+</pre></details></article><article class="page" id="p11"><div class="kicker">POLYGONS   /   05   <a href="#ix6">Method index</a> · Source section 11</div><h2>Ratios and shared vertices</h2><div lang="en"><span id="case6p5"></span>
+<h3>Questions</h3>
+12. A regular polygon has interior to exterior ratio <span class="math" data-tex="11:1">\(11:1\)</span>. How many sides are there?<br>
+6. A regular hexagon A, a regular polygon B and a square C fill a vertex. Find the number of sides of B.<br>
+<div class="center"><figure class="diagram"><img src="figures/guide-06-006.svg" loading="lazy" alt="Original TikZ diagram 6 — see source and PDF"><figcaption>Original TikZ figure 6 · <a href="../IGCSE_0580_Topics_02_07_V3.pdf">View original PDF</a></figcaption><details><summary>Original diagram source / Mã hình gốc</summary><pre>\begin{tikzpicture}[font=\small,line join=round,line cap=round]\draw[sea,thick](0,0)rectangle(2,2) (0,2)--(-1,3.73) (2,2)--(3,3.73) (2,0)--(3,-1.73);\node at(1,3){A};\node at(1,1){C};\node at(3,1){B};\end{tikzpicture}</pre></details></figure></div>
+<br><h3>1   Set up the problem</h3>
+The first ratio partitions <span class="math" data-tex="180\dg">\(180\dg\)</span>. The three shapes instead share <span class="math" data-tex="360\dg">\(360\dg\)</span>. Work out the two known interiors before assigning the remainder to B.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle 11t+t=180\dg,\qquad i_B+120\dg+90\dg=360\dg">\(\displaystyle 11t+t=180\dg,\qquad i_B+120\dg+90\dg=360\dg\)</span></div><br><br>
+ <strong>A</strong>  12. The 12 shares fill a straight angle. The exterior is <span class="math" data-tex="180/12=15">\(180/12=15\)</span> degrees, so <span class="math" data-tex="n=360/15=24">\(n=360/15=24\)</span>.<br>
+ <strong>B</strong>  6. The hexagon contributes <span class="math" data-tex="180-360/6=120">\(180-360/6=120\)</span> degrees and the square 90. The remaining interior is <span class="math" data-tex="360-120-90=150">\(360-120-90=150\)</span> degrees. Thus polygon B has <span class="math" data-tex="360/(180-150)=12">\(360/(180-150)=12\)</span> sides.<br>
+<br><aside><strong>3   Check</strong> For B, <span class="math" data-tex="12(30)=360">\(12(30)=360\)</span>. Check the shared vertex independently by adding <span class="math" data-tex="120+150+90">\(120+150+90\)</span>.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{POLYGONS \quad / \quad 05 \hfill \hyperlink{ix6}{Method index}}{Ratios and shared vertices}\hypertarget{case6p5}{}
+\sub{Questions}
+12. A regular polygon has interior to exterior ratio $11:1$. How many sides are there?\par
+6. A regular hexagon A, a regular polygon B and a square C fill a vertex. Find the number of sides of B.\par
+\begin{center}\begin{tikzpicture}[font=\small,line join=round,line cap=round]\draw[sea,thick](0,0)rectangle(2,2) (0,2)--(-1,3.73) (2,2)--(3,3.73) (2,0)--(3,-1.73);\node at(1,3){A};\node at(1,1){C};\node at(3,1){B};\end{tikzpicture}\end{center}
+\vfill\sub{1 \quad Set up the problem}
+The first ratio partitions $180\dg$. The three shapes instead share $360\dg$. Work out the two known interiors before assigning the remainder to B.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle 11t+t=180\dg,\qquad i_B+120\dg+90\dg=360\dg$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace 12. The 12 shares fill a straight angle. The exterior is $180/12=15$ degrees, so $n=360/15=24$.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}B}\enspace 6. The hexagon contributes $180-360/6=120$ degrees and the square 90. The remaining interior is $360-120-90=150$ degrees. Thus polygon B has $360/(180-150)=12$ sides.\par
+\vfill\tip{3 \quad Check}{For B, $12(30)=360$. Check the shared vertex independently by adding $120+150+90$.}
+</pre></details></article><article class="page" id="p12"><div class="kicker">POLYGONS   /   06   <a href="#ix6">Method index</a> · Source section 12</div><h2>Interior sum and gaps</h2><div lang="en"><span id="case6p6"></span>
+<h3>Questions</h3>
+12. A pentagon has interior angles in the ratio <span class="math" data-tex="4:5:5:7:9">\(4:5:5:7:9\)</span>. Find the largest.<br>
+9. A regular polygon A and a regular hexagon B share a side. At one endpoint the unoccupied angle is <span class="math" data-tex="84\dg">\(84\dg\)</span>. How many sides has A?<br>
+<div class="center"><figure class="diagram"><img src="figures/guide-06-007.svg" loading="lazy" alt="Original TikZ diagram 7 — see source and PDF"><figcaption>Original TikZ figure 7 · <a href="../IGCSE_0580_Topics_02_07_V3.pdf">View original PDF</a></figcaption><details><summary>Original diagram source / Mã hình gốc</summary><pre>\begin{tikzpicture}[font=\small,line join=round,line cap=round]\draw[sea,thick](-3,1)--(0,0)--(4,0)--(7,1) (0,0)--(-1,-1.73) (4,0)--(5,-1.73);\node at(2,1){A};\node at(2,-1){B};\node at(5.5,-.45){$84\dg$};\end{tikzpicture}</pre></details></figure></div>
+<br><h3>1   Set up the problem</h3>
+The pentagon need not be regular. Each share is <span class="math" data-tex="540/(4+5+5+7+9)">\(540/(4+5+5+7+9)\)</span> degrees. In the second part the gap is outside both polygons and is only one sector at the vertex.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle 30t=3(180\dg),\qquad i_A+120\dg+84\dg=360\dg">\(\displaystyle 30t=3(180\dg),\qquad i_A+120\dg+84\dg=360\dg\)</span></div><br><br>
+ <strong>A</strong>  12. Five sides give <span class="math" data-tex="3(180)=540">\(3(180)=540\)</span> degrees. The ratio totals 30 shares. The largest angle is <span class="math" data-tex="9(540/30)=162">\(9(540/30)=162\)</span> degrees.<br>
+ <strong>B</strong>  9. The hexagon contributes 120 degrees. Removing this and the gap leaves <span class="math" data-tex="360-120-84=156">\(360-120-84=156\)</span> degrees. The turn is 24 degrees, so <span class="math" data-tex="n=15">\(n=15\)</span>.<br>
+<br><aside><strong>3   Check</strong> The five angles are 72, 90, 90, 126 and 162 degrees. In the second diagram <span class="math" data-tex="156+120+84=360">\(156+120+84=360\)</span>.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{POLYGONS \quad / \quad 06 \hfill \hyperlink{ix6}{Method index}}{Interior sum and gaps}\hypertarget{case6p6}{}
+\sub{Questions}
+12. A pentagon has interior angles in the ratio $4:5:5:7:9$. Find the largest.\par
+9. A regular polygon A and a regular hexagon B share a side. At one endpoint the unoccupied angle is $84\dg$. How many sides has A?\par
+\begin{center}\begin{tikzpicture}[font=\small,line join=round,line cap=round]\draw[sea,thick](-3,1)--(0,0)--(4,0)--(7,1) (0,0)--(-1,-1.73) (4,0)--(5,-1.73);\node at(2,1){A};\node at(2,-1){B};\node at(5.5,-.45){$84\dg$};\end{tikzpicture}\end{center}
+\vfill\sub{1 \quad Set up the problem}
+The pentagon need not be regular. Each share is $540/(4+5+5+7+9)$ degrees. In the second part the gap is outside both polygons and is only one sector at the vertex.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle 30t=3(180\dg),\qquad i_A+120\dg+84\dg=360\dg$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace 12. Five sides give $3(180)=540$ degrees. The ratio totals 30 shares. The largest angle is $9(540/30)=162$ degrees.\par
+\noindent\hangindent=1.7em \textbf{\color{rust}B}\enspace 9. The hexagon contributes 120 degrees. Removing this and the gap leaves $360-120-84=156$ degrees. The turn is 24 degrees, so $n=15$.\par
+\vfill\tip{3 \quad Check}{The five angles are 72, 90, 90, 126 and 162 degrees. In the second diagram $156+120+84=360$.}
+</pre></details></article><article class="page" id="p13"><div class="kicker">POLYGONS   /   07   <a href="#ix6">Method index</a> · Source section 13</div><h2>Compare two polygons</h2><div lang="en"><span id="case6p7"></span>
+<h3>Question</h3>
+(c) Let <span class="math" data-tex="d">\(d\)</span> be one exterior angle of a regular pentagon and <span class="math" data-tex="h">\(h\)</span> one interior angle of a regular hexagon. Reduce <span class="math" data-tex="d/h">\(d/h\)</span> to a fraction in lowest terms.<br>
+<div class="center"><figure class="diagram"><img src="figures/guide-06-008.svg" loading="lazy" alt="Original TikZ diagram 8 — see source and PDF"><figcaption>Original TikZ figure 8 · <a href="../IGCSE_0580_Topics_02_07_V3.pdf">View original PDF</a></figcaption><details><summary>Original diagram source / Mã hình gốc</summary><pre>\begin{tikzpicture}[font=\small,line join=round,line cap=round]\begin{scope}[xshift=0cm]\draw[sea,thick](90.0:1.55)--(162.0:1.55)--(234.0:1.55)--(306.0:1.55)--(378.0:1.55)--cycle;\draw[rust,dashed](90.0:1.55)--($(90.0:1.55)!1.8!(162.0:1.55)$);\end{scope}\begin{scope}[xshift=5cm]\draw[sea,thick](90.0:1.55)--(150.0:1.55)--(210.0:1.55)--(270.0:1.55)--(330.0:1.55)--(390.0:1.55)--cycle;\draw[rust,dashed](90.0:1.55)--($(90.0:1.55)!1.8!(150.0:1.55)$);\end{scope}\end{tikzpicture}</pre></details></figure></div>
+<br><h3>1   Set up the problem</h3>
+First compute two exterior turns using 5 and 6. The second value is <span class="math" data-tex="60\dg">\(60\dg\)</span>, so replace it by its supplement before forming the quotient.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle \frac d h=\frac{360/5}{180-360/6}">\(\displaystyle \frac d h=\frac{360/5}{180-360/6}\)</span></div><br><br>
+ <strong>A</strong>  (c). Pentagon exterior <span class="math" data-tex="d=360/5=72">\(d=360/5=72\)</span> degrees. Hexagon interior <span class="math" data-tex="h=180-360/6=120">\(h=180-360/6=120\)</span> degrees. Divide and cancel 24 to obtain <span class="math" data-tex="d/h=72/120=3/5">\(d/h=72/120=3/5\)</span>.<br>
+<br><aside><strong>3   Check</strong> An exterior of 72 degrees is smaller than an interior of 120 degrees. A ratio greater than one would reverse their order.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{POLYGONS \quad / \quad 07 \hfill \hyperlink{ix6}{Method index}}{Compare two polygons}\hypertarget{case6p7}{}
+\sub{Question}
+(c) Let $d$ be one exterior angle of a regular pentagon and $h$ one interior angle of a regular hexagon. Reduce $d/h$ to a fraction in lowest terms.\par
+\begin{center}\begin{tikzpicture}[font=\small,line join=round,line cap=round]\begin{scope}[xshift=0cm]\draw[sea,thick](90.0:1.55)--(162.0:1.55)--(234.0:1.55)--(306.0:1.55)--(378.0:1.55)--cycle;\draw[rust,dashed](90.0:1.55)--($(90.0:1.55)!1.8!(162.0:1.55)$);\end{scope}\begin{scope}[xshift=5cm]\draw[sea,thick](90.0:1.55)--(150.0:1.55)--(210.0:1.55)--(270.0:1.55)--(330.0:1.55)--(390.0:1.55)--cycle;\draw[rust,dashed](90.0:1.55)--($(90.0:1.55)!1.8!(150.0:1.55)$);\end{scope}\end{tikzpicture}\end{center}
+\vfill\sub{1 \quad Set up the problem}
+First compute two exterior turns using 5 and 6. The second value is $60\dg$, so replace it by its supplement before forming the quotient.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle \frac d h=\frac{360/5}{180-360/6}$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace (c). Pentagon exterior $d=360/5=72$ degrees. Hexagon interior $h=180-360/6=120$ degrees. Divide and cancel 24 to obtain $d/h=72/120=3/5$.\par
+\vfill\tip{3 \quad Check}{An exterior of 72 degrees is smaller than an interior of 120 degrees. A ratio greater than one would reverse their order.}
+</pre></details></article><article class="page" id="p14"><div class="kicker">POLYGONS   /   08   <a href="#ix6">Method index</a> · Source section 14</div><h2>Algebra at a vertex</h2><div lang="en"><span id="case6p8"></span>
+<h3>Question</h3>
+11. The adjacent interior and exterior of a regular polygon measure <span class="math" data-tex="(7x+44)\dg">\((7x+44)\dg\)</span> and <span class="math" data-tex="(x+8)\dg">\((x+8)\dg\)</span>. Find the side count.<br>
+<div class="center"><figure class="diagram"><img src="figures/guide-06-009.svg" loading="lazy" alt="Original TikZ diagram 9 — see source and PDF"><figcaption>Original TikZ figure 9 · <a href="../IGCSE_0580_Topics_02_07_V3.pdf">View original PDF</a></figcaption><details><summary>Original diagram source / Mã hình gốc</summary><pre>\begin{tikzpicture}[font=\small,line join=round,line cap=round]\draw[sea,thick](-4,0)--(0,0)--(3,1.6);\draw[dashed](0,0)--(4,0);\node at(-1.5,.55){$(7x+44)\dg$};\node at(2.45,.38){$(x+8)\dg$};\end{tikzpicture}</pre></details></figure></div>
+<br><h3>1   Set up the problem</h3>
+The two expressions sit on the same straight line. Combine like terms to obtain <span class="math" data-tex="8x+52=180">\(8x+52=180\)</span>. Solve for the unknown before calculating the turn.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle 7x+44+x+8=180\implies 8x=180-52">\(\displaystyle 7x+44+x+8=180\implies 8x=180-52\)</span></div><br><br>
+ <strong>A</strong>  11. A straight line gives <span class="math" data-tex="(7x+44)+(x+8)=180">\((7x+44)+(x+8)=180\)</span>. Hence <span class="math" data-tex="8x=128">\(8x=128\)</span>, so <span class="math" data-tex="x=16">\(x=16\)</span>. The turn is <span class="math" data-tex="16+8=24">\(16+8=24\)</span> degrees, making <span class="math" data-tex="360/24=15">\(360/24=15\)</span> sides.<br>
+<br><aside><strong>3   Check</strong> The interior becomes <span class="math" data-tex="7(16)+44=156">\(7(16)+44=156\)</span> degrees. This agrees with <span class="math" data-tex="180-360/15">\(180-360/15\)</span>.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{POLYGONS \quad / \quad 08 \hfill \hyperlink{ix6}{Method index}}{Algebra at a vertex}\hypertarget{case6p8}{}
+\sub{Question}
+11. The adjacent interior and exterior of a regular polygon measure $(7x+44)\dg$ and $(x+8)\dg$. Find the side count.\par
+\begin{center}\begin{tikzpicture}[font=\small,line join=round,line cap=round]\draw[sea,thick](-4,0)--(0,0)--(3,1.6);\draw[dashed](0,0)--(4,0);\node at(-1.5,.55){$(7x+44)\dg$};\node at(2.45,.38){$(x+8)\dg$};\end{tikzpicture}\end{center}
+\vfill\sub{1 \quad Set up the problem}
+The two expressions sit on the same straight line. Combine like terms to obtain $8x+52=180$. Solve for the unknown before calculating the turn.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle 7x+44+x+8=180\implies 8x=180-52$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace 11. A straight line gives $(7x+44)+(x+8)=180$. Hence $8x=128$, so $x=16$. The turn is $16+8=24$ degrees, making $360/24=15$ sides.\par
+\vfill\tip{3 \quad Check}{The interior becomes $7(16)+44=156$ degrees. This agrees with $180-360/15$.}
+</pre></details></article><article class="page" id="p15"><div class="kicker">POLYGONS   /   09   <a href="#ix6">Method index</a> · Source section 15</div><h2>Proof from a ratio</h2><div lang="en"><span id="case6p9"></span>
+<h3>Question</h3>
+10. Regular polygons A, B and C fill a point. Their respective interiors <span class="math" data-tex="a,b,c">\(a,b,c\)</span> are in the ratio <span class="math" data-tex="3:4:5">\(3:4:5\)</span>. Prove that C has twice as many sides as B.<br>
+<div class="center"><figure class="diagram"><img src="figures/guide-06-010.svg" loading="lazy" alt="Original TikZ diagram 10 — see source and PDF"><figcaption>Original TikZ figure 10 · <a href="../IGCSE_0580_Topics_02_07_V3.pdf">View original PDF</a></figcaption><details><summary>Original diagram source / Mã hình gốc</summary><pre>\begin{tikzpicture}[font=\small,line join=round,line cap=round]\draw[thick,sea](-3,0)--(0,0)--(0,2) (0,0)--(2.6,-1.5);\node at(-.8,.7){$a$};\node at(.85,.5){$b$};\node at(-.3,-.8){$c$};\end{tikzpicture}</pre></details></figure></div>
+<br><h3>1   Set up the problem</h3>
+Let each ratio share be <span class="math" data-tex="t">\(t\)</span>. The three interiors satisfy <span class="math" data-tex="3t+4t+5t=360\dg">\(3t+4t+5t=360\dg\)</span>. Side counts are inversely proportional to exterior turns.<br>
+<h3>2   Work through the calculations</h3>
+<br><br><div class="center"><span class="math" data-tex="\displaystyle \frac{n_C}{n_B}=\frac{360/e_C}{360/e_B}=\frac{180-4t}{180-5t}\quad(t\text{ in degrees})">\(\displaystyle \frac{n_C}{n_B}=\frac{360/e_C}{360/e_B}=\frac{180-4t}{180-5t}\quad(t\text{ in degrees})\)</span></div><br><br>
+ <strong>A</strong>  10. The common point gives <span class="math" data-tex="3+4+5=12">\(3+4+5=12\)</span> shares of 30 degrees each. The interior angles of B and C are 120 and 150 degrees. Their turns are 60 and 30 degrees. Hence <span class="math" data-tex="n_B=360/60=6">\(n_B=360/60=6\)</span> and <span class="math" data-tex="n_C=360/30=12=2n_B">\(n_C=360/30=12=2n_B\)</span>.<br>
+<br><aside><strong>3   Check</strong> Since the turn of C is half the turn of B, the same full revolution requires twice as many turns. This gives a second proof without calculating either side count.</aside>
+</div><details><summary>Exact original LaTeX / LaTeX gốc</summary><pre>\pg{POLYGONS \quad / \quad 09 \hfill \hyperlink{ix6}{Method index}}{Proof from a ratio}\hypertarget{case6p9}{}
+\sub{Question}
+10. Regular polygons A, B and C fill a point. Their respective interiors $a,b,c$ are in the ratio $3:4:5$. Prove that C has twice as many sides as B.\par
+\begin{center}\begin{tikzpicture}[font=\small,line join=round,line cap=round]\draw[thick,sea](-3,0)--(0,0)--(0,2) (0,0)--(2.6,-1.5);\node at(-.8,.7){$a$};\node at(.85,.5){$b$};\node at(-.3,-.8){$c$};\end{tikzpicture}\end{center}
+\vfill\sub{1 \quad Set up the problem}
+Let each ratio share be $t$. The three interiors satisfy $3t+4t+5t=360\dg$. Side counts are inversely proportional to exterior turns.\par
+\sub{2 \quad Work through the calculations}
+\par\smallskip\centerline{$\displaystyle \frac{n_C}{n_B}=\frac{360/e_C}{360/e_B}=\frac{180-4t}{180-5t}\quad(t\text{ in degrees})$}\par\smallskip
+\noindent\hangindent=1.7em \textbf{\color{rust}A}\enspace 10. The common point gives $3+4+5=12$ shares of 30 degrees each. The interior angles of B and C are 120 and 150 degrees. Their turns are 60 and 30 degrees. Hence $n_B=360/60=6$ and $n_C=360/30=12=2n_B$.\par
+\vfill\tip{3 \quad Check}{Since the turn of C is half the turn of B, the same full revolution requires twice as many turns. This gives a second proof without calculating either side count.}
+</pre></details></article><nav><a href="guide-05.html">← Previous</a> · <a href="index.html">All topics</a> · <a href="guide-07.html">Next →</a></nav></main><footer>V-TALENT · Cambridge 0580 · <a href="../IGCSE_0580_Topics_02_07_V3.pdf">Original PDF</a></footer></body></html>

@@ -1,0 +1,207 @@
+from pathlib import Path
+import html,re,json,threading
+from collections import Counter
+from http.server import SimpleHTTPRequestHandler,ThreadingHTTPServer
+from playwright.sync_api import sync_playwright
+root=Path("truongchuyen/quocte/topics-v3"); web=root/"web"
+sources={"guide":"IGCSE_0580_Topics_02_07_V3.tex","workbook":"IGCSE_0580_Workbook_02_07_V3.tex"}
+tot=Counter()
+def maths(s):
+    s=re.sub(r"\\begin\{tikzpicture\}[\s\S]*?\\end\{tikzpicture\}","",s)
+    out=[]; start=None
+    for i,c in enumerate(s):
+        if c!="$": continue
+        k=i-1
+        while k>=0 and s[k]=="\\":k-=1
+        if (i-k-1)%2:continue
+        if start is None:start=i
+        else:out.append(s[start+1:i]);start=None
+    assert start is None
+    return out
+for kind,source in sources.items():
+    original=(root/source).read_text()
+    original=original[original.index(r"\begin{document}")+len(r"\begin{document}"):original.rindex(r"\end{document}")]
+    source_sections=re.split(r"(?=\\pg\{)",original)[1:]
+    expected=source_sections[1:] # cover remains in original downloadable files
+    actual=[]
+    for p in sorted(web.glob(f"{kind}-??.html")):
+        text=p.read_text()
+        sections=[html.unescape(x) for x in re.findall(r"<summary>Exact original LaTeX / LaTeX gốc</summary><pre>([\s\S]*?)</pre>",text)]
+        actual.extend(sections)
+        formulas=[html.unescape(t) for t in re.findall(r'data-tex="([^"]*)"',text)]
+        assert formulas==maths("".join(sections)),p
+        tot["sections"]+=len(sections);tot["math"]+=len(formulas)
+        diagrams=re.findall(r'<img src="(figures/[^"]+)"',text)
+        assert len(diagrams)==sum(x.count(r"\begin{tikzpicture}") for x in sections),p
+        assert all((web/x).is_file() for x in diagrams)
+        tot["figures"]+=len(diagrams)
+        id_list=re.findall(r'\bid="([^"]+)"',text)
+        ids=set(id_list)
+        assert len(id_list)==len(ids),(p,"duplicate IDs")
+        section_ids=re.findall(r'<article class="page" id="([^"]+)"',text)
+        toc=re.search(r'<nav aria-label="Contents">([\s\S]*?)</nav>',text)[1]
+        assert re.findall(r'href="#([^"]+)"',toc)==section_ids,(p,"TOC targets")
+        assert all(a in ids for a in re.findall(r'href="#([^"]+)"',text)),p
+    assert actual==expected,(kind,len(actual),len(expected))
+assert tot=={"sections":324,"math":3014,"figures":179},tot
+for topic, kind, n_sections, n_math in (("02","guide",17,129),("02","workbook",12,8),("03","guide",23,160),("03","workbook",18,2),("04","guide",29,457),("04","workbook",24,101)):
+    en=(web/f"{kind}-{topic}.html").read_text()
+    vi=(web/f"{kind}-{topic}-vi.html").read_text()
+    extract=lambda x:[html.unescape(t) for t in re.findall(r'data-tex="([^"]*)"',x)]
+    assert len(extract(vi))==n_math and extract(vi)==extract(en),kind
+    section_ids=re.findall(r'<article class="page" id="([^"]+)"',vi)
+    assert len(section_ids)==n_sections,kind
+    ids=re.findall(r'\bid="([^"]+)"',vi)
+    assert len(ids)==len(set(ids)),kind
+    toc=re.search(r'<nav aria-label="Mục lục">([\s\S]*?)</nav>',vi)[1]
+    assert re.findall(r'href="#([^"]+)"',toc)==section_ids,kind
+    assert all(a in ids for a in re.findall(r'href="#([^"]+)"',vi)),kind
+    assert f'href="{kind}-{topic}-vi.html"' in en and f'href="{kind}-{topic}.html"' in vi
+    tot["vi_sections"]+=n_sections;tot["vi_math"]+=n_math
+assert tot["vi_sections"]==123 and tot["vi_math"]==857,tot
+# V2.1d: complete Topic 05: exact source, formula, figure and table parity.
+for kind,n_sections,n_math,n_fig in (("guide",61,1073,61),("workbook",56,451,43)):
+    en=(web/f"{kind}-05.html").read_text()
+    vi=(web/f"{kind}-05-vi.html").read_text()
+    extract=lambda x:[html.unescape(t) for t in re.findall(r'data-tex="([^"]*)"',x)]
+    source=lambda x:re.findall(r'<summary>Exact original LaTeX / LaTeX gốc</summary><pre>([\s\S]*?)</pre>',x)
+    assert len(extract(vi))==n_math and extract(vi)==extract(en)
+    assert len(source(vi))==n_sections and source(vi)==source(en)
+    ids=re.findall(r'\bid="([^"]+)"',vi)
+    sections=re.findall(r'<article class="page" id="([^"]+)"',vi)
+    assert len(ids)==len(set(ids)) and len(sections)==n_sections
+    assert all(a in ids for a in re.findall(r'href="#([^"]+)"',vi))
+    toc=re.search(r'<nav aria-label="Mục lục">([\s\S]*?)</nav>',vi)[1]
+    assert re.findall(r'href="#([^"]+)"',toc)==sections
+    images=re.findall(r'<img src="(figures/[^"]+)"',vi)
+    assert len(images)==n_fig and all((web/x).is_file() for x in images)
+    assert images==re.findall(r'<img src="(figures/[^"]+)"',en)
+    assert f'href="{kind}-05-vi.html"' in en and f'href="{kind}-05.html"' in vi
+    assert re.findall(r"<table[\s\S]*?</table>",vi)==re.findall(r"<table[\s\S]*?</table>",en)
+    assert "qa-note" in en and "qa-note" in vi
+    tot["vi_topic05_sections"]+=n_sections;tot["vi_topic05_math"]+=n_math;tot["vi_topic05_figures"]+=n_fig
+
+from fractions import Fraction as F
+def line(p,q):
+    m=F(q[1]-p[1],q[0]-p[0]); return m,p[1]-m*p[0]
+def at(l,x): return l[0]*x+l[1]
+def mid(p,q): return tuple(F(a+b,2) for a,b in zip(p,q))
+def norm(p,m): return -1/m,p[1]+p[0]/m
+def intersect(a,b):
+    x=(b[1]-a[1])/(a[0]-b[0]); return x,at(a,x)
+checks=[
+("p1 parabola crossings", all(x*x+2*x==3 for x in [-3,1]) and (-1)**2+2*(-1)==-1),
+("p2 slope and intercept", line((-1,13),(3,1))==(-3,10)),
+("p3 line intersection",intersect((F(-1),7),(F(2),1))==(2,5)),
+("p3 parabola roots and vertex", all(x*x+3*x-4==0 for x in [-4,1]) and F(-3,2)**2+3*F(-3,2)-4==F(-25,4)),
+("p4 practice line",at((2,-7),4)==1),
+("p4 practice parabola",3**2-6*3+5==-4 and all(x*x-6*x+5==5 for x in [0,6])),
+("p5 quadratic equivalent forms",all(2*x*x-8*x+6==2*(x-1)*(x-3)==2*(x-2)**2-2 for x in range(-4,8))),
+("p7 parallelogram",mid((-7,5),(3,3))==mid((-1,1),(-3,7))),
+("p8 rectangle and crossing", (4+F(7,2),5-2)==(F(15,2),3) and (F(15,2)+2,3+F(7,2))==(F(19,2),F(13,2)) and intersect((F(2),-5),(F(0),3))==(4,3)),
+("p9 lines",line((-1,13),(3,1))==(-3,10) and line((5,7),(9,-1))==(-2,17)),
+("p10 slopes",line((2,-2),(3,10))==(12,-26) and 3*0-8*F(5,2)+20==0),
+("p11 midpoint run",F(12+27,2)==F(39,2) and F(15,5)==3 and F(-1,2)*2==-1),
+("p12 perpendicular",line((3,16),(8,31))==(3,7) and F(1,2)*(-2)==-1 and F(4,3)*F(-3,4)==-1),
+("p13 intercept and normal",at((5,12),F(-12,5))==0 and norm((0,6),F(-5))==(F(1,5),6)),
+("p14-15 line",line((-6,5),(-2,-3))==(-2,-7) and norm((0,0),F(-2))==(F(1,2),0)),
+("p16 distance and normal",(-12)**2+6**2==180 and norm((-1,3),F(-1,2))==(2,5)),
+("p17 graph and normal",line((0,2),(4,-1))==(F(-3,4),2) and norm((12,-7),F(-3,4))==(F(4,3),-23)),
+("p18 integer coefficients",norm((1,3),F(-5))==(F(1,5),F(14,5)) and norm(mid((6,1),(2,7)),F(-3,2))==(F(2,3),F(4,3))),
+("p19 bisector",norm(mid((1,7),(4,1)),F(-2))==(F(1,2),F(11,4))),
+("p20 parallel and bisector",at((F(-5,6),4),6)==-1 and norm(mid((-3,8),(9,-2)),F(-5,6))==(F(6,5),F(-3,5))),
+("p21 endpoint",mid((2,3),(22,11))==(12,7) and norm((12,7),F(2,5))==(F(-5,2),37)),
+("p22 bisector",norm(mid((5,-1),(13,15)),F(2))==(F(-1,2),F(23,2))),
+("p23 perpendicular",norm((1,-2),F(-3,2))==(F(2,3),F(-8,3)) and norm((2,3),F(-1,2))==(2,-1)),
+("p24 rhombus",line((-3,10),(4,-4))==(-2,4) and norm(mid((-3,10),(4,-4)),F(-2))==(F(1,2),F(11,4)) and 7**2+14**2==245),
+("p25 kite and crossing",norm((-2,-5),F(4))==(F(-1,4),F(-11,2)) and intersect((F(1,3),1),(F(-3),9))==(F(12,5),F(9,5))),
+("p26 perpendicular foot",intersect(line((2,3),(6,5)),norm((2,F(11,2)),F(1,2)))==(3,F(7,2)) and -1*4+2*2==0)]
+for label,ok in checks: assert ok,label
+print(f"Topic 05 theory and straight lines: {len(checks)} exact arithmetic checks passed (not visual QA)")
+
+import runpy
+runpy.run_path('truongchuyen/tests/cambridge_v21d_graph_audit.py')
+class Quiet(SimpleHTTPRequestHandler):
+    def log_message(self,*args):pass
+server=ThreadingHTTPServer(("127.0.0.1",0),Quiet)
+threading.Thread(target=server.serve_forever,daemon=True).start()
+base=f"http://127.0.0.1:{server.server_port}/"+web.as_posix()+"/"
+out=Path("book-studio-qa");out.mkdir(exist_ok=True)
+try:
+    with sync_playwright() as pw:
+        browser=pw.chromium.launch()
+        page=browser.new_page()
+        errors=[]
+        page.on("pageerror",lambda e:errors.append(str(e)))
+        for width in (390,768,1365):
+            page.set_viewport_size({"width":width,"height":900})
+            assert page.goto(base+"index.html",wait_until="domcontentloaded").ok
+            assert page.locator("main .page").count()==6
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1")
+            for p in sorted(web.glob("guide-*.html"))+sorted(web.glob("workbook-*.html")):
+                assert page.goto(base+p.name,wait_until="domcontentloaded").ok
+                assert page.locator("article.page").count()>0
+                assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),(p,width)
+                if not p.name.endswith("-vi.html"):
+                    assert page.locator("article.page details summary").first.is_visible()
+                if p.name=="guide-02.html":
+                    assert page.locator('a[href="guide-02-vi.html"]').first.is_visible()
+                    page.screenshot(path=str(out/f"cambridge-{width}.png"))
+                if p.name=="guide-02-vi.html":
+                    assert page.locator("article.page").count()==17
+                    page.locator('nav[aria-label="Mục lục"] a[href="#p17"]').click()
+                    assert page.evaluate("location.hash")== "#p17"
+                    page.screenshot(path=str(out/f"cambridge-vi-{width}.png"))
+                if p.name=="workbook-02-vi.html":
+                    assert page.locator("textarea").count()==11
+                if p.name=="workbook-03-vi.html":
+                    assert page.locator("textarea").count()==17
+                if p.name=="workbook-04-vi.html":
+                    assert page.locator("textarea").count()==23
+                if p.name in ("guide-05-vi.html","workbook-05-vi.html"):
+                    expected=(61,1073,61) if p.name.startswith("guide") else (56,451,43)
+                    assert page.locator("article.page").count()==expected[0]
+                    page.wait_for_function("window.MathJax && MathJax.startup && MathJax.startup.document && document.querySelector('mjx-container')",timeout=30000)
+                    page.evaluate("MathJax.startup.promise")
+                    assert page.locator("mjx-merror").count()==0,(p,width)
+                    assert page.locator("mjx-container").count()>=expected[1],(p,width)
+                    assert page.locator(".diagram img").count()==expected[2]
+                    for image in page.locator(".diagram img").all():
+                        image.scroll_into_view_if_needed()
+                        assert image.evaluate("(img) => img.decode().then(()=>img.naturalWidth > 0)")
+                    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),(p,width)
+                    if p.name.startswith("workbook"):
+                        assert page.locator("textarea").count()==53
+                    page.locator(f'nav[aria-label="Mục lục"] a[href="#p{expected[0]}"]').click()
+                    assert page.evaluate("location.hash")==f"#p{expected[0]}"
+                    page.screenshot(path=str(out/f"cambridge-05-{p.stem}-{width}.png"))
+                if p.name=="guide-04-vi.html":
+                    assert page.locator("article.page").count()==29
+                    page.wait_for_function("window.MathJax && MathJax.startup && MathJax.startup.document && document.querySelector('mjx-container')",timeout=30000)
+                    page.evaluate("MathJax.startup.promise")
+                    assert page.locator("mjx-merror").count()==0,(p,width,"MathJax error")
+                    assert page.locator("mjx-container").count()>=457,(p,width,"formula rendering")
+                    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),(p,width,"after math rendering")
+                    page.locator('nav[aria-label="Mục lục"] a[href="#p29"]').click()
+                    assert page.evaluate("location.hash")=="#p29"
+                    page.screenshot(path=str(out/f"cambridge-04-vi-{width}.png"))
+                if p.name in ("guide-03.html","guide-03-vi.html"):
+                    page.wait_for_function("window.MathJax && MathJax.startup && MathJax.startup.document && document.querySelector('mjx-container')",timeout=30000)
+                    page.evaluate("MathJax.startup.promise")
+                    assert page.locator("mjx-merror").count()==0,(p,width,"MathJax error")
+                    assert page.locator("mjx-container").count()>=160,(p,width,"formula rendering")
+                    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),(p,width,"after math rendering")
+                    if "-vi" in p.name:
+                        assert page.locator("article.page").count()==23
+                        page.locator('nav[aria-label="Mục lục"] a[href="#p23"]').click()
+                        assert page.evaluate("location.hash")=="#p23"
+                        page.screenshot(path=str(out/f"cambridge-03-vi-{width}.png"))
+                    else:
+                        image=page.locator(".diagram img").first
+                        image.scroll_into_view_if_needed()
+                        page.wait_for_function("document.querySelector('.diagram img')?.complete && document.querySelector('.diagram img').naturalWidth > 0",timeout=10000)
+            assert not errors,errors
+        browser.close()
+finally:server.shutdown()
+(out/"cambridge-v21.json").write_text(json.dumps(dict(tot),indent=2))
+print("Cambridge V2.1 source, formula, figure, anchor and responsive layout checks passed",tot)
