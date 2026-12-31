@@ -1,0 +1,79 @@
+{
+  "version": "1.2.2",
+  "scope": "Ten entry-point HTML source files on main, direct hrefs ending in .pdf only; not a full inventory, nested pages and generated links excluded.",
+  "route_count": 10,
+  "direct_pdf_anchor_count": 136,
+  "routes": [
+    {
+      "path": "truongchuyen/index.html",
+      "read": true,
+      "direct_pdf_anchor_count": 0,
+      "relative_pdf_count": 0,
+      "sha": "b128a0f31bce5c11fba8161ca9b09dbd6e8e1682"
+    },
+    {
+      "path": "truongchuyen/maths/index.html",
+      "read": true,
+      "direct_pdf_anchor_count": 41,
+      "relative_pdf_count": 41,
+      "sha": "aa7ec6c28e8a42b3b4d162083cff7a0fbef63c75"
+    },
+    {
+      "path": "truongchuyen/physics.html",
+      "read": true,
+      "direct_pdf_anchor_count": 1,
+      "relative_pdf_count": 1,
+      "sha": "b17c0a992c3ae2fed0275c5be06de21c19723dcf"
+    },
+    {
+      "path": "truongchuyen/maths/America/index.html",
+      "read": true,
+      "direct_pdf_anchor_count": 18,
+      "relative_pdf_count": 18,
+      "sha": "32de788b67848f5b7ce0a5342dff0a50323581ef"
+    },
+    {
+      "path": "truongchuyen/maths/America/AMC8/index.html",
+      "read": true,
+      "direct_pdf_anchor_count": 46,
+      "relative_pdf_count": 46,
+      "sha": "8a17c34842000556e0ae35fe8bbe87bd3740c17a"
+    },
+    {
+      "path": "truongchuyen/maths/America/AMC10/index.html",
+      "read": true,
+      "direct_pdf_anchor_count": 20,
+      "relative_pdf_count": 20,
+      "sha": "acf0448843cb8976a9b60ac534099e6f64a1d06c"
+    },
+    {
+      "path": "truongchuyen/maths/America/AMC12/index.html",
+      "read": true,
+      "direct_pdf_anchor_count": 10,
+      "relative_pdf_count": 10,
+      "sha": "0938827de01d843ae3bb868f3cde1b7a0c0c5bb5"
+    },
+    {
+      "path": "truongchuyen/Singapore/index.html",
+      "read": true,
+      "direct_pdf_anchor_count": 0,
+      "relative_pdf_count": 0,
+      "sha": "55e048f8865ac6fc67a19275d710e80b170bf662"
+    },
+    {
+      "path": "truongchuyen/quocte/index.html",
+      "read": true,
+      "direct_pdf_anchor_count": 0,
+      "relative_pdf_count": 0,
+      "sha": "02e4d61c5933b452eb66c395eb136cd77d024fa9"
+    },
+    {
+      "path": "truongchuyen/books/index.html",
+      "read": true,
+      "direct_pdf_anchor_count": 0,
+      "relative_pdf_count": 0,
+      "sha": "a463c24f544adb2f399966134d7f3d01ec0f46d4"
+    }
+  ],
+  "release_gate": "Do not replace links or remove files until full-tree inventory, rights/backup checks and authenticated Storage QA pass."
+}
