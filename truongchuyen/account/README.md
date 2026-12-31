@@ -17,3 +17,11 @@ Public reader remains unchanged for specialist maths, physics, America AMC8/10/1
 4. Complete full file/route inventory, capacity/egress review, migration backup, link/byte QA and anonymous public-URL checks.
 5. Validate EN/VI, desktop/mobile, keyboard, access control, public reader and rollback. No production merge before gates pass.
 6. Deploy previously validated MLI assessment migration separately, connect profile only after consent and tenant scope QA.
+
+
+## V1.2.1 checkpoint (Free only)
+- Cloud migration enforced admin AAL2 in vt_library.is_admin; synthetic SQL tested admin AAL1 list/mutation denied, admin AAL2 approved reader, AAL2 reader denied. Tests rolled back. Google provider still disabled. No production role assigned.
+- TOTP enrollment/verification UI and gated admin dashboard; actual authenticator enrollment and OAuth live QA outstanding. Manual setup secret remains only in transient DOM; not logged or stored by app.
+- Optional learner section uses the V1.1 own-subject status, heatmap and sessions endpoints only for active student accounts with confirmed pilot consent. learningEnabled remains false; MLI cloud schema not deployed, learner role provisioned separately. No student data collected; no claim of calibrated competence.
+- Backup inventory: AMC8 V1.2 / AMC10 V1.4 32 local copies, 16 unique SHA-256 hashes, 1,511,012 unique bytes; verified private backup. This is not a complete repository inventory and no PDF uploaded/moved/removed. Free limit 1 GB Storage (check actual use before uploads); reserve headroom and do not upgrade.
+- No public-reader, PDF-link, deployment, or main branch changes. Keep PR draft until real Google multi-account login, Storage HTTP tests with a synthetic object, Moodle-free standalone profile consent mapping and full source inventory are complete.
