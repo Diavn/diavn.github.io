@@ -81,6 +81,27 @@ for kind,n_sections,n_math,n_fig in (("guide",61,1073,61),("workbook",56,451,43)
     assert "qa-note" in en and "qa-note" in vi
     tot["vi_topic05_sections"]+=n_sections;tot["vi_topic05_math"]+=n_math;tot["vi_topic05_figures"]+=n_fig
 
+# V2.1e: complete Topic 06: exact source, formula, figure and table parity.
+for kind,n_sections,n_math,n_fig in (("guide",15,144,10),("workbook",10,17,9)):
+    en=(web/f"{kind}-06.html").read_text()
+    vi=(web/f"{kind}-06-vi.html").read_text()
+    extract=lambda x:[html.unescape(t) for t in re.findall(r'data-tex="([^"]*)"',x)]
+    source=lambda x:re.findall(r'<summary>Exact original LaTeX / LaTeX gốc</summary><pre>([\s\S]*?)</pre>',x)
+    assert len(extract(vi))==n_math and extract(vi)==extract(en)
+    assert len(source(vi))==n_sections and source(vi)==source(en)
+    ids=re.findall(r'\bid="([^"]+)"',vi)
+    sections=re.findall(r'<article class="page" id="([^"]+)"',vi)
+    assert len(ids)==len(set(ids)) and len(sections)==n_sections
+    assert all(a in ids for a in re.findall(r'href="#([^"]+)"',vi))
+    toc=re.search(r'<nav aria-label="Mục lục">([\s\S]*?)</nav>',vi)[1]
+    assert re.findall(r'href="#([^"]+)"',toc)==sections
+    images=re.findall(r'<img src="(figures/[^"]+)"',vi)
+    assert len(images)==n_fig and all((web/x).is_file() for x in images)
+    assert images==re.findall(r'<img src="(figures/[^"]+)"',en)
+    assert f'href="{kind}-06-vi.html"' in en and f'href="{kind}-06.html"' in vi
+    assert re.findall(r"<table[\s\S]*?</table>",vi)==re.findall(r"<table[\s\S]*?</table>",en)
+    tot["vi_topic06_sections"]+=n_sections;tot["vi_topic06_math"]+=n_math;tot["vi_topic06_figures"]+=n_fig
+
 from fractions import Fraction as F
 def line(p,q):
     m=F(q[1]-p[1],q[0]-p[0]); return m,p[1]-m*p[0]
@@ -121,6 +142,7 @@ print(f"Topic 05 theory and straight lines: {len(checks)} exact arithmetic check
 
 import runpy
 runpy.run_path('truongchuyen/tests/cambridge_v21d_graph_audit.py')
+runpy.run_path('truongchuyen/tests/cambridge_v21e_polygon_audit.py')
 class Quiet(SimpleHTTPRequestHandler):
     def log_message(self,*args):pass
 server=ThreadingHTTPServer(("127.0.0.1",0),Quiet)
@@ -175,6 +197,23 @@ try:
                     page.locator(f'nav[aria-label="Mục lục"] a[href="#p{expected[0]}"]').click()
                     assert page.evaluate("location.hash")==f"#p{expected[0]}"
                     page.screenshot(path=str(out/f"cambridge-05-{p.stem}-{width}.png"))
+                if p.name in ("guide-06-vi.html","workbook-06-vi.html"):
+                    expected=(15,144,10) if p.name.startswith("guide") else (10,17,9)
+                    assert page.locator("article.page").count()==expected[0]
+                    page.wait_for_function("window.MathJax && MathJax.startup && MathJax.startup.document && document.querySelector('mjx-container')",timeout=30000)
+                    page.evaluate("MathJax.startup.promise")
+                    assert page.locator("mjx-merror").count()==0,(p,width)
+                    assert page.locator("mjx-container").count()>=expected[1],(p,width)
+                    assert page.locator(".diagram img").count()==expected[2]
+                    for image in page.locator(".diagram img").all():
+                        image.scroll_into_view_if_needed()
+                        assert image.evaluate("(img) => img.decode().then(()=>img.naturalWidth > 0)")
+                    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),(p,width)
+                    if p.name.startswith("workbook"):
+                        assert page.locator("textarea").count()==9
+                    page.locator(f'nav[aria-label="Mục lục"] a[href="#p{expected[0]}"]').click()
+                    assert page.evaluate("location.hash")==f"#p{expected[0]}"
+                    page.screenshot(path=str(out/f"cambridge-06-{p.stem}-{width}.png"))
                 if p.name=="guide-04-vi.html":
                     assert page.locator("article.page").count()==29
                     page.wait_for_function("window.MathJax && MathJax.startup && MathJax.startup.document && document.querySelector('mjx-container')",timeout=30000)
