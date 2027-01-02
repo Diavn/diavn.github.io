@@ -62,3 +62,26 @@ document.addEventListener("DOMContentLoaded", () => {
   document.addEventListener('click',e=>{const a=e.target.closest?.('a[href]');if(a)rewrite(a)},true);
   document.addEventListener('physics-language',scan);
 })();
+
+
+// V-TALENT consultation: independent paid booking route, not a learning inquiry.
+(() => {
+  const path='/truongchuyen/lienhe/tuvan/';
+  if(location.pathname.startsWith('/truongchuyen/lienhe/')) return;
+  const navSelector= '#mPrimaryNav';
+  const sync=()=>{
+    const lang=document.documentElement.lang==='en'?'en':'vi';
+    const nav=document.querySelector(navSelector);
+    if(nav && ![...nav.querySelectorAll('a[href]')].some(a=>{try{return new URL(a.href,location.href).pathname.replace(/index\.html$/,'')===path}catch{return false}})){
+      const a=document.createElement('a'); a.href=path; a.setAttribute('data-vt-consult','');
+      for(const [l,t] of [['vi','Tư vấn 1–1'],['en','1–1 consultation']]){const s=document.createElement('span');s.setAttribute('data-'+l,'');s.textContent=t;a.append(s)}
+      nav.append(a);
+    }
+    document.querySelectorAll('a[data-vt-consult]').forEach(a=>{
+      const u=new URL(path,location.origin);u.searchParams.set('lang',lang);a.href=u.href;
+      a.querySelectorAll('[data-vi],[data-en]').forEach(s=>s.hidden=!s.hasAttribute('data-'+lang));
+    });
+  };
+  const init=()=>{sync();new MutationObserver(sync).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})};
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+})();
