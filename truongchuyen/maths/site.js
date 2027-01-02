@@ -70,7 +70,8 @@ document.addEventListener("DOMContentLoaded", () => {
   if(location.pathname.startsWith('/truongchuyen/lienhe/')) return;
   const navSelector= '#mPrimaryNav';
   const sync=()=>{
-    const lang=document.documentElement.lang==='en'?'en':'vi';
+    const enButton=document.getElementById('en'), viButton=document.getElementById('vi');
+    const lang=enButton?.getAttribute('aria-pressed')==='true'?'en':viButton?.getAttribute('aria-pressed')==='true'?'vi':document.documentElement.lang==='en'?'en':'vi';
     const nav=document.querySelector(navSelector);
     if(nav && ![...nav.querySelectorAll('a[href]')].some(a=>{try{return new URL(a.href,location.href).pathname.replace(/index\.html$/,'')===path}catch{return false}})){
       const a=document.createElement('a'); a.href=path; a.setAttribute('data-vt-consult','');
@@ -82,6 +83,6 @@ document.addEventListener("DOMContentLoaded", () => {
       a.querySelectorAll('[data-vi],[data-en]').forEach(s=>s.hidden=!s.hasAttribute('data-'+lang));
     });
   };
-  const init=()=>{sync();new MutationObserver(sync).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})};
+  const init=()=>{sync();const mo=new MutationObserver(sync);mo.observe(document.documentElement,{attributes:true,attributeFilter:['lang']});for(const id of ['vi','en']){const b=document.getElementById(id);if(b)mo.observe(b,{attributes:true,attributeFilter:['aria-pressed']})}};
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();
